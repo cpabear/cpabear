@@ -3,45 +3,45 @@
   "hash": "1b87abcfd185",
   "answers": [
     {
-      "id": "TBS-BAR-00020.tbs-concept.v1",
+      "id": "TBS-BAR-00020.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A regression predicts an outcome from drivers. Its output shows how well it fits, and which drivers matter.\n\n- **Coefficient.** The change in the outcome for one more unit of a driver, holding the others constant. Watch the units.\n- **R Square.** The share of the variation explained. It is not a hit rate or proof of cause.\n- **P-value.** Below 0.05, a driver is statistically significant.\n- **Rough 95% range.** The prediction plus or minus two standard errors.\n- **Extrapolation.** Predictions outside the data's ranges are unreliable.\n\nPinecrest's memo and site predictions turn on these limits. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
+      "text": "A regression draws the line that best fits past data, then uses it to predict. The output answers three separate questions: how much each driver adds, whether each driver matters at all, and how well the whole model fits. Most mistakes come from using the answer to one question for another.\n\n- **Coefficient.** The predicted change in the result for one more unit of a driver, with the others held constant. Units decide its meaning, so enter each driver in the units the model was built in. A coefficient shows association, not proof that the driver causes the result.\n- **Intercept.** The prediction when every driver is zero. If no observation comes near zero, it only positions the line.\n- **P-value and t statistic.** They test whether a driver's true effect could be zero. A p-value below 0.05, or a t statistic above about 2 in size, is the usual test of significance.\n- **R Square.** The share of the variation in results that the model explains. It never falls when a driver is added. Adjusted R Square charges a penalty for each driver, so it is the one for comparing models of different sizes.\n- **Standard error of the estimate.** The typical size of a miss. About 95% of actual results fall within two standard errors of the prediction.\n- **Range of the data.** The line is known only where there were observations. A prediction beyond them is an extrapolation, however good the fit.\n\nFor Pinecrest, check each sentence of the memo against the one statistic that could support it, and each site against the smallest and largest stores in the data. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
       "followups": [
-        "Why is adjusted R Square below R Square?",
-        "What does a t statistic tell me?",
-        "Why is extrapolation risky?"
+        "What happens when two drivers move together?",
+        "What is overfitting, and how can I avoid it?",
+        "How could Pinecrest test whether a driver causes sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00020.tbs-steps.v1",
+      "id": "TBS-BAR-00020.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Brookside (B2).** Using the Regression Output, with units in thousands: 850 + 62.0 × 45 + 18.5 × 80 - 140.0 × 2 + 12.0 × 6 = 4,912.\n2. **Range (B3, B4).** Two standard errors are 2 × 410 = 820, so the range runs from 4,092 to 5,732.\n3. **Elm Street (B5).** Only selling area changes, by 5 thousand square feet: 5 × 62.0 = 310.\n4. **\"The model explains\".** Keep it, because R Square of 0.860 is the share of variation explained.\n5. **\"Each additional 1,000\".** Keep it, because a coefficient of 62.0 means about $62,000 per 1,000 square feet.\n6. **\"Manager tenure\".** Replace it: tenure is not significant, with a p-value of 0.429, so there is no basis to expect more sales.\n7. **\"The intercept tells us\".** Replace it: the intercept has no business meaning on its own, because no store has zero area or households.\n8. **\"Using the same equation\".** Replace it: Westfield's 90,000 square feet and 150,000 households are outside the data, so the prediction is an extrapolation.\n9. **\"Because adjusted R Square\".** Delete it. Adjusted R Square is always lower because it penalizes each driver, so the gap signals no error.",
+      "text": "1. **Brookside (B2).** Put its row from Proposed Sites into the equation. Selling area and households are in thousands, so they go in as 45 and 80: 850 + 62.0 × 45 + 18.5 × 80 - 140.0 × 2 + 12.0 × 6 = 850 + 2,790 + 1,480 - 280 + 72 = **4,912**, which means $4,912,000. Tenure stays in, because the task says to use all four drivers.\n2. **Range (B3 and B4).** The Regression Output gives a standard error of 410 for the whole model, and two of them are 2 × 410 = 820. The low end is 4,912 - 820 = **4,092**, and the high end is 4,912 + 820 = **5,732**. The standard errors beside the coefficients are for a different test.\n3. **Elm Street (B5).** Only the selling area changes, by 5 thousand square feet: 5 × 62.0 = **310**, or $310,000. The intercept and the other drivers are the same before and after.\n4. **\"The model explains about 86%\".** Keep the **[Original text]**. R Square is 0.860, the share of the variation explained. It does not mean that 86% of the predictions are right, or that the drivers cause 86% of sales.\n5. **\"Each additional 1,000 square feet\".** Keep the **[Original text]**. One unit of the driver is 1,000 square feet, and 62.0 is in thousands of dollars, so the change is $62,000.\n6. **\"Manager tenure is a strong driver\".** Choose the version that says tenure **is not a statistically significant driver**. Its p-value of 0.429 is far above 0.05, and its t statistic is 12.0 ÷ 15.0 = 0.80. A high p-value marks a weak driver, not the strongest one, and a large standard error does not turn the effect negative.\n7. **\"The intercept tells us\".** Choose the version that says the intercept **has no business meaning on its own**. The Data Ranges start at 20,000 square feet and 30,000 households, so no store is near zero. It is not a fixed cost either.\n8. **\"Using the same equation\".** Choose the version that calls the Westfield prediction **an extrapolation**. The equation does give 850 + 62.0 × 90 + 18.5 × 150 - 140.0 × 1 + 12.0 × 10 = 9,185. But the data stop at 60,000 square feet and 120,000 households, and Westfield has 90,000 and 150,000. Neither a range of two standard errors nor a high R Square holds outside the data.\n9. **\"Because adjusted R Square\".** Choose **[Delete Text]**. The penalty for each driver always puts it below R Square, so the gap shows no error, no overlap among the drivers, and no weaker fit for new stores. Every version draws a false conclusion.",
       "followups": [
-        "How would I predict sales for another site?",
-        "Why does the intercept have no meaning here?",
-        "What makes a driver statistically significant?"
+        "Should the analyst drop manager tenure from the model?",
+        "Why might more selling area not cause higher sales?",
+        "What if selling area and households always rose together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00020.tbs-exhibits.v1",
+      "id": "TBS-BAR-00020.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Regression Output.** Take the coefficients for the predictions and the standard error of the estimate for the range. Check the memo's claims about fit against R Square and adjusted R Square, and about each driver against its coefficient and p-value. Watch that sales are in thousands.\n\n**Data Ranges.** Before trusting any prediction, compare each site's values with the minimum and maximum here. This also matters for the intercept passage. The means are not needed.\n\n**Proposed Sites.** Use the Brookside row for the first three amounts, the Elm Street note for the expansion, and Westfield for the memo passage about it. Convert square feet and households to thousands.",
+      "text": "**Regression Output.** This gives the equation and the evidence for it. Sales are in thousands of dollars.\n\n- **Coefficients.** Use all of them, with their signs, for Brookside. Use only the ones that change for Elm Street. Compare the selling area coefficient and its units with the memo's sentence about 1,000 square feet.\n- **T statistics and p-values.** Compare each driver's p-value with 0.05 before you accept what the memo says about it.\n- **R Square and Adjusted R Square.** Two passages quote them. For each, ask what the statistic measures and whether the conclusion follows from it.\n- **Standard Error.** There is one for the model, in the first table, and one for each coefficient, in the second. Decide which describes the miss in a store's predicted sales.\n- **Multiple R and Observations.** No answer needs them.\n\n**Data Ranges.** This shows where the model can be trusted.\n\n- **Minimums and maximums.** Compare them with each site's selling area, households, competing stores, and tenure. Use them for the intercept too: how close does any store come to zero?\n- **Means.** They describe the average store and change no answer.\n\n**Proposed Sites.** This gives the values to put into the equation.\n\n- **Units.** Areas are in square feet and households in single units here, while the model uses thousands of each. Convert before you compute.\n- **Brookside.** Its row feeds the prediction, and the range is built from that prediction.\n- **Westfield.** Set its row beside the Data Ranges before you judge the memo's passage about it.\n- **Elm Street.** The note under the table says what changes. The task asks for the change in sales, so decide whether you need the rest of the row.",
       "followups": [
-        "How do I enter square feet into the equation?",
-        "What does the standard error of the estimate measure?",
-        "How do I read a p-value?"
+        "What does a t statistic measure?",
+        "How do I write the prediction equation from the output?",
+        "What does Multiple R tell me?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00020.tbs-concept": 1,
-    "TBS-BAR-00020.tbs-steps": 1,
-    "TBS-BAR-00020.tbs-exhibits": 1
+    "TBS-BAR-00020.tbs-concept": 2,
+    "TBS-BAR-00020.tbs-steps": 2,
+    "TBS-BAR-00020.tbs-exhibits": 2
   }
 }

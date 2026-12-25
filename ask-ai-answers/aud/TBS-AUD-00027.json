@@ -3,45 +3,45 @@
   "hash": "b2ce76a7303c",
   "answers": [
     {
-      "id": "TBS-AUD-00027.tbs-concept.v1",
+      "id": "TBS-AUD-00027.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In a substantive analytical procedure, the auditor builds an independent expectation from reliable data and investigates any difference beyond a preset threshold.\n\n- **Expectation.** Disaggregating, such as by season or by rate period, makes it more precise.\n- **Threshold.** Set it before comparing. A difference within it needs no further investigation.\n- **Investigation.** Inquire of management, then corroborate the answer with evidence. An explanation that merely fits is not enough.\n- **Refining.** A corroborated factor left out of the expectation can be added to it.\n\nThe hotel's four accounts each have their own threshold, set by risk. See [Substantive Analytical Procedures](/aud/audit-evidence-and-procedures/analytical-procedures#substantive-analytical-procedures).",
+      "text": "A substantive analytical procedure tests an account by working out what it should be. The auditor builds an expectation from data that do not come from the account itself, compares it with the recorded amount, and looks into any difference too large to accept. It works best when many transactions follow a stable relationship, such as nights sold times the room rate.\n\n- **Expectation.** It is only as good as the data behind it, so the auditor considers where the data came from and whether the controls over them work. Splitting the year where a price or rate changes makes the expectation more precise. A single yearly average can hide a misstatement.\n- **Threshold.** The auditor sets it before comparing. It is based on materiality and on the assurance wanted, and it gets smaller as the assessed risk rises. A difference can be below performance materiality and still be too large to accept.\n- **Within the threshold.** The auditor accepts the recorded amount for this procedure and documents the work.\n- **Beyond the threshold.** The auditor asks management why and then corroborates the answer with evidence. If that cannot be done, other procedures follow. The difference is a question at this point, not yet a misstatement to adjust, and an explanation that happens to fit it is not evidence.\n- **Refining.** When evidence supports a factor that the expectation left out, the auditor adds it and compares again.\n\nFor the hotel, use the date on which each rate changes, each account's own threshold, and what the audit senior did to check the controller's explanation. See [Substantive Analytical Procedures](/aud/audit-evidence-and-procedures/analytical-procedures#substantive-analytical-procedures).",
       "followups": [
-        "Why must the data be reliable?",
-        "What makes a threshold smaller?",
-        "Why can't management's explanation be accepted without evidence?"
+        "When can't the auditor rely on analytical procedures alone?",
+        "Why do they suit income statement accounts better?",
+        "What must the auditor document for these procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00027.tbs-steps.v1",
+      "id": "TBS-AUD-00027.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Room revenue (B2, C2).** Price each season's nights at its rate: 26,010 × $180 = $4,681,800 and 25,440 × $130 = $3,307,200, totaling $7,989,000. Recorded $8,061,000 is $72,000 higher, beyond $40,000: Exceeds the threshold: inquire of management, corroborate the explanation, and perform other procedures as needed.\n2. **Housekeeping wages (B3, C3).** Price each half year: 38 × 1,040 × $18.50 = $731,120 and 38 × 1,040 × $19.75 = $780,520, totaling $1,511,640. Recorded wages are $56,760 higher, beyond $50,000, so investigate the same way.\n3. **Card fees (B4, C4).** Apply the rate: $7,450,000 × 2.6% = $193,700. The $2,400 difference is within $60,000: Within the threshold: accept the recorded amount for this procedure.\n4. **Property tax (B5, C5).** Tax is $12,800,000 ÷ $1,000 × $21.50 = $275,200. The $12,700 difference is within $60,000, so accept the recorded amount.\n5. **Refined room revenue (second table, B2).** The resort fee is corroborated, so add it: 11,040 × $6 = $66,240, for $8,055,240.\n6. **Conclusion (second table, B3).** The remaining difference, $8,061,000 - $8,055,240 = $5,760, is within $40,000, so accept the recorded amount for this procedure.",
+      "text": "1. **Room revenue (B2 and C2).** The Data for Expectations exhibit gives nights and rates by season. Peak is 26,010 × $180 = $4,681,800, and off-peak is 25,440 × $130 = $3,307,200, so the expectation is $4,681,800 + $3,307,200 = **$7,989,000**. Recorded revenue is $8,061,000, which is $72,000 higher and beyond the $40,000 threshold. Choose **Exceeds the threshold: inquire of management, corroborate the explanation, and perform other procedures as needed**. Do not measure the difference against performance materiality of $100,000, which would let it through.\n2. **Housekeeping wages (B3 and C3).** The rate changed on July 1, so price each half year. January to June is 38 × 1,040 × $18.50 = $731,120, and July to December is 38 × 1,040 × $19.75 = $780,520. The expectation is **$1,511,640**. Recorded wages of $1,568,400 are $56,760 higher, beyond $50,000, so again choose **Exceeds the threshold: inquire of management, corroborate the explanation, and perform other procedures as needed**. Overtime might explain the difference, but proposing an adjustment or accepting a reason now would skip the evidence.\n3. **Card processing fees (B4 and C4).** Apply the contract rate to the year's card receipts: $7,450,000 × 2.6% = **$193,700**. Recorded fees of $196,100 are only $2,400 higher, and the threshold is $60,000. Choose **Within the threshold: accept the recorded amount for this procedure**.\n4. **Property tax expense (B5 and C5).** The tax is charged per $1,000 of assessed value: $12,800,000 ÷ $1,000 × $21.50 = **$275,200**. Recorded expense of $287,900 is $12,700 higher, within the $60,000 threshold. Choose **Within the threshold: accept the recorded amount for this procedure**. A small difference remains, but the auditor decided in advance that one of this size needs no more work.\n5. **Refined room revenue (second table, B2).** The controller says a $6 resort fee began on July 1 and is not in the room rates. The audit senior did not take that on trust. The board minutes, the system report agreed to the ledger subaccount, and the sample of guest folios all support it. The fee applied to 11,040 room-nights: 11,040 × $6 = $66,240. The refined expectation is $7,989,000 + $66,240 = **$8,055,240**.\n6. **Conclusion on room revenue (second table, B3).** The difference is now $8,061,000 - $8,055,240 = $5,760, within $40,000. Choose **Within the threshold: accept the recorded amount for this procedure**. The result rests on the evidence, not on the controller's email.",
       "followups": [
-        "Why is an explanation alone not enough?",
-        "What if wages cannot be explained?",
-        "Why split room revenue by season?"
+        "What if the wage difference is never explained?",
+        "What if the senior had only the controller's email?",
+        "What if a recorded amount had not changed when expected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00027.tbs-exhibits.v1",
+      "id": "TBS-AUD-00027.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Planning Notes.** Take each account's threshold from the table. The assessed risk explains why the thresholds differ, and performance materiality is not the comparison figure.\n\n**Data for Expectations.** Build all four expectations from here: nights and rates by season, housekeeper hours and both wage rates, card receipts and contract rate, and assessed value and tax rate. The notes on sources tell you the data are reliable.\n\n**Recorded Amounts.** Compare the Year 2 column with each expectation. The Year 1 column changes no response.\n\n**Follow-up on Room Revenue.** Use this only for the second table. Note what evidence the senior obtained, the fee per room-night, and the nights charged.",
+      "text": "**Planning Notes.** This tells you how large a difference the team will accept.\n\n- **The threshold column.** Each account has its own. It decides the conclusion once you have the difference between the expectation and the recorded amount.\n- **The assessed risk column.** It explains why the thresholds differ. You do not need it again after that.\n- **Performance materiality.** Do not use the $100,000 as the test for any account.\n\n**Data for Expectations.** All four expectations in the first table come from here.\n\n- **Room revenue.** Two seasons, each with its own nights and rate. The numbers of calendar nights (153 and 212) are not the room-nights to price. Note what the rates leave out, because it matters later.\n- **Housekeeping wages.** Check whether the 1,040 hours cover the half year or the full year, and when the hourly rate changes.\n- **Card processing fees.** One amount and one rate.\n- **Property tax expense.** The rate is stated per $1,000, not as a percentage.\n- **The source column.** It tells you why the data are reliable enough to use. It changes no figure.\n\n**Recorded Amounts.** Compare the Year 2 column with your expectations. The Year 1 column changes no answer, because an expectation built from operating data takes the place of a comparison with last year.\n\n**Follow-up on Room Revenue.** This is for the second table only.\n\n- **The controller's email.** It gives the fee, its start date, and the stays it applies to.\n- **The audit senior's note.** It gives the number of room-nights to use. Read it also for what was inspected and tested, and decide whether that is enough to let the fee into the expectation. Then compare again, using the same threshold as before.",
       "followups": [
-        "How does disaggregation improve an expectation?",
-        "What data sources are considered reliable?",
-        "When can a corroborated factor change an expectation?"
+        "What makes data reliable enough for an expectation?",
+        "How does a regression differ from a reasonableness test?",
+        "Why does higher risk call for a smaller threshold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00027.tbs-concept": 1,
-    "TBS-AUD-00027.tbs-steps": 1,
-    "TBS-AUD-00027.tbs-exhibits": 1
+    "TBS-AUD-00027.tbs-concept": 2,
+    "TBS-AUD-00027.tbs-steps": 2,
+    "TBS-AUD-00027.tbs-exhibits": 2
   }
 }

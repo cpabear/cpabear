@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00581.mcq-concept.v2",
+      "id": "MCQ-FAR-00581.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A deferred tax balance uses the enacted rate for the years the difference reverses.\n\nIf one rate applies to all those years, multiply the whole difference by it. If rates differ, schedule each year's reversal, multiply each by its rate, and add. The current year's rate matters only for current tax.\n\nWarranty costs are deducted when paid, so Polar's schedule follows its payments: $70,000 at 25% and $50,000 at 20%. See [Reversals at Different Enacted Rates](/far/special-topics-and-transactions/accounting-for-income-taxes#reversals-at-different-enacted-rates).",
+      "text": "This question tests how to measure a deferred tax balance when the enacted rate changes from year to year.\n\nA deferred tax balance is measured at the enacted rate expected to apply in the years the temporary difference reverses. If one rate applies to every year of reversal, multiply the whole difference by it. When the law sets different rates for different years, schedule the reversals instead: multiply each year's reversal by that year's enacted rate, then add. The current year's rate matters only for current tax.\n\nPolar's warranty liability produces deductions as it is paid, so its reversals follow the payments:\n\n| Year deducted | Payment | Enacted rate | Deferred tax asset |\n|---|--:|--:|--:|\n| Year 2 | $70,000 | 25% | $17,500 |\n| Year 3 | 50,000 | 20% | 10,000 |\n| Total | $120,000 | | $27,500 |\n\nThe 30% rate is Year 1's, and the warranty is not deducted in Year 1, so it never touches the asset. It sets only current tax for Year 1. If a later law changed any of the scheduled rates, Polar would redo the schedule at the new rates and record the change in income tax expense in the period of enactment. See [Reversals at Different Enacted Rates](/far/special-topics-and-transactions/accounting-for-income-taxes#reversals-at-different-enacted-rates).",
       "followups": [
         "Does scheduling work the same way for a deferred tax liability?",
         "When is one rate enough for the whole balance?",
         "Why isn't the current 30% rate used here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00581.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00581.mcq-explain-choices": 1,
-    "MCQ-FAR-00581.mcq-concept": 2,
+    "MCQ-FAR-00581.mcq-concept": 3,
     "MCQ-FAR-00581.mcq-steps": 1
   }
 }

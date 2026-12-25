@@ -36,7 +36,7 @@ Student loan interest: maximum deduction
 
 **\$2,500**, an amount fixed by statute. The deduction phases out over an indexed MAGI range.
 
-It is not available to a taxpayer who files **married filing separately** or who **can be claimed as someone else's dependent**.
+It is not available to a taxpayer who files **married filing separately** or who **is claimed as someone else's dependent**.
 
 ## hsa-nonqualified-distribution
 title: HSA money spent on something else

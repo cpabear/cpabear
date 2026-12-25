@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00015.mcq-concept.v2",
+      "id": "MCQ-BAR-00015.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Residual income is the dollars a division earns above the minimum return the company requires on the assets it uses.\n\n**Residual income = Operating income - (Required rate × Average operating assets)**\n\nA positive amount means the division beat the minimum. Unlike ROI, residual income rises with any project that earns more than the minimum, even one that would lower the division's ROI.\n\nThe question gives ratios, so first turn them into sales and operating income.\n\nSee [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "text": "This question tests residual income, which measures a division's performance in dollars rather than as a rate.\n\nThe idea: a division uses the company's assets, and those assets have a cost. Residual income charges the division a minimum required return on its average operating assets and asks how much operating income is left after that charge. A positive amount means the division earned more than the company requires.\n\nThe rule: Residual income = Operating income - (Minimum required rate × Average operating assets).\n\nThe question gives the drivers of ROI rather than dollars, so work back:\n\n| Step | Western division |\n|---|---:|\n| Sales: 2.0 × $3,000,000 | $6,000,000 |\n| Operating income: 8% × $6,000,000 | $480,000 |\n| Required return: 10% × $3,000,000 | (300,000) |\n| Residual income | $180,000 |\n\nSo the answer is $180,000. The same figure comes from the rates: ROI is 8% × 2.0 = 16%, and the division beats the 10% minimum by 6 points on $3,000,000 of assets, (16% - 10%) × $3,000,000 = $180,000.\n\nResidual income's advantage over ROI is that it rewards any project earning more than the minimum. A project returning 12% would raise this division's residual income, even though it would pull its 16% ROI down. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
       "followups": [
         "Why would a manager judged on ROI reject a 12% project?",
         "What would residual income be at a 16% required rate?",
         "Does residual income use operating income before interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00015.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00015.mcq-explain-choices": 1,
-    "MCQ-BAR-00015.mcq-concept": 2,
+    "MCQ-BAR-00015.mcq-concept": 3,
     "MCQ-BAR-00015.mcq-steps": 1
   }
 }

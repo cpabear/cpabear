@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00082.mcq-steps.v2",
+      "id": "MCQ-BAR-00082.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find direct materials.** $310,000 - $25,000 = $285,000, since the $25,000 of indirect materials is overhead.\n2. **Take direct labor.** $440,000. The $80,000 of indirect labor is overhead.\n3. **Apply overhead.** 22,000 × $20 = $440,000.\n4. **Add.** $285,000 + $440,000 + $440,000 = **$1,165,000**.\n\nActual overhead never goes straight to Work in Process.",
+      "text": "1. **Separate direct from indirect materials.** $310,000 - $25,000 = $285,000 of direct materials go to Work in Process. The $25,000 goes to Manufacturing Overhead.\n2. **Separate direct from indirect labor.** The $440,000 for 22,000 direct labor hours goes to Work in Process. The $80,000 of indirect labor goes to Manufacturing Overhead.\n3. **Apply overhead.** 22,000 direct labor hours × $20 = $440,000, debited to Work in Process.\n4. **Add the debits.** $285,000 + $440,000 + $440,000 = $1,165,000.\n5. **Keep actual overhead out of this account.** Actual overhead, $25,000 + $80,000 + $360,000 = $465,000, sits in Manufacturing Overhead. Against the $440,000 applied, it leaves $25,000 underapplied.\n\nThe answer is $1,165,000.\n\nOn the exam, the phrase \"debit to Work in Process\" means traced costs plus applied overhead. Actual overhead never goes there directly.",
       "followups": [
         "How would Sun Bear close the $25,000 underapplied balance?",
         "What if indirect labor had been $100,000?",
         "Would a rush-order overtime premium go to Work in Process?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00082.mcq-explain-choices": 1,
     "MCQ-BAR-00082.mcq-concept": 1,
-    "MCQ-BAR-00082.mcq-steps": 2
+    "MCQ-BAR-00082.mcq-steps": 3
   }
 }

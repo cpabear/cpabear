@@ -3,45 +3,45 @@
   "hash": "1d463d92d3a1",
   "answers": [
     {
-      "id": "TBS-AUD-00032.tbs-concept.v1",
+      "id": "TBS-AUD-00032.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When conditions raise substantial doubt about going concern, management's plans can relieve it only if they are probable of working, in time.\n\n- **Effective implementation.** It must be probable that the plan will actually be carried out. Owner support needs both the intent and the ability to provide it.\n- **Mitigation in time.** The plan must relieve the conditions within the look-ahead period. For a nonissuer under U.S. GAAP, that is one year after the statements are issued or available to be issued.\n- **Reporting.** If doubt remains and disclosure is adequate, the opinion stays unmodified and a separate going concern section is added. Inadequate disclosure is a GAAP departure.\n\nOstrander's plans must be tested one at a time against the engagement team's evidence. See [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
+      "text": "A going concern evaluation asks whether the company will probably be unable to pay its obligations as they come due within a set period. When conditions raise that doubt, management answers with plans, and the auditor counts only the plans that the evidence supports.\n\n- **The period.** For a nonissuer under U.S. GAAP, it is one year after the date the statements are issued or available to be issued. For an issuer, PCAOB standards look no further than one year past the balance sheet date.\n- **Test 1, implementation.** It must be probable that the plan will be carried out. Look for commitments: a signed contract, a board resolution, a lender or investor who is named and bound.\n- **Test 2, mitigation.** It must be probable that the plan, once carried out, will relieve the conditions within the period. A sound plan that pays off later does not count.\n- **Support from an owner.** The supporter must intend to help and be able to. A signed letter shows the first. Only the supporter's own liquid resources show the second.\n- **Conclusion.** Plans alleviate the doubt only if the ones that pass both tests are enough to cover the shortfall together.\n- **Reporting.** If substantial doubt remains and the notes say so adequately, the opinion is not modified, and the report draws attention to the matter in its own section. If the notes are inadequate, the statements depart from GAAP, and the opinion is modified according to how pervasive the effect is.\n\nFor Ostrander, test each of the six plans against the team's evidence and its timing, then compare the usable cash with the forecast shortfall. See [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
       "followups": [
-        "When does the look-ahead period end for issuers?",
-        "What conditions may raise substantial doubt?",
-        "How is a parent's promise of support evaluated?"
+        "What must the notes say when plans alleviate the doubt?",
+        "What if management will not extend its evaluation period?",
+        "When may the auditor disclaim an opinion over uncertainties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00032.tbs-steps.v2",
+      "id": "TBS-AUD-00032.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "Use the Evidence Obtained on Management's Plans to judge each plan.\n\n1. **Terminal, tractors, and staff (B2, B3, B4).** Each can be considered. The terminal has a signed, financed sale, the tractor order is cancelled and the fleet can last, and the layoff notices are delivered.\n2. **New equity (B5).** It is not probable of effective implementation, because no investor or term sheet exists.\n3. **Shareholder loan (B6).** It is not probable of effective implementation. The signed letter shows intent, but $150,000 of liquid assets cannot support a $1,500,000 loan.\n4. **Brokerage platform (B7).** It would not mitigate in time, since positive cash flow starts in Year 5.\n5. **Period end (B2 of the second table).** Add one year to March 20, Year 3, the date the statements are available to be issued: March 20, Year 4.\n6. **Cash from usable plans (B3).** Add the terminal proceeds, the tractor purchases avoided, and the salary savings: $2,600,000 + $1,900,000 + $700,000 = $5,200,000.\n7. **Conclusion (B4).** Substantial doubt remains, because $5,200,000 falls short of the $5,600,000 shortfall.\n8. **Adequate disclosure (B5).** Give an unmodified opinion with a separate section on substantial doubt. Note 1 describes the conditions and the plans and states that substantial doubt exists, so the disclosure is adequate.\n9. **Omitted statement (B6).** Give a qualified opinion, because the omission is a GAAP departure that is material but not pervasive.",
+      "text": "The first table compares management's memo with the evidence the team obtained.\n\n1. **Dunmore terminal (B2).** The buyer is unrelated and has signed, its bank has committed the financing, and the title is clear. The closing is April 15, Year 3. Both tests are met, so it can be considered: $2,600,000.\n2. **Tractors (B3).** The board cancelled the order, the dealer confirmed it without penalty, and an independent mechanic says that the current fleet can run through Year 4. The $1,900,000 was to be paid between May and October, Year 3. It can be considered.\n3. **Office staff (B4).** The board approved the cuts and the notices went out on February 25. The team recomputed the $700,000 of savings, which arise by January, Year 4. It can be considered.\n4. **New equity (B5).** An adviser is engaged, but there is no investor and no term sheet. It cannot be considered, because effective implementation is not probable.\n5. **Shareholder loan (B6).** The signed letter shows that Ruth Ostrander intends to lend. Liquid assets of $150,000, with all the real estate pledged, do not show the ability to lend $1,500,000. It cannot be considered, for the same reason as the equity.\n6. **Brokerage platform (B7).** Nothing contradicts the timeline, so implementation is not the problem. Its positive cash flow starts in Year 5, too late for the term loan due September 30, Year 3. It would not mitigate the conditions within the look-ahead period.\n\nThe second table builds on those choices.\n\n7. **End of the period (B2).** The statements will be available to be issued on March 20, Year 3. One year later is **March 20, Year 4**. December 31, Year 3, is the PCAOB limit for issuers, and March 31, Year 4, is only where management's forecast stops.\n8. **Usable cash (B3).** Add the three plans that count: $2,600,000 + $1,900,000 + $700,000 = **$5,200,000**. Adding the equity and the shareholder loan would give $9,700,000, which is why management saw no problem.\n9. **Conclusion (B4).** The memo puts the shortfall at $5,600,000, before any plan. $5,600,000 - $5,200,000 = $400,000 is still uncovered, so substantial doubt remains after considering management's plans.\n10. **Note 1 is complete (B5).** It describes the conditions, the evaluation, and the plans, and states that there is substantial doubt. The disclosure is adequate, so the opinion is unmodified, with a separate section on substantial doubt about going concern. An emphasis-of-matter paragraph is not the place for doubt that remains.\n11. **Note 1 leaves out the statement (B6).** U.S. GAAP requires it, so leaving it out is a departure. The team judged the effect material but not pervasive: a qualified opinion. Adding a going concern section would not repair the note.",
       "followups": [
-        "What changes if the omission were pervasive?",
-        "Why isn't an emphasis-of-matter paragraph used here?",
-        "What would make the shareholder's loan count?"
+        "What if the going concern basis itself were inappropriate?",
+        "What representations does the auditor obtain about management's plans?",
+        "What happens in next year's report if the doubt is removed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00032.tbs-exhibits.v2",
+      "id": "TBS-AUD-00032.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Selected Financial Information.** This shows why substantial doubt arose, which the task already concludes. You need no figures from it for the responses, so skim it.\n\n**Management's Going Concern Memo.** Use each plan's amount and timing and the $5,600,000 shortfall. The forecast's end date is management's choice, so work out the look-ahead period yourself from the date the statements are available to be issued, which the task gives. Decide which plans you can accept before adding any amounts. Do not rely on management's own conclusion.\n\n**Evidence Obtained on Management's Plans.** This drives Part 1. For each plan, ask whether the evidence makes it probable that it will happen. For the shareholder, check ability as well as intent. Then compare each plan's cash timing, shown in the memo, with the look-ahead period.",
+      "text": "**Selected Financial Information.** This shows why the team found substantial doubt, which the task already gives you as a conclusion.\n\n- **The table.** The losses, the cash used in operations, and the working capital deficit are the negative trends. You need none of these amounts for the responses.\n- **Other matters.** The loan's maturity date is worth noting, because it shows when the largest payment falls due. The covenant violation and the lost customer add to the doubt. The fall in diesel prices, the 41 years in business, and the number of employees change no response.\n\n**Management's Going Concern Memo.** Use this for amounts and timing, not for its conclusion.\n\n- **First paragraph.** Take the shortfall from here. Note that the forecast includes no cash from the plans, so nothing you add is counted twice. The forecast's end date is management's choice. Decide for yourself which date starts the look-ahead period for a nonissuer and how long it runs.\n- **Plans 1 to 6.** For each, write down the amount and when the cash comes in or is saved. Compare those dates with the period you worked out.\n- **Last sentence.** Management adds up all of its plans. Decide which ones belong in the sum before you compare it with the shortfall.\n\n**Evidence Obtained on Management's Plans.** This decides the first table. Read each row beside the same plan in the memo.\n\n- **Who is committed.** Look for a signed agreement, a board decision, or a named party that is bound, and separate commitments from intentions.\n- **Whether it can be done.** For the tractors, check that Ostrander can operate without them. For the shareholder, look for intent and ability separately, since they rest on different documents.\n- **Timing.** The team's work is mostly about whether each plan is likely to happen. Whether it helps soon enough is for you to check against the dates in the memo.\n\nThe reporting questions use no exhibit. Compare what each version of Note 1 says with what U.S. GAAP requires.",
       "followups": [
-        "What makes a management plan probable of implementation?",
-        "How long is the look-ahead period under U.S. GAAP?",
-        "What disclosures does going concern doubt require?"
+        "Which procedures usually bring going concern problems to light?",
+        "How does an issuer's report present substantial doubt?",
+        "Can one condition alone raise substantial doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00032.tbs-concept": 1,
-    "TBS-AUD-00032.tbs-steps": 2,
-    "TBS-AUD-00032.tbs-exhibits": 2
+    "TBS-AUD-00032.tbs-concept": 2,
+    "TBS-AUD-00032.tbs-steps": 3,
+    "TBS-AUD-00032.tbs-exhibits": 3
   }
 }

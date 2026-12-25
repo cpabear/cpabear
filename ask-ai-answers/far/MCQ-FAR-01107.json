@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01107.mcq-concept.v2",
+      "id": "MCQ-FAR-01107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A 3% note in an 8% market hides part of the financing charge in the price. So the note is recorded at the present value of all its cash receipts at the market rate. A note at a market rate would be recorded at face.\n\nThe gap between face and present value is a discount. Under the effective interest method, each year's interest income is the market rate times the beginning carrying amount. That covers both the cash interest and part of the discount. See [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
+      "text": "The question tests how to account for a note receivable whose stated rate is unreasonably low.\n\nThe idea: a 3% note when the market charges 8% means part of the price Bear charged is really hidden financing. To keep sales and interest honest, Bear splits the note: the present value of its cash flows is the sale, and the rest is interest earned over the note's life.\n\nThe rule: an interest-bearing note at a market rate is recorded at face. A non-interest-bearing note, or one with an unreasonably low stated rate, is recorded at the present value of its future cash receipts, discounted at the market rate. The difference from face is a discount, amortized to interest income under the effective interest method: each year's interest income is the market rate times the carrying amount at the start of the year.\n\nApplied to Bear: the cash flows are $200,000 at maturity and $6,000 of interest each year. Their present value at 8% is $200,000 × 0.793832 + $6,000 × 2.577097 = $174,229, so Bear records sales revenue of $174,229 and a $25,771 discount. Year 1 interest income is $174,229 × 8% = $13,938: $6,000 received in cash and $7,938 of discount amortization, which raises the carrying amount to $182,167.\n\nSee [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
       "followups": [
         "What would Year 2 interest income be?",
         "How would an established cash price change the measurement?",
         "Why not record the note at its $200,000 face amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01107.mcq-steps.v1",
+      "id": "MCQ-FAR-01107.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the principal.** $200,000 × 0.793832 = $158,766.\n2. **Value the stated interest.** $200,000 × 3% = $6,000 a year, paid at year-end, an ordinary annuity: $6,000 × 2.577097 = $15,463.\n3. **Add for the carrying amount.** $158,766 + $15,463 = $174,229.\n4. **Apply the market rate.** $174,229 × 8% = $13,938.\n5. **Split it, as a check.** $6,000 is cash; $13,938 - $6,000 = $7,938 is discount amortization.\n6. **Answer.** Interest income for Year 1 is $13,938.\n\nExam habit: apply the market rate to the carrying amount, never to the face, and treat interest paid at year-end as an ordinary annuity.",
+      "text": "1. **Yearly cash interest.** $200,000 × 3% = $6,000.\n2. **Present value of the principal.** The 3% rate is well below market and the goods have no cash price, so Bear records the note at present value, using the 8% market rate: $200,000 × 0.793832 = $158,766.\n3. **Present value of the interest.** Interest arrives at each year-end, so it is an ordinary annuity: $6,000 × 2.577097 = $15,463.\n4. **Carrying amount at January 1.** $158,766 + $15,463 = $174,229.\n5. **Interest income.** The effective interest method applies the market rate to the carrying amount at the start of the year: $174,229 × 8% = **$13,938**.\n6. **What it holds.** Bear collects $6,000 in cash, and the other $7,938 amortizes the discount. Both are income.\n\nThe most common slip is to report only the $6,000 collected, which ignores the discount. Applying 8% to the $200,000 face amount gives $16,000.",
       "followups": [
         "What is the carrying amount at December 31, Year 1?",
         "What if interest were paid at the start of each year?",
         "How much sales revenue does Bear record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01107.mcq-explain-choices": 1,
-    "MCQ-FAR-01107.mcq-concept": 2,
-    "MCQ-FAR-01107.mcq-steps": 1
+    "MCQ-FAR-01107.mcq-concept": 3,
+    "MCQ-FAR-01107.mcq-steps": 2
   }
 }

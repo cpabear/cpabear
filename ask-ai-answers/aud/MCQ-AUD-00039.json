@@ -3,33 +3,33 @@
   "hash": "1b2cdcf19a2e",
   "answers": [
     {
-      "id": "MCQ-AUD-00039.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00039.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the file should also record the reasons for choosing that approach. A judgment must be documented so an experienced auditor with no connection to the engagement could understand its basis.\n\n**The file should also record the reasons for choosing that approach.** This is the answer. A reviewer needs to see that complexity, past accuracy, and closeness to materiality drove the choice.\n\n**The file is adequate, because choosing procedures is a matter of judgment.** A judgment must be grounded in facts, consistent with the standards, **and** documented. This one lacks the last.\n\n**The approach is improper, because GAAS requires testing management's model.** An independent estimate is an acceptable response, just as testing the model or using a specialist is.\n\n**The approach must first be approved by Grizzly's audit committee.** Choosing audit procedures is the auditor's decision, so the client's committee does not approve it.",
+      "text": "The answer is that the file should also record the reasons for choosing that approach. The partner's choice is a legitimate exercise of professional judgment, but a judgment must be documented well enough that an experienced auditor with no connection to the engagement could understand its basis.\n\n**The file should also record the reasons for choosing that approach.** This is the answer. The partner weighed the model's complexity, the accuracy of Grizzly's past estimates, and how close the liability is to materiality. Those reasons are the basis for the judgment, and without them in the workpapers a reviewer sees the result but cannot tell why this approach was chosen over the others.\n\n**The file is adequate, because choosing procedures is a matter of judgment.** Judgment is not a license to do whatever seems reasonable. A judgment must be grounded in the facts, consistent with the standards, and documented. A decision without that support is not professional judgment; it is a deficiency.\n\n**The approach is improper, because GAAS requires testing management's model.** The auditor may test management's model, engage an auditor's specialist, or develop an independent estimate. Choosing among them is exactly the judgment the partner made, and an independent estimate is an acceptable choice.\n\n**The approach must first be approved by Grizzly's audit committee.** The nature, timing, and extent of procedures are the auditor's decisions. Those charged with governance do not approve how the auditor audits an estimate.\n\nNote what the question does not fault: the partner's decision itself. The problem is only that its basis is missing from the file.",
       "followups": [
         "What does the \"experienced auditor\" documentation test mean?",
         "Which audit areas call for the most judgment?",
         "When would testing management's model be the better choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00039.mcq-concept.v2",
+      "id": "MCQ-AUD-00039.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Professional judgment** applies relevant training, knowledge, and experience, within auditing, accounting, and ethical standards, to decide what to do in the circumstances. It must be:\n\n1. **grounded in the facts** of the engagement;\n2. **consistent with the standards**; and\n3. **documented** well enough that an experienced auditor with no connection to the engagement could understand its basis.\n\nA decision that fails any of these is a deficiency, not a judgment. The partner's choice passes the first two. The file lacks the reasons, so it fails the third. See [Professional Judgment](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-judgment).",
+      "text": "This question tests what makes a decision a professional judgment rather than just an opinion.\n\nProfessional judgment is the application of relevant training, knowledge, and experience, within the context of auditing, accounting, and ethical standards, in making informed decisions about the appropriate course of action in the circumstances of the engagement. Accounting estimates are one of the areas that call for the most judgment, along with materiality, risk assessment, the nature, timing, and extent of procedures, evaluating evidence, and forming the opinion.\n\nThe chapter sets three conditions on any judgment. It must be:\n\n1. **grounded in the facts** of the engagement;\n2. **consistent with the standards**; and\n3. **documented** well enough that an experienced auditor with no connection to the engagement could understand its basis.\n\nA decision that fails any of them is not professional judgment; it is a deficiency.\n\nThe partner's choice meets the first two. The facts the partner weighed (the model's complexity, the accuracy of past estimates, and how close the liability is to materiality) are the very factors the chapter lists for this decision, and an independent estimate is one of the acceptable approaches. The gap is the third condition: the workpapers show the independent estimate and the conclusion, but not why the partner chose it. The chapter's warranty reserve example puts it plainly: whatever the choice, the reasons go in the workpapers. So the file should also record the reasons. See [Professional Judgment](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-judgment).",
       "followups": [
         "How are professional judgments evaluated after the fact?",
         "Why is documentation so important for judgment calls?",
         "Can two auditors reach different conclusions and both be right?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00039.mcq-explain-choices": 2,
-    "MCQ-AUD-00039.mcq-concept": 2,
+    "MCQ-AUD-00039.mcq-explain-choices": 3,
+    "MCQ-AUD-00039.mcq-concept": 3,
     "MCQ-AUD-00039.mcq-remember": 1
   }
 }

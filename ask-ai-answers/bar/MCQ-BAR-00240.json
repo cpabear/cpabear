@@ -3,33 +3,33 @@
   "hash": "6ea9b327b95c",
   "answers": [
     {
-      "id": "MCQ-BAR-00240.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00240.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the shift in mix toward the backpack. The machine saves the same amount on a backpack as on a tent. So the mix does not change its total savings.\n\n**The 20% drop in total unit sales.** Fewer units mean less labor saved, so this lowers NPV as well as operating income.\n\n**The fall in the labor saving to $10 a unit.** Each unit saves less, so the machine's cash flow and NPV fall, along with income.\n\n**The one-point rise in the required return.** It lowers NPV because future cash is discounted more. It does not touch operating income.\n\n**The shift in mix toward the backpack.** This is the answer. The backpack earns a lower margin, which cuts income with or without the machine.",
+      "text": "The answer is the shift in mix toward the backpack. The machine saves the same amount on each product, so its cash flow depends on how many units are sold and how much each one saves, not on which products they are.\n\n**The 20% drop in total unit sales.** Fewer units mean less total labor saving each year, so the drop lowers the machine's annual cash flow and its NPV, as well as operating income. It moves both.\n\n**The fall in the labor saving to $10 a unit.** A smaller saving per unit lowers the machine's annual cash flow, and with it the NPV. It lowers operating income too, so it also moves both.\n\n**The one-point rise in the required return.** A higher discount rate lowers the NPV, because the same cash flows are worth less today. But operating income is not discounted, so the rate has no effect on it. That is the reverse of what the question asks.\n\n**The shift in mix toward the backpack.** This is the answer. The backpack has the lower contribution margin, so selling more backpacks and fewer tents lowers operating income. But the machine cuts the same saving from every unit of either product, so for a given number of units the mix does not change the total saving, and the NPV of buying the machine stays the same. The mix shift lowers income whether or not Kodiak buys the machine.\n\nThe chapter's point: a scenario can include assumptions that matter for the budget but not for the decision, and the analyst should say which are which.",
       "followups": [
         "How should the analyst report the mix shift?",
         "Why doesn't the discount rate affect operating income?",
         "How does Bear Co.'s worst case show the same point?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00240.mcq-concept.v2",
+      "id": "MCQ-BAR-00240.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A scenario changes several assumptions together around one story. Some affect the budget, but only those that change the difference between buying and not buying affect the decision.\n\nThe machine's NPV depends on total units, saving per unit, taxes, the depreciation shield, and the required return.\n\n| Change in the worst case | Operating income | NPV of the machine |\n|---|---|---|\n| Total unit sales fall 20% | Lower | Lower |\n| Labor saving falls to $10 a unit | Lower | Lower |\n| Required return rises one point | No effect | Lower |\n| Mix shifts toward the backpack | Lower | No effect |\n\nThe mix is the only change that lowers income but leaves NPV alone.\n\nSee [Base, Best, and Worst Cases](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases).",
+      "text": "This question tests the difference between assumptions that drive a decision and assumptions that only drive the budget.\n\nThe idea: a what-if scenario changes several assumptions together around one story, here a recession. The scenario then serves two purposes: the budget (what will operating income be?) and the decision (should Kodiak buy the machine?). An assumption matters for the decision only if it changes the difference between buying and not buying.\n\nThe rule: the machine's NPV depends only on its own incremental cash flows: total units times the saving per unit, after tax, plus the depreciation tax shield, discounted at the required return.\n\n| Change in the worst case | Operating income | NPV of the machine |\n|---|---|---|\n| Total unit sales fall 20% | Lower | Lower |\n| Labor saving falls to $10 a unit | Lower | Lower |\n| Required return rises one point | No effect | Lower |\n| Mix shifts toward the backpack | Lower | No effect |\n\nThe mix is the only change that touches income but not the NPV. Because the machine saves the same amount on a backpack as on a tent, its total saving is the same whatever the mix. Selling more of the lower-margin backpack lowers operating income with or without the machine, so it drops out of the comparison.\n\nThe chapter's Bear Co. case works the same way: the recession's 70/30 mix lowers operating income under either plant but leaves the NPV of automating unchanged, because the labor saving is the same on both coolers. See [Base, Best, and Worst Cases](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases).",
       "followups": [
         "Then why include the mix shift in the scenario at all?",
         "What if the machine saved more on tents than backpacks?",
         "Does the discount rate belong in a scenario?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00240.mcq-explain-choices": 2,
-    "MCQ-BAR-00240.mcq-concept": 2,
+    "MCQ-BAR-00240.mcq-explain-choices": 3,
+    "MCQ-BAR-00240.mcq-concept": 3,
     "MCQ-BAR-00240.mcq-remember": 1
   }
 }

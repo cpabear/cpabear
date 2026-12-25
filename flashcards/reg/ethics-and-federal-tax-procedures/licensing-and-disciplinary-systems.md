@@ -71,7 +71,7 @@ UAA: firm with no in-state office needs a permit when?
 
 ???
 
-When it performs **audits and certain other attest engagements** for a client whose **home office is there**.
+When it performs **attest services** there and does **not** meet the UAA's **firm mobility** conditions: CPA majority ownership, peer review, and work done through a CPA with practice privileges.
 
 A firm that has an office in the state needs one if it performs attest services or uses the title "CPA" or "CPA firm."
 

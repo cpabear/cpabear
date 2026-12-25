@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00599.mcq-concept.v2",
+      "id": "MCQ-BAR-00599.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A business combination happens when control passes, not when it is agreed or announced.\n\nThe **acquisition date** is the date the acquirer obtains control, usually closing. Consideration transferred is the fair value on that date of what the acquirer gives up: cash, and shares at their fair value. The acquirer's own deal costs are expensed.\n\nSo the shares are measured at the June 30 price of $30. The $32 average only set the share count, the $34 announcement price plays no part, and the legal fees are expensed.\n\nSee [Identifying the Acquirer and the Acquisition Date](/bar/technical-accounting-combinations-and-reporting/business-combinations#identifying-the-acquirer-and-the-acquisition-date).",
+      "text": "This question tests the acquisition date and why it matters for measurement.\n\nThe idea: a business combination happens when control passes, not when a deal is agreed or announced. The acquirer records what it gave and what it got as of that moment, so every fair value in the entry, including the shares it issues, is measured on that date.\n\nThe rule: the **acquisition date** is the date the acquirer obtains control, usually the closing date. The consideration transferred is the sum of the acquisition-date fair values of what the acquirer gives up: cash at the amount paid, and shares issued at their fair value on the acquisition date. The acquirer's own costs of doing the deal are expensed as incurred.\n\n| Date | Share price | Role |\n|---|---:|---|\n| 20 days before March 1 | $32 average | Set the number of shares |\n| March 1, announcement | $34 | None |\n| June 30, closing and control | $30 | Measures the shares |\n\nGrizzly obtains control on June 30, so the 40,000 shares are measured at $30: $1,200,000. With the $500,000 of cash, the consideration transferred is $1,700,000. The $60,000 of legal fees is expensed. Grizzly records the shares as $40,000 of common stock and $1,160,000 of additional paid-in capital. See [Identifying the Acquirer and the Acquisition Date](/bar/technical-accounting-combinations-and-reporting/business-combinations#identifying-the-acquirer-and-the-acquisition-date).",
       "followups": [
         "Are Panda's assets also measured on June 30?",
         "What else besides cash and shares can be consideration?",
         "Is the acquisition date always the closing date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00599.mcq-steps.v1",
+      "id": "MCQ-BAR-00599.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the acquisition date.** Grizzly obtains control on June 30, Year 1, when the deal closes. That is the measurement date.\n2. **Value the shares on that date.** 40,000 × $30 = $1,200,000.\n3. **Add the cash.** $500,000 + $1,200,000 = $1,700,000.\n4. **Set aside what is not consideration.** The $60,000 of legal fees is expensed. The $32 average and the $34 announcement price are not used.\n\nThe answer is $1,700,000.\n\nOn the exam, a stem with several share prices and dates is testing the acquisition date. Find the date control passes and use only that day's price.",
+      "text": "1. **Acquisition date.** Grizzly obtains control at the closing on June 30, Year 1. That date is the measurement date for every fair value in the deal.\n2. **Shares issued.** Use the price on that day: 40,000 × $30 = $1,200,000.\n3. **Consideration transferred.** Add the cash: $500,000 + $1,200,000 = **$1,700,000**.\n4. **The other two prices.** The $32 average only set how many shares to issue. The $34 was the price on March 1, before Grizzly controlled anything. Neither measures what it gave up on June 30.\n5. **Legal fees.** The $60,000 goes to lawyers, not to Panda's owners, so it is expensed and is not part of the price.\n\nThe most common slip is to value the shares on the announcement date, which gives $1,860,000. Another is to add the legal fees, which gives $1,760,000.",
       "followups": [
         "How is the $1,200,000 split between common stock and APIC?",
         "What if the share price rose to $36 at closing?",
-        "Would the cash also be measured at closing?"
+        "Would costs to issue the shares be expensed too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00599.mcq-explain-choices": 1,
-    "MCQ-BAR-00599.mcq-concept": 2,
-    "MCQ-BAR-00599.mcq-steps": 1
+    "MCQ-BAR-00599.mcq-concept": 3,
+    "MCQ-BAR-00599.mcq-steps": 2
   }
 }

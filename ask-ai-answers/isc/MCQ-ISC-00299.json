@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00299.mcq-concept.v2",
+      "id": "MCQ-ISC-00299.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Value-added analysis** sorts each step by whom it serves. The process's customer here is the employee, who wants to be paid back.\n\n| Class | Serves | Response | Panda's step |\n|---|---|---|---|\n| Value-adding | The process's customer | Keep it and make it faster | Reimbursement by direct deposit |\n| Business value-adding | The business: controls and legal requirements | Keep it; make it cheaper, often by automating | Manager's approval against the travel policy |\n| Non-value-adding | No one | Eliminate it | Waiting for the weekly batch; photocopying receipts |\n\n**Business value-adding** steps give the customer nothing but are needed to control or run the business, or required by law. Keep them, though you can often automate them. The manager's approval controls spending, so it is this class. Dropping a control to save minutes risks far more than it saves. See [Value-Added Analysis](/isc/data-management/business-process-models#value-added-analysis).",
+      "text": "This question tests value-added analysis, a way to read a model by sorting each step according to whom it serves.\n\nThe idea: every process has a customer, the party it exists to serve. In expense reimbursement, that is the employee, who wants to be paid back. Some steps do work that customer would pay for, some serve the business instead, and some serve no one.\n\n| Class | Serves | Response | Panda's step |\n|---|---|---|---|\n| Value-adding | The process's customer | Keep it and make it faster | Reimbursement by direct deposit |\n| Business value-adding | The business: controls and legal requirements | Keep it; make it cheaper, often by automating | Manager's approval against the travel policy |\n| Non-value-adding | No one | Eliminate it | Waiting for the weekly batch; photocopying receipts |\n\nThe rule: business value-adding steps add nothing the customer would notice but are needed to run or control the business, such as an approval, a three-way match, a reconciliation, or a step a law requires. They stay, because dropping a control to save a few minutes trades a small cost for a large risk.\n\nApplied to Panda, the manager's approval is the one control in the list. The employee would not pay for it, but it keeps spending within policy, so it is business value-adding. The payment is value-adding, the outcome itself, and the wait and the copies are non-value-adding. See [Value-Added Analysis](/isc/data-management/business-process-models#value-added-analysis).",
       "followups": [
         "Is keying data from a PDF value-adding?",
         "Why not eliminate business value-adding steps to save time?",
         "How does waiting show up in cycle time efficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00299.mcq-explain-choices": 1,
-    "MCQ-ISC-00299.mcq-concept": 2,
+    "MCQ-ISC-00299.mcq-concept": 3,
     "MCQ-ISC-00299.mcq-remember": 1
   }
 }

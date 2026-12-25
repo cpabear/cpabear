@@ -3,45 +3,45 @@
   "hash": "f5ba37bccfe1",
   "answers": [
     {
-      "id": "TBS-AUD-00049.tbs-concept.v2",
+      "id": "TBS-AUD-00049.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Under the SSAEs, the assurance the client needs and who measures the subject matter decide which engagement fits.\n\n- **Examination.** Reasonable assurance and an opinion. In a direct examination, the practitioner does the measuring.\n- **Review.** Limited assurance. The SSAEs do not permit a review of compliance, internal control, or prospective financial information.\n- **Agreed-upon procedures.** Procedures and findings only, with no opinion or conclusion.\n\nThe criteria must also be suitable, which means, among other things, that they leave out nothing relevant. For examination reports, ask whether there is a misstatement or missing evidence, and whether it is pervasive. See [Three Types of Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements#three-types-of-attestation-engagements).",
+      "text": "An attestation engagement measures a subject matter, such as emissions, against criteria, such as a published protocol. What the client wants to receive and who does the measuring decide which engagement fits.\n\n- **Examination.** It gives reasonable assurance, the highest level, and ends in an opinion. It is assertion-based when the responsible party measures the subject matter and gives a written assertion. It is direct when the practitioner does the measuring and needs no assertion.\n- **Review.** It gives limited assurance at a lower cost, with a conclusion in negative form. The SSAEs do not allow one for prospective information, internal control, or compliance with specified requirements.\n- **Agreed-upon procedures.** The report lists specific procedures and what they found, with no opinion or conclusion. The engaging party agrees to the procedures and acknowledges that they suit its purpose.\n- **Suitable criteria.** Criteria must be relevant, objective, measurable, and complete. If they are not, no level of assurance is possible, because the yardstick itself is faulty.\n\nAn examination opinion then turns on two questions.\n\n- **What is the problem?** A known misstatement leads to a qualified or an adverse opinion. Missing evidence leads to a qualified opinion or a disclaimer. When the subject matter is misstated, the opinion is stated directly on it, because the assertion is wrong too.\n- **How far does it reach?** The stronger form is for effects that are both material and pervasive.\n\nSome matters need added wording without changing the opinion, such as a limit on how precisely something can be measured, or criteria that only some parties can see.\n\nFor each request, look at the assurance wanted, the assertion, and the criteria. For each finding, decide whether it is an error, a gap in the evidence, or neither. See [Three Types of Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements#three-types-of-attestation-engagements).",
       "followups": [
-        "What makes criteria suitable?",
-        "How is a direct examination different?",
-        "When may a report restrict its use?"
+        "What must an agreed-upon procedures report include?",
+        "Can a practitioner compile a forecast?",
+        "When can pro forma information be examined rather than reviewed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00049.tbs-steps.v1",
+      "id": "TBS-AUD-00049.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Arbor and Fernway (B2, B7).** Arbor wants limited assurance, so perform a review with a negative-form conclusion. Fernway wants the highest assurance and gives an assertion, so examine under AT-C 205.\n2. **Bellwood (B3).** The firm must measure the withdrawals itself and management gives no assertion, so perform a direct examination under AT-C 206.\n3. **Cobalt (B4).** The lender designs procedures and wants findings, which is an agreed-upon procedures engagement.\n4. **Dunlin (B5).** Compliance cannot be reviewed under the SSAEs, so do not accept as requested.\n5. **Easton (B6).** Leaving out 35% of waste makes the criteria incomplete and unsuitable, so do not accept.\n6. **Halden (second table, B2).** The omission is material but not pervasive, so give a qualified opinion stated directly on the subject matter.\n7. **Inkwell (second table, B3).** Estimates create a significant inherent limitation, not a misstatement. Give an unmodified opinion with a paragraph describing it.\n8. **Juniper (second table, B4).** Only the two parties can see the criteria, so give an unmodified opinion with an alert restricting use.\n9. **Kerrow (second table, B5).** Known misstatements that are material and pervasive require an adverse opinion on the subject matter.\n10. **Larkin (second table, B6).** Missing evidence with pervasive possible effects requires a disclaimer.",
+      "text": "1. **Arbor Transit (B2).** Arbor wants limited assurance at a lower cost than an examination. The criteria are published, and performance statistics are not on the list of subjects that cannot be reviewed. Choose **Review under AT-C 210, with a negative-form conclusion**.\n2. **Bellwood Paper (B3).** It wants an opinion, but management has not measured the withdrawals and gives no assertion. The firm does the measuring, so choose **Direct examination under AT-C 206, with an opinion**. AT-C 205 needs an assertion.\n3. **Cobalt Freight (B4).** The lender designs the procedures, accepts them as appropriate, and wants findings. Choose **Agreed-upon procedures under AT-C 215, with procedures and findings**.\n4. **Dunlin Foods (B5).** Labeling regulations are specified requirements, and compliance cannot be reviewed, whatever the saving. Choose **Do not accept as requested: the SSAEs do not permit a review of this subject matter**. An examination or agreed-upon procedures would be possible.\n5. **Easton Mills (B6).** The target is about waste, but the criteria leave out about 35% of it. They are not complete, so choose **Do not accept as requested: the criteria are not suitable**. No other type of examination would cure that.\n6. **Fernway Logistics (B7).** The lenders want the highest assurance, and management gives an assertion. Choose **Examination under AT-C 205, with an opinion**.\n7. **Halden Cement (second table, B2).** One plant of nine is understated: material, not pervasive, and not corrected. Choose **Qualified opinion, stated directly on the subject matter**. An opinion on management's assertion would not work, because the assertion says the schedule is right.\n8. **Inkwell Water District (second table, B3).** The estimates follow the criteria, the evidence is complete, and nothing is misstated. The measurement is uncertain by nature, and readers should know. Choose **Unmodified opinion with a paragraph describing significant inherent limitations**. A qualification would report a problem that does not exist.\n9. **Juniper Outfitters (second table, B4).** Nothing is misstated, but only Juniper and its licensor can see the criteria, and an outsider could not judge the schedule without them. Choose **Unmodified opinion with an alert restricting the report's use to specified parties**.\n10. **Kerrow Mining (second table, B5).** The firm has the evidence and knows that errors affect most sites, so they are material and pervasive. Choose **Adverse opinion, stated directly on the subject matter**.\n11. **Larkin Foods (second table, B6).** The logs burned and nothing else shows the losses, so the firm cannot tell whether the schedule is right. The possible effects are material and pervasive: **Disclaimer of opinion**. An adverse opinion would claim a misstatement that the firm has not found.",
       "followups": [
-        "Why can't compliance be reviewed?",
-        "Why is Kerrow adverse but Larkin a disclaimer?",
-        "Why state a qualified opinion directly on the subject matter?"
+        "What if Larkin's lost logs covered only one small site?",
+        "Could Cobalt's lender agree to ignore small differences?",
+        "Must the firm be independent of Cobalt's lender?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00049.tbs-exhibits.v2",
+      "id": "TBS-AUD-00049.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Requests.** Each row in the first table comes from one request. Note the assurance wanted, whether management gives an assertion, who designs and measures, the subject matter, and the criteria. For Easton, weigh what the criteria count and leave out. The firm's independence is given, so it needs no testing.\n\n**Examination Findings.** These drive the second table, each judged alone. Ask whether there is a known misstatement, a gap in evidence, or neither. Then check whether it is material and pervasive, and whether anything limits who can use the criteria or how precisely the subject can be measured.",
+      "text": "**Engagement Requests.** Each request decides one row of the first table. Read it for four things.\n\n- **What the client or lender wants to receive.** Look for words about the level of assurance, an opinion, or findings.\n- **Who measures the subject matter.** Check whether management has measured it and will give a written assertion. Compare Bellwood with Fernway on this point.\n- **What the subject matter is.** Before you accept a request for a review, ask whether the SSAEs allow one for that subject. Compare Arbor with Dunlin.\n- **What the criteria cover.** At Easton, set what the target is about beside what the criteria count, and ask whether something relevant is missing.\n\nThe sentence above the table says that the firm is independent of everyone named, so independence changes no answer.\n\n**Examination Findings.** Each finding decides one row of the second table and is judged on its own. The opening sentence tells you that all five are assertion-based and that their criteria are suitable, so neither point is in doubt.\n\n- **First sort the findings.** Is there a known misstatement, a gap in the evidence, or neither?\n- **If there is a misstatement or a gap.** Look for the words about how far it reaches, and for whether management will correct it. Item 1 says how many plants are affected. Items 4 and 5 speak of most sites, so ask what differs between them.\n- **If there is neither.** Look for something readers should be told, such as how an amount was estimated or who can see the criteria, and decide which wording tells them.\n- **Where the opinion is stated.** Some choices differ only in whether the opinion is on the subject matter or on management's assertion. Decide which of the two can still be relied on.",
       "followups": [
-        "What assurance does each attestation engagement give?",
-        "What does an agreed-upon procedures report include?",
-        "When is an examination opinion modified?"
+        "What makes findings in agreed-upon procedures factual?",
+        "How do a forecast and a projection differ?",
+        "What does a review report say about its scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00049.tbs-concept": 2,
-    "TBS-AUD-00049.tbs-steps": 1,
-    "TBS-AUD-00049.tbs-exhibits": 2
+    "TBS-AUD-00049.tbs-concept": 3,
+    "TBS-AUD-00049.tbs-steps": 2,
+    "TBS-AUD-00049.tbs-exhibits": 3
   }
 }

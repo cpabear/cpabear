@@ -3,16 +3,16 @@
   "hash": "eef88d157e8b",
   "answers": [
     {
-      "id": "MCQ-FAR-01399.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01399.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,170,000. An enterprise fund uses accrual accounting, so it reports its long-term debt and accrues interest on it.\n\n**$140,000.** This reports only the accounts payable, as if the utility were a governmental fund. An enterprise fund also reports its bonds and interest.\n\n**$3,140,000.** This includes the bonds but omits interest accrued since October 1: $3,000,000 × 4% × 3/12 = $30,000.\n\n**$3,170,000.** This is the answer: $140,000 payables + $3,000,000 bonds + $30,000 interest = $3,170,000.\n\n**$3,230,000.** This accrues the whole April 1 payment of $60,000. Only October to December has passed.",
+      "text": "The answer is $3,170,000. An enterprise fund uses the economic resources measurement focus and the accrual basis, so it reports its long-term debt as a liability and accrues interest as it builds up, as a business would.\n\n**$140,000.** This reports only the accounts payable, as if the utility were a governmental fund. A governmental fund leaves long-term debt out and recognizes interest when it is due. An enterprise fund is a proprietary fund and reports all of its liabilities, including the $3,000,000 of revenue bonds.\n\n**$3,140,000.** This reports the bonds but leaves out the interest accrued since October 1. Recognizing interest on long-term debt when it is due is the governmental fund rule; on the accrual basis, three months of interest, $3,000,000 × 4% × 3/12 = $30,000, is a liability at year-end.\n\n**$3,170,000.** This is the answer: $140,000 of accounts payable, $3,000,000 of bonds, and $30,000 of accrued interest.\n\n**$3,230,000.** This accrues the full $60,000 interest payment due on April 1, Year 2 ($3,000,000 × 4% × 6/12). Only October through December had passed by year-end; the interest for January through March accrues in Year 2.\n\nThe $260,000 of water delivered in December but billed in January is not a liability at all. On the accrual basis, it is Year 1 revenue and a receivable, an asset of the utility.",
       "followups": [
         "How is the December water reported in Year 1?",
         "Would a governmental fund report the accrued interest?",
         "How does the utility report depreciation on its plant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01399.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01399.mcq-steps.v1",
+      "id": "MCQ-FAR-01399.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the basis.** An enterprise fund uses the economic resources focus and the accrual basis.\n2. **List the liabilities.** Accounts payable, $140,000, and revenue bonds, $3,000,000.\n3. **Accrue the interest.** October 1 to December 31 is three months: $3,000,000 × 4% × 3/12 = $30,000.\n4. **Screen out the asset.** The $260,000 of December water billed in January is a receivable and revenue, not a liability.\n5. **Add.** $140,000 + $3,000,000 + $30,000 = $3,170,000.\n\nTotal liabilities are $3,170,000. Exam habit: in a proprietary fund, count interest from the last payment date to year-end, whatever the next payment date is.",
+      "text": "1. **Basis of accounting.** An enterprise fund charges for its services like a business, so it uses the economic resources focus and the accrual basis. It reports all of its liabilities, long-term ones included.\n2. **Amounts owed.** Accounts payable are $140,000, and the bonds are $3,000,000. The bonds count even though they are not due for years.\n3. **Accrued interest.** Interest builds up with time, whether or not a payment is due. Three months had passed since October 1: $3,000,000 × 4% × 3/12 = $30,000.\n4. **December water.** The $260,000 stays out. The utility delivered the water in Year 1, so it is a receivable and revenue, not a debt.\n5. **Total liabilities.** $140,000 + $3,000,000 + $30,000 = **$3,170,000**.\n\nThe most common slip is to use the governmental fund rule that interest is recognized only when due, which leaves $3,140,000. Accruing the whole April payment of $60,000 gives $3,230,000, although half of it is for January through March.",
       "followups": [
         "What journal entry records the accrued interest?",
-        "How much interest is paid on April 1, Year 2?",
+        "What entry records the April 1, Year 2, interest payment?",
         "What would the General Fund report for similar bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01399.mcq-explain-choices": 2,
+    "MCQ-FAR-01399.mcq-explain-choices": 3,
     "MCQ-FAR-01399.mcq-concept": 1,
-    "MCQ-FAR-01399.mcq-steps": 1
+    "MCQ-FAR-01399.mcq-steps": 2
   }
 }

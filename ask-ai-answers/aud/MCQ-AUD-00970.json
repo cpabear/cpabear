@@ -3,33 +3,33 @@
   "hash": "a83c90a7ebe3",
   "answers": [
     {
-      "id": "MCQ-AUD-00970.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00970.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion, because a required disclosure is omitted. GAAP requires disclosure of material related party transactions. Leaving them out misstates the statements, and the effect is material but not pervasive.\n\n**A qualified opinion, because a required disclosure is omitted.** This is the answer. The Basis for Qualified Opinion section describes the missing information: the supplier owned by the chief executive and the purchases from it.\n\n**An unmodified opinion with an emphasis-of-matter paragraph on the purchases.** Such a paragraph can only point to something already disclosed. There is no note to point to, and it cannot replace one.\n\n**An unmodified opinion with an other-matter paragraph on the purchases.** That paragraph covers the audit, the auditor's responsibilities, or the report. It cannot cure information missing from the statements.\n\n**An adverse opinion, because the statements omit related party information.** An adverse opinion requires effects that are material and pervasive. These are not pervasive.",
+      "text": "The answer is a qualified opinion, because a required disclosure is omitted. GAAP requires disclosure of material related party relationships and transactions, so leaving them out misstates the financial statements, and the auditor judged the effect material but not pervasive.\n\n**A qualified opinion, because a required disclosure is omitted.** This is the answer. An omitted required disclosure is a departure from GAAP, just as a wrong amount would be. A misstatement that is material but not pervasive calls for a qualified opinion, and the Basis for Qualified Opinion section describes the information that is missing: the supplier owned by Grizzly's chief executive and the purchases from it.\n\n**An unmodified opinion with an emphasis-of-matter paragraph on the purchases.** An emphasis-of-matter paragraph can only point to a matter that is appropriately presented or disclosed in the statements. Here there is no note to point to. The paragraph cannot stand in for the disclosure management refused to make.\n\n**An unmodified opinion with an other-matter paragraph on the purchases.** An other-matter paragraph covers matters about the audit, the auditor's responsibilities, or the report. The related party purchases are information the financial statements themselves must contain, so describing them in an other-matter paragraph would not cure the omission, and the opinion could not stay unmodified.\n\n**An adverse opinion, because the statements omit related party information.** An adverse opinion is for misstatements whose effects are both material and pervasive. The auditor concluded that this omission is material but not pervasive, so the opinion is qualified, not adverse.\n\nThe stem's statement that the auditor has sufficient appropriate evidence about the purchases matters too: it rules out a scope limitation, so the problem is a misstatement, not missing evidence.",
       "followups": [
         "What if Grizzly disclosed the purchases in a note?",
         "When would this omission call for an adverse opinion?",
         "Could the auditor emphasize the purchases once they are disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00970.mcq-concept.v2",
+      "id": "MCQ-AUD-00970.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An emphasis-of-matter paragraph is a pointer. Under AU-C 706, it refers to a matter appropriately presented or disclosed in the statements that is fundamental to users' understanding. It cannot patch something left out.\n\nA missing required disclosure is a misstatement, so the opinion follows the usual rule:\n\n| Effect of the misstatement | Opinion |\n|---|---|\n| Material but not pervasive | Qualified |\n| Material and pervasive | Adverse |\n\nGrizzly's omitted related party disclosure is material but not pervasive, so the opinion is qualified. See [Emphasis-of-Matter Paragraphs (Nonissuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers).",
+      "text": "This question tests what an emphasis-of-matter paragraph can and cannot do. In plain terms, it is a pointer: it sends readers to something the statements already say well. It is not a patch for something the statements leave out.\n\nUnder AU-C 706, an emphasis-of-matter paragraph refers to a matter that is appropriately presented or disclosed in the financial statements and that, in the auditor's judgment, is fundamental to users' understanding of them. It sits in its own section, refers to the matter and the note that discloses it, and states that the opinion is not modified. It is used only for a matter that does not require a modified opinion.\n\nA missing required disclosure starts from a different place. The statements are misstated, and the opinion follows the usual rule for misstatements:\n\n| Effect of the misstatement | Opinion |\n|---|---|\n| Material but not pervasive | Qualified |\n| Material and pervasive | Adverse |\n\nApplied to Grizzly: GAAP requires disclosure of material related party relationships and transactions. A supplier owned by the chief executive provides 35% of Grizzly's raw materials, and management refuses to disclose it. The auditor has the evidence it needs, so this is a misstatement, not a scope limitation, and its effect is material but not pervasive. That leads to a qualified opinion, with the Basis for Qualified Opinion section describing the omitted information. Neither an emphasis-of-matter paragraph nor an other-matter paragraph can replace the missing note. See [Emphasis-of-Matter Paragraphs (Nonissuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers).",
       "followups": [
         "What makes a matter fundamental to users' understanding?",
         "How would key audit matters change where a matter goes?",
         "Can a qualified report still include an emphasis paragraph?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00970.mcq-explain-choices": 2,
-    "MCQ-AUD-00970.mcq-concept": 2,
+    "MCQ-AUD-00970.mcq-explain-choices": 3,
+    "MCQ-AUD-00970.mcq-concept": 3,
     "MCQ-AUD-00970.mcq-remember": 1
   }
 }

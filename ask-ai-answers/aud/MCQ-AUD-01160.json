@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01160.mcq-concept.v2",
+      "id": "MCQ-AUD-01160.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Much of a review's inquiry is oral, so at the end management puts its key representations in writing. They cover its responsibility for the statements, complete records and information, related parties, known fraud, noncompliance, going concern, and subsequent events.\n\nThe letter supports the accountant's conclusion, so AR-C 90 requires it to be **dated as of the date of the review report**. That report is dated no earlier than the date the accountant obtained sufficient review evidence. The CEO and CFO usually sign.\n\nHere that is March 9, Year 3, not the balance sheet, trial balance, or delivery date. See [Written Representations](/aud/attestation-and-review-engagements/accounting-and-review-services#written-representations).",
+      "text": "This question tests the date of the representation letter in a review. The accountant's inquiries during a review are mostly oral, so at the end, management puts its key answers in writing. Among other things, management represents that it has fulfilled its responsibility for the statements, recorded all transactions, provided all relevant information, disclosed its related parties, any known fraud, any noncompliance with laws, and the information relevant to going concern, and accounted for subsequent events.\n\nBecause the letter backs up the accountant's conclusion, it must reach the same date. AR-C 90 requires the letter to be **dated as of the date of the accountant's review report**, and the report is dated no earlier than the date the accountant obtained sufficient review evidence. The letter covers all financial statements and periods in the report and is usually signed by the CEO and CFO.\n\n| Date in the stem | What it is | Letter date? |\n|---|---|---|\n| December 31, Year 2 | Balance sheet date | No |\n| February 2, Year 3 | Trial balance delivered | No |\n| March 9, Year 3 | Sufficient review evidence obtained; report dated | Yes |\n| March 16, Year 3 | Report delivered to the bank | No |\n\nBirch & Burrow dated its review report March 9, Year 3, so Kodiak's management dates its representation letter March 9, Year 3. See [Written Representations](/aud/attestation-and-review-engagements/accounting-and-review-services#written-representations).",
       "followups": [
         "What if management refuses to sign the letter?",
         "What is the earliest date a review report may carry?",
         "Why are the oral inquiries confirmed in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01160.mcq-explain-choices": 1,
-    "MCQ-AUD-01160.mcq-concept": 2,
+    "MCQ-AUD-01160.mcq-concept": 3,
     "MCQ-AUD-01160.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00695.mcq-concept.v3",
+      "id": "MCQ-TCP-00695.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 291 makes a C corporation treat 20% of the gain that comes from depreciation as ordinary income. Land is not depreciable, so it is left out, and the base cannot exceed the building's own gain.\n\n1. Split the price between building and land and figure each gain separately.\n2. A straight-line building has no §1250 recapture.\n3. §291 income is 20% of the lesser of the building's gain or its depreciation (less any §1250 recapture).\n4. Everything else is §1231 gain.\n\nBear's building gain is far below its depreciation, so the gain sets the base. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
+      "text": "This question tests how §291 is measured when a corporation sells a building and its land together.\n\nIn plain English, §291 is about depreciation. It converts 20% of the gain that comes from past depreciation into ordinary income for a C corporation. Two things limit it: only depreciable property counts, so land is out, and only gain the sale actually produced counts, so the base can never exceed the building's own gain.\n\nThe rules:\n\n1. Split the sale price between the building and the land, and compute each gain separately.\n2. On the building, §1250 recapture is zero for straight-line depreciation.\n3. §291 ordinary income is **20%** of the lesser of the building's **gain** or its **depreciation** (less any §1250 recapture).\n4. The rest of the building's gain, and all of the land's, is §1231 gain.\n\n| Part | Gain | §291 ordinary income | §1231 gain |\n|---|---:|---:|---:|\n| Building ($660,000 - $600,000) | $60,000 | $12,000 | $48,000 |\n| Land ($240,000 - $200,000) | 40,000 | 0 | 40,000 |\n| Total | $100,000 | $12,000 | $88,000 |\n\nThe building's gain, $60,000, is far below its $400,000 of depreciation, so the gain sets the base: 20% × $60,000 = $12,000. That is why the answer is $12,000. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
       "followups": [
         "When is the depreciation the smaller figure instead?",
         "Does §291 apply to an S corporation?",
         "How does §1245 property sold by a corporation differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00695.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00695.mcq-explain-choices": 2,
-    "MCQ-TCP-00695.mcq-concept": 3,
+    "MCQ-TCP-00695.mcq-concept": 4,
     "MCQ-TCP-00695.mcq-steps": 2
   }
 }

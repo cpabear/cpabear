@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00531.mcq-concept.v2",
+      "id": "MCQ-AUD-00531.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The threshold is the largest difference between expected and recorded amounts that the auditor accepts without further investigation. The more worried the auditor is, the less slack it gives.\n\n- It is based on materiality, usually performance materiality, and on the assurance wanted from the procedure.\n- AU-C 330 requires more persuasive evidence as assessed risk rises, so the threshold shrinks.\n- It must be small enough that an unexamined difference, alone or with other misstatements, could not make the statements materially misstated.\n\nFor example, with $100,000 of performance materiality, low-risk rent might get a $60,000 threshold and higher-risk commissions $20,000. A $35,000 difference passes for rent but not commissions.\n\nSee [Higher Risk, Lower Threshold](/aud/audit-evidence-and-procedures/analytical-procedures#higher-risk-lower-threshold).",
+      "text": "This question tests how the auditor sets the threshold for a substantive analytical procedure: how large a difference between the expectation and the recorded amount can be accepted without further investigation.\n\nIn plain English, the threshold reflects how much the procedure has to prove. The more worried the auditor is about an account, the less slack it gives the comparison.\n\nThe rule has three parts:\n\n- The threshold is based on materiality, usually performance materiality, and on the assurance the auditor wants from the procedure.\n- AU-C 330 requires more persuasive evidence as the assessed risk of material misstatement rises, so as the assessed risk increases, the difference the auditor accepts without further investigation decreases.\n- The threshold must be small enough that an unexamined difference of that size, alone or added to other misstatements, could not make the statements materially misstated.\n\nThe chapter's Polar example shows the effect. With performance materiality of $100,000, low-risk rent expense gets a $60,000 threshold, and higher-risk commissions get $20,000. A $35,000 difference passes for rent but is investigated for commissions.\n\nFor Kodiak's payroll, the same logic applies. Higher performance materiality would point to a larger threshold, a clean prior year tends to lower risk, and tests of details take some of the load off the analytical procedure. Only a rise in assessed risk calls for a lower threshold than $50,000. See [Higher Risk, Lower Threshold](/aud/audit-evidence-and-procedures/analytical-procedures#higher-risk-lower-threshold).",
       "followups": [
         "Why is the threshold usually based on performance materiality?",
         "What happens when a difference exceeds the threshold?",
         "Can two accounts in one audit have different thresholds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00531.mcq-explain-choices": 1,
-    "MCQ-AUD-00531.mcq-concept": 2,
+    "MCQ-AUD-00531.mcq-concept": 3,
     "MCQ-AUD-00531.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0aca704f951e",
   "answers": [
     {
-      "id": "MCQ-AUD-00824.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00824.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to read pertinent parts of the filing and obtain a letter from Honeycomb & Hollow. A predecessor whose report is in a Securities Act registration statement has a limited duty.\n\n**Take no further action, because its responsibility ended at its report date.** A registration statement speaks as of its effective date, so the predecessor has procedures to do first.\n\n**Read pertinent parts of the filing and obtain a letter from Honeycomb & Hollow.** This is the answer. The letter says whether the Year 2 audit revealed anything that might materially affect Year 1.\n\n**Perform the full set of subsequent events procedures through the effective date.** That is Honeycomb & Hollow's job, as auditor of the latest statements.\n\n**Obtain written representations from Panda's officers as of the effective date.** Those belong to the current auditor. The predecessor's letter comes from the successor.",
+      "text": "The answer is to read pertinent parts of the filing and obtain a letter from Honeycomb & Hollow. A predecessor whose report appears in a Securities Act registration statement has a narrower duty than the current auditor: it reads the pertinent portions of the prospectus and registration statement and obtains a representation letter from the successor auditor.\n\n**Take no further action, because its responsibility ended at its report date.** In an ordinary audit, the report date ends the search. But a registration statement speaks as of its effective date, and the predecessor's report on Year 1 is in it. So the predecessor has limited procedures to perform before the filing becomes effective.\n\n**Read pertinent parts of the filing and obtain a letter from Honeycomb & Hollow.** This is the answer. The predecessor reads the pertinent portions of the prospectus and registration statement and obtains a letter from Honeycomb & Hollow, the successor, stating whether its audit of Year 2 revealed anything that might have a material effect on the Year 1 statements.\n\n**Perform the full set of subsequent events procedures through the effective date.** That is the duty of the auditor of the most recent statements, Honeycomb & Hollow. It reads the entire prospectus, performs the usual subsequent events procedures, and obtains written representations from officers at or near the effective date. The predecessor no longer audits Panda and is not asked to repeat that work.\n\n**Obtain written representations from Panda's officers as of the effective date.** Representations from Panda's officers near the effective date are part of the current auditor's procedures. The predecessor's representation letter comes from the successor auditor, the firm best placed to know whether anything since affects the Year 1 statements.",
       "followups": [
         "What does Honeycomb & Hollow do before the effective date?",
         "Why does the effective date matter under the Securities Act?",
         "What if the successor's letter reports a problem?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00824.mcq-concept.v2",
+      "id": "MCQ-AUD-00824.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The search normally ends on the report date. A registration statement under the Securities Act of 1933 speaks as of its later effective date, and auditors can be liable unless they made a \"reasonable investigation.\" So they do more work before it takes effect (AS 4101; AU-C 925).\n\n- **Auditor of the latest statements:** performs subsequent events procedures, reads the prospectus, and obtains officers' written representations.\n- **Predecessor:** reads pertinent parts of the filing and obtains a representation letter from the successor.\n\nThe successor is the natural source of news affecting the earlier statements.\n\nSee [Registration Statements Under the Securities Act of 1933](/aud/completing-the-audit-and-reporting/subsequent-events#registration-statements-under-the-securities-act-of-1933).",
+      "text": "This question tests the exception to the rule that the report date ends the search, and how the work divides between two auditors.\n\nNormally the auditor's responsibility to search for subsequent events ends on its report date. A registration statement under the Securities Act of 1933 is different: it speaks as of its effective date, which can be weeks or months later, and the auditor can be liable for misleading statements as of that date unless it made a \"reasonable investigation.\" So auditors whose reports appear in the filing do further work before it becomes effective (AS 4101 for issuers, AU-C 925 for nonissuers).\n\n| Auditor | What it does at or near the effective date |\n|---|---|\n| Auditor of the latest statements (Honeycomb & Hollow, Year 2) | Performs the usual subsequent events procedures, reads the entire prospectus and other pertinent portions of the registration statement, and obtains written representations from officers responsible for financial and accounting matters |\n| Predecessor auditor (Year 1) | Reads the pertinent portions of the prospectus and registration statement, and obtains a representation letter from the successor auditor about whether its audit revealed anything that might materially affect the earlier statements |\n\nThe predecessor's duty is narrower because it no longer audits the company. The successor, which has audited the following year, is the natural source of evidence about anything that could affect the earlier statements.\n\nSo Panda's predecessor auditor reads the pertinent parts of the filing and obtains a letter from Honeycomb & Hollow. See [Registration Statements Under the Securities Act of 1933](/aud/completing-the-audit-and-reporting/subsequent-events#registration-statements-under-the-securities-act-of-1933).",
       "followups": [
         "Why is the predecessor's duty narrower than the successor's?",
         "What is an S-1 review?",
         "Do these rules apply to nonissuers too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00824.mcq-explain-choices": 2,
-    "MCQ-AUD-00824.mcq-concept": 2,
+    "MCQ-AUD-00824.mcq-explain-choices": 3,
+    "MCQ-AUD-00824.mcq-concept": 3,
     "MCQ-AUD-00824.mcq-remember": 1
   }
 }

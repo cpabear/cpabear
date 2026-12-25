@@ -3,45 +3,45 @@
   "hash": "335fdd63b59e",
   "answers": [
     {
-      "id": "TBS-REG-00020.tbs-concept.v2",
+      "id": "TBS-REG-00020.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The business's form and the person's role decide who can bind it and who must pay its debts.\n\n- **Partner authority.** Ordinary-course acts bind a partnership unless the third party knew of a limit. Other acts need the partners' authorization.\n- **Partner liability.** General partners are personally liable. A limited partner can be, if the partner takes control and the third party reasonably believes the partner is general.\n- **Promoters.** A promoter stays liable on a contract signed before incorporation until the other party agrees to a release (a novation).\n- **Conflicts.** Approval by disinterested directors after full disclosure protects the deal.\n- **Profits and winding up.** If the agreement is silent, limited partnership profits follow contributions received. In winding up, creditors, including partner lenders, come before capital.\n\nThe families' questions apply one rule each. See [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures).",
+      "text": "The legal form of a business decides three things: who can commit it, who pays when it cannot, and how profits are shared. The rules protect outsiders who rely on appearances, and leave the owners to settle with one another.\n\n- **A partner's authority.** An act apparently in the ordinary course of the partnership's business binds it, unless the outsider knew or had notice that the partner lacked authority. Any other act needs the other partners' actual authorization.\n- **General partners' liability.** They are jointly and severally liable for partnership obligations, though a creditor must generally go after the partnership's assets first.\n- **Limited partners' liability.** It stops at the partner's contribution. Under RULPA, a limited partner who participates in control can also be liable to those who reasonably believed that partner was a general partner.\n- **Promoters.** A promoter is liable on a contract signed before incorporation. The corporation joins in by adopting it. Only a novation, which the other party must agree to, releases the promoter.\n- **Directors' conflicts.** A deal stands if, after full disclosure, a majority of the qualified directors who voted approved it, or the qualified shares did, or if it was fair. Any one is enough.\n- **Sharing and winding up.** When an agreement is silent, general partners share equally, while limited partnership profits follow contributions received and not returned. In winding up, outside creditors and partners who lent money are paid before capital, and a partner left with a deficit must make it good.\n\nThe families' questions turn on what each outsider knew or believed, who approved each act after what disclosure, and what each agreement does or does not say. See [Comparison of Business Structures](/reg/business-law/business-structures#comparison-of-business-structures).",
       "followups": [
-        "How does an LLC differ from an S corporation?",
-        "When does a court pierce the corporate veil?",
-        "What happens when a partner dissociates?"
+        "When will a court pierce the corporate veil?",
+        "Is a partner liable for debts from before joining?",
+        "How does an LLP protect its partners?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00020.tbs-steps.v1",
+      "id": "TBS-REG-00020.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table, from the Memo from Engagement Partner:\n\n1. **Kesley (B2).** Yes, it is bound: the order was apparently in the ordinary course of business, and Kesley had no notice of the limit.\n2. **Guarantee (B3).** A brother's car loan is outside the business and was not authorized, so it does not bind.\n3. **Reyes (B4).** General partners are jointly and severally liable, and partnership assets are gone. She owes up to the full $90,000.\n4. **Holt (B5).** She took control, and Granite reasonably believed she was a general partner. She is liable to Granite.\n5. **Showroom (B6).** Adoption binds Lund Kitchens without releasing Varga, so both Lund Kitchens and Varga are liable.\n6. **Warehouse (B7).** No, the lease stands, because a majority of the qualified directors approved it after Ferrante disclosed his interest and the material facts.\n7. **Restaurant (B8).** Only the limited liability company gives limited liability, pass-through taxes, and a corporate owner.\n\nThe second table:\n\n8. **Holt's profit (B2).** The agreement is silent, so profit is shared by contributions received. Holt's part of the profit is $54,000 × $90,000 ÷ $180,000 = $27,000.\n9. **Perez (B3).** Selling $180,000 of assets for $110,000 loses $70,000. His 30% share, $21,000, leaves capital of $19,000. Add his $15,000 loan: $34,000.\n10. **Quist (B4).** Her 20% share of the loss is $14,000, against capital of $10,000. She must contribute the $4,000 deficit.",
+      "text": "The first table, from the partner's memo:\n\n1. **Kesley's order (B2).** Buying inventory is ordinary for an equipment dealer, and Kesley knew nothing of section 6.2. Choose **Yes, because the order was apparently in the ordinary course of the business and Kesley had no notice of the limit**. The full $32,000 binds the partnership, and Lund answers to his partners for breaking the limit.\n2. **Car loan guarantee (B3).** Guaranteeing a relative's debt is not the business of selling equipment, and the partners never authorized it. Choose **No**, for that reason. Rexford's ignorance of any limit helps only with ordinary acts.\n3. **Arbor's rent (B4).** The lease binds the partnership and its assets are gone, so choose **Yes, for the full $90,000, jointly and severally**. Reyes's approval was not needed, and equal sharing matters only when she seeks contribution from her partners.\n4. **Mara Holt (B5).** She set prices, hired staff, and signed contracts, and Granite took her for a general partner. Choose **Yes, because she participated in control and Granite reasonably believed she was a general partner**. That does not make her liable to every creditor.\n5. **Showroom rent (B6).** Adoption made Lund Kitchens liable, and the landlord never released Varga: **Both Lund Kitchens and Varga**.\n6. **Warehouse lease (B7).** Ferrante disclosed everything and did not vote, and the four other directors approved. Choose **No, because a majority of the qualified directors approved it**. The business judgment rule is not the reason, since it does not cover conflicted decisions.\n7. **New restaurant (B8).** **Limited liability company**. A general partner has no shield, and an S corporation cannot have Coastal, a corporation, as a shareholder.\n\nThe second table:\n\n8. **Holt's profit share (B2).** The agreement is silent, so use contributions received: $30,000 + $90,000 + $60,000 = $180,000. Her share is $54,000 × $90,000 ÷ $180,000 = **$27,000**. Her promised $120,000 does not count.\n9. **Perez (B3).** The other assets lost $180,000 - $110,000 = $70,000. His 30% is $21,000, which leaves capital of $40,000 - $21,000 = $19,000. Add his loan: $19,000 + $15,000 = **$34,000**.\n10. **Quist (B4).** Her 20% of the loss is $14,000, against capital of $10,000. She must contribute **$4,000**.\n\nAs a check, cash of $25,000 + $110,000 + $4,000 = $139,000 covers creditors of $60,000, Perez's $34,000, and Owen's $80,000 - $35,000 = $45,000.",
       "followups": [
-        "Can Reyes recover anything from the other partners?",
-        "Would Holt be liable to creditors who never saw her act?",
-        "How would a novation change Varga's liability?"
+        "What if Kesley had received a copy of section 6.2?",
+        "What if Holt had only advised Lund?",
+        "What if the other assets had sold at a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00020.tbs-exhibits.v1",
+      "id": "TBS-REG-00020.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Engagement Partner.** This drives the first table. For each question, note who acted, what the third party knew or believed, and who approved. For the restaurant, list the three goals and test each structure against all of them. The first paragraph names the governing acts.\n\n**Partnership Agreement Excerpt.** Section 6.2 matters for Lund's order: ask whether Kesley knew of it. Section 4.1 sets how partners share among themselves. You can skip 6.3.\n\n**Cedar Ridge Capital Records.** This is for Holt's profit share. Note that the agreement is silent, and separate what each partner promised from what was received.\n\n**Birch Lane Liquidation.** Use it for Perez and Quist. Note the sale price of the other assets, the profit-sharing percentages, Perez's loan, and each capital balance.",
+      "text": "**Memo from Engagement Partner.** This supplies the facts for the whole first table. The opening paragraph names the acts that govern.\n\n- **Question 1.** It holds three separate matters. For the order and the guarantee, ask whether the act looks like this partnership's ordinary business, and then what the outsider knew. For the rent, note that the partnership's assets are used up, and decide whether Reyes's approval matters.\n- **Question 2.** List what Holt did and what Granite believed. You need both. The statement that she is not an employee rules out one safe harbor.\n- **Question 3.** For the showroom, follow three events: who signed before incorporation, what the board did afterward, and what the landlord has never agreed to. For the warehouse, note what was disclosed, who voted, and whether those directors had an interest.\n- **Question 4.** Test each structure against all three goals. One failure rules it out.\n\n**Partnership Agreement Excerpt.** Section 6.2 is for the inventory order: it limits the partners, so ask whom else it binds. Section 4.1 sets how the partners share losses among themselves, which is a different matter from what a creditor may collect. Section 6.3 changes no answer.\n\n**Cedar Ridge Capital Records.** This is for Holt's share of the profit. The table gives two amounts for each partner, promised and received, and the note says what the agreement leaves out. Decide which default rule fills the gap and which column it uses.\n\n**Birch Lane Liquidation.** This is for Perez and Quist.\n\n- **The balance sheet and the sale price.** Together they give the loss on the other assets.\n- **The sharing percentages.** Use them to divide that loss before anyone is paid.\n- **The loan and the capital accounts.** Keep Perez's loan apart from his capital, because the two are paid in a different order. For Quist, compare her share of the loss with her capital.",
       "followups": [
-        "When is a partner's act in the ordinary course?",
-        "How are losses shared when a partnership winds up?",
-        "When can a limited partner become personally liable?"
+        "What is a partner's transferable interest?",
+        "Who can bind a manager-managed LLC?",
+        "Can shareholders force the board to declare a dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00020.tbs-concept": 2,
-    "TBS-REG-00020.tbs-steps": 1,
-    "TBS-REG-00020.tbs-exhibits": 1
+    "TBS-REG-00020.tbs-concept": 3,
+    "TBS-REG-00020.tbs-steps": 2,
+    "TBS-REG-00020.tbs-exhibits": 2
   }
 }

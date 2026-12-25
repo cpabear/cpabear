@@ -3,33 +3,33 @@
   "hash": "1b5044500c1a",
   "answers": [
     {
-      "id": "MCQ-AUD-00371.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00371.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask in the walkthrough what happens to invoices that fail the match. The missing \"No\" branch is a gap to investigate.\n\n**Conclude that the match is effectively designed.** The chart shows only invoices that pass. The failures are what the control exists to stop.\n\n**Conclude that the match is a detective control rather than a preventive one.** The missing branch does not change the control type. The question is how exceptions are handled.\n\n**Ask in the walkthrough what happens to invoices that fail the match.** This is the answer. If failed invoices can still be posted, Panda could pay for goods never received.\n\n**Replace the flowchart with a narrative of the purchasing process.** The flowchart exposed the gap. A narrative could easily hide it.",
+      "text": "The answer is to ask in the walkthrough what happens to invoices that fail the match. A decision with no \"No\" branch is a gap the flowchart has made visible, and a gap becomes a question for the walkthrough.\n\n**Conclude that the match is effectively designed.** The chart shows only what happens to invoices that pass. It says nothing about the ones that fail, and those are the invoices the control exists to stop. A missing branch is something to investigate, not evidence of good design.\n\n**Conclude that the match is a detective control rather than a preventive one.** The missing branch does not change the type of control. A match performed before an invoice posts is preventive. The open question is what happens to the exceptions.\n\n**Ask in the walkthrough what happens to invoices that fail the match.** This is the answer. A probing question such as \"What do you do if the documents do not match?\" shows whether failed invoices are routed for investigation or can simply be posted and paid. The answer affects the occurrence and accuracy of purchases and payables: if exceptions can be posted anyway, Panda could pay for goods it never received or at the wrong price.\n\n**Replace the flowchart with a narrative of the purchasing process.** A narrative is harder to scan, and a gap like this one could hide in the middle of a paragraph. The flowchart has done its job by revealing the gap; the auditor follows it up rather than changing the form.",
       "followups": [
         "What other gaps can a flowchart reveal?",
         "What if the AP clerk can override a failed match?",
         "Which assertions does the three-way match protect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00371.mcq-concept.v2",
+      "id": "MCQ-AUD-00371.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A flowchart is a tool for finding what is missing. Gaps stand out, such as a document that goes nowhere, a decision with no \"No\" branch, or one person holding both goods and their records.\n\nEach gap becomes a walkthrough question, such as \"What do you do if the documents do not match?\" Until the auditor knows Panda's answer, it cannot conclude on the match's design. Unhandled failures would put the occurrence and accuracy of purchases and payables at risk. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
+      "text": "This question tests what a flowchart is for in the auditor's work.\n\nA flowchart is not just a record of the process; it is a tool for finding what is missing. Because every document, step, and decision is drawn, gaps stand out in a way they do not in a narrative:\n\n- A document that goes nowhere\n- A decision with no \"No\" branch\n- One person holding both the goods and the records of them\n\nEach gap becomes a question for the walkthrough. When the auditor follows a transaction through the process, it asks the people who do the work probing questions, such as \"What do you do if the documents do not match?\" The answers show where a necessary control is missing or poorly designed. In the chapter's words, a good flowchart is a list of questions for the walkthrough.\n\nPanda's chart shows the match sending matched invoices to the payables subledger, but nothing about invoices that fail. Until the auditor learns what happens to them, it cannot conclude anything about the control's design: failed invoices might be investigated and resolved, or they might be posted and paid anyway, which would put the occurrence and accuracy of purchases and payables at risk. So the next step is to ask in the walkthrough. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
       "followups": [
         "When is a narrative better than a flowchart?",
         "What probing questions belong in a walkthrough?",
         "How does the auditor update a flowchart after a walkthrough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00371.mcq-explain-choices": 2,
-    "MCQ-AUD-00371.mcq-concept": 2,
+    "MCQ-AUD-00371.mcq-explain-choices": 3,
+    "MCQ-AUD-00371.mcq-concept": 3,
     "MCQ-AUD-00371.mcq-remember": 1
   }
 }

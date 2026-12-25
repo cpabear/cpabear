@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00948.mcq-concept.v2",
+      "id": "MCQ-BAR-00948.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Compensated absences churn all year, so gross increases and decreases tell readers little. **GASB 101** lets the government present only the **net change** in the liability, labeled as such. It also dropped the requirement to disclose which governmental funds typically liquidate it.\n\nThe liability still appears in the long-term liabilities rollforward, with the amount due within one year.\n\nSo Grizzly may show one $300,000 increase, or the gross $1,100,000 earned and $800,000 used.\n\nSee [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "text": "This question tests two changes **GASB 101** made to the long-term liabilities note for compensated absences.\n\nThe idea: a compensated absences liability churns constantly. Employees earn leave every pay period and use it all year, so the gross increases and decreases are large, hard to track, and tell a reader little. What matters most is where the balance ended and how much of it will be paid soon.\n\nThe rule: the long-term liabilities note rolls each liability forward and shows the amount due within one year. For compensated absences, GASB 101:\n\n- lets a government present only the **net change** in the liability, as long as it is labeled as a net change, instead of gross increases and decreases, and\n- dropped the requirement to disclose which governmental funds have typically liquidated the liability.\n\n| Compensated absences | Grizzly County |\n|---|--:|\n| Beginning balance | $2,500,000 |\n| Net change, in place of $1,100,000 earned and $800,000 used | 300,000 |\n| Ending balance | $2,800,000 |\n| Due within one year | $900,000 |\n\nApplied here: Grizzly may show a single $300,000 increase labeled as a net change, or the gross amounts if it prefers. The liability stays in the rollforward, and the $900,000 due within one year is still disclosed. The section's sample rollforward shows this layout, with the row labeled \"Compensated absences (net change)\" and its decreases column left blank. See [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
       "followups": [
         "What is the due-within-one-year column used for?",
         "How would the gross presentation look in the rollforward?",
         "What else goes in the long-term liabilities note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00948.mcq-explain-choices": 1,
-    "MCQ-BAR-00948.mcq-concept": 2,
+    "MCQ-BAR-00948.mcq-concept": 3,
     "MCQ-BAR-00948.mcq-remember": 1
   }
 }

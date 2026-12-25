@@ -3,33 +3,33 @@
   "hash": "fba0c3bd5708",
   "answers": [
     {
-      "id": "MCQ-TCP-00391.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00391.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is debt basis from the loan Kim made to Cub. The K-1 reports what Cub passes through, not loans between Kim and Cub.\n\n**Tax-exempt interest that increases stock basis.** The K-1 supports it, in box 16, code A.\n\n**Nondeductible expenses that reduce stock basis.** The K-1 supports them, in box 16, code C.\n\n**Nondividend distributions that reduce stock basis.** The K-1 reports them, in box 16, code D, with a statement for property.\n\n**Debt basis from the loan Kim made to Cub.** This is the answer. It needs the loan note, the bank record of Kim's advance, and last year's Form 7203. The K-1 shows loan repayments (box 16, code E), but not the basis amount.",
+      "text": "The answer is debt basis from the loan Kim made to Cub. The K-1 reports what Cub passes through to Kim. A loan is a transaction between Kim and Cub, so the K-1 never shows it.\n\n**Tax-exempt interest that increases stock basis.** The K-1 supports this line. Tax-exempt interest is a pass-through item reported in box 16, code A, and it increases stock basis at the first step of the schedule along with the income items.\n\n**Nondeductible expenses that reduce stock basis.** The K-1 supports this line too. Nondeductible expenses, such as a penalty, are reported in box 16, code C.\n\n**Nondividend distributions that reduce stock basis.** Also supported by the K-1. Distributions are reported in box 16, code D, with an attached statement when Cub distributes property rather than cash.\n\n**Debt basis from the loan Kim made to Cub.** This is the answer. The K-1 does not report loans from shareholders, so the reviewer needs other evidence:\n\n- the note or loan agreement, which shows that Cub owes the money to Kim herself;\n- the bank record showing that Kim actually advanced her own money;\n- last year's Form 7203, which shows whether earlier losses reduced the debt basis below the note's face.\n\nThe K-1 does report repayments of shareholder loans (box 16, code E), which is a common source of confusion. A repayment line confirms that a loan exists, but it does not support the amount of debt basis. That figure comes from the loan documents and last year's schedule.",
       "followups": [
         "Which documents support a contribution of mortgaged property?",
         "Why is last year's Form 7203 needed for debt basis?",
         "Does a guarantee of Cub's bank loan give Kim debt basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00391.mcq-concept.v2",
+      "id": "MCQ-TCP-00391.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A basis review ties every line of the schedule to a source document. The K-1 is the corporation's report of what it passes through. Dealings between shareholder and corporation as separate parties, such as a loan, are not in it.\n\nFor debt basis, the reviewer needs:\n\n- **The note:** the debt runs directly from Cub to Kim.\n- **The bank record:** the money Kim advanced was Kim's own.\n- **Last year's Form 7203:** the beginning balance, since earlier losses may have cut it below the note's face.\n\nSo the loan line is the one the K-1 cannot support. See [The Review, Step by Step](/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule).",
+      "text": "This question tests the first step of a basis review: tie every line of the schedule to a source document, and know which document supports which line.\n\nThe idea is simple. The Schedule K-1 is the corporation's report of what it passes through to the shareholder. Anything that flows from Cub's own operations shows up there. Anything that happens between Kim and Cub as two separate parties, such as a loan, does not.\n\n| Line on Kim's Form 7203 | Source document |\n|---|---|\n| Income, losses, and deductions | K-1 |\n| Tax-exempt income and nondeductible expenses | K-1, box 16 |\n| Distributions | K-1, box 16, with a statement for property |\n| Debt basis from Kim's loan | The note, the bank record of the advance, and last year's Form 7203 |\n\nDebt basis needs all three outside documents for different reasons. The note shows that the debt runs directly from Cub to Kim. The bank record shows that Kim made an actual outlay of her own money. Last year's Form 7203 shows the beginning balance, since earlier losses may have reduced debt basis below the note's face, and a draft that starts at the face amount would let used-up basis support new deductions.\n\nThat is why debt basis from the loan Kim made to Cub is the line the K-1 cannot support. See [The Review, Step by Step](/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule).",
       "followups": [
         "What are the other steps of a basis review?",
         "Can item L of a partner's K-1 replace a basis schedule?",
         "How does a reviewer trace a basis correction to the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00391.mcq-explain-choices": 2,
-    "MCQ-TCP-00391.mcq-concept": 2,
+    "MCQ-TCP-00391.mcq-explain-choices": 3,
+    "MCQ-TCP-00391.mcq-concept": 3,
     "MCQ-TCP-00391.mcq-remember": 1
   }
 }

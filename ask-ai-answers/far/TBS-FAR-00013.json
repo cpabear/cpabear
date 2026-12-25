@@ -3,45 +3,45 @@
   "hash": "d1dfb3cc49ed",
   "answers": [
     {
-      "id": "TBS-FAR-00013.tbs-concept.v2",
+      "id": "TBS-FAR-00013.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A not-for-profit reports all costs of an activity that includes an appeal as fundraising, unless the activity passes three tests. If it passes, the joint costs are split among functions.\n\n- **Purpose.** It must include a program or management goal. A program part calls for specific action that furthers the mission. The test fails if a majority of any performing party's pay or fees depends on contributions raised.\n- **Audience.** People are chosen because they need or can take that action. If they were chosen as prior donors, or for their ability to give, the test is presumed to fail.\n- **Content.** The activity itself supports the program or management function.\n\nHere each of the three activities is tested separately. Other expenses go to the function they serve. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
+      "text": "Donors want to know how much of their money reaches the mission, so a not-for-profit has a reason to call its costs program costs. The joint cost rules limit that temptation. When one activity combines an appeal for gifts with something else, all of its costs are fundraising unless the activity passes three tests.\n\n- **Purpose.** The activity must set out to do something for a program or for management. For a program, it has to call for a specific action that helps the mission. The test also fails if most of the pay of anyone performing the activity depends on the gifts raised, because that pay shows what the activity is really for.\n- **Audience.** The people reached must be chosen because they need the action or can take it. If they were chosen as past donors, or for their ability to give, the test is presumed failed.\n- **Content.** The material itself must support the program or management function, not only describe the cause and ask for money.\n\nAll three must be met. When they are, the joint costs are split by a reasonable method, such as each part's share of the content.\n\nCosts that are not joint simply follow what they serve. Program services carry out the mission. Management and general keeps the organization as a whole running. Fundraising seeks gifts. An analysis by nature and function shows each type of cost, such as printing, across these functions.\n\nFor each of Brightwater's activities, look at who was contacted, what they were asked to do, and how the people doing the work were paid. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
       "followups": [
-        "What counts as a call to action?",
-        "What is the physical units method?",
-        "What is the difference between program and supporting services?"
+        "Where may the analysis of expenses be presented?",
+        "How are the costs of a gala dinner reported?",
+        "Which column of net assets shows expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00013.tbs-steps.v1",
+      "id": "TBS-FAR-00013.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Read Together (first table, B2).** The development memo and policy show all three tests are met. Parents are asked to read daily, households were chosen for need, and the same tips go out without an appeal. Choose Allocate between program services and fundraising.\n2. **Spring Appeal (B3).** It went to past donors and asks only for a gift, so it fails. Choose Report entirely as fundraising.\n3. **Telephone campaign (B4).** Dialpoint is paid only from contributions raised, which fails the purpose test. Choose Report entirely as fundraising.\n4. **Printing, program (second table, B2).** Add tutor materials to the 65% program share of the packets: $35,000 + 65% × $90,000 = $93,500.\n5. **Printing, management (C2).** Board packets and audited statement copies serve the organization as a whole, so enter $10,000.\n6. **Printing, fundraising (D2).** Add the 35% appeal share of the packets to the whole Spring Appeal: 35% × $90,000 + $40,000 = $71,500.\n7. **Professional fees (B3, C3, D3).** The curriculum design is program work, $15,000 in B3. The audit and payroll support the whole organization: $18,000 + $7,000 = $25,000 in C3. Dialpoint's fee is fundraising, so D3 is $24,000.",
+      "text": "1. **Read Together (first table, B2).** Test the facts in the memo against the policy. Purpose and content: parents are asked to read with their child for 20 minutes a day, and the same tips go out each fall without an appeal. Audience: households came from school and library records in the areas with the lowest scores, not from the donor list. No one is paid by results. All three are met, so choose **Allocate between program services and fundraising**.\n2. **Spring Appeal (B3).** It went to people who had given $100 or more, so the audience test is presumed failed. It tells them about literacy but asks only for a gift, so purpose and content fail too. Choose **Report entirely as fundraising**. Facts about a cause are not a call to action.\n3. **Telephone campaign (B4).** The audience and the call to enroll children look like program work. But Dialpoint's whole fee depends on the contributions raised, which fails the purpose test, and one failure is enough. Choose **Report entirely as fundraising**.\n4. **Printing, program services (second table, B2).** The Expense Detail shows $35,000 of workbooks and classroom materials. Add the 65% program share of the packets: $90,000 × 65% = $58,500. The total is $35,000 + $58,500 = **$93,500**.\n5. **Printing, management and general (C2).** Board packets and copies of the audited statements serve the organization as a whole: **$10,000**.\n6. **Printing, fundraising (D2).** The appeal's 35% share of the packets is $90,000 × 35% = $31,500. Add all of the Spring Appeal: $31,500 + $40,000 = **$71,500**. The row adds up to $93,500 + $10,000 + $71,500 = $175,000, which agrees with the exhibit.\n7. **Fees, program services (B3).** Designing the literacy curriculum is part of the teaching itself: **$15,000**.\n8. **Fees, management and general (C3).** The audit and payroll processing support every function: $18,000 + $7,000 = **$25,000**.\n9. **Fees, fundraising (D3).** Dialpoint's fee is 30% × $80,000 = **$24,000**, all of it fundraising after step 3. The row adds up to $15,000 + $25,000 + $24,000 = $64,000.",
       "followups": [
-        "Why does Dialpoint's pay arrangement matter so much?",
-        "Would the Spring Appeal pass with a call to action?",
-        "Why is the audit fee management and general?"
+        "What if Dialpoint had been paid a flat fee?",
+        "Why isn't the audit split among the programs?",
+        "What if the packets had gone to past donors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00013.tbs-exhibits.v1",
+      "id": "TBS-FAR-00013.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Director of Development.** This supplies the facts for the three activities in the first table. For each, note who was chosen and how, what the audience is asked to do, and how anyone performing it is paid. Also check whether the same material goes out without an appeal.\n\n**Joint Cost Policy.** Test each activity against purpose, audience, and content, including the compensation and prior-donor conditions. The last paragraph gives the content split used for amounts in the second table.\n\n**Expense Detail.** These lines fill the second table. For each vendor or item, decide whether it serves a program, the organization as a whole, or fundraising. Use your first-table choices for the packets, the appeal letter, and the Dialpoint fee. The two totals are a check on your rows.",
+      "text": "**Memo from Director of Development.** This gives the facts for the three activities in the first table. Ask the same four questions of each.\n\n- **Who was contacted, and why them?** Note the source of each list. The same source can point to need or to past giving, so read how the names were chosen.\n- **What were they asked to do?** Separate a request for a specific action from information about the cause.\n- **Does it happen without an appeal?** Material that also goes out on its own says something about its purpose.\n- **How were the people doing the work paid?** Look for pay that depends on the amount raised.\n- **Results.** The gifts and book requests an activity brought in do not decide how its costs are reported.\n\n**Joint Cost Policy.** This is the test, and it also gives the split.\n\n- **The three criteria.** Apply every one to every activity, and note what the policy says when any one fails. Purpose and audience each have a condition that can fail an activity by itself, so check those first.\n- **The last paragraph.** It gives each part's share of the content in the Read Together packet. Use it only if you decide that the packet's costs are to be divided.\n\n**Expense Detail.** This supplies every amount in the second table.\n\n- **Lines from the three activities.** The packets, the appeal letter, and the Dialpoint fee follow your choices in the first table, so settle those before you fill in amounts.\n- **Other lines.** For each, ask what the cost served: a program, the organization as a whole, or the search for gifts. The name of the vendor matters less than the work it did.\n- **Totals.** Each row of the table should add up to the total for that type of expense.",
       "followups": [
-        "What are the three joint cost criteria?",
-        "Which expenses belong to management and general?",
-        "How are joint costs allocated between functions?"
+        "What are examples of management and general costs?",
+        "Why must a not-for-profit report expenses by function?",
+        "What is the difference between natural and functional expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00013.tbs-concept": 2,
-    "TBS-FAR-00013.tbs-steps": 1,
-    "TBS-FAR-00013.tbs-exhibits": 1
+    "TBS-FAR-00013.tbs-concept": 3,
+    "TBS-FAR-00013.tbs-steps": 2,
+    "TBS-FAR-00013.tbs-exhibits": 2
   }
 }

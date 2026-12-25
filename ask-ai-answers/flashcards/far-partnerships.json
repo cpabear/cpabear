@@ -6,46 +6,47 @@
       "hash": "6c76d87fc006",
       "answers": [
         {
-          "id": "far-partnerships.capital-account-rollforward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Each partner has a running tab with the business. It goes up when the partner puts something in, and when the business earns money on the partner's behalf. It goes down when the partner takes money out, or when the business loses some.\n\nSo Bear's tab starts at $90,000. Bear adds $10,000, the year's work adds $40,000, and Bear takes home $25,000. What is left, $115,000, is what Bear has in the business now.\n\nTaking money out does not mean that the business earned less. It means that Bear has left less of the earnings in.",
+          "id": "far-partnerships.capital-account-rollforward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each partner has a separate account that tracks that partner's stake in the business. A corporation splits its equity into stock, paid-in capital, and retained earnings. A partnership puts everything for one owner in one place, so the balance answers a single question: what does this partner have in the business now?\n\n**What raises it:**\n\n- **Contributions**, recorded at fair value, less any debt that the partnership takes over with an asset.\n- **The partner's share of net income**, found under the partnership agreement.\n\n**What lowers it:**\n\n- **Drawings**, the cash or other assets the partner takes out.\n- **The partner's share of a net loss.**\n\nDuring the year, drawings go to a separate drawing account. It is temporary and is closed to capital at year-end, so the capital account may look too high until the closing entries are made.\n\nTwo items do not belong here. A **loan** from Bear to the partnership is a liability, so it leaves Bear's capital alone, and so does its repayment. The **income tax** on Bear's share is Bear's own cost. If the partnership pays it for Bear, that payment is a drawing.\n\nThe trap on the exam is to treat drawings as an expense, or to think that they change Bear's share of income. They do neither. Net income is measured and divided first. What Bear takes home is subtracted afterward, from Bear's account alone.",
           "followups": [
-            "How is Bear's $40,000 share of income decided?",
-            "What if the partnership had lost money instead?",
-            "What is a drawing account?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-partnerships.capital-account-rollforward.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** $90,000.\n2. **Add what Bear put in.** $90,000 + $10,000 = $100,000.\n3. **Add Bear's share of income.** $100,000 + $40,000 = $140,000.\n4. **Subtract what Bear took out.** $140,000 - $25,000 = **$115,000**.\n\nThe usual slip is to stop at $140,000. Withdrawals are kept in a separate drawing account during the year, so they are easy to forget, but that account is closed to Bear's capital at year-end:\n\n```journal\nDr. Bear, Capital[e] 25,000\nCr. Bear, Drawing[ce] 25,000\n```",
-          "followups": [
-            "What entry closes the year's income to capital?",
-            "What if Bear had withdrawn more than its balance?",
-            "Do withdrawals change how income is divided?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-partnerships.capital-account-rollforward.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The capital balance is what a partner can point to when leaving, when a new partner joins, or when the business closes. An error in it is an error in someone's money.\n\nThe costliest one is to record a partner's withdrawal as an expense. Net income would be $25,000 too low, and because income is shared, every partner would absorb part of cash that only Bear took. Bear's balance would come out too high and the others' too low. The partnership's total capital would still look right, so nobody might notice until the day the balances were paid out.",
-          "followups": [
-            "What happens to capital balances in a liquidation?",
-            "How is a loan from Bear different from a contribution?",
+            "How is Bear's share of income decided?",
+            "What are the closing entries for income and drawings?",
             "Can a capital account go below zero?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-partnerships.capital-account-rollforward.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Start with the opening balance.** Bear's stake at the beginning of the year is $90,000.\n2. **Add what Bear put in.** $90,000 + $10,000 = $100,000.\n3. **Add Bear's share of income.** The business earned this for Bear, whether or not it was paid out: $100,000 + $40,000 = $140,000.\n4. **Subtract what Bear took out.** $140,000 - $25,000 = **$115,000**.\n5. **Check with the net change.** $10,000 + $40,000 - $25,000 = $25,000, and $90,000 + $25,000 = $115,000.\n\nAn easy mistake is to stop at step 3, which gives **$140,000**. Withdrawals sit in a separate drawing account during the year, so they are easy to forget. That account is closed to Bear's capital at year-end:\n\n```journal\nDr. Bear, Capital[e] 25,000\nCr. Bear, Drawing[ce] 25,000\n```\n\nAnother mistake is to leave out the $10,000 contribution because it was not earned. That gives $105,000.",
+          "followups": [
+            "What entry closes the year's income to capital?",
+            "What if the partnership had lost money instead?",
+            "What if Bear had contributed equipment, not cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-partnerships.capital-account-rollforward.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The capital balance is what a partner can point to when leaving, when a new partner joins, or when the business closes. An error in it is an error in someone's money.\n\nSuppose Koala and Cub share profits equally, and the business earns $80,000. Koala withdraws $25,000 during the year, and the bookkeeper records it as an expense.\n\n- Net income reads $55,000 instead of $80,000, so each partner is credited with $27,500 rather than $40,000.\n- Koala's capital should have grown by $40,000 - $25,000 = $15,000. It grows by $27,500 and is $12,500 too high.\n- Cub took out nothing, so Cub's capital should have grown by $40,000. It grows by $27,500 and is $12,500 too low.\n\nTotal capital is right, so the balance sheet raises no alarm. Cub has quietly paid for half of the cash that Koala took home.\n\nThe error stays in the accounts from year to year. It comes out when someone leaves or the business is sold, because partners are then paid by their capital balances. By that time several years of drawings may have been handled the same way, and Cub would have to rebuild old records to prove the loss.",
+          "followups": [
+            "What happens to capital balances in a liquidation?",
+            "How is a loan from a partner different from a contribution?",
+            "Why does total capital stay right in this mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.capital-account-rollforward.card-plain": 1,
-        "far-partnerships.capital-account-rollforward.card-steps": 1,
-        "far-partnerships.capital-account-rollforward.card-matters": 1
+        "far-partnerships.capital-account-rollforward.card-steps": 3,
+        "far-partnerships.capital-account-rollforward.card-matters": 2,
+        "far-partnerships.capital-account-rollforward.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "0c1f6026a58e",
       "answers": [
         {
-          "id": "far-partnerships.partnership-income-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For income tax, a partnership is like a window: the government looks straight through it to the people behind it. The business tells the tax authorities how much it earned and how much belongs to each partner. The partners then pay the tax on their own shares, with their own returns.\n\nA corporation is treated as a person of its own, so it pays tax itself and shows income tax expense. The partnership has no such bill, and an expense that belongs to someone else does not go on its income statement.",
+          "id": "far-partnerships.partnership-income-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For federal income tax, the government looks through a partnership to the people behind it. The business is not a taxpayer. The partners are.\n\n**What the partnership does.** It files an information return that reports its income and each partner's share. It sends no income tax with it, so its income statement shows no income tax expense and its balance sheet has no income tax payable or deferred taxes from that tax.\n\n**What the partners do.** Each one reports a share of the income or loss on a personal return and pays the tax. The tax follows the **share of income**, not the cash withdrawn. A partner who leaves every dollar in the business still owes tax on the whole share.\n\n**What the partnership may pay for them.** Partners often draw cash to cover their tax. If the partnership sends the payment to the government for a partner, it is still that partner's bill, so it is debited to the partner's drawing account and not to an expense.\n\n**Who else is treated this way.** Limited liability companies taxed as partnerships work the same way and keep a capital account for each member. A C corporation is taxed itself, so it reports income tax expense.\n\nAn exam question may give a tax rate in a partnership question. If it asks for the partnership's net income, the rate is there to distract you. \"Pass-through\" does not mean that the income goes untaxed. It means that someone else pays.",
           "followups": [
-            "Do partners pay tax on income they leave in?",
-            "Does an LLC work the same way?",
-            "What does the information return show?"
+            "How else do partnerships differ from corporations?",
+            "What is a drawing account?",
+            "How would an S corporation be treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.partnership-income-tax.card-example.v1",
+          "id": "far-partnerships.partnership-income-tax.card-example.v2",
           "preset": "card-example",
-          "text": "Polar and Panda share profits equally. Their partnership earns $200,000.\n\n- The partnership's income statement shows net income of **$200,000**, with no income tax expense.\n- Its information return reports $100,000 for each partner.\n- Polar withdrew only $30,000 during the year but reports the full **$100,000** on a personal return. Tax follows the share earned, not the cash taken.\n\nIf the partnership sends $25,000 to the tax authorities to cover Polar's personal bill, that is a drawing by Polar, not an expense of the business.",
+          "text": "Polar and Panda share profits equally. Their partnership earns $200,000 before any income tax. Polar withdraws $30,000 during the year, and Panda withdraws nothing.\n\n1. **Income statement.** Net income is **$200,000**, with no income tax expense.\n2. **Information return.** It reports $200,000 × 50% = $100,000 for each partner.\n3. **Polar's own return.** Polar reports the full **$100,000**, not the $30,000 of cash taken.\n4. **Panda's own return.** Panda also reports **$100,000**, though Panda took no cash at all.\n\nIf the partnership sends $25,000 to the government to cover Polar's personal tax, it debits Polar's drawing account. Net income stays at $200,000, and only Polar's capital goes down.\n\n**Change one fact.** The business is a C corporation taxed at 21%. Now the entity itself is the taxpayer. It reports $200,000 × 21% = $42,000 of income tax expense and net income of $158,000. The business did exactly the same work. Only the taxpayer is different.",
           "followups": [
-            "What entry records the payment for Polar?",
-            "How would a C corporation report the same income?",
-            "What if the profit ratio were 70:30?"
+            "What entry records the $25,000 paid for Polar?",
+            "What if the profit ratio were 70:30?",
+            "What happens to Panda's capital balance this year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.partnership-income-tax.card-matters.v1",
+          "id": "far-partnerships.partnership-income-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put a partnership beside a corporation with the same sales and costs, and the partnership shows higher net income only because the tax is paid elsewhere. A lender who misses this will overrate it. The cash still leaves in practice, since partners often draw money each year to pay the tax on their shares.\n\nRecording those payments as tax expense would be wrong in the other direction. Net income would be understated, and one partner's personal bill would be shared by everyone through the profit ratio.",
+          "text": "Put a partnership beside a corporation with the same sales and costs, and the partnership shows a higher net income only because its tax is paid somewhere else. A reader who misses that will overrate it.\n\nSuppose Kodiak Partners and Grizzly Inc. each earn $500,000 before tax. Grizzly reports $395,000 after 21% tax, and Kodiak reports $500,000. A bank that lends three times net income would offer Kodiak $1,500,000 and Grizzly $1,185,000. But Kodiak's partners will probably draw at least $100,000 a year to pay the tax on their shares, so the cash left for loan payments is much closer than it looks. The bank should ask about those drawings.\n\nRecording the partners' tax as an expense causes a different harm. Suppose Kodiak pays $60,000 toward one partner's personal tax and calls it tax expense. Net income falls to $440,000. The expense is then shared through the profit ratio, so the other partners pay part of a bill that was never theirs.\n\nKeeping the tax off the partnership's books, and any payment of it in one partner's drawing account, tells the bank and the partners who is really paying.",
           "followups": [
             "Are drawings an expense of the partnership?",
-            "Which other entities use capital accounts?",
-            "How else do partnerships differ from corporations?"
+            "Which other entities keep capital accounts?",
+            "Do partners owe tax on income they leave in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.partnership-income-tax.card-plain": 1,
-        "far-partnerships.partnership-income-tax.card-example": 1,
-        "far-partnerships.partnership-income-tax.card-matters": 1
+        "far-partnerships.partnership-income-tax.card-example": 2,
+        "far-partnerships.partnership-income-tax.card-matters": 2,
+        "far-partnerships.partnership-income-tax.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "aba5742746af",
       "answers": [
         {
-          "id": "far-partnerships.loan-from-partner.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partner can wear two hats. As an owner, the partner puts money in and takes a share of whatever happens, good or bad. As a lender, the same person expects a fixed amount back, with interest, on a set date.\n\nWhen the partner lends, the business treats them like any bank: it owes the money, and the interest is a cost of doing business. It makes no difference that the lender also happens to own part of the place. Their stake as an owner is a separate account, and the loan does not touch it.",
+          "id": "far-partnerships.loan-from-partner.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partner can deal with the business in two roles. As an **owner**, the partner puts money in and takes a share of whatever happens, good or bad. As a **lender**, the same person expects a fixed amount back, with interest, on stated terms. The accounting follows the role, not the person.\n\n**The loan.** The partnership owes the money, so it is a liability, reported with the other debts. The partner's capital does not change when the loan is made or when it is repaid.\n\n**The interest.** It is a cost of borrowing, as it would be from a bank. It reduces net income, which is then divided among all the partners, including the one who lent the money.\n\n**The look-alike.** Many agreements give partners interest on their **capital balances**. That is not a cost. It is one of the steps in dividing net income, along with salary allowances and the residual ratio. It never appears on the income statement.\n\n| | Interest on a loan | Interest on capital |\n|---|---|---|\n| Paid because | The partner lent money | The agreement says so |\n| Effect on net income | Reduces it | None |\n| Where it shows | Income statement | Division of income |\n\nOn the exam, look for how the money came in. \"Lent at 6%\" leads to an expense. \"10% interest on beginning capital\" does not. When both appear in one question, only the first changes net income.",
           "followups": [
-            "How is interest on capital balances treated?",
             "What entry records the loan?",
-            "Does the lending partner still share in net income?"
+            "What are the other steps in dividing net income?",
+            "Does the lending partner bear part of the interest cost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.loan-from-partner.card-example.v1",
+          "id": "far-partnerships.loan-from-partner.card-example.v2",
           "preset": "card-example",
-          "text": "Koala lends $80,000 at 5% to a partnership that Koala and Cub share equally. Before the interest, the partnership earns $100,000.\n\n- Interest expense: $80,000 × 5% = $4,000\n- Net income: $100,000 - $4,000 = **$96,000**\n- Each partner's share: $48,000\n\nKoala receives $4,000 as a lender and a $48,000 share as a partner. Cub's share is $48,000. The $80,000 is reported as a liability, and Koala's capital does not include any of it.",
+          "text": "Koala lends $80,000 at 5% to a partnership that Koala and Cub share equally. Before the interest, the partnership earns $100,000 this year.\n\n1. **Interest expense:** $80,000 × 5% = $4,000.\n2. **Net income:** $100,000 - $4,000 = **$96,000**.\n3. **Each partner's share:** $96,000 ÷ 2 = $48,000.\n4. **What Koala receives:** $4,000 as a lender and a $48,000 share as a partner. Cub's share is $48,000.\n5. **Balance sheet:** the $80,000 is a liability. Koala's capital includes none of it.\n\n**Change one fact.** Koala contributes the $80,000 as capital instead, and the agreement gives Koala a 5% interest allowance on that amount. There is no interest expense, so net income is **$100,000**. In dividing it, Koala first gets a $4,000 allowance, and the remaining $96,000 is split $48,000 each. The two partners end up with the same shares as before. But the $80,000 is now in Koala's capital, and the partnership has no debt to repay.",
           "followups": [
-            "What if Koala had contributed the $80,000 instead?",
             "What entry is made when the loan is repaid?",
-            "What if the interest is unpaid at year-end?"
+            "What if the interest is unpaid at year-end?",
+            "What if the partnership had a loss before the interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.loan-from-partner.card-matters.v1",
+          "id": "far-partnerships.loan-from-partner.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the bookkeeper credits the loan to the partner's capital. Liabilities are understated and equity overstated, so a bank sees more cushion under its own loan than there is. Leave out the interest as well, and net income is overstated.\n\nThe partners are misled too. A capital balance that is too large can bring that partner a bigger interest allowance, taken from the others' shares. And when the loan is repaid, the payment would look like a withdrawal of profits, though the partner has only been given back what was owed.",
+          "text": "A loan has to be repaid whatever happens. An owner's stake does not. Readers need to know which one they are looking at, even when both come from the same person.\n\nSuppose Bear lends $100,000 to a partnership, and the bookkeeper credits Bear's capital. The books should have shown liabilities of $150,000 and capital of $250,000. They show $50,000 and $350,000. A bank sees seven dollars of owners' money for each dollar of debt, lends freely, and does not learn until later that Bear has a claim to be repaid as well.\n\nThe other partners are hurt too. If the agreement pays 10% interest on capital balances, Bear's allowance is $10,000 larger than it should be, and that comes out of income the others would have shared. Bear could be collecting interest on the same money twice, once as a lender and once as an owner.\n\nThe repayment then causes trouble of its own. When Bear is paid back the $100,000, it looks like a withdrawal of profits, and the partners may argue about whether Bear has taken too much. In fact Bear has only been given back what the business owed.",
           "followups": [
             "What is an interest allowance on capital?",
             "Is a partner's drawing ever an expense?",
-            "What order are debts paid in a liquidation?"
+            "When are liabilities paid in a liquidation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.loan-from-partner.card-plain": 1,
-        "far-partnerships.loan-from-partner.card-example": 1,
-        "far-partnerships.loan-from-partner.card-matters": 1
+        "far-partnerships.loan-from-partner.card-example": 2,
+        "far-partnerships.loan-from-partner.card-matters": 2,
+        "far-partnerships.loan-from-partner.card-detail": 1
       }
     },
     {
@@ -147,37 +150,37 @@
       "hash": "3ae7a8255635",
       "answers": [
         {
-          "id": "far-partnerships.contributed-asset-with-mortgage.card-plain.v1",
-          "preset": "card-plain",
-          "text": "What did Panda really bring to the business? A building worth $150,000, and with it a $40,000 debt that the business now has to pay. Taken together, Panda has made the others $110,000 better off, so that is Panda's stake.\n\nWhat Panda once paid for the building is history between Panda and the seller. The new business is getting the building today, so today's value is the only one that shows what it received.",
-          "followups": [
-            "What if Panda kept paying the mortgage personally?",
-            "What if the building were worth less than its cost?",
-            "Who depreciates the building, and from what amount?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-partnerships.contributed-asset-with-mortgage.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Value the building.** Use its fair value on the date of contribution: $150,000.\n2. **Record the debt the partnership takes on.** The mortgage is $40,000.\n3. **Credit Panda with the difference.** $150,000 - $40,000 = **$110,000**.\n4. **Check.** Debit of $150,000; credits of $40,000 + $110,000 = $150,000.\n\nThe usual slips are to use Panda's cost, $90,000 - $40,000 = $50,000, or to credit Panda with the full $150,000 and leave the mortgage out. The second gives Panda credit for value that the partnership will have to pay for.",
+          "id": "far-partnerships.contributed-asset-with-mortgage.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What did Panda really bring to the business? A building worth $150,000, and with it a $40,000 debt that the business now has to pay. Together they leave the partnership $110,000 better off, so that is Panda's stake.\n\n**Why fair value.** The partnership is a new owner, and it receives the building today. Today's value is what Panda is putting at risk and what the other partners are sharing in. What Panda once paid is history between Panda and the seller.\n\n**Why the debt comes off.** By taking on the mortgage, the partnership relieves Panda of $40,000. If Panda got credit for the full $150,000, the other partners would be paying off part of Panda's contribution.\n\n**When the debt does not come off.** If the partnership does not assume the mortgage and Panda keeps paying it, the partnership records no liability and credits Panda with the full $150,000.\n\n**What happens next.** The partnership depreciates the building from $150,000, its own cost, over the remaining life. Any later gain or loss is measured from that amount and shared by all the partners.\n\nThe three figures in the question invite three wrong answers for Panda's capital: $90,000 (cost), $150,000 (fair value with the debt ignored), and $50,000 (cost less the debt). Take the fair value first, then ask who will pay the mortgage.",
           "followups": [
             "What if Panda also contributed $20,000 of cash?",
-            "What is total capital if Bear adds $90,000 cash?",
-            "What happens if the partners want equal capital?"
+            "What if the partners want equal capital balances?",
+            "How are gains shared when the building is sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.contributed-asset-with-mortgage.card-matters.v2",
+          "id": "far-partnerships.contributed-asset-with-mortgage.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Value the building.** Use its fair value on the date of contribution, **$150,000**. That is what the partnership receives.\n2. **Record the debt the partnership takes on.** It now owes the mortgage: **$40,000**.\n3. **Credit Panda with the difference.** $150,000 - $40,000 = **$110,000**. That is the net value Panda added.\n4. **Check that the entry balances.** Debit of $150,000. Credits of $40,000 + $110,000 = $150,000.\n\nAn easy mistake is to use Panda's cost: $90,000 - $40,000 = **$50,000**. That leaves Panda's capital $60,000 too low, which is exactly the rise in value ($150,000 - $90,000) that took place while Panda owned the building.\n\nAnother mistake is to credit Panda with the full **$150,000** and leave the mortgage out of the entry. The entry would still balance, so nothing would look wrong, but Panda would get credit for value that the partnership has to pay for.",
+          "followups": [
+            "What is total capital if Bear adds $90,000 of cash?",
+            "What if the building were worth less than its cost?",
+            "What if Panda kept paying the mortgage personally?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-partnerships.contributed-asset-with-mortgage.card-matters.v3",
           "preset": "card-matters",
-          "text": "Record the building at Panda's old cost, and Panda's capital is $60,000 too low. The harm becomes real when the building is sold for $150,000. The books would show a $60,000 gain, shared among all the partners, though the building gained that value while it was Panda's alone.\n\nLeaving out the mortgage hurts someone else. Liabilities are understated by $40,000 and capital overstated by the same amount, so a bank considering a loan would not see that another lender already has a claim on the building.",
+          "text": "The first entry sets each partner's starting point, and everything later builds on it. A mistake on the first day becomes a transfer of wealth between partners.\n\nSuppose Panda and Bear share profits equally, and the partnership records the building at Panda's old cost of $90,000. Panda's capital is $50,000 instead of $110,000. A year later, the building is sold for $150,000.\n\n- **The books show** a gain of $60,000 (ignoring depreciation), shared $30,000 each.\n- **In truth** the building gained that value while Panda owned it alone.\n\nPanda ends up with $80,000 of capital rather than $110,000, and Bear has $30,000 that Bear did nothing to earn. If the partnership closes, Bear takes that money home.\n\nLeaving out the mortgage hurts someone else. Liabilities would be $40,000 too low and Panda's capital $40,000 too high. A bank thinking about a loan would see a building worth $150,000 with no claim against it. If the partnership failed, the mortgage lender would be paid first from the building, and the bank would find that $40,000 of its security was already spoken for.",
           "followups": [
             "What if a partner contributes skill instead of property?",
-            "How are gains shared when an asset is sold?",
-            "Can assets be revalued when a new partner joins?"
+            "Can assets be revalued when a new partner joins?",
+            "How is depreciation on the building shared?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -185,8 +188,9 @@
       ],
       "versions": {
         "far-partnerships.contributed-asset-with-mortgage.card-plain": 1,
-        "far-partnerships.contributed-asset-with-mortgage.card-steps": 1,
-        "far-partnerships.contributed-asset-with-mortgage.card-matters": 2
+        "far-partnerships.contributed-asset-with-mortgage.card-steps": 3,
+        "far-partnerships.contributed-asset-with-mortgage.card-matters": 3,
+        "far-partnerships.contributed-asset-with-mortgage.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "1f7ac4900cfb",
       "answers": [
         {
-          "id": "far-partnerships.bonus-at-formation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Between them, the partners put $140,000 of real things on the table. They have also agreed to own the business half and half. Half of $140,000 is $70,000, so that is what each is credited with.\n\nKoala put in $100,000 and is credited with $70,000. Kodiak put in $40,000 and is credited with $70,000. Koala has handed over $30,000 of ownership for something that cannot be put on a balance sheet: Kodiak's experience. It may be a very good trade, but it is a trade between the two of them, not an asset of the business.",
+          "id": "far-partnerships.bonus-at-formation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Partners do not have to put in equal amounts to own equal shares. They can agree on any split. The accounting has to respect two things at once: what was really contributed, and what the partners agreed.\n\n**Total capital comes from the contributions.** Only identifiable net assets count, at fair value: $100,000 of cash and $40,000 of equipment, or $140,000. Experience, contacts, and hard work may be the most valuable things Kodiak brings, but the partnership cannot record them as assets under the bonus method.\n\n**Each partner's part comes from the agreement.** Equal interests in $140,000 are $70,000 each. Koala is credited with $30,000 less than Koala put in, and Kodiak with $30,000 more. That $30,000 is the bonus. No cash changes hands between them, and it is neither an expense nor income. It is a transfer of ownership made in the opening entry.\n\n**The other route is the goodwill method.** It would record Kodiak's experience as goodwill, so that total capital rose instead of being shared out. That puts an asset on the books that nobody bought in a business combination, which GAAP does not otherwise allow.\n\nEqual capital does not mean equal profits, unless the agreement says so or is silent. Capital interest and profit share are separate terms. An exam question may give both, so check which one it is asking about.",
           "followups": [
-            "Why can experience not be recorded as an asset?",
-            "What would the goodwill method do here?",
-            "Is Koala's $30,000 bonus an expense?"
+            "How does a bonus work when a partner joins later?",
+            "What if the equipment came with a $10,000 loan?",
+            "What does each partner receive in a liquidation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-at-formation.card-steps.v1",
+          "id": "far-partnerships.bonus-at-formation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up what can be recorded.** $100,000 of cash + $40,000 of equipment = $140,000.\n2. **Apply the agreed shares.** $140,000 × 50% = **$70,000 each**.\n3. **Find the bonus.** Koala gives up $100,000 - $70,000 = $30,000. Kodiak gains $70,000 - $40,000 = $30,000.\n\n```journal\nDr. Cash[a] 100,000\nDr. Equipment[a] 40,000\nCr. Koala, Capital[e] 70,000\nCr. Kodiak, Capital[e] 70,000\n```\n\nThe usual slip is to credit each partner with what each put in, $100,000 and $40,000. That ignores the agreement to hold equal interests.",
+          "text": "1. **Add up what can be recorded.** $100,000 of cash + $40,000 of equipment at fair value = **$140,000** of total capital.\n2. **Apply the agreed shares.** Equal interests mean $140,000 × 50% = **$70,000 each**.\n3. **Find the bonus.** Koala gives up $100,000 - $70,000 = $30,000. Kodiak gains $70,000 - $40,000 = $30,000. The two must match, since total capital did not change.\n4. **Record it in one entry:**\n\n```journal\nDr. Cash[a] 100,000\nDr. Equipment[a] 40,000\nCr. Koala, Capital[e] 70,000\nCr. Kodiak, Capital[e] 70,000\n```\n\nAn easy mistake is to credit each partner with what each put in, **$100,000 and $40,000**. That ignores the agreement to hold equal interests. Another is to credit Kodiak with $100,000 to match Koala, which would need another $60,000 of assets. That is the goodwill approach, not the bonus method.",
           "followups": [
             "What if they had agreed on 60:40?",
-            "What if the equipment carried a $10,000 loan?",
+            "Is Koala's $30,000 bonus an expense?",
             "Will profits also be shared equally?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-at-formation.card-matters.v1",
+          "id": "far-partnerships.bonus-at-formation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Koala should understand this entry before signing. If the business closed the next day and everything fetched its recorded value, Koala would leave with $70,000, not $100,000. The $30,000 is gone from Koala's account the moment the partnership is formed, and only future profits can bring it back.\n\nThe rule against recording experience protects outsiders. If the partners could write \"skill, $60,000\" on the balance sheet, assets and capital would be overstated by something no creditor could ever collect.",
+          "text": "The rule shows partners, on the first day, what their agreement really does with their money.\n\nSuppose Koala thinks of the $100,000 as \"my money in the business.\" The opening entry says otherwise. If the partnership closed the next week and every asset brought its recorded amount, $140,000 would be shared by the capital balances. Koala would leave with $70,000, not $100,000. Koala may be happy with that, because Kodiak's experience could earn far more over the years. But Koala should decide it with the number in view. A bookkeeper who credited Koala with $100,000 would hide the cost of the deal, and the two would discover at the end that they had understood it differently.\n\nThe rule also protects outsiders. Suppose the partners wrote \"experience, $60,000\" on the balance sheet so that both could show $100,000. Assets would read $200,000 instead of $140,000. A bank that lends half of total assets would offer $100,000 rather than $70,000. If the business failed, there would be cash and equipment to sell, and nothing at all to collect for the experience. Kodiak would simply take it to the next job.",
           "followups": [
-            "How does a bonus work when a partner joins later?",
-            "What does each partner receive in a liquidation?",
-            "Is a bonus the same as a salary allowance?"
+            "Why can experience not be recorded as an asset?",
+            "What would the goodwill method record here?",
+            "How does a bonus differ from a salary allowance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.bonus-at-formation.card-plain": 1,
-        "far-partnerships.bonus-at-formation.card-steps": 1,
-        "far-partnerships.bonus-at-formation.card-matters": 1
+        "far-partnerships.bonus-at-formation.card-steps": 3,
+        "far-partnerships.bonus-at-formation.card-matters": 2,
+        "far-partnerships.bonus-at-formation.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "cda576974000",
       "answers": [
         {
-          "id": "far-partnerships.silent-partnership-agreement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When partners forget to say how they will share profits, the law has to fill in the blank, and it picks the simplest answer: equally. It does not try to work out who deserves more. Money invested, hours worked, and years of experience count for nothing unless the partners wrote it down.\n\nIf they did agree on profits but never mentioned losses, the gap is easier to fill. Whoever takes the larger share of the good years takes the same share of the bad ones.",
+          "id": "far-partnerships.silent-partnership-agreement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When partners forget to say how they will share profits, the law fills in the blank with the simplest answer: equally. It does not try to work out who deserves more. Money invested, hours worked, and years of experience count for nothing unless the agreement mentions them.\n\nThere are three cases to tell apart:\n\n1. **Nothing about sharing.** Profits and losses are both shared equally. With three partners, each takes one-third.\n2. **A profit ratio only.** Losses follow the same ratio. Whoever takes the larger share of the good years takes the same share of the bad ones.\n3. **Separate ratios for profits and losses.** Each applies to its own case. Partners are free to agree on this.\n\nThe ratio reaches further than the yearly result. Bonuses when a partner joins or leaves, gains and losses in a liquidation, and asset revaluations are all shared in the profit-and-loss ratio. So one missing sentence can affect the partners many times.\n\nIt does not reach everything. The final cash in a liquidation goes by capital balances, never by the profit ratio.\n\nExam questions on this point may describe unequal investments or one partner who does all the work, and then say that the agreement does not address profits. The facts about money and time are there to pull you away from equal shares. Look for what the agreement says, and if it says nothing, divide equally.",
           "followups": [
             "What terms do agreements usually include?",
-            "Can partners agree on a different loss ratio?",
-            "Does the agreement have to follow capital balances?"
+            "How would interest on capital help a large investor?",
+            "Is a salary allowance implied for a working partner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.silent-partnership-agreement.card-example.v1",
+          "id": "far-partnerships.silent-partnership-agreement.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly contributes $300,000 and rarely visits. Cub contributes $100,000 and works there every day.\n\n- **No agreement on sharing.** Net income of $80,000 is split **$40,000 each**, though Grizzly invested three times as much and Cub did all the work.\n- **An agreement that says only \"profits 75:25\".** In a year with a $40,000 loss, the loss follows the same ratio: **$30,000 to Grizzly and $10,000 to Cub**.\n\nIn the first case, both partners may feel cheated, for opposite reasons.",
+          "text": "Grizzly contributes $300,000 to a partnership and rarely visits. Cub contributes $100,000 and works there every day.\n\n1. **Their agreement says nothing about sharing.** Net income of $80,000 is split equally, **$40,000 each**. Grizzly invested three times as much and Cub did all the work, and neither fact changes the split.\n2. **Their agreement says only \"profits 75:25.\"** In a year with a $40,000 loss, the loss follows the profit ratio:\n   - Grizzly: $40,000 × 75% = **$30,000**\n   - Cub: $40,000 × 25% = **$10,000**\n\n**Change one fact.** The agreement gives Cub a $30,000 salary allowance and says nothing about the rest. Of the $80,000 of net income, Cub first gets $30,000. The remaining $50,000 has no agreed ratio, so it is shared equally, $25,000 each. Cub's share is $55,000 and Grizzly's is $25,000. The rule fills only the gap that the partners left, and the terms they did write are followed.",
           "followups": [
-            "How could a salary allowance help Cub?",
-            "How would interest on capital help Grizzly?",
-            "Would Grizzly's capital still be larger afterward?"
+            "What if they had added 10% interest on capital?",
+            "What would the shares be in a loss year with the salary term?",
+            "What happens to each partner's capital balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.silent-partnership-agreement.card-matters.v1",
+          "id": "far-partnerships.silent-partnership-agreement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Partners often assume that profits follow the money. If a bookkeeper divided $80,000 of income 75:25 to match the capital invested, one partner would be credited with $60,000 and the other with $20,000, when each is owed $40,000. Net income would be right, so nothing in the statements would look odd, but two capital balances would each be off by $20,000.\n\nThe error lasts, too. Balances carry forward, so it would surface at the worst moment: when someone leaves and expects to be paid. A paragraph in the agreement avoids all of it.",
+          "text": "Many partners assume that profits follow the money. A bookkeeper may assume it too, and the statements will not show the mistake.\n\nSuppose Koala invested $300,000 and Panda $100,000, with no word about sharing. The business earns $80,000 a year for five years. The bookkeeper divides it 75:25 to match the investments.\n\n- Koala is credited with $60,000 a year instead of $40,000.\n- Panda is credited with $20,000 a year instead of $40,000.\n- Net income and total capital are right every year.\n\nAfter five years, Koala's capital is $100,000 too high and Panda's is $100,000 too low. Panda decides to leave and asks to be paid. The books offer far less than Panda is owed, and Koala has believed for five years that the extra money was earned. A friendly business turns into a lawsuit.\n\nThe rule can also surprise the partner who gains less from it. Koala may be shocked to learn that three times the money earns only half of the profit. That is a reason to write one paragraph at the start, when both partners can still agree on what is fair.",
           "followups": [
             "What are the three usual steps in dividing profit?",
             "What happens if allowances exceed net income?",
-            "Is this rule the same when a partner leaves?"
+            "Does the profit ratio decide the cash in a liquidation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.silent-partnership-agreement.card-plain": 1,
-        "far-partnerships.silent-partnership-agreement.card-example": 1,
-        "far-partnerships.silent-partnership-agreement.card-matters": 1
+        "far-partnerships.silent-partnership-agreement.card-example": 2,
+        "far-partnerships.silent-partnership-agreement.card-matters": 2,
+        "far-partnerships.silent-partnership-agreement.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "1d5b371de766",
       "answers": [
         {
-          "id": "far-partnerships.allowances-not-expenses.card-plain.v1",
-          "preset": "card-plain",
-          "text": "First the partners bake the pie, and then they slice it. Net income is the size of the pie. A \"salary allowance\" is part of the slicing: before anything else, this much goes to the partner who did the work.\n\nThe name causes the confusion. A salary paid to an employee is a cost of making the pie. A partner is an owner, and owners cannot hire themselves, so what they receive is a share of the profit under a different name. The pie is $100,000, however it is cut.",
+          "id": "far-partnerships.allowances-not-expenses.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two separate questions are asked, in order. How much did the business earn? Then, who gets how much of it? Allowances belong only to the second.\n\n**Net income comes first.** Revenues less expenses gives $100,000. Expenses are what the business pays to outsiders and employees, such as wages, rent, and interest on loans.\n\n**Then the income is divided.** An agreement often has three steps: salary allowances for work, interest on capital for money invested, and a residual ratio for the rest. Each step hands out part of the same $100,000.\n\n**Why the name misleads.** An employee's salary is a cost, because the employee is not an owner. A partner is an owner, and an owner's reward for working is a share of the profit, whatever the agreement calls it. The same goes for a bonus to a managing partner.\n\nThree items that sound alike, and what each does to net income:\n\n- **Salary allowance to a partner:** no effect.\n- **Interest allowance on a partner's capital:** no effect.\n- **Interest on a loan from a partner:** an expense, because the partner is acting as a lender.\n\nAllowances are also not cash payments. They are credited to the partner's capital account. When a partner takes cash, it is a drawing.\n\nOn the exam, first find out whether the question wants net income or one partner's share. The allowances are ignored for the first and needed for the second.",
           "followups": [
-            "Is interest on a partner's loan an expense?",
+            "How is a bonus based on net income computed?",
             "What if a partner's relative works as an employee?",
-            "How is the rest of the income divided?"
+            "Are drawings the same as salary allowances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.allowances-not-expenses.card-steps.v1",
+          "id": "far-partnerships.allowances-not-expenses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the operating expenses.** $300,000 - $200,000 = **$100,000**. That is net income.\n2. **Leave the allowances out of it.** They do not appear on the income statement.\n3. **Use them afterward, to divide the income.** $60,000 goes to the partners as salary allowances, and $100,000 - $60,000 = $40,000 is shared in the residual ratio.\n\nThe usual slip is to deduct the allowances and report $40,000. That number has a meaning, but it is the remainder to be shared, not the partnership's net income.",
+          "text": "1. **Subtract the operating expenses.** $300,000 - $200,000 = **$100,000**. This is net income, and it answers the question.\n2. **Leave the allowances out.** The $60,000 does not appear on the income statement, because it is a way of sharing profit among owners.\n3. **Use the allowances afterward, to divide the income.** $60,000 goes to the partners named in the agreement.\n4. **Find what is left to share.** $100,000 - $60,000 = $40,000, divided in the residual ratio.\n5. **Check.** $60,000 + $40,000 = $100,000, so all of the net income has been handed out, and none twice.\n\nAn easy mistake is to deduct the allowances as if they were wages: $300,000 - $200,000 - $60,000 = **$40,000**. That number has a meaning, but it is the remainder to be shared, not the partnership's net income. If the $200,000 of operating expenses already included the $60,000, you would have to add it back.",
           "followups": [
             "What entry records the division of income?",
             "What if net income were only $50,000?",
-            "How is a bonus to a managing partner treated?"
+            "What if there were interest allowances of $15,000 too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.allowances-not-expenses.card-matters.v1",
+          "id": "far-partnerships.allowances-not-expenses.card-matters.v2",
           "preset": "card-matters",
-          "text": "Deducting the allowances would understate net income by $60,000, and a bank might turn down a sound business. The partners could be hurt as well: if the bookkeeper then divided the $40,000 as though the allowances had already been dealt with, whoever earned them might never be credited.\n\nThere is also something for a lender to keep in mind when the figure is right. A corporation deducts its owner-managers' salaries, and a partnership does not. Part of this $100,000 is really pay for the partners' work, so it is not all left over for repaying a loan.",
+          "text": "If the allowances were expenses, the partners could set the business's profit by changing their own agreement. Net income would tell readers about the deal between owners rather than about the business.\n\nSuppose Bear and Polar's partnership earns $100,000 and wants a loan. The bookkeeper deducts $60,000 of partner allowances and reports $40,000. The bank requires at least $75,000 of income for the loan and turns down a business that qualified. Nothing about the business was weak. The number was measuring the wrong thing.\n\nThe partners can be hurt too. Having \"paid\" the allowances as expenses, the bookkeeper divides only the $40,000. If nobody credits the $60,000 to the partners who were promised it, their capital balances come out $60,000 too low between them.\n\nThere is a fair warning on the other side. A corporation deducts what it pays its owner-managers, and a partnership does not. Part of this $100,000 is really pay for the partners' work, and they will likely draw it out to live on. A lender comparing the two kinds of business should adjust for that. It can only do so if the partnership reports net income by the normal rule.",
           "followups": [
             "Do partnerships report income tax expense?",
-            "Are drawings the same as salary allowances?",
+            "Is interest on a partner's loan an expense?",
             "Are allowances given even in a loss year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.allowances-not-expenses.card-plain": 1,
-        "far-partnerships.allowances-not-expenses.card-steps": 1,
-        "far-partnerships.allowances-not-expenses.card-matters": 1
+        "far-partnerships.allowances-not-expenses.card-steps": 3,
+        "far-partnerships.allowances-not-expenses.card-matters": 2,
+        "far-partnerships.allowances-not-expenses.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "9ac4e486c0f4",
       "answers": [
         {
-          "id": "far-partnerships.allowances-exceed-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The agreement promises salaries first, $80,000 in all, but the business earned only $70,000. The promise is still kept in full on paper. Bear is given $50,000 and Polar $30,000, and then the $10,000 that was never earned has to be taken back.\n\nIt is taken back the way any leftover is shared, 60:40, only this time the leftover is negative. So a poor year does not cancel the salary step. It turns the last step from a gain into a loss.",
+          "id": "far-partnerships.allowances-exceed-income.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The agreement promises $80,000 of salaries, but the business earned only $70,000. The rule keeps the promise in full on paper and then takes back what was never earned.\n\n**Allowances come first, always in full.** Salary allowances, and interest on capital if there is any, are credited as agreed. They are not cut down to fit the income.\n\n**The remainder can be negative.** $70,000 - $80,000 leaves a shortfall of $10,000. It is shared in the residual ratio, just as a positive remainder would be. So a poor year does not cancel the salary step. It turns the last step from a gain into a loss.\n\n**The same method works for a net loss.** If the business had lost $20,000, the salaries would still be credited, and the remainder would be a $100,000 loss to share. Bear's share would be $50,000 - $60,000, and Polar's $30,000 - $40,000, so each partner's capital would fall by $10,000.\n\n**When the rule gives way.** The partners can agree to something else, such as allowances only up to the income available. Without such a term, use the steps above.\n\nTwo shortcuts tempt people because each gives shares that add to $70,000. One divides the income in proportion to the salaries. The other skips the salaries and uses the residual ratio on everything. Adding to the right total does not prove that the shares are right. Work through the steps in order, and let the last one be negative.",
           "followups": [
-            "What if the partnership had a net loss?",
-            "Could a partner's share come out negative?",
-            "What if there were interest allowances too?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-partnerships.allowances-exceed-income.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Allocate the salaries in full.** Bear $50,000, Polar $30,000, in total $80,000.\n2. **Find the remainder.** $70,000 - $80,000 = a $10,000 shortfall.\n3. **Share the shortfall 60:40.** Bear $10,000 × 60% = $6,000. Polar $10,000 × 40% = $4,000.\n4. **Subtract.** Bear: $50,000 - $6,000 = **$44,000**. Polar: $30,000 - $4,000 = **$26,000**.\n5. **Check.** $44,000 + $26,000 = $70,000.\n\nThe usual slip is to split the $70,000 in proportion to the salaries, which gives $43,750 and $26,250. Another is to skip the salaries and split it 60:40, $42,000 and $28,000.",
-          "followups": [
-            "What if net income had been $100,000?",
-            "What entry records these shares?",
-            "What if the agreement gave no residual ratio?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-partnerships.allowances-exceed-income.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The total is $70,000 under any method, so the income statement will not reveal a mistake. Only the partners' own balances will. Splitting the income 60:40 would give Bear $42,000 instead of $44,000, moving $2,000 to Polar without either having agreed to it.\n\nThe rule also tells partners what they signed. A salary allowance is not guaranteed money. In a lean year, whoever has the larger residual share gives back the most, so the ratio decides who carries the risk. Someone who joins for the \"salary\" should read that line of the agreement as well.",
-          "followups": [
-            "Why are allowances not an expense?",
-            "What if the agreement is silent about shortfalls?",
+            "What if the agreement gave no residual ratio?",
+            "What would the shares be with a $20,000 net loss?",
             "Does a partner's drawing affect this division?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-partnerships.allowances-exceed-income.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Allocate the salaries in full.** Bear gets $50,000 and Polar $30,000, a total of $80,000. The agreement grants them whatever the income is.\n2. **Find the remainder.** $70,000 - $80,000 = a **$10,000 shortfall**. More has been handed out than was earned.\n3. **Share the shortfall 60:40.** Bear: $10,000 × 60% = $6,000. Polar: $10,000 × 40% = $4,000.\n4. **Subtract it from the salaries.** Bear: $50,000 - $6,000 = **$44,000**. Polar: $30,000 - $4,000 = **$26,000**.\n5. **Check the total.** $44,000 + $26,000 = $70,000, the net income.\n\nAn easy mistake is to divide the $70,000 in proportion to the salaries, 50:30. That gives Bear **$43,750** and Polar $26,250, as though the salaries were the profit ratio. Another is to skip the salaries because there is not enough income to cover them and split the $70,000 60:40. That gives $42,000 and $28,000. Both add to $70,000, so the check in step 5 will not catch either one.",
+          "followups": [
+            "What if net income had been $100,000?",
+            "What entry records these shares?",
+            "What if there were interest allowances too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-partnerships.allowances-exceed-income.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A year in which the allowances are larger than the income is when partners look hardest at the agreement. The rule decides who carries the shortfall.\n\nSuppose the bookkeeper skips the salaries and splits the $70,000 60:40. Bear is credited with $42,000 instead of $44,000, and $2,000 moves to Polar without either having agreed to it. The income statement cannot show the error, because net income is the same. If four lean years are handled that way, Bear is $8,000 short, and finds out only on leaving.\n\nThe rule also tells partners what they signed. A salary allowance is not guaranteed money. Suppose Cub joins a partnership for a \"$40,000 salary\" and a 50% residual share. In a year with no income at all, the allowances to all partners come to $90,000, so the shortfall is $90,000 and Cub bears $45,000 of it. Cub's share for the year is $40,000 - $45,000 = a loss of $5,000. Cub worked for a year, and Cub's capital went down.\n\nAnyone thinking of joining for the salary should read the residual ratio as carefully. It decides who carries the bad years.",
+          "followups": [
+            "Can a partner's capital account become negative this way?",
+            "Why are allowances not an expense?",
+            "How does a loss change the partners' tax returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.allowances-exceed-income.card-plain": 1,
-        "far-partnerships.allowances-exceed-income.card-steps": 1,
-        "far-partnerships.allowances-exceed-income.card-matters": 1
+        "far-partnerships.allowances-exceed-income.card-steps": 3,
+        "far-partnerships.allowances-exceed-income.card-matters": 2,
+        "far-partnerships.allowances-exceed-income.card-detail": 2
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "46b6af4b74dd",
       "answers": [
         {
-          "id": "far-partnerships.weighted-average-capital.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money earns interest for as long as it is there. Polar had $100,000 working in the business for the first half of the year and $140,000 for the second half. Halfway between the two is $120,000, because each balance was there for the same length of time.\n\nA savings account works the same way. If you deposit $40,000 on July 1, the bank does not pay you a full year's interest on it. It does not ignore it either.",
+          "id": "far-partnerships.weighted-average-capital.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Many agreements pay partners a return on the money they leave in the business before the rest of the income is shared. If balances change during the year, the agreement has to say which balance counts. A weighted average is the most even-handed choice, because it pays for how much was there and for how long.\n\n**How it works.** List each balance during the year. Multiply each one by the fraction of the year it lasted. Add the results. The fractions must add to one whole year.\n\n**Weight balances, not changes.** After July 1, the balance is $140,000, the old money and the new. Using $40,000 for the second half would pretend that the first $100,000 had left.\n\n**Withdrawals of capital count too.** If Polar took money out on October 1, a third balance would run from then to the year-end.\n\n**What else could an agreement use?** Beginning capital ignores Polar's addition. Ending capital counts it as if it had been there all year. Each gives a different allowance, so read the term the question states.\n\nThe result, $12,000, is an **allowance**. It is a step in dividing net income, not an expense, and it is given in full even when income is too small to cover it.\n\nA quick sense check helps on the exam. The average must fall between the lowest balance and the highest. An answer below $100,000 or above $140,000 has gone wrong somewhere.",
           "followups": [
-            "What if Polar had added the money on October 1?",
             "What if Polar also withdrew capital during the year?",
-            "Is this interest an expense of the partnership?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-partnerships.weighted-average-capital.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **List each balance and how long it lasted.** $100,000 for January through June, 6 months. $140,000 for July through December, 6 months.\n2. **Weight them.** $100,000 × 6/12 = $50,000. $140,000 × 6/12 = $70,000.\n3. **Add.** $50,000 + $70,000 = $120,000.\n4. **Apply the rate.** $120,000 × 10% = **$12,000**.\n\nYou can check it another way: $100,000 for the full year + $40,000 for half a year = $120,000.\n\nThe usual slip is to weight the $40,000 addition as if it were the second balance, for an average of only $70,000. After July 1, the balance is the whole $140,000.",
-          "followups": [
-            "What would interest on beginning capital be?",
-            "What if a $20,000 withdrawal followed on October 1?",
+            "How does a loan from a partner earn interest?",
             "What happens to income left after the interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.weighted-average-capital.card-matters.v1",
+          "id": "far-partnerships.weighted-average-capital.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **List each balance and how long it lasted.** $100,000 from January through June, 6 months. $140,000 from July through December, 6 months.\n2. **Weight each one by its share of the year.** $100,000 × 6/12 = $50,000. $140,000 × 6/12 = $70,000.\n3. **Add them.** $50,000 + $70,000 = **$120,000** of weighted-average capital.\n4. **Apply the rate.** $120,000 × 10% = **$12,000**.\n5. **Check it another way.** The $100,000 was there all year, and the extra $40,000 for half of it: $100,000 + ($40,000 × 6/12) = $120,000.\n\nAn easy mistake is to weight the $40,000 addition as if it were the second balance: $50,000 + $20,000 = $70,000, for an allowance of only **$7,000**. After July 1 the balance is the whole $140,000. Two others skip the weighting altogether. Beginning capital gives $10,000, and ending capital gives $14,000.",
+          "followups": [
+            "What if Polar had added the money on October 1?",
+            "What if a $20,000 withdrawal followed on October 1?",
+            "Is this interest an expense of the partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-partnerships.weighted-average-capital.card-matters.v2",
           "preset": "card-matters",
-          "text": "Interest on capital comes out of a fixed amount of income, so every extra dollar for one partner is taken from the others. If the allowance were based on the ending balance, a partner could deposit money on December 30, collect a full year's allowance on it, and withdraw it in January. Here, using $140,000 would give Polar $14,000 instead of $12,000.\n\nUsing only the beginning balance is unfair the other way. Polar's $40,000 helped the business for six months and would earn nothing. Weighting by time pays for what each partner actually left in, and for how long.",
+          "text": "Interest on capital comes out of a fixed amount of income, so every extra dollar for one partner is taken from the others. The way the balance is measured decides who gains.\n\nSuppose Panda and Koala have an agreement that pays 10% on **ending** capital. Panda's balance is $100,000 all year. On December 30, Panda deposits $200,000, and in January takes it out again. The allowance is $300,000 × 10% = $30,000, although the extra money was in the business for two days. With a weighted average, Panda would get only a little over $10,000. Nearly $20,000 more comes off the top for Panda before anything is shared with Koala, and the business never really used the money.\n\n**Beginning** capital fails the other way. A partner who adds $40,000 on January 2 to help the business through a hard year earns nothing on it for nearly twelve months. The next time cash is short, that partner may choose to wait, and the business has to borrow from a bank instead.\n\nWeighting by time removes both problems. It pays partners for money the business could really use, for as long as it could use it, so no one gains by moving cash around a deadline.",
           "followups": [
             "What are the other steps in dividing income?",
             "What if the agreement does not mention interest?",
-            "How does a loan from a partner earn interest?"
+            "How is a managing partner's bonus computed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.weighted-average-capital.card-plain": 1,
-        "far-partnerships.weighted-average-capital.card-steps": 1,
-        "far-partnerships.weighted-average-capital.card-matters": 1
+        "far-partnerships.weighted-average-capital.card-steps": 3,
+        "far-partnerships.weighted-average-capital.card-matters": 2,
+        "far-partnerships.weighted-average-capital.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "d12a5de48db3",
       "answers": [
         {
-          "id": "far-partnerships.buying-partners-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When you sell your shares of a public company, the company does not receive a cent. It only changes the name on its list of owners.\n\nThe same thing has happened here. Cub and Grizzly struck a deal between themselves, and Cub paid Grizzly. The partnership has the same cash, buildings, and debts as it had yesterday. All it needs to do is take Grizzly's $35,000 stake and put Cub's name on it. Whether Cub paid a high price or a low one is their business, not the partnership's.",
+          "id": "far-partnerships.buying-partners-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When you sell shares of a public company to another investor, the company does not receive a cent. It only changes the name on its list of owners. The same has happened here.\n\n**Who paid whom.** Cub paid Grizzly, one person to another. The partnership's cash, buildings, and debts are what they were the day before. So nothing on the partnership's books changes except whose name is on the $35,000.\n\n**Why book value.** The entry moves the balance in Grizzly's account, all of it or the part that was sold. The $50,000 price tells what the two of them thought the stake was worth. It is not a transaction of the partnership, so there is no asset, gain, or goodwill to record.\n\n**What does not change.** Total capital is the same, and so are the other partners' balances. Any gain or loss on the sale is Grizzly's own.\n\n**The other way in.** If Cub had paid the money **to the partnership** for a new interest, total assets and capital would rise. Then the bonus or goodwill method would deal with any difference between the payment and the share received.\n\nSo the first thing to settle in any admission question is where the cash went. The words \"pays Grizzly\" or \"buys from an existing partner\" mean a simple transfer. \"Contributes\" or \"invests in the partnership\" means a computation. The price is the distractor in the first case and the starting point in the second.",
           "followups": [
-            "What if Cub had paid the partnership instead?",
-            "Does Grizzly have a gain?",
-            "Do the other partners' capital balances change?"
+            "What if Cub bought only half of Grizzly's interest?",
+            "What if the partnership itself bought Grizzly out?",
+            "When does admitting a partner create goodwill?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.buying-partners-interest.card-example.v1",
+          "id": "far-partnerships.buying-partners-interest.card-example.v2",
           "preset": "card-example",
-          "text": "Koala has a $60,000 capital balance in a partnership. Panda buys half of Koala's interest and pays Koala $20,000, less than its book value.\n\n```journal\nDr. Koala, Capital[e] 30,000\nCr. Panda, Capital[e] 30,000\n```\n\nThe $20,000 does not appear anywhere on the partnership's books. Koala's $10,000 shortfall is Koala's own loss, and total partnership capital is the same as before.\n\nHad Panda paid $50,000 for the same half, the entry would be identical.",
+          "text": "Koala has a $60,000 capital balance in a partnership whose total capital is $200,000. Panda buys half of Koala's interest and pays Koala $20,000.\n\n1. **Where did the cash go?** To Koala personally. The partnership received nothing.\n2. **What was sold?** Half of Koala's balance: $60,000 × 1/2 = $30,000.\n3. **Record the transfer at book value:**\n\n```journal\nDr. Koala, Capital[e] 30,000\nCr. Panda, Capital[e] 30,000\n```\n\n4. **Check the total.** Koala has $30,000 and Panda $30,000 where Koala had $60,000. Total capital is still $200,000.\n\nThe $20,000 price appears nowhere on the partnership's books. The $10,000 difference is Koala's own loss.\n\n**Change one fact.** Panda contributes the $20,000 to the partnership instead, for a 10% interest under the bonus method. Now total capital rises to $220,000, and Panda's share is $22,000. The extra $2,000 is a bonus to Panda from the other partners. The cash is the same amount, but this time the business received it.",
           "followups": [
+            "What if Panda had paid Koala $50,000?",
             "What if Panda bought all of Koala's interest?",
-            "What if Panda contributed $20,000 to the partnership?",
-            "What is Koala's balance after the sale?"
+            "How would the $2,000 bonus be shared?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.buying-partners-interest.card-matters.v1",
+          "id": "far-partnerships.buying-partners-interest.card-matters.v3",
           "preset": "card-matters",
-          "text": "Treating the price as money received by the business would put $50,000 of cash on the balance sheet that is not in its bank account. A lender would be counting on money sitting in Grizzly's pocket.\n\nCrediting Cub with $50,000 rather than $35,000 is a quieter mistake. The extra $15,000 has to come from somewhere, either from an invented asset or from the other partners' capital. Cub should also know this before paying: the high price bought a $35,000 claim on the business, and that is the balance that counts if it is liquidated.",
+          "text": "The partnership's books should show what the partnership has. A deal between two people, however large, does not add to it.\n\nSuppose the bookkeeper hears that Cub paid $50,000 and debits cash for it. The balance sheet now shows $50,000 that is not in the bank. A supplier who checks the statements ships goods on credit, counting on cash that is sitting in Grizzly's own account. The partnership then cannot pay.\n\nCrediting Cub with $50,000 rather than $35,000 is a quieter mistake. The extra $15,000 has to come from somewhere. Either the partnership invents an asset, or it takes the amount from the other partners, who were not part of the deal. If it comes from them, partners who did nothing have lost $15,000 of capital.\n\nThe rule carries a warning for Cub as well. The high price bought a claim of $35,000. If the partnership were liquidated soon and its assets brought their book values, Cub would receive $35,000 and be out $15,000. The bet pays off only if the business is worth more than its books say. A buyer who understands the entry knows that before paying, not after.",
           "followups": [
-            "When does admitting a partner increase total assets?",
             "How are partners paid in a liquidation?",
-            "What if a partner is bought out with partnership cash?"
+            "What happens when assets are worth more than book value?",
+            "What if Cub had paid less than $35,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.buying-partners-interest.card-plain": 1,
-        "far-partnerships.buying-partners-interest.card-example": 1,
-        "far-partnerships.buying-partners-interest.card-matters": 1
+        "far-partnerships.buying-partners-interest.card-example": 2,
+        "far-partnerships.buying-partners-interest.card-matters": 3,
+        "far-partnerships.buying-partners-interest.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "973a968af089",
       "answers": [
         {
-          "id": "far-partnerships.bonus-vs-goodwill-method.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A newcomer pays more, or less, than the share they receive is worth on the books. Something has to explain the gap, and there are two ways to do it.\n\nThe bonus method says: the pot is what it is. We will only move some of it from one partner to another.\n\nThe goodwill method says: the pot must hold something that we never listed, or nobody would pay that price. We will add it to the books, and everyone's balance will then match the deal.",
+          "id": "far-partnerships.bonus-vs-goodwill-method.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A newcomer often pays more, or less, than the share received is worth on the books. The two methods explain that gap in different ways.\n\n**The bonus method leaves the total alone.** Total capital is the old capital plus the new cash. The newcomer is credited with the agreed percentage of that total. Any difference from the amount paid is moved between the newcomer and the old partners, whose part is shared in their profit-and-loss ratio.\n\n**The goodwill method changes the total.** It reads the price as evidence of what the whole business is worth. Total capital is raised to that implied value, and the difference is recorded as goodwill.\n\n**Who benefits is the same under both:**\n\n- The newcomer pays **more** than the book value of the share: the old partners get the bonus or the goodwill.\n- The newcomer pays **less**: the newcomer gets it. For the goodwill method, the value of the business is then worked out from the old partners' capital, not from the newcomer's payment.\n\n**If the payment equals the book value**, there is no gap, and the two give the same entry.\n\nThe newcomer ends up with the agreed percentage of total capital either way. What differs is the size of the total.\n\nMany accountants prefer the bonus method. Recording goodwill that was not purchased in a business combination goes against what GAAP otherwise allows. On the exam, use the one that the question names.",
           "followups": [
-            "When does the new partner receive the bonus?",
-            "How is the implied value calculated?",
-            "Why do many accountants prefer the bonus method?"
+            "How is the implied value of the business calculated?",
+            "Can the partners revalue land instead?",
+            "How do the two methods work when a partner leaves?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-vs-goodwill-method.card-example.v1",
+          "id": "far-partnerships.bonus-vs-goodwill-method.card-example.v2",
           "preset": "card-example",
-          "text": "Bear and Polar, who share profits equally, have total capital of $120,000. Kodiak contributes $60,000 for a 25% interest.\n\n| | Bonus | Goodwill |\n|---|---:|---:|\n| Total capital | $180,000 | $240,000 |\n| Kodiak | $45,000 | $60,000 |\n| Bear and Polar together | $135,000 | $180,000 |\n| Goodwill recorded | $0 | $60,000 |\n\nUnder the bonus method, Bear and Polar gain $15,000 out of Kodiak's payment. Under the goodwill method, $60,000 ÷ 25% = $240,000 is the implied value, and the missing $60,000 is goodwill credited to them. Kodiak owns 25% of the total in both.",
+          "text": "Bear and Polar share profits equally and have total capital of $120,000. Kodiak contributes $60,000 for a 25% interest.\n\n1. **Bonus method.** Total capital is $120,000 + $60,000 = $180,000. Kodiak gets 25%, or $45,000. The other $15,000 is a bonus to Bear and Polar, $7,500 each.\n2. **Goodwill method.** $60,000 ÷ 25% = $240,000 is the implied value. Recorded capital would be $180,000, so goodwill is $60,000, credited to Bear and Polar, $30,000 each. Kodiak gets the full $60,000.\n\n| | Bonus | Goodwill |\n|---|---:|---:|\n| Kodiak | $45,000 | $60,000 |\n| Bear and Polar | 135,000 | 180,000 |\n| **Total capital** | **$180,000** | **$240,000** |\n\nKodiak owns 25% of the total in both columns.\n\n**Change one fact.** Kodiak contributes $40,000 instead. Total capital is $160,000, and 25% of it is exactly $40,000. There is no gap to explain, so there is no bonus and no goodwill, and both methods give the same entry.",
           "followups": [
-            "What entries record each method?",
             "What if Kodiak had paid only $30,000?",
-            "What if Kodiak had paid exactly book value?"
+            "What are the full entries under each method?",
+            "What if Bear and Polar shared profits 70:30?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-vs-goodwill-method.card-matters.v2",
+          "id": "far-partnerships.bonus-vs-goodwill-method.card-matters.v3",
           "preset": "card-matters",
-          "text": "The goodwill method makes the business look bigger without a single new customer. Assets and capital rise by an amount worked out from one person's price for a small share, and a lender who does not look closely may think that there is more behind the loan. GAAP does not otherwise let a business record goodwill that it built itself, which is why many accountants prefer the bonus method.\n\nFor the partners, the choice sets their opening balances. If capital is $120,000 and a newcomer pays $60,000 for 25%, the bonus method credits $45,000 (25% × $180,000). The goodwill method credits $60,000.",
+          "text": "The choice between the two changes how big the business looks and how much each partner starts with.\n\nSuppose Panda contributes $200,000 for a 20% interest in a partnership with capital of $400,000. Under the bonus method, total capital is $600,000. Under the goodwill method, $200,000 ÷ 20% = $1,000,000 is the implied value, so $400,000 of goodwill appears and total capital is $1,000,000. Not one new customer has come in. A lender who looks at total assets without asking what is in them may lend far more in the second case, against an asset that cannot be sold to repay the loan. The $400,000 rests on what one person was willing to pay for a fifth.\n\nFor the partners, the choice sets their opening balances. Panda starts with $120,000 under the first method and $200,000 under the second. If the goodwill is later written off as worthless, the loss is shared among all the partners in the profit-and-loss ratio. Panda would then bear part of it, although none of the goodwill was credited to Panda.\n\nSo the method belongs in the agreement, before anyone pays. Partners who have not discussed it may find out only at the first closing what the price really bought.",
           "followups": [
-            "Who receives the goodwill when a newcomer overpays?",
-            "Can assets be revalued instead?",
-            "Are both methods used when a partner withdraws?"
+            "Why do many accountants prefer the bonus method?",
+            "Who receives goodwill when a newcomer pays too little?",
+            "Does either method affect net income?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "far-partnerships.bonus-vs-goodwill-method.card-plain": 1,
-        "far-partnerships.bonus-vs-goodwill-method.card-example": 1,
-        "far-partnerships.bonus-vs-goodwill-method.card-matters": 2
+        "far-partnerships.bonus-vs-goodwill-method.card-example": 2,
+        "far-partnerships.bonus-vs-goodwill-method.card-matters": 3,
+        "far-partnerships.bonus-vs-goodwill-method.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "598fe787a1e0",
       "answers": [
         {
-          "id": "far-partnerships.bonus-method-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Cub puts $90,000 into a pot that already holds $150,000. The pot is now $240,000, and Cub owns a quarter of it: $60,000.\n\nSo Cub paid $90,000 for a $60,000 stake. Why would anyone do that? Perhaps the business has a good name or loyal customers that the books do not show. The extra $30,000 is what Cub paid to get in, and it goes to the two people who built the place. No one hands them cash. Their share of the pot simply grows.",
+          "id": "far-partnerships.bonus-method-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cub puts $90,000 into a partnership that already holds $150,000. Total capital is now $240,000, and Cub owns a quarter of it, $60,000. So Cub paid $90,000 for a $60,000 balance.\n\n**Why would anyone do that?** The books may leave out things of value: a good name, loyal customers, or land recorded at an old cost. Cub is paying for those as well as for the recorded assets.\n\n**Where the extra goes.** The $30,000 belongs to the people who built the business. No one hands them cash. Their capital accounts grow, in their profit-and-loss ratio. If Bear and Polar shared 60:40 instead of equally, Bear would get $18,000 and Polar $12,000.\n\n**What the bonus is not.** It is not income, so nothing goes through the income statement. It is also not goodwill. Total capital rises only by the cash that came in.\n\n**When it runs the other way.** If Cub had contributed less than the book value of the share, the bonus would go **to Cub**. Bear and Polar's accounts would be debited, again in their profit-and-loss ratio.\n\nTwo details decide many questions on this. The percentage applies to capital **after** the contribution, because Cub's own money is part of what Cub owns a quarter of. And the bonus is shared by the old partners' profit-and-loss ratio, not by their capital balances, which a question may also give you.",
           "followups": [
-            "What if Bear and Polar did not share equally?",
-            "What if Cub had contributed only $30,000?",
-            "Is the bonus income to Bear and Polar?"
+            "What contribution would make the bonus zero?",
+            "What if the assets were revalued first?",
+            "Does Cub's 25% also set the profit share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-method-computation.card-steps.v1",
+          "id": "far-partnerships.bonus-method-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total capital after the contribution.** $150,000 + $90,000 = $240,000.\n2. **Find Cub's share.** $240,000 × 25% = **$60,000**.\n3. **Find the bonus.** $90,000 - $60,000 = $30,000.\n4. **Share it in the old partners' profit ratio.** They are equal: $30,000 ÷ 2 = **$15,000 each**.\n5. **Check.** Bear and Polar now have $150,000 + $30,000 = $180,000, and $180,000 + $60,000 = $240,000.\n\nThe usual slip is to take 25% of the old $150,000, which gives $37,500. Cub's own money is part of the pot that Cub owns a quarter of.",
+          "text": "1. **Find total capital after the contribution.** $150,000 + $90,000 = $240,000. Cub's own money counts, because Cub now owns part of it.\n2. **Find Cub's share.** $240,000 × 25% = **$60,000**. This is the credit to Cub's capital.\n3. **Find the bonus.** $90,000 paid - $60,000 received = $30,000. Cub paid more, so it goes to the old partners.\n4. **Share it in the old partners' profit-and-loss ratio.** They share equally: $30,000 ÷ 2 = **$15,000 each**.\n5. **Check.** Bear and Polar now have $150,000 + $30,000 = $180,000, and $180,000 + $60,000 = $240,000.\n\nAn easy mistake is to take 25% of the old $150,000, which gives Cub only **$37,500** and a bonus of $52,500. The entry still balances, so check that the new partner's capital really is 25% of the new total: $37,500 ÷ $240,000 is less than 16%.",
           "followups": [
             "How would the goodwill method treat these facts?",
-            "What contribution would make the bonus zero?",
-            "What if the assets were revalued first?"
+            "What if Cub had contributed only $30,000?",
+            "What if Bear and Polar shared profits 2:1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-method-computation.card-matters.v2",
+          "id": "far-partnerships.bonus-method-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Taking 25% of the old $150,000 would credit Cub with $37,500 instead of $60,000 and hand the other $22,500 to Bear and Polar. Cash and total capital would both be right, so the balance sheet would raise no alarm. Cub would find out on leaving the partnership, or when it was liquidated.\n\nEven the right answer deserves a careful look from Cub. A $90,000 payment becomes a $60,000 claim on the first day. It pays off only if the business really is worth more than its books show and the profits prove it.",
+          "text": "A new partner's opening balance is hard to argue about later, because the cash and the total both look right whatever was done.\n\nSuppose the bookkeeper takes 25% of the old capital and credits Cub with $37,500. Bear and Polar share the other $52,500. Cash is up by $90,000 and total capital is $240,000, so the balance sheet raises no alarm. Three years later Cub leaves and is paid the balance in the account. Cub has lost $22,500 to the other two because of one wrong base.\n\nEven the right answer deserves a careful look before Cub signs. A $90,000 payment becomes a $60,000 claim on the first day. If the business were closed soon after and its assets brought their book values, Cub would go home with $60,000. The price makes sense only if the partnership is worth more than its books show, and if Cub's share of future profits brings that value out.\n\nBear and Polar should look too. They gained $15,000 each without receiving any cash, and it came from Cub's expectations. If the profits disappoint, the newest partner has the best reason to feel misled. Seeing the bonus in the entry makes all three talk about it first.",
           "followups": [
             "When would the new partner receive a bonus instead?",
-            "Does Cub's 25% also set the profit share?",
-            "What does Cub receive if the business is liquidated?"
+            "What does Cub receive if the business is liquidated?",
+            "Is the bonus income to Bear and Polar?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "far-partnerships.bonus-method-computation.card-plain": 1,
-        "far-partnerships.bonus-method-computation.card-steps": 1,
-        "far-partnerships.bonus-method-computation.card-matters": 2
+        "far-partnerships.bonus-method-computation.card-steps": 3,
+        "far-partnerships.bonus-method-computation.card-matters": 3,
+        "far-partnerships.bonus-method-computation.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "84c4c651ddf7",
       "answers": [
         {
-          "id": "far-partnerships.goodwill-to-existing-partners.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If someone pays $100,000 for a fifth of a business, they are telling you what they think the whole of it is worth: five times as much, $500,000.\n\nLook at the books, though, and even with the new money in, there is only $400,000. The other $100,000 must be something that the books never listed, such as a reputation or loyal customers. Panda did not bring that. It was there already, built by the old partners, so it is added to the books and credited to them.",
+          "id": "far-partnerships.goodwill-to-existing-partners.card-detail.v1",
+          "preset": "card-detail",
+          "text": "If someone pays $100,000 for a fifth of a business, the price says what that person thinks the whole is worth: five times as much, $500,000. The books show only $400,000, even with the new money in. The goodwill method takes the price at its word and records the missing $100,000.\n\n**Why the old partners get it.** Panda did not bring the extra value. It was there already: a reputation, loyal customers, a good location. The partners who built the business earned it, so it is credited to them in their profit-and-loss ratio. Panda is credited with exactly the $100,000 paid.\n\n**When the goodwill goes to the newcomer.** If the payment is **less** than the book value of the share, the newcomer is thought to bring something of value. Then the old partners' capital is the basis. For example, $300,000 for the remaining 80% would imply a total of $375,000, and the newcomer's share of 20% would be $75,000. Whatever part of the $75,000 was not paid in cash is goodwill credited to the newcomer.\n\n**How to tell which case you have.** Compare the payment with the percentage times total capital after the contribution. Here that is $400,000 × 20% = $80,000, and Panda paid $100,000, which is more.\n\nGAAP does not otherwise allow goodwill that was not bought in a business combination, so use this method when the question names it.",
           "followups": [
-            "When would goodwill go to the new partner?",
-            "What entries record this admission?",
-            "How is this different from buying a business?"
+            "How would the bonus method handle these facts?",
+            "What is an asset revaluation before admission?",
+            "What happens if this goodwill later proves worthless?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.goodwill-to-existing-partners.card-steps.v1",
+          "id": "far-partnerships.goodwill-to-existing-partners.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the implied value of the whole.** $100,000 ÷ 20% = $500,000.\n2. **Find the capital on the books, with Panda's money.** $300,000 + $100,000 = $400,000.\n3. **Find the gap.** $500,000 - $400,000 = **$100,000** of goodwill.\n4. **Decide who gets it.** Panda paid $100,000 for a share with a book value of $400,000 × 20% = $80,000. A newcomer who pays more shows that the old partners built something, so it is credited to **them**.\n5. **Check.** Panda's $100,000 is 20% of $500,000.\n\nThe usual slip is to compare $500,000 with the old $300,000, which gives $200,000 and counts Panda's cash as goodwill.",
+          "text": "1. **Find the implied value of the whole.** Panda's $100,000 buys 20%, so $100,000 ÷ 20% = $500,000.\n2. **Find the capital on the books with Panda's money in it.** $300,000 + $100,000 = $400,000.\n3. **Find the gap.** $500,000 - $400,000 = **$100,000** of goodwill.\n4. **Decide who gets it.** The book value of Panda's share is $400,000 × 20% = $80,000. Panda paid more, so the **existing partners** are credited, in their profit-and-loss ratio.\n5. **Check.** The old partners now have $300,000 + $100,000 = $400,000, and Panda has $100,000. Panda's share is $100,000 ÷ $500,000 = 20%, as agreed.\n\nAn easy mistake is to compare the implied value with the old capital: $500,000 - $300,000 = **$200,000**. That counts Panda's cash as goodwill. The check catches it, since total capital would then be $600,000 and Panda's $100,000 would be less than 17% of it.",
           "followups": [
-            "What would the bonus method give here?",
-            "How is the goodwill split between old partners?",
-            "What if Panda had paid only $60,000?"
+            "What are the two journal entries?",
+            "What if Panda had paid only $60,000?",
+            "How is the goodwill split if they share 3:1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.goodwill-to-existing-partners.card-matters.v2",
+          "id": "far-partnerships.goodwill-to-existing-partners.card-matters.v3",
           "preset": "card-matters",
-          "text": "One person's price for a fifth of the business has just added $100,000 to its assets. If Panda was too hopeful, the whole balance sheet now shares that hope. A lender should ask what is behind the figure before counting it, since goodwill cannot be sold to repay a loan.\n\nGiving the goodwill to the wrong side is just as serious. Crediting it to Panda would double a newcomer's balance and leave the people who built the business with nothing for it. Panda paid $100,000 for a fifth of $400,000, or $80,000, so the others brought the extra value.",
+          "text": "The method turns one person's price for a small share into an asset of the whole business. That can be useful to partners and misleading to everyone else.\n\nSuppose Panda was too hopeful, and the business is really worth $400,000. The balance sheet shows $500,000, with $100,000 of goodwill that rests on Panda's hopes. A bank that lends up to half of total capital offers $250,000 instead of $200,000. If the business fails, the equipment and receivables can be sold. The goodwill brings nothing, and the bank is short.\n\nCrediting the wrong side does harm among the partners. Suppose the bookkeeper gives the $100,000 of goodwill to Panda. Panda's balance becomes $200,000 for a $100,000 payment, and the people who built the business get nothing for it. Panda would hold 40% of total capital after agreeing to 20%. At a liquidation, where cash follows capital balances, that difference would be paid out in real money.\n\nA reader who sees goodwill in a partnership's statements should ask how it got there. If no business was bought, the answer is probably that someone joined or left, and the figure is an opinion about value.",
           "followups": [
             "Does GAAP normally allow internally built goodwill?",
-            "Which method keeps total capital lower?",
-            "What is an asset revaluation before admission?"
+            "When would goodwill go to the new partner?",
+            "Which method keeps total capital lower?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "far-partnerships.goodwill-to-existing-partners.card-plain": 1,
-        "far-partnerships.goodwill-to-existing-partners.card-steps": 1,
-        "far-partnerships.goodwill-to-existing-partners.card-matters": 2
+        "far-partnerships.goodwill-to-existing-partners.card-steps": 3,
+        "far-partnerships.goodwill-to-existing-partners.card-matters": 3,
+        "far-partnerships.goodwill-to-existing-partners.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "600115c0d31d",
       "answers": [
         {
-          "id": "far-partnerships.withdrawal-bonus-method.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On the books, the partnership owes Grizzly $60,000. It pays $72,000 instead, perhaps because Grizzly's stake is really worth more, or because the others want a quick and friendly ending.\n\nThe other $12,000 has to come from someone, and the only people left are Bear and Polar. They share it in the way they share everything else, two parts for Bear and one for Polar. The extra is a price paid by the partners who stay to the one who leaves. It is not an expense of the business.",
+          "id": "far-partnerships.withdrawal-bonus-method.card-detail.v1",
+          "preset": "card-detail",
+          "text": "On the books, the partnership owes Grizzly $60,000. It pays $72,000, perhaps because Grizzly's stake is really worth more than its book value, or because the others want a quick and friendly ending. The bonus method asks only one thing: who bears the other $12,000?\n\n**The partners who stay bear it.** The payment takes $72,000 out of the partnership, but Grizzly's account can supply only $60,000. The rest has to reduce someone's capital, and Bear and Polar are the only ones left.\n\n**They share it in their own profit-and-loss ratio.** Among the three partners, the ratio is 2:1:1. Without Grizzly it is 2:1, or two-thirds and one-third. Grizzly's part drops out, because a partner does not help pay for a bonus to that same partner.\n\n**It is not an expense.** A deal between owners changes their capital, not the income of the business.\n\n**If Grizzly accepts less than $60,000**, the bonus runs the other way. Bear and Polar's accounts are credited with the difference, 2:1.\n\n**The goodwill method would treat the $12,000 differently.** It is Grizzly's one-fourth share of unrecorded goodwill, which implies $48,000 in total. The partnership would record all $48,000 in the three partners' accounts and then pay Grizzly the full balance of $72,000.\n\nOn the exam, check which method is named and then which partners are in the ratio.",
           "followups": [
-            "What if Grizzly had accepted $50,000?",
-            "How would the goodwill method treat this?",
-            "What ratio do Bear and Polar use afterward?"
+            "What happens to total capital under each method?",
+            "What ratio do Bear and Polar use for later profits?",
+            "Can a partner's withdrawal end the partnership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.withdrawal-bonus-method.card-steps.v1",
+          "id": "far-partnerships.withdrawal-bonus-method.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess.** $72,000 - $60,000 = $12,000.\n2. **Set the ratio among those who stay.** Without Grizzly, 2:1:1 becomes 2:1, or three parts.\n3. **Share the excess.** Bear: $12,000 × 2/3 = **$8,000**. Polar: $12,000 × 1/3 = **$4,000**.\n4. **Check the entry.** Debits of $60,000 + $8,000 + $4,000 = $72,000, the cash paid.\n\nThe usual slip is to keep using four parts: $12,000 × 2/4 = $6,000 and $12,000 × 1/4 = $3,000. That leaves $3,000 charged to nobody, and the entry does not balance.",
+          "text": "1. **Find the excess.** Grizzly is paid more than the balance in the account: $72,000 - $60,000 = **$12,000**.\n2. **Set the ratio among those who stay.** Without Grizzly, 2:1:1 becomes 2:1, which is three parts in all.\n3. **Share the excess.** Bear: $12,000 × 2/3 = **$8,000**. Polar: $12,000 × 1/3 = **$4,000**.\n4. **Close Grizzly's account.** Debit Grizzly's capital for the full $60,000, so that it ends at zero.\n5. **Check the entry.** Debits of $60,000 + $8,000 + $4,000 = $72,000, the cash paid.\n\nAn easy mistake is to keep Grizzly in the ratio and use four parts: Bear $12,000 × 2/4 = **$6,000** and Polar $12,000 × 1/4 = **$3,000**. That charges only $9,000, leaves $3,000 with nobody to bear it, and the entry does not balance. Another is to split the $12,000 equally, $6,000 each, which does balance and is still wrong.",
           "followups": [
-            "What would implied goodwill be under the other method?",
-            "What if Grizzly were paid exactly $60,000?",
+            "What if Grizzly had accepted $50,000?",
+            "How would the goodwill method compute this?",
             "What if Cub bought Grizzly's interest instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.withdrawal-bonus-method.card-matters.v1",
+          "id": "far-partnerships.withdrawal-bonus-method.card-matters.v2",
           "preset": "card-matters",
-          "text": "Bear and Polar should see that they are paying for this. Agreeing to a generous exit takes $8,000 from one and $4,000 from the other, in capital they would otherwise have been able to claim later.\n\nIf the bookkeeper called the $12,000 an expense, net income would be understated, and a year of ordinary business would look weak because of a deal between owners. Creditors have an interest too, since $72,000 of cash has left the partnership while its debts are the same. Whoever lends to it next should look at the capital that remains.",
+          "text": "A generous exit feels like something \"the business\" pays for. The entry shows that the partners who stay are paying, and how much each one gives up.\n\nSuppose Koala leaves a partnership with Panda and Cub and is paid $150,000 for a $90,000 balance. Panda and Cub share profits 3:1, so the $60,000 bonus costs Panda $45,000 and Cub $15,000 of capital. If the partnership were liquidated the next year, that is how much less each would take home. Panda and Cub should know this before they agree on the price.\n\nRecording the $60,000 as an expense would hide it. Net income would be $60,000 lower, and a year of ordinary business would look weak because of a deal between owners. A bank might refuse to renew a loan for a business that was doing well. And if the expense were shared among all three partners, Koala would help to pay for Koala's own bonus.\n\nCreditors have an interest too. The partnership has $150,000 less cash and exactly the same debts. Total capital has fallen by the whole $150,000. Whoever lends to it next should look at the capital that remains, not at last year's figure.",
           "followups": [
-            "Can a partner's withdrawal end the partnership?",
-            "How does the goodwill method change total capital?",
-            "Is this the same as an ordinary drawing?"
+            "How does a withdrawal differ from an ordinary drawing?",
+            "Why might partners pay more than book value?",
+            "What would happen to assets if the goodwill method were used?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.withdrawal-bonus-method.card-plain": 1,
-        "far-partnerships.withdrawal-bonus-method.card-steps": 1,
-        "far-partnerships.withdrawal-bonus-method.card-matters": 1
+        "far-partnerships.withdrawal-bonus-method.card-steps": 3,
+        "far-partnerships.withdrawal-bonus-method.card-matters": 2,
+        "far-partnerships.withdrawal-bonus-method.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "c3655fb3120e",
       "answers": [
         {
-          "id": "far-partnerships.liquidation-steps.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Closing down raises three questions, and each has its own answer.\n\n**Who bears the loss when things are sold cheaply?** All the partners, in the ratio they share profits and losses.\n\n**Who is paid first?** The outside creditors. They were promised their money whether the business did well or not.\n\n**Who gets what is left?** Each partner receives their own balance. By then the losses have been charged, so each balance is exactly what that partner is still owed.\n\nThe profit ratio has finished its work by the last step. Using it again would ignore how much each partner put in.",
+          "id": "far-partnerships.liquidation-steps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each step answers its own question, and the order protects the people with the strongest claim.\n\n1. **Sell the noncash assets.** Until they are cash, no one knows what there is to share.\n2. **Allocate the gains or losses.** Who bears it when things sell for less than their book value? All the partners, in the profit-and-loss ratio, as with any other gain or loss of the business. It has to be done before anyone is paid, so that every balance is up to date.\n3. **Pay outside creditors.** They were promised their money whether the business did well or not, so they come before the owners.\n4. **Pay the partners by their capital balances.** Once the losses have been charged, each balance is exactly what that partner is still owed.\n\n**Why the ratio stops at step 2.** The profit-and-loss ratio says how partners share results. It says nothing about how much each put in or left in. Using it for the last step would pay partners the wrong amounts, unless the balances happened to match the ratio.\n\n**When a balance is negative.** Between steps 3 and 4, deal with any deficiency. The partner pays it in, or the others absorb it in their relative profit-and-loss ratio.\n\n**When cash is wanted early.** If the assets are sold over many months, partners may be paid in installments, but only safe amounts. Those assume that every unsold asset will bring nothing.\n\nStep 4 is the one to know best for the exam.",
           "followups": [
-            "What if a partner's balance is negative?",
             "What if the sale brings a gain?",
-            "Can partners be paid before everything is sold?"
+            "How is a safe payment computed?",
+            "What if the agreement never stated a ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.liquidation-steps.card-example.v1",
+          "id": "far-partnerships.liquidation-steps.card-example.v2",
           "preset": "card-example",
-          "text": "Koala and Cub share profits equally. Their partnership has cash of $10,000, other assets of $90,000, liabilities of $40,000, and capital of $45,000 for Koala and $15,000 for Cub.\n\n1. **Sell:** the other assets bring $70,000, a loss of $20,000.\n2. **Allocate:** $10,000 each. Koala has $35,000 and Cub $5,000.\n3. **Pay creditors:** $10,000 + $70,000 - $40,000 = $40,000 left.\n4. **Distribute:** **$35,000 to Koala and $5,000 to Cub**.\n\nSplitting the last $40,000 equally would give Cub $20,000, more than Cub ever had in the business.",
+          "text": "Koala and Cub share profits equally. Their partnership has cash of $10,000, other assets of $90,000, liabilities of $40,000, and capital of $45,000 for Koala and $15,000 for Cub.\n\n1. **Sell.** The other assets bring $70,000, a loss of $20,000.\n2. **Allocate the loss.** $10,000 each. Koala now has $35,000 and Cub $5,000.\n3. **Pay the creditors.** $10,000 + $70,000 - $40,000 = $40,000 of cash is left.\n4. **Distribute.** **$35,000 to Koala and $5,000 to Cub**, which adds to $40,000.\n\nSplitting the last $40,000 equally would give Cub $20,000, more than Cub had in the business at the start.\n\n**Change one fact.** The other assets bring only $50,000. The loss is $40,000, or $20,000 each. Koala has $25,000, and Cub has $15,000 - $20,000 = a deficiency of $5,000. Cash after the creditors is $20,000. If Cub pays in $5,000, Koala receives the full $25,000. If Cub cannot, Koala absorbs the $5,000 and receives the $20,000 that is there.",
           "followups": [
-            "What if the assets had sold for only $50,000?",
             "What entry records the sale and the loss?",
-            "What if a creditor were also a partner?"
+            "What if the assets had sold for $100,000?",
+            "Can Koala be paid before all assets are sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.liquidation-steps.card-matters.v1",
+          "id": "far-partnerships.liquidation-steps.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skip ahead and pay the partners first, and there may not be enough left for suppliers and lenders. General partners have unlimited liability, so the shortfall can follow them home.\n\nGet the last step wrong, and one partner is paid with another's money. The total comes out right, which makes it hard to spot: the bank account is empty and every debt is settled. By the time the partner who was shorted works it out, the business no longer exists and the only remedy may be to go after a former friend.",
+          "text": "A mistake in a liquidation is hard to undo, because when it comes to light the business is gone and the cash has been spent.\n\n**Paying the partners too early.** Suppose Kodiak Partners has $50,000 of cash and $30,000 of debts, and it is waiting for a buyer for its equipment. The partners share out the $50,000 first. Then the equipment brings only $10,000. Creditors are $20,000 short. General partners have unlimited liability, so the creditors can go after the partners' own savings. One partner has already spent the money, so another may have to pay more than a fair share.\n\n**Using the wrong basis at the end.** Suppose two partners share profits equally, with final balances of $70,000 and $10,000. The bookkeeper splits the last $80,000 evenly. One partner is $30,000 short, and the other has $30,000 too much. Every creditor has been paid and the bank account is empty, so everything looks finished. The partner who was shorted may notice months later, and the only remedy may be a claim against a former friend.\n\nThe order prevents both. Creditors are safe before the owners take anything, and each owner gets back what that owner's own account says.",
           "followups": [
-            "What is a safe payment to partners?",
             "Why are losses not shared by capital balances?",
-            "Does a solvent partner cover another's deficiency?"
+            "What happens when a partner's balance is negative?",
+            "What does unlimited liability mean for a general partner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.liquidation-steps.card-plain": 1,
-        "far-partnerships.liquidation-steps.card-example": 1,
-        "far-partnerships.liquidation-steps.card-matters": 1
+        "far-partnerships.liquidation-steps.card-example": 2,
+        "far-partnerships.liquidation-steps.card-matters": 2,
+        "far-partnerships.liquidation-steps.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "91271e867177",
       "answers": [
         {
-          "id": "far-partnerships.liquidation-distribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Before the sale, the business owes Bear $80,000 and Polar $70,000. The assets then sell for $50,000 less than the books said, and someone has to bear that. By agreement, 60% is Bear's and 40% Polar's.\n\nTake each one's share of the loss off what they were owed, and both happen to end at $50,000. The 60:40 has then done its job. Bear carried more of the loss, so Bear does not also get more of the cash.",
+          "id": "far-partnerships.liquidation-distribution.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Before the sale, the business owes Bear $80,000 and Polar $70,000. The assets then sell for $50,000 less than the books said, and the partners have to bear that. By agreement, 60% of it is Bear's and 40% is Polar's.\n\n**The ratio does one job.** It divides the loss: $30,000 and $20,000. After that, both balances happen to be $50,000. The equal amounts are a coincidence of these numbers. They are not a rule.\n\n**The balances do the other job.** Once the loss has been charged, each capital account says what that partner is still owed. The cash left after the creditors equals the total of the two accounts, so paying each partner the account balance uses up the cash exactly.\n\n**Why not 60:40 again?** Bear has already carried 60% of the loss. Giving Bear 60% of the cash as well would mix up two different things: how results are shared, and how much each partner has in the business.\n\n**The liabilities seem to be missing from the question.** They were paid in full, so they affect neither the loss nor the balances. Creditors are paid from cash, and the amount left matches total capital.\n\nOn the exam, a choice with $60,000 and $40,000 may be offered. It has the right total, which makes it look safe. Work out each partner's ending capital instead, and check that each payment brings that account to zero.",
           "followups": [
-            "Is it a coincidence that the two are equal?",
             "What if the assets had sold for $230,000?",
-            "What if the loss had been $150,000?"
+            "What if the loss had been $150,000?",
+            "How do installment liquidations change the payments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.liquidation-distribution.card-steps.v1",
+          "id": "far-partnerships.liquidation-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss.** $200,000 - $150,000 = $50,000.\n2. **Share it 60:40.** Bear: $50,000 × 60% = $30,000. Polar: $50,000 × 40% = $20,000.\n3. **Update the balances.** Bear: $80,000 - $30,000 = **$50,000**. Polar: $70,000 - $20,000 = **$50,000**.\n4. **Pay the balances.** The cash left after the creditors must equal total capital: $80,000 + $70,000 - $50,000 = $100,000.\n\nThe usual slip is to divide that $100,000 by the profit ratio, $60,000 to Bear and $40,000 to Polar. The ratio divides gains and losses. The balances divide the cash.",
+          "text": "1. **Find the loss on the sale.** $200,000 book value - $150,000 received = **$50,000**.\n2. **Share it 60:40.** Bear: $50,000 × 60% = $30,000. Polar: $50,000 × 40% = $20,000.\n3. **Update the capital balances.** Bear: $80,000 - $30,000 = **$50,000**. Polar: $70,000 - $20,000 = **$50,000**.\n4. **Find the cash that is left.** After the creditors are paid, cash must equal total capital: $80,000 + $70,000 - $50,000 = $100,000.\n5. **Pay the balances.** $50,000 to Bear and $50,000 to Polar, which uses all $100,000 and brings both accounts to zero.\n\nAn easy mistake is to divide the $100,000 by the profit ratio: **$60,000** to Bear and **$40,000** to Polar. Bear's account would then end $10,000 below zero, and Polar's would still show $10,000 owed. The ratio divides gains and losses. The balances divide the cash.",
           "followups": [
-            "What entry records the final payment?",
             "What entry records the sale of the assets?",
-            "How do liabilities affect the partners' cash?"
+            "What entry records the final payment?",
+            "What if Polar's capital had been only $15,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.liquidation-distribution.card-matters.v1",
+          "id": "far-partnerships.liquidation-distribution.card-matters.v2",
           "preset": "card-matters",
-          "text": "Dividing the last $100,000 by 60:40 would hand Bear $10,000 that belongs to Polar. Bear would leave with $60,000 against a balance of $50,000, and Polar's claim would be erased with $10,000 unpaid.\n\nNothing in the totals would give it away, because all the cash is gone and every creditor has been paid. A simple check prevents it: before writing the checks, see that each payment brings that partner's capital account to exactly zero. If one ends with a balance and another below zero, the wrong ratio was used.",
+          "text": "The last payment is the last chance to get it right. After that there is no business, no bank account, and no next year in which to correct the balances.\n\nSuppose the partnership pays the $100,000 out 60:40. Bear leaves with $60,000 against a balance of $50,000. Polar leaves with $40,000 and has given up $10,000. Nothing in the totals gives it away, because the cash is all gone and every creditor has been paid. If Polar notices, Polar has to ask a former partner to hand back money that may be spent already.\n\nThe error can be far larger when the balances are uneven. Take two partners who share profits equally, with ending balances of $190,000 and $10,000. An even split of the last $200,000 would move $90,000 from one to the other.\n\nIt also matters before the end. A partner who believes that cash follows the profit ratio may agree to liquidate, expecting $60,000. Learning the true figure at the last meeting turns a planned ending into a quarrel.\n\nOne check prevents all of this. Before the payments are sent, each partner's account should come to exactly zero. If one is still positive and another is negative, the wrong basis was used.",
           "followups": [
             "When does the profit ratio matter in a liquidation?",
             "What if one partner's balance goes negative?",
-            "How do installment payments protect the partners?"
+            "What is a safe payment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.liquidation-distribution.card-plain": 1,
-        "far-partnerships.liquidation-distribution.card-steps": 1,
-        "far-partnerships.liquidation-distribution.card-matters": 1
+        "far-partnerships.liquidation-distribution.card-steps": 3,
+        "far-partnerships.liquidation-distribution.card-matters": 2,
+        "far-partnerships.liquidation-distribution.card-detail": 2
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "ec1812ceb3d1",
       "answers": [
         {
-          "id": "far-partnerships.capital-deficiency.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Panda's losses have used up everything Panda had in the business, and $8,000 more. So Panda owes the partnership $8,000 and has no way to pay it.\n\nThe others were counting on that money. Without it, there is not enough cash to pay them what their accounts say. The loss is now theirs, and they share it just as they would share any loss between the two of them: five parts for Bear and three for Polar. Panda's 20% drops out, since Panda cannot carry any of it.",
+          "id": "far-partnerships.capital-deficiency.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Panda's share of the losses has used up everything Panda had in the business, and $8,000 more. The account has a debit balance, which means that Panda owes the partnership $8,000.\n\n**If Panda can pay,** Panda puts in $8,000, the account comes to zero, and there is enough cash to pay the others in full.\n\n**If Panda cannot pay,** the money the others were counting on will never arrive. That is a further loss, and they share it in their profit-and-loss ratio, leaving Panda out. Bear's 50 and Polar's 30 make 80 parts, so the fractions are 5/8 and 3/8. This is the **relative** ratio. Keeping 50% and 30% would leave the 20% that belongs to Panda uncovered, and Panda is the one who cannot pay.\n\n**When it is done.** The deficiency is settled after the losses are allocated and before the partners receive any cash.\n\n**It can happen again.** If absorbing part of Panda's deficiency pushes Polar below zero, and Polar cannot pay either, Bear absorbs that too.\n\nThe deficiency is not shared by capital balances, although that sounds fair. Capital decides who gets the cash. The profit-and-loss ratio decides who bears losses, and an unpaid deficiency is a loss.\n\nOn the exam, look for the word \"insolvent\" or \"cannot pay\". Without it, assume that the partner may be asked to contribute, and read what the question says.",
           "followups": [
             "What if Panda pays part of the $8,000?",
-            "Are partners liable beyond their capital?",
-            "What if Polar then becomes deficient too?"
+            "How does this rule shape safe payments?",
+            "What entry records the absorbed deficiency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.capital-deficiency.card-steps.v1",
+          "id": "far-partnerships.capital-deficiency.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the ratios of those who can pay.** Bear 50 and Polar 30, a total of 80 parts.\n2. **Turn them into fractions.** Bear 50/80 = 5/8. Polar 30/80 = 3/8.\n3. **Share the deficiency.** Bear: $8,000 × 5/8 = **$5,000**. Polar: $8,000 × 3/8 = **$3,000**.\n\n```journal\nDr. Bear, Capital[e] 5,000\nDr. Polar, Capital[e] 3,000\nCr. Panda, Capital[e] 8,000\n```\n\nPanda's account is now zero, and the cash left equals the other two balances.\n\nThe usual slip is to apply the original percentages: 50% and 30% of $8,000 are $4,000 and $2,400, which leaves $1,600 uncovered.",
+          "text": "1. **Take the ratios of the partners who can pay.** Bear 50 and Polar 30, a total of 80 parts. Panda's 20 drops out.\n2. **Turn them into fractions.** Bear: 50/80 = 5/8. Polar: 30/80 = 3/8. They add to one, so the whole deficiency will be covered.\n3. **Share the deficiency.** Bear: $8,000 × 5/8 = **$5,000**. Polar: $8,000 × 3/8 = **$3,000**.\n4. **Record it,** which brings Panda's account to zero:\n\n```journal\nDr. Bear, Capital[e] 5,000\nDr. Polar, Capital[e] 3,000\nCr. Panda, Capital[e] 8,000\n```\n\n5. **Check.** $5,000 + $3,000 = $8,000. The cash left now equals the other two balances.\n\nAn easy mistake is to apply the original percentages: 50% and 30% of $8,000 are **$4,000 and $2,400**. That covers only $6,400 and leaves $1,600 with nobody. Splitting it equally, $4,000 each, covers the amount but ignores the agreed ratio.",
           "followups": [
             "What happens to the final cash distribution?",
-            "What if Panda contributed the $8,000?",
-            "How did Panda's balance become negative?"
+            "How did Panda's balance become negative?",
+            "What if Polar's capital were only $2,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.capital-deficiency.card-matters.v1",
+          "id": "far-partnerships.capital-deficiency.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner can lose more than a fair share of the losses, simply because another partner has run out of money. Someone joining a partnership is taking on that risk, so the other partners' finances matter as much as the profit ratio.\n\nIt is also a warning against paying out too soon. While Panda's $8,000 is uncollected, the balances of Bear and Polar add up to $8,000 more than the cash. Pay Bear in full first, and Polar is left to bear the whole shortfall. That is why the deficiency is settled before anyone is paid.",
+          "text": "A partner can lose more than a fair share of the losses simply because another partner has run out of money. Anyone joining a partnership takes on that risk, so the other partners' finances matter as much as the profit ratio.\n\nSuppose Koala, Cub, and Grizzly are liquidating. After the losses, Koala has $30,000, Cub has $12,000, and Grizzly has a deficiency of $18,000. Creditors have been paid, and cash is $24,000. The balances owed to Koala and Cub add up to $42,000, which is $18,000 more than the cash.\n\nThe partnership cannot pay Koala the full $30,000, because only $24,000 is there. If it gives Koala all of that, Cub gets nothing and has borne $12,000 of a loss that should have been shared. Say that Koala and Cub share equally between themselves. Each should absorb $9,000, so Koala receives $21,000 and Cub $3,000.\n\nThat is why the deficiency is settled on the books before anyone is paid. It also explains the caution in installment liquidations, where early payments assume that a deficient partner will never pay. Money paid out too soon is hard to get back, above all from someone in trouble.",
           "followups": [
             "How are safe payments calculated?",
-            "Do creditors wait until the deficiency is settled?",
-            "Would limited liability protect a general partner?"
+            "What if Grizzly could contribute the $18,000?",
+            "When are creditors paid compared with this step?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-partnerships.capital-deficiency.card-plain": 1,
-        "far-partnerships.capital-deficiency.card-steps": 1,
-        "far-partnerships.capital-deficiency.card-matters": 1
+        "far-partnerships.capital-deficiency.card-steps": 3,
+        "far-partnerships.capital-deficiency.card-matters": 2,
+        "far-partnerships.capital-deficiency.card-detail": 1
       }
     }
   ]

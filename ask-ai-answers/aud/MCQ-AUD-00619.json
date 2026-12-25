@@ -3,33 +3,33 @@
   "hash": "57021036ebef",
   "answers": [
     {
-      "id": "MCQ-AUD-00619.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00619.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a system edit rejecting sales over a credit limit. An automated control performs the same way every time. With effective IT general controls, one or a few instances are usually enough.\n\n**A supervisor's approval of each credit memo over $500.** A manual approval can be careful one time and skipped the next, so it needs an attribute sample.\n\n**A clerk's match of each invoice to its shipping document.** This is also manual, item by item, and can be skipped, so it is sampled.\n\n**The controller's monthly review of sales by region.** A manual monthly review can vary, so the auditor samples months.\n\n**A system edit rejecting sales over a credit limit.** This is the answer. The program applies one rule to every sale. IT general controls, such as controls over program changes, show it stayed the same all period.",
+      "text": "The answer is a system edit rejecting sales over a credit limit. An automated control performs the same way every time it runs, so when the IT general controls that protect it are effective, the auditor usually tests one or a few instances and relies on those IT general controls for the rest of the period. Grizzly's IT general controls have been tested and found effective.\n\n**A supervisor's approval of each credit memo over $500.** A manual approval depends on the person performing it each time. The supervisor may approve one credit memo carefully and skip the next, so the auditor needs an attribute sample to estimate how often the approval was skipped.\n\n**A clerk's match of each invoice to its shipping document.** This is also manual and performed item by item. A clerk can match carefully on one day and skip the step on another, so it calls for an attribute sample too.\n\n**The controller's monthly review of sales by region.** A manual review performed each month can vary from one month to the next, so it is tested with a sample of months.\n\n**A system edit rejecting sales over a credit limit.** This is the answer. The program applies the same rule to every sale. If it rejects an over-limit sale once, it rejects every over-limit sale as long as the program is not changed, and effective IT general controls, such as controls over program changes, give the auditor that assurance for the rest of the period.",
       "followups": [
         "What if Grizzly's IT general controls were ineffective?",
         "How is a monthly review sampled?",
         "Which IT general controls protect an automated edit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00619.mcq-concept.v2",
+      "id": "MCQ-AUD-00619.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Attribute sampling estimates how often a control failed. That matters only for a control that can be performed on one item and skipped on the next, such as a manual approval, match, or review.\n\n| Kind of control | How it is tested |\n|---|---|\n| Manual, with evidence on each item | Attribute sample |\n| Automated, such as a system edit | One or a few instances, with effective IT general controls |\n| No documentary trail, such as segregation of duties | Observation and inquiry |\n\nGrizzly's edit is automated and its IT general controls are effective. The other three controls are manual. See [How Attribute Sampling Works](/aud/audit-sampling/sampling-for-tests-of-controls#how-attribute-sampling-works).",
+      "text": "This question tests when attribute sampling is the right tool for a test of controls. Attribute sampling estimates how often a control failed, which makes sense only for a control that could be performed on one item and skipped on the next. That describes manual controls that leave evidence of performance: approvals, matches, and reviews.\n\nControls of other kinds are tested in other ways:\n\n| Kind of control | How it is tested | Why |\n|---|---|---|\n| Manual, with evidence of performance on each item | Attribute sample | Performance can vary from item to item |\n| Automated, such as a system edit | One or a few instances, with effective IT general controls | It performs the same way every time |\n| No documentary trail, such as segregation of duties | Observation and inquiry | There are no documents to sample |\n\nAn automated control does not get tired or careless. Once the auditor sees the edit reject an over-limit sale, the remaining question is whether the program stayed the same all period, and that is what IT general controls, such as controls over program changes, address.\n\nAt Grizzly, the credit memo approval, the invoice match, and the monthly review are all manual, so each needs a sample, of credit memos, invoices, or months. The system edit is automated, and Grizzly's IT general controls are effective, so the auditor most likely tests one or a few instances of it. See [How Attribute Sampling Works](/aud/audit-sampling/sampling-for-tests-of-controls#how-attribute-sampling-works).",
       "followups": [
         "How is segregation of duties tested without sampling?",
         "What counts as a deviation for the credit memo approval?",
         "Why must the sample be selected with a random-based method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00619.mcq-explain-choices": 2,
-    "MCQ-AUD-00619.mcq-concept": 2,
+    "MCQ-AUD-00619.mcq-explain-choices": 3,
+    "MCQ-AUD-00619.mcq-concept": 3,
     "MCQ-AUD-00619.mcq-remember": 1
   }
 }

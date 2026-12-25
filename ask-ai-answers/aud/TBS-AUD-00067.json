@@ -1,47 +1,47 @@
 {
   "question": "TBS-AUD-00067",
-  "hash": "7684898b0a1c",
+  "hash": "2be4fcd05c38",
   "answers": [
     {
-      "id": "TBS-AUD-00067.tbs-concept.v1",
+      "id": "TBS-AUD-00067.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A confirmation is evidence only if the request suits the customer and the auditor follows up on what comes back.\n\n- **Form.** A positive request asks for a reply. A negative one asks only for disagreement, and may stand alone only under strict low-risk conditions.\n- **Ineffective requests.** The presumption to confirm receivables gives way when confirmation would not work.\n- **Nonresponses.** Do alternative procedures, but they cannot replace a reply judged necessary.\n- **Exceptions.** Sort misstatements from timing differences.\n- **Refusals.** Ask why, check the reason, and weigh the risk.\n\nFor Brayford, match each population and reply to its own facts. See [Nonissuers: AICPA Standards](/aud/audit-evidence-and-procedures/external-confirmations#nonissuers-aicpa-standards).",
+      "text": "A confirmation gives evidence only when the customer is likely to answer, is able to answer, and is followed up afterward. The auditor therefore plans the request around the customer, and judges each result by its cause.\n\n- **Whether to confirm.** AU-C 330 presumes that the auditor confirms receivables. The exceptions are an immaterial balance, requests that would be ineffective, and a low assessed risk that other substantive procedures address. The reason is documented.\n- **Positive requests.** They ask for a reply in every case. A form that shows the balance draws more replies, and a blank form is more reliable. The request must ask for something the customer's own records can show.\n- **Negative requests.** They ask for a reply only if the customer disagrees, so silence proves little. They may stand alone only if four conditions all hold: low risk with effective controls, many small and similar balances, a very low expected exception rate, and no reason to think that recipients would ignore them.\n- **Nonresponses.** Alternative procedures can take the place of a missing reply, except one the auditor judged necessary.\n- **Exceptions.** A timing difference leaves the balance correct. A misstatement does not.\n- **Refusals.** When management asks the auditor not to confirm, the auditor asks why, looks for evidence that the reason is valid, considers the risks, including fraud, and performs alternative procedures. An unreasonable refusal goes to those charged with governance.\n\nFor Brayford, look at each population's risk, its size, and how its customers keep their records. For each result, look at what was asked, whether a reply was necessary, and what backs the explanation. For the amounts, control passes on delivery. See [Nonissuers: AICPA Standards](/aud/audit-evidence-and-procedures/external-confirmations#nonissuers-aicpa-standards).",
       "followups": [
-        "What are the four conditions for negative confirmations?",
-        "When is a positive confirmation reply necessary?",
-        "How do issuer confirmation rules differ?"
+        "How do the rules change if the company is an issuer?",
+        "What does SAS 150 change about confirmations?",
+        "Why does a blank form draw fewer replies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00067.tbs-steps.v2",
+      "id": "TBS-AUD-00067.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "In the first table:\n\n1. **Residential (B2).** All four conditions for relying on negative requests alone are met: low risk with effective controls, many small balances, very few expected exceptions, and no sign that customers would ignore a request. Use negative requests, which may be the only substantive procedure.\n2. **Commercial (B3).** Large, moderate-risk balances need replies, and these customers keep a running balance. Positive requests showing the recorded balance, with second requests.\n3. **School district (B4).** Its written policy is not to reply, so a request would be ineffective. Send no request, perform other substantive procedures, and document why.\n4. **Hospital (B5).** It tracks each invoice, so list the open invoices in a positive request.\n\nIn the second table:\n\n5. **Ludgate (B2).** No reply was judged necessary, so perform alternative procedures such as matching later cash.\n6. **Fallowmere (B3).** A reply was necessary, because only Fallowmere can confirm the terms. Alternative procedures will not suffice, so determine the implications for the audit and opinion.\n7. **Sedgely (B4).** The cylinders arrived December 12 with no credit: a misstatement to accumulate and investigate.\n8. **Toller Ridge (B5).** The check arrived January 3, so this is timing; trace it to January receipts.\n9. **Ancroft (B6).** A lawsuit makes the refusal reasonable; consider the risk and do alternative procedures.\n\nFor the amounts:\n\n10. **Cash supported (B2).** Only receipts for invoices open at year end count: $72,300 + $41,600 = $113,900.\n11. **Delivery only (B3).** Invoice 5633 is still unpaid, but its signed ticket shows delivery on December 21, so it supports $38,100 of the balance.\n12. **Overstatement (B4).** Invoice 5671's propane was delivered January 2, so control passed in Year 3 and the balance is overstated by $34,400.\n13. **Total (B5).** The two misstatements found so far are Sedgely's $15,000 credit and Ludgate's $34,400 cutoff error, a total of $49,400.",
+      "text": "The first table uses the Receivables Planning exhibit.\n\n1. **Residential customers (B2).** All four conditions hold: low risk with tested controls, 11,600 small and similar balances, very few exceptions expected, and no reason to expect customers to ignore a request. Choose negative requests, which may be the only substantive procedure. A representation about collectibility adds nothing about existence.\n2. **Commercial customers over $50,000 (B3).** The balances are large and the risk is moderate, so the team wants replies. These customers keep a running balance and can check a total. Choose positive requests showing the recorded balance, with second requests. Blank forms draw fewer replies, not the most.\n3. **School district (B4).** Its written policy is not to answer, and it did not reply in either of the past two years, so a request would be ineffective. Send none, perform other substantive procedures, and document why.\n4. **Hospital (B5).** It keeps no running balance, so it could not confirm one. Choose positive requests listing the open invoices.\n\nThe second table uses the Confirmation Results.\n\n5. **Ludgate (B2).** Two requests went unanswered, and no reply was judged necessary. Perform alternative procedures. Replacing the customer would leave its $186,400 untested.\n6. **Fallowmere (B3).** The team judged a reply necessary, because only Fallowmere can confirm that it asked for the arrangement and cannot cancel it. Alternative procedures will not suffice, so determine the implications for the audit and the opinion.\n7. **Sedgely (B4).** Brayford's receiving log shows the cylinders back on December 12, with no credit issued. Choose Misstatement. It is not projected, because Sedgely was an individually significant item, not part of a sample.\n8. **Toller Ridge (B5).** The check mailed December 30 was deposited January 3, Year 3, so the receivable was still open at year end. This is a timing difference to trace to the January receipts.\n9. **Ancroft (B6).** The complaint filed in court supports the controller's reason. The refusal appears reasonable, so consider the risk and perform alternative procedures. Going to those charged with governance is for an unreasonable refusal, or for alternatives that fail.\n\nThe third table uses Ludgate's invoices and receipts.\n\n10. **Supported by later cash (B2).** Count receipts for invoices open at December 31: $72,300 + $41,600 = **$113,900**. The $27,500 paid invoice 5702, a Year 3 sale.\n11. **Supported only by a delivery ticket (B3).** Invoice 5633 is unpaid, but Ludgate signed for the propane on December 21, Year 2: **$38,100**.\n12. **Ludgate's overstatement (B4).** Invoice 5671 is dated December 30, but the propane was delivered January 2, Year 3. Control passes on delivery, so the sale belongs in Year 3: **$34,400**. The three amounts add up to the balance: $113,900 + $38,100 + $34,400 = $186,400.\n13. **Total so far (B5).** Add Sedgely's credit and Ludgate's cutoff error: $15,000 + $34,400 = **$49,400**. Toller Ridge has no error, and Fallowmere and Ancroft are unresolved.",
       "followups": [
-        "Why isn't Sedgely's error projected to other balances?",
-        "Why does the February 3 payment not count?",
-        "When would a refusal lead to a qualified opinion?"
+        "What would make Ancroft's refusal unreasonable?",
+        "What if Sedgely had been wrong about the return?",
+        "When does missing evidence become a scope limitation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00067.tbs-exhibits.v1",
+      "id": "TBS-AUD-00067.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Receivables Planning.** For each population, weigh account count and size, assessed risk, controls, how customers record what they owe, and any reply history. These drive the first table. Materiality is given for context.\n\n**Confirmation Results.** Use each customer's row for the second table. Note whether a reply was judged necessary, what was asked, any explanation offered, and any records that back it. For Sedgely and Toller Ridge, compare the dates with December 31.\n\n**Ludgate Alternative Procedures.** For the third table, match each open invoice to the later receipts by the invoice number on the remittance advice, and check each delivery date. Remember that control passes on delivery. Decide whether every receipt relates to the year-end balance.",
+      "text": "**Receivables Planning.** This decides the first table. Take each population through the same questions.\n\n- **Accounts and balance.** Work out whether it is many small balances or a few large ones.\n- **Risk and controls.** Where these are given, compare them with the conditions for each form of request. A form that may stand alone needs every condition, so check them one by one.\n- **How the customer keeps its records.** Decide whether the customer could look up what the request asks for.\n- **Reply history and policy.** Decide whether a request is likely to produce any evidence.\n- **What to ignore.** The $180,000 of materiality and the $9,420,000 total change no response.\n\n**Confirmation Results.** This decides the second table, one row at a time.\n\n- **Ludgate and Fallowmere.** Neither replied. Compare what the team says about whether a reply was necessary, and what each request asked for.\n- **Sedgely and Toller Ridge.** Both disagree with the balance. Compare the date in each explanation with December 31, and with what Brayford's own records show. Sedgely's difference is also needed for the last amount in the third table. How Sedgely was selected, in the first exhibit, tells you whether projecting makes sense.\n- **Ancroft.** No request was sent. Weigh the reason management gave against the document the team inspected.\n\n**Ludgate Alternative Procedures.** This decides the first three amounts in the third table.\n\n- **Cash received.** Match each receipt to an invoice by the number on the remittance advice, then check that the invoice was open at December 31. Do not count a receipt only because it came from Ludgate.\n- **Delivery tickets.** Use these for the invoices with no matching cash. Compare the delivery date, not the invoice date, with year end. The line on when control passes tells you why.\n- **A check.** Every invoice should fall into one group: supported by cash, supported by delivery, or not owed at year end. The three groups should add up to $186,400.",
       "followups": [
-        "What alternative procedures test unconfirmed receivables?",
-        "How does the delivery date affect cutoff?",
-        "What makes a customer's refusal reasonable?"
+        "Which other terms can a confirmation request ask about?",
+        "Why must the auditor control how requests are sent?",
+        "What if a customer confirms only some of its invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00067.tbs-concept": 1,
-    "TBS-AUD-00067.tbs-steps": 2,
-    "TBS-AUD-00067.tbs-exhibits": 1
+    "TBS-AUD-00067.tbs-concept": 2,
+    "TBS-AUD-00067.tbs-steps": 3,
+    "TBS-AUD-00067.tbs-exhibits": 2
   }
 }

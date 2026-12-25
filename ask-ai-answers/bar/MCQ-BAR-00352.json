@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00352.mcq-concept.v2",
+      "id": "MCQ-BAR-00352.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A buyer fears rising prices and buys futures. A producer fears falling prices and **sells** futures. A price drop then lowers the oil revenue but produces a futures gain.\n\n| Who | Fears | Hedge | Futures gain when |\n|---|---|---|---|\n| Buyer (user) | Rising prices | Buy futures | The price rises above the futures price |\n| Seller (producer) | Falling prices | Sell futures | The price falls below the futures price |\n\nWith the whole quantity hedged, Kodiak nets the futures price, $72, whether prices rise or fall. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
+      "text": "This question tests a producer's hedge against market (price) risk, the mirror image of a buyer's hedge. A buyer fears rising prices, so it buys futures. Kodiak produces oil and fears falling prices, so it sells futures, agreeing now to sell at $72 a barrel.\n\nThe idea: if the market price falls, Kodiak gets less for its oil, but the futures it sold gain value by the same amount per barrel, so the two offset. If the price rises, Kodiak gets more for the oil but loses on the futures. Either way, the hedged barrels bring in the futures price.\n\n| Who | Fears | Hedge | Futures gain when |\n|---|---|---|---|\n| Buyer (user) | Rising prices | Buy futures | The price rises above the futures price |\n| Seller (producer) | Falling prices | Sell futures | The price falls below the futures price |\n\nFor Kodiak:\n\n| | Amount |\n|---|---:|\n| Oil sold at spot, 40,000 × $65 | $2,600,000 |\n| Gain on futures, 40,000 × ($72 - $65) | 280,000 |\n| Net proceeds | $2,880,000 |\n\n$2,880,000 ÷ 40,000 = $72 a barrel, the futures price. The $68 spot price on the day the hedge was placed plays no part. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
       "followups": [
         "Is selling futures a share response under COSO?",
         "What if Kodiak had hedged only half its oil?",
         "How does Grizzly's buyer hedge in the chapter work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00352.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00352.mcq-explain-choices": 1,
-    "MCQ-BAR-00352.mcq-concept": 2,
+    "MCQ-BAR-00352.mcq-concept": 3,
     "MCQ-BAR-00352.mcq-steps": 1
   }
 }

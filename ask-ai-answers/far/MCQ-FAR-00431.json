@@ -3,33 +3,33 @@
   "hash": "9a095f332c9c",
   "answers": [
     {
-      "id": "MCQ-FAR-00431.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00431.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A borrower in default has its rate lowered below the old note's effective rate.\" A troubled debt restructuring needs both financial difficulty and a concession: a lower effective rate than on the old debt.\n\n**A borrower with a strong credit rating has its rate lowered to the market rate.** The rate falls, but a strong borrower is not in financial difficulty.\n\n**A borrower in default has its rate lowered below the old note's effective rate.** This is the answer. Both elements are present.\n\n**A borrower in default has its maturity extended at a higher effective rate.** The borrower is troubled, but a higher rate is no concession by the lender.\n\n**A borrower in default repays the note with a market-rate loan from another bank.** The old lender is paid in full, so it concedes nothing.",
+      "text": "The answer is \"A borrower in default has its rate lowered below the old note's effective rate.\" A troubled debt restructuring needs two elements at once: the debtor is in financial difficulty, and the creditor grants a concession it would not otherwise consider. A concession exists when the debtor's effective borrowing rate on the restructured debt is lower than the effective rate on the old debt.\n\n**A borrower with a strong credit rating has its rate lowered to the market rate.** There is a lower rate, but no financial difficulty. A borrower with strong credit is not troubled, so this change is tested as a modification or an extinguishment instead.\n\n**A borrower in default has its rate lowered below the old note's effective rate.** This is the answer. A default is a sign of financial difficulty, and an effective rate lower than on the old debt is a concession. Both elements are present.\n\n**A borrower in default has its maturity extended at a higher effective rate.** The borrower is in financial difficulty, but the lender grants no concession: the effective rate on the restructured debt is higher than on the old debt, not lower.\n\n**A borrower in default repays the note with a market-rate loan from another bank.** The original lender is repaid in full and grants nothing, and a borrower that can borrow elsewhere at market rates has received no concession. The old note is simply extinguished.",
       "followups": [
         "What are other signs of financial difficulty?",
         "How does the debtor account for a TDR by modification?",
         "Do creditors still apply TDR accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00431.mcq-concept.v2",
+      "id": "MCQ-FAR-00431.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A troubled debt restructuring is a lender giving ground because the borrower is struggling. It has its own accounting for the debtor. Other changes are tested as modifications or extinguishments.\n\nBoth are required:\n\n- **Financial difficulty**, such as a current or probable default, bankruptcy, going concern doubt, or no funds elsewhere at market rates\n- **A concession**: the debtor's effective rate on the new debt is **lower** than on the old debt\n\nOnly the defaulting borrower whose rate drops below the old effective rate has both.\n\nSee [Troubled Debt Restructuring](/far/liabilities/long-term-liabilities-and-bonds#troubled-debt-restructuring).",
+      "text": "This question tests the definition of a troubled debt restructuring (TDR). The label matters because a TDR has its own accounting for the debtor, which can produce a gain on restructuring. Any other change in the terms of debt goes to a different test, modification or extinguishment.\n\nIn plain English, a TDR is a lender giving ground because the borrower is struggling. Both halves are required:\n\n- **Financial difficulty.** Signs include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates.\n- **A concession.** The creditor grants something it would not otherwise consider. The test: the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt.\n\n| Situation | Financial difficulty? | Concession? | TDR? |\n|---|---|---|---|\n| Strong borrower, rate cut to market | No | Does not matter | No |\n| Borrower in default, rate cut below old effective rate | Yes | Yes | Yes |\n| Borrower in default, maturity extended at a higher rate | Yes | No | No |\n| Borrower in default, repaid with a market-rate loan elsewhere | In default | No, old lender paid in full | No |\n\nOnly the borrower in default whose rate falls below the old effective rate has both elements. See [Troubled Debt Restructuring](/far/liabilities/long-term-liabilities-and-bonds#troubled-debt-restructuring).",
       "followups": [
         "How is the gain measured when terms are modified?",
         "What test applies when a change is not a TDR?",
         "How is a TDR settled with land accounted for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00431.mcq-explain-choices": 2,
-    "MCQ-FAR-00431.mcq-concept": 2,
+    "MCQ-FAR-00431.mcq-explain-choices": 3,
+    "MCQ-FAR-00431.mcq-concept": 3,
     "MCQ-FAR-00431.mcq-remember": 1
   }
 }

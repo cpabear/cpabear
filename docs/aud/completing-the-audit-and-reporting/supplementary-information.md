@@ -69,7 +69,7 @@ For RSI, the auditor applies limited procedures under AU-C 730: inquire of manag
 
 ### Reporting on RSI {/* #reporting-on-rsi */}
 
-For nonissuers, the auditor's report always includes an **other-matter paragraph** about RSI. When everything is in order, the paragraph identifies the RSI, states that the framework requires it, states that the auditor applied certain limited procedures, and states that the auditor does not express an opinion or provide any assurance on it. The paragraph is expanded to describe any of these exceptions:
+For nonissuers, the auditor's report always has a **separate section** on RSI, with the heading "Required Supplementary Information" or another appropriate heading. When everything is in order, the section identifies the RSI, states that the framework requires it, states that the auditor applied certain limited procedures, and states that the auditor does not express an opinion or provide any assurance on it. The section is expanded to describe any of these exceptions:
 
 - the RSI is **omitted**;
 - some of the RSI departs **materially** from the prescribed guidelines;
@@ -78,11 +78,13 @@ For nonissuers, the auditor's report always includes an **other-matter paragraph
 
 None of these exceptions affects the opinion on the basic financial statements, because RSI is not part of them. For issuers under AS 2705, the report refers to RSI only when one of these exceptions exists.
 
-**Example:** Bear County presents a schedule of changes in its net pension liability as RSI. The auditor's inquiries reveal that the schedule uses a discount rate different from the one disclosed in the pension note, and management does not correct it. The auditor's opinion on the basic financial statements is unaffected, but the other-matter paragraph states that the schedule departs materially from the GASB's guidelines and describes the departure.
+Older study materials put RSI, and the supplementary information covered later in this chapter, in an other-matter paragraph. That was the rule before SAS 140, which gave each its own section when the current form of the auditor's report took effect. The words the auditor uses changed little; the place and the heading did.
+
+**Example:** Bear County presents a schedule of changes in its net pension liability as RSI. The auditor's inquiries reveal that the schedule uses a discount rate different from the one disclosed in the pension note, and management does not correct it. The auditor's opinion on the basic financial statements is unaffected, but the RSI section of the report states that the schedule departs materially from the GASB's guidelines and describes the departure.
 
 :::caution
 
-An omission of, or departure in, RSI is reported in the other-matter paragraph. It is **never** a reason to qualify the opinion on the financial statements.
+An omission of, or departure in, RSI is reported in the RSI section of the report. It is **never** a reason to qualify the opinion on the financial statements.
 
 :::
 
@@ -91,15 +93,15 @@ An omission of, or departure in, RSI is reported in the other-matter paragraph. 
 Honeycomb & Hollow LLP audits the basic financial statements of Grizzly County, a county government, in accordance with GAAS. The county does not present the management's discussion and analysis that GASB standards require as required supplementary information, and it declines to add it. The auditor has obtained sufficient appropriate evidence on the basic financial statements and found no misstatements in them. How should the omission affect the auditor's report?
 
 - No effect, because the auditor does not audit required supplementary information
-  > The auditor does not audit RSI, but it does report on it. A nonissuer's report always includes a paragraph on RSI, and an omission must be described there.
-- [o] An unmodified opinion, with an other-matter paragraph describing the omission
-  > The RSI paragraph is expanded to say that management has omitted the MD&A that GASB requires. Because RSI is not part of the basic financial statements, the opinion on them is not affected.
+  > The auditor does not audit RSI, but it does report on it. A nonissuer's report always includes a section on RSI, and an omission must be described there.
+- [o] An unmodified opinion, with the omission described in the RSI section
+  > The RSI section of the report is expanded to say that management has omitted the MD&A that GASB requires. Because RSI is not part of the basic financial statements, the opinion on them is not affected.
 - A qualified opinion, because GASB requires the omitted information
-  > This treats RSI as part of the basic financial statements. An omission of RSI is reported in the other-matter paragraph and is never a reason to qualify the opinion on the statements.
+  > This treats RSI as part of the basic financial statements. An omission of RSI is reported in the report's RSI section and is never a reason to qualify the opinion on the statements.
 - An unmodified opinion, with an emphasis-of-matter paragraph on the omission
   > An emphasis-of-matter paragraph points to a matter appropriately presented or disclosed in the financial statements. The MD&A is not part of the statements, and here it is not presented at all.
 
-Required supplementary information is required by the GASB but is not part of the basic financial statements. The auditor applies limited procedures to it (inquiry, comparison, and written representations) and gives no opinion or assurance on it. In a nonissuer's report, the other-matter paragraph on RSI is always present, and it is expanded when RSI is omitted, departs materially from the prescribed guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. Here it states that management has omitted the MD&A that the GASB requires and that the opinion on the basic financial statements is not affected by the missing information.
+Required supplementary information is required by the GASB but is not part of the basic financial statements. The auditor applies limited procedures to it (inquiry, comparison, and written representations) and gives no opinion or assurance on it. In a nonissuer's report, a separate section on RSI is always present, and it is expanded when RSI is omitted, departs materially from the prescribed guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. Here it states that management has omitted the MD&A that the GASB requires and that the opinion on the basic financial statements is not affected by the missing information.
 
 </MultipleChoice>
 
@@ -109,14 +111,14 @@ Honeycomb & Hollow LLP audits Grizzly Inc., an issuer, under PCAOB standards. Gr
 
 - [o] It need not refer to the information or to the limited procedures
   > Under AS 2705, the report on an issuer refers to required supplementary information only when there is an exception, and there is none here.
-- It includes an other-matter paragraph saying limited procedures were applied
-  > That paragraph is always required in a nonissuer's report under AU-C 730. For issuers, AS 2705 calls for a reference only when there is an exception.
+- It includes a section stating that limited procedures were applied
+  > That section is always required in a nonissuer's report under AU-C 730. For issuers, AS 2705 calls for a reference only when there is an exception.
 - It gives an opinion on whether the information is fairly stated in relation to the statements
   > An "in relation to" opinion is for supplementary information the auditor is engaged to report on. Required supplementary information gets limited procedures and no assurance.
 - It covers the information within the opinion on the financial statements
   > Required supplementary information is not part of the financial statements, and the auditor does not audit it, so the opinion does not extend to it.
 
-Required supplementary information is not audited; the auditor applies limited procedures and gives no assurance on it. The two frameworks differ in how the report mentions it. A nonissuer's report always includes an other-matter paragraph on RSI, expanded for any exception. Under AS 2705, an issuer's report refers to RSI only when the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. None applies to Grizzly, so the report need not mention it.
+Required supplementary information is not audited; the auditor applies limited procedures and gives no assurance on it. The two frameworks differ in how the report mentions it. A nonissuer's report always includes a separate section on RSI, expanded for any exception. Under AS 2705, an issuer's report refers to RSI only when the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. None applies to Grizzly, so the report need not mention it.
 
 </MultipleChoice>
 
@@ -124,9 +126,9 @@ Required supplementary information is not audited; the auditor applies limited p
 
 The limited procedures depend on management's help. If management will not explain how it prepared the RSI or what assumptions it used, the auditor cannot finish even these modest steps. AU-C 730 asks the auditor to consider whether **management contributed** to that inability. If the auditor concludes that it could not complete the procedures because of **significant difficulties in dealing with management**, it informs **those charged with governance**, just as it reports other significant difficulties it meets during the audit.
 
-The report then says what happened. The RSI paragraph states that the auditor was unable to apply certain limited procedures to the information, gives the reasons, and repeats that the auditor does not express an opinion or provide any assurance on it. The opinion on the basic financial statements is not affected: the auditor's evidence on the statements is complete, and RSI is not part of them, so there is no scope limitation on the statements to qualify for.
+The report then says what happened. The RSI section states that the auditor was unable to apply certain limited procedures to the information, gives the reasons, and repeats that the auditor does not express an opinion or provide any assurance on it. The opinion on the basic financial statements is not affected: the auditor's evidence on the statements is complete, and RSI is not part of them, so there is no scope limitation on the statements to qualify for.
 
-**Example:** Bear County presents a schedule of changes in its total OPEB liability as RSI. Its finance director refuses to answer the auditor's questions about how the schedule was prepared and which assumptions it uses. The auditor concludes that this is a significant difficulty in dealing with management and tells the county's board of commissioners. The opinion on the basic financial statements is unmodified, and the RSI paragraph states that the auditor was unable to apply certain limited procedures to the OPEB schedule because management did not respond to its inquiries.
+**Example:** Bear County presents a schedule of changes in its total OPEB liability as RSI. Its finance director refuses to answer the auditor's questions about how the schedule was prepared and which assumptions it uses. The auditor concludes that this is a significant difficulty in dealing with management and tells the county's board of commissioners. The opinion on the basic financial statements is unmodified, and the RSI section states that the auditor was unable to apply certain limited procedures to the OPEB schedule because management did not respond to its inquiries.
 
 <MultipleChoice id="MCQ-AUD-00988">
 
@@ -136,12 +138,12 @@ Honeycomb & Hollow LLP audits the basic financial statements of Grizzly County, 
   > The procedures that could not be completed were on the RSI, which is not part of the basic financial statements. The auditor's evidence on the statements themselves is complete.
 - Disclaim an opinion on the basic financial statements as a whole
   > A disclaimer answers a pervasive inability to obtain evidence on the financial statements. Nothing limited the audit of the statements.
-- Drop the RSI paragraph, because no limited procedures were applied
-  > A nonissuer's report always includes the RSI paragraph. When the limited procedures cannot be completed, the paragraph is expanded to say so, not dropped.
-- [o] Inform governance and describe the inability in the RSI paragraph
-  > The difficulty with management is reported to those charged with governance, and the RSI paragraph states that the auditor was unable to apply certain limited procedures, and why.
+- Drop the RSI section, because no limited procedures were applied
+  > A nonissuer's report always includes the RSI section. When the limited procedures cannot be completed, the section is expanded to say so, not dropped.
+- [o] Inform governance and describe the inability in the RSI section
+  > The difficulty with management is reported to those charged with governance, and the RSI section states that the auditor was unable to apply certain limited procedures, and why.
 
-When the auditor cannot complete the limited procedures on RSI, it considers whether management contributed to the problem. Because the cause here is a significant difficulty in dealing with management, the auditor informs those charged with governance. The other-matter paragraph on RSI is expanded to state that the auditor was unable to apply certain limited procedures to the pension schedule, with the reasons, and that it does not express an opinion or provide any assurance on the information. The opinion on the basic financial statements stays unmodified, because RSI is not part of them.
+When the auditor cannot complete the limited procedures on RSI, it considers whether management contributed to the problem. Because the cause here is a significant difficulty in dealing with management, the auditor informs those charged with governance. The RSI section of the report is expanded to state that the auditor was unable to apply certain limited procedures to the pension schedule, with the reasons, and that it does not express an opinion or provide any assurance on the information. The opinion on the basic financial statements stays unmodified, because RSI is not part of them.
 
 </MultipleChoice>
 
@@ -203,13 +205,13 @@ For supplementary information reported on in relation to the financial statement
 
 ### Reporting {/* #reporting */}
 
-The auditor reports either in an **other-matter paragraph** in the auditor's report on the financial statements or in a **separate report**. When the opinion on the financial statements is modified, the effect carries through:
+The auditor reports either in a **separate section** of the auditor's report on the financial statements, with the heading "Supplementary Information" or another appropriate heading, or in a **separate report**. When the opinion on the financial statements is modified, the effect carries through:
 
 - If the opinion on the financial statements is **qualified** and the qualified matter affects the supplementary information, the "in relation to" opinion says so.
 - If the opinion on the financial statements is **adverse or a disclaimer**, the auditor may not give an "in relation to" opinion. Where law or regulation permits, the auditor may withdraw from the engagement to report on the supplementary information; otherwise, the report states that, because of the significance of the matter, it is inappropriate to express, and the auditor does not express, an opinion on the supplementary information.
 - If the auditor concludes that the supplementary information is **materially misstated** and management will not revise it, the auditor modifies the "in relation to" opinion and describes the misstatement or, if a separate report on the supplementary information was planned, withholds that report.
 
-**Example:** Panda Industries, a private company, includes a consolidating schedule that breaks its results out by subsidiary. The auditor reconciles each column to the subsidiaries' trial balances used in the audit and the totals to the consolidated financial statements, inquires about the eliminations, and obtains written representations. The other-matter paragraph states that the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
+**Example:** Panda Industries, a private company, includes a consolidating schedule that breaks its results out by subsidiary. The auditor reconciles each column to the subsidiaries' trial balances used in the audit and the totals to the consolidated financial statements, inquires about the eliminations, and obtains written representations. The Supplementary Information section of the report states that the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
 
 :::tip
 
@@ -236,7 +238,7 @@ An "in relation to" opinion uses the audit of the financial statements as its ba
 
 <MultipleChoice id="MCQ-AUD-00992">
 
-Honeycomb & Hollow LLP expresses an unmodified opinion on the consolidated financial statements of Bear Co., a nonissuer, and reports on Bear's consolidating schedule in an other-matter paragraph of the same report. Materiality for the consolidated statements is \$250,000. The schedule shows \$400,000 of revenue in the wrong subsidiary's column, which does not change the consolidated totals, and Bear's management refuses to revise it. How should the auditor report?
+Honeycomb & Hollow LLP expresses an unmodified opinion on the consolidated financial statements of Bear Co., a nonissuer, and reports on Bear's consolidating schedule in a separate section of the same report. Materiality for the consolidated statements is \$250,000. The schedule shows \$400,000 of revenue in the wrong subsidiary's column, which does not change the consolidated totals, and Bear's management refuses to revise it. How should the auditor report?
 
 - Qualify the opinion on the consolidated financial statements
   > The consolidated statements are fairly presented, because the error is only in how the schedule splits revenue between subsidiaries. A misstated schedule does not change the opinion on the statements.
@@ -247,13 +249,13 @@ Honeycomb & Hollow LLP expresses an unmodified opinion on the consolidated finan
 - Withhold the report on the statements until the schedule is revised
   > Withholding applies only to a planned separate report on the supplementary information. Here the opinion on the schedule is in the report on the statements, which the auditor still issues.
 
-The "in relation to" opinion uses the materiality for the financial statements as a whole, \$250,000, and \$400,000 of revenue in the wrong column exceeds it. Because management will not revise the schedule, the auditor modifies the opinion on it and describes the misstatement in the other-matter paragraph. If the firm had planned a separate report on the schedule, it would withhold that report instead. The opinion on the consolidated statements is unaffected, because the consolidated totals are correct.
+The "in relation to" opinion uses the materiality for the financial statements as a whole, \$250,000, and \$400,000 of revenue in the wrong column exceeds it. Because management will not revise the schedule, the auditor modifies the opinion on it and describes the misstatement in the report's section on supplementary information. If the firm had planned a separate report on the schedule, it would withhold that report instead. The opinion on the consolidated statements is unaffected, because the consolidated totals are correct.
 
 </MultipleChoice>
 
 #### Reporting Separately From the Financial Statements {/* #reporting-separately-from-the-financial-statements */}
 
-Supplementary information sometimes goes to readers who will not receive the financial statements with it, such as a schedule that a lender or licensor asks for months after the audit. The auditor can then report on the information in a **separate report** instead of an other-matter paragraph. The opinion is still "in relation to the financial statements as a whole," so the statements must be **readily available**: a user can obtain them without any further action by the entity. Audited statements posted on the entity's website are readily available; statements the entity will send on request are not. When the information will not accompany the statements, management represents in writing that it will make the audited statements readily available to the intended users no later than the date it issues the supplementary information and the auditor's report on it.
+Supplementary information sometimes goes to readers who will not receive the financial statements with it, such as a schedule that a lender or licensor asks for months after the audit. The auditor can then report on the information in a **separate report** instead of a section of the report on the statements. The opinion is still "in relation to the financial statements as a whole," so the statements must be **readily available**: a user can obtain them without any further action by the entity. Audited statements posted on the entity's website are readily available; statements the entity will send on request are not. When the information will not accompany the statements, management represents in writing that it will make the audited statements readily available to the intended users no later than the date it issues the supplementary information and the auditor's report on it.
 
 A separate report ties itself to the audit. Along with the "in relation to" opinion, it states that the auditor audited the financial statements, refers to the auditor's report on them, and gives the date of that report, the nature of the opinion expressed, and any modification of it. It is dated no earlier than the date the auditor completed its procedures on the supplementary information.
 
@@ -312,7 +314,7 @@ When information that is not RSI, and that the auditor is not engaged to report 
 | **Required by the framework?** | Yes | No | No |
 | **Auditor's procedures** | Limited procedures: inquire, compare, obtain representations | Procedures in addition to the audit: reconcile to the records and evaluate | Read and consider |
 | **Assurance** | None | Opinion "in relation to the financial statements as a whole" | None |
-| **Reporting** | Other-matter paragraph (nonissuers) | Other-matter paragraph or separate report | Other information section, as AU-C 720 requires |
+| **Reporting (nonissuers)** | "Required Supplementary Information" section | "Supplementary Information" section or separate report | "Other Information" section |
 | **Effect on the opinion on the financial statements** | None | None | None |
 
 :::tip[Exam Tip]
@@ -327,8 +329,8 @@ Polar Inc., a nonissuer, sends its shareholders an annual report that contains i
 
 - None, because GAAP does not require it and the firm was not engaged to report on it
   > Information in the annual report that is neither RSI nor supplementary information the auditor reports on is other information, and AU-C 720 gives the auditor a duty to read it.
-- Apply limited procedures and describe them in an other-matter paragraph
-  > Limited procedures and the other-matter paragraph apply to required supplementary information. The summary is not required by GAAP.
+- Apply limited procedures and describe them in a section of the report
+  > Limited procedures, and the report section that describes them, apply to required supplementary information. The summary is not required by GAAP.
 - [o] Read it and consider whether it is materially inconsistent with the statements
   > The summary is other information in the annual report. The auditor reads it, considers whether it is materially inconsistent with the statements or the auditor's knowledge, and gives no opinion on it.
 - Report whether it is fairly stated in relation to the statements as a whole
@@ -413,7 +415,7 @@ An opinion on whether supplementary information is fairly stated in relation to 
 
 <MultipleChoice id="MCQ-AUD-00999">
 
-Honeycomb & Hollow LLP audits the consolidated financial statements of Grizzly Industries, a nonissuer, and reports on its consolidating schedule in relation to the consolidated statements as a whole in an other-matter paragraph. Materiality for the consolidated statements is \$300,000. Inventory at Grizzly's subsidiary, Cub Supply, is overstated by \$500,000, a misstatement that is material but not pervasive, and management will not correct it. The auditor expresses a qualified opinion on the consolidated statements. The overstatement appears in Cub Supply's column of the schedule. How should the auditor report on the schedule?
+Honeycomb & Hollow LLP audits the consolidated financial statements of Grizzly Industries, a nonissuer, and reports on its consolidating schedule in relation to the consolidated statements as a whole in a separate section of its report. Materiality for the consolidated statements is \$300,000. Inventory at Grizzly's subsidiary, Cub Supply, is overstated by \$500,000, a misstatement that is material but not pervasive, and management will not correct it. The auditor expresses a qualified opinion on the consolidated statements. The overstatement appears in Cub Supply's column of the schedule. How should the auditor report on the schedule?
 
 - Unmodified, because the schedule agrees with the consolidated totals
   > The schedule's totals carry the same \$500,000 overstatement as the consolidated statements. Agreeing with misstated totals does not make the schedule fairly stated.
@@ -450,7 +452,7 @@ Under AS 2701, when the auditor of an issuer or a broker-dealer is engaged to re
 Honeycomb & Hollow LLP audits the basic financial statements of Panda City, a city government, and is engaged to report on its combining statements for nonmajor funds in relation to the basic financial statements as a whole. Each of the following problems is material, and management refuses to fix any of them. Which one would cause the firm to modify its opinion on the basic financial statements?
 
 - The report leaves out the MD&A that GASB requires
-  > MD&A is required supplementary information, not part of the basic statements. Its omission is described in the RSI paragraph, and the opinion on the statements is not affected.
+  > MD&A is required supplementary information, not part of the basic statements. Its omission is described in the report's RSI section, and the opinion on the statements is not affected.
 - A combining statement puts revenue in the wrong nonmajor governmental fund
   > The basic statements show the nonmajor governmental funds together in one column, so the error does not reach them. It modifies the "in relation to" opinion on the combining statement instead.
 - The letter of transmittal overstates the growth in tax revenue
@@ -458,6 +460,6 @@ Honeycomb & Hollow LLP audits the basic financial statements of Panda City, a ci
 - [o] The notes omit a debt disclosure that GASB requires
   > The notes are an integral part of the basic financial statements. A material omitted disclosure is a misstatement of the statements, so the opinion on them is modified.
 
-Each problem lands in a different category. The notes are part of the basic financial statements, so an omitted required disclosure misstates the statements and leads to a qualified or adverse opinion. A missing MD&A is an RSI exception, reported in the other-matter paragraph without affecting the opinion. A misallocation between two nonmajor governmental funds misstates the combining statement, so the firm modifies its "in relation to" opinion on that statement. An overstatement in the letter of transmittal is a misstatement of other information, which the firm deals with under AU-C 720. Only the omitted note disclosure changes the opinion on the basic financial statements.
+Each problem lands in a different category. The notes are part of the basic financial statements, so an omitted required disclosure misstates the statements and leads to a qualified or adverse opinion. A missing MD&A is an RSI exception, reported in the RSI section without affecting the opinion. A misallocation between two nonmajor governmental funds misstates the combining statement, so the firm modifies its "in relation to" opinion on that statement. An overstatement in the letter of transmittal is a misstatement of other information, which the firm deals with under AU-C 720. Only the omitted note disclosure changes the opinion on the basic financial statements.
 
 </MultipleChoice>

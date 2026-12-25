@@ -3,28 +3,28 @@
   "hash": "cb1615b12768",
   "answers": [
     {
-      "id": "MCQ-TCP-00255.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00255.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"$190,000; $170,000.\" Under §351, Jordan's stock takes the $190,000 basis of the property. Panda's basis is limited to the property's $170,000 FMV, because basis exceeds FMV in total.\n\n**$170,000; $170,000.** This cuts both bases to FMV. Only Panda's basis is cut, unless both parties elect to cut the stock basis instead.\n\n**$170,000; $190,000.** This would be the result if Jordan and Panda had elected to reduce the stock basis. They made no election.\n\n**$190,000; $170,000.** This is the answer. Jordan's basis is $100,000 + $90,000 = $190,000. Panda's is limited to the total FMV, $130,000 + $40,000 = $170,000.\n\n**$190,000; $190,000.** This ignores the loss limit. It applies when total basis exceeds total FMV, even though the land itself has a gain.",
+      "text": "The answer is \"$190,000; $170,000.\" Jordan owns 90% afterward, so §351 applies and he recognizes neither the land's gain nor the equipment's loss. His stock takes his $190,000 total basis. Panda would normally carry over the same $190,000, but the property's total basis exceeds its total FMV of $170,000, so §362(e)(2) limits Panda's total basis to $170,000.\n\n**$170,000; $170,000.** This reduces both bases to FMV. The loss limit reduces only the corporation's basis in the property. Jordan's stock keeps the full $190,000 unless he and Panda elect to reduce the stock basis instead.\n\n**$170,000; $190,000.** This is the result of the §362(e)(2)(C) election, which moves the reduction from Panda's property to Jordan's stock. Jordan and Panda did not make it.\n\n**$190,000; $170,000.** This is the answer. Stock basis: $100,000 + $90,000 = $190,000, with no boot or gain to adjust it. Panda's basis: limited to the $130,000 + $40,000 = $170,000 total FMV.\n\n**$190,000; $190,000.** This carries over the full basis of both assets. That is the usual §351 result, but the limit applies whenever the total basis of the property transferred exceeds its total FMV. The land's $30,000 gain does not prevent it; it only shrinks the net excess to $20,000.\n\nWithout the limit, the $20,000 net built-in loss could be deducted twice: once by Jordan when he sells his stock and once by Panda when it sells the equipment.",
       "followups": [
         "What if Jordan transferred only the equipment?",
         "Why does the limit compare total basis with total FMV?",
         "Why is only the corporation's basis reduced?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00255.mcq-concept.v3",
+      "id": "MCQ-TCP-00255.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 351 lets owners move property into a corporation they control (80% or more) without recognizing gain or loss. Normally the shareholder's stock and the corporation's property both take the old basis. For a net built-in loss, that would let one loss be deducted twice.\n\nSo §362(e)(2) applies when the total basis a shareholder transfers exceeds total FMV. The corporation's total basis is generally limited to FMV, unless both parties elect to reduce the stock basis instead. Here basis is $190,000 and FMV $170,000, and there is no election. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
+      "text": "This question combines the basic §351 basis rules with the §362(e)(2) loss limit.\n\nSection 351 lets owners move property into a corporation they control (80% or more afterward) without recognizing gain or loss. Because nothing is taxed, both sides normally keep the old basis: the shareholder's stock takes the basis of the property transferred, and the corporation takes the same basis in the property. That doubling is harmless for gains, but for a net loss it would let the same loss be deducted twice, once on the stock and once on the property.\n\nSection 362(e)(2) stops that. If the total basis of the property a shareholder transfers exceeds its total FMV, the corporation's total basis is generally limited to FMV, unless the shareholder and corporation elect to reduce the stock basis instead.\n\n| Item | Basis | FMV |\n|---|---:|---:|\n| Land | $100,000 | $130,000 |\n| Equipment | 90,000 | 40,000 |\n| Total | $190,000 | $170,000 |\n\nTotal basis exceeds total FMV by $20,000, so the limit applies:\n\n- Jordan's stock: $190,000 (no election).\n- Panda's total basis: $170,000.\n\nThe test is on totals, so a gain asset in the same transfer reduces the excess but does not remove it. See [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
       "followups": [
         "What does the §362(e)(2)(C) election change?",
         "Would the limit apply if total FMV exceeded basis?",
         "What counts as control for §351?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00255.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00255.mcq-explain-choices": 3,
-    "MCQ-TCP-00255.mcq-concept": 3,
+    "MCQ-TCP-00255.mcq-explain-choices": 4,
+    "MCQ-TCP-00255.mcq-concept": 4,
     "MCQ-TCP-00255.mcq-steps": 2
   }
 }

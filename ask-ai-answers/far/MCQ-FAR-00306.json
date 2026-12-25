@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00306.mcq-concept.v2",
+      "id": "MCQ-FAR-00306.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A crypto asset is an intangible asset, so the general rule would carry it at cost less impairment. ASC 350-60 instead requires **fair value**, with changes in **net income**, only when all six conditions are met:\n\n1. It meets the definition of an intangible asset.\n2. It does not give the holder enforceable rights to underlying goods, services, or other assets.\n3. It is created or resides on a blockchain or similar distributed ledger.\n4. It is secured through cryptography.\n5. It is fungible.\n6. It is not created or issued by the reporting entity or its related parties.\n\nBitcoin meets all six. The NFT is not fungible, the related-party tokens fail the last condition, and the gold tokens give rights to an underlying asset.\n\nSee [Crypto Assets](/far/assets/intangible-assets#crypto-assets).",
+      "text": "This question tests which crypto assets fall under ASC 350-60's fair value measurement.\n\nThe idea: a crypto asset is not cash, a financial instrument, or tangible property, so it is an intangible asset. Under the general intangible guidance it would be carried at cost less impairment. ASC 350-60, added by ASU 2023-08, instead measures a crypto asset at **fair value**, with changes in **net income**, but only when it meets **all six** conditions:\n\n1. It meets the definition of an intangible asset.\n2. It does not give the holder enforceable rights to underlying goods, services, or other assets.\n3. It is created or resides on a blockchain or similar distributed ledger.\n4. It is secured through cryptography.\n5. It is fungible.\n6. It is not created or issued by the reporting entity or its related parties.\n\nApplied to Bear's holdings:\n\n| Holding | Condition failed | Fair value through net income? |\n|---|---|---|\n| NFT of digital art | Fungible (5) | No: cost less impairment |\n| Tokens issued by a related party | Not issued by the entity or related parties (6) | No |\n| Gold-redeemable tokens | No enforceable rights to underlying assets (2) | No |\n| Bitcoin bought on an exchange | None | Yes |\n\nBitcoin is the only one that passes all six. See [Crypto Assets](/far/assets/intangible-assets#crypto-assets).",
       "followups": [
         "How are fair value gains presented in the income statement?",
         "What if Bear's bitcoin fell in value at year-end?",
         "Can an NFT ever qualify for fair value measurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00306.mcq-explain-choices": 1,
-    "MCQ-FAR-00306.mcq-concept": 2,
+    "MCQ-FAR-00306.mcq-concept": 3,
     "MCQ-FAR-00306.mcq-remember": 1
   }
 }

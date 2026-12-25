@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00991.mcq-concept.v2",
+      "id": "MCQ-BAR-00991.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The legal level of budgetary control is the level at which spending may not exceed the appropriation. The governing body chooses it: the fund total, each department, or object classes within a department. Below that level, management may shift money between lines. Only a budget amendment raises the limit.\n\nTo test for overspending, compare budgetary-basis spending with the final appropriation at that level. Here that is the department. See [Legal Level of Budgetary Control](/bar/governmental-financial-statements/budgetary-comparison-reporting#legal-level-of-budgetary-control).",
+      "text": "This question tests the legal level of budgetary control, which decides whether spending over a budget line is a violation.\n\nThe idea: a budget lists many lines, but not every line is legally binding. The governing body picks the level it controls: the fund total, each department or function, or each object class within a department. Below that level, management may shift money between lines without the body's approval. At that level, spending may not exceed the appropriation, and only a budget amendment can raise it.\n\nThe rule: to decide whether a government overspent, find the legal level first, then compare actual spending on the budgetary basis with the final appropriation at that level.\n\n| Department | Final appropriation | Actual | Over (under) |\n|---|---:|---:|---:|\n| Roads | $2,400,000 | $2,380,000 | ($20,000) |\n| Parks | 1,200,000 | 1,240,000 | 40,000 |\n| Sheriff | 3,500,000 | 3,470,000 | (30,000) |\n| Total | $7,100,000 | $7,090,000 | ($10,000) |\n\nGrizzly County controls by department, so the parks overrun is a violation even though the fund as a whole came in $10,000 under. The roads salary overrun and the sheriff's supplies overrun are below the legal level, and each is absorbed within its own department. The excess at parks, $40,000, is disclosed in the notes to RSI. See [Legal Level of Budgetary Control](/bar/governmental-financial-statements/budgetary-comparison-reporting#legal-level-of-budgetary-control).",
       "followups": [
         "What if the county controlled only the fund total?",
         "Does a budget amendment after year-end cure the overrun?",
         "Who can move money between lines below the legal level?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00991.mcq-steps.v2",
+      "id": "MCQ-BAR-00991.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Total appropriations by department.**\n   - Roads: $1,800,000 + $600,000 = $2,400,000.\n   - Parks: $900,000 + $300,000 = $1,200,000.\n   - Sheriff: $3,000,000 + $500,000 = $3,500,000.\n2. **Total spending by department.**\n   - Roads: $1,860,000 + $520,000 = $2,380,000.\n   - Parks: $930,000 + $310,000 = $1,240,000.\n   - Sheriff: $2,950,000 + $520,000 = $3,470,000.\n3. **Add only the overruns.** Only parks is over: $1,240,000 - $1,200,000 = $40,000.\n\nThe answer is **$40,000**.",
+      "text": "1. **Find the legal level.** It is the department, so add each department's lines and compare totals.\n2. **Total the final appropriations by department.**\n   - Roads: $1,800,000 + $600,000 = $2,400,000.\n   - Parks: $900,000 + $300,000 = $1,200,000, which already reflects the increase from $1,150,000.\n   - Sheriff: $3,000,000 + $500,000 = $3,500,000.\n3. **Total actual spending by department.**\n   - Roads: $1,860,000 + $520,000 = $2,380,000.\n   - Parks: $930,000 + $310,000 = $1,240,000.\n   - Sheriff: $2,950,000 + $520,000 = $3,470,000.\n4. **Compare each department.** Roads is $20,000 under, parks $40,000 over, and the sheriff $30,000 under.\n5. **Add only the overruns.** Savings in one department do not offset an overrun in another: $40,000.\n\nThe answer is $40,000.\n\nOn the exam, do the work at the legal level and nowhere else. Line-by-line totals and fund-wide totals both lead to wrong choices.",
       "followups": [
         "What would the answer be with control by object class?",
         "Where is the $40,000 excess disclosed?",
         "What if the commission had raised parks to $1,250,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00991.mcq-explain-choices": 1,
-    "MCQ-BAR-00991.mcq-concept": 2,
-    "MCQ-BAR-00991.mcq-steps": 2
+    "MCQ-BAR-00991.mcq-concept": 3,
+    "MCQ-BAR-00991.mcq-steps": 3
   }
 }

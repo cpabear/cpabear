@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00069",
-  "hash": "716f450ceeb0",
+  "hash": "8a698ec7bf4e",
   "answers": [
     {
-      "id": "MCQ-AUD-00069.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00069.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the engagement partner owned Ursa Security stock until June, Year 2. DOL rules cover the plan sponsor and the period covered by the statements. Selling before the January, Year 3, engagement does not help.\n\n**The firm also prepares Ursa Security's corporate income tax return.** The DOL allows other professional services for the sponsor.\n\n**An actuary associated with the firm provides actuarial services to the plan.** DOL rules allow this by itself. (For issuers, actuarial services are prohibited.)\n\n**A former Ursa employee, now fully disassociated, works only on other clients.** This is allowed if the person is completely disassociated and does not audit the plan for any period of that employment.\n\n**The engagement partner owned Ursa Security stock until June, Year 2.** This is the answer. It was a direct financial interest during Year 2. The new-auditor exception covers only publicly traded securities, and Ursa is a nonissuer.",
+      "text": "The answer is the engagement partner owned Ursa Security stock until June, Year 2. The DOL's rules reach every partner in the firm for ties to the plan or its sponsor, and they apply during the period covered by the financial statements. A direct financial interest in Ursa Security during Year 2 impairs independence even though the partner sold before the engagement began in January, Year 3.\n\n**The firm also prepares Ursa Security's corporate income tax return.** The DOL rules expressly allow the firm to be engaged by the plan sponsor for other professional services. Preparing the sponsor's tax return is one of them.\n\n**An actuary associated with the firm provides actuarial services to the plan.** Actuarial services provided by an actuary associated with the firm do not by themselves impair independence under the DOL rules. (For an issuer audit client, actuarial services are prohibited, but this is a DOL question about an ERISA plan.)\n\n**A former Ursa employee, now fully disassociated, works only on other clients.** A former employee of the plan or sponsor may work for the firm if the person has completely disassociated from the plan and sponsor and does not work on the plan's audit for any period during which he or she was employed by them. This person meets both conditions.\n\n**The engagement partner owned Ursa Security stock until June, Year 2.** This is the answer. Year 2 is the period covered by the plan's financial statements, and the DOL's look-back reaches that whole year. The partner's holding was a direct financial interest in the plan sponsor during that period. The exception for a new auditor whose people sell sponsor stock in time does not help: it covers only publicly traded securities, and Ursa Security is a nonissuer.",
       "followups": [
         "What is the DOL's exception for a new auditor?",
         "Who counts as a member of the firm under DOL rules?",
         "Why does the DOL prohibit bookkeeping for the plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00069.mcq-concept.v2",
+      "id": "MCQ-AUD-00069.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "DOL rules for ERISA plan audits are stricter than the AICPA Code:\n\n| Feature | DOL rule |\n|---|---|\n| **When** | During the engagement, at the date of the opinion, and during the period covered by the financial statements |\n| **Whom** | The plan sponsor as well as the plan |\n| **Bookkeeping** | Prohibited: an accountant who maintains the plan's financial records is not independent |\n\nAn accountant is not independent if, in those periods, the accountant, firm, or a member had a direct, or material indirect, financial interest in the plan or sponsor, or served it as promoter, underwriter, investment adviser, voting trustee, director, officer, or employee.\n\nAllowed are other services to the sponsor, actuarial services by an associated actuary, and a fully disassociated former employee who does not audit the plan for any period of that employment.\n\nSee [Department of Labor (ERISA Plan Audits)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits).",
+      "text": "This question tests how the DOL's independence rules for ERISA plan audits go beyond the AICPA Code.\n\nThe DOL's rules are stricter than the Code in three notable ways:\n\n| Feature | DOL rule |\n|---|---|\n| **When** | During the engagement, at the date of the opinion, and during the period covered by the financial statements |\n| **Whom** | Every partner in the firm, for ties to the plan or its sponsor |\n| **Bookkeeping** | Prohibited: an accountant who maintains the plan's financial records is not independent |\n\nUnder those rules, an accountant is not independent of a plan if, during any of those periods, the accountant, the firm, or a member of the firm had a direct financial interest, or a material indirect financial interest, in the plan or the plan sponsor, or was connected with either as a promoter, underwriter, investment adviser, voting trustee, director, officer, or employee.\n\nSome relationships are expressly allowed: other professional services for the plan sponsor, actuarial services by an actuary associated with the firm, and a former employee of the plan or sponsor who has completely disassociated and does not work on the plan's audit for any period of that employment.\n\nApplied to Ursa: the tax return, the actuary, and the former employee are on the allowed list. The partner's Ursa Security stock is a direct financial interest in the sponsor, held until June, Year 2, which is inside the period covered by the Year 2 financial statements. Selling before the January, Year 3, engagement does not fix it, and the new auditor exception does not apply because a nonissuer's stock is not publicly traded. See [Department of Labor (ERISA Plan Audits)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits).",
       "followups": [
         "What counts as publicly traded for the DOL exception?",
         "Would a staff accountant's Ursa shares impair independence?",
         "Is a material indirect interest in the sponsor also prohibited?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00069.mcq-explain-choices": 2,
-    "MCQ-AUD-00069.mcq-concept": 2,
+    "MCQ-AUD-00069.mcq-explain-choices": 4,
+    "MCQ-AUD-00069.mcq-concept": 4,
     "MCQ-AUD-00069.mcq-remember": 1
   }
 }

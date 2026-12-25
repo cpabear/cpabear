@@ -3,33 +3,33 @@
   "hash": "b84df19ff6f6",
   "answers": [
     {
-      "id": "MCQ-BAR-00945.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00945.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A description of the collection and why it is not capitalized.\" The collection meets GASB's three conditions, so the county may skip capitalizing it, but must disclose it.\n\n**A description of the collection and why it is not capitalized.** This is the answer. The paintings are exhibited, cared for, and covered by a policy that sale proceeds buy more works.\n\n**Nothing, because a collection that is not capitalized is not a capital asset.** Art is still a capital asset. Disclosure is required when it is left off the books.\n\n**The collection's estimated fair value at the end of the year.** This assumes unrecorded items must be valued. GASB requires no amount.\n\n**The collection's acquisition value, depreciated over its useful life.** This applies to capitalized assets, and even then inexhaustible items need not be depreciated.",
+      "text": "The answer is \"A description of the collection and why it is not capitalized.\" The collection meets all three of GASB's conditions, so the county may choose not to capitalize it, and having made that choice, its notes describe the collection and give the reasons.\n\n**A description of the collection and why it is not capitalized.** This is the answer. The paintings are exhibited to the public, not held for financial gain; they are insured, conserved, and kept unencumbered; and county policy requires sale proceeds to buy other works for the collection. A collection like that may be left off the books, but the reader still needs to know it exists and why it is not reported among the capital assets.\n\n**Nothing, because a collection that is not capitalized is not a capital asset.** This confuses the accounting choice with the asset itself. Works of art and historical treasures are capital assets; GASB only lets a qualifying collection go uncapitalized. The price of that choice is the disclosure.\n\n**The collection's estimated fair value at the end of the year.** GASB does not require a government to value a collection it does not capitalize. The required note is a description of the collection and the reasons it is not capitalized, not an amount.\n\n**The collection's acquisition value, depreciated over its useful life.** This describes the accounting for a capitalized asset. Works of art that are capitalized are recorded at historical cost, or at acquisition value if donated, and even then a collection of inexhaustible items, such as paintings, need not be depreciated. This collection is not capitalized at all.",
       "followups": [
         "What if the county used sale proceeds to fix the roof?",
         "How does the county record a donated painting for this collection?",
         "Must every work of art be left uncapitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00945.mcq-concept.v3",
+      "id": "MCQ-BAR-00945.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Art and historical treasures are capital assets, generally capitalized at historical cost, or acquisition value if donated. A government may, but need not, capitalize a collection that meets all three:\n\n1. Held for public exhibition, education, or research, not financial gain\n2. Protected, kept unencumbered, cared for, and preserved\n3. Subject to a policy that sale proceeds buy other collection items\n\nIf it does not capitalize, its notes describe the collection and give the reasons. Grizzly's collection meets all three.\n\nSee [Collections Not Capitalized](/bar/governmental-financial-statements/notes-to-financial-statements#collections-not-capitalized).",
+      "text": "This question tests GASB's exception for collections and the disclosure that comes with it.\n\nThe idea: a government's art and historical treasures are capital assets, and normally they go on the books like any other. But a collection held for public exhibition rather than financial gain, carefully preserved, and replenished from any sale proceeds is kept for public service, not as a resource the government can spend. GASB lets the government choose not to capitalize such a collection, as long as the notes tell readers about it.\n\nThe rule: works of art, historical treasures, and similar assets are generally capitalized at historical cost, or at acquisition value if donated. A government is encouraged, but not required, to capitalize a collection, including all additions to it, that meets three conditions:\n\n| Condition | Grizzly County's collection |\n|---|---|\n| Held for public exhibition, education, or research, not financial gain | Exhibited to the public |\n| Protected, kept unencumbered, cared for, and preserved | Insured, conserved, unencumbered |\n| Subject to a policy that sale proceeds buy other collection items | County policy requires it |\n\nWhen a government does not capitalize such a collection, its notes give a description of the collection and the reasons it is not capitalized. A donated item added to a noncapitalized collection is still recorded in the government-wide statements, as contribution revenue and an equal program expense, so it never appears among the capital assets.\n\nGrizzly County's collection meets all three conditions, and the county chose not to capitalize it, so it must describe the collection and explain why it is not capitalized. See [Collections Not Capitalized](/bar/governmental-financial-statements/notes-to-financial-statements#collections-not-capitalized).",
       "followups": [
         "What if the county did choose to capitalize the paintings?",
         "Do capitalized collections ever need depreciation?",
         "Where else would the collection appear in the statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00945.mcq-explain-choices": 3,
-    "MCQ-BAR-00945.mcq-concept": 3,
+    "MCQ-BAR-00945.mcq-explain-choices": 4,
+    "MCQ-BAR-00945.mcq-concept": 4,
     "MCQ-BAR-00945.mcq-remember": 2
   }
 }

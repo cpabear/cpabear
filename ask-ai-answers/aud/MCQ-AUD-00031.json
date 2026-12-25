@@ -3,33 +3,33 @@
   "hash": "e922e93b3e0f",
   "answers": [
     {
-      "id": "MCQ-AUD-00031.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00031.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the view of a reasonable and informed third party. A threat is at an acceptable level if such a person, weighing all the facts, would likely conclude that compliance is not compromised.\n\n**The partner's own assessment of her objectivity.** She may well be objective in fact. Independence also depends on how the relationship looks to others, so her own view cannot settle it.\n\n**Whether the CFO is immediate family or a close relative.** Those definitions decide whether a specific rule applies. A friend is neither, and they do not measure the threat from a friendship.\n\n**The view of a reasonable and informed third party.** This is the answer. That observer weighs facts such as the 20-year friendship and the CFO's role.\n\n**Whether Bear's audit committee approves the friendship.** The client's approval does not decide independence. The test is how a reasonable, informed outsider would see the relationship.",
+      "text": "The answer is the view of a reasonable and informed third party. Under the conceptual framework, a threat is at an acceptable level if a reasonable and informed third party, weighing all the specific facts and circumstances, would likely conclude that compliance with the rules is not compromised.\n\n**The partner's own assessment of her objectivity.** Independence has two sides: independence of mind and independence in appearance. The partner may be perfectly objective in fact, but her confidence in her own state of mind does not address how the relationship looks to others.\n\n**Whether the CFO is immediate family or a close relative.** Those definitions decide whether a specific rule applies. A friend is neither, which is why the firm is using the conceptual framework in the first place. Asking the question again does not tell the firm how significant the threat is.\n\n**The view of a reasonable and informed third party.** This is the answer. The framework measures a threat's significance by what a reasonable and informed third party, aware of the 20-year friendship and the CFO's role, would likely conclude. The same imagined observer underlies independence in appearance.\n\n**Whether Bear's audit committee approves the friendship.** Client approval does not decide independence. The test looks to how a reasonable and informed third party would see the relationship, not to whether the client is comfortable with it.\n\nIf the threat is not at an acceptable level, the firm applies a safeguard, such as assigning a different partner. If no safeguard works, it declines or ends the engagement.",
       "followups": [
         "What safeguards could reduce this familiarity threat?",
         "How do independence of mind and in appearance differ?",
         "What if no safeguard reduces the threat enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00031.mcq-concept.v2",
+      "id": "MCQ-AUD-00031.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When no rule addresses a relationship, the member identifies threats, evaluates them, applies safeguards, and declines or ends the service if nothing works. A threat is at an acceptable level if a reasonable and informed third party, weighing all the facts and circumstances, would likely conclude that compliance is not compromised.\n\nThis fits the two sides of independence:\n\n- **Independence of mind** is the auditor's actual state of mind.\n- **Independence in appearance** is avoiding circumstances that would lead such a third party to conclude objectivity is compromised.\n\nA partner can pass the first and fail the second, so her own view cannot be the test. See [The Conceptual Framework Approach](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach).",
+      "text": "This question tests the yardstick the conceptual framework uses. When no specific rule addresses a relationship, the member identifies threats, evaluates their significance, applies safeguards, and declines or ends the service if nothing works. The second step needs a standard, and the Code supplies one: a threat is at an acceptable level if a reasonable and informed third party, weighing all the specific facts and circumstances, would likely conclude that compliance with the rules is not compromised.\n\nThe standard ties back to the two sides of independence:\n\n- **Independence of mind** is the auditor's actual state of mind, free of influences that would compromise judgment.\n- **Independence in appearance** means avoiding circumstances that would lead a reasonable, informed third party to conclude that the auditor's objectivity has been compromised.\n\nA partner can be objective in fact and still fail in appearance. So her own view of herself cannot be the test, and neither can the client's approval.\n\nAt Bear, the new CFO has been the engagement partner's close friend for 20 years. A friend is neither immediate family nor a close relative, so no rule applies, and the firm identifies a familiarity threat. To judge its significance, the firm asks what a reasonable and informed third party, knowing all the facts, would likely conclude. If that observer would see compliance compromised, the firm applies a safeguard, such as assigning a different partner. See [The Conceptual Framework Approach](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach).",
       "followups": [
         "Which threat does a long personal friendship create?",
         "Who can create or apply safeguards under the Code?",
         "Would a cousin as CFO be handled the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00031.mcq-explain-choices": 2,
-    "MCQ-AUD-00031.mcq-concept": 2,
+    "MCQ-AUD-00031.mcq-explain-choices": 3,
+    "MCQ-AUD-00031.mcq-concept": 3,
     "MCQ-AUD-00031.mcq-remember": 1
   }
 }

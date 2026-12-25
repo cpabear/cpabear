@@ -3,45 +3,45 @@
   "hash": "ea405c6a753e",
   "answers": [
     {
-      "id": "MCQ-REG-01206.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01206.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. Income from your own business goes on Schedule C. Income from property held as an investment goes on Schedule E.\n\n**$30,000.** This is the answer. Royalties on patents Omar developed come from his inventing business and bear self-employment tax.\n\n**$34,000.** This adds the $4,000 of song royalties. He bought that copyright as an investment, so it goes on Schedule E.\n\n**$42,000.** This adds net rent of $18,000 - $6,000 = $12,000. An ordinary rental with no substantial services goes on Schedule E.\n\n**$46,000.** This puts all three on Schedule C. The activity, not the Form 1099-MISC box, decides.",
+      "text": "The answer is $30,000. Rents and royalties go where the activity behind them belongs: income from the taxpayer's own trade or business goes on Schedule C, and income from property held as an investment goes on Schedule E.\n\n**$30,000.** This is the answer. Omar is in business as an inventor, and royalties on patents he developed come from the trade or business that created them. They go on Schedule C and bear self-employment tax.\n\n**$34,000.** This adds the $4,000 of royalties on the song copyright. Omar bought that copyright as an investment; he did not create the work. Royalties on a copyright held as an investment go on Schedule E, Part I.\n\n**$42,000.** This adds the $12,000 of net rent from the duplex ($18,000 - $6,000). Rent from real estate goes on Schedule E unless the owner provides substantial services for the occupants' convenience, such as daily cleaning and meals. One-year leases with no extra services are an ordinary rental.\n\n**$46,000.** This moves all three items to Schedule C, net of the duplex expenses: $30,000 + $4,000 + $12,000. The box on Form 1099-MISC does not decide the schedule. Who created the work behind a royalty, and what a rent pays for, do.\n\n| Item | Schedule | Self-employment tax? |\n|---|---|---|\n| Royalties on his own patents, $30,000 | C | Yes |\n| Royalties on a purchased copyright, $4,000 | E | No |\n| Duplex rent, $18,000 less $6,000 of expenses | E | No |",
       "followups": [
         "What if Omar had bought the patents from their inventor?",
         "When does rent from property go on Schedule C?",
         "What self-employment tax does the $30,000 bring?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01206.mcq-concept.v2",
+      "id": "MCQ-REG-01206.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 1099-MISC puts rents in box 1 and royalties in box 2, but the activity behind the payment decides the schedule.\n\nRent from real estate, and royalties from mineral interests, copyrights, and patents held as investments, go on Schedule E without self-employment tax. They move to Schedule C in two cases: royalties a self-employed writer, artist, or inventor earns on their own work, and rent where the owner provides substantial services to occupants.\n\nSo only Omar's own patent royalties are business income. See [Rents and Royalties on Form 1099-MISC](/reg/taxation-of-individuals/how-to-review-form-1040#rents-and-royalties-on-form-1099-misc).",
+      "text": "The question tests which rents and royalties reported on Form 1099-MISC belong on Schedule C and which on Schedule E.\n\nThe idea: Form 1099-MISC puts rents in box 1 and royalties in box 2, but the box does not decide where the income goes. The activity behind the payment does. Income from property held as an investment goes on Schedule E and is free of self-employment tax. Income from the taxpayer's own trade or business goes on Schedule C and bears self-employment tax.\n\nThe rule: rent from real estate, and royalties from oil, gas, and mineral interests, copyrights, and patents held as an investment, go on Schedule E, Part I, which reaches Schedule 1, line 5. Two situations move the income to Schedule C: royalties a self-employed writer, artist, or inventor earns on his or her own work, and rent from property where the owner provides substantial services for the occupants' convenience.\n\nApplied to Omar: the $30,000 of royalties on patents he developed comes from his business as an inventor, so it goes on Schedule C. He bought the copyright as an investment, so its $4,000 of royalties stays on Schedule E. The duplex is an ordinary rental with no substantial services, so its $18,000 of rent and $6,000 of expenses stay on Schedule E too. Schedule C shows $30,000.\n\nSee [Rents and Royalties on Form 1099-MISC](/reg/taxation-of-individuals/how-to-review-form-1040#rents-and-royalties-on-form-1099-misc).",
       "followups": [
         "Where do royalties from an inherited oil well go?",
         "Is a bed and breakfast's room income rent?",
         "Are Schedule E royalties subject to self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01206.mcq-steps.v1",
+      "id": "MCQ-REG-01206.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item by the activity behind it.** Ask who created the work behind each royalty and what each rent pays for.\n2. **Patent royalties, $30,000.** Omar developed the patents in his business as an inventor: Schedule C.\n3. **Copyright royalties, $4,000.** A copyright bought as an investment: Schedule E.\n4. **Duplex rent, $18,000.** An ordinary rental with no substantial services: Schedule E, net of the $6,000 of expenses, or $12,000.\n5. **Total Schedule C.** $30,000.\n\nSchedule C shows $30,000. On the exam, ignore the box number and classify each payment by the activity behind it.",
+      "text": "1. **What decides the schedule.** The box on Form 1099-MISC shows the kind of payment, not where it goes. Ask what activity earned it.\n2. **Patent royalties.** Developing and licensing patents is Omar's business, so these royalties are its revenue: $30,000 on Schedule C, where it also bears self-employment tax.\n3. **Copyright royalties.** He bought the song as an investment and does no work to earn the income, so the $4,000 goes on Schedule E.\n4. **Duplex.** Tenants sign one-year leases, and Omar provides nothing beyond the space, so this is a rental: $18,000 - $6,000 = $12,000 on Schedule E.\n5. **Schedule C total.** Only the patent royalties: **$30,000**.\n\nThe most common slip is to keep the two royalties together because both are in box 2, which gives $34,000. Adding the net rent instead gives $42,000, and moving all three items gives $46,000. Each would charge self-employment tax on investment income.",
       "followups": [
         "What is Omar's self-employment tax on the $30,000?",
-        "What does Schedule E show for these items?",
+        "What if Omar wrote and licensed songs for a living?",
         "Would daily cleaning for the tenants change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01206.mcq-explain-choices": 2,
-    "MCQ-REG-01206.mcq-concept": 2,
-    "MCQ-REG-01206.mcq-steps": 1
+    "MCQ-REG-01206.mcq-explain-choices": 3,
+    "MCQ-REG-01206.mcq-concept": 3,
+    "MCQ-REG-01206.mcq-steps": 2
   }
 }

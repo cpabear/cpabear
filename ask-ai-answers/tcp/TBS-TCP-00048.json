@@ -3,45 +3,45 @@
   "hash": "196fcd63c2cf",
   "answers": [
     {
-      "id": "TBS-TCP-00048.tbs-concept.v1",
+      "id": "TBS-TCP-00048.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A loss on a sale to a related party is generally not deductible, even at fair market value.\n\n- **Family.** It includes spouse, brothers and sisters, ancestors and lineal descendants, but not nieces.\n- **Entities.** A corporation is related if the seller owns more than 50%, and a partnership if the partner owns more than 50% of capital or profits. Family holdings are attributed to the seller.\n- **Disallowed loss.** The buyer takes cost basis and may later use the loss to reduce gain.\n- **Spouses.** No gain or loss is recognized, and the buyer takes the seller's basis.\n\nHere check each buyer's relationship, counting attributed ownership. See [The Basic Rule](/tcp/property-transactions/related-party-transactions#the-basic-rule).",
+      "text": "A loss is supposed to mean that the owner has really parted with the property. If the buyer is a close relative or a company that the seller controls, the property has stayed within the same circle, so the law does not allow the deduction. A fair price does not change that.\n\n- **Family under §267.** It is spouse, brothers and sisters, ancestors, and lineal descendants. The list stops there and is shorter than most people expect, so check each relative against it.\n- **Corporations and partnerships.** A person and a corporation are related if the person owns more than 50% of its stock. Section 707(b) does the same for a partner with more than 50% of a partnership's capital or profits.\n- **Counting ownership.** Add the shares held directly to all of the shares held by family members. A relative's shares count in full.\n- **What happens to a disallowed loss.** The seller never deducts it. The buyer's basis is its own cost. If the buyer later sells to an outsider at a gain, the seller's loss reduces that gain, though not below zero.\n- **Two exceptions.** A loss between two corporations in one controlled group is deferred instead of disallowed. A transfer to a spouse follows §1041: no gain or loss is recognized, and the buyer takes over the seller's basis and holding period, whatever the price.\n\nFor Ingrid, name the buyer's exact relationship in each sale. For the two entities, add up the ownership before you decide. See [Constructive Ownership Under §267(c)](/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c).",
       "followups": [
-        "What happens if the buyer later sells at a loss?",
-        "Whose ownership is attributed to a taxpayer?",
-        "Why are spouses treated differently?"
+        "How are shares held through another company counted?",
+        "Can family shares be attributed twice?",
+        "What happens to a related buyer's holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00048.tbs-steps.v1",
+      "id": "TBS-TCP-00048.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Corporation ownership (second table, B2).** Ingrid owns 30% directly. Her brother Anders's 25% is attributed to her, so the total is 55%.\n2. **Lot 4 (first table, B2).** Since 55% is more than 50%, the loss is disallowed. Choose the answer that lets the buyer use it on a later sale.\n3. **Equipment (B3).** A niece is not family under these rules, so choose deductible in 2026.\n4. **Duplex (B4).** Gunnar is her husband, so choose not recognized, with Gunnar taking her basis.\n5. **Pine Hollow (B5).** Ingrid owns 40% of the partnership, and her daughter's 15% is attributed to her. The 55% total exceeds 50%, so choose disallowed.\n6. **Deductible loss (second table, B3).** Of the four losses, only the equipment loss is allowed. It is the $32,000 basis minus the $20,000 price, or $12,000.\n7. **Resale gain (B4).** Solberg Marine's gain is $110,000 - $70,000 = $40,000. Ingrid's $30,000 disallowed loss reduces it, leaving $10,000.\n8. **Bases (B5, B6).** Gunnar takes her $200,000 basis, not the price he paid. Fjord takes its $120,000 cost, and the disallowed loss is not added.",
+      "text": "1. **Ownership of Solberg Marine (second table, B2).** Do this first, because the first sale depends on it. Ingrid owns 300 ÷ 1,000 = 30%. Her brother Anders is family under §267, so his 250 ÷ 1,000 = 25% counts in full: 30% + 25% = 55%. Enter **55**.\n2. **S1, Lot 4 (first table, B2).** 55% is more than 50%, so Solberg Marine is related and the $30,000 loss is lost to Ingrid, even at the appraised value. Choose **Disallowed under the related party rules; the buyer may use it to reduce its gain on a later sale**. Deferral within a controlled group is only for two corporations, and Ingrid is an individual.\n3. **S2, equipment (B3).** Liv is Ingrid's niece, and nieces are not on the §267 list. The equipment was used in Ingrid's business, so the loss is **Deductible in 2026**.\n4. **S3, duplex (B4).** Gunnar is her husband and a U.S. citizen, so §1041 applies: **Not recognized because the buyer is her spouse; the buyer takes her basis**. Filing separate returns does not change this.\n5. **S4, Pine Hollow lot (B5).** Ingrid holds 40% of Fjord Partners, and her daughter Freya's 15% is added: 55%, which is more than 50%. The $30,000 loss is **Disallowed under the related party rules; the buyer may use it to reduce its gain on a later sale**.\n6. **Losses deducted in 2026 (second table, B3).** Only S2 survives: $32,000 - $20,000 = **$12,000**. Ingrid's $102,000 is the sum of all four: $30,000 + $12,000 + $30,000 + $30,000.\n7. **Solberg Marine's gain on Lot 4 (B4).** Its basis is the $70,000 it paid. The email gives a resale price of $110,000 to an unrelated builder, so the gain is $110,000 - $70,000 = $40,000. Ingrid's disallowed loss reduces it: $40,000 - $30,000 = **$10,000**.\n8. **Gunnar's basis (B5).** He takes over Ingrid's **$200,000**, not the $170,000 he paid. Her loss is postponed, not lost, because he can use that basis when he sells.\n9. **Fjord's basis (B6).** A related buyer takes its cost, **$120,000**. The $30,000 loss is not added to basis. It can only reduce a gain if Fjord later sells the lot for more than it paid.",
       "followups": [
-        "What if Solberg Marine had resold below $100,000?",
-        "What if Liv had been Ingrid's daughter?",
-        "Why does filing separately not matter?"
+        "What if Solberg Marine had resold Lot 4 for $90,000?",
+        "What if Liv had been Ingrid's granddaughter?",
+        "What if Fjord gives the Pine Hollow lot away?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00048.tbs-exhibits.v1",
+      "id": "TBS-TCP-00048.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Family and Ownership Summary.** Use it to test each buyer and to work the ownership row. Check each person's relationship to Ingrid, and how many shares or what partnership interest she and her relatives own. Decide whose holdings count as hers. Note which buyer is a corporation and which is a partnership.\n\n**2026 Sales Log.** For each sale, take the property, Ingrid's basis, the buyer and the price. These drive every treatment and basis row. The dates of acquisition show how long she held each one.\n\n**Email from Client.** Test Ingrid's claim against the rules for each sale. The December 8 resale price is for the resale row, and Gunnar's rental use changes no answer.",
+      "text": "**Family and Ownership Summary.** This decides who is related to Ingrid.\n\n- **The relatives.** Test each person against the family list in §267. Do not go by how close the family seems.\n- **Solberg Marine's shares.** Start with Ingrid's own. Then decide which other owner's shares are added, and whether they count in full.\n- **Fjord Partners.** Do the same with capital and profits. Being the general partner is not the test. The percentage is.\n- **Halvorsen Capital and the three limited partners.** They are unrelated, so check whether their interests can be counted as Ingrid's.\n- **Gunnar's citizenship.** It matters because the rule for spouses has an exception for some buyers.\n\n**2026 Sales Log.** Each row is one sale, with everything you need for its loss.\n\n- **Basis and price.** The difference is the loss on each sale. For the buyers' basis rows, decide for each buyer whether the starting point is Ingrid's basis or the price.\n- **Buyer.** Take this name back to the first exhibit.\n- **Property.** The use of the equipment matters if its loss turns out to be allowed, because a loss on personal-use property is not deductible.\n- **Date acquired.** It changes no answer here.\n- **\"Appraised fair market value\".** Ask whether a fair price makes any difference to the related party rules.\n\n**Email from Client.** This is Ingrid's claim, plus one later event.\n\n- **The $102,000.** It treats all four losses alike, so check them one at a time.\n- **The resale of Lot 4.** The price is for the row on Solberg Marine's gain. The builder is unrelated, which is a condition for using the earlier loss.\n- **Gunnar's plans for the duplex.** Keeping it as a rental changes no answer.\n- **No other sales or carryovers.** The four sales are the whole computation.",
       "followups": [
-        "Which relatives count as family for loss rules?",
-        "How does constructive ownership work?",
-        "How is a related buyer's basis determined?"
+        "How can a client sell to family and keep the loss?",
+        "Is a gain on a sale to a relative recharacterized?",
+        "When does a transfer to a former spouse count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00048.tbs-concept": 1,
-    "TBS-TCP-00048.tbs-steps": 1,
-    "TBS-TCP-00048.tbs-exhibits": 1
+    "TBS-TCP-00048.tbs-concept": 2,
+    "TBS-TCP-00048.tbs-steps": 2,
+    "TBS-TCP-00048.tbs-exhibits": 2
   }
 }

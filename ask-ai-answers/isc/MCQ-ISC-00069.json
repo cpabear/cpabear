@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00069.mcq-concept.v2",
+      "id": "MCQ-ISC-00069.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A system alternates between running and being repaired. **Mean time between failures (MTBF)** is the average running time. **Mean time to repair (MTTR)** is the average time to restore it. Availability is the share of each cycle spent running:\n\n$$\\text{Availability} = \\frac{\\text{MTBF}}{\\text{MTBF} + \\text{MTTR}}$$\n\nThis differs from the SLA formula, which takes downtime out of an agreed service time. MTBF is already pure running time, so MTTR is added to it, not subtracted.\n\nFewer failures raise MTBF, and faster repairs lower MTTR.\n\nSee [Availability from MTBF and MTTR](/isc/information-systems/availability#availability-from-mtbf-and-mttr).",
+      "text": "This question tests the second way to state availability: from mean time between failures (MTBF) and mean time to repair (MTTR).\n\nThe idea: over a long period, a system alternates between running and being repaired. It runs, on average, for the MTBF, then is down, on average, for the MTTR, then runs again. Each cycle lasts MTBF + MTTR, and the system is up for the MTBF part of it:\n\n$$\\text{Availability} = \\frac{\\text{MTBF}}{\\text{MTBF} + \\text{MTTR}}$$\n\nThe MTBF is the average time a system runs between failures (higher is better), and the MTTR is the average time to restore it after a failure (lower is better).\n\nFor Polar's payroll server, a cycle is 950 hours of running plus 50 hours of repair, or 1,000 hours. It is up 950 of every 1,000 hours: 950 ÷ 1,000 = 95.00%.\n\nThis is not the SLA formula. The SLA formula subtracts downtime from an agreed service time. Here the MTBF is already pure running time, so the repair hours are added to it, not taken out of it. That difference is what separates 95.00% from 94.74% and 90.00%.\n\nThe formula also shows the two levers: fewer failures raise the MTBF, and faster repairs lower the MTTR. Polar's repairs are slow mostly because of waiting for parts, so spare parts on hand would be the cheap fix. See [Availability from MTBF and MTTR](/isc/information-systems/availability#availability-from-mtbf-and-mttr).",
       "followups": [
         "What raises the MTBF in practice?",
         "What lowers the MTTR besides spare parts?",
         "When should I use the SLA formula instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00069.mcq-steps.v2",
+      "id": "MCQ-ISC-00069.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Read the two averages.** MTBF is 950 hours of running, and MTTR is 50 hours of repair.\n2. **Build one cycle.** 950 + 50 = 1,000 hours.\n3. **Take the share of time up.** 950 ÷ 1,000 = **95.00%**.\n\nDo not subtract repair time from the 950 hours. They are already running time only.",
+      "text": "1. **Identify the two averages.** MTBF = 950 hours of running between failures. MTTR = 50 hours per repair.\n2. **Build one cycle.** Each cycle is a run followed by a repair: 950 + 50 = 1,000 hours.\n3. **Take the share of time up.** The server runs for 950 of those hours: 950 ÷ 1,000 = 0.95.\n4. **State it as a percentage.** 95.00%.\n5. **Check it against the share of time down.** 50 ÷ 1,000 = 5.00%, and 95.00% + 5.00% = 100%.\n\nWaiting for parts explains why the MTTR is long; it does not change the arithmetic.\n\nOn the exam, when the stem gives MTBF and MTTR, add them for the denominator. Subtracting the repair time from the MTBF is the SLA formula's habit, and it leads to a wrong choice here.",
       "followups": [
         "What if the MTTR fell to 10 hours?",
         "What MTBF would give 99% with a 50-hour MTTR?",
         "How would an SLA measure the same server's month?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00069.mcq-explain-choices": 1,
-    "MCQ-ISC-00069.mcq-concept": 2,
-    "MCQ-ISC-00069.mcq-steps": 2
+    "MCQ-ISC-00069.mcq-concept": 3,
+    "MCQ-ISC-00069.mcq-steps": 3
   }
 }

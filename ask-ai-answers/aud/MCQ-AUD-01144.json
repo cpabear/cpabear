@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01144.mcq-concept.v2",
+      "id": "MCQ-AUD-01144.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An examination of pro forma information does not re-examine the historical amounts; an audit or review already covered them. The opinion covers what management adds:\n\n1. **Assumptions:** do they provide a reasonable basis for presenting the significant effects directly attributable to the transaction?\n2. **Adjustments:** do they give appropriate effect to those assumptions?\n3. **Pro forma column:** does it properly apply the adjustments to the historical amounts?\n\nA review gives a negative-form conclusion on the same three matters.\n\nBear's assumptions and adjustments are fine. The column should show $3,000,000 - $500,000 of division profit + $100,000 of interest = $2,600,000. It shows $2,400,000, so the third matter is affected. See [What the Pro Forma Report Covers](/aud/attestation-and-review-engagements/attestation-engagements#what-the-pro-forma-report-covers).",
+      "text": "This question tests what an examination opinion on pro forma financial information covers. The practitioner does not re-examine the historical amounts the pro forma information starts from; an audit or review already covered them. The opinion focuses on what management adds, in three layers:\n\n1. **Assumptions:** do management's assumptions provide a reasonable basis for presenting the significant effects directly attributable to the transaction?\n2. **Adjustments:** do the pro forma adjustments give appropriate effect to those assumptions?\n3. **Pro forma column:** does it reflect the proper application of those adjustments to the historical amounts?\n\nA review gives a negative-form conclusion on the same three matters. The report also explains that pro forma information is not necessarily indicative of the results that would have been attained.\n\nApply the layers to Bear. The assumptions (remove the division's $2,000,000 of revenue and $1,500,000 of expenses, and remove $100,000 of interest expense) are reasonable. The adjustments column reflects them correctly. The third layer is where it breaks: $3,000,000 - $500,000 + $100,000 = $2,600,000 is the right result, but the column shows $2,400,000 because it subtracts the interest instead of adding it back. The historical $3,000,000 was audited separately and is not part of this opinion. So the error affects whether the pro forma column applies the adjustments properly. See [What the Pro Forma Report Covers](/aud/attestation-and-review-engagements/attestation-engagements#what-the-pro-forma-report-covers).",
       "followups": [
         "What would an error in the adjustments column look like?",
         "Can pro forma information be examined if history was reviewed?",
         "How do assumptions differ from adjustments here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01144.mcq-explain-choices": 1,
-    "MCQ-AUD-01144.mcq-concept": 2,
+    "MCQ-AUD-01144.mcq-concept": 3,
     "MCQ-AUD-01144.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "7e505d461fd6",
   "answers": [
     {
-      "id": "MCQ-ISC-00001.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00001.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that access at the operating system level can bypass the application's controls. Passwords, screen limits, and the entry log guard only the path through the application.\n\n**The operating system performs the application's posting calculations.** It does not. The application itself posts entries and computes balances.\n\n**Access at the operating system level can bypass the application's controls.** This is the answer. Someone signed in with the server's default administrator password can change the ledger's files directly. The application never sees it, and with operating system logging off, nothing records it.\n\n**Operating system weaknesses threaten only the server's availability.** They also threaten integrity and confidentiality: data can be changed or read without a trace.\n\n**The application's strong password rules also protect the server's accounts.** They protect only the application. The server's administrator account still uses the vendor's default.",
+      "text": "The answer is that access at the operating system level can bypass the application's controls. The application's passwords, screen limits, and entry log guard only the path through the application. The server underneath has its own way in, and here it is unlocked and unwatched.\n\n**The operating system performs the application's posting calculations.** It does not. The general ledger application posts journal entries and computes balances. The operating system manages the hardware and the files the application uses, which is why it matters, but not for this reason.\n\n**Access at the operating system level can bypass the application's controls.** This is the answer. Anyone who signs in to the Windows server with the vendor's default administrator password can read or change the ledger's files directly, without going through the application's screens. The 14-character password rule, the screen limits, and the journal entry log never see that change, and with logging at the operating system level turned off, nothing else records it either.\n\n**Operating system weaknesses threaten only the server's availability.** A default administrator password and missing logs threaten integrity and confidentiality too. They let someone change or read data and leave no trace, which is far more than a risk of the server going down.\n\n**The application's strong password rules also protect the server's accounts.** Application passwords protect the application only. The server's accounts have their own settings, and the administrator account here still uses the vendor's default.\n\nThe application's strong controls are there to distract. They are real, but they guard only one path to the data. That is why an auditor evaluates the operating system's patching, accounts, and logging, not just the application's settings.",
       "followups": [
         "Could a database administrator bypass the application the same way?",
         "What operating system settings would an auditor check first?",
         "Why does turning off audit logging matter so much?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00001.mcq-concept.v2",
+      "id": "MCQ-ISC-00001.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An operating system is the software that manages a computer's hardware and serves every application running on it. It authenticates users, enforces file permissions, and logs who did what. So a weak operating system can expose every application on it.\n\nPolar's ledger can be reached two ways. Through the application, users meet passwords, screen limits, and an entry log. Through the server, they meet only a default password, with no audit logging.\n\nSomeone who takes the server route never meets the application's controls. That is why the finding matters to the ledger's integrity: its files can be changed without a trace. See [Operating Systems](/isc/information-systems/it-infrastructure#operating-systems).",
+      "text": "This question tests why controls at the operating system level matter even when the application's own controls are strong.\n\nAn operating system is the software that manages a computer's hardware and provides services to the applications running on it. Every application on a server depends on it. The chapter names the control jobs it does: it authenticates users, enforces file permissions and security settings, and produces the logs that show who did what. It is also a common point of attack, because an operating system that is unpatched or left with default settings can expose every application running on it.\n\nPolar's ledger can be reached two ways:\n\n| Path to the ledger | Polar's controls on that path |\n|---|---|\n| Through the application's screens | 14-character passwords, screens limited by job, a log of every journal entry posted |\n| Through the server's operating system | The vendor's default administrator password, no audit logging |\n\nSomeone who takes the second path never meets the first path's controls. Signed in as administrator, they can change the ledger's files directly, and with logging off, the change leaves no trace. That is why access at the operating system level can bypass the application's controls, and why the finding matters to the integrity of the general ledger.\n\nThe same logic runs through the rest of the stack: a database administrator who can change data directly in the database management system can bypass the application in the same way. So in the chapter's Bear Co. example, the auditor asks whether the server is patched, whether user accounts follow least privilege, and whether audit logging is turned on. See [Operating Systems](/isc/information-systems/it-infrastructure#operating-systems).",
       "followups": [
         "What does least privilege mean for server accounts?",
         "How does patching the operating system protect the ledger?",
         "Why is a vendor's default password so risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00001.mcq-explain-choices": 2,
-    "MCQ-ISC-00001.mcq-concept": 2,
+    "MCQ-ISC-00001.mcq-explain-choices": 3,
+    "MCQ-ISC-00001.mcq-concept": 3,
     "MCQ-ISC-00001.mcq-remember": 1
   }
 }

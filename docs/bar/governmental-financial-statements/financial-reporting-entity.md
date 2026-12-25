@@ -13,7 +13,7 @@ The BAR section tests two decisions: whether an organization is a component unit
 
 ## The Primary Government {/* #the-primary-government */}
 
-A **primary government** is a state government, a general-purpose local government (such as a city, county, town, or village), or a special-purpose government (such as a school district) that meets **all three** of these criteria:
+Every state government and every general-purpose local government (such as a city, county, town, or village) is a **primary government**. A special-purpose government, such as a school district or a park district, is one only if it meets **all three** of these criteria:
 
 | Criterion | Description |
 |---|---|

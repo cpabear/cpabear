@@ -3,33 +3,33 @@
   "hash": "1b1a33e263ad",
   "answers": [
     {
-      "id": "MCQ-ISC-00383.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00383.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Core, Tiers, and Organizational Profiles. Those are the three parts of NIST CSF 2.0.\n\n**Core, Implementation Groups, and Organizational Profiles.** Implementation Groups (IG1 to IG3) belong to the CIS Controls. The CSF's middle part is its Tiers.\n\n**Core, Tiers, and Organizational Profiles.** This is the answer. The Core lists cybersecurity outcomes, the Tiers rate how rigorous risk practices are, and the Profiles describe current or target posture.\n\n**Functions, Categories, and Subcategories.** These are the three levels inside the Core, not the framework's parts.\n\n**Control families, controls, and control enhancements.** This is how NIST SP 800-53 organizes its control catalog. The CSF describes outcomes, not controls.",
+      "text": "The answer is Core, Tiers, and Organizational Profiles. Those are the three parts of NIST CSF 2.0, and each of the other choices is a three-part list from somewhere else: another framework, or a level inside the Core.\n\n**Core, Implementation Groups, and Organizational Profiles.** Two of the three are right, which is what makes this one tempting. But Implementation Groups (IG1, IG2, and IG3) belong to the CIS Controls, the framework Grizzly uses to pick its safeguards. The CSF's middle part is its Tiers.\n\n**Core, Tiers, and Organizational Profiles.** This is the answer. The Core is a taxonomy of cybersecurity outcomes. The Tiers are four levels describing how rigorous the organization's cybersecurity risk governance and management practices are. The Organizational Profiles describe its current or target posture in terms of the Core's outcomes.\n\n**Functions, Categories, and Subcategories.** These are real CSF terms, but they are the three levels into which the Core organizes its outcomes. They describe one part of the framework, not the framework's three parts.\n\n**Control families, controls, and control enhancements.** This is how NIST SP 800-53 organizes its control catalog: 20 families of controls, each control with optional enhancements that strengthen it. The CSF does not list controls at all; it describes outcomes and points to catalogs such as SP 800-53 through Informative References.\n\nThe mention of the CIS Controls in the stem is there to set up the first distractor. Grizzly uses both frameworks, but the question asks only how the CSF is put together.",
       "followups": [
         "What are the six Functions in the CSF Core?",
         "How do Tiers differ from Organizational Profiles?",
         "What did CSF 2.0 change from version 1.1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00383.mcq-concept.v2",
+      "id": "MCQ-ISC-00383.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The CSF is a voluntary, risk-based framework. It does not name controls to install. It gives a common language for what to achieve, how rigorously risk is managed, and where you stand.\n\n| Part | What it answers |\n|---|---|\n| **Core** | What outcomes? Functions, then Categories, then Subcategories |\n| **Tiers** | How rigorous? Four levels, Partial to Adaptive |\n| **Organizational Profiles** | Where are we, and where are we going? |\n\nOther lists of three, such as CIS Implementation Groups, belong elsewhere. See [NIST Cybersecurity Framework (CSF)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-cybersecurity-framework-csf).",
+      "text": "This question tests the structure of the NIST Cybersecurity Framework: the three parts the blueprint asks candidates to recall.\n\nThe CSF is a voluntary, risk-based framework for managing cybersecurity risk. It does not tell an organization which controls to install. Instead, it gives a common language for three things: what a program should achieve, how rigorously the organization manages its risk, and where it stands now compared with where it wants to be.\n\n| Part | What it answers |\n|---|---|\n| **Core** | What outcomes? A taxonomy organized into Functions, then Categories, then Subcategories |\n| **Tiers** | How rigorous? Four levels, from Partial to Adaptive |\n| **Organizational Profiles** | Where are we, and where are we going? Current and Target posture in terms of Core outcomes |\n\nThe distractors work because several frameworks in the chapter also come in threes. The CIS Controls group safeguards into three Implementation Groups. The Core itself has three levels (Functions, Categories, Subcategories). SP 800-53 is built from families, controls, and enhancements. Each list is real, but only one is the CSF's three parts.\n\nGrizzly's CISO is describing the framework as a whole, so the answer is Core, Tiers, and Organizational Profiles. See [NIST Cybersecurity Framework (CSF)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-cybersecurity-framework-csf).",
       "followups": [
         "Who is the CSF 2.0 written for?",
         "How does the CSF connect to SP 800-53 controls?",
         "What is a Community Profile?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00383.mcq-explain-choices": 2,
-    "MCQ-ISC-00383.mcq-concept": 2,
+    "MCQ-ISC-00383.mcq-explain-choices": 3,
+    "MCQ-ISC-00383.mcq-concept": 3,
     "MCQ-ISC-00383.mcq-remember": 1
   }
 }

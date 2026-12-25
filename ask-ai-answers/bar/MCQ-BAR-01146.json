@@ -3,33 +3,33 @@
   "hash": "2e2ec3291c0a",
   "answers": [
     {
-      "id": "MCQ-BAR-01146.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01146.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report a total OPEB liability for the implicit subsidy. Letting retirees pay a blended premium below their cost is a benefit, and with no qualifying trust, there are no plan assets to subtract.\n\n**Report no liability, because retirees pay the full premium.** They pay the blended premium, not their full cost. Active employees' premiums, paid by the county, cover the gap.\n\n**Disclose the implicit subsidy without reporting a liability.** A note alone is not enough. The subsidy is part of the projected benefit payments, so it belongs in the liability.\n\n**Recognize expense only as retirees' claims are paid.** Pay-as-you-go describes funding. Accrual accounting records the liability for past service.\n\n**Report a total OPEB liability for the implicit subsidy.** This is the answer. It is measured with the 20-year municipal bond rate.",
+      "text": "The answer is to report a total OPEB liability for the implicit subsidy. Letting retirees stay in the active employees' plan at a blended premium provides an OPEB, and with no qualifying trust, Grizzly reports the total OPEB liability.\n\n**Report no liability, because retirees pay the full premium.** Retirees pay the full blended premium, but not their full cost. Their age-adjusted claims costs exceed that premium, and the gap is carried by the premiums for active employees, which the county pays. That implicit rate subsidy is an OPEB, even though the county pays nothing toward retirees' premiums directly.\n\n**Disclose the implicit subsidy without reporting a liability.** An implicit rate subsidy is recognized, not just disclosed. In measuring the total OPEB liability, projected benefit payments are based on retirees' expected claims costs, adjusted for age, less the premiums they pay, so the subsidy is part of the liability.\n\n**Recognize expense only as retirees' claims are paid.** This is pay-as-you-go thinking carried into the accounting. Paying as claims come due describes how the plan is funded, not how it is reported. The government-wide statements use accrual accounting, so the county reports a liability for the benefits attributed to employees' past service.\n\n**Report a total OPEB liability for the implicit subsidy.** This is the answer. The subsidy is an OPEB, and because the plan is not administered through a qualifying trust, there are no plan assets to subtract: the county reports its total OPEB liability, measured with the 20-year municipal bond rate.",
       "followups": [
         "How is the implicit subsidy measured for each retiree?",
         "What if the county also paid part of retirees' premiums?",
         "When does the implicit subsidy end for a retiree?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01146.mcq-concept.v2",
+      "id": "MCQ-BAR-01146.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Retirees not yet on Medicare are older and cost more, on average, than the blended premium. When they pay that premium, active employees' premiums, which the government pays, cover part of their cost. This is the **implicit rate subsidy**, an OPEB.\n\nIt is measured as retirees' age-adjusted expected claims minus the premiums they pay, attributed to past service. Any premium the government pays directly is an explicit subsidy, also included. With no qualifying trust, report the total OPEB liability.\n\nSee [Implicit Rate Subsidies](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#implicit-rate-subsidies).",
+      "text": "This question tests the implicit rate subsidy, an OPEB a government can provide without paying anything toward retirees' premiums.\n\nThe idea: a health plan that charges everyone the same blended premium spreads costs across ages. Retirees who are not yet eligible for Medicare are older and, on average, cost more than the blended rate. When they pay that rate, part of their cost is covered by the premiums for active employees, which the government pays. That hidden help is a benefit the government provides after employment.\n\nThe rule: an implicit rate subsidy is an OPEB. In measuring the total OPEB liability, projected benefit payments are based on retirees' expected claims costs, adjusted for age, less the premiums the retirees pay. A government that also pays part of retirees' premiums has an explicit subsidy as well, and both are included.\n\nA small example: if the blended premium is $8,000 a year and a 60-year-old retiree's expected claims are $12,000, the plan carries $4,000 a year for that retiree until Medicare eligibility. The present value of those amounts attributed to past service is part of the liability.\n\nApplied to Grizzly: the actuary says retirees' age-adjusted claims exceed the blended premium, so there is a subsidy. The plan has no qualifying trust, so Grizzly reports a **total OPEB liability**, with no plan assets subtracted. See [Implicit Rate Subsidies](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#implicit-rate-subsidies).",
       "followups": [
         "Which discount rate applies to Grizzly's liability?",
         "How does an explicit subsidy differ from an implicit one?",
         "How would a qualifying trust change what Grizzly reports?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01146.mcq-explain-choices": 2,
-    "MCQ-BAR-01146.mcq-concept": 2,
+    "MCQ-BAR-01146.mcq-explain-choices": 3,
+    "MCQ-BAR-01146.mcq-concept": 3,
     "MCQ-BAR-01146.mcq-remember": 1
   }
 }

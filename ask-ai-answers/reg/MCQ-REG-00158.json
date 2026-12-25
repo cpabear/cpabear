@@ -3,33 +3,33 @@
   "hash": "e0c2ba2377a3",
   "answers": [
     {
-      "id": "MCQ-REG-00158.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00158.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the $25,000 inheritance from her uncle, who dies on June 30. A Chapter 7 estate is generally what the debtor owns at filing, but an inheritance she becomes entitled to within 180 days afterward also comes in.\n\n**A $25,000 inheritance from her uncle, who dies on June 30.** This is the answer. Her right arises at his death, about five months after February 1, so it is within 180 days.\n\n**A $25,000 inheritance from her aunt, who dies on September 15.** The 180 days end around the end of July, so Ava keeps this one.\n\n**A $10,000 cash gift from her parents on March 15.** A gift after filing stays out. The 180-day rule covers only inheritances, divorce property, and life insurance proceeds.\n\n**Wages she earns at her job during March.** An individual's earnings from services after filing stay out of a Chapter 7 estate.",
+      "text": "The answer is the $25,000 inheritance from her uncle, who dies on June 30. A Chapter 7 estate is generally the debtor's property as of the filing date, but an inheritance the debtor becomes entitled to within 180 days after filing comes in too.\n\n**A $25,000 inheritance from her uncle, who dies on June 30.** This is the answer. Ava becomes entitled to the inheritance when her uncle dies, and June 30 is about five months after February 1, within the 180 days. The trustee collects it for her creditors.\n\n**A $25,000 inheritance from her aunt, who dies on September 15.** Same kind of property, wrong timing. The 180 days after February 1 end around the end of July, so an inheritance from a death on September 15 stays with Ava.\n\n**A $10,000 cash gift from her parents on March 15.** This treats every kind of property received soon after filing as part of the estate. Only three kinds come in within the 180 days: an inheritance, property from a divorce settlement or decree, and life insurance proceeds payable to the debtor as beneficiary. A gift is not one of them.\n\n**Wages she earns at her job during March.** Earnings from services an individual performs after filing stay outside a Chapter 7 estate. Keeping them is what lets the debtor make a fresh start.\n\nThe two inheritances are the same amount, so only the date of death separates them.",
       "followups": [
         "What if Ava had filed under Chapter 13 instead?",
         "Would life insurance proceeds in May come into the estate?",
         "How does Ava take exempt property back out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00158.mcq-concept.v2",
+      "id": "MCQ-REG-00158.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Chapter 7 estate is the property the trustee collects for creditors. It is mainly a snapshot of the debtor's interests on the filing date. Later gifts and later earnings from the debtor's services stay out, which gives the debtor a fresh start.\n\nThree kinds of later property come in if the debtor acquires or becomes entitled to them within 180 days after filing:\n\n- An **inheritance** or bequest\n- Property from a **divorce** settlement or decree\n- **Life insurance** proceeds payable to the debtor as beneficiary\n\nAva filed on February 1, so only the uncle's June death falls within that window. See [The Bankruptcy Estate](/reg/business-law/debtor-creditor-relationships#the-bankruptcy-estate).",
+      "text": "This question tests what property makes up a Chapter 7 bankruptcy estate, the pool the trustee collects for creditors.\n\nThe starting point is a snapshot: the estate includes all of the debtor's legal and equitable interests in property as of the filing date, wherever the property is. Property the debtor acquires after filing generally stays out, including gifts and the debtor's earnings from services performed after filing, which is what lets an individual make a fresh start.\n\nThree kinds of later property come in anyway if the debtor acquires them or becomes entitled to them within 180 days after filing:\n\n- An **inheritance** or bequest\n- Property from a **divorce** settlement or decree\n- **Life insurance** proceeds payable to the debtor as beneficiary\n\n| Item | Acquired | In the estate? |\n|---|---|---|\n| Inheritance from the uncle | June 30, within 180 days | Yes |\n| Inheritance from the aunt | September 15, after 180 days | No |\n| Gift from her parents | March 15 | No, not one of the three kinds |\n| Wages for March | After filing | No, earnings after filing |\n\nAva filed on February 1, so the 180 days run to about the end of July. Only the uncle's bequest is both the right kind of property and within the window. That is why it becomes property of the estate. See [The Bankruptcy Estate](/reg/business-law/debtor-creditor-relationships#the-bankruptcy-estate).",
       "followups": [
         "Does the estate include property the trustee recovers later?",
         "What does the estate include in Chapter 13?",
         "What kinds of property can an individual exempt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00158.mcq-explain-choices": 2,
-    "MCQ-REG-00158.mcq-concept": 2,
+    "MCQ-REG-00158.mcq-explain-choices": 3,
+    "MCQ-REG-00158.mcq-concept": 3,
     "MCQ-REG-00158.mcq-remember": 1
   }
 }

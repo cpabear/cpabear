@@ -384,7 +384,7 @@ Either party to an agency has the power to end it at any time: the principal by 
 
 An agency ends automatically on the **death** or **incapacity** of either party, the **bankruptcy** of the principal, the **destruction** of the subject matter, or a change in law that makes the agency **illegal**.
 
-An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is the exception. The principal cannot revoke it, and it survives the principal's death or incapacity.
+An **agency coupled with an interest**, in which the agent holds a property interest in the subject matter (for example, a lender authorized to sell the collateral), is an exception. The principal cannot revoke it, and it survives the principal's death or incapacity. A **durable power of attorney** also survives the principal's incapacity, but not the principal's death.
 
 <MultipleChoice id="MCQ-REG-00111">
 

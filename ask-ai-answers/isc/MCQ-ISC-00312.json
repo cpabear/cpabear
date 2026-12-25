@@ -3,33 +3,33 @@
   "hash": "363852486f9e",
   "answers": [
     {
-      "id": "MCQ-ISC-00312.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00312.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the credit manager's weekly review of every credit memo against its support. Only it does all three: addresses the same risk, is independent of the clerk, and is precise and frequent enough.\n\n**The clerk initials each credit memo she issues to show who prepared it.** No one else looks at the initials, and the clerk is the risk. It fails independence.\n\n**The controller compares each month's total sales with the budget.** The controller is independent, but one stolen payment's memo disappears inside a month of sales. It is too coarse.\n\n**The credit manager reviews every credit memo against its support weekly.** This is the answer. A memo with no valid support would surface within a week.\n\n**Internal audit reviews the whole credit memo process once every three years.** It is independent, but too rare, and looks at the process rather than each memo.",
+      "text": "The answer is the credit manager's weekly review of every credit memo against its support. It is the only choice that meets all three tests of a compensating control: it addresses the same risk, it is independent of the clerk, and it is precise and frequent enough to catch the concealment.\n\n**The clerk initials each credit memo she issues to show who prepared it.** Initials record who issued a memo, but no one else looks at it. The weakness is the clerk herself, and a clerk who is hiding a stolen check will not flag her own credit memo. This fails the independence test.\n\n**The controller compares each month's total sales with the budget.** The controller is independent, but a monthly comparison of total sales with the budget is far too coarse. One credit memo covering one stolen payment disappears inside a month of sales. This fails the precision test.\n\n**The credit manager reviews every credit memo against its support weekly.** This is the answer. The review addresses the same risk, a credit memo used to hide a theft. The credit manager is independent of cash receipts. And because she looks at each memo against its support every week, a memo with no valid support would surface within a week.\n\n**Internal audit reviews the whole credit memo process once every three years.** Internal audit is independent, but a review every three years comes far too seldom, and it looks at the process rather than at each memo. This fails the frequency test.\n\nThe weakness itself is still reported. The lasting fix is to remove credit memo rights from the clerk's role, so that posting payments and issuing credits sit with different people.",
       "followups": [
         "Does the credit manager's review fully close the weakness?",
         "What if the clerk could also approve her own memos?",
         "How would the auditor know the weekly review actually operates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00312.mcq-concept.v2",
+      "id": "MCQ-ISC-00312.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A compensating control is another control, often detective and later, that catches what a weakness lets through. It lowers the risk, but the weakness is still recorded and fixed. It compensates only if it:\n\n1. addresses the same risk,\n2. is performed by someone independent of the weakness, and\n3. is precise enough, and frequent enough, to catch the problem the missing control would have stopped.\n\nIt must also actually operate.\n\nAt Kodiak, the clerk could hide a theft with a credit memo. The credit manager's weekly review of each memo meets all the tests. Initials are not independent, monthly sales are too coarse, and a three-year audit is too rare.\n\nSee [Compensating Controls](/isc/data-management/reconciling-and-improving-processes#compensating-controls).",
+      "text": "This question tests what makes a control a compensating control.\n\nThe idea: before deciding how much a weakness matters, the reviewer looks for another control that addresses the same risk, often a detective one later in the process. If one exists, an error or fraud that slips past the weakness would probably be caught elsewhere, so the risk the weakness leaves is lower. The weakness is still recorded and still fixed.\n\nThe rule: a control compensates only if it\n\n1. addresses the same risk,\n2. is performed by someone independent of the weakness, and\n3. is precise enough, and frequent enough, to catch the problem the missing control would have stopped.\n\nLike any control the reviewer relies on, it must also actually operate.\n\nAt Kodiak Corp., the weakness is that the cash receipts clerk can also issue credit memos, so she could keep a customer's check and hide it with a credit memo. The four candidates line up this way:\n\n| Control | Same risk | Independent | Precise and frequent |\n|---|---|---|---|\n| Clerk's initials on each memo | Yes | No | No one reviews it |\n| Monthly sales against budget | Loosely | Yes | No, too coarse |\n| Credit manager's weekly review of every memo | Yes | Yes | Yes |\n| Internal audit every three years | Yes | Yes | No, too seldom |\n\nOnly the credit manager's weekly review passes every test, so it is the best compensating control until the clerk's role is changed. See [Compensating Controls](/isc/data-management/reconciling-and-improving-processes#compensating-controls).",
       "followups": [
         "Is a compensating control usually preventive or detective?",
         "Why must a compensating control actually operate?",
         "What happens to the finding once a compensating control exists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00312.mcq-explain-choices": 2,
-    "MCQ-ISC-00312.mcq-concept": 2,
+    "MCQ-ISC-00312.mcq-explain-choices": 3,
+    "MCQ-ISC-00312.mcq-concept": 3,
     "MCQ-ISC-00312.mcq-remember": 1
   }
 }

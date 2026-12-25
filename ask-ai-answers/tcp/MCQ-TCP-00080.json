@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00080.mcq-concept.v2",
+      "id": "MCQ-TCP-00080.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Appreciated long-term stock is often the best property to give.\n\n- **Value.** Stock held over a year is deducted at fair market value, and the gain is never taxed. Held a year or less, it is deducted at basis.\n- **Limit.** For this gift to a public charity, the deduction is capped at **30% of AGI** each year, with five years of carryforward.\n\nA donor-advised fund's sponsor is a public charity, so the same rules apply. The deduction for a large gift may spread over several years, so check the limit before December.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "text": "This question tests the deduction for appreciated long-term stock given to a public charity, which the chapter calls usually the best property to give. Two rules set the amount:\n\n1. **Value.** Stock held more than a year is deductible at fair market value, and the appreciation is never taxed. Stock held a year or less is deductible only at basis.\n2. **Limit.** The deduction for this kind of gift to a public charity is capped at **30% of AGI** each year, with any excess carried forward for five years.\n\nA donor-advised fund's sponsor is a public charity, so a gift to a DAF follows the same rules: the whole contribution counts when made, subject to the 30% limit.\n\n| Shiloh's gift | Amount |\n|---|---:|\n| Value of the shares (held six years) | $36,000 |\n| Limit: 30% × $90,000 | $27,000 |\n| Deduction for 2026 | $27,000 |\n| Carryforward | $9,000 |\n\nShiloh deducts $27,000 now and the remaining $9,000 in later years, and never pays tax on the $24,000 gain. For a gift that is large next to AGI, the limit is worth checking before December: the deduction may spread over several years, which matters if the client was counting on all of it this year. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
       "followups": [
         "Why does a DAF get the public charity limit?",
         "Can Shiloh buy the shares back after giving them?",
         "What if the fund were a private foundation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00080.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00080.mcq-explain-choices": 1,
-    "MCQ-TCP-00080.mcq-concept": 2,
+    "MCQ-TCP-00080.mcq-concept": 3,
     "MCQ-TCP-00080.mcq-steps": 1
   }
 }

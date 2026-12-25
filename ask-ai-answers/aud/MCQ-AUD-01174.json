@@ -3,33 +3,33 @@
   "hash": "64f9e45711a1",
   "answers": [
     {
-      "id": "MCQ-AUD-01174.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01174.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the report adds a paragraph stating that management elected to omit them. Omitting substantially all disclosures is allowed if it is not intended to mislead.\n\n**The report expresses a qualified conclusion because of the missing notes.** A compilation has no conclusion, and the omission is an allowed election.\n\n**The report adds an alert restricting its use to Panda's management and bank.** No alert is required. The paragraph warns uninformed readers.\n\n**The report describes each omitted disclosure and the amounts it would have shown.** The report does not list or rebuild the notes.\n\n**The report adds a paragraph stating that management elected to omit them.** This is the answer. It says the omitted disclosures might influence users' conclusions, and the statements are not designed for those not informed about such matters. The reference to \"the related notes\" also drops out.",
+      "text": "The answer is that the report adds a paragraph stating that management elected to omit them. Management may present statements that omit substantially all disclosures as long as the omission is not intended to mislead, and the compilation report then tells readers so.\n\n**The report expresses a qualified conclusion because of the missing notes.** A compilation report expresses no conclusion, so there is nothing to qualify. And omitting substantially all disclosures is an election management is allowed to make, not a misstatement to be reported.\n\n**The report adds an alert restricting its use to Panda's management and bank.** AR-C 80 does not require a restricted-use alert when disclosures are omitted. The risk that an uninformed reader is misled is handled inside the report, by a warning that the statements are not designed for those who are not informed about such matters.\n\n**The report describes each omitted disclosure and the amounts it would have shown.** The report does not list or rebuild the missing notes. It states that management elected to omit substantially all the disclosures GAAP requires and explains what that means for users.\n\n**The report adds a paragraph stating that management elected to omit them.** This is the answer. The paragraph says that management elected to omit substantially all the required disclosures, that the omitted disclosures might influence the user's conclusions about financial position, results of operations, and cash flows, and that the statements are therefore not designed for those who are not informed about such matters. The first paragraph also drops its reference to \"the related notes,\" because there are none.\n\nBirch & Burrow is independent, so no independence paragraph is needed. The bank's willingness to accept statements without notes explains why Panda chose this, but it does not change what the report says.",
       "followups": [
         "What if Panda omitted the notes to hide a lawsuit?",
         "Could Panda omit just one note instead of all of them?",
         "How does this paragraph differ from a departure paragraph?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01174.mcq-concept.v2",
+      "id": "MCQ-AUD-01174.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Notes carry much of what users need, so statements without them are safe only for someone who already knows the facts, such as a close lender.\n\nUnder AR-C 80, management may omit substantially all disclosures if not intending to mislead. The report then drops \"the related notes\" and adds a paragraph saying management elected the omission, that it might influence users' conclusions, and that the statements \"are not designed for those who are not informed about such matters.\" Nothing is qualified, restricted, or listed.\n\nPanda meets these conditions, and Birch & Burrow is independent, so that is the only change.",
+      "text": "This question tests how a compilation report handles statements that leave out the notes. Notes carry much of what users need to judge a company, so statements without them can be read safely only by someone who already knows the missing facts, such as a bank that deals with the company closely. The report's job is to warn everyone else.\n\nThe rule under AR-C 80: management may omit substantially all the disclosures the framework requires, provided the omission is not intended to mislead. When it does, the compilation report changes in two places:\n\n- The first paragraph no longer refers to \"the related notes.\"\n- A new paragraph states that \"Management has elected to omit substantially all the disclosures required by accounting principles generally accepted in the United States of America,\" that the omitted disclosures might influence the user's conclusions, and that \"the financial statements are not designed for those who are not informed about such matters.\"\n\nThat is all. The report does not qualify anything, because a compilation has no conclusion to qualify; it does not restrict its use; and it does not list what was left out.\n\nPanda's facts meet the conditions: the omission is not meant to mislead, and its bank accepts the statements without notes. Birch & Burrow is independent, so its report needs no independence paragraph. The one change the omission makes is the paragraph stating that management elected to omit the disclosures.",
       "followups": [
         "Why is the omission not treated as a departure from GAAP?",
         "Who decides to omit the disclosures, management or the accountant?",
         "What would a lack of independence add to this report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01174.mcq-explain-choices": 2,
-    "MCQ-AUD-01174.mcq-concept": 2,
+    "MCQ-AUD-01174.mcq-explain-choices": 3,
+    "MCQ-AUD-01174.mcq-concept": 3,
     "MCQ-AUD-01174.mcq-remember": 1
   }
 }

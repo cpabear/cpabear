@@ -3,33 +3,33 @@
   "hash": "d4ac2aee808e",
   "answers": [
     {
-      "id": "MCQ-ISC-00450.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00450.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is jailbreaking or rooting. The manager removed the manufacturer's restrictions, which disables the phone's built-in protections.\n\n**Bring your own device (BYOD).** BYOD is personal devices used for work without enterprise controls. Kodiak owns this phone.\n\n**Data leakage.** This is corporate data drifting into personal storage, messaging apps, or screenshots. Nothing suggests he moved any data.\n\n**Jailbreaking or rooting.** This is the answer. The manufacturer's restrictions keep apps from reading each other's data. Without them, an app from outside the official store could steal contacts or email credentials.\n\n**Outdated software.** This means missed security patches. Kodiak installs updates automatically.",
+      "text": "The answer is jailbreaking or rooting. The sales manager used a tool to remove the phone manufacturer's restrictions so he could install an app from outside the official store, which disables the phone's built-in protections.\n\n**Bring your own device (BYOD).** BYOD is the risk that personal devices used for work lack enterprise security controls. Kodiak owns this phone, so it is not BYOD.\n\n**Data leakage.** Data leakage is corporate data drifting into personal cloud storage, messaging apps, or screenshots. Nothing in the stem suggests the manager moved any data. The customer list and email access are what is now at risk, not what has leaked.\n\n**Jailbreaking or rooting.** This is the answer. Removing the manufacturer's restrictions is jailbreaking on iPhones and rooting on Android phones. It disables protections such as app review and the separation that keeps one app from reading another's data, so a game from outside the official store could steal the customer contact list or the email credentials.\n\n**Outdated software.** Outdated software is the risk of users skipping updates and missing security patches. Kodiak installs updates automatically, so the phone is not out of date.\n\nThe stem's details each close off a wrong choice: company ownership rules out BYOD, and automatic updates rule out outdated software. The control the chapter names for this risk is mobile device management, which can detect jailbroken or rooted phones and block them from company email and data.",
       "followups": [
         "How does mobile device management detect a jailbroken phone?",
         "Why are apps from unofficial stores risky?",
         "What controls address the BYOD risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00450.mcq-concept.v2",
+      "id": "MCQ-ISC-00450.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The risks of mobile devices differ in what goes wrong:\n\n| Risk | What goes wrong |\n|---|---|\n| BYOD | Personal devices used for work may lack enterprise security controls |\n| Jailbreaking or rooting | Removing the manufacturer's restrictions disables built-in protections |\n| Unsecured Wi-Fi | Public networks expose traffic to interception |\n| Malicious or flawed apps | Apps can steal or leak data on the device |\n| Loss or theft | A lost device may expose stored data and logged-in apps |\n| Outdated software | Users who skip updates miss security patches |\n| Data leakage | Corporate data drifts into personal storage, messaging apps, or screenshots |\n\nThe manufacturer's restrictions are security controls: they enforce app review and separate apps' data. **Jailbreaking** (iPhones) and **rooting** (Android) remove them.\n\nMobile device management can detect such phones and block them from company email and data.\n\nSee [Mobile Technologies](/isc/security/threats-and-attacks#mobile-technologies).",
+      "text": "This question tests the mobile risks the chapter lists and how to tell them apart from the facts.\n\nMobile devices carry corporate data outside the organization's physical perimeter, and each risk on the chapter's list is a different way that can go wrong:\n\n| Risk | What goes wrong |\n|---|---|\n| BYOD | Personal devices used for work may lack enterprise security controls |\n| Jailbreaking or rooting | Removing the manufacturer's restrictions disables built-in protections |\n| Unsecured Wi-Fi | Public networks expose traffic to interception |\n| Malicious or flawed apps | Apps can steal or leak data on the device |\n| Loss or theft | A lost device may expose stored data and logged-in apps |\n| Outdated software | Users who skip updates miss security patches |\n| Data leakage | Corporate data drifts into personal storage, messaging apps, or screenshots |\n\nJailbreaking (on iPhones) and rooting (on Android phones) matter because the manufacturer's restrictions are themselves security controls. They enforce app review and keep each app from reading another's data. Remove them, and an app from outside the official store can reach whatever is on the phone.\n\nKodiak's sales manager downloaded a tool to remove the manufacturer's restrictions so he could install a game the official store does not offer, on a phone that holds the customer contact list and signs in to company email. That is jailbreaking or rooting. The phone is company-owned, which rules out BYOD, and updates install automatically, which rules out outdated software. Mobile device management can detect jailbroken or rooted phones and block them from company email and data. See [Mobile Technologies](/isc/security/threats-and-attacks#mobile-technologies).",
       "followups": [
         "How does an always-on VPN protect a mobile device?",
         "What makes a lost phone dangerous?",
         "Why do personal devices bring weaker controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00450.mcq-explain-choices": 2,
-    "MCQ-ISC-00450.mcq-concept": 2,
+    "MCQ-ISC-00450.mcq-explain-choices": 3,
+    "MCQ-ISC-00450.mcq-concept": 3,
     "MCQ-ISC-00450.mcq-remember": 1
   }
 }

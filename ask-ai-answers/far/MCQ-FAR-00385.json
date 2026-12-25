@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00385.mcq-steps.v1",
+      "id": "MCQ-FAR-00385.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check assertion.** Counsel says claims are probable of being asserted. Continue.\n2. **Check the outcome.** Counsel says Polar will probably lose, and gives a range, so the loss is probable and estimable. Accrue.\n3. **Pick the amount.** The range is $60,000 to $150,000 with no best estimate, so accrue the minimum: $60,000.\n4. **Compute the disclosed excess.** Top of range minus accrual: $150,000 - $60,000 = $90,000.\n5. **Answer in the order asked.** Accrue $60,000; disclose $90,000.\n\nOn the exam, check that the accrual and the disclosed excess add up to the top of the range: $60,000 + $90,000 = $150,000.",
+      "text": "1. **Will claims come?** No customer has made one, so this is an unasserted claim, and the first question is whether claims are probable. Counsel says they are. If they were not, Polar would neither accrue nor disclose anything.\n2. **Will Polar lose?** Counsel expects it to, and gives a range. The loss is probable and can be estimated, so Polar must accrue it.\n3. **Amount to accrue.** No amount in the range is a better estimate than any other, so accrue the minimum, $60,000.\n4. **Excess to disclose.** The loss could still reach the top of the range, so the note gives the part not accrued: $150,000 - $60,000 = $90,000.\n5. **Answer in the order asked.** Accrue, then disclose: **$60,000; $90,000**.\n\nThe most common slip is to accrue the midpoint, which gives $105,000; $45,000. Another is to disclose the full $150,000 as the excess, which counts the accrued $60,000 twice.",
       "followups": [
         "What if counsel's range were $60,000 to $200,000?",
         "What journal entry records the $60,000 accrual?",
-        "What if Polar repaired some heaters before year-end?"
+        "What if $100,000 were the best estimate in the range?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00385.mcq-explain-choices": 1,
     "MCQ-FAR-00385.mcq-concept": 1,
-    "MCQ-FAR-00385.mcq-steps": 1
+    "MCQ-FAR-00385.mcq-steps": 2
   }
 }

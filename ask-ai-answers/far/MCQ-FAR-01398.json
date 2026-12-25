@@ -3,28 +3,28 @@
   "hash": "4c9c84d10006",
   "answers": [
     {
-      "id": "MCQ-FAR-01398.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01398.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $35,000. A governmental fund records compensated absences only when they have **matured**, meaning come due for payment.\n\n**$0.** This waits until the cash goes out. The $35,000 was due at year-end, so it is a fund liability even though paid January 12.\n\n**$35,000.** This is the answer: the amount owed to the December retirees.\n\n**$155,000.** This adds the $120,000 expected to be used in Year 2. That leave has not come due.\n\n**$500,000.** This is the whole obligation, which only the government-wide statements report.",
+      "text": "The answer is $35,000. A governmental fund reports a liability for compensated absences only to the extent it has matured, meaning it has come due for payment, because only matured amounts are paid from the fund's current financial resources.\n\n**$0.** This waits for the cash to go out. But the rule turns on whether the amount is due, not whether it was paid. The $35,000 owed to the employees who retired in December was due at year-end and still unpaid, so it is a fund liability, even though the county paid it on January 12, Year 2.\n\n**$35,000.** This is the answer. It is the only part of the $500,000 that had matured by December 31, Year 1.\n\n**$155,000.** This adds the $120,000 of leave that employees are expected to use during Year 2, as if the fund reported the current portion of a long-term liability. Leave not yet taken has not come due. The fund will report it in the year it comes due, when employees take the leave or leave the county's service.\n\n**$500,000.** This is the whole obligation, the liability governmental activities report in the government-wide statements on the accrual basis. Reporting it in the General Fund ignores the current financial resources focus.\n\n| Part of the $500,000 | General Fund | Governmental activities |\n|---|---:|---:|\n| Owed to December retirees, unpaid | $35,000 | $35,000 |\n| Expected to be used in Year 2 | 0 | 120,000 |\n| Expected to be used later | 0 | 345,000 |\n| Liability | $35,000 | $500,000 |",
       "followups": [
         "Does the same rule cover claims and judgments?",
         "When would the $120,000 become a fund liability?",
         "How does the debt service fund exception work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01398.mcq-concept.v2",
+      "id": "MCQ-FAR-01398.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A governmental fund records a long-term obligation only to the extent it will be paid from current financial resources. That normally means it has matured (GASB Interpretation 6). This covers compensated absences, claims, and judgments.\n\nLeave owed to someone who has retired is matured even if unpaid at year-end. Leave that current employees have not yet taken is not. The government-wide statements report the full obligation. See [Liabilities That Are Not Yet Due](/far/specialized-reporting/governmental-accounting#liabilities-that-are-not-yet-due).",
+      "text": "The question tests how a governmental fund reports long-term obligations that are not yet due.\n\nIn plain English, a governmental fund shows only the claims it will pay out of the money it has now. A vacation balance that an employee might cash in years from now is a real obligation of the county, but it is not a claim on the General Fund's current resources until it comes due.\n\nThe rule, from GASB Interpretation 6: a governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from current financial resources, which normally means it has matured. This covers compensated absences, claims and judgments, and similar obligations, just as the when-due rule covers bond principal and interest. An amount that came due during the year but was still unpaid at year-end, such as leave owed to an employee who retired in December, is a matured liability. The government-wide statements report the whole obligation on the accrual basis.\n\nApplied to Grizzly County: of the $500,000, only the $35,000 owed to the December retirees had matured, so the General Fund reports a $35,000 liability. The $120,000 expected to be used in Year 2 and the rest wait for the years they come due. Governmental activities report all $500,000.\n\nThe chapter covers the rule in [Liabilities That Are Not Yet Due](/far/specialized-reporting/governmental-accounting#liabilities-that-are-not-yet-due).",
       "followups": [
         "How does this rule apply to a court judgment?",
         "Does the debt service fund exception reach compensated absences?",
         "What does the fund report when the retirees are paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01398.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01398.mcq-explain-choices": 2,
-    "MCQ-FAR-01398.mcq-concept": 2,
+    "MCQ-FAR-01398.mcq-explain-choices": 3,
+    "MCQ-FAR-01398.mcq-concept": 3,
     "MCQ-FAR-01398.mcq-steps": 1
   }
 }

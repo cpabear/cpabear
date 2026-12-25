@@ -3,33 +3,33 @@
   "hash": "d8e7c0e0efea",
   "answers": [
     {
-      "id": "MCQ-REG-00806.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00806.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to trace the $7,000 to the source data and correct its cause. A reconciliation message shows where to look, not what the answer is.\n\n**Add a $7,000 \"other\" reconciling item to Schedule M-1.** This plug makes the schedules agree but leaves the cause in the return.\n\n**Override Schedule K, line 18, so that it equals Schedule M-1.** Line 18 is computed from the return's inputs. Forcing it leaves any bad input in place.\n\n**Trace the $7,000 to the source data and correct its cause.** This is the answer. The reviewer finds the account or document behind it, classifies the item, fixes the input, and reruns the checks. An M-1 above line 18 often means a nondeductible item, such as a penalty, was deducted on page 1.\n\n**Suppress the message, since Schedule M-1 is only a reconciliation.** The difference signals an error in the return itself. Hiding the message leaves it there.",
+      "text": "The answer is to trace the $7,000 to the source data and correct its cause. A reconciliation message tells the reviewer where to look, not what the answer is, and the size of the difference is the best clue to what went wrong.\n\n**Add a $7,000 \"other\" reconciling item to Schedule M-1.** This is a plug. It makes the schedules agree without explaining why they differed, so whatever caused the difference stays in the return. If the cause is a nondeductible item deducted on page 1, the shareholders still report too little income.\n\n**Override Schedule K, line 18, so that it equals Schedule M-1.** Line 18 is computed from the return's own inputs. Forcing it to a new number hides the problem rather than fixing it: one of those inputs is probably wrong, and ordinary business income and the K-1s are still built on it.\n\n**Trace the $7,000 to the source data and correct its cause.** This is the answer. The reviewer finds the account or document that produced the $7,000, classifies the item, fixes the input, and reruns the checks. Here Schedule M-1 came from the book-tax workpaper and shows more than line 18. A difference of that kind often means a nondeductible item, such as a penalty, was deducted on page 1: the workpaper added it back, but the return deducted it.\n\n**Suppress the message, since Schedule M-1 is only a reconciliation.** The schedule is only a check, but the difference it found signals an error in the return itself. Suppressing the message leaves the error, and the shareholders' misstated income, in place.\n\nAll three wrong choices make the message disappear. A return forced to agree with itself is still a wrong return.",
       "followups": [
         "What usually makes Schedule M-1 exceed line 18?",
         "Which classification errors would Schedule M-1 never catch?",
         "When can a message be cleared without changing the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00806.mcq-concept.v2",
+      "id": "MCQ-REG-00806.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A software message says something looks wrong and where. The reviewer still has to find out what.\n\n1. Read the message and note the amount.\n2. Trace it to the source data, such as the trial balance or an invoice.\n3. Classify the item: ordinary, separately stated, nondeductible, or a distribution.\n4. Correct the input and rerun the checks. If the item was right, keep it and note why.\n\nNever clear a message with a plug, an override, or suppression. So the $7,000 has to be traced. See [How to work a diagnostic message](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message).",
+      "text": "This question tests how a reviewer works a message from tax software. A message is a pointer, not a correction: it says that something in the return looks wrong and where, and the reviewer still has to find out what.\n\nThe chapter works every message the same way:\n\n1. **Read the message and find the amount.** For a reconciliation message, note the size of the difference, here $7,000.\n2. **Trace the amount to the source data:** the trial balance, an invoice, a Form 1099, or the governing agreement.\n3. **Classify the item:** ordinary business income, separately stated on Schedule K, nondeductible, or not an income item at all (a distribution).\n4. **Correct the input and rerun the checks.** If the item was already right, leave it and write a short note explaining why.\n\nSchedule M-1 reconciles book income to Schedule K, line 18. When an M-1 built from the book-tax workpaper shows more than line 18, the return reports less income than the books support. Moving a separately stated item between page 1 and Schedule K cannot cause that, because line 18 includes both. A common cause is a nondeductible expense, such as a penalty, deducted on page 1.\n\nThe one thing a reviewer never does is make the message go away without fixing its cause, whether by plugging Schedule M-1 with an \"other\" item, overriding a computed amount, or suppressing the message. So the answer is to trace the $7,000 and correct its cause. See [How to work a diagnostic message](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message).",
       "followups": [
         "How do validation checks differ from diagnostics?",
         "Why does moving a capital gain leave line 18 unchanged?",
         "What should the note say when an item was already right?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00806.mcq-explain-choices": 2,
-    "MCQ-REG-00806.mcq-concept": 2,
+    "MCQ-REG-00806.mcq-explain-choices": 3,
+    "MCQ-REG-00806.mcq-concept": 3,
     "MCQ-REG-00806.mcq-remember": 1
   }
 }

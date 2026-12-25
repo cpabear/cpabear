@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01716.mcq-concept.v2",
+      "id": "MCQ-BAR-01716.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Short-term debt, such as tax anticipation notes and line of credit draws, never goes in the long-term rollforward. It may be repaid by year-end and leave no trace on the statement of net position.\n\nSo GASB 38 requires a schedule of short-term debt activity: beginning balance, increases, decreases, ending balance, and the purpose. It is required even if nothing is outstanding at year-end. Bond anticipation notes that do not qualify as long-term belong here too.\n\nThe $20,000,000 of variable-rate bonds is long-term, so it stays out.\n\nSee [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
+      "text": "The question tests the GASB 38 disclosure for short-term debt.\n\nShort-term borrowing shows how a government manages its cash, often borrowing in the fall and repaying in the spring when property taxes come in. Short-term debt never appears in the long-term liability rollforward, and it may be fully repaid by year-end, so a reader of the statement of net position alone might never know it happened.\n\nGASB 38 requires a schedule of short-term debt activity for the year: the beginning balance, increases, decreases, and ending balance, along with the purpose for which the debt was issued. The schedule is required even if no short-term debt is outstanding at year-end. Short-term debt includes tax anticipation notes, bond anticipation notes that do not qualify as long-term, and draws on lines of credit.\n\nApplied to Bear City, the schedule starts with the $1,000,000 owed on the line of credit. Increases are the $6,000,000 of notes plus the $3,000,000 drawn, $9,000,000. Decreases are the $6,000,000 of notes repaid plus the $2,000,000 repaid on the line, $8,000,000. The ending balance is $2,000,000, and the note explains the purpose of the borrowing, such as financing operations until property taxes were collected.\n\nThe variable-rate bonds get a different disclosure: they are in the rollforward and the debt service schedule, with interest computed at the 3% rate in effect at the statement date. See [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
       "followups": [
         "What would the schedule show if nothing were outstanding?",
         "How much fiscal Year 3 interest would the bonds show?",
         "Why use the statement-date rate for variable-rate debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01716.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01716.mcq-explain-choices": 1,
-    "MCQ-BAR-01716.mcq-concept": 2,
+    "MCQ-BAR-01716.mcq-concept": 3,
     "MCQ-BAR-01716.mcq-steps": 1
   }
 }

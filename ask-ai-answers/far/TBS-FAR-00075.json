@@ -3,45 +3,45 @@
   "hash": "0a8ce644dd56",
   "answers": [
     {
-      "id": "TBS-FAR-00075.tbs-concept.v1",
+      "id": "TBS-FAR-00075.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A subledger is reconciled to the general ledger by tracing each difference to a source document, because either record, or both, may be wrong.\n\n- **Compare gross amounts.** Check cost and accumulated depreciation separately. An asset that is fully depreciated can be wrong in both without changing the net amount.\n- **Additions.** Cost includes the freight and installation needed to make an asset ready for use. Routine servicing is an expense.\n- **Disposals.** A sale removes the asset's whole cost and its accumulated depreciation to the date of sale. The rest is a gain or loss.\n- **Follow the error.** A mistake in the register's cost also makes the depreciation posted to the ledger wrong.\n\nFarrowgate's four items each need a fix in the right record, and only ledger errors need an entry. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).",
+      "text": "When the general ledger and the fixed asset register disagree, neither one is presumed right. The document behind each item, such as an invoice, a work order, or a bill of sale, shows what happened. The record that matches it is right, and the other is corrected. Writing off the net difference would make the totals agree while every error stayed in place.\n\n- **Compare cost and accumulated depreciation separately.** An error can affect both by the same amount and leave net book value unchanged. A comparison of net amounts then misses it.\n- **Additions.** Cost includes everything needed to get the asset ready for use, such as freight and installation. Ordinary repairs keep an asset in working order without extending its life or adding capacity, so they are expensed.\n- **Disposals.** A sale or a retirement removes the asset's whole cost and all of its accumulated depreciation, brought up to the date it left. The gain or loss is the proceeds less book value. The cash received is not the amount of cost to remove.\n- **Which corrections need an entry.** Only an error in the ledger does. An error in the register is fixed in the register.\n- **Follow the error downstream.** The register computes the depreciation that is posted to the ledger. If the register has the wrong cost, the ledger has the wrong depreciation, even when the ledger's own cost is right.\n\nFor Farrowgate, take the four items one at a time. Read the source document, decide what should have been recorded, and set each record beside it. Once each is corrected for its own errors, the two must reach the same totals. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).",
       "followups": [
-        "Why can a net comparison hide errors?",
-        "Which costs after purchase are capitalized?",
-        "How does a rollforward help find these errors?"
+        "What if a repair had been capitalized and depreciated?",
+        "Why does a project left in construction in progress understate depreciation?",
+        "How does an impairment missing from the register cause later errors?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00075.tbs-steps.v1",
+      "id": "TBS-FAR-00075.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Laminating press (B2, C2).** Freight and installation are part of the cost: $300,000 + $12,000 + $24,000 = $336,000. The ledger has that amount, so B2 is 0. The register has only the invoice, so C2 is $12,000 + $24,000 = $36,000.\n2. **Conveyors (B3, C3).** The work order describes routine servicing, which is an expense. The ledger capitalized it, so B3 is -$18,000. The register never recorded it, so C3 is 0.\n3. **Die cutter (B4, C4).** The whole $120,000 of cost should have come out, but the ledger credited only the $26,000 received. B4 is $26,000 - $120,000 = -$94,000. The register removed it all, so C4 is 0.\n4. **Shrink wrapper (B5, C5).** The ledger retired it in November, so B5 is 0. The register still lists it, so C5 is -$45,000.\n5. **Cost (second table, B2).** Take the servicing and the rest of the cutter's cost out of the ledger: $2,683,000 - $18,000 - $94,000 = $2,571,000. The register agrees: $2,580,000 + $36,000 - $45,000 = $2,571,000.\n6. **Depreciation expense (second table, B3; entry 2).** The register depreciated the press on a cost that was $36,000 too low, so depreciation is short by $36,000 ÷ 10 × 9/12 = $2,700. The year's expense is $235,500 + $2,700 = $238,200. Debit Depreciation expense and credit Accumulated depreciation for $2,700.\n7. **Accumulated depreciation (second table, B4).** Start from the ledger, remove the cutter's $92,000, and add the $2,700: $1,090,500 - $92,000 + $2,700 = $1,001,200.\n8. **Die cutter (entry 1).** Its accumulated depreciation was $84,000 + $8,000 = $92,000, so its carrying amount was $120,000 - $92,000 = $28,000. Selling it for $26,000 is a $2,000 loss. Debit Accumulated depreciation $92,000 and Loss on sale of equipment $2,000, and credit Machinery and equipment $94,000.\n9. **Shrink wrapper (entry 3).** The ledger is already right, so choose No Entry Required.",
+      "text": "1. **Laminating press (first table, B2 and C2).** The source documents show freight and installation, and both were needed to get the press ready: $300,000 + $12,000 + $24,000 = $336,000. The ledger has that amount, so B2 is **0**. The register has only the invoice price, so C2 is $12,000 + $24,000 = **$36,000**. The service contract is not part of the press.\n2. **Conveyors (B3 and C3).** The work order describes yearly servicing that added no life or capacity, so it is an expense. The ledger capitalized it: B3 is **-$18,000**. The register never listed it: C3 is **0**.\n3. **Die cutter (B4 and C4).** All $120,000 of cost should leave with the machine. The ledger removed only the $26,000 of cash received, so B4 is $26,000 - $120,000 = **-$94,000**. The register removed everything, so C4 is **0**.\n4. **Shrink wrapper (B5 and C5).** The ledger retired it on November 20, so B5 is **0**. The register still lists it, so C5 is **-$45,000**.\n5. **Cost (second table, B2).** Correct each record and see that they meet. Ledger: $2,683,000 - $18,000 - $94,000 = **$2,571,000**. Register: $2,580,000 + $36,000 - $45,000 = $2,571,000.\n6. **Depreciation expense (B3).** The register depreciated the press on a cost $36,000 too low. The press ran for nine months of a 10-year life, so the shortfall is $36,000 ÷ 10 × 9/12 = $2,700. Expense is $235,500 + $2,700 = **$238,200**.\n7. **Accumulated depreciation (B4).** The die cutter's was $84,000 + $8,000 = $92,000 by August. Take that out of the ledger and add the shortfall: $1,090,500 - $92,000 + $2,700 = **$1,001,200**. The register agrees: $1,043,500 - $45,000 + $2,700 = $1,001,200.\n8. **Die cutter (entry 1).** Its carrying amount was $120,000 - $92,000 = $28,000, and it sold for $26,000, so the loss is $2,000. Cash is already recorded. What remains is the rest of the cost and all of the accumulated depreciation:\n\n```journal\nDr. Accumulated depreciation[ca] 92,000\nDr. Loss on sale of equipment[lo] 2,000\nCr. Machinery and equipment[a] 94,000\n```\n\n9. **Laminating press (entry 2).** The ledger's cost is right, but its depreciation came from the register, so record the shortfall from step 6:\n\n```journal\nDr. Depreciation expense[x] 2,700\nCr. Accumulated depreciation[ca] 2,700\n```\n\n10. **Shrink wrapper (entry 3).** Check **No Entry Required**. The ledger removed $45,000 from both accounts in November, and a fully depreciated machine scrapped for nothing brings no gain or loss. Only the register needs correcting.",
       "followups": [
-        "What entry corrects the conveyor servicing?",
-        "Why does the ledger's depreciation depend on the register?",
-        "What if the die cutter had sold for $30,000?"
+        "What if the die cutter had sold for $30,000?",
+        "What if freight on the press had been expensed instead?",
+        "How would the die cutter sale appear in the cash flow statement?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00075.tbs-exhibits.v1",
+      "id": "TBS-FAR-00075.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**General Ledger Detail.** This shows how the ledger recorded each item (column B of the first table). Compare each posting with what should have been recorded. The last line shows that the year's depreciation came from the register, which matters for the second table and entry 2.\n\n**Fixed Asset Register.** This shows how the register recorded the same items (column C of the first table). Use both schedules, one for cost and one for accumulated depreciation. The die cutter's depreciation here is what you need for entry 1. You can skip the row for all other machinery.\n\n**Source Documents.** These decide which record is right for every item. For the press, decide which of the four costs listed belong in the asset. For the conveyors, read what the work did. For the two disposals, use the dates and proceeds. The depreciation policy gives the life and the months.\n\n**Email from Staff Accountant.** This shows the net difference between the records and a plan to write it off. It gives no fact that a response needs. Do not aim for the $56,000: correct the items one at a time.",
+      "text": "**General Ledger Detail.** This is where you find what the ledger did with each item, for column B of the first table.\n\n- **The cost account.** Read each posting beside its source document. Ask whether the amount belongs in machinery at all, and whether a credit removed what it should have.\n- **The accumulated depreciation account.** See whether each of the two disposals reached it. The December 31 line also says where the year's depreciation came from, which matters for the second table and the second entry.\n\n**Fixed Asset Register.** This shows what the register did with the same items, for column C.\n\n- **Cost.** Compare the press's addition with the full cost of getting it ready, and check which disposals were removed.\n- **Accumulated depreciation.** The die cutter's line gives what you need for its carrying amount on the day of the sale. The press's line rests on the cost in the register, so test one after the other.\n- **All other machinery.** Nothing in the source documents changes this row.\n\n**Source Documents.** These decide which record is right.\n\n- **Press.** Four costs are listed. Decide which were needed to get it ready for use. The date it was placed in service sets its months of depreciation.\n- **Conveyors.** Read what the work did, not how much it cost.\n- **Die cutter and shrink wrapper.** Use the dates and the proceeds. For the wrapper, note how much of its cost had been depreciated.\n- **Policy.** It gives the life and the months to count. The $185,000 of fully depreciated machinery explains why the other machines' depreciation looks low, and it changes no answer.\n\n**Email from Staff Accountant.** This gives the net difference and a plan to charge it to expense. It holds no fact that a response needs. Do not work toward the $56,000. It is a net figure, so errors in opposite directions can hide in it, and an error with no net effect does not show in it at all.",
       "followups": [
-        "What counts as an ordinary repair?",
-        "How many months of depreciation does a sold asset get?",
-        "When does a register error need a journal entry?"
+        "Why is charging a difference to miscellaneous expense a trap?",
+        "Why rebuild a rollforward from source documents?",
+        "When does depreciation begin on a completed construction project?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00075.tbs-concept": 1,
-    "TBS-FAR-00075.tbs-steps": 1,
-    "TBS-FAR-00075.tbs-exhibits": 1
+    "TBS-FAR-00075.tbs-concept": 2,
+    "TBS-FAR-00075.tbs-steps": 2,
+    "TBS-FAR-00075.tbs-exhibits": 2
   }
 }

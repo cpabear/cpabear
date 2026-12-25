@@ -3,45 +3,45 @@
   "hash": "251b9009d54e",
   "answers": [
     {
-      "id": "TBS-ISC-00044.tbs-concept.v2",
+      "id": "TBS-ISC-00044.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A SOC 1 description must show which controls the control objectives depend on, including those Pellmore does not perform itself.\n\n- **Service organization controls.** Pellmore's own, including automated ones. They are described and tested.\n- **Complementary user entity controls (CUECs).** Controls the design assumes customers perform, when an objective cannot be met without them.\n- **Complementary subservice organization controls.** Controls assumed of a carved-out vendor, such as a hosting company.\n\nThe last two are listed but not tested, and the opinion is conditioned on their being performed. A customer's ordinary business duty that no objective depends on is not a CUEC. For Pellmore, ask who performs each statement and whether an objective needs it. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
+      "text": "A SOC 1 description has to show every control that the control objectives depend on, including those that someone other than the service organization performs. Readers can then see which controls the examination covers and what is left for them to do. To place a control, ask who performs it and whether an objective needs it.\n\n- **The service organization's own controls.** Its staff or its systems perform these, so an automated check counts as much as a manual one. They are what the service auditor tests.\n- **Complementary user entity controls (CUECs).** Management designed the system on the assumption that customers perform these, and an objective cannot be achieved without them. Both parts are needed. Something a customer merely agreed to do is not a CUEC if no objective rests on it.\n- **Complementary subservice organization controls (CSOCs).** These work the same way for a vendor. Under the carve-out method, the description names the vendor's services and the types of controls assumed there, and the vendor's controls stay outside the service auditor's tests.\n\nA description is fairly presented only if it does not leave out or distort information that users need.\n\nFor Pellmore, take each statement and find the person or system that acts in it. Then name the control objective that would fail if the action stopped. The email and the CFO's note ask you to apply the same thinking to one customer and to one proposed change. See [The SOC 1® Criteria in AT-C Section 320](/isc/soc-engagements/the-system-description#the-soc-1-criteria-in-at-c-section-320).",
       "followups": [
-        "What does it mean to condition an opinion on CUECs?",
-        "How should a customer use the list of CUECs?",
-        "What happens if a customer skips a CUEC?"
+        "What else must a SOC 1 description include?",
+        "What must a Type 2 description say about changes?",
+        "Who chooses the control objectives in a SOC 1 examination?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00044.tbs-steps.v2",
+      "id": "TBS-ISC-00044.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "The statements are checked against the System Overview. Ashwick's facts are in the Email from a User Auditor, and the proposal is in the Note from Pellmore's CFO.\n\n1. **Invoice approval (B2 in the first table).** The authorization objective depends on it and Pellmore does not check it, so it is a complementary user entity control.\n2. **Vendor rejection (B3).** Pellmore's platform does this, so it is a Pellmore control, tested.\n3. **Call-back (B4).** Pellmore's specialist confirms bank changes, so it is also a Pellmore control, tested.\n4. **Naming release employees (B5).** Restricted access depends on the customer doing this: complementary user entity control.\n5. **Data center access (B6).** Westvane is carved out, so this is a complementary subservice organization control.\n6. **Register comparison (B7).** The complete and accurate payment objective depends on this customer review: complementary user entity control.\n7. **Service fee (B8).** No objective depends on paying it, so it is not a control needed to achieve the objectives.\n8. **Report treatment (B2 in the second table).** The report says CUECs were not evaluated, objectives depend on users applying them, and the opinion is conditioned on them.\n9. **Ashwick (B3).** A skipped CUEC is not Pellmore's deviation. The payment processing objective may not be achieved for Ashwick, and its auditor considers that gap.\n10. **CFO's proposal (B4).** Disagree. The authorization objective cannot be achieved without approval, so removing the statement misstates the description.",
+      "text": "1. **Invoice approval (first table, B2).** Objective 1 in the System Overview says invoices are paid only when the user entity authorizes them. The approval happens at the user entity, and Pellmore does not check it, so the objective depends on the customer: **Complementary user entity control**.\n2. **Rejection of unknown vendors (B3).** Pellmore's own platform performs this check. An automated control is still Pellmore's: **Pellmore control, tested by the service auditor**.\n3. **Call-back on bank changes (B4).** A Pellmore payment specialist makes the call, and it supports objective 2 on vendor master data: **Pellmore control, tested by the service auditor**. The vendor only answers the phone.\n4. **Naming who may release payments (B5).** Objective 4 restricts release to authorized individuals. Pellmore can do that only if each customer says who is authorized and when someone leaves: **Complementary user entity control**.\n5. **Data center access (B6).** Westvane performs this, and the System Overview says Westvane is presented by the carve-out method: **Complementary subservice organization control**.\n6. **Comparing the payment register (B7).** Objective 3 covers complete and accurate payments. The design assumes customers will compare the register with their own records and report differences: **Complementary user entity control**.\n7. **Paying the monthly fee (B8).** Customers do this too, but no control objective would fail if a fee were paid late: **Not a control needed to achieve the control objectives**.\n8. **Corrigan Dale's report (second table, B2).** The report **states that they were not evaluated and that the objectives can be achieved only if user entities apply them, and it conditions the opinion on them**. The auditor does not test at customers. The opinion is not qualified either, because nearly every service organization's design relies on some CUECs.\n9. **Ashwick (B3).** The email says Ashwick files the payment register without comparing it to anything, so it skips the control in step 6. That is no deviation in Pellmore's controls, so Pellmore's test results and opinion do not change. **The payment processing objective may not be achieved for Ashwick, and its auditor considers that gap in assessing control risk.** \"Nothing\" is wrong, because Pellmore's controls were never meant to be enough alone.\n10. **The CFO's proposal (B4).** The CFO is right that approving invoices is the customers' job. That is why the statement is a CUEC and has to stay in: **Disagree, because the authorization objective cannot be achieved without that control, so leaving it out misstates the description**. A contract term would not tell readers of the report about it. Testing at 530 user entities is not the reason, since the service auditor would not do that in either case.",
       "followups": [
-        "Is an opinion conditioned on CUECs a qualified opinion?",
-        "Who tests a complementary user entity control?",
-        "Would a contract term replace listing a CUEC in the description?"
+        "What should Ashwick do to fix the gap?",
+        "What if Pellmore's CFO refuses to restore the statement?",
+        "How would the inclusive method change the way Westvane is presented?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00044.tbs-exhibits.v1",
+      "id": "TBS-ISC-00044.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**System Overview.** Use this for the first table. For each statement, note who performs it, what Pellmore can and cannot see, and which of the four control objectives depends on it. Note how Westvane is presented. The count of user entities changes no answer.\n\n**Email from a User Auditor.** This is for Ashwick's row in the second table. Note what Ashwick's clerk and controller said is not happening, and which control objective that step supports. Then decide what it means for Pellmore's report and for Ashwick's auditor.\n\n**Note from Pellmore's CFO.** This is for the last row. Look at what the CFO wants removed and the reason given. Test it against the authorization objective and what a fair description must include.",
+      "text": "**System Overview.** This decides every row of the first table, because it says who does what and what Pellmore has promised to control.\n\n- **The service.** Read what the user entity does before the invoices arrive, what Pellmore does with them, and what Pellmore cannot see. That marks where one party's work ends and the other's begins.\n- **Westvane Hosting.** Note its role and the method management chose to present it.\n- **The four control objectives.** For each statement in the task, look for the objective that would fail if the action stopped. If you find none, that tells you something too.\n- **The number of user entities.** It changes no classification.\n\n**Email from a User Auditor.** This is for the row on Ashwick Supply Co.\n\n- **What Ashwick does not do.** Match it with one of the statements in the first table, and find the objective that the statement supports.\n- **Whose control it is.** Decide this first. It tells you whether the matter belongs in Pellmore's test results, in the opinion, or in Ashwick's own audit.\n- **The question at the end.** It asks what the service auditor's report will do, so also think about which matters such a report covers and which it leaves to its readers.\n- **The year Ashwick became a customer.** It changes no answer.\n\n**Note from Pellmore's CFO.** This is for the last row.\n\n- **The statement at issue.** Find it in the first table, and ask who acts and which objective depends on it.\n- **The CFO's two reasons.** One is about whose job the approval is, and the other is about how the description looks. Weigh each against what a description is for.\n- **The effect of the change.** Ask what a reader would no longer know if the sentence came out, and whether an objective still makes sense without it.",
       "followups": [
-        "What makes a SOC 1 description fairly presented?",
-        "What is a control objective?",
-        "How does a user auditor use a CUEC list?"
+        "What makes criteria for a description suitable?",
+        "Who is responsible for preparing the description?",
+        "What must a SOC 1 description say about error correction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00044.tbs-concept": 2,
-    "TBS-ISC-00044.tbs-steps": 2,
-    "TBS-ISC-00044.tbs-exhibits": 1
+    "TBS-ISC-00044.tbs-concept": 3,
+    "TBS-ISC-00044.tbs-steps": 3,
+    "TBS-ISC-00044.tbs-exhibits": 2
   }
 }

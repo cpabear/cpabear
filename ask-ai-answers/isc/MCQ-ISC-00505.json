@@ -3,33 +3,33 @@
   "hash": "20d0df39c8d5",
   "answers": [
     {
-      "id": "MCQ-ISC-00505.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00505.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is discretionary access control; need to know. Each architect decides who may open their own files, and opening client contracts to the whole firm breaks need to know.\n\n**Mandatory access control; need to know.** Under mandatory access control, the system compares clearances with data labels, and owners cannot grant access. These architects can.\n\n**Role-based access control; need to know.** Under role-based access control, administrators attach permissions to job roles. Here each file's creator sets access.\n\n**Discretionary access control; allowlisting.** Allowlisting permits only approved items, such as programs or email senders. It does not divide information among users.\n\n**Discretionary access control; need to know.** This is the answer. Owners control access to their own resources, and only each project's team needs its contracts.",
+      "text": "The answer is discretionary access control; need to know. Each architect decides who may open the files he or she creates, which is discretionary access control, and opening client contracts to the whole firm when only each project's team needs them violates need to know.\n\n**Mandatory access control; need to know.** The principle is right, but the model is not. Under mandatory access control, the system compares users' clearances with labels on the data, and no owner can grant access. At Kodiak Partners, each architect grants access at will.\n\n**Role-based access control; need to know.** The principle is right again, but under role-based access control, administrators attach permissions to job roles. Here each file's owner sets access file by file, and no administrator is involved.\n\n**Discretionary access control; allowlisting.** The model is right, but allowlisting permits only explicitly approved items, such as programs, IP addresses, or email senders, and denies everything else. It does not divide information among users, so the grants do not violate it.\n\n**Discretionary access control; need to know.** This is the answer. Owners deciding who may use their own resources is the definition of discretionary access control. Need to know limits access to specific information to the people who need it for their jobs, here each project's team, and giving the whole firm access to client contracts breaks it.\n\nThe stem's \"no one reviews those decisions\" shows DAC's weakness: it is the most flexible model and the least controlled, because each owner can grant access without oversight.",
       "followups": [
         "Which model would give Kodiak Partners more control?",
         "How would an access review catch these grants?",
         "Is this a least privilege problem too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00505.mcq-concept.v2",
+      "id": "MCQ-ISC-00505.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The authorization models differ in who decides access:\n\n| Model | Who decides | Typical use |\n|---|---|---|\n| Discretionary (DAC) | The owner of each resource | Small, flexible environments |\n| Role-based (RBAC) | Administrators, by job role | Most business systems |\n| Mandatory (MAC) | The system, by comparing clearances with labels | Military, government, highly sensitive settings |\n\nDiscretionary access control is flexible but the least controlled, because owners can grant access without oversight.\n\n**Need to know** limits specific information to the people who need it for their jobs. Opening client contracts to the whole firm breaks it. See [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "text": "This question combines an authorization model with an access principle, and asks you to name both from one scenario.\n\nThe **authorization models** differ in who decides access:\n\n| Model | Who decides | Typical use |\n|---|---|---|\n| Discretionary (DAC) | The owner of each resource | Small, flexible environments |\n| Role-based (RBAC) | Administrators, by job role | Most business systems |\n| Mandatory (MAC) | The system, by comparing clearances with labels | Military, government, highly sensitive settings |\n\nDAC is the most flexible model and the least controlled, because each owner can grant access without oversight. That flexibility suits a small firm, but it puts every access decision in the hands of individual owners, who may be generous or careless.\n\n**Need to know** limits access to specific information to the people who need that information for their job. It is the close cousin of least privilege: least privilege limits the level of access, and need to know limits which information a person can see.\n\nAt Kodiak Partners, an architecture firm, each architect decides who may open his or her files, and no one reviews those decisions. That is DAC. Several architects have opened client contracts to everyone in the firm, though only each project's team needs them. Those grants give people information their jobs do not require, which violates need to know. A periodic access review would be one way to catch grants like these. So the answer is discretionary access control; need to know. See [Authorization Models](/isc/security/mitigation#authorization-models).",
       "followups": [
         "When does DAC make sense for a firm?",
         "How does an access control list fit with DAC?",
         "What would RBAC look like for Kodiak Partners?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00505.mcq-explain-choices": 2,
-    "MCQ-ISC-00505.mcq-concept": 2,
+    "MCQ-ISC-00505.mcq-explain-choices": 3,
+    "MCQ-ISC-00505.mcq-concept": 3,
     "MCQ-ISC-00505.mcq-remember": 1
   }
 }

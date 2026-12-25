@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00631.mcq-concept.v2",
+      "id": "MCQ-BAR-00631.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Forming a joint venture is not a business combination, since no party obtains control. Still, ASC 805-60 (added by ASU 2023-05, for ventures formed on or after January 1, 2025) gives it a new basis:\n\n- Identifiable net assets at fair value, with the business combination exceptions.\n- Total net assets at the fair value of 100% of equity.\n- Equity value above identifiable net assets is goodwill.\n- Identifiable net assets above equity value lead to an APIC adjustment, not a gain.\n\nSo $8,000,000 - $7,400,000 = $600,000 of goodwill.\n\nSee [Related Topic: Joint Venture Formations](/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations).",
+      "text": "This question tests the new basis of accounting a joint venture applies at formation under ASC 805-60.\n\nThe idea: forming a joint venture is not a business combination, because the venturers control it jointly and no party obtains control. Even so, the joint venture does not carry over its venturers' old book values. Under ASC 805-60, added by ASU 2023-05 for joint ventures formed on or after January 1, 2025, it records what it received at fair value in its own statements.\n\nThe rule:\n\n- Measure the identifiable net assets at fair value, with the same exceptions as a business combination.\n- Measure total net assets at the fair value of 100% of the joint venture's equity.\n- An excess of the equity's fair value over the identifiable net assets is goodwill.\n- An excess of the identifiable net assets over the equity's fair value is an adjustment to additional paid-in capital, not a gain.\n\n| | Amount |\n|---|---:|\n| Fair value of 100% of the equity | $8,000,000 |\n| Identifiable net assets at fair value | (7,400,000) |\n| Goodwill | $600,000 |\n\nThe venturers' $5,000,000 carrying amounts play no role in the joint venture's new basis. See [Related Topic: Joint Venture Formations](/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations).",
       "followups": [
         "How is this goodwill like goodwill in an acquisition?",
         "What exceptions to fair value carry over to joint ventures?",
         "How does ASC 805-60 differ from a bargain purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00631.mcq-steps.v1",
+      "id": "MCQ-BAR-00631.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the framework.** A jointly controlled new venture is not a business combination; ASC 805-60 gives it a new basis of accounting.\n2. **Measure total net assets.** The fair value of 100% of the equity: $8,000,000.\n3. **Measure the identifiable net assets.** At fair value: $7,400,000.\n4. **Compare.** $8,000,000 - $7,400,000 = $600,000. The equity is worth more, so the excess is goodwill.\n5. **Ignore the old basis.** The venturers' $5,000,000 is not used.\n\nThe answer is $600,000.\n\nOn the exam, if the comparison comes out the other way, the excess goes to additional paid-in capital, never to a gain.",
+      "text": "1. **Accounting that applies.** The venturers share control, so neither one obtains it alone and this is not a business combination. ASC 805-60 has a newly formed joint venture start with a new basis of accounting.\n2. **Total net assets.** They are measured at the fair value of 100% of the venture's equity: $8,000,000.\n3. **Identifiable net assets.** They are measured at fair value too: $7,400,000.\n4. **Goodwill.** The equity is worth more than the identifiable net assets, and the excess is goodwill: $8,000,000 - $7,400,000 = **$600,000**.\n5. **Venturers' carrying amounts.** The $5,000,000 stays out, because the new basis replaces it.\n\nThe most common slip is to compare the equity with the old carrying amounts, which gives $3,000,000 and counts the step-up of the net assets as goodwill. Another is to carry the venturers' basis over, which leaves no goodwill, $0.",
       "followups": [
         "What if the equity were worth $7,000,000?",
         "Where does the $2,400,000 step-up appear?",
         "Would one venturer's control change the accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00631.mcq-explain-choices": 1,
-    "MCQ-BAR-00631.mcq-concept": 2,
-    "MCQ-BAR-00631.mcq-steps": 1
+    "MCQ-BAR-00631.mcq-concept": 3,
+    "MCQ-BAR-00631.mcq-steps": 2
   }
 }

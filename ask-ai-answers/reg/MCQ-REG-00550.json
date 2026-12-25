@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00550.mcq-steps.v2",
+      "id": "MCQ-REG-00550.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Use the older NOL first.** The 2016 NOL predates 2018, so it has no 80% limit. Deduct all $20,000.\n2. **Find the income left.** $60,000 - $20,000 = $40,000.\n3. **Limit the newer NOL.** The 2023 NOL is capped at 80% × $40,000 = $32,000, of the $50,000 available.\n4. **Add.** $20,000 + $32,000 = **$52,000**.\n\nThe other $50,000 - $32,000 = $18,000 carries forward.",
+      "text": "1. **Sort the NOLs by age.** 2016 is a tax year beginning before 2018: no 80% limit, used first. 2023 is after 2017: subject to the 80% limit.\n2. **Deduct the 2016 NOL.** All $20,000, since $60,000 of taxable income covers it.\n3. **Find the taxable income left.** $60,000 - $20,000 = $40,000.\n4. **Apply the 80% limit to the 2023 NOL.** 80% × $40,000 = $32,000, less than the $50,000 available.\n5. **Add the layers.** $20,000 + $32,000 = $52,000.\n6. **Track what carries forward.** $50,000 - $32,000 = $18,000 of the 2023 NOL goes to 2027, and taxable income after the deduction is $8,000.\n\nThe answer is $52,000.\n\nOn the exam, the order matters: the old NOL comes off taxable income before the 80% is figured. Getting the order backward produces the $68,000 choice.",
       "followups": [
         "What if Bo's taxable income were $100,000?",
         "What if Bo's 2016 NOL were only $5,000?",
         "How would an excess business loss feed into Bo's NOL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00550.mcq-explain-choices": 1,
     "MCQ-REG-00550.mcq-concept": 1,
-    "MCQ-REG-00550.mcq-steps": 2
+    "MCQ-REG-00550.mcq-steps": 3
   }
 }

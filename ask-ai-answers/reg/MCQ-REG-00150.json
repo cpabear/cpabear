@@ -3,33 +3,33 @@
   "hash": "364ff0822725",
   "answers": [
     {
-      "id": "MCQ-REG-00150.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00150.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the June 6 print and the June 9 painting, but not the June 20 painting. Home paintings are consumer goods. An after-acquired property clause reaches them only if acquired within 10 days after the lender gives value, here June 1.\n\n**None of them, because consumer goods cannot be after-acquired collateral.** Article 9 does not bar them. It only limits the clause to goods acquired within 10 days.\n\n**Only the June 6 print, bought within 10 days after Ava signed.** The 10 days run from value, not signing. Polar Bank made no commitment before June 1.\n\n**All three, because the agreement covers paintings Ava later acquires.** Equipment or inventory would have no time limit. For consumer goods, June 20 is too late.\n\n**The June 6 print and the June 9 painting, but not the June 20 painting.** This is the answer. They came 5 and 8 days after June 1, and the last one 19 days after.",
+      "text": "The answer is the June 6 print and the June 9 painting, but not the June 20 painting. Ava holds the paintings for her home, so they are consumer goods, and an after-acquired property clause reaches consumer goods only if the debtor acquires them within 10 days after the secured party gives value. Polar Bank gave value on June 1, so the window runs through June 11.\n\n**None of them, because consumer goods cannot be after-acquired collateral.** This overstates the consumer protection. Article 9 does not bar after-acquired consumer goods; it limits the clause to those the debtor acquires within 10 days after value is given. Two of Ava's purchases fall inside that window.\n\n**Only the June 6 print, bought within 10 days after Ava signed.** This starts the clock on May 28, the day Ava signed, which would end the window on June 7 and cut off the June 9 painting. The 10 days run from the date the secured party gives value. Polar Bank made no commitment to lend before June 1, so value, and the clock, started then. Had Polar Bank made a binding commitment to lend on May 28, that commitment would itself have been value.\n\n**All three, because the agreement covers paintings Ava later acquires.** That is the result for equipment or inventory, where the clause reaches each new item with no time limit. For consumer goods, the June 20 painting, bought 19 days after June 1, comes too late.\n\n**The June 6 print and the June 9 painting, but not the June 20 painting.** This is the answer. The print came 5 days and the first painting 8 days after Polar Bank gave value, both within 10 days. The June 20 painting came 19 days after. The paintings Ava already owned on June 1 are covered too, as property she owned, not after-acquired property.\n\nPolar Bank's May 28 filing does not stretch the 10 days, and the $8,000 loan and the $4,000 value of the paintings Ava already owned play no part in the count.",
       "followups": [
         "What if Polar Bank had committed to lend on May 28?",
         "What if Ava hung the paintings in her dental office?",
         "Does a security interest follow a painting Ava later sells?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00150.mcq-concept.v3",
+      "id": "MCQ-REG-00150.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An after-acquired property clause lets a security interest attach to items the debtor gets later, with no new agreement. Consumers get one protection. The clause reaches **consumer goods** only if the debtor acquires them within 10 days after the secured party gives value.\n\nGoods are consumer goods when the debtor keeps them for personal or household use, as Ava does here. Value means making the loan or a binding commitment to make it. Signing the agreement does not start the 10 days.\n\nPolar Bank gave value on June 1, so later paintings count only through June 11. Paintings Ava already owned are covered as present property. See [After-Acquired Property and Proceeds](/reg/business-law/debtor-creditor-relationships#after-acquired-property-and-proceeds).",
+      "text": "This question tests how far an after-acquired property clause reaches when the collateral is consumer goods.\n\nIn plain English, a lender can take a security interest in property the debtor does not own yet. A clause such as \"all paintings Ava now owns or later acquires\" makes the interest attach to each new item as soon as the debtor gets rights in it, with no new agreement. Lenders that finance inventory and receivables rely on these clauses, because that collateral turns over constantly. Consumers get one protection: the clause reaches consumer goods only if the debtor acquires them within 10 days after the secured party gives value.\n\nTwo points decide this question:\n\n| Point | Rule |\n|---|---|\n| Are the paintings consumer goods? | Yes. Collateral is classified by how the debtor uses it, and Ava hangs these in her home. |\n| When do the 10 days start? | When the secured party gives value: making the loan, or a binding commitment to make it. Not when the debtor signs. |\n\nPolar Bank made no commitment until June 1, when it approved and advanced the loan, so June 1 is the date of value. Counting from it:\n\n- June 6 print: 5 days later, covered\n- June 9 painting: 8 days later, covered\n- June 20 painting: 19 days later, not covered\n\nSo the security interest reaches the June 6 print and the June 9 painting, but not the June 20 painting. The paintings Ava already owned are covered as present property, and Polar Bank's filing does not extend the window. See [After-Acquired Property and Proceeds](/reg/business-law/debtor-creditor-relationships#after-acquired-property-and-proceeds).",
       "followups": [
         "Why do consumer goods get this 10-day limit at all?",
         "Is Polar Bank's interest in the paintings perfected?",
         "How is the same painting classified in a gallery's hands?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00150.mcq-explain-choices": 3,
-    "MCQ-REG-00150.mcq-concept": 3,
+    "MCQ-REG-00150.mcq-explain-choices": 4,
+    "MCQ-REG-00150.mcq-concept": 4,
     "MCQ-REG-00150.mcq-remember": 2
   }
 }

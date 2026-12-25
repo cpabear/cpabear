@@ -3,33 +3,33 @@
   "hash": "8ccc56955e9d",
   "answers": [
     {
-      "id": "MCQ-ISC-00164.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00164.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an order whose CustomerID matches no customer record. Every foreign key value must match a parent record, or be NULL where the design allows it.\n\n**A customer account with no orders in the past two years.** The rule runs from child to parent only. A customer need not have orders.\n\n**An order for a walk-in cash sale with a NULL CustomerID.** Polar's design allows a missing link for cash sales, so this NULL is fine.\n\n**An order whose CustomerID matches no customer record.** This is the answer. It is an orphan: it points to a customer that does not exist, so it cannot be billed or checked for credit.\n\n**Forty orders that all carry the same CustomerID.** A foreign key may repeat. One customer can place many orders.",
+      "text": "The answer is an order whose CustomerID matches no customer record. Referential integrity requires every foreign key value either to match a record in the parent table or, where the design allows a missing link, to be NULL. An order pointing to a customer who does not exist is an orphan, the error the rule prevents.\n\n**A customer account with no orders in the past two years.** Referential integrity runs from child to parent: every order must point to a real customer. Nothing requires a customer to have orders, so an inactive customer breaks nothing, just as Bear Co.'s Sun Bear Sporting has no invoices.\n\n**An order for a walk-in cash sale with a NULL CustomerID.** A foreign key may be NULL where the design allows a missing link, and Polar's does, for cash sales. An enforced foreign key accepts the NULL. Had Polar required a customer on every order, the field would need `NOT NULL`, a separate design decision.\n\n**An order whose CustomerID matches no customer record.** This is the answer. The value points to a parent that does not exist, so the order's customer cannot be checked for credit, billed, or found in any report that joins orders to customers. It is the same problem as Bear Co.'s invoice 5007, which points to customer 199.\n\n**Forty orders that all carry the same CustomerID.** A foreign key need not be unique. One customer placing forty orders is the one-to-many relationship working as designed.",
       "followups": [
         "How would an auditor list orphan orders in the data?",
         "What if Polar later required a customer on every order?",
         "Can a foreign key point to a table in another system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00164.mcq-concept.v2",
+      "id": "MCQ-ISC-00164.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A foreign key is a pointer from a child record to its parent. **Referential integrity** means every value must match an existing parent record, or be NULL where the design allows a missing link. A child with no parent is an **orphan**.\n\nThe rule runs one way only: a parent need not have children, and many children can share one parent. So Polar's NULL cash sales and repeat customers are fine. An order whose CustomerID matches no customer breaks the rule. See [Referential Integrity](/isc/data-management/relational-databases#referential-integrity).",
+      "text": "This question tests referential integrity: which way it runs and what it allows.\n\nThe idea: a foreign key is a pointer from a child record to its parent, and referential integrity says every pointer must lead somewhere real. Every foreign key value must match an existing record in the parent table, or be NULL where the design allows a missing link. A child record with no parent is an **orphan**.\n\nThe rule runs in one direction only, from child to parent:\n\n| Finding | Breaks referential integrity? | Why |\n|---|---|---|\n| Customer with no orders | No | Nothing requires a parent to have children |\n| Cash sale with a NULL CustomerID | No | The design allows a missing link |\n| Order pointing to a nonexistent customer | Yes | An orphan |\n| One customer on forty orders | No | A foreign key need not be unique |\n\nBear Co.'s invoice 5007 shows the harm. It is a $4,000 receivable from customer 199, whom the system does not know: no credit limit to check, no address to send a statement to, and it vanishes from any report that joins invoices to customers. An enforced foreign key would have refused it.\n\nWhether NULL is allowed is a separate design decision, recorded in the data dictionary and enforced with `NOT NULL` when the answer is no. Polar allows it for walk-in sales, so the NULL is fine. That leaves the order whose CustomerID matches no customer record as the only violation. See [Referential Integrity](/isc/data-management/relational-databases#referential-integrity).",
       "followups": [
         "What does the database say when it refuses an orphan?",
         "Can referential integrity be broken from the parent's side?",
         "Why does an orphan drop out of joined reports?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00164.mcq-explain-choices": 2,
-    "MCQ-ISC-00164.mcq-concept": 2,
+    "MCQ-ISC-00164.mcq-explain-choices": 3,
+    "MCQ-ISC-00164.mcq-concept": 3,
     "MCQ-ISC-00164.mcq-remember": 1
   }
 }

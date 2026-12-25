@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00724.mcq-concept.v2",
+      "id": "MCQ-REG-00724.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Self-employment tax falls on earnings from work. A limited partner is generally a passive investor, so the distributive share is excluded, but guaranteed payments for services actually performed count (§1402(a)(13)). Capital gain is excluded for every partner.\n\nThe exclusion is for limited partners in substance: courts have held that one who plays a significant role in running the business does not qualify. Pat takes no part.\n\nSo only the $10,000 consulting payment is self-employment income.\n\nSee [Self-employment tax](/reg/taxation-of-entities/limited-partnership#self-employment-tax).",
+      "text": "This question tests self-employment income for a limited partner, which the Code treats differently from a general partner's.\n\nIn plain English, self-employment tax falls on earnings from work. A general partner runs the business, so his share of its operating income is treated as earned. A limited partner is generally a passive investor, so the distributive share is treated as a return on capital, but a payment for work the limited partner actually does is still earnings from work.\n\nThe rule, from §1402(a)(13):\n\n| Item | General partner | Limited partner |\n|---|---|---|\n| Distributive share of ordinary business income | Self-employment income | Generally excluded |\n| Guaranteed payment for services actually performed | Self-employment income | Self-employment income |\n| Capital gain | Excluded | Excluded |\n\nThe exclusion is for limited partners in substance, not just in name. The Tax Court and the Fifth Circuit have held that a partner with state-law limited liability who plays a significant role in running the business is not a limited partner for this purpose. Pat takes no part in managing Kodiak, so Pat fits the exclusion.\n\nSo Pat's $30,000 share and the $4,000 capital gain are excluded, and the $10,000 guaranteed payment for consulting counts. That is why the answer is $10,000. See [Self-employment tax](/reg/taxation-of-entities/limited-partnership#self-employment-tax).",
       "followups": [
         "How would the answer change if Pat were the general partner?",
         "Why does the consulting payment count but the share not?",
         "Should I ever treat a limited partner as active?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00724.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00724.mcq-explain-choices": 1,
-    "MCQ-REG-00724.mcq-concept": 2,
+    "MCQ-REG-00724.mcq-concept": 3,
     "MCQ-REG-00724.mcq-steps": 1
   }
 }

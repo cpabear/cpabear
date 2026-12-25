@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00788.mcq-concept.v2",
+      "id": "MCQ-TCP-00788.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A related seller's disallowed loss helps the buyer only by shrinking a gain on a later sale. It can never create or increase a loss.\n\n| Buyer's later sale | Result |\n|---|---|\n| Gain above the disallowed loss | Gain minus that loss |\n| Gain up to the disallowed loss | No gain or loss |\n| Loss | Only the buyer's own loss |\n\nKai's $15,000 loss is disallowed because siblings are related, and Sasha's basis is the $35,000 purchase price. Selling at $28,000, Sasha recognizes only the $7,000 loss measured from that basis, and Kai's loss is never used. See [Scenario 3: Loss on the Later Sale](/tcp/property-transactions/related-party-transactions#scenario-3-loss-on-the-later-sale).",
+      "text": "This question tests what happens when a buyer from a related party later sells at a loss, the third of the chapter's three outcomes.\n\nIn plain English, the seller's disallowed loss is like a coupon the buyer holds. It can shrink a gain on a later sale to an unrelated party, but it can never create or enlarge a loss. If the buyer sells at a loss, the coupon expires worthless, and the buyer simply reports her own loss, measured from her own cost.\n\n| Buyer's later sale | Result |\n|---|---|\n| Gain larger than the disallowed loss | Gain minus the disallowed loss |\n| Gain equal to or smaller than the disallowed loss | No gain and no loss |\n| Loss | Only the buyer's own loss; the disallowed loss provides no benefit |\n\nApplied to Sasha:\n\n- Kai's 2025 sale: $35,000 - $50,000 = ($15,000), disallowed because siblings are related under §267.\n- Sasha's basis: her $35,000 cost.\n- Sasha's 2027 sale: $28,000 - $35,000 = ($7,000), a loss, so she lands in the last row.\n\nShe recognizes her own $7,000 capital loss, and Kai's $15,000 is gone for good. The family lost $22,000 of value on the shares, but only $7,000 is ever deducted. See [Scenario 3: Loss on the Later Sale](/tcp/property-transactions/related-party-transactions#scenario-3-loss-on-the-later-sale).",
       "followups": [
         "How would a $60,000 sale price change the result?",
         "When does Sasha's holding period begin?",
         "Why does a sale between spouses turn out differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00788.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00788.mcq-explain-choices": 1,
-    "MCQ-TCP-00788.mcq-concept": 2,
+    "MCQ-TCP-00788.mcq-concept": 3,
     "MCQ-TCP-00788.mcq-steps": 1
   }
 }

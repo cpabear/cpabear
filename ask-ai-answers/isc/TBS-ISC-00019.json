@@ -3,45 +3,45 @@
   "hash": "9b17e837e2ed",
   "answers": [
     {
-      "id": "TBS-ISC-00019.tbs-concept.v2",
+      "id": "TBS-ISC-00019.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An integrated ERP handles each activity in a module, and every link to an outside system needs a control that fits its risk.\n\n- **Modules.** Sales and distribution takes orders, procurement buys, production planning schedules, and treasury manages cash.\n- **EDI.** Orders arrive with no one reviewing them. An agreement between the partners sets who is responsible for what. An edit check holds orders that do not match master data. An acknowledgment tells the sender that a document arrived. Comparing counts on both sides finds lost documents.\n- **Blockchain.** Whoever holds the private key can sign transactions. The shared ledger does not replace your books, so reconcile the two.\n\nMarlowe's EDI and blockchain links show these risks. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
+      "text": "An ERP system runs a company's processes from one shared database, so one entry updates every module it touches. That removes rekeying, but a mistake that gets in travels just as far. The places where outside data enters therefore need the most care.\n\n**Which module.** Match the activity to the function that performs it, not to the one that later records its effect. Almost everything ends up in financial accounting, which keeps the ledger, receivables, and payables. That does not mean the work is done there. Management accounting measures costs, and the other modules each run an operation.\n\n**Which control.** A connection to another system is an interface. Data must arrive complete, accurate, and authorized, and only once. Each control answers a different question:\n\n- **Trading partner agreement.** Who is responsible for what? With EDI no one signs each order, so the parties settle this in advance.\n- **Acknowledgment.** Does the sender know that the document arrived?\n- **Edit check.** Does the content agree with master data and approved prices? No person reads an EDI order before the system acts on it.\n- **Counts and control totals.** Did everything that was sent get processed?\n- **Encryption.** Can an outsider read the document on the way? It does not show that a document is right or complete.\n- **Custody of private keys.** Who can sign? On a blockchain, whoever holds the key can authorize a transaction.\n- **Reconciliation.** Do the company's own books agree with the shared ledger? The blockchain does not replace them.\n\nFor Marlowe, ask what each user is doing, and then, for each issue, which of these questions went unanswered. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
       "followups": [
-        "What does a trading partner agreement cover?",
-        "Why authenticate each EDI trading partner?",
-        "What is a smart contract?"
+        "What does a consensus mechanism do on a blockchain?",
+        "How do integrated suites and best-of-breed systems differ?",
+        "How are changes to master data controlled?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00019.tbs-steps.v2",
+      "id": "TBS-ISC-00019.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Retail order (first table, B2).** Orders with pricing, reserved stock, and ship dates belong to Sales and distribution.\n2. **Mixer schedule (B3).** Scheduling from a bill of materials is Production planning.\n3. **Compressor purchase order (B4).** A buyer turning approved requisitions into purchase orders is doing the work of Procurement.\n4. **Bank and cash (B5).** Matching bank activity and forecasting cash is Treasury.\n5. **Disputed order (second table, B2).** The Interface Issues Log says nothing in writing assigns responsibility, so use a Trading partner agreement.\n6. **Low price (B3).** No one reviews an EDI order before it becomes a sales order, so the system must compare its price with the list. Choose the Edit check against the customer master file and price list to hold the order.\n7. **Resent orders (B4).** A Functional acknowledgment of each transmission tells retailers their order arrived.\n8. **Lost documents (B5).** A Comparison of record counts and control totals on both sides would show the three missing orders that day.\n9. **Old analyst's key (B6).** Whoever holds the key can still sign Marlowe's transactions, including payments. Use Restricted custody of the private keys, changed when roles change.\n10. **Unit gap (B7).** A Reconciliation of blockchain records to the ERP records finds the 18,950 - 18,400 = 550 units missing from receipts.",
+      "text": "1. **Retailer's order (first table, B2): Sales and distribution.** Sales orders, prices, and shipping are its functions. Financial accounting comes in later, when the invoice posts to receivables.\n2. **Mixer schedule (B3): Production planning.** Bills of materials and production runs belong here. Management accounting would cost the runs, not schedule them.\n3. **Compressor purchase orders (B4): Procurement.** It handles requisitions, purchase orders, and receiving. The payable is recorded afterward, in financial accounting.\n4. **Bank file and cash forecast (B5): Treasury.** Matching bank activity and planning the cash position are cash management.\n5. **Issue 1 (second table, B2): Trading partner agreement.** Hollis denies sending a $214,000 order, and the log says that nothing in writing sets out who bears the loss. Encryption would keep outsiders from reading the order, but it would not settle who pays.\n6. **Issue 2 (B3): Edit check against the customer master file and price list.** The order came in at $41 against a list price of $56, which is $15 a unit too low. The System Landscape Summary says that the ERP system creates the sales order without anyone keying it, so the system itself has to compare the price and hold the exception.\n7. **Issue 3 (B4): Functional acknowledgment of each transmission.** The retailers resend because they hear nothing. A receipt for each transmission tells them that the order arrived.\n8. **Issue 4 (B5): Comparison of record counts and control totals on both sides.** The VAN delivered 312 documents and the ERP system created 309 sales orders, so 312 - 309 = 3 were lost in between. A daily comparison would show that on May 9, not in September. An edit check cannot help, because it tests only the documents that reach it.\n9. **Issue 5 (B6): Restricted custody of the private keys.** The analyst changed jobs in June and could still sign Marlowe's transactions, including ones that move money. The key must stay with people whose job needs it.\n10. **Issue 6 (B7): Reconciliation of blockchain records to the ERP records.** The shared ledger shows 18,950 units delivered and the ERP system 18,400 received: 18,950 - 18,400 = 550 units missing from the books. The smart contract pays the supplier when delivery is recorded, so Marlowe has already paid for units that its inventory does not show.",
       "followups": [
-        "How does an edit check differ from an acknowledgment?",
-        "Why doesn't the blockchain replace Marlowe's own records?",
-        "Why compare counts every day?"
+        "Why should each EDI trading partner be authenticated?",
+        "Which control would reject an order sent twice?",
+        "What happens in an error queue?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00019.tbs-exhibits.v1",
+      "id": "TBS-ISC-00019.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**System Landscape Summary.** Use it to see how each connection works. EDI orders become sales orders without keying, a smart contract releases payment, and an interface creates goods receipts. The module list matches the first table's choices. You can skip the user count and the data centers.\n\n**Interface Issues Log.** Each numbered issue is one row of the second table. For each, ask what went wrong, at which step or link, and which control would have prevented or caught it. The amounts and counts show what a control could compare.",
+      "text": "**System Landscape Summary.** This explains how each connection works, which is what you need to judge the issues.\n\n- **ERP suite.** The modules listed are the choices in the first table. Match each activity to the module that does the work, even if several modules feel its effect. The number of users and the data centers change no answer.\n- **Retail customers.** Follow an order from the retailer to the sales order. Note who stores and forwards the documents, and at which point, if any, a person looks at one.\n- **Compressor supply.** Note two separate paths that start from a recorded delivery: the payment and the goods receipt. Ask what each depends on.\n- **Bank.** This one line goes with the bank activity in the first table.\n\n**Interface Issues Log.** Each issue is one row of the second table. Read it for the cause, not the damage, and ask three things.\n\n- **Which link?** Decide whether the trouble is between Marlowe and a retailer, inside the VAN and ERP connection, or on the blockchain.\n- **What was missing?** Finish the sentence \"no one could see that\" or \"nothing stopped\" for each issue. The words you use usually describe the control.\n- **What would the control compare?** Where an issue gives two figures, work out the difference and ask who should have noticed it, and when.\n\nEvery issue has one best control, though another may sound helpful. Test each choice by asking whether it would have prevented or revealed this exact problem.",
       "followups": [
-        "What are the main ERP modules?",
-        "How does EDI work through a value-added network?",
-        "What makes a blockchain permissioned?"
+        "What makes a blockchain permissioned rather than public?",
+        "Why is a changed blockchain record easy to spot?",
+        "What else can go wrong when EDI removes the paper trail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00019.tbs-concept": 2,
-    "TBS-ISC-00019.tbs-steps": 2,
-    "TBS-ISC-00019.tbs-exhibits": 1
+    "TBS-ISC-00019.tbs-concept": 3,
+    "TBS-ISC-00019.tbs-steps": 3,
+    "TBS-ISC-00019.tbs-exhibits": 2
   }
 }

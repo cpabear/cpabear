@@ -3,33 +3,33 @@
   "hash": "fb202e72c739",
   "answers": [
     {
-      "id": "MCQ-ISC-00352.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00352.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because Sun Bear is established in the EU. An EU establishment's processing is covered wherever it happens and wherever the people are.\n\n**No, because the people whose data it processes are in the United States.** Location of people is the test only for organizations outside the EU.\n\n**No, because the processing takes place outside the EU.** An EU establishment's processing is covered wherever it takes place, Virginia included.\n\n**Yes, because Sun Bear is established in the EU.** This is the answer. Sun Bear runs its business from Dublin, so the U.S. servers and subscribers do not matter.\n\n**Yes, but only for the data of people who are EU citizens.** Citizenship does not matter; an EU establishment's processing is covered for everyone, U.S. residents included.",
+      "text": "The answer is yes, because Sun Bear is established in the EU. An organization established in the EU is subject to the GDPR for processing in the context of that establishment, wherever the processing takes place and wherever the people are.\n\n**No, because the people whose data it processes are in the United States.** Where the people are is the test for an organization **outside** the EU, under the branch that asks whether it offers goods or services to people in the EU or monitors them there. Sun Bear is in Dublin, so that test does not apply to it. For an EU establishment, the GDPR covers its processing whoever and wherever the data subjects are.\n\n**No, because the processing takes place outside the EU.** The GDPR applies to an EU establishment's processing wherever the processing takes place, so moving the data to servers in Virginia does not move it outside the regulation.\n\n**Yes, because Sun Bear is established in the EU.** This is the answer. Sun Bear runs its whole business from Dublin, and its processing of subscribers' data happens in the context of that establishment. The first branch of the GDPR's scope reaches it, and the U.S. servers and U.S. subscribers do not matter.\n\n**Yes, but only for the data of people who are EU citizens.** The GDPR does not turn on citizenship under either branch. For an EU establishment, it covers all the personal data processed in the context of its activities, including the data of U.S. residents.\n\nThe details that Sun Bear sells only to people in the United States and offers nothing to anyone in the EU are there to distract: they invite the second branch's test, which does not apply to an EU company.",
       "followups": [
         "Does Sun Bear need an EU representative?",
         "What if Sun Bear moved its headquarters to New York?",
-        "Must Sun Bear's U.S. subscribers get GDPR data subject rights?"
+        "How quickly must Sun Bear report a personal data breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00352.mcq-concept.v2",
+      "id": "MCQ-ISC-00352.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "| Branch | Applies to | Does it matter where the people are? | Does it matter where the processing happens? |\n|---|---|---|---|\n| Establishment | An organization established in the EU | No | No |\n| Targeting | An organization outside the EU that offers goods or services to people in the EU or monitors their behavior there | Yes: they must be in the EU | No |\n\nThe first branch regulates organizations based in the EU. A Dublin company cannot step outside the GDPR by keeping data abroad or serving only foreign customers. The test of where people are applies only to organizations outside the EU.\n\nSun Bear runs its whole business from Dublin, so the GDPR applies despite its U.S. subscribers and Virginia servers.\n\nSee [Scope](/isc/regulations-standards-and-frameworks/#scope).",
+      "text": "This question tests the first branch of the GDPR's scope, the one for organizations established in the EU.\n\nThe GDPR reaches organizations in two ways, and each branch asks a different question:\n\n| Branch | Applies to | Does it matter where the people are? | Does it matter where the processing happens? |\n|---|---|---|---|\n| Establishment | An organization established in the EU | No | No |\n| Targeting | An organization outside the EU that offers goods or services to people in the EU or monitors their behavior there | Yes: they must be in the EU | No |\n\nThe idea behind the first branch is that the EU regulates organizations based there. A company in Dublin cannot step outside the GDPR by keeping its data in another country or by serving only customers abroad, because the regulation attaches to the establishment itself.\n\nSun Bear is established in Dublin and runs its whole business from there. Its subscribers are in the United States, and its servers are in Virginia, but neither fact matters under the first branch. The targeting test, which looks at where the people are, applies only to organizations outside the EU.\n\nSo the GDPR applies to Sun Bear's processing because Sun Bear is established in the EU. See [Scope](/isc/regulations-standards-and-frameworks/#scope).",
       "followups": [
         "How does the targeting branch treat a U.S. app tracking Italians?",
         "Does the GDPR cover data about EU citizens living abroad?",
         "Is a website visible in the EU enough to count as targeting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00352.mcq-explain-choices": 2,
-    "MCQ-ISC-00352.mcq-concept": 2,
+    "MCQ-ISC-00352.mcq-explain-choices": 4,
+    "MCQ-ISC-00352.mcq-concept": 3,
     "MCQ-ISC-00352.mcq-remember": 1
   }
 }

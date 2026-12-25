@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00449.mcq-concept.v2",
+      "id": "MCQ-AUD-00449.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Sufficiency** is the quantity of audit evidence. It depends mainly on two things:\n\n- the higher the **assessed risk of material misstatement**, the more evidence is needed;\n- the lower the **quality of the evidence**, the more is needed.\n\nQuantity cannot rescue irrelevant or unreliable evidence, though. Performance materiality works similarly in practice: the larger the misstatement the auditor can accept, the less testing is needed. So for Panda, only a higher assessed risk calls for more evidence. See [Sufficiency: How Much Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-how-much-evidence).",
+      "text": "This question tests **sufficiency**, the quantity of audit evidence, and what drives it.\n\nThe idea in plain English: how much evidence is enough depends on how likely a misstatement is and how good the evidence is. A risky area needs more evidence, and weak evidence needs more of it to reach the same comfort. The rule is that more evidence is needed when the **assessed risk of material misstatement is higher** and when the **quality of the evidence is lower**. Quantity cannot rescue poor quality, though: a stack of unreliable or irrelevant documents is still unreliable or irrelevant.\n\nHere is how each change for Panda's inventory moves the evidence needed:\n\n| Change | Effect on evidence needed |\n|---|---|\n| Higher assessed risk of material misstatement for valuation | More |\n| More evidence from independent outside sources (higher quality) | Less |\n| Controls tested and effective all year (lower assessed risk) | Less |\n| Higher performance materiality (larger tolerable misstatements) | Less |\n\nPerformance materiality is not one of the two drivers the section names, but it works the same way in practice: the larger the misstatement the auditor can accept, the less testing it needs.\n\nSo the change that would most likely require more audit evidence is a higher assessed risk of material misstatement for inventory valuation. See [Sufficiency: How Much Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-how-much-evidence).",
       "followups": [
         "What makes up appropriateness, the quality of evidence?",
         "Why is most audit evidence persuasive rather than conclusive?",
         "How do effective controls lower the assessed risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00449.mcq-explain-choices": 1,
-    "MCQ-AUD-00449.mcq-concept": 2,
+    "MCQ-AUD-00449.mcq-concept": 3,
     "MCQ-AUD-00449.mcq-remember": 1
   }
 }

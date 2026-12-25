@@ -3,16 +3,16 @@
   "hash": "c7f53c0012a1",
   "answers": [
     {
-      "id": "MCQ-TCP-01187.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01187.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000. Selling a proprietorship is selling each asset, and each gain takes its asset's character.\n\n**$0.** This is the draft, treating the business as one capital asset.\n\n**$30,000.** This omits the receivables. A cash-method business has not reported them, so their basis is zero and the $60,000 is ordinary.\n\n**$60,000.** This treats the equipment gain as §1231 gain. The equipment's basis is $60,000 - $50,000 = $10,000. Its gain, $40,000 - $10,000 = $30,000, is below the $50,000 of depreciation, so it is all recapture.\n\n**$90,000.** This is the answer: $60,000 of receivables plus $30,000 of recapture. The $300,000 of goodwill is long-term capital gain.",
+      "text": "The answer is $90,000. The sale of a sole proprietorship is a sale of each of its assets, and each gain takes the character of its asset: receivables and depreciation recapture give ordinary income, and goodwill the seller built gives capital gain.\n\n**$0.** This is the draft's treatment of the firm as one capital asset called \"the business.\" The price must be allocated among the assets, and two of them produce ordinary income.\n\n**$30,000.** This counts the equipment's recapture but leaves out the receivables. A cash-method business has not yet reported its receivables as income, so they have no basis, and the $60,000 allocated to them is ordinary income.\n\n**$60,000.** This counts the receivables but treats the equipment's gain as §1231 gain. The equipment's gain, $40,000 - $10,000 = $30,000, is less than its $50,000 of depreciation, so all of it is §1245 recapture.\n\n**$90,000.** Receivables of $60,000 plus equipment recapture of $30,000. Only the $300,000 gain on the goodwill, which Taylor built, is long-term capital gain.\n\n| Asset | Class | Price | Basis | Gain | Character |\n|---|---|---:|---:|---:|---|\n| Receivables | III | $60,000 | $0 | $60,000 | Ordinary |\n| Equipment | V | $40,000 | $10,000 | $30,000 | §1245 ordinary |\n| Goodwill | VII | $300,000 | $0 | $300,000 | Long-term capital |\n\nThe total gain, $390,000, matches the draft. The error is all in character.",
       "followups": [
         "How would a covenant not to compete be taxed?",
         "What if Taylor had bought the goodwill and amortized it?",
         "Who files Form 8594, and why?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01187.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01187.mcq-steps.v1",
+      "id": "MCQ-TCP-01187.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Allocate the price.** Receivables $60,000 (Class III), equipment $40,000 (Class V), goodwill $400,000 - $60,000 - $40,000 = $300,000 (Class VII).\n2. **Receivables.** A cash-method business has no basis in them: $60,000 - $0 = $60,000, ordinary income.\n3. **Equipment.** Basis $60,000 - $50,000 = $10,000. Gain $40,000 - $10,000 = $30,000. It is less than the $50,000 of depreciation, so all $30,000 is §1245 ordinary income.\n4. **Goodwill.** Self-created, so its basis is $0. Gain $300,000, long-term capital gain.\n5. **Add the ordinary items.** $60,000 + $30,000 = $90,000.\n\nOrdinary income is $90,000. On the exam, list each asset with its price, basis, and character before adding anything.",
+      "text": "1. **The rule.** The tax law sees a sale of each asset, not of one business, so give each asset its own gain and character.\n2. **Receivables.** A cash-method business has not yet reported them as income, so they have no basis: $60,000 - $0 = $60,000, ordinary income.\n3. **Equipment.** The basis is $60,000 - $50,000 = $10,000, and the gain is $40,000 - $10,000 = $30,000. That is less than the $50,000 of depreciation, so all of it is §1245 recapture.\n4. **Goodwill.** Taylor built it, so it is a capital asset, and its $300,000 gain stays out.\n5. **Ordinary income.** $60,000 + $30,000 = **$90,000**.\n6. **Check.** $90,000 + $300,000 = $390,000, the draft's total. Only the character was wrong.\n\nThe most common slip is to miss the receivables, which gives $30,000. Treating the equipment's gain as §1231 gain gives $60,000. The draft's single capital gain leaves $0.",
       "followups": [
-        "What if the equipment's gain had exceeded its depreciation?",
         "What if the price had been only $350,000?",
+        "What if Taylor had used the accrual method?",
         "How would a covenant not to compete change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01187.mcq-explain-choices": 2,
+    "MCQ-TCP-01187.mcq-explain-choices": 3,
     "MCQ-TCP-01187.mcq-concept": 1,
-    "MCQ-TCP-01187.mcq-steps": 1
+    "MCQ-TCP-01187.mcq-steps": 2
   }
 }

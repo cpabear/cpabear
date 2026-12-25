@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01142.mcq-concept.v2",
+      "id": "MCQ-BAR-01142.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Three kinds of change reach pension expense gradually. Until recognized, their balance sits in deferred outflows or inflows.\n\n- **Experience differences and assumption changes:** over the average expected remaining service lives of **all** employees, active and inactive.\n- **Projected vs. actual earnings:** over a closed five-year period.\n- Recognition starts in the year of the difference.\n- Items that raise the net pension liability are **deferred outflows**. Items that lower it are **deferred inflows**.\n\nSo Kodiak's two losses are outflows and the assumption gain is an inflow.\n\nSee [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
+      "text": "This question tests how GASB 68 defers some changes in the net pension liability, and on which side of the statement of net position the deferrals land.\n\nThe idea: the net pension liability reflects every change at once, but three kinds of change reach pension expense only gradually, which smooths one year's revised estimates and market swings over several years. Until each is recognized, its unrecognized balance sits outside the liability, as a deferred outflow or deferred inflow of resources.\n\nThe rules:\n\n- **Experience differences and assumption changes** are recognized over the average expected remaining service lives of **all** employees in the plan, active and inactive.\n- **Differences between projected and actual earnings** are recognized over a closed **five-year** period.\n- Recognition starts in the year the difference arises.\n- Items that increase the net pension liability (an experience loss, an assumption change that raises the total pension liability, an earnings shortfall) are **deferred outflows**; items that decrease it are **deferred inflows**.\n\n| Item | Side | Period | Recognized in Year 2 | Deferred at December 31 |\n|---|---|---|--:|--:|\n| Experience loss, $1,200,000 | Outflow | 4 years | $300,000 | $900,000 |\n| Earnings shortfall, $1,000,000 | Outflow | 5 years | 200,000 | 800,000 |\n| Assumption change, ($800,000) | Inflow | 4 years | (200,000) | 600,000 |\n\nDeferred outflows are $900,000 + $800,000 = $1,700,000, and the $600,000 is reported separately as a deferred inflow. See [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
       "followups": [
         "Are employer contributions ever a deferred outflow?",
         "How are earnings differences from several years combined?",
         "Does the experience loss raise the net pension liability immediately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01142.mcq-steps.v2",
+      "id": "MCQ-BAR-01142.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Use all employees' service life.** Four years, not eight.\n2. **Experience loss.** $1,200,000 ÷ 4 = $300,000 recognized, so $900,000 is deferred.\n3. **Earnings shortfall.** $1,000,000 ÷ 5 = $200,000 recognized, so $800,000 is deferred.\n4. **Assumption change.** It lowered the liability, so it is a deferred inflow. Exclude it.\n5. **Add.** $900,000 + $800,000 = $1,700,000.\n\nThe answer is $1,700,000.",
+      "text": "1. **Pick the right service life.** GASB 68 uses all employees, active and inactive: four years. The eight-year figure for active employees alone is a distractor.\n2. **Experience loss.** $1,200,000 ÷ 4 = $300,000 recognized in Year 2; $1,200,000 - $300,000 = $900,000 deferred.\n3. **Earnings shortfall.** $1,000,000 ÷ 5 = $200,000 recognized in Year 2; $1,000,000 - $200,000 = $800,000 deferred.\n4. **Assumption change.** It decreased the liability, so it is a deferred inflow: $800,000 ÷ 4 = $200,000 recognized, $600,000 deferred. It stays out of the outflows.\n5. **Add the deferred outflows.** $900,000 + $800,000 = $1,700,000.\n\nThe answer is $1,700,000.\n\nOn the exam, sort each difference by direction before you amortize: anything that made the net pension liability bigger is an outflow, and anything that made it smaller is an inflow.",
       "followups": [
         "What will the deferred outflows be at the end of Year 3?",
         "How would an assumption change that increased the liability differ?",
         "How do these deferrals affect net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01142.mcq-explain-choices": 1,
-    "MCQ-BAR-01142.mcq-concept": 2,
-    "MCQ-BAR-01142.mcq-steps": 2
+    "MCQ-BAR-01142.mcq-concept": 3,
+    "MCQ-BAR-01142.mcq-steps": 3
   }
 }

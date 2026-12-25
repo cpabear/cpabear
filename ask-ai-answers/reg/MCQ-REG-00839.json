@@ -3,28 +3,28 @@
   "hash": "1369f55a0771",
   "answers": [
     {
-      "id": "MCQ-REG-00839.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00839.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $7,300. Without a closing-of-the-books election, every item is spread per share, per day, even a late-year gain. That is $73,000 ÷ 365 = $200 a day, or $0.20 a share per day.\n\n**$0.** This gives the gain only to whoever held shares on November 2. That requires closing the books.\n\n**$7,300.** This is the answer. Nora holds her shares through May 26, so $0.20 × 250 × 146 = $7,300.\n\n**$10,950.** This is Derek's share, for the 219 days Derek held the shares. Nora's share is for the days Nora held them.\n\n**$18,250.** This is a full year's 25% share. Nora held the shares only 146 days.",
+      "text": "The answer is $7,300. Bear did not elect to close its books, so it allocates every item per share, per day, separately stated items included, whenever during the year they arose. $73,000 ÷ 365 = $200 a day, or $0.20 per share per day across 1,000 shares. Nora's 250 shares for 146 days give $0.20 × 250 × 146 = $7,300.\n\n**$0.** This allocates the gain only to whoever held the shares on November 2, the day of the sale. That is the result of closing the books. Without that election, every item is spread evenly over the year, so Nora gets a share of a gain that arose after she sold.\n\n**$7,300.** This is the answer. Nora is treated as holding her shares through the day of her sale, May 26, which gives her 146 days.\n\n**$10,950.** This is Derek's share, for the 219 days he held the shares: $0.20 × 250 × 219 = $10,950. Nora is allocated a share for the days she held them, even though the warehouse was sold later.\n\n**$18,250.** This is a full year's 25% share: 25% × $73,000 = $18,250. Nora held the shares for only 146 of the 365 days, and Derek takes the rest.\n\nThe $400,000 of ordinary business income is not needed for this answer. Nora's K-1 reports a share of it on the same per-share, per-day basis: $400,000 ÷ 365 ÷ 1,000 × 250 × 146 = $40,000.",
       "followups": [
         "What if Bear had elected to close its books?",
         "On which Schedule K line does the gain appear?",
         "What does Derek's K-1 show for ordinary business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00839.mcq-concept.v3",
+      "id": "MCQ-REG-00839.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "By default, an S corporation allocates **every item**, ordinary and separately stated, per share, per day. It treats income as earned evenly over the year, whenever it actually arose.\n\n- A seller owns the stock on the day of the sale; the buyer starts the next day.\n- If a shareholder's whole interest ends, the corporation may elect to close its books instead, with the seller's and buyer's consent.\n\nSo Nora shares in a November gain although she left in May. See [Allocations when ownership changes](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#allocations-when-ownership-changes).",
+      "text": "This question tests the per-share, per-day allocation for an S corporation and how it applies to a separately stated item that arises late in the year.\n\nIn plain English, the default method pretends the year's income arrived evenly, a little each day, no matter when it actually happened. So a gain from November is spread over January through December like everything else, and a shareholder who left in May still gets her slice of it.\n\nThe rules:\n\n- Without an election to close the books, an S corporation allocates **every item**, ordinary and separately stated, per share, per day.\n- A seller is treated as owning the stock on the day of the sale, and the buyer from the next day.\n- If a shareholder's entire interest ends during the year, the corporation may elect, with the consent of the seller and the buyer, to close its books on the day of the sale. Then each period gets the items actually earned in it.\n\n| Method | Nora's share of the §1231 gain |\n|---|---:|\n| Per share, per day (used): $73,000 ÷ 365 ÷ 1,000 × 250 × 146 | $7,300 |\n| Closing the books (not elected): the gain arose after May 26 | $0 |\n\nThe gain is a §1231 gain, separately stated on Schedule K, line 9, and it follows the same daily allocation as ordinary business income. So Nora's K-1 reports $7,300. See [Allocations when ownership changes](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#allocations-when-ownership-changes).",
       "followups": [
         "Who would have to consent to closing the books?",
         "How does a partnership allocate items after a sale?",
         "What if Nora had sold only 100 of her shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00839.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00839.mcq-explain-choices": 3,
-    "MCQ-REG-00839.mcq-concept": 3,
+    "MCQ-REG-00839.mcq-explain-choices": 4,
+    "MCQ-REG-00839.mcq-concept": 4,
     "MCQ-REG-00839.mcq-steps": 2
   }
 }

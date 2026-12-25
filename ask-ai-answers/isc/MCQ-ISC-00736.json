@@ -3,33 +3,33 @@
   "hash": "778d978ca71b",
   "answers": [
     {
-      "id": "MCQ-ISC-00736.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00736.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No such requests were made during the period, so the control was not tested.\" When a control's trigger never occurs, the results say so.\n\n**\"No exceptions noted.\"** This wording is for a control that was tested and operated as designed. With nothing to approve, nothing was tested.\n\n**\"Exception noted. The control was not performed at any time during the period.\"** An exception is an instance the control should have handled but did not. There was none.\n\n**\"The control operated effectively, since no request ever required approval.\"** Results state facts, not conclusions, and an unused control cannot be shown effective.\n\n**\"No such requests were made during the period, so the control was not tested.\"** This is the answer. The service auditor first corroborated it with the request log, agreed to the configuration history.",
+      "text": "The answer is \"No such requests were made during the period, so the control was not tested.\" When the event that triggers a control never occurs, the results say so and say that the control was not tested.\n\n**\"No exceptions noted.\"** This is the wording for a control that was tested and operated as designed. With no requests to send files unencrypted, the security manager never had anything to approve, so there was nothing to test. Using it here would tell readers something the testing did not show.\n\n**\"Exception noted. The control was not performed at any time during the period.\"** An exception is an instance the control should have handled but did not. With no requests, the control had no occasion to operate. Calling that an exception treats an absence of occasions as a failure.\n\n**\"The control operated effectively, since no request ever required approval.\"** This fails in two ways. A results entry states facts, not conclusions, and conclusions belong in the opinion. And a control that never had to operate cannot be shown to have operated effectively.\n\n**\"No such requests were made during the period, so the control was not tested.\"** This is the answer. It states what the service auditor found: the circumstances that call for the control did not occur, so its operation was not tested.\n\nThe service auditor earned the right to write this entry by corroborating management's position first. It queried the file transfer system's request log for the whole period and agreed it to the system's configuration history, which showed encryption was never turned off. Without that evidence, the absence of requests would be only management's word.",
       "followups": [
         "Why compare the request log with the configuration history?",
         "Can the design of this approval control still be evaluated?",
         "How would the entry read if one request was found?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00736.mcq-concept.v2",
+      "id": "MCQ-ISC-00736.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A results entry tells readers exactly what the service auditor found. For an event-driven control with no events, there was nothing to test, so pass or fail wording misleads.\n\nSo after corroborating from system records that the event did not occur, the results say the circumstances did not occur and operating effectiveness was not tested.\n\n| What the testing showed | Results wording |\n|---|---|\n| Tested, and every item operated as designed | \"No exceptions noted.\" |\n| Tested, and some items did not | \"Exception noted,\" with the number tested and the number and nature of the deviations |\n| The triggering event never occurred | The circumstances did not occur, so the control was not tested |\n\nBear Co.'s request log and configuration history show no requests and encryption never off.\n\nSee [When the Control Never Had to Operate](/isc/soc-engagements/evaluating-soc-2-controls#when-the-control-never-had-to-operate).",
+      "text": "This question tests how to report the results for a control whose triggering event never happened.\n\nThe idea: a results entry should tell readers exactly what the service auditor found, no more and no less. For an event-driven control with no events, the honest finding is that there was nothing to test. Any wording that sounds like a pass or a fail misleads.\n\nThe rule: if the event that triggers a control never occurred, the control never operated. That is neither an operating deviation nor a design deficiency. After corroborating from the system's own records that the event did not occur, the service auditor's results state that the circumstances that call for the control did not occur and that its operating effectiveness was therefore not tested. The chapter's example reads: \"No emergency changes were made during the period. Therefore, the operating effectiveness of this control was not tested.\"\n\nThe three kinds of result, side by side:\n\n| What the testing showed | Results wording |\n|---|---|\n| Tested, and every item operated as designed | \"No exceptions noted.\" |\n| Tested, and some items did not | \"Exception noted,\" with the number tested and the number and nature of the deviations |\n| The triggering event never occurred | The circumstances did not occur, so the control was not tested |\n\nApplied to Bear Co.: the request log for the whole period, agreed to the configuration history, shows no requests to send files unencrypted and no time when encryption was off. The approval control had no occasion to act.\n\nSo the entry reads: \"No such requests were made during the period, so the control was not tested.\" See [When the Control Never Had to Operate](/isc/soc-engagements/evaluating-soc-2-controls#when-the-control-never-had-to-operate).",
       "followups": [
         "What evidence shows that an event never occurred?",
         "Which controls are most likely to never operate?",
         "What if the request log covered only part of the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00736.mcq-explain-choices": 2,
-    "MCQ-ISC-00736.mcq-concept": 2,
+    "MCQ-ISC-00736.mcq-explain-choices": 3,
+    "MCQ-ISC-00736.mcq-concept": 3,
     "MCQ-ISC-00736.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0581ce1bb1ff",
   "answers": [
     {
-      "id": "MCQ-REG-00109.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00109.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the driver and Cub, but not Bear. The driver is liable for his negligence, Cub is liable as his employer, and Cub is only Bear's independent contractor.\n\n**The driver only.** This leaves out Cub. The driver is Cub's employee and was making a delivery, so respondeat superior applies.\n\n**Bear and Cub, but not the driver.** An employee stays personally liable for his own tort. Vicarious liability adds the employer.\n\n**The driver and Cub, but not Bear.** This is the answer. Bear set only the result, delivery within two days. Cub used its own vans, drivers, and routes, so it controlled the work.\n\n**The driver, Cub, and Bear.** A deadline controls the result, not the method. Bear would be liable only under an exception: inherently dangerous work, control kept over the method, or a nondelegable duty. Package delivery is none of these.",
+      "text": "The answer is the driver and Cub, but not Bear. The driver is liable for his own negligence, Cub is liable for its employee's tort under respondeat superior, and Bear is not liable because Cub is its independent contractor.\n\n**The driver only.** This leaves out Cub. The driver is Cub's employee, and he was making a delivery, the work Cub hired him to do, when the accident happened. So Cub is liable for his tort under respondeat superior.\n\n**Bear and Cub, but not the driver.** This drops the driver. An employee who commits a tort stays personally liable for it. Vicarious liability adds the employer as a defendant; it does not release the employee.\n\n**The driver and Cub, but not Bear.** This is the answer. Bear set only the result it wanted, packages delivered within two days, and paid by the package. Cub supplied its own vans, hired and trained its own drivers, and planned its own routes, so it controlled how the work was done and is an independent contractor. A principal is generally not liable for an independent contractor's torts, and no exception applies.\n\n**The driver, Cub, and Bear.** This treats Bear as if it employed Cub's driver. Bear's two-day deadline controls the result, not the method, so it does not make Cub an employee. Bear would be liable only under an exception: inherently dangerous work, control kept over how the work is done, or a nondelegable duty. Ordinary package delivery is none of these.",
       "followups": [
         "What if Bear had dictated Cub's routes and driving rules?",
         "Can the cyclist collect the whole loss from Cub?",
         "Does employee status also matter for employment taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00109.mcq-concept.v2",
+      "id": "MCQ-REG-00109.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Respondeat superior generally covers employees, not independent contractors. The test is control: an employer controls how the work is done, while a client controls only the result. Using one's own equipment, setting one's own methods, and being paid by the job point to a contractor.\n\nCub has its own vans, drivers, and routes and is paid per package, so it is Bear's contractor. A principal is generally not liable for a contractor's torts, except for inherently dangerous work, retained control, or a nondelegable duty.\n\nInside Cub, the driver is an employee, so Cub answers for him.\n\nSee [Employees and Independent Contractors](/reg/business-law/agency#employees-and-independent-contractors).",
+      "text": "This question tests the line between employees and independent contractors, and why it matters for tort liability.\n\nRespondeat superior generally applies only to employees, so before asking whether a principal is liable for someone's tort, ask whether it controls how that person does the work. The central test is control: an employer controls how an employee works, while a client controls only the result an independent contractor delivers.\n\n| Factor | Points to an independent contractor | Cub's facts |\n|---|---|---|\n| Control | Client controls only the result | Bear set only a two-day delivery deadline |\n| Tools and equipment | The contractor's own | Cub's own vans |\n| Schedule and method | Set by the contractor | Cub plans its own routes, hires and trains its own drivers |\n| Payment | By the job | $12 per package |\n\nEvery factor points the same way, so Cub is Bear's independent contractor. A principal is generally not liable for an independent contractor's torts, except for inherently dangerous work, a principal that keeps control over how the work is done, or a nondelegable duty. Delivering packages is none of these.\n\nInside Cub, though, the driver is an employee making a delivery, the work he was hired for. So Cub is liable under respondeat superior, and the driver is liable for his own negligence. Bear is not. See [Employees and Independent Contractors](/reg/business-law/agency#employees-and-independent-contractors).",
       "followups": [
         "What makes work inherently dangerous?",
         "Can a principal be liable for a contractor's misrepresentations?",
         "What if the driver had been on a personal errand?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00109.mcq-explain-choices": 2,
-    "MCQ-REG-00109.mcq-concept": 2,
+    "MCQ-REG-00109.mcq-explain-choices": 3,
+    "MCQ-REG-00109.mcq-concept": 3,
     "MCQ-REG-00109.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00927.mcq-concept.v2",
+      "id": "MCQ-FAR-00927.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The test is whether Panda still owns the receivables.\n\n| Transaction | Do the receivables leave? | What else is recorded |\n|---|---|---|\n| Factoring that qualifies as a sale | Yes, at face amount | Cash, a loss for the fee, a receivable from the factor for any holdback |\n| Pledge as collateral for a loan | No | The loan as a liability; the pledge is disclosed |\n| Transfer that fails the sale conditions | No | Accounted for as a borrowing |\n\nThe factoring is a sale, so $60,000 leaves at face: $52,200 cash, a 3% fee of $1,800 (a loss), and a 10% holdback of $6,000 (due from the factor, not a trade receivable).\n\nThe pledge changes nothing. Panda still owns the $80,000, and the loan is a liability.\n\nSee [Reductions That Are Not Collections](/far/accounting-basics/reconciliations-and-rollforwards#reductions-that-are-not-collections).",
+      "text": "Some reductions take receivables off the books without cash from customers, and others that look like reductions are not reductions at all. The test is whether Panda still owns the receivables.\n\n| Transaction | Do the receivables leave? | What else is recorded |\n|---|---|---|\n| Factoring that qualifies as a sale | Yes, at face amount | Cash, a loss for the fee, a receivable from the factor for any holdback |\n| Pledge as collateral for a loan | No | The loan as a liability; the pledge is disclosed |\n| Transfer that fails the sale conditions | No | Accounted for as a borrowing |\n\nPanda's November factoring qualifies as a sale, so the $60,000 of receivables belongs to the factor. They leave at face, not at the $52,200 of cash received. The difference is split between a $1,800 loss (3% × $60,000) and a $6,000 holdback (10% × $60,000), which is due from the factor rather than from customers: $52,200 + $1,800 + $6,000 = $60,000. The $60,000 must also come out of the customers' accounts in the subledger, or the subledger will exceed the ledger.\n\nThe December pledge changes nothing in the rollforward. Panda still owns the $80,000 and will collect it; the $50,000 loan is a liability, and the pledge is disclosed.\n\nSo trade receivables are $200,000 + $1,100,000 - $950,000 - $10,000 - $60,000 = $280,000. See [Reductions That Are Not Collections](/far/accounting-basics/reconciliations-and-rollforwards#reductions-that-are-not-collections).",
       "followups": [
         "Why must the subledger also drop the $60,000?",
         "Why is the holdback not a trade receivable?",
         "How would a note from a customer be handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00927.mcq-steps.v2",
+      "id": "MCQ-FAR-00927.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Add credit sales to the opening balance:** $200,000 + $1,100,000 = $1,300,000.\n2. **Subtract collections and write-offs:** $1,300,000 - $950,000 - $10,000 = $340,000.\n3. **Subtract the receivables sold, at face amount:** $340,000 - $60,000 = **$280,000**.\n4. **Leave the pledged receivables in,** because Panda still owns them.\n\nA sale removes the face amount, never just the cash received.",
+      "text": "1. **Start with the beginning balance and add credit sales.** $200,000 + $1,100,000 = $1,300,000.\n2. **Subtract collections and write-offs.** $1,300,000 - $950,000 - $10,000 = $340,000.\n3. **Subtract the receivables sold, at face.** The factoring qualifies as a sale, so the full $60,000 leaves: $340,000 - $60,000 = $280,000.\n4. **Leave the pledged receivables in.** Panda still owns the $80,000 and will collect it, so nothing is subtracted.\n5. **Check the factoring figures.** Fee 3% × $60,000 = $1,800; holdback 10% × $60,000 = $6,000; cash $60,000 - $1,800 - $6,000 = $52,200, which matches the stem. The fee is a loss and the holdback is due from the factor; neither is a trade receivable.\n\nTrade receivables before the allowance are $280,000.\n\nOn the exam, a sale of receivables removes their face amount, never the cash received.",
       "followups": [
         "What loss does Panda report on the factoring?",
         "What if the factor had held back nothing?",
         "How would collections be found if they were withheld?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00927.mcq-explain-choices": 1,
-    "MCQ-FAR-00927.mcq-concept": 2,
-    "MCQ-FAR-00927.mcq-steps": 2
+    "MCQ-FAR-00927.mcq-concept": 3,
+    "MCQ-FAR-00927.mcq-steps": 3
   }
 }

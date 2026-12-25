@@ -6,46 +6,47 @@
       "hash": "44d3bbec03a2",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Income tax looks through a one-owner LLC, unless it elects to be a corporation. So ask what each activity does. A bakery is a business, so it goes on Schedule C with self-employment tax. Rent is property income, so it goes on Schedule E without it.",
+          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Income tax looks through a one-owner LLC that has not elected to be a corporation. It is a disregarded entity, so the return is prepared as if the LLC did not exist and the owner ran each activity directly. The question then becomes what the activity is.\n\n**The bakery is a business.** Its receipts, cost of goods sold, and expenses go on Schedule C, and the net profit flows to Schedule 1. The owner works in it, or at least runs it as a trade, so the profit is self-employment income and goes to Schedule SE as well.\n\n**The rental house is an investment in property.** Rent goes on Schedule E. It is not pay for work, so there is no self-employment tax. The passive activity rules apply to any loss.\n\nIn neither case is there an entity return or a K-1. The LLC does not file Form 1065, because there is only one owner, and it does not file Form 1120, because no election was made.\n\nTwo changes in the facts would alter this:\n\n- **A second owner** makes the LLC a partnership, with a Form 1065 and a K-1 for each owner.\n- **An election** makes it a corporation, taxed as a C or an S corporation.\n\nThe exam trap is to let the letters \"LLC\" pick the schedule. The same owner may use Schedule C for one LLC and Schedule E for another. The legal form says nothing about the kind of income inside.",
           "followups": [
-            "What if the LLC had two owners?",
-            "Can a single-member LLC choose to be a corporation?",
-            "Which Schedule C line shows the net profit?"
+            "What can spouses elect if they own a business together?",
+            "Which owners have self-employment income?",
+            "What does an S corporation file instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-example.v2",
           "preset": "card-example",
-          "text": "Mira owns two single-member LLCs, and neither has elected to be taxed as a corporation. One grooms dogs and nets $60,000. The other rents out a condo and nets $9,000.\n\n- The **$60,000** goes on Schedule C, and Mira figures self-employment tax on it on Schedule SE.\n- The **$9,000** goes on Schedule E, with no self-employment tax.\n\nNeither LLC files an income tax return or sends Mira a Schedule K-1. If Mira sold half of the grooming LLC to Ben, it would become a partnership, with a Form 1065 to file and a K-1 for each owner.",
+          "text": "Mira owns two single-member LLCs, and neither has elected to be taxed as a corporation. One grooms dogs and nets $60,000. The other rents out a condo and nets $9,000.\n\n1. **Classify both.** One owner and no election, so each is disregarded. There is no entity return and no K-1.\n2. **Grooming.** It is a service business, so the $60,000 goes on **Schedule C**. Self-employment tax is $60,000 × 92.35% × 15.3% = $8,478, on Schedule SE.\n3. **Condo.** It is rental real estate, so the $9,000 goes on **Schedule E**, with no self-employment tax.\n\nBoth amounts are subject to regular income tax.\n\n**Change one fact.** Mira sells half of the grooming LLC to Ben. It now has two owners and becomes a partnership. The LLC files Form 1065 and issues two K-1s, and Mira reports a share of the income on Schedule E, Part II, instead of Schedule C. The condo LLC is unaffected. Moving to Schedule E does not by itself end the self-employment tax, since an owner who runs a partnership's business generally still pays it.",
           "followups": [
-            "What would Mira receive if the LLC became a partnership?",
-            "Can married owners skip the partnership return?",
-            "Is the rental income passive for Mira?"
+            "What if Mira's grooming LLC elected S status?",
+            "Which line of Schedule C shows net profit?",
+            "Is Mira's condo income passive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-matters.v2",
           "preset": "card-matters",
-          "text": "The schedule decides whether self-employment tax is due. Put a $20,000 rental profit on Schedule C by mistake, and the owner pays about $2,826 of tax that was never owed ($20,000 × 92.35% × 15.3%).\n\nThe opposite mistake costs more in the end. Bakery profit reported on Schedule E leaves the self-employment tax out, so the IRS bills it later with interest and possibly a penalty. The owner also earns no Social Security credit for the year until it is fixed. And a preparer who looks for a separate return for the LLC, or a K-1, will wait for something that does not exist.",
+          "text": "A disregarded LLC saves its owner a separate return. In exchange, the owner has to decide where each item belongs, and the schedule chosen decides whether self-employment tax is charged.\n\n**Rent on Schedule C.** Sam's rental LLC earns $20,000. The preparer puts every LLC on Schedule C. Sam pays $20,000 × 92.35% × 15.3% = $2,826 of self-employment tax that was never owed, and nobody writes to say so.\n\n**A business on Schedule E.** Dana's bakery LLC earns $20,000, and the preparer treats it as passive income from an entity. The same $2,826 is left out. When the IRS finds it, Dana owes the tax with interest and possibly a penalty. Until then, Dana's Social Security record shows no earnings for the year.\n\n**Waiting for a form that will not come.** A preparer who asks for the LLC's K-1 may hold the return past its due date, looking for something that does not exist.\n\nThe mistakes are easy to avoid with two questions for each LLC. How many owners does it have, and has it ever filed an election? If the answers are \"one\" and \"no,\" ask what the LLC does all day, and use the schedule for that.",
           "followups": [
-            "How does an owner pay self-employment tax?",
-            "Which other owners have self-employment income?",
-            "What does a partnership file instead?"
+            "How does the owner deduct half of self-employment tax?",
+            "What does a K-1 report for a multi-member LLC?",
+            "Do rental losses offset the bakery's profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-plain": 2,
-        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-example": 1,
-        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-matters": 1
+        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-example": 2,
+        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-matters": 2,
+        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "c273933d5129",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partnership does not pay income tax on its profit. The partners do, each on their own share, in the year the partnership earns it. The tax follows the earning, not the paying out.\n\nLeaving profit in the business is treated much as if the partners had received it and put it straight back in. When cash does come out later, it is money that has already been taxed, so it is not income again. It only lowers the running total of what the partner has invested, which is the partner's basis.",
+          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partnership pays no income tax on its profit. The partners do, each on a share, in the year the partnership's year ends. The tax follows the *earning* of income, not the payment of cash. So this partner reports 25% × $200,000 = $50,000, whether the partnership pays out everything or nothing.\n\nBasis keeps the two events from being taxed twice.\n\n- **Income raises basis.** Profit left in the business is treated as if the partner had received it and put it back in. Basis goes up by $50,000.\n- **Distributions lower basis.** Cash paid out is money already taxed, or money the partner invested. Basis goes down by $12,000.\n\n\"Ample basis\" is in the facts for a reason. If cash distributed were more than the partner's basis, the excess would be taxed as gain. Here there is no such problem.\n\nThe K-1 shows both amounts, which is where confusion starts. The income is entered on Schedule E, Part II. The distribution is used only to update basis.\n\nThe same pattern holds for an S corporation shareholder, whose share is strictly pro rata by stock owned. In a partnership, the share follows the partnership agreement. It is very different for a C corporation, whose shareholders are taxed only when a dividend is paid.\n\nOn the exam, the tempting wrong answers are $12,000, which is the cash, and $62,000, which is the cash and the income together.",
           "followups": [
-            "What happens to basis when income is allocated to a partner?",
-            "Is the rule the same for S corporation shareholders?",
-            "Does a distribution ever count as income?"
+            "What if the partner also received a guaranteed payment?",
+            "Does tax-exempt income also raise basis?",
+            "What limits apply if the partnership has a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps.v1",
+          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the partner's share of the income.** 25% × $200,000 = **$50,000**. This is what the partner reports, on Schedule E, Part II.\n2. **Deal with the cash separately.** The $12,000 distribution is not income, because the partner has ample basis to absorb it.\n3. **Track the effect on basis.** The income raises it by $50,000 and the distribution lowers it by $12,000, a net increase of $50,000 - $12,000 = $38,000.\n\nTwo slips are common: reporting only the $12,000 of cash received, or adding it to the share and reporting $62,000. The first leaves out most of the income, and the second taxes the same money twice.",
+          "text": "1. **Find the share of income.** 25% × $200,000 = **$50,000**. This is taxable to the partner this year and goes on Schedule E, Part II.\n2. **Test the distribution.** The partner has ample basis, so the $12,000 of cash is not income: **$0** taxed.\n3. **Update basis for both.** It rises by $50,000 and falls by $12,000, for a net increase of $50,000 - $12,000 = $38,000. That is the partner's share of the profit left in the partnership.\n\nIf basis had been $30,000 at the start of the year, it would end at $30,000 + $50,000 - $12,000 = $68,000.\n\nAn easy mistake is to report only the cash, **$12,000**, which leaves out $38,000 of income. The next is to add the two and report $50,000 + $12,000 = **$62,000**, which taxes the $12,000 twice. A quick check catches both: reported income should not change if the distribution changes. Put $0 or $50,000 in place of the $12,000, and step 1 is still $50,000.",
           "followups": [
-            "Why does the distribution appear on the K-1 at all?",
-            "Which items besides ordinary income are taxed to the partner?",
-            "Does the partner owe self-employment tax on the $50,000?"
+            "What if the distribution were larger than basis?",
+            "What if some of the $200,000 were capital gain?",
+            "Would the answer change for an S corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters.v2",
+          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters.v3",
           "preset": "card-matters",
-          "text": "Partners can owe tax on money they never received. At a 24% rate, tax on $50,000 is $12,000, so this partner's whole distribution goes to the IRS. With no distribution, the partner would have to find the $12,000 somewhere else, which is why many partnership agreements require a payout large enough to cover the tax.\n\nA partner who reports only the cash understates income by $38,000 here, and the IRS will notice, because it receives a copy of the K-1. A partner who also reports the distribution as income overpays, and gets no credit for it unless they amend the return.",
+          "text": "Taxing owners as income is earned keeps partnerships from being used to store profit tax free. The cost is that a partner can owe tax on money that never arrived.\n\nSuppose this partner is Riley, in the 24% bracket. Tax on $50,000 is $12,000, so the whole distribution goes to the IRS. If the partnership had kept all of its cash to buy equipment, Riley would have to find $12,000 elsewhere. That is why many partnership agreements require a payment each year that is at least large enough to cover the partners' tax.\n\nThe errors on the return go both ways:\n\n- **Reporting only the cash** understates income by $38,000 and tax by 24% × $38,000 = $9,120. The IRS has a copy of the K-1, so the mismatch is easy to find.\n- **Reporting both** overstates income by $12,000 and costs Riley $2,880. No notice comes for that one.\n\nLeaving basis alone causes a later problem. If Riley sells the interest in ten years without having added each year's undistributed income, the profit already taxed will be taxed again as gain. Reading a K-1 means updating the basis schedule as well as the return.",
           "followups": [
-            "How does the partnership agreement set each partner's share?",
-            "Does the partner's basis rise by the $50,000?",
-            "What happens if the partnership has a loss instead?"
+            "How is each partner's share decided?",
+            "When does the partner report the income for a fiscal-year partnership?",
+            "Is Riley's share also self-employment income?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-plain": 1,
-        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps": 1,
-        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters": 2
+        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps": 3,
+        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters": 3,
+        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "495d187f5b27",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody knows exactly what a company earned by the afternoon of day 100 unless it closes its books that day. So the tax law uses a simple stand-in: pretend that the year's profit came in evenly, the same amount every day.\n\nThe seller is then taxed for the days they owned the stock, and the buyer for the rest. The day of the sale counts as the seller's. It does not matter whether the company actually earned most of its money before the sale or after it, unless everyone affected agrees to split the year at the sale date instead.",
+          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Nobody knows exactly what a company earned by the afternoon of day 100 unless it closes its books that day. The default rule avoids the question by treating the year's income as if it came in evenly, the same amount each day. Each shareholder then takes a pro rata share for the days the stock was owned.\n\nThree parts of the rule decide the answer:\n\n- **Every item is spread.** Ordinary income and each separately stated item go over all 365 days, whenever they were really earned.\n- **The seller counts the day of the sale.** So the seller has 100 days, not 99, and the buyer has 265.\n- **Ownership percentage applies after the days.** Ten percent of the income for those 100 days is the seller's.\n\nThere is one alternative. The corporation can close its books on the date of the sale and allocate the items actually earned before and after it. This needs the agreement of the corporation and every *affected* shareholder, meaning the seller and the buyers. Other shareholders need not agree. The choice arises here because the shareholder sold the *entire* interest.\n\n\"No agreement\" in the facts is the signal to use the daily method. If a question says that an agreement was made and gives income for each part of the year, use the actual amounts instead.\n\nFacts about when the income was earned, such as a large contract in the fall, are there to tempt you away from the daily rule.",
           "followups": [
-            "Who has to agree to closing the books?",
             "How much income does the buyer report?",
-            "What if the shareholder never sold during the year?"
+            "Is the rule the same when a partner sells out?",
+            "Does a distribution change the seller's share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps.v1",
+          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Income per day.** $73,000 ÷ 365 = $200.\n2. **Days the seller counts.** Day 1 through day 100, including the day of the sale: 100 days.\n3. **Corporate income for those days.** 100 × $200 = $20,000.\n4. **The seller's share.** 10% × $20,000 = **$2,000**.\n\nThe buyer of the stock takes the other 265 days: 265 × $200 × 10% = $5,300. Together they report $7,300, which is 10% of the year's income, so nothing is left out.\n\nThe usual slip is to give the day of the sale to the buyer, which leaves the seller with 99 days and $1,980.",
+          "text": "1. **Find income per day.** $73,000 ÷ 365 = **$200**. The rule spreads the year's income evenly.\n2. **Count the seller's days.** Day 1 through day 100, with the day of the sale included: **100 days**.\n3. **Find the corporation's income for those days.** 100 × $200 = **$20,000**.\n4. **Take the seller's percentage.** 10% × $20,000 = **$2,000**.\n5. **Check with the buyer.** The buyer has 265 days: 265 × $200 × 10% = $5,300. Together, $2,000 + $5,300 = $7,300, which is 10% of $73,000.\n\nAn easy mistake is to give the day of the sale to the buyer. That leaves the seller with 99 days: 99 × $200 × 10% = **$1,980**. A bigger mistake is to give the seller nothing because the stock was not held at year-end, or to give the seller the full year's 10%, **$7,300**, because the K-1 percentage says 10%.",
           "followups": [
-            "What changes if the books are closed on day 100?",
-            "What if the shareholder sold only half the stock?",
-            "Are capital gains spread over the year too?"
+            "What if the books were closed on day 100?",
+            "What if only half of the stock had been sold?",
+            "What if the corporation had a loss for the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters.v2",
+          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters.v3",
           "preset": "card-matters",
-          "text": "A seller can be taxed on profit earned after they left. Suppose that the whole $73,000 came from one contract signed in November. The seller, gone since April, still reports $2,000 and owes tax on it, usually with no distribution to pay it from.\n\nClosing the books on the sale date would move that income to the buyer, but it takes the agreement of the corporation and every affected shareholder, and the buyer has no reason to agree once the stock is sold. A careful seller therefore settles the point in the sale contract, before giving up any bargaining power.",
+          "text": "The daily method is simple and leaves no income untaxed. It can also tax a person on profit earned after that person left.\n\nSuppose Kodiak Labs, an S corporation, broke even until November and then signed one contract that earned $73,000. Ben sold a 10% interest on day 100, in April.\n\n- **Default rule:** Ben reports $2,000, though the company had earned nothing while Ben owned the stock.\n- **Closing the books:** Ben would report $0, and the buyer would report the full $7,300.\n\nAt a 24% rate, Ben pays $480 on income that went to someone else, probably with no distribution to pay it from. The stock basis does rise by $2,000, which reduces Ben's gain on the sale, so part of the cost comes back.\n\nBy November the buyer has no reason to sign an agreement that moves income to the buyer's own return. The time to settle it is before the sale, in the contract.\n\nA preparer can also cause the problem. If the corporation issues K-1s using actual results without the required agreement, both K-1s are wrong, and both shareholders may have to amend.",
           "followups": [
-            "When would a buyer prefer closing the books?",
-            "Which shareholders count as affected?",
-            "How is a midyear sale of a partnership interest treated?"
+            "Which shareholders must agree to close the books?",
+            "When would the buyer prefer the daily method?",
+            "Does the seller's income affect the gain on the sale?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-plain": 1,
-        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps": 1,
-        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters": 2
+        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps": 3,
+        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters": 3,
+        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "32c8c0fcba2e",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Gains and losses on business property held over a year are added up across all your sources, including K-1s. A net gain is usually taxed as long-term capital gain, and a net loss is ordinary and fully deductible. So the K-1 passes the $15,000 gain separately, and your bigger loss wins.",
+          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Section 1231 covers gains and losses on business property held more than one year. It gives taxpayers a favorable result in both directions, but only after everything is added together for the year:\n\n- **A net gain** is long-term capital gain, taxed at lower rates.\n- **A net loss** is an ordinary loss, deductible in full against any income, with no $3,000 limit.\n\nThe netting has to happen at the owner's level, because each owner may have other §1231 items. If the partnership buried its $15,000 gain in ordinary business income, this owner could not set it against the $22,000 loss. That is why the K-1 reports it on a separate line. Form 4797 is where all of the pieces meet.\n\nHere $15,000 - $22,000 leaves a $7,000 loss, so it is ordinary.\n\n**The lookback.** A net gain has one more test. To the extent of the owner's net §1231 losses from the five preceding years that have not yet been recaptured, the gain is ordinary income. It stops an owner from taking ordinary losses in one year and capital gains in the next. It does not apply to a net loss, so it plays no part this year. This year's $7,000 loss does become part of the owner's history.\n\nOn the exam, resist treating the K-1 gain by itself. The word \"net\" on the K-1 means that the *entity's* items were netted, not the owner's.",
+          "followups": [
+            "What if the K-1 gain had been $30,000?",
+            "Which other items are separately stated?",
+            "Can partners in one firm get different results?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Gather the §1231 items on Form 4797.** The K-1 brings a $15,000 gain. The owner's own business brings a $22,000 loss.\n2. **Net them.** $22,000 loss - $15,000 gain = a **$7,000 net loss**.\n3. **Give the result its character.** A net §1231 loss is **ordinary** and deductible in full.\n4. **Check the lookback.** It applies only to a net gain, so nothing happens this year. The $7,000 is recorded for the next five years.\n\nIf the K-1 gain had been $30,000, the net would be an $8,000 gain. It would be long-term capital gain unless the owner had unrecaptured §1231 losses from the past five years.\n\nAn easy mistake is to send the $15,000 to Schedule D as a capital gain and deduct the $22,000 separately as an ordinary loss. Another is to net correctly but call the $7,000 a capital loss, which would allow only **$3,000** this year if there are no capital gains.",
+          "followups": [
+            "What if this loss is followed by a gain next year?",
+            "When does Form 4797 lead to Schedule D?",
+            "Why does the partnership not do this netting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The two favorable results of §1231 were meant to be alternatives. An owner may have capital gain treatment on a net gain or ordinary treatment on a net loss, but not both in the same year on different assets. The netting enforces that.\n\nSuppose Alex has the card's facts, with gains taxed at 15% and ordinary income at 24%.\n\n- **Without netting,** the $15,000 gain costs $2,250 and the $22,000 loss saves $5,280, a net benefit of $3,030.\n- **With netting,** the $7,000 loss saves 24% × $7,000 = $1,680.\n\nThe first return understates tax by $1,350, which Alex owes with interest when the IRS sees a K-1 gain on Schedule D that belongs on Form 4797.\n\nForgetting the history does harm later. Suppose Alex has a $10,000 net §1231 gain two years from now. The first $7,000 of it is ordinary income because of this year's loss, and only $3,000 is capital gain. A new preparer who never asks about earlier losses taxes the whole $10,000 at 15%. That is short by 9% × $7,000 = $630. A one-line record of net §1231 losses, kept for five years, prevents it.",
           "followups": [
             "What property counts as Section 1231 property?",
-            "Why can't the partnership do the netting itself?",
-            "What is the five-year lookback?"
+            "How does the K-1 show the entity's Section 1231 items?",
+            "Where do the K-1's ordinary capital gains go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Gather every Section 1231 item on Form 4797.** The K-1 brings a $15,000 gain, and the owner's own business a $22,000 loss.\n2. **Net them.** $15,000 - $22,000 = -$7,000.\n3. **Give the result its character.** The total is a loss, so it is an **ordinary loss of $7,000**, deductible in full.\n\nThe five-year lookback plays no part this year, because it applies only to a net gain. But this $7,000 loss now joins the owner's history, and it can turn a net gain in the next five years into ordinary income.\n\nThe slip to avoid is sending the $15,000 straight to Schedule D as a capital gain and deducting the $22,000 separately.",
-          "followups": [
-            "What if the K-1 gain were $30,000 instead?",
-            "How do past Section 1231 losses change a net gain?",
-            "When does Form 4797 lead to Schedule D?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Skip the netting, and the owner claims the best of both worlds. Taxed at 15%, the $15,000 gain costs $2,250; deducted at 24%, the $22,000 loss saves $5,280, for a net benefit of $3,030. The right answer is a $7,000 loss that saves $1,680. The extra $1,350 is an underpayment that the IRS can collect with interest.\n\nThe opposite mistake hurts the owner: treating the $7,000 as a capital loss would limit the deduction against other income to $3,000 a year. And if the entity buried its gain in ordinary business income, no owner could net it with losses of their own.",
-          "followups": [
-            "Can two owners of one entity get different results?",
-            "What does the entity report on the K-1?",
-            "Which other items are separately stated, and why?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain": 2,
-        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps": 1,
-        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-matters": 1
+        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps": 3,
+        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-matters": 2,
+        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "1b9c1692ac80",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A K-1 is like a sorted delivery. The business has already split its year into packages: profit from operations, interest, investment gains, gifts to charity. Your job is to put each one in the same room it would go in if you had earned or spent the money yourself.\n\nInterest you earn from a bank goes on Schedule B, so interest that arrives by K-1 goes there too. Your own gifts go on Schedule A, so your share of the company's gifts does as well. What is left, the everyday business profit, has a home of its own: Part II of Schedule E.",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A K-1 is the owner's share of the entity's year, already sorted. Each item keeps the character it had in the entity's hands, so it goes where the owner would put it after earning or spending the money directly.\n\n- **Ordinary business income: Schedule E, Part II.** This is the net of everything that affects all owners alike. It does not go on Schedule C, which is for a business the owner runs without a separate entity. Rental real estate income and guaranteed payments go here too.\n- **Interest and dividends: Schedule B.** They join the owner's own bank interest and dividends.\n- **Capital gains and losses: Schedule D.** They are netted with the owner's other sales.\n- **Charitable contributions: Schedule A.** The entity cannot deduct them. The owner can, subject to the owner's limits, and generally only by itemizing.\n\nThe reason for keeping items apart is that each schedule applies a rule that depends on the owner: a rate, a limit, or a netting. One owner may have capital losses to use against the gain. Another may not itemize and gets little or nothing for the contribution.\n\nDistributions appear on the K-1 as well, and they go on none of these schedules. They reduce basis.\n\nA trap to watch for on the exam is to net everything into one number and put it on Schedule E. Another is to deduct the contribution from the business income because the business wrote the check.",
           "followups": [
             "Which K-1 items need a separate form first?",
-            "Why isn't business income reported on Schedule C?",
-            "Where does tax-exempt interest from a K-1 go?"
+            "Where does tax-exempt interest go?",
+            "Is ordinary business income also self-employment income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example.v2",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example.v3",
           "preset": "card-example",
-          "text": "Ben owns half of Cub Co., an S corporation, and itemizes. The K-1 shows $40,000 of business income (**Schedule E, Part II**), $2,000 of interest (**Schedule B**), a $5,000 capital loss (**Schedule D**), and $1,500 of charity (**Schedule A**). Ben does not net them into $35,500, since each keeps its own tax treatment.",
+          "text": "Ben owns half of Cub Co., an S corporation. The K-1 shows Ben's shares. Ben itemizes.\n\n1. **Ordinary business income of $40,000:** Schedule E, Part II.\n2. **Interest of $2,000:** Schedule B, with Ben's bank interest.\n3. **Long-term capital loss of $5,000:** Schedule D. Ben sold stock at a $6,000 long-term gain this year, so the loss offsets most of it and leaves $1,000.\n4. **Charitable contributions of $1,500:** Schedule A, with Ben's own gifts.\n5. **Distribution of $10,000:** none of these schedules. It reduces Ben's stock basis.\n\nBen does not net the items to $40,000 + $2,000 - $5,000 - $1,500 = $35,500. Each keeps its own treatment.\n\n**Change one fact.** Ben takes the standard deduction, so Schedule A is not used. Someone who does not itemize may deduct only a small amount of cash gifts (up to $1,000 for 2026, or $2,000 on a joint return). The rest is lost, and none of it can be moved to Schedule E to save it. Another shareholder with the same K-1 who itemizes would use Schedule A. That difference is why the item is stated separately.",
           "followups": [
-            "What if Ben also received a distribution?",
+            "What if Ben had no other capital gains?",
             "Does Ben owe self-employment tax on the $40,000?",
             "Where would a Section 179 deduction go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters.v2",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each schedule applies its own rate or limit, so a misplaced item changes the tax. Put a $10,000 long-term capital gain on Schedule E with the business income, and an owner in the 24% bracket pays $2,400 instead of $1,500 at the 15% rate.\n\nMistakes run the other way too. A charitable gift subtracted from business income on Schedule E escapes the limits on Schedule A, and a capital loss put there escapes the $3,000 cap. Either one understates the tax. The IRS gets its own copy of every K-1, item by item, so the owner is likely to hear about it.",
+          "text": "Each schedule applies its own rate or limit, so an item in the wrong place is taxed under the wrong rule. The total income on the return may still look right.\n\nSuppose Ava is in the 24% bracket, and a K-1 from Panda Partners shows three items: $50,000 of business income, a $10,000 long-term capital gain, and a $6,000 charitable contribution of property. Ava takes the standard deduction. The preparer enters one figure on Schedule E: $50,000 + $10,000 - $6,000 = $54,000.\n\n- **The gain is taxed too heavily.** At 24% it costs $2,400. On Schedule D at 15%, it would cost $1,500. Ava overpays $900.\n- **The contribution is deducted when it should not be.** It belongs on Schedule A, which Ava does not use, and the small deduction for people who do not itemize is only for cash. The entry saves $1,440 that Ava is not entitled to.\n\nOne error hurts Ava and the other hurts the government. They do not cancel, and both are visible, because the IRS receives the same K-1 line by line. Ava may get a notice that the reported items do not match and will have to amend.\n\nWorking down the K-1 one line at a time, and asking which schedule the item would use if Ava had earned or spent it alone, prevents both.",
           "followups": [
-            "What are the most common separately stated items?",
-            "Do passive activity rules apply to K-1 income?",
-            "Which K-1 items go on Form 4797?"
+            "Why are some items separately stated at all?",
+            "How does the K-1 help compute the QBI deduction?",
+            "Are K-1 losses limited before they reach Schedule E?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-plain": 1,
-        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example": 2,
-        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters": 2
+        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example": 3,
+        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters": 3,
+        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "b579526eda56",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some items on a K-1 are not ready to be taxed or deducted. They are raw ingredients that need one more step, and the step depends on the owner, not the business.\n\nA gain on business property has to be netted with the owner's other gains and losses of the same kind. An immediate write-off of equipment has limits that each owner must meet. Tax paid to another country can become a credit, but only up to a limit. A form does the work for each one, and the result then moves on to the usual schedule.",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some K-1 items cannot go straight to a schedule, because the owner has to do a computation first. The form does that work, and the result then moves on.\n\n- **Section 1231 gains and losses: Form 4797.** All of the owner's §1231 items for the year are netted there, from every business and every K-1. A net gain goes to Schedule D as long-term capital gain, unless the five-year lookback makes some of it ordinary. A net loss is ordinary and never reaches Schedule D.\n- **Section 179 deduction: Form 4562.** The entity has already applied its own limits. The owner must apply them again, after adding the §179 deductions from other businesses. The allowed amount goes to Schedule E.\n- **Foreign taxes: Form 1116.** The owner may take a credit, up to the form's limit. The alternative is an itemized deduction on Schedule A.\n\nFor foreign taxes, the credit is usually better. A credit cuts tax dollar for dollar. A deduction saves only the owner's tax rate, and nothing at all for someone who does not itemize.\n\nWhat these have in common is that the answer depends on facts the entity does not know. It cannot see the owner's other §1231 losses, other §179 deductions, or foreign income.\n\nOn the exam, \"where is it first reported?\" means the form, not the final schedule. For the QBI information on a K-1, the matching form is 8995 or 8995-A.",
           "followups": [
-            "Why does Section 179 have a limit at the owner level?",
             "What happens to a net Section 1231 loss?",
-            "Should foreign taxes be a credit or a deduction?"
+            "Which K-1 items go directly to a schedule?",
+            "Which QBI amounts does a K-1 supply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-example.v2",
           "preset": "card-example",
-          "text": "Sam is a partner in Polar Partners. The K-1 shows an $8,000 Section 1231 gain, a $20,000 Section 179 deduction, and $900 of foreign taxes paid.\n\n- **Form 4797:** Sam has no other Section 1231 items and no such losses in the past five years, so the $8,000 net gain moves to Schedule D as a long-term capital gain.\n- **Form 4562:** the $20,000 is added to any Section 179 deduction from Sam's other businesses and tested against the limits. The allowed amount goes to Schedule E.\n- **Form 1116:** Sam figures a credit for the $900, up to the form's limit.",
+          "text": "Sam is a partner in Polar Partners. The K-1 shows an $8,000 §1231 gain, a $20,000 §179 deduction, and $900 of foreign taxes paid.\n\n1. **Form 4797.** Sam has no other §1231 items this year and no §1231 losses in the past five years. The $8,000 net gain moves to Schedule D as a long-term capital gain.\n2. **Form 4562.** Sam adds the $20,000 to any §179 deduction from other businesses and tests the total against the owner's limits. All of it is allowed here, and it goes to Schedule E.\n3. **Form 1116.** Sam figures a credit for the $900. If the limit allows all of it, Sam's tax falls by $900.\n\n**Change one fact.** Sam's own business sold a machine this year at a $12,000 §1231 loss. On Form 4797, the $8,000 gain and the $12,000 loss net to a $4,000 loss. It is an ordinary loss, deductible in full, and nothing goes to Schedule D. Sam's K-1 is exactly the same, so the partnership could not have reported this result for Sam.",
           "followups": [
-            "What if Sam also had a Section 1231 loss?",
-            "How would past Section 1231 losses change this?",
-            "Where would Sam's share of ordinary income go?"
+            "What if Sam had a Section 1231 loss three years ago?",
+            "Where would Sam's share of ordinary income go?",
+            "What if Sam deducted the foreign taxes instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters.v2",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters.v3",
           "preset": "card-matters",
-          "text": "Skip the form and you skip a test. Section 179 from two businesses can look fine on each K-1, but Form 4562 applies the owner's limit. $900 of foreign taxes credited on Form 1116 cuts tax by up to $900. Deducted on Schedule A, it saves $216 at 24%, or nothing without itemizing.",
+          "text": "Each of these forms contains a test. If the item is entered on a schedule directly, the test is skipped, and the return can look perfectly tidy.\n\n**Section 179.** Dana is a partner in two firms, and each K-1 passes through a large §179 deduction. Each firm stayed within its own limits. Added together, the two may exceed what Dana is allowed. Form 4562 is the only place where they meet. If the preparer carries both straight to Schedule E, Dana deducts too much and owes the difference with interest.\n\n**Foreign taxes.** Dana's K-1 also shows $900 of foreign taxes. Claimed on Form 1116, they can cut tax by $900. Entered on Schedule A in the 24% bracket, they save $216. If Dana takes the standard deduction, they save nothing. The government is paid in full either way, so no notice will ever point out the lost $684 or $900.\n\n**Section 1231.** A gain sent straight to Schedule D skips the netting and the lookback, and part of it may be taxed at 15% when it should be ordinary income.\n\nThe first and third errors hurt the government and come back later. The second hurts only the taxpayer, quietly. A preparer should have the form open before typing the amount.",
           "followups": [
-            "What information does a K-1 give for the QBI deduction?",
-            "Why does netting happen on Form 4797?",
-            "Where do K-1 capital gains go?"
+            "What does the five-year lookback do?",
+            "Why does the owner need separate Section 179 limits?",
+            "Does interest on the K-1 need its own form?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.k-1-items-to-forms.card-plain": 1,
-        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-example": 1,
-        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters": 2
+        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-example": 2,
+        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters": 3,
+        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "ce51214a5a31",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Interest from a city's bonds is free of federal income tax, and it stays free when a partnership or S corporation earns it for you. You still show it on your return, on line 2a, but it adds nothing to taxable income.\n\nThe basis part protects that promise. The interest makes your share of the business worth $3,000 more. If your recorded investment stayed the same, that extra value would look like profit on the day you sold, and you would be taxed on it after all. Raising basis by $3,000 makes the exemption last for good.",
-          "followups": [
-            "Which other K-1 items increase basis?",
-            "What if the entity distributes the interest in cash?",
-            "Where on Form 1040 does this interest go?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-example.v1",
-          "preset": "card-example",
-          "text": "Ava pays $20,000 for an interest in Panda Partners. In Year 1, the only thing on Ava's K-1 is $5,000 of municipal bond interest, and the partnership pays nothing out.\n\nAva reports the $5,000 as tax-exempt interest and owes no tax on it. Basis becomes $20,000 + $5,000 = $25,000.\n\nIn Year 2, Ava sells the interest for $25,000. The gain is $25,000 - $25,000 = **$0**.\n\nWith basis left at $20,000, Ava would report a $5,000 gain, which is the same tax-free interest, now taxed.",
-          "followups": [
-            "What if the partnership had distributed the $5,000?",
-            "Does taxable interest raise basis the same way?",
-            "Would an S corporation shareholder get the same result?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters.v2",
-          "preset": "card-matters",
-          "text": "The mistake hides for years. $3,000 a year for ten years, never added to basis, leaves basis $30,000 too low: $4,500 of extra tax at 15% on a sale. Low basis can also block loss deductions. Still report the interest, since it affects other computations, such as taxing Social Security.",
+          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Municipal bond interest is free of federal income tax, and it stays free when a partnership or S corporation earns it for an owner. The return has to do two things to keep that promise.\n\n**This year: report it without taxing it.** The $3,000 goes on Form 1040, line 2a, the line for tax-exempt interest. It is not added to taxable income. It still has to be shown, because other computations use it, such as how much of a person's Social Security benefits is taxable.\n\n**Later: increase basis.** The interest makes the owner's share of the business worth $3,000 more. If basis stayed the same, that added value would come out as gain when the interest was sold, and the exemption would turn out to be only a delay. Raising basis by $3,000 makes it permanent.\n\nThe higher basis also allows more. It can absorb a loss, and it lets the entity distribute the cash without tax.\n\nThe rule is the same for partners and for S corporation shareholders. It is an exception to a pattern people expect, that only *taxed* income raises basis.\n\nThe reverse holds as well. Costs that can be neither deducted nor capitalized, such as those connected with the tax-exempt income, reduce basis.\n\nOn the exam, the item may appear in a basis question. The trap is to leave it out because \"it isn't taxable.\" Taxable or not, income that belongs to the owner increases basis.",
           "followups": [
             "How do distributions change basis?",
-            "Which K-1 items are not taxed at all?",
-            "Is municipal bond interest part of QBI?"
+            "Is this interest part of qualified business income?",
+            "Which entity types pass this interest through?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-example.v2",
+          "preset": "card-example",
+          "text": "Ava pays $20,000 for an interest in Panda Partners. In Year 1, the only item on Ava's K-1 is $5,000 of municipal bond interest. The partnership distributes nothing.\n\n1. **Form 1040.** Ava shows the $5,000 on line 2a. It adds **$0** to taxable income.\n2. **Basis.** $20,000 + $5,000 = **$25,000**.\n3. **Sale in Year 2.** Ava sells the interest for $25,000, since the partnership now holds $5,000 more. The gain is $25,000 - $25,000 = **$0**.\n\nIf basis had been left at $20,000, Ava would report a $5,000 gain. That gain would be the same tax-free interest, taxed after all.\n\n**Change one fact.** The partnership distributes the $5,000 to Ava in Year 1. Basis goes up by $5,000 for the interest and down by $5,000 for the cash, and ends at $20,000. The distribution is not taxed. The interest in Panda is again worth $20,000, so a sale at that price gives no gain. Ava has $5,000 of tax-free cash in either case, now or at the sale.",
+          "followups": [
+            "What if the K-1 had shown taxable interest instead?",
+            "Would an S corporation shareholder get the same result?",
+            "What if Ava's basis had started at zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The basis increase has no effect on this year's tax, which is exactly why it is forgotten. The mistake waits for the year the owner sells.\n\nSuppose Riley's K-1 from Grizzly Partners shows $3,000 of municipal bond interest every year. Riley's preparer reports it on line 2a, correctly, and never touches the basis schedule. After ten years Riley sells.\n\n- **Basis is too low by** 10 × $3,000 = $30,000.\n- **Gain is too high by** the same $30,000.\n- **Extra tax at 15%:** $4,500.\n\nRiley has paid tax on interest that the law made exempt. The IRS will not point it out, because it does not know Riley's basis.\n\nThe low basis can do harm earlier. If the partnership has a bad year and Riley's share of the loss is $20,000, a basis understated by that much can make the loss look too large. It is suspended for no reason.\n\nLeaving the interest off the return entirely is the other mistake. It seems harmless, since nothing is taxed. But if Riley receives Social Security, the interest counts in finding how much of the benefits is taxable, so omitting it can understate tax this year.",
+          "followups": [
+            "What other items increase an owner's basis?",
+            "Do limits on losses depend on basis?",
+            "Where does taxable interest on a K-1 go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-plain": 1,
-        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-example": 1,
-        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters": 2
+        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-example": 2,
+        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters": 3,
+        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "ca77f8ba84d7",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The QBI deduction lets an owner skip tax on part of the profit a business makes, so it needs an honest figure for that profit. Schedule C is not quite it. Three costs exist only because the business does, yet they are deducted elsewhere, on Schedule 1: half of the self-employment tax, the owner's health insurance, and the owner's retirement contribution.\n\nThose dollars have already come out of the owner's taxable income once. Leaving them inside QBI would give a second deduction on money that is no longer being taxed. So they come off first, and 20% is figured on what remains.",
+          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Qualified business income is meant to measure what the business really earned for its owner. Schedule C comes close but leaves out three costs. They exist only because of the business, yet the tax return puts them on Schedule 1:\n\n- **Half of self-employment tax.** It is charged on the business's profit.\n- **Self-employed health insurance.** For an employee, an employer's plan would be a business cost.\n- **Contributions to a SEP, SIMPLE, or other qualified plan** for the owner. Again, an employer would deduct them.\n\nThese amounts have already reduced the owner's taxable income. If they stayed inside QBI, the 20% deduction would be figured on income that is not being taxed. So each one comes off, to the extent it belongs to the business. An owner with several businesses divides them in proportion to the income from each.\n\nWhat stays in: ordinary personal deductions, such as the standard deduction, do not reduce QBI. They have nothing to do with the business.\n\nQBI is not the deduction. The deduction is generally 20% of QBI, limited to 20% of taxable income before the deduction (reduced by net capital gain). Above an income threshold, more limits apply.\n\nThe K-1 has the same weakness as Schedule C. A partner who pays self-employment tax or contributes to a SEP because of partnership income must also reduce the QBI shown there.\n\nOn the exam, look for \"Schedule 1 adjustments\" near a sole proprietor's profit. They are rarely just decoration.",
           "followups": [
-            "What if the owner has two businesses?",
             "Are guaranteed payments part of QBI?",
-            "What limits the QBI deduction besides 20% of QBI?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Start with net profit from Schedule C:** $80,000.\n2. **Take off half of self-employment tax:** $80,000 - $5,650 = $74,350.\n3. **Take off the owner's health insurance:** $74,350 - $4,350 = $70,000.\n4. **Take off the SEP contribution:** $70,000 - $10,000 = **$60,000** of QBI.\n\nIf the owner's taxable income is below the threshold, the QBI deduction is then 20% × $60,000 = $12,000, or 20% of taxable income before the deduction if that is less.\n\nThe slip is to stop at step 1 and take 20% of $80,000, or $16,000. Nothing on Schedule C warns you, since the three deductions sit on Schedule 1.",
-          "followups": [
-            "Why is only half of self-employment tax deducted?",
-            "Do the owner's itemized deductions reduce QBI too?",
-            "How does a K-1 show the owner's QBI?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-matters.v1",
-          "preset": "card-matters",
-          "text": "An owner who uses the $80,000 straight from Schedule C claims a $16,000 deduction instead of $12,000. In the 22% bracket, the extra $4,000 saves $880 that is not theirs, and the IRS can take it back with interest and perhaps a penalty.\n\nIt repeats every year, because the same three deductions come back each year, and the bigger the retirement contribution, the bigger the error. It also changes a decision: a $10,000 SEP contribution lowers the QBI deduction by up to $2,000, so it cuts taxable income by about $8,000 rather than the full $10,000.",
-          "followups": [
-            "Where on the return are these three deductions taken?",
-            "Does reasonable compensation from an S corporation count as QBI?",
+            "What if the owner runs two businesses?",
             "Which form figures the QBI deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Start with Schedule C net profit:** **$80,000**.\n2. **Subtract half of self-employment tax.** It arises from this profit: $80,000 - $5,650 = $74,350.\n3. **Subtract the owner's health insurance.** $74,350 - $4,350 = $70,000.\n4. **Subtract the SEP contribution.** $70,000 - $10,000 = **$60,000** of QBI.\n5. **If the deduction is asked for,** and taxable income is below the threshold, take 20% × $60,000 = $12,000, or 20% of taxable income before the deduction if that is less.\n\nA shorter way is to add the three first: $5,650 + $4,350 + $10,000 = $20,000, and $80,000 - $20,000 = $60,000.\n\nAn easy mistake is to stop at step 1 and take 20% of $80,000 = **$16,000**, which is $4,000 too much. Another is to subtract the whole self-employment tax, $11,300, instead of half. That gives QBI of $54,350, which is too low.",
+          "followups": [
+            "What if only part of the SEP related to this business?",
+            "Do itemized deductions reduce QBI too?",
+            "How would interest income on a business account be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The QBI deduction gives business owners a tax break on income that is taxed on their own returns. Counting dollars that already escaped tax would give the break twice.\n\nSuppose Mira is the owner on the card, in the 22% bracket. The preparer takes QBI straight from Schedule C.\n\n- **As filed:** a deduction of 20% × $80,000 = $16,000.\n- **Correctly:** 20% × $60,000 = $12,000.\n\nThe extra $4,000 saves Mira 22% × $4,000 = $880 that is not owed to Mira. The same three deductions come back every year, so over four years the bill is $3,520, with interest and perhaps a penalty.\n\nPlanning suffers as well. Mira is thinking of adding $10,000 to the SEP and asks what it will save. The simple answer is 22% × $10,000 = $2,200. But the contribution also cuts QBI by $10,000 and the QBI deduction by $2,000. Taxable income really falls by $8,000, so the saving is $1,760. It may still be a good idea. Mira should just decide with the right number, and an adviser who forgets this link will promise $440 too much.",
+          "followups": [
+            "Where on the return are the three deductions taken?",
+            "Does an S corporation owner's salary count as QBI?",
+            "What information on a K-1 is used for QBI?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-plain": 1,
-        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps": 1,
-        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-matters": 1
+        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps": 3,
+        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-matters": 2,
+        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "2694a26de520",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A guaranteed payment works a lot like a salary: the partner gets it no matter how the business does. The partnership treats it as a cost, so it comes out before anyone looks at profit or loss.\n\nThis partnership made $30,000 but promised one partner $50,000. After paying, it is $20,000 in the red, and the partners share that loss. The partner who was paid therefore wears two hats, with $50,000 of income as the person who was paid, and 40% of the loss as an owner of the business that paid it.",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A guaranteed payment under §707(c) is owed to a partner for services or for the use of capital, whatever the partnership earns. It works much like a salary or interest, so it is treated as a cost of the business before profit is measured.\n\n**At the partnership.** The $50,000 is deducted in computing ordinary business income. (If it were for something that must be capitalized, such as help in building an asset, it would not be deducted at once.) $30,000 of income becomes a $20,000 loss.\n\n**At the partner.** This partner now has two separate items:\n\n- **$50,000 of ordinary income** for being paid.\n- **40% of the $20,000 loss,** $8,000, for being an owner.\n\nThe two are reported separately because they follow different rules. The payment is taxed in full. If it is for services, it is also self-employment income, even for a limited partner. The loss must clear the basis, at-risk, and passive activity limits before it can be used. The two also differ for the QBI deduction: the share of the loss counts in QBI, and a guaranteed payment never does.\n\nThe other partners share the remaining $12,000 of the loss, though the business earned $30,000 before paying their colleague.\n\nOn the exam, the order is everything. Deduct the payment first, then divide what is left. Dividing the $30,000 first is the standard wrong answer.",
           "followups": [
-            "Is a guaranteed payment self-employment income?",
-            "What makes a payment guaranteed?",
-            "Who reports the rest of the loss?"
+            "When does the partner report the guaranteed payment?",
+            "What if the payment were for the use of capital?",
+            "How do the other partners' losses affect their basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps.v1",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Deduct the payment at the partnership.** $30,000 - $50,000 = -$20,000, an ordinary loss.\n2. **Take the partner's share of the loss.** 40% × $20,000 = **$8,000 loss**.\n3. **Report the payment itself.** The partner has **$50,000** of guaranteed payment income.\n\nTo check, add up all the partners. This one nets $50,000 - $8,000 = $42,000, and the others share a loss of 60% × $20,000 = $12,000. Together that is $42,000 - $12,000 = $30,000, the income before the payment.\n\nThe slip is to take 40% of the $30,000 profit first and report $12,000 of income beside the $50,000.",
+          "text": "1. **Deduct the payment at the partnership.** $30,000 of income is less than the $50,000 payment: $50,000 - $30,000 = a **$20,000 ordinary loss**.\n2. **Take the partner's share of the loss.** 40% × $20,000 = **$8,000 loss**.\n3. **Report the payment.** The partner has **$50,000** of guaranteed payment income, not reduced by the loss.\n4. **Check the total.** This partner nets $50,000 - $8,000 = $42,000. The others share 60% × $20,000 = $12,000 of loss. $42,000 - $12,000 = $30,000, the income before the payment.\n\nIf the partnership had earned $80,000, step 1 would leave $30,000 of income, and the partner would report $50,000 plus 40% × $30,000 = $12,000.\n\nAn easy mistake is to divide first: 40% × $30,000 = $12,000 of income beside the $50,000, or **$62,000** in all. That is $20,000 too much, and the partnership's deduction has disappeared. Another is to net the two and report a single **$42,000**, which skips the loss limits.",
           "followups": [
-            "What if the payment were for a capital item?",
-            "Can the partner always deduct the $8,000 loss?",
-            "What if partnership income were $80,000 instead?"
+            "What if the partner's basis were only $5,000?",
+            "Is the whole $50,000 self-employment income?",
+            "Which schedule reports both amounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-matters.v2",
           "preset": "card-matters",
-          "text": "The partner cannot simply report $42,000 and move on. The $50,000 is taxed now, whatever happens. The $8,000 loss must first pass the basis, at-risk, and passive activity limits, and any part that fails is suspended. The two also part ways for the QBI deduction, since a guaranteed payment is not qualified business income.\n\nThe other partners feel it as well. Their business earned $30,000, yet they report a $12,000 loss and may see no cash, because one partner was paid first. Anyone about to sign a partnership agreement should know that a fixed payment to one partner is paid for by all of them.",
+          "text": "A partner who works in the business needs steady pay, even in a slow year. The guaranteed payment fills that need. It also shifts results among the partners in a way that surprises them.\n\nSuppose Ben is this 40% partner, and Ava and Kai hold the other 60%. The business earned $30,000 before Ben was paid.\n\n- **Ava and Kai** expected to share a profit. Instead they report a $12,000 loss and may receive no cash. They agreed to a fixed payment without asking what would happen in a slow year.\n- **Ben** reports $50,000 of income. If Ben does have basis for the loss, $8,000 comes off. If not, it is suspended.\n\nSuppose Ben's basis is $3,000. A preparer who nets the two amounts reports $42,000. The correct income is $50,000 - $3,000 = $47,000, with $5,000 of loss suspended. At 24%, the return is short by 24% × $5,000 = $1,200.\n\nIf the payment is for services, leaving it off Schedule SE is costlier still. Self-employment tax on $50,000 is about $7,065. The K-1 lists the payment, the loss, and self-employment earnings on separate lines. Each has its own place on Ben's return.",
           "followups": [
-            "Does the loss reduce the partner's basis?",
-            "How do limited partners treat guaranteed payments?",
-            "When is the guaranteed payment reported?"
+            "Can a guaranteed payment count as QBI?",
+            "What are the loss limits, in order?",
+            "Does a limited partner pay self-employment tax on this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-plain": 1,
-        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps": 1,
-        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-matters": 1
+        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps": 3,
+        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-matters": 2,
+        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "5fbc1a70871d",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Self-employed people pay Social Security and Medicare tax on business earnings. A sole proprietor and a general partner run the business, so their profit counts. A limited partner counts only guaranteed payments for services. An S corporation owner who works there gets wages through payroll, and leftover profit does not count.",
+          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Self-employment tax falls on income from carrying on a business. The rule for each owner follows from how much that owner is presumed to work in it.\n\n- **Sole proprietor, or owner of a disregarded LLC.** The owner *is* the business, so all of the net profit on Schedule C counts.\n- **General partner.** General partners run the partnership, so the distributive share of ordinary business income counts, and guaranteed payments are added to it.\n- **Limited partner.** Presumed to be an investor. The share of profit stays out, but guaranteed payments for services count, because they are pay for work. If the partner plays a significant role in running the business, courts may treat the whole share as self-employment income.\n- **S corporation shareholder.** Never self-employment income on the flow-through share. The corporation is a separate employer, and a shareholder who works for it must be paid reasonable wages, with payroll taxes withheld.\n\nSo no owner who works escapes these taxes entirely. The S corporation shareholder pays through payroll and the others through Schedule SE. What differs is whether the *profit beyond pay for work* is reached. For a proprietor or a general partner it is. For an S corporation shareholder it is not.\n\nRent, interest, dividends, and capital gains that pass through on a K-1 are generally not self-employment income for any of them.\n\nOn the exam, name the owner's type first. The dollar amounts come after.",
           "followups": [
-            "What if a limited partner helps run the business?",
-            "What counts as reasonable compensation?",
-            "Does an LLC's single owner pay this tax?"
+            "What makes a limited partner more than an investor?",
+            "How do spouses who share a business pay this tax?",
+            "What happens if S corporation wages are too low?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-example.v2",
           "preset": "card-example",
-          "text": "Riley's K-1 from Kodiak Partners shows a $40,000 share of ordinary business income and a $10,000 guaranteed payment for keeping the books.\n\n- **As a limited partner** with no significant role in running the business, Riley has $10,000 of self-employment income: the payment for services only.\n- **As a general partner**, Riley would have $40,000 + $10,000 = $50,000.\n\nNow suppose that Kodiak were an S corporation. Riley's share of its profit would not be self-employment income at all, but the bookkeeping would have to be paid as wages on a W-2, at a reasonable amount, with payroll taxes withheld.",
+          "text": "Riley's K-1 from Kodiak Partners shows a $40,000 share of ordinary business income and a $10,000 guaranteed payment for keeping the books.\n\n1. **If Riley is a limited partner** with no significant role in running the business, only the payment for services counts: **$10,000**.\n2. **If Riley is a general partner,** both count: $40,000 + $10,000 = **$50,000**.\n\nThe tax on each, with the 92.35% factor and the 15.3% rate, is about $1,413 for the limited partner and $7,065 for the general partner. Both pay income tax on the full $50,000.\n\n**Change one fact.** Kodiak is an S corporation, and Riley owns stock and keeps the books. Riley's $40,000 share of profit is not self-employment income. But the bookkeeping cannot be paid with a guaranteed payment or left unpaid. Kodiak must pay Riley a reasonable wage on a W-2 and withhold payroll taxes. If $10,000 is reasonable, the payroll taxes on it come to 15.3% × $10,000 = $1,530, half from Riley and half from Kodiak.",
           "followups": [
-            "What percentage of self-employment income is actually taxed?",
             "What if Riley began managing the partnership?",
-            "Are guaranteed payments for capital treated the same way?"
+            "What if the payment were for the use of capital?",
+            "How would a sole proprietor with $50,000 be treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-matters.v2",
           "preset": "card-matters",
-          "text": "The same $50,000 of profit can carry about $7,065 of self-employment tax or none ($50,000 × 92.35% × 15.3%), depending only on who the owner is. A general partner who reports the K-1 income on Schedule E and forgets Schedule SE will get a bill for all of it.\n\nThe gap also tempts S corporation owners to pay themselves a token salary and take the rest as distributions. When the IRS challenges that, it treats the distributions as wages, and the corporation and the owner owe the payroll taxes they skipped, plus interest and penalties.",
+          "text": "Two owners can earn the same profit and pay very different employment taxes. On $50,000, self-employment tax is $50,000 × 92.35% × 15.3% = about $7,065, or it is nothing, and the owner's type decides.\n\n**The missed Schedule SE.** Dana, a general partner, reports $50,000 from a K-1 on Schedule E. Rents and S corporation income go on that schedule too, and they bear no self-employment tax, so nothing seems to be missing. Dana owes $7,065 with interest once the IRS compares the K-1 with the return.\n\n**The token salary.** Sam owns all of an S corporation that earns $150,000 before Sam's pay. Sam works full time, takes a wage of only $10,000, and receives most of the rest as distributions. If a reasonable wage is $80,000, the IRS can treat $70,000 of the distributions as wages. Payroll tax on that is 15.3% × $70,000 = $10,710, plus interest and penalties, owed by the company and Sam.\n\n**The overcharged investor.** A limited partner who only invested may be billed by a careless preparer for tax on the whole share.\n\nEach case begins with a schedule filled in before anyone asked what kind of owner this was. The entity's return and the partnership agreement answer that question.",
           "followups": [
-            "How are distributions recharacterized as wages?",
-            "Do both spouses pay this tax on a joint business?",
-            "Is rental income self-employment income?"
+            "What counts as reasonable compensation?",
+            "Is a disregarded LLC's rental income subject to this tax?",
+            "Can part of self-employment tax be deducted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.se-income-by-owner-type.card-plain": 2,
-        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-example": 1,
-        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-matters": 1
+        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-example": 2,
+        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-matters": 2,
+        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "1152351f8ba6",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A partner does not report partnership items as they happen. The partnership finishes its year, adds everything up, and sends one K-1, and the partner puts the whole K-1 on the return for the year in which that partnership year ended.\n\nA payment made in November looks like it belongs to Year 1, because that is when the money arrived. But it belongs to a partnership year that does not finish until January 31, Year 2. The partner's return for Year 2 is the first one that covers that date, so the payment waits until then.",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Partners do not report partnership items as they happen. The partnership finishes its year, adds everything up, and issues one K-1. The partner puts that whole K-1 on the return for the tax year in which the *partnership's* year ends.\n\nHere the partnership year runs from February 1, Year 1, through January 31, Year 2. A payment in November of Year 1 falls inside it. The year ends on January 31, Year 2, so the partner reports the payment on the Year 2 return, even though the cash arrived in Year 1.\n\nGuaranteed payments are the interesting case because they look like a salary. An employee paid in November reports the wage that year. A partner is not an employee, and the payment is part of the partnership's results, so the partnership's calendar controls. The partnership's deduction falls in the same partnership year, so the income and the deduction match.\n\nOrdinary income, separately stated items, and guaranteed payments all follow this rule. With a partnership on the calendar year, the question never comes up, since both years end on December 31.\n\nThere is one exception. If a partner's *entire* interest ends, the partnership's year closes for that partner on that date.\n\nOn the exam, underline the date the partnership's year ends. The date of the payment is there to distract you.",
           "followups": [
-            "Does the same rule cover the partner's profit share?",
-            "Why would a partnership have a January year end?",
-            "What if the partner leaves before the year ends?"
+            "Which tax year must a partnership generally use?",
+            "What if this partner sold out in December of Year 1?",
+            "When are distributions during the year taken into account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Partners has a tax year that ends March 31. Dana, a calendar-year partner, receives a $4,000 guaranteed payment every month.\n\nFrom April through December of Year 1, Dana is paid 9 × $4,000 = $36,000, and from January through March of Year 2, another 3 × $4,000 = $12,000. All **$48,000** belongs to the partnership year that ends March 31, Year 2, so all of it goes on Dana's **Year 2** return.\n\nDana's Year 1 return has guaranteed payments too, but those of the partnership year that ended March 31, Year 1.",
+          "text": "Kodiak Partners has a tax year that ends March 31. Dana, a calendar-year partner, receives a $4,000 guaranteed payment every month.\n\n1. **Mark the partnership year.** April 1, Year 1, through March 31, Year 2.\n2. **Add the payments in it.** April through December of Year 1 is 9 × $4,000 = $36,000. January through March of Year 2 is 3 × $4,000 = $12,000. Total: **$48,000**.\n3. **Find the return.** The partnership year ends in Year 2, so all $48,000 goes on Dana's **Year 2** return.\n\nDana's Year 1 return includes the guaranteed payments for the partnership year that ended March 31, Year 1.\n\n**Change one fact.** Dana sells the *entire* interest on December 31, Year 1. The partnership's year closes for Dana that day. The $36,000 for April through December of Year 1 now goes on the Year 1 return, beside the payments for the partnership year that ended in March of Year 1. If Dana had been paid $4,000 a month in that year too, the Year 1 return would show $48,000 + $36,000 = $84,000.",
           "followups": [
-            "What if Dana sold the whole interest in October?",
-            "When does the partnership deduct the payments?",
-            "Which schedules will Dana use for this income?"
+            "What if Dana sold only half of the interest?",
+            "When does the partnership deduct these payments?",
+            "Does Dana's share of profit follow the same timing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "A partner who goes by the bank statement reports the November payment in Year 1 and pays the tax a year too early. Then the K-1 for the year ended January 31, Year 2, arrives with the same payment on it. Report it again, and it is taxed twice; leave it off, and the Year 2 return no longer matches the K-1 that the IRS has.\n\nThe delay also calls for planning. The cash came in Year 1, but the tax on it comes with the Year 2 return, so a partner who has spent the money by then has to find the tax elsewhere.",
+          "text": "Partners and their partnership need to use the same calendar for the same item. Otherwise the partnership could deduct a payment in one year while the partner reported it in another, and the IRS could not match the two.\n\nSuppose Alex receives this November payment, $30,000, and reports it in Year 1, because it is in the bank statement. In Year 2, the K-1 for the year ended January 31 arrives, with the same $30,000 on it. Alex now has two bad choices:\n\n- **Report it again.** The $30,000 is taxed twice. At 24%, that is $7,200 too much unless Alex amends the Year 1 return.\n- **Leave it off.** The Year 2 return does not match the K-1, and a notice follows.\n\nReporting it correctly gives Alex a deferral. The cash came in November of Year 1, and the tax is due with the Year 2 return, in April of Year 3. That helps only if the money is still there. Nothing is withheld from a guaranteed payment, so Alex should set some aside and include it in Year 2's estimated payments.\n\nA new partner coming from a job is the most likely to get this wrong, because a wage has always been taxed in the year it was paid.",
           "followups": [
-            "Are distributions reported on the same schedule?",
             "What limits a partnership's choice of year end?",
-            "Do S corporation shareholders have the same timing rule?"
+            "Is the guaranteed payment also self-employment income?",
+            "Do S corporation shareholders follow the same timing rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-plain": 1,
-        "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-example": 1,
-        "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-matters": 1
+        "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-example": 2,
+        "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-matters": 2,
+        "reg-pass-through-entity-reporting.guaranteed-payment-timing.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "9f175abc609c",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.required-tax-years.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Owners pay tax on business profit in the year the business's year ends, so a chosen year end could push tax off. So the law ties the entity's year to its owners'. S corporations use the calendar year, and partnerships follow their majority partners. An elected fiscal year allows at most three months' deferral, with a payment.",
+          "id": "reg-pass-through-entity-reporting.required-tax-years.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Owners report an entity's income in the year the *entity's* year ends. If an entity could choose any year end, a calendar-year owner would choose January 31. Income earned from February through December would then go on the next year's return, and most of the tax would be put off by a year. The required tax years take that choice away.\n\n- **S corporation.** Its shareholders are mostly individuals on the calendar year, so it generally uses the calendar year too.\n- **Partnership.** Its partners may be individuals or companies with different years. It generally uses the year of its *majority* partners, those who together own more than half and share the same year. When the majority changes, the partnership's year may have to follow.\n\n**The election.** Under §444, either one may choose a fiscal year, with two conditions. The deferral may be no longer than three months, so an entity that would otherwise use the calendar year can choose a year ending in September, October, or November. And the entity must make a required payment, which roughly takes back the benefit of the deferral.\n\nThe largest single partner does not control the result. A 40% partner with a June year end loses to several smaller partners on the calendar year who total 60%.\n\nAn exam question may ask only for the general rule. Unless it mentions an election or a business purpose for another year, the S corporation's answer is the calendar year.",
           "followups": [
-            "Which year ends give a three-month deferral or less?",
-            "When do partners report a fiscal-year partnership's income?",
-            "What happens when a partner leaves midyear?"
+            "When does a partner report a fiscal-year partnership's income?",
+            "What happens when a partner's whole interest ends?",
+            "Could an S corporation use a June 30 year end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.required-tax-years.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.required-tax-years.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Partners has three partners. Ava and Ben own 30% each and use the calendar year. Panda Industries owns 40% and has a June 30 year end.\n\nAva and Ben together hold 60%, a majority with the same year, so Grizzly's required year is the **calendar year**, even though Panda is the largest single partner.\n\nGrizzly would like a fiscal year. It may elect one that ends September 30, because that defers only October through December, three months. One that ends June 30 would defer six months, so it is not allowed. With the September year end, Grizzly must also make the required payment.",
+          "text": "Grizzly Partners has three partners. Ava and Ben own 30% each and use the calendar year. Panda Industries owns 40% and has a June 30 year end.\n\n1. **Look for a majority with the same year.** Ava and Ben total 60%, and both use the calendar year.\n2. **Required year:** the **calendar year**, even though Panda is the largest single partner.\n3. **Test an election.** Grizzly would like a September 30 year end. That defers October through December, three months, so it is allowed with the required payment. June 30 would defer July through December, six months, so it is not allowed.\n\n**Change one fact.** Panda buys Ben's 30% and now owns 70%. The majority partner uses a June 30 year, so Grizzly's required year becomes the year ending **June 30**. No election is needed for it, because it is the required year. Ava, still on the calendar year, will report Grizzly's income for the year ended June 30, Year 2, on the Year 2 return.",
           "followups": [
+            "What if Grizzly were an S corporation?",
             "Could Grizzly elect an October 31 year end?",
-            "When would Ava report income earned in November?",
-            "What if Grizzly were an S corporation?"
+            "When would Ava report a guaranteed payment made in November?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.required-tax-years.card-matters.v2",
+          "id": "reg-pass-through-entity-reporting.required-tax-years.card-matters.v3",
           "preset": "card-matters",
-          "text": "Deferral is real money. With $1,200,000 earned evenly, a January 31 year end would push $1,100,000 to the next year's returns. A three-month cap holds that to $300,000, and the required payment offsets it. A wrong year end leaves K-1 income on the wrong returns.",
+          "text": "The rule protects against deferral, and the amounts can be large. Suppose Polar Design earns $1,200,000 evenly over the year, $100,000 a month, and its owners all use the calendar year.\n\n- **With a January 31 year end,** the income for February through December, 11 × $100,000 = $1,100,000, is reported a year later.\n- **With the calendar year,** nothing is deferred.\n- **With an elected September 30 year end,** only October through December, $300,000, is deferred, and the required payment takes most of that benefit back.\n\nAt a 24% rate, the January year end would let the owners hold $264,000 of tax for an extra year.\n\nThe practical danger is choosing a year by habit. Suppose Polar is a new S corporation whose founders pick a June 30 year end simply to keep the bookkeeping out of the winter, and the first returns are prepared on that basis. June is not the calendar year, and it cannot be elected, because it defers six months. The corporate return covers the wrong period, and every K-1 reports income for the wrong months. All of the shareholders' returns then have to be redone.\n\nThe year end should be settled before the first return, when it costs nothing to get right.",
           "followups": [
-            "How does the three-month limit work?",
-            "Who are the majority partners?",
-            "How are guaranteed payments timed with a fiscal year?"
+            "Who counts as the majority partners?",
+            "Why does the timing rule look at the entity's year?",
+            "Does a midyear sale of S corporation stock close the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.required-tax-years.card-plain": 2,
-        "reg-pass-through-entity-reporting.required-tax-years.card-example": 1,
-        "reg-pass-through-entity-reporting.required-tax-years.card-matters": 2
+        "reg-pass-through-entity-reporting.required-tax-years.card-example": 2,
+        "reg-pass-through-entity-reporting.required-tax-years.card-matters": 3,
+        "reg-pass-through-entity-reporting.required-tax-years.card-detail": 2
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "c80386c0fd5d",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Normally a partner waits for the partnership's year to finish and reports it then. Someone who has sold everything has nothing left to wait for. Their share is final on the day they leave, so the partnership's year ends for them, and only for them, on that day.\n\nThe leaver may then have two endings in one calendar year: the partnership's regular year end, and their own early one. Both fall in Year 1, so both sets of income go on the Year 1 return. That is how more than twelve months of income lands on one tax return.",
+          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Normally a partner waits for the partnership's year to finish and then reports it. A partner who has left completely has nothing more to wait for, because no later event can change that partner's share. So under §706(c)(2), the partnership's year closes for that partner, and only for that partner, on the day the interest ends.\n\n**What ends an interest.** A sale of all of it, a liquidation of all of it by the partnership, or the partner's death.\n\n**What it does here.** Two partnership periods now end in Year 1:\n\n- the regular year, July 1 of the year before through June 30, Year 1: 12 months\n- the short period, July 1 through October 31, Year 1: 4 months\n\nBoth go on the partner's Year 1 return: 16 months.\n\n**What does not close the year.** Selling or giving away only part of an interest, or having a share shrink when a new partner joins. That partner stays on the normal schedule. The other partners also continue as before, whatever the leaver does.\n\nWith a partnership on the calendar year, a complete sale still closes the year for the seller, but nothing bunches. The short period and the seller's own year overlap, so there are never more than 12 months.\n\nOn the exam, look for two facts: a *fiscal-year* partnership and an *entire* interest. If either is missing, the answer is not more than 12 months.",
           "followups": [
-            "Does the year close for the remaining partners?",
             "What happens if a partner dies midyear?",
-            "Does admitting a new partner close anyone's year?"
+            "How does an S corporation divide income in a sale year?",
+            "Why would a partnership have a June 30 year end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Partners has a tax year that ends March 31. Kai, a calendar-year partner, sells the entire interest on November 30, Year 1.\n\nKai's Year 1 return covers:\n\n- the partnership year ended March 31, Year 1: 12 months\n- the short period from April 1 through November 30, Year 1: 8 months\n\nThat is **20 months** of partnership income. If Kai's share runs at $3,000 a month, Year 1 shows 20 × $3,000 = $60,000 rather than the usual $36,000.\n\nHad Kai sold only half of the interest, the April to November income would go on the Year 2 return.",
+          "text": "Polar Partners has a tax year that ends March 31. Kai, a calendar-year partner, sells the entire interest on November 30, Year 1. Kai's share has been $3,000 a month.\n\n1. **Regular year.** The year ended March 31, Year 1, falls in Kai's Year 1: 12 months.\n2. **Short period.** The partnership's year closes for Kai on November 30. April through November is 8 months.\n3. **Total for Year 1:** 12 + 8 = **20 months**, and 20 × $3,000 = **$60,000**, against $36,000 in a normal year.\n4. **Later years.** Kai reports nothing more from Polar in Year 2.\n\n**Change one fact.** Kai sells only half of the interest on November 30. The year does not close. Kai's Year 1 return has the usual 12 months, $36,000. The income for April through November, along with the smaller share for December through March, goes on the Year 2 return, because that is when Polar's year ends. Keeping even a small part of the interest prevents the bunching.",
           "followups": [
             "What if Polar used a calendar year?",
-            "Why does a partial sale not close the year?",
-            "How would a liquidation of Kai's interest be treated?"
+            "What if Kai sold everything on January 2, Year 2?",
+            "Who reports the income after November 30?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-matters.v3",
           "preset": "card-matters",
-          "text": "Bunching raises the bill. A partner whose share is $5,000 a month usually reports $60,000 a year. With 16 months on one return, it is $80,000, and the extra $20,000 is taxed at the partner's highest rate, perhaps in the next bracket up. A seller who has not planned for it can also fall short on estimated tax payments.\n\nSome sellers assume that the July to October income will arrive on next year's K-1 and leave it out. That understates Year 1, and the IRS can bill the tax with interest. The sale date is therefore worth a thought before signing.",
+          "text": "The rule makes sure that a departing partner reports a final share promptly. For the partner, it puts more than a year of income on one return, and few people see it coming.\n\nSuppose Mira's share of this partnership is $5,000 a month.\n\n- **A normal year:** 12 × $5,000 = $60,000.\n- **The year of the sale:** 16 × $5,000 = $80,000, plus any gain on the sale itself.\n\nThe extra $20,000 is taxed at Mira's highest rate. At 24%, that is $4,800 more than Mira planned for, and estimated payments based on a normal year may fall short.\n\nAn easy mistake on the return is to include only the 12 months ended June 30, on the theory that July through October will come on next year's K-1. That understates Year 1 by $20,000 and its tax by $4,800. The IRS can collect it with interest when the partnership's records show that Mira left in October.\n\nTiming could have helped. A sale on January 2 of Year 2 would close the year for Mira in Year 2 instead, and the July through December income would move with it. The tax is the same kind of tax, but in a year with less income it could be taxed at lower rates. The question has to be asked before the contract is signed.",
           "followups": [
-            "Would selling in January change the result?",
-            "Which partner reports income after the sale date?",
-            "Do S corporation shareholders face the same bunching?"
+            "Does selling half of an interest close the year?",
+            "How is the gain on the sale affected by this income?",
+            "Do guaranteed payments follow the same closing rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-pass-through-entity-reporting.partner-interest-ends.card-plain": 1,
-        "reg-pass-through-entity-reporting.partner-interest-ends.card-example": 1,
-        "reg-pass-through-entity-reporting.partner-interest-ends.card-matters": 1
+        "reg-pass-through-entity-reporting.partner-interest-ends.card-example": 2,
+        "reg-pass-through-entity-reporting.partner-interest-ends.card-matters": 3,
+        "reg-pass-through-entity-reporting.partner-interest-ends.card-detail": 1
       }
     }
   ]

@@ -3,16 +3,16 @@
   "hash": "6d0fd1bb09ed",
   "answers": [
     {
-      "id": "MCQ-BAR-01357.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01357.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 22,000 lanterns. To keep the same income, Moon Bear must earn its current contribution margin of $240,000 plus the new $24,000 campaign. Each lantern will contribute only $12.\n\n**12,000 lanterns.** This is breakeven at the new price, covering $144,000 of fixed costs. It earns no profit.\n\n**16,500 lanterns.** This divides by the old $16 margin. The price cut lowers the margin to $12.\n\n**20,000 lanterns.** This keeps the $240,000 but forgets the campaign. The extra fixed cost also needs covering.\n\n**22,000 lanterns.** This is the answer. The required contribution margin is $264,000, and $264,000 ÷ $12 = 22,000.",
+      "text": "The answer is 22,000 lanterns. When a price change also changes fixed costs, the volume that holds operating income is (current total contribution margin + added fixed costs) ÷ new contribution margin per unit.\n\n**12,000 lanterns.** This is breakeven at the new price including the campaign: ($120,000 + $24,000) ÷ $12. It covers all fixed costs but earns nothing, so Moon Bear would give up its current $120,000 of operating income.\n\n**16,500 lanterns.** This divides the $264,000 needed by the current $16 margin. After the cut, each lantern earns only $36 - $24 = $12, so the same contribution margin takes more lanterns.\n\n**20,000 lanterns.** This holds the current $240,000 of contribution margin, $240,000 ÷ $12, but forgets the campaign. The $24,000 of advertising is a new fixed cost that comes with the price cut, so it must also be covered.\n\n**22,000 lanterns.** This is the answer. Current contribution margin is 15,000 × $16 = $240,000. At $36, the margin is $12 a lantern, and Moon Bear needs $240,000 + $24,000 = $264,000 of contribution margin: $264,000 ÷ $12 = 22,000 lanterns.\n\nThe check: 22,000 × $12 = $264,000, less fixed costs of $120,000 + $24,000 = $144,000, leaves $120,000, the current operating income. A 10% price cut that takes $4 out of a $16 margin needs about 47% more volume just to stand still, so it pays only if marketing expects sales to rise by more than 7,000 lanterns.",
       "followups": [
         "What if the campaign were not needed?",
         "Would a price increase be easier to justify here?",
         "How do I test the cut against a volume forecast?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01357.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01357.mcq-steps.v1",
+      "id": "MCQ-BAR-01357.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the current margin.** $40 - $24 = $16 a lantern, and 15,000 × $16 = $240,000 of contribution margin.\n2. **Find current operating income.** $240,000 - $120,000 = $120,000.\n3. **Find the new margin.** $36 - $24 = $12 a lantern.\n4. **Add the new fixed cost.** Moon Bear must earn $240,000 + $24,000 = $264,000 of contribution margin.\n5. **Divide.** $264,000 ÷ $12 = 22,000 lanterns.\n6. **Check.** 22,000 × $12 - ($120,000 + $24,000) = $120,000.\n\nMoon Bear must sell 22,000 lanterns. On the exam, put any fixed cost that comes with the price change in the numerator before dividing.",
+      "text": "1. **Current contribution margin.** Each lantern leaves $40 - $24 = $16, so 15,000 × $16 = $240,000. This covers today's fixed costs and today's operating income.\n2. **Contribution margin needed.** To keep operating income where it is, Moon Bear needs that $240,000 again, plus enough to pay for the campaign: $240,000 + $24,000 = $264,000.\n3. **New margin per lantern.** The price cut comes straight out of the margin, because variable cost does not change: $36 - $24 = $12.\n4. **Lanterns needed.** $264,000 ÷ $12 = **22,000 lanterns**.\n5. **Check.** Operating income now is $240,000 - $120,000 = $120,000. At the new price, it is 22,000 × $12 - $144,000 = $120,000.\n\nThe most common slip is to divide by the old $16 margin, which gives 16,500 lanterns. A 10% price cut lowers the margin by 25%, so volume has to rise far more than the price fell. Leaving out the campaign gives 20,000.",
       "followups": [
         "How much would income change at 20,000 lanterns?",
-        "What percentage increase in volume does the cut need?",
+        "What is the new breakeven volume at the $36 price?",
         "What if variable cost also fell $2 a lantern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01357.mcq-explain-choices": 2,
+    "MCQ-BAR-01357.mcq-explain-choices": 3,
     "MCQ-BAR-01357.mcq-concept": 1,
-    "MCQ-BAR-01357.mcq-steps": 1
+    "MCQ-BAR-01357.mcq-steps": 2
   }
 }

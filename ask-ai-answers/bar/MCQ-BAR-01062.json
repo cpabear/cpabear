@@ -3,28 +3,28 @@
   "hash": "8468ad459deb",
   "answers": [
     {
-      "id": "MCQ-BAR-01062.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01062.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $21,800,000. Net investment in capital assets is net capital assets less capital-related debt, plus or minus related deferrals.\n\n**$21,800,000.** This is the answer: $45,000,000 - $20,000,000 - $3,000,000 - $200,000. The school bonds and deficit notes are not capital-related.\n\n**$22,000,000.** This leaves out the $200,000 deferred gain on refunding, which is tied to capital debt.\n\n**$22,200,000.** This adds the gain. A gain is a deferred inflow, so it is subtracted. A deferred loss would be added.\n\n**$24,800,000.** This leaves out the $3,000,000 of lease liabilities. They finance right-to-use assets counted in capital assets.",
+      "text": "The answer is $21,800,000. Net investment in capital assets is capital assets, net, less capital-related debt, plus or minus the related deferrals: $45,000,000 - $20,000,000 - $3,000,000 - $200,000 = $21,800,000.\n\n**$21,800,000.** This is the answer. The road bonds paid for county roads, and all the proceeds are spent, so the whole $20,000,000 is capital-related. The $3,000,000 of lease liabilities finances the right-to-use lease assets already inside the $45,000,000, so it is capital-related too. The $200,000 deferred gain on refunding the road bonds is a deferred inflow attributable to capital-related debt, and a deferred inflow reduces the component.\n\n**$22,000,000.** This leaves out the deferred gain: $45,000,000 - $20,000,000 - $3,000,000 = $22,000,000. Deferrals attributable to capital-related debt are part of net investment in capital assets, not just the debt itself.\n\n**$22,200,000.** This adds the deferred gain: $22,000,000 + $200,000 = $22,200,000. That is how a deferred loss on refunding, a deferred outflow, would work. A gain on refunding is a deferred inflow, and deferred inflows decrease net position, so it is subtracted.\n\n**$24,800,000.** This leaves out the lease liabilities: $45,000,000 - $20,000,000 - $200,000 = $24,800,000. Lease liabilities are on the chapter's list of capital-related debt, because they finance right-to-use assets reported with capital assets.\n\nTwo items test the definition rather than the arithmetic. The $8,000,000 of school bonds built buildings owned by Grizzly School District, a separate government, so the county has no related capital asset. The $1,000,000 of notes covered an operating deficit. Neither is capital-related, and both reduce unrestricted net position instead.",
       "followups": [
         "Why would a refunding produce a deferred gain?",
         "What if some road bond proceeds were still unspent?",
         "Where do the school bonds show up, then?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01062.mcq-concept.v2",
+      "id": "MCQ-BAR-01062.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Net investment in capital assets** shows how much net position is tied up in capital assets after what is still owed on them:\n\n- Capital assets, net of depreciation and amortization,\n- **less** borrowings to acquire, construct, or improve them (bonds, notes, leases, with premiums and discounts),\n- **plus or minus** related deferrals, such as a deferred loss or gain on refunding.\n\nThe $8,000,000 of school bonds built another government's schools, and the $1,000,000 of notes paid for operations. Neither is capital-related, so both reduce unrestricted net position.\n\nSee [The Rule](/bar/governmental-transactions-and-items/net-position-and-components#the-rule).",
+      "text": "This question tests the definition of net investment in capital assets, the first of the three components of net position.\n\nThe idea: this component shows how much of net position is tied up in capital assets after taking away what the government still owes on them. So it nets each capital asset against the debt that paid for it, and only that debt.\n\nThe rule has three parts:\n\n- Capital assets, net of accumulated depreciation and amortization,\n- **less** borrowings attributable to acquiring, constructing, or improving those assets (bonds, notes, leases, and other borrowings, with unamortized premiums and discounts), and\n- **plus or minus** deferred outflows and inflows attributable to those assets or that debt, such as a deferred loss or gain on refunding.\n\nApplied to Grizzly:\n\n| Item | Capital-related? | Effect |\n|---|---|--:|\n| Capital assets, net | Yes | $45,000,000 |\n| Road bonds, all spent | Yes | (20,000,000) |\n| Lease liabilities | Yes | (3,000,000) |\n| Deferred inflow: gain on refunding road bonds | Yes | (200,000) |\n| School bonds for another government's schools | No | None |\n| Deficit notes | No | None |\n| Net investment in capital assets | | $21,800,000 |\n\nThe school bonds fail because the schools are not Grizzly's capital assets, and the deficit notes fail because they paid for operations. Both fall into unrestricted net position. See [The Rule](/bar/governmental-transactions-and-items/net-position-and-components#the-rule).",
       "followups": [
         "Are subscription liabilities treated like lease liabilities here?",
         "Does an unamortized bond premium change the debt amount?",
         "Why can unrestricted net position turn negative from this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01062.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01062.mcq-explain-choices": 2,
-    "MCQ-BAR-01062.mcq-concept": 2,
+    "MCQ-BAR-01062.mcq-explain-choices": 3,
+    "MCQ-BAR-01062.mcq-concept": 3,
     "MCQ-BAR-01062.mcq-steps": 1
   }
 }

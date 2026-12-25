@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00269.mcq-steps.v2",
+      "id": "MCQ-ISC-00269.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find matches.** Only vendor 40's 501, 503, and 504 share a vendor and amount ($1,200).\n2. **Count before the ID test.** Each matches all 3: 3 × 3 = 9.\n3. **Apply `<>`.** Remove the 3 self-matches: 9 - 3 = 6.\n4. **Check the order.** Each of the 3 pairs appears twice, so the answer is **6 rows**.",
+      "text": "1. **Find payments that share a vendor and an amount.** Vendor 40: 501, 503, and 504, each $1,200. Vendor 41: 502 ($900) and 505 ($650), different amounts. Vendor 42: 506 alone. Only vendor 40's three payments can pair.\n2. **Count the matches before the ID test.** Each of the 3 payments matches all 3, itself included: 3 × 3 = 9 combinations.\n3. **Apply `<>`.** It removes the 3 self-matches: 9 - 3 = 6.\n4. **Check the order.** `<>` keeps both (501, 503) and (503, 501), so the 3 pairs each appear twice: 3 × 2 = 6.\n5. **Answer.** 6 rows.\n\nOn the exam, n matching payments form n × (n - 1) ÷ 2 pairs. A self-join with `<` returns that many rows, and one with `<>` returns twice as many.",
       "followups": [
         "What if payment 505 were also $900?",
         "How many rows would the query return using <?",
         "What if vendor 40 had four $1,200 payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00269.mcq-explain-choices": 1,
     "MCQ-ISC-00269.mcq-concept": 1,
-    "MCQ-ISC-00269.mcq-steps": 2
+    "MCQ-ISC-00269.mcq-steps": 3
   }
 }

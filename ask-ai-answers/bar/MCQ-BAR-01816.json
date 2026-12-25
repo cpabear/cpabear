@@ -3,16 +3,16 @@
   "hash": "82be86f4e7ef",
   "answers": [
     {
-      "id": "MCQ-BAR-01816.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01816.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $960,000; $300,000. Government-wide expense spreads the assumption change over five years. The general fund records benefits paid.\n\n**$960,000; $300,000.** This is the answer: $650,000 + $390,000 - ($400,000 ÷ 5), and the $300,000 of benefits.\n\n**$960,000; $960,000.** This puts accrual expense in the general fund. A governmental fund's expenditures are benefits paid plus any change in matured amounts.\n\n**$1,040,000; $300,000.** This ignores the assumption change. One-fifth, $80,000, belongs in Year 2.\n\n**$1,120,000; $300,000.** This adds the $80,000. The change lowered the liability, so it reduces expense.",
+      "text": "The answer is $960,000; $300,000. Government-wide OPEB expense follows the accrual rules, with the assumption change spread over five years; the general fund's expenditure is the benefits paid as they came due.\n\n**$960,000; $300,000.** This is the answer. OPEB expense is $650,000 + $390,000 - ($400,000 ÷ 5) = $960,000. The general fund's expenditure is the $300,000 of benefits paid.\n\n**$960,000; $960,000.** This puts the accrual-basis expense in the general fund. A governmental fund reports a liability only for benefit payments that are due and payable, and its expenditures equal the benefits paid plus the change in matured amounts. With nothing matured and unpaid, that is $300,000.\n\n**$1,040,000; $300,000.** This leaves the assumption change out of expense entirely. Assumption changes are deferred and recognized over the average expected remaining service lives of all employees in the plan, beginning in the year of the change, so one-fifth, $80,000, belongs in Year 2.\n\n**$1,120,000; $300,000.** This recognizes $80,000 of the assumption change but adds it, as if the change had increased the liability. A higher municipal bond rate lowered the liability, so the change is a deferred inflow of resources, and recognizing it reduces expense.\n\nThe government-wide entry for the year:\n\n```journal\nDr. OPEB Expense[x] 960,000\nCr. Deferred Inflows of Resources (OPEB)[di] 320,000\nCr. Total OPEB Liability[l] 340,000\nCr. Cash[a] 300,000\n```\n\nThe liability rises by $650,000 + $390,000 - $400,000 - $300,000 = $340,000.",
       "followups": [
         "What deferred inflow remains at the end of Year 3?",
         "How would a change of benefit terms be recognized?",
         "What if $20,000 of benefits were due but unpaid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01816.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01816.mcq-steps.v1",
+      "id": "MCQ-BAR-01816.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with service cost and interest.** $650,000 + $390,000 = $1,040,000.\n2. **Recognize this year's share of the assumption change.** $400,000 ÷ 5 = $80,000. The change decreased the liability, so it reduces expense: $1,040,000 - $80,000 = $960,000.\n3. **Leave benefit payments out of expense.** The $300,000 reduces the total OPEB liability.\n4. **General fund expenditures.** Benefits paid as they came due, with nothing matured and unpaid: $300,000.\n\nThe answer is $960,000; $300,000. On the exam, check the direction of each deferred item before you add or subtract it.",
+      "text": "1. **Cost of the year.** Employees earned new benefits, and the liability grew with time: $650,000 + $390,000 = $1,040,000.\n2. **Assumption change.** It is not recognized all at once. It is spread over the employees' five-year remaining service life, beginning in Year 2: $400,000 ÷ 5 = $80,000.\n3. **OPEB expense.** The higher bond rate lowered the liability, so the year's share lowers expense: $1,040,000 - $80,000 = $960,000.\n4. **Benefit payments and expense.** The $300,000 settles benefits earned in earlier years. It reduces the liability and is no part of the year's expense.\n5. **General fund.** A governmental fund reports what it paid, plus any change in matured amounts still owed. Benefits were paid as they came due, so expenditures are $300,000.\n\nThe answer is **$960,000; $300,000**. The most common slip is to add the $80,000 instead of subtracting it, which gives $1,120,000. Leaving out the assumption change gives $1,040,000. Reporting $960,000 in the fund as well mixes the two bases.",
       "followups": [
         "What deferred inflow remains at the end of Year 2?",
         "What is the government-wide journal entry for Year 2?",
         "How would unpaid matured benefits change the fund expenditure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01816.mcq-explain-choices": 2,
+    "MCQ-BAR-01816.mcq-explain-choices": 3,
     "MCQ-BAR-01816.mcq-concept": 1,
-    "MCQ-BAR-01816.mcq-steps": 1
+    "MCQ-BAR-01816.mcq-steps": 2
   }
 }

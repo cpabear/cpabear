@@ -3,33 +3,33 @@
   "hash": "0a89be7b176e",
   "answers": [
     {
-      "id": "MCQ-TCP-00772.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00772.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a sale of depreciable property to the owner's controlled company. Software compares numbers it has; it cannot see who the buyer is.\n\n**A gross sales price that differs from the Form 1099-S.** Validation checks compare Form 4797, line 1a, with the Forms 1099-S on file, so a mismatch is flagged.\n\n**A building in Part I although depreciation was claimed.** Diagnostics flag this. A building sold at a gain belongs in Part III, where its depreciation is taken into account.\n\n**An asset retired in the ledger with no matching sale.** Diagnostics compare the ledger with the dispositions entered and flag the gap.\n\n**A sale to the owner's controlled company.** This is the answer. The buyer's ownership shows only in the purchase agreement and ownership records. The entry passes every check, although §1239 may make the gain ordinary and §267 disallows any loss.",
+      "text": "The answer is a sale of depreciable property to the owner's controlled company. Software compares numbers it already has; it cannot read a purchase agreement to see who the buyer is.\n\n**A gross sales price that differs from the Form 1099-S.** Validation checks compare Form 4797, line 1a, with the Forms 1099-S on file, so a mismatch raises a message, as Logan's $640,000 against the $1,000,000 on his Form 1099-S did.\n\n**A building in Part I although depreciation was claimed.** Diagnostics flag this input, because a building sold at a gain belongs in Part III, and its depreciation drives the unrecaptured §1250 gain of an individual or the §291 amount of a corporation. Both exercises drew this message.\n\n**An asset retired in the ledger with no matching sale.** Diagnostics compare the tax fixed-asset ledger with the dispositions entered, so a retired asset with nothing on Form 4797 or Form 4684 raises a message, as Panda's forklift did.\n\n**A sale to the owner's controlled company.** This is the answer. Who the buyer is, and who owns the buyer, appears in the purchase agreement and the ownership records, which the software never sees. A related party sale entered like any other sale passes every check, though §1239 may make the whole gain ordinary and §267 disallows any loss. In the same way, Panda's sale of its headquarters to Kai, its 80% owner, raised no message.\n\nThe same blind spot covers a §1231 loss on a return prepared in another program and depreciation that was allowable but never claimed. That is why the reviewer reads the source documents and prior returns rather than relying on a clean diagnostic report.",
       "followups": [
         "How does a reviewer spot a related party buyer?",
         "Which software messages can be right as reported?",
         "Why didn't Logan's missed depreciation raise a message?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00772.mcq-concept.v2",
+      "id": "MCQ-TCP-00772.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Tax software is a careful comparer. It can flag two numbers it holds that disagree, but it cannot read a document it was never given or judge a fact never entered.\n\n| | Examples |\n|---|---|\n| Caught | Price differs from Form 1099-S; retired asset with no disposition; depreciated building in Part I |\n| Missed | Buyer is the owner's controlled company; depreciation allowable but never claimed |\n\nA related party sale looks clean: price, basis, and gain all tie. Yet the relationship can make gain ordinary under §1239 or disallow a loss under §267. So the reviewer checks every buyer against owners, families, and controlled entities. See [Review Checklist](/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist).",
+      "text": "This question tests what automated checks can and cannot catch, the subject of the blueprint task on resolving discrepancies that diagnostic and validation checks identify.\n\nIn plain English, tax software is a careful comparer. It matches each form against the others, against the information returns on file, and against the tax fixed-asset ledger. Any error that shows up as two numbers it holds that disagree, it can flag. What it cannot do is read a document it was never given or judge a fact that was never entered.\n\n| | Examples from the chapter |\n|---|---|\n| Caught: a mismatch between numbers the software holds | A gross price that differs from Form 1099-S; a ledger retirement with no disposition; a depreciated building in Part I |\n| Missed: a fact in a document the software never sees | A buyer who is the owner's controlled company; a §1231 loss on a return from another program; depreciation allowable but never claimed |\n\nA related party sale is a clean set of numbers: a price, a basis, and a gain that tie to each other. Nothing in them says the buyer is the owner's controlled company. Only the purchase agreement and the ownership records show it, and that fact can make a gain ordinary under §1239 or disallow a loss under §267. The other three errors are mismatches the software detects, so the related party sale is the one it is most likely to miss. The [Review Checklist](/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist) checks every buyer against owners, their families, and controlled entities for this reason.",
       "followups": [
         "What should a reviewer do after a clean diagnostic report?",
         "How do §1239 and §267 change a related party sale?",
         "Why did the software conversion hide Logan's lookback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00772.mcq-explain-choices": 2,
-    "MCQ-TCP-00772.mcq-concept": 2,
+    "MCQ-TCP-00772.mcq-explain-choices": 3,
+    "MCQ-TCP-00772.mcq-concept": 3,
     "MCQ-TCP-00772.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "275d0d9ee37a",
   "answers": [
     {
-      "id": "MCQ-TCP-00023.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00023.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $53,160. Only 146 days of 2026 fall in the qualifying period, so the maximum exclusion is prorated: $132,900 × 146 ÷ 365 = $53,160.\n\n**$0.** This requires a full tax year abroad, a condition of the bona fide residence test. The physical presence test needs 330 full days in any 12 consecutive months, which can span two tax years.\n\n**$32,000.** This prorates the salary, $80,000 × 146 ÷ 365. The fraction applies to the maximum, not the salary.\n\n**$53,160.** This is the answer. It is less than the $80,000 of foreign earned income, so it is the exclusion.\n\n**$80,000.** This ignores proration. The salary is under the full $132,900 maximum but above the prorated $53,160.",
+      "text": "The answer is $53,160. Parker qualifies under the physical presence test, but only 146 days of 2026 fall in the qualifying period, so the maximum exclusion is prorated: $132,900 × 146 ÷ 365 = $53,160. Parker's foreign salary is more than that, so the prorated maximum is the exclusion.\n\n**$0.** This requires a full tax year abroad, a condition of the bona fide residence test. The physical presence test needs 330 full days in any 12 consecutive months, and that period can span two tax years.\n\n**$32,000.** This applies the 146/365 fraction to Parker's $80,000 of foreign salary: $80,000 × 146 ÷ 365 = $32,000. The fraction prorates the maximum exclusion, not the salary. All $80,000 earned during the qualifying days is foreign earned income.\n\n**$53,160.** This is the answer. The prorated maximum is $132,900 × 146 ÷ 365 = $53,160. The exclusion is the lesser of that amount or the $80,000 of foreign earned income, so $53,160.\n\n**$80,000.** This excludes all of the foreign salary because it is below the $132,900 maximum. For a partial qualifying year, the maximum itself is prorated by days, and $80,000 is above the prorated $53,160.\n\nThe $90,000 earned in the United States is there to distract. It is not foreign earned income, so it is taxable and never counts toward the exclusion. Parker's other $80,000 - $53,160 = $26,840 of foreign salary is taxable too, under the stacking rule.",
       "followups": [
         "What if Parker's foreign salary had been $40,000?",
         "Could Parker also exclude a housing amount for 2026?",
         "How does the stacking rule apply to Parker's taxable wages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00023.mcq-concept.v2",
+      "id": "MCQ-TCP-00023.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The foreign earned income exclusion covers only the part of a year spent qualifying abroad. A taxpayer needs a foreign tax home and either the bona fide residence test or the physical presence test (330 full days in any 12 consecutive months).\n\nThe maximum exclusion is prorated: maximum × qualifying days ÷ 365. The taxpayer excludes the lesser of that or the foreign earned income for the period.\n\nParker's limit is $53,160, below the $80,000 salary. The $90,000 earned in the United States is not foreign income at all.\n\nSee [Income Earned Outside the U.S.](/tcp/individual-compliance-and-tax-planning/#income-earned-outside-the-us).",
+      "text": "This question tests the foreign earned income exclusion in a year when the taxpayer qualifies for only part of the year.\n\nThe idea: the exclusion is meant for people living and working abroad, so in a year split between the United States and a foreign country, it covers only the foreign part. The law does that by shrinking the maximum exclusion by days.\n\nThe rules:\n\n1. Qualify with a tax home abroad and either the bona fide residence test (an uninterrupted period that includes an entire tax year) or the physical presence test (330 full days in any 12 consecutive months, which can span two tax years).\n2. Prorate the maximum exclusion by the qualifying days in the tax year: maximum × qualifying days ÷ 365.\n3. Exclude the lesser of the prorated maximum or the foreign earned income for the period.\n\n| Parker, 2026 | Amount |\n|---|---:|\n| Maximum exclusion | $132,900 |\n| Prorated, × 146 ÷ 365 | $53,160 |\n| Foreign earned income for the period | $80,000 |\n| Exclusion, the lesser | $53,160 |\n\nThe U.S. wages are not foreign earned income at all. That is why the answer is $53,160. The rest of Parker's income is taxed at the rates that would apply if the excluded amount were still included. See [Income Earned Outside the U.S.](/tcp/individual-compliance-and-tax-planning/#income-earned-outside-the-us).",
       "followups": [
         "Why couldn't Parker use the bona fide residence test?",
         "What if Parker's qualifying period covered all of 2027?",
         "Are the housing base amount and limit prorated too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00023.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00023.mcq-explain-choices": 2,
-    "MCQ-TCP-00023.mcq-concept": 2,
+    "MCQ-TCP-00023.mcq-explain-choices": 3,
+    "MCQ-TCP-00023.mcq-concept": 3,
     "MCQ-TCP-00023.mcq-steps": 1
   }
 }

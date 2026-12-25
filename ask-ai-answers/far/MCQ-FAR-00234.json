@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00234.mcq-steps.v1",
+      "id": "MCQ-FAR-00234.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find total cost.** $1,200,000 price + $60,000 closing costs = $1,260,000. The closing costs were paid to acquire all three assets, so they are allocated with the price.\n2. **Total the fair values.** $360,000 + $840,000 + $240,000 = $1,440,000.\n3. **Find the building's share.** $840,000 / $1,440,000 = 7/12.\n4. **Allocate.** 7/12 × $1,260,000 = $735,000.\n5. **Check the total.** Land: 3/12 × $1,260,000 = $315,000. Equipment: 2/12 × $1,260,000 = $210,000. $315,000 + $735,000 + $210,000 = $1,260,000.\n\nThe answer is $735,000.\n\nWhen a basket question gives two columns of values, cross out the seller's carrying amounts first: only fair values drive the allocation.",
+      "text": "1. **Total cost.** The closing costs were needed to acquire all three assets, so they are allocated along with the price: $1,200,000 + $60,000 = $1,260,000.\n2. **Total fair value.** One price has to be divided among three assets, and relative fair values show how much of it each accounts for: $360,000 + $840,000 + $240,000 = $1,440,000.\n3. **Building's share.** $840,000 ÷ $1,440,000 = 7/12.\n4. **Building's cost.** 7/12 × $1,260,000 = **$735,000**. This is below the $840,000 appraisal because Polar paid less than the appraised total, and every asset shares that saving.\n5. **Check.** The land gets 3/12, or $315,000, and the equipment 2/12, or $210,000. $735,000 + $315,000 + $210,000 = $1,260,000.\n6. **Carrying amounts.** Grizzly's figures stay out. They reflect its old costs, not what the assets are worth today.\n\nThe most common slip is to allocate only the $1,200,000 price, which gives $700,000. Recording the land and equipment at appraised value and giving the building the rest gives $660,000.",
       "followups": [
-        "Why are the closing costs included in the allocation?",
+        "What entry records the whole purchase?",
         "What if Polar had paid exactly $1,440,000?",
         "How is the land's allocated cost treated afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00234.mcq-explain-choices": 1,
     "MCQ-FAR-00234.mcq-concept": 1,
-    "MCQ-FAR-00234.mcq-steps": 1
+    "MCQ-FAR-00234.mcq-steps": 2
   }
 }

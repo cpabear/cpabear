@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00753.mcq-concept.v3",
+      "id": "MCQ-TCP-00753.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A pass-through computes recapture on its own sales, and it reaches the owner as ordinary income. But its net §1231 gain or loss passes through as a separate item. The owner reports it on their own Form 4797, Part I, nets it with their other §1231 items, and applies the lookback to their own five prior years.\n\n| Taylor's §1231 netting | Amount |\n|---|---:|\n| K-1 net §1231 gain | $40,000 |\n| Loss on her own business land | (10,000) |\n| Net §1231 gain | $30,000 |\n| Lookback: 2023 net §1231 loss, ordinary | (15,000) |\n| Long-term capital gain | $15,000 |\n\nEntering the K-1 gain straight on Schedule D skips the netting and lookback, and the land loss belongs inside the netting too. See [Gains and Losses from Pass-Through Entities](/tcp/property-transactions/how-to-review-asset-disposition-schedules#gains-and-losses-from-pass-through-entities).",
+      "text": "This question tests how a pass-through entity's §1231 gain reaches the owner's return.\n\nA partnership or S corporation computes the recapture on the assets it sells, and that recapture is ordinary income inside the owner's ordinary business income. But its net §1231 gain or loss is not final at the entity level. It passes through as a separately stated item, and the owner:\n\n1. reports it on the owner's own Form 4797, Part I;\n2. nets it with the owner's other §1231 gains and losses; and\n3. applies the lookback to the owner's own five prior years, not the entity's.\n\n| Taylor's §1231 netting | Amount |\n|---|---:|\n| K-1 net §1231 gain | $40,000 |\n| Loss on her own business land | (10,000) |\n| Net §1231 gain | $30,000 |\n| Lookback: 2023 net §1231 loss, ordinary | (15,000) |\n| Long-term capital gain | $15,000 |\n\nA §1231 gain from a K-1 entered directly on Schedule D as long-term capital gain skips steps 2 and 3, and the draft did exactly that. It also took the land loss as an ordinary loss outside the netting, when it is a §1231 loss that belongs inside it.\n\nThe answer is $15,000. See [Gains and Losses from Pass-Through Entities](/tcp/property-transactions/how-to-review-asset-disposition-schedules#gains-and-losses-from-pass-through-entities).",
       "followups": [
         "Does the partnership's recapture also pass through separately?",
         "What limits apply to a §1231 loss from a K-1?",
         "What if Taylor's 2023 loss had been $40,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00753.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00753.mcq-explain-choices": 2,
-    "MCQ-TCP-00753.mcq-concept": 3,
+    "MCQ-TCP-00753.mcq-concept": 4,
     "MCQ-TCP-00753.mcq-steps": 2
   }
 }

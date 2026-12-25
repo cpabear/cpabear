@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00222.mcq-concept.v2",
+      "id": "MCQ-BAR-00222.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The margin of safety is how far sales can fall before the company starts losing money. A bigger cushion means a safer plan.\n\nMargin of safety = budgeted sales - breakeven sales\n\nMargin of safety % = margin of safety ÷ budgeted sales\n\nIt is also 1 ÷ degree of operating leverage (contribution margin ÷ operating income). Here $600,000 ÷ $150,000 = 4.0, and 1 ÷ 4.0 = 25%.\n\nSee [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
+      "text": "This question tests the margin of safety, the chapter's measure of how much room for error a budget has.\n\nThe idea: breakeven is the sales level at which operating income is zero. The margin of safety is the cushion between budgeted sales and that point: how far sales can fall before the company starts losing money. A bigger cushion means a safer plan.\n\nThe rule:\n\nMargin of safety = Budgeted sales - Breakeven sales\n\nMargin of safety % = Margin of safety ÷ Budgeted sales\n\nThe chapter also ties it to operating leverage: DOL = Contribution margin ÷ Operating income = 1 ÷ Margin of safety %.\n\n| Item | Computation | Result |\n|---|---|---:|\n| CM ratio | $600,000 ÷ $1,500,000 | 40% |\n| Breakeven sales | $450,000 ÷ 40% | $1,125,000 |\n| Margin of safety | $1,500,000 - $1,125,000 | $375,000 |\n| Margin of safety % | $375,000 ÷ $1,500,000 | 25% |\n\nThrough DOL: operating income is $600,000 - $450,000 = $150,000, so DOL is $600,000 ÷ $150,000 = 4.0, and 1 ÷ 4.0 = 25%. The two routes agree because they describe the same risk: with a 25% cushion, every 1% drop in sales cuts operating income by 4%. See [Margin of Safety and Operating Leverage](/bar/business-analysis-prospective/planning-techniques#margin-of-safety-and-operating-leverage).",
       "followups": [
         "What would a 10% sales drop do to Cub's income?",
         "Why does DOL rise as sales near breakeven?",
         "Is a higher margin of safety always better?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00222.mcq-steps.v1",
+      "id": "MCQ-BAR-00222.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the contribution margin ratio.** $600,000 ÷ $1,500,000 = 40%.\n2. **Find breakeven sales.** $450,000 ÷ 40% = $1,125,000.\n3. **Find the margin of safety in dollars.** $1,500,000 - $1,125,000 = $375,000.\n4. **Express it as a percentage of budgeted sales.** $375,000 ÷ $1,500,000 = 25%.\n5. **Check with DOL.** Operating income is $600,000 - $450,000 = $150,000. DOL = $600,000 ÷ $150,000 = 4.0, and 1 ÷ 4.0 = 25%.\n\nThe answer is 25%.\n\nOn the exam, the DOL route is often faster: when a stem gives contribution margin and fixed costs, the margin of safety percentage is operating income ÷ contribution margin, here $150,000 ÷ $600,000 = 25%.",
+      "text": "1. **Contribution margin ratio.** The budget is in dollars, not units, so find what each sales dollar leaves after variable costs: $600,000 ÷ $1,500,000 = 40%.\n2. **Breakeven sales.** Cub breaks even when that 40% just covers the fixed costs: $450,000 ÷ 40% = $1,125,000.\n3. **Margin of safety in dollars.** This is how far sales can fall before operating income reaches zero: $1,500,000 - $1,125,000 = $375,000.\n4. **As a percentage.** Measure the drop from where Cub starts, budgeted sales: $375,000 ÷ $1,500,000 = **25%**.\n5. **Check with operating leverage.** Operating income is $600,000 - $450,000 = $150,000, so the degree of operating leverage is $600,000 ÷ $150,000 = 4.0. The margin of safety percentage is its reciprocal: 1 ÷ 4.0 = 25%.\n\nOne slip is to stop at breakeven sales as a share of the budget, which is 75%, the part that must not be lost. Another is to divide operating income by sales. That gives 10%, the operating margin.",
       "followups": [
         "What if budgeted sales were $1,800,000 at the same ratio?",
         "How would I find the margin of safety in units?",
         "What DOL goes with a 20% margin of safety?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00222.mcq-explain-choices": 1,
-    "MCQ-BAR-00222.mcq-concept": 2,
-    "MCQ-BAR-00222.mcq-steps": 1
+    "MCQ-BAR-00222.mcq-concept": 3,
+    "MCQ-BAR-00222.mcq-steps": 2
   }
 }

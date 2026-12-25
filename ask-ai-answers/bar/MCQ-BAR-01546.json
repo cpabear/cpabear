@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01546.mcq-concept.v2",
+      "id": "MCQ-BAR-01546.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Consideration is what the acquirer gives up, at fair value. Giving up an asset worth less than its book value is like selling it, so the loss is recorded.\n\n- **Transferred assets** are at acquisition-date fair value; the difference from carrying amount is a gain or loss.\n- **Transaction costs** are never consideration. They are expensed, except costs to issue shares (reduce APIC) and debt (reduce the debt's carrying amount).\n\nSo Polar's earnings take $100,000, while the $15,000 reduces APIC. Consideration is $1,500,000.\n\nSee [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "text": "The question tests which effects of an acquisition reach the acquirer's earnings, and which belong elsewhere.\n\nThe idea: the consideration transferred is what the acquirer gives up for the business, all at acquisition-date fair value. Giving up an asset worth less than its book value is like selling it, so the acquirer records the loss. The costs of doing the deal are not part of the price at all.\n\nThe rules:\n\n- **Assets transferred** are measured at acquisition-date fair value, and any difference from carrying amount is a gain or loss in earnings.\n- **Transaction costs** are never part of the consideration. They are expensed, with one exception: costs to issue shares reduce additional paid-in capital, and costs to issue debt reduce the carrying amount of the debt.\n\nApplied to Polar: the equipment goes into the consideration at $200,000, so Polar recognizes a $260,000 - $200,000 = $60,000 loss. The $40,000 of legal fees is expensed. The $15,000 to register and issue the shares reduces additional paid-in capital and stays out of earnings. Earnings bear $60,000 + $40,000 = $100,000, and the consideration transferred is $900,000 + $400,000 + $200,000 = $1,500,000.\n\nThe chapter's table of components and the cost exception are in [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
       "followups": [
         "How is contingent consideration measured in the consideration transferred?",
         "How are shares issued as consideration measured?",
         "What entry records the legal fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01546.mcq-steps.v1",
+      "id": "MCQ-BAR-01546.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the equipment transferred.** Use fair value, $200,000. Loss: $260,000 - $200,000 = $60,000, in earnings.\n2. **Classify the legal fees.** Acquisition-related costs are expensed: $40,000.\n3. **Classify the share issue costs.** Costs to register and issue shares reduce additional paid-in capital: $15,000, not in earnings.\n4. **Add the earnings items.** $60,000 + $40,000 = $100,000.\n5. **Check the consideration (not asked).** $900,000 + 10,000 × $40 + $200,000 = $1,500,000.\n\nEarnings bear $100,000. On the exam, sort every cost into expense (deal fees), equity (share issue costs), or debt (debt issue costs); none of them is part of the price.",
+      "text": "1. **Loss on the equipment.** Assets given to the sellers count at fair value. Polar gives up equipment carried at $260,000 as if it had sold it for $200,000: $260,000 - $200,000 = $60,000 loss.\n2. **Legal fees.** Acquisition-related costs are expensed as incurred: $40,000.\n3. **Share issue costs.** The $15,000 is a cost of raising equity. It reduces additional paid-in capital and never reaches earnings.\n4. **Price paid.** The $900,000 of cash and the shares worth 10,000 × $40 = $400,000 are consideration for the business, not expenses.\n5. **Effect on earnings.** $60,000 + $40,000 = **$100,000**.\n\nThe most common slip is to transfer the equipment at its carrying amount, which shows no loss and gives $40,000. Another is to swap the two kinds of cost, expensing the $15,000 instead of the $40,000, which gives $75,000.",
       "followups": [
         "How would a gain on the equipment be reported?",
         "What if Polar issued a note instead of shares?",
-        "Does the loss on the equipment affect goodwill?"
+        "What is the total consideration transferred?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01546.mcq-explain-choices": 1,
-    "MCQ-BAR-01546.mcq-concept": 2,
-    "MCQ-BAR-01546.mcq-steps": 1
+    "MCQ-BAR-01546.mcq-concept": 3,
+    "MCQ-BAR-01546.mcq-steps": 2
   }
 }

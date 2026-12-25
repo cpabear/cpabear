@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01552.mcq-concept.v2",
+      "id": "MCQ-BAR-01552.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Gaining control is treated as selling the old interest at fair value and buying it back. That closes out its history, including amounts in OCI.\n\n- Remeasure the old interest to fair value, with the difference in earnings.\n- Reclassify amounts in OCI for that interest to earnings.\n- Include the old interest at fair value in the goodwill calculation.\n\nSo Bear's gain is $100,000 plus $20,000. The original $420,000 cost is irrelevant, and $600,000 enters goodwill.\n\nSee [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
+      "text": "The question tests business combinations achieved in stages (step acquisitions), where the acquirer owned part of the acquiree before it gained control.\n\nThe idea: gaining control is a major economic event. The standard treats it as if Bear sold its old 40% interest at fair value and bought it back as part of acquiring the whole business. Like any sale, that closes out the old interest's history: its gain or loss goes to earnings, and so do the amounts held in OCI.\n\nThe rules:\n\n- **Remeasure.** On the date control is obtained, the acquirer remeasures its previously held interest to fair value and recognizes the difference from its carrying amount as a gain or loss in earnings.\n- **Reclassify OCI.** Any amounts recognized in OCI for that interest are reclassified the same way.\n- **Goodwill.** The previously held interest enters the goodwill calculation at fair value, with the consideration transferred and any NCI.\n\nApplied to Bear: the carrying amount on July 1 is $500,000 and the fair value is $600,000, a $100,000 gain. Bear's $20,000 share of Panda's translation gains sits in OCI, so it is reclassified to earnings too, for a total of $120,000. The original $420,000 cost does not matter; the equity method has already moved the carrying amount. Goodwill then uses $900,000 + $600,000.\n\nThe chapter's Sun Bear Sporting example in [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages) shows the entries.",
       "followups": [
         "What journal entry records the remeasurement?",
         "What if Bear had bought only another 20%?",
         "How would a loss on remeasurement be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01552.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01552.mcq-explain-choices": 1,
-    "MCQ-BAR-01552.mcq-concept": 2,
+    "MCQ-BAR-01552.mcq-concept": 3,
     "MCQ-BAR-01552.mcq-steps": 1
   }
 }

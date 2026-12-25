@@ -3,45 +3,45 @@
   "hash": "2b428e7ffa28",
   "answers": [
     {
-      "id": "TBS-BAR-00050.tbs-concept.v1",
+      "id": "TBS-BAR-00050.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The statement of activities shows each function's expenses less its program revenues, then general revenues and other items.\n\n- **Expenses.** Include direct costs and depreciation. Shared assets are split by use, and general infrastructure goes to the function that maintains it.\n- **Program revenues.** Charges, fines, and grants or contributions tied to a function. A multipurpose grant counts only if the amount for each program is identified.\n- **General revenues.** All taxes, even restricted ones, and grants not tied to a specific program.\n- **Unusual or infrequent items.** They come after transfers, with inflows and outflows shown separately.\n\nAshford Falls requires you to classify each account before adding. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
+      "text": "The statement of activities asks of each function: what did it cost, what did it bring in itself, and how much was left for taxpayers to cover? So each cost must go to the right function, and each revenue must be sorted into what a program earned or was given and what belongs to the government as a whole.\n\n- **Direct expenses.** These include the depreciation of the assets a function uses. A building shared by several functions is divided by use. Depreciation of streets, bridges, and drains goes to the function that builds and maintains them, or on a line of its own.\n- **Charges for services.** These go to the function that generates them. They include licenses, permits, fines, and forfeitures as well as fees.\n- **Grants and contributions.** These go to the function whose purposes they are restricted to. They are operating or capital, depending on what they must be used for. A grant for several programs counts only if the award or the application identifies the amount for each. Otherwise it is a general revenue.\n- **General revenues.** All taxes are here, even a tax that can be spent on only one program, and so is aid for any purpose.\n- **Unusual or infrequent items.** Events unusual in nature or infrequent in occurrence stay out of the functions. They come last, after transfers, with inflows and outflows shown separately. This category replaced extraordinary and special items.\n\nFor Ashford Falls, take each revenue account in turn and ask who generated it, what it is restricted to, and whether the documents state an amount. Then give each asset's depreciation a home. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
       "followups": [
-        "What makes a revenue program revenue?",
-        "How does an operating grant differ from a capital grant?",
-        "Why are restricted taxes still general revenues?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00050.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Public safety (first table, B4 to D4).** Use the Notes from the Finance Office. Expenses are department costs, fire station and truck depreciation, and the police department's share of the services building: $7,480,000 + $420,000 + 80% × $250,000 = $8,100,000. Charges are the traffic fines and ambulance fees, $380,000 + $640,000 = $1,020,000. The identified police training grant is $300,000.\n2. **Public works (B5, D5, E5).** Expenses are department costs plus infrastructure depreciation, $2,940,000 + $1,200,000 = $4,140,000. The road repairs grant gives $200,000 operating, and the bridge grant $1,500,000 capital.\n3. **Culture and recreation (B6, D6, E6).** Expenses are department costs, park depreciation, and the parks share of the services building: $1,260,000 + $300,000 + 20% × $250,000 = $1,610,000. The outreach and youth grant names no split, so D6 is 0. The donated land's acquisition value is $650,000.\n4. **Taxes (second table, B2).** All taxes are general revenues, so add the property, sales and motor fuel taxes: $11,900,000 + $3,400,000 + $860,000 = $16,160,000.\n5. **Unrestricted grants (B3).** General revenues also take grants not tied to one program. Add the revenue-sharing aid and the unsplit grant: $900,000 + $240,000 = $1,140,000.\n6. **Change in net position (B6).** The governmental rows of the first table total $17,820,000 of expenses and $4,660,000 of program revenues, a net expense of $13,160,000. General revenues are $16,160,000 + $1,140,000 + $310,000 = $17,610,000, and the transfer adds $450,000. Then deduct the net tornado amount, $1,100,000 - $600,000 = $500,000, giving $4,400,000.\n7. **Tornado (third table, B2).** The first tornado in the city's history is infrequent. Such items are the last flows in the statement, with inflows and outflows on separate lines. Choose Unusual or infrequent item, costs and grant shown gross, after transfers.",
-      "followups": [
-        "Why is the tornado not an extraordinary item?",
-        "Why is motor fuel tax not a public works revenue?",
-        "Why are Water and Sewer amounts kept separate?"
+        "Where do contributions to a permanent fund appear?",
+        "Which activities are left out of the government-wide statements?",
+        "How would allocated indirect expenses be shown?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00050.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Government-Wide Trial Balance.** Use the revenue and expense accounts for the statement. The function expenses exclude depreciation and interest. The assets, liabilities and opening net position are not needed for the response cells.\n\n**Notes from the Finance Office.** Use the depreciation list to assign each asset to a function. For each fee, fine, grant and contribution, note which function it belongs to and whether an amount is identified. Check who levies the motor fuel tax. For the donated land, choose the right value. Read the tornado note for how often such events occur. The Water and Sewer note supports rows already completed, though its transfer also appears in governmental activities.",
+      "id": "TBS-BAR-00050.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Public safety expenses (first table, B4).** Start with the trial balance and add depreciation from note 2 of the Notes from the Finance Office. The police use 80% of the services building: $7,480,000 + $420,000 + 80% × $250,000 = **$8,100,000**. Charging the whole building here would give $8,150,000.\n2. **Public safety charges (C4).** Fines count, and the court belongs to public safety: $380,000 + $640,000 = **$1,020,000**.\n3. **Public safety operating grants (D4).** Note 5 says that the award names an amount for police training: **$300,000**.\n4. **Public works expenses (B5).** Add the depreciation of the streets, bridges, and drains it maintains: $2,940,000 + $1,200,000 = **$4,140,000**. The tornado cleanup stays out.\n5. **Public works operating grants (D5).** The same award names $200,000 for road repairs: **$200,000**. The motor fuel tax is a tax, not a grant, so it is not added.\n6. **Public works capital grants (E5).** The federal money rebuilds a bridge: **$1,500,000**.\n7. **Culture and recreation expenses (B6).** Parks use the other 20% of the building: $1,260,000 + $300,000 + 20% × $250,000 = **$1,610,000**.\n8. **Culture and recreation operating grants (D6).** No document splits the $240,000 outreach and youth grant, so none of it is program revenue: **$0**.\n9. **Culture and recreation capital grants (E6).** Donated land is recorded at its acquisition value when accepted: **$650,000**. The developer's $410,000 cost does not matter.\n10. **Taxes (second table, B2).** All taxes are general revenues: $11,900,000 + $3,400,000 + $860,000 = **$16,160,000**.\n11. **Unrestricted grants (B3).** The revenue-sharing aid plus the unsplit grant: $900,000 + $240,000 = **$1,140,000**.\n12. **Change in net position (B6).** Take only the governmental rows.\n    - Expenses: $3,330,000 + $8,100,000 + $4,140,000 + $1,610,000 + $640,000 = $17,820,000.\n    - Charges: $520,000 + $1,020,000 + $470,000 = $2,010,000. Operating grants: $300,000 + $200,000 = $500,000. Capital grants: $1,500,000 + $650,000 = $2,150,000. Program revenues: $2,010,000 + $500,000 + $2,150,000 = $4,660,000.\n    - General revenues: $16,160,000 + $1,140,000 + $310,000 = $17,610,000.\n    - The change is $4,660,000 - $17,820,000 + $17,610,000 + $450,000 + $600,000 - $1,100,000 = **$4,400,000**.\n13. **Tornado (third table, B2).** It is the first in the city's history, so it is infrequent. Choose **Unusual or infrequent item, costs and grant shown gross, after transfers**. GASB 103 ended extraordinary items, and it does not allow the grant to be netted against the costs.",
       "followups": [
-        "How is depreciation on a shared building assigned?",
-        "When is a multipurpose grant program revenue?",
-        "Where do transfers appear in the statement?"
+        "What is the change in net position for Water and Sewer?",
+        "What if the outreach and youth grant had named amounts?",
+        "What is the net expense of public safety?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00050.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Government-Wide Trial Balance.** This is where the amounts for both number tables come from. It is already on the accrual basis, so nothing needs converting.\n\n- **Revenue accounts.** Work down the list from property taxes to the transfer, and mark each as a program revenue of one function, a general revenue, a transfer, or something else. Every account must land somewhere once.\n- **Function expense accounts.** The note under the table says that they leave out depreciation and interest, so they are only a start.\n- **Depreciation expense.** The single total here has to be divided with the help of the other exhibit.\n- **Opening net position.** You do not need it for the change, but you can use the balance sheet accounts to check your answer.\n\n**Notes from the Finance Office.** This tells you where each amount goes. Match each note to its accounts.\n\n- **Notes 1 and 2.** One lists what is inside each function, including the municipal court. The other gives depreciation by asset. Look for the asset that two functions share.\n- **Note 3.** It says who generates each fee and fine.\n- **Notes 4 and 5.** Ask who levies the fuel tax and what kind of revenue that makes it. For each state grant, look for what the money may be used for and whether an amount is named for each program.\n- **Note 6.** It gives two values for the land. Decide whose value matters, and when.\n- **Note 7.** It is for the investment earnings already entered.\n- **Note 8.** Look for how often such an event occurs. This is for the last question, and for deciding whether the cleanup belongs with any function.\n- **Note 9.** The business-type row is already complete. Only the transfer touches governmental activities.",
+      "followups": [
+        "Why do transfers net to zero in the total column?",
+        "What does a positive net revenue say about a function?",
+        "When could interest be a function's direct expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00050.tbs-concept": 1,
-    "TBS-BAR-00050.tbs-steps": 2,
-    "TBS-BAR-00050.tbs-exhibits": 1
+    "TBS-BAR-00050.tbs-concept": 2,
+    "TBS-BAR-00050.tbs-steps": 3,
+    "TBS-BAR-00050.tbs-exhibits": 2
   }
 }

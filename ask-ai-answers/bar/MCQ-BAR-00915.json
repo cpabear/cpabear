@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00915.mcq-concept.v2",
+      "id": "MCQ-BAR-00915.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An internal service fund's customers are other funds and departments. When they pay for services, it is a sale, like a household paying a water bill. A transfer buys nothing.\n\n- **Operating:** cash received from customers and other funds for services, and cash paid to employees and suppliers.\n- **Noncapital financing:** transfers not for capital, and borrowing and repayment not related to capital assets.\n- **Capital and related financing:** buying capital assets.\n\nSo the transfer in and the loan repayment are noncapital financing. See [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
+      "text": "This question tests how an internal service fund sorts its cash flows into GASB's four categories, starting with what counts as **operating**.\n\nThe idea: an internal service fund's customers are other funds and departments. When the police department pays the motor pool for vehicle maintenance, that is a sale of services, just as a water bill paid by a household is for a utility. A transfer is different: one fund simply moves resources to another without buying anything.\n\nThe rule: operating activities include cash received from customers and from other funds for services, and cash paid to employees and suppliers. Noncapital financing includes transfers not for capital and borrowing and repayment of debt not related to capital assets. Capital and related financing includes buying capital assets.\n\n| Cash flow | Amount | Category |\n|---|--:|---|\n| Received from other funds for vehicle services | $1,600,000 | Operating |\n| Paid to employees and suppliers | (1,150,000) | Operating |\n| Transfer in from the General Fund, not for capital | 200,000 | Noncapital financing |\n| Repayment of a short-term operating loan | (100,000) | Noncapital financing |\n| Purchase of vehicles | (700,000) | Capital and related financing |\n\nNet cash provided by operating activities is $1,600,000 - $1,150,000 = $450,000. See [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
       "followups": [
         "Is the transfer in a noncapital subsidy in the operating statement?",
         "Why are interfund service charges operating, not transfers?",
         "Which government-wide column gets this motor pool?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00915.mcq-steps.v2",
+      "id": "MCQ-BAR-00915.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Cash for services:** $1,600,000.\n2. **Cash paid to employees and suppliers:** $1,150,000.\n3. **Net them.** $1,600,000 - $1,150,000 = **$450,000**.\n4. **Place the rest.** The $200,000 transfer in less the $100,000 repayment is $100,000 of noncapital financing. The $700,000 of vehicles is capital financing.",
+      "text": "1. **Find cash from services.** Cash received from other funds for vehicle services: $1,600,000. This is operating, because the other funds paid for services.\n2. **Find cash paid for operations.** Paid to employees and suppliers: $1,150,000.\n3. **Net them.** $1,600,000 - $1,150,000 = $450,000.\n4. **Place the rest.** Transfer in, $200,000, and the operating loan repayment, ($100,000), are noncapital financing, a net inflow of $200,000 - $100,000 = $100,000. The vehicle purchases, ($700,000), are capital and related financing.\n5. **Check the total.** $450,000 + $100,000 - $700,000 = ($150,000), the motor pool's net change in cash for the year.\n\nThe answer is $450,000.\n\nOn the exam, separate interfund flows by whether something was bought. Payments for services are operating; transfers and interfund loans are noncapital financing unless they are for capital.",
       "followups": [
         "Where would interest the motor pool earns on investments go?",
         "What if the loan had financed the vehicles?",
         "Where would sale proceeds from old vehicles go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00915.mcq-explain-choices": 1,
-    "MCQ-BAR-00915.mcq-concept": 2,
-    "MCQ-BAR-00915.mcq-steps": 2
+    "MCQ-BAR-00915.mcq-concept": 3,
+    "MCQ-BAR-00915.mcq-steps": 3
   }
 }

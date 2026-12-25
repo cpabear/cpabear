@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00828.mcq-concept.v2",
+      "id": "MCQ-BAR-00828.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both plan types disclose the plan description, accounting policies, investments and fair value hierarchy, tax status, related parties, and risks. Each also adds disclosures about what it promises:\n\n| Added by a defined contribution plan | Added by a defined benefit plan |\n|---|---|\n| How employer contributions are allocated to participants' accounts | Accumulated plan benefits and the factors that changed them, if not presented as statements |\n| How participants can direct their investments | Significant actuarial assumptions and changes in them |\n| The amount and treatment of forfeited nonvested balances | Funding policy, priority order of claims on termination, and PBGC-guaranteed benefits |\n\nASU 2015-12 removed appreciation by investment type and the list of investments of 5% or more.\n\nSee [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
+      "text": "This question tests which note disclosures a defined contribution plan makes.\n\nThe idea: the notes explain the plan to participants and regulators, and what needs explaining depends on what the plan promises. A defined contribution plan promises contributions into individual accounts, so its distinctive disclosures explain how the accounts work. A defined benefit plan promises a benefit, so its distinctive disclosures explain the obligation and its funding.\n\nBoth kinds disclose a description of the plan, accounting policies, investments with the fair value hierarchy, federal income tax status, transactions with related parties, and risks and uncertainties. Then each adds its own:\n\n| Added by a defined contribution plan | Added by a defined benefit plan |\n|---|---|\n| How employer contributions are allocated to participants' accounts | Accumulated plan benefits and the factors that changed them, if not presented as statements |\n| How participants can direct their investments | Significant actuarial assumptions and changes in them |\n| The amount and treatment of forfeited nonvested balances | Funding policy, priority order of claims on termination, and PBGC-guaranteed benefits |\n\nNeither kind still discloses net appreciation by type of investment or individual investments of 5% or more of net assets; ASU 2015-12 removed both. So the disclosure the Polar Inc. 401(k) Plan must make is how Polar's contributions are allocated to accounts. See [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
       "followups": [
         "Why don't defined contribution plans disclose actuarial assumptions?",
         "When is the tax status disclosure required?",
         "What related-party transactions does a plan disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00828.mcq-explain-choices": 1,
-    "MCQ-BAR-00828.mcq-concept": 2,
+    "MCQ-BAR-00828.mcq-concept": 3,
     "MCQ-BAR-00828.mcq-remember": 1
   }
 }

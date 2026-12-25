@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00855.mcq-concept.v2",
+      "id": "MCQ-TCP-00855.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each year a taxpayer takes the larger of itemized deductions or the standard deduction. For joint filers in 2026 that is $32,200, plus $1,650 for each spouse 65 or older.\n\nSome deductions come on top either way. The senior deduction is one: $6,000 per spouse 65 or older, reduced by 6% of MAGI over $150,000. The qualified business income (QBI) deduction is another.\n\nSo compare itemized deductions with the standard deduction including age additions.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "text": "The question tests the itemize-or-standard choice and which deductions sit outside it.\n\nEach year, a taxpayer deducts the larger of itemized deductions or the standard deduction. For a 2026 joint return, the standard deduction is $32,200, plus $1,650 for each spouse 65 or older. Some deductions are allowed either way and do not affect the choice, such as the senior deduction and the QBI deduction. The senior deduction is $6,000 for each spouse 65 or older, reduced by 6% of MAGI over $150,000 on a joint return.\n\nThe practical point for year-end planning is to compare itemized deductions with the right standard deduction, including the additional amounts for age, before deciding whether bunching or prepaying deductions would help.\n\nEllis and Jamie are both over 65, so their standard deduction is $32,200 + $3,300 = $35,500. Their itemized deductions of $34,000 fall short, so they take the standard deduction. Their MAGI of $120,000 is under $150,000, so each takes the full $6,000 senior deduction, $12,000 in all. Their total deductions from AGI are $35,500 + $12,000 = $47,500. With itemized deductions this close to the line, a year of bunched charitable gifts could let them itemize in that year.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
       "followups": [
         "How does a donor-advised fund make bunching practical?",
         "What if only one spouse were 65?",
         "Does the QBI deduction depend on itemizing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00855.mcq-steps.v1",
+      "id": "MCQ-TCP-00855.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the standard deduction.** $32,200 + 2 × $1,650 = $35,500.\n2. **Compare with itemized deductions.** $35,500 is more than $34,000, so they take the standard deduction.\n3. **Check the senior deduction phase-out.** MAGI of $120,000 is below $150,000, so there is no reduction.\n4. **Compute the senior deductions.** 2 × $6,000 = $12,000.\n5. **Add.** $35,500 + $12,000 = $47,500.\n\nThey deduct $47,500 from AGI. On the exam, add the age amounts to the standard deduction before comparing it with itemized deductions, then add the deductions allowed either way.",
+      "text": "1. **Standard deduction.** Each spouse is 65 or older, so each adds $1,650: $32,200 + 2 × $1,650 = $35,500.\n2. **Itemize or not?** They take the larger amount. $35,500 beats the $34,000 of itemized deductions, so they take the standard deduction.\n3. **Senior deduction.** This is a separate deduction, allowed whether or not a couple itemizes, so it plays no part in step 2.\n4. **Is it reduced?** Only when MAGI is above $150,000. Theirs is $120,000, so each spouse keeps the full amount: 2 × $6,000 = $12,000.\n5. **Total.** $35,500 + $12,000 = **$47,500**.\n\nThe most common slip is to compare $34,000 with the basic $32,200 and itemize, which gives $34,000 + $12,000 = $46,000. Allowing one senior deduction for the whole return gives $41,500. Leaving it out gives $35,500, as if the extra $1,650 for age were the only benefit.",
       "followups": [
         "What if their MAGI were $160,000?",
-        "How much would gifts need to be for itemizing to win?",
+        "How large would gifts have to be before itemizing wins?",
         "Would a $2,000 cash gift to their church change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00855.mcq-explain-choices": 1,
-    "MCQ-TCP-00855.mcq-concept": 2,
-    "MCQ-TCP-00855.mcq-steps": 1
+    "MCQ-TCP-00855.mcq-concept": 3,
+    "MCQ-TCP-00855.mcq-steps": 2
   }
 }

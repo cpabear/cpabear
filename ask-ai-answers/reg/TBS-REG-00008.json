@@ -3,45 +3,45 @@
   "hash": "4faaeb0c41fd",
   "answers": [
     {
-      "id": "TBS-REG-00008.tbs-concept.v2",
+      "id": "TBS-REG-00008.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "How you get property decides its starting basis.\n\n- **Purchase.** Cost, plus the costs of acquiring title. Loan costs are not included, and a lump sum is split by relative fair market value.\n- **Gift.** The donor's basis, plus gift tax on the appreciation. If the value at the gift is below the donor's basis, a loss is figured from that value instead. A sale price between the two gives no gain or loss.\n- **Inheritance.** Value at death. If the executor elects the alternate valuation date, it is the value six months later, or on the date the property is distributed or sold if that comes first.\n- **Converted to rental.** Depreciation starts from the lower of adjusted basis and value at conversion.\n\nMatch each property here to its rule. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
+      "text": "Basis is what the tax law treats as your investment in a property, and how you got the property decides where it starts. Someone who paid for it starts with the cost. Someone who received it starts with the giver's figure or with its value, depending on the kind of transfer.\n\n- **Purchase.** Cost is the price plus what it took to acquire title. Costs of borrowing belong to the loan, and expenses of owning the property are deducted, so neither enters basis. A single price for land and building is split by relative fair market value, because only the building can be depreciated.\n- **Gift.** The donee takes the donor's basis, plus the part of any gift tax that relates to the appreciation. If the property was worth less than the donor's basis, there are two figures: the donor's basis for a gain, and the value at the gift for a loss. Between the two there is neither. This keeps a donor from handing a built-in loss to someone else.\n- **Holding period of a gift.** The donor's period is added when the donor's basis is used. When the value at the gift is used, the period starts with the gift.\n- **Inheritance.** Basis is the value at death. If the executor validly elects the alternate valuation date, it is the value six months later, or on the date the property is distributed or sold if that is earlier.\n- **Conversion to rental.** Depreciation starts from the lower of adjusted basis and value at conversion, so a decline during personal use is never deducted.\n\nCorinne has one or more of each kind, so name the kind before using any figure. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
       "followups": [
-        "When does a donee's holding period include the donor's?",
+        "How does basis carry over between spouses?",
         "When may an executor elect the alternate valuation date?",
-        "Why are loan points left out of basis?"
+        "What basis does a surviving joint owner take?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00008.tbs-steps.v2",
+      "id": "TBS-REG-00008.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Office building (B2).** From the Settlement Statement, add title costs to the price: $480,000 + $2,400 + $3,900 + $2,700 = $489,000. Points and taxes for Corinne's own period are not basis. The appraisal puts the building at $390,000 of a total $130,000 + $390,000 = $520,000, so its share is $489,000 × $390,000 ÷ $520,000 = $366,750.\n2. **Rosalind's land (B3).** The appreciation is $250,000 - $90,000 = $160,000. The gift tax on it is the tax paid times the appreciation over the taxable gift: $92,400 × $160,000 ÷ $231,000 = $64,000. Add that to Rosalind's basis: $90,000 + $64,000 = $154,000.\n3. **Bitterroot sale (B4, B5).** Value at the gift, $30,000, was below Wendell's $42,000, so the loss basis is $30,000: $26,500 - $30,000 = -$3,500. When that value is the basis, the holding period starts at the gift, January 20. She sold on September 14, within a year, so it is a short-term capital loss.\n4. **Sale at $36,000 (B6).** The basis for gain is $42,000 and the basis for loss is $30,000. The price falls between them, so there is no gain or loss. Enter 0.\n5. **Ashgrove shares (B7).** The alternate date was elected, and these were distributed before six months passed. Use the September 1 value: $184,000.\n6. **Former home (B8).** The house's adjusted basis is $380,000 - $80,000 + $25,000 = $325,000. Its value of $255,000 is lower, so enter 255,000.",
+      "text": "1. **Office building (B2).** From the settlement statement, add the costs of acquiring title to the price: $480,000 + $2,400 + $3,900 + $2,700 = $489,000. Leave out the $4,500 of points, a cost of the loan that is amortized over its term, and the $1,800 of taxes for Corinne's own period, which she deducts. The appraisal totals $130,000 + $390,000 = $520,000, so the building's share is $489,000 × $390,000 ÷ $520,000 = **$366,750**. Using the $390,000 appraisal itself would be wrong: values set the split, not the total.\n2. **Rosalind's land (B3).** The land was worth more than Rosalind's basis, so Corinne takes that basis plus the gift tax on the appreciation. Appreciation is $250,000 - $90,000 = $160,000. The tax on it is $92,400 × $160,000 ÷ $231,000 = $64,000, where $231,000 is the gift after the annual exclusion. The basis is $90,000 + $64,000 = **$154,000**. Adding all $92,400 would count tax on value that was already in Rosalind's basis.\n3. **Bitterroot loss (B4).** The $30,000 value at the gift was below Wendell's $42,000 basis, so a loss is measured from $30,000: $26,500 - $30,000 = -$3,500. Enter **-3,500**. The other $12,000 of decline happened while Wendell owned the shares, and Corinne cannot deduct it.\n4. **Character (B5).** The value at the gift was used, so Wendell's years since 2015 do not count. Corinne's period runs from January 20 to September 14, 2026, less than a year: **Short-term capital loss**.\n5. **Bitterroot at $36,000 (B6).** For a gain, the basis is $42,000, and $36,000 is below it. For a loss, the basis is $30,000, and $36,000 is above it. There is neither a gain nor a loss: enter **0**.\n6. **Ashgrove shares (B7).** The executor elected the alternate valuation date. Six months after the May 10 death is November 10, but the shares were distributed on September 1, which is earlier, so that day's value is the basis: **$184,000**. The $171,000 value would apply only if the estate had still held them. Desmond's $65,000 cost does not carry over to an heir.\n7. **Former home (B8).** Take out the land and add the roof: $380,000 - $80,000 + $25,000 = $325,000 of adjusted basis for the house. The house was worth $255,000 on July 1, 2026. Depreciation starts from the lower figure, **$255,000**.",
       "followups": [
+        "What if Corinne had sold the Bitterroot shares for $45,000?",
         "What would the Ashgrove basis be without the election?",
-        "How does Corinne recover the points on the loan?",
-        "What basis applies if Corinne later sells the former home?"
+        "What basis would measure a gain on the former home?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00008.tbs-exhibits.v1",
+      "id": "TBS-REG-00008.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Settlement Statement (Buyer's Side).** This is for the office building row. Decide which charges are costs of getting title, and which relate to the loan or to Corinne's own period. The appraisal splits cost between land and building. How the price was paid does not change the basis.\n\n**Property Received from Family.** Each gift or inheritance feeds its own rows. For Rosalind's land, use her basis, value, and gift tax figures. For Wendell's shares, compare basis with value and note the gift and sale dates. For Desmond's shares, check the election and the distribution date.\n\n**Notes on Former Home.** This is for the last row. Separate land from house in cost and in value, and include improvements.",
+      "text": "**Settlement Statement (Buyer's Side).** This is for the office building row only.\n\n- **The charges after the contract price.** For each one, ask what it paid for: getting title, getting the loan, or a cost of owning the property after settlement. Only one of those groups belongs in basis.\n- **The mortgage and the cash paid.** They show how the price was financed. Decide whether that affects cost.\n- **The note below the table.** The appraised values split the cost between land and building. They add up to more than the price, so use them as proportions. The fact that the building is leased to business tenants changes no answer here.\n\n**Property Received from Family.** This is for five of the seven rows. First note whether each property came as a gift or from an estate.\n\n- **Rosalind's land.** Compare her basis with the value at the gift to see which gift rule applies. Then use the taxable gift and the gift tax paid to find how much tax relates to the appreciation. The annual exclusion has already been taken out of the taxable gift.\n- **Wendell's shares.** Compare his basis with the value at the gift, and set each sale price, the actual one and the $36,000 one, against both figures. The date of the gift and the date of the sale are for the character row. Ask whether his 2015 purchase date counts.\n- **Desmond's shares.** Three values are given for three dates. The election and the distribution date tell you which one to use. Consider whether his 2009 cost has any part in it.\n\n**Notes on Former Home.** This is for the last row.\n\n- **The 2018 cost and the 2021 roof.** Together they give the adjusted basis of the house once you leave out the land.\n- **The values on July 1, 2026.** Take the house's value alone and compare it with that adjusted basis.",
       "followups": [
-        "What costs are added to a property's purchase price?",
-        "How is a lump-sum price split between land and building?",
-        "How does inherited property get its basis?"
+        "How long is inherited property treated as held?",
+        "When does a repair get added to basis?",
+        "Why must land be separated from a building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00008.tbs-concept": 2,
-    "TBS-REG-00008.tbs-steps": 2,
-    "TBS-REG-00008.tbs-exhibits": 1
+    "TBS-REG-00008.tbs-concept": 3,
+    "TBS-REG-00008.tbs-steps": 3,
+    "TBS-REG-00008.tbs-exhibits": 2
   }
 }

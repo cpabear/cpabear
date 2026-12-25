@@ -3,16 +3,16 @@
   "hash": "e413284735c7",
   "answers": [
     {
-      "id": "MCQ-TCP-00299.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00299.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $25,000 loss. An intercompany loss is deferred until the land leaves the group.\n\n**$0; $25,000 loss.** This is the answer. In 2027, Cub Supply's gain of $175,000 - $160,000 = $15,000 is netted with Kodiak Realty's deferred loss of $160,000 - $200,000 = $40,000.\n\n**$0; $15,000 gain.** This treats the loss as permanently disallowed. Inside a consolidated group, it is only deferred.\n\n**$0; $40,000 loss.** This takes in Kodiak Realty's loss but omits Cub Supply's own $15,000 gain on the outside sale.\n\n**$40,000 loss; $15,000 gain.** This deducts the loss in 2026, while the land is still in the group.",
+      "text": "The answer is $0; $25,000 loss. Kodiak Realty's $40,000 loss on the sale to Cub Supply is deferred in 2026, and in 2027 it is taken into account along with Cub Supply's own $15,000 gain on the outside sale.\n\n**$0; $25,000 loss.** This is the answer. In 2026 the land stays in the group, so Kodiak Realty's loss ($160,000 - $200,000 = $40,000) waits and the group reports nothing. In 2027 Cub Supply reports $175,000 - $160,000 = $15,000 of gain, and Kodiak Realty takes its $40,000 loss into account: $15,000 - $40,000 = $25,000 net loss. That is a single corporation's result, $175,000 - $200,000.\n\n**$0; $15,000 gain.** This treats Kodiak Realty's loss as permanently disallowed, as it can be on a sale to a related party outside a consolidated group. Inside the group, an intercompany loss is deferred, not disallowed, so it comes back when the land leaves.\n\n**$0; $40,000 loss.** This takes Kodiak Realty's deferred loss into account but leaves out Cub Supply's own $15,000 gain. Cub Supply's basis is the $160,000 it paid, so it does have a gain on selling for $175,000.\n\n**$40,000 loss; $15,000 gain.** This deducts Kodiak Realty's loss in 2026, when it sells to Cub Supply. An intercompany loss waits until the land leaves the group, just as a gain does.\n\nThe question asks for 2026 first, then 2027, and only the choice that deducts the loss at the intercompany sale shows anything for 2026. The real test is the 2027 figure.",
       "followups": [
         "Why isn't the loss disallowed like a related party loss?",
         "What if Cub Supply sold the land for $150,000?",
         "Is the $25,000 net loss long-term or short-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00299.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00299.mcq-explain-choices": 2,
+    "MCQ-TCP-00299.mcq-explain-choices": 3,
     "MCQ-TCP-00299.mcq-concept": 1,
     "MCQ-TCP-00299.mcq-steps": 1
   }

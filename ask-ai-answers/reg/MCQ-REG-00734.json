@@ -3,33 +3,33 @@
   "hash": "02fb196429ef",
   "answers": [
     {
-      "id": "MCQ-REG-00734.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00734.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an LLC whose members are U.S. citizens with different voting rights. To elect S status, an LLC must meet every S corporation requirement, with its members treated as shareholders.\n\n**An LLC whose members are Bear Co. and two U.S. citizens.** A corporation is not an eligible shareholder. One ineligible member disqualifies the whole LLC.\n\n**An LLC whose operating agreement gives one member a preferred return.** An S corporation may have only one class of stock. Different distribution rights create a second class.\n\n**An LLC whose members include a nonresident alien individual.** Individual shareholders must be U.S. citizens or residents, so this LLC cannot elect S status.\n\n**An LLC whose members are U.S. citizens with different voting rights.** This is the answer. Citizens are eligible shareholders, and differences in voting or management rights alone do not create a second class of stock.",
+      "text": "The answer is an LLC whose members are U.S. citizens with different voting rights. An LLC that elects S status must meet every S corporation requirement, with its members treated as shareholders, and only this LLC does.\n\n**An LLC whose members are Bear Co. and two U.S. citizens.** Bear Co. is a corporation, and a corporation is not an eligible shareholder. One ineligible member disqualifies the whole LLC, even though the two citizens are eligible.\n\n**An LLC whose operating agreement gives one member a preferred return.** An S corporation may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds. A preferred return gives one member different distribution rights, which creates a second class of stock. An LLC planning an S election usually amends its agreement first, so that distributions follow ownership.\n\n**An LLC whose members include a nonresident alien individual.** Individual shareholders must be U.S. citizens or residents. A nonresident alien is not an eligible shareholder, so the LLC cannot elect S status.\n\n**An LLC whose members are U.S. citizens with different voting rights.** This is the answer. U.S. citizens are eligible shareholders, and the one-class-of-stock rule looks at economic rights, to distributions and liquidation proceeds. Differences in voting or management rights alone are allowed.\n\nThe statement that each LLC has fewer than 100 members takes the shareholder limit off the table. Every LLC passes that test, so the answer turns on who the members are and what rights their interests carry.",
       "followups": [
         "Why are operating agreements a problem for S elections?",
         "Could a resident alien be a member instead?",
         "Can an LLC fix a preferred return before electing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00734.mcq-concept.v2",
+      "id": "MCQ-REG-00734.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An LLC can elect S status only if it would qualify as an S corporation. Two things often get in the way.\n\n**Who the members are.** Members must be eligible shareholders: U.S. citizens or residents, estates, and certain trusts and tax-exempt organizations. A corporation, partnership, or nonresident alien disqualifies the LLC.\n\n**What the operating agreement says.** Only one class of stock is allowed, so every interest needs identical rights to distributions and liquidation proceeds. Preferred returns or special allocations can break this. Voting differences alone are fine.\n\nSo only the LLC with U.S. citizen members and different voting rights may file Form 2553. See [LLCs that cannot elect S status](/reg/taxation-of-entities/limited-liability-company#llcs-that-cannot-elect-s-status).",
+      "text": "This question tests which LLCs can become S corporations. An LLC can elect S status only if it could qualify as an S corporation, with each member treated as a shareholder. Two features common in LLCs stand in the way.\n\n**Who the members are.** Every shareholder must be eligible: individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. A member that is a corporation, a partnership (including an LLC taxed as one), or a nonresident alien disqualifies the LLC.\n\n**What the operating agreement says.** An S corporation may have only one class of stock, so every member's interest must carry identical rights to distributions and liquidation proceeds. Agreements written for partnership taxation often give a member a preferred return, special allocations, or liquidation rights based on capital accounts, and these can create a second class of stock. Differences in voting or management rights alone are allowed.\n\n| LLC | Problem |\n|---|---|\n| Bear Co. and two U.S. citizens | A corporation is not an eligible shareholder |\n| Preferred return for one member | Different distribution rights create a second class of stock |\n| Nonresident alien member | A nonresident alien is not an eligible shareholder |\n| U.S. citizens with different voting rights | None: voting differences alone are allowed |\n\nSo only the LLC owned by U.S. citizens with different voting rights may elect S status by filing Form 2553. See [LLCs that cannot elect S status](/reg/taxation-of-entities/limited-liability-company#llcs-that-cannot-elect-s-status).",
       "followups": [
         "What happens if an S corporation LLC admits a corporate member?",
         "Do special allocations always create a second class of stock?",
         "Does an LLC need Form 8832 before filing Form 2553?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00734.mcq-explain-choices": 2,
-    "MCQ-REG-00734.mcq-concept": 2,
+    "MCQ-REG-00734.mcq-explain-choices": 3,
+    "MCQ-REG-00734.mcq-concept": 3,
     "MCQ-REG-00734.mcq-remember": 1
   }
 }

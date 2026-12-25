@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00510.mcq-concept.v2",
+      "id": "MCQ-BAR-00510.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "At the end of each reporting period, the seller updates its estimate of variable consideration, including the constraint. The part of a change that relates to goods already transferred hits revenue in the current period, as a cumulative catch-up. Earlier periods are not restated.\n\nA retroactive volume rebate reprices every unit bought in the year. Kodiak now expects 4,000 units, short of 5,000, and a significant reversal is not probable at $200. So 3,000 units × $200 = $600,000 cumulative, less $180,000 already recognized, gives $420,000.\n\nSee [Updating the Estimate Each Period](/bar/technical-accounting-assets-and-revenue/revenue-recognition#updating-the-estimate-each-period).",
+      "text": "This question tests how an estimate of variable consideration is updated after inception.\n\nThe idea: an estimate is the seller's best judgment today, and later facts may change it. When they do, the seller corrects revenue for everything delivered so far in the current period, rather than going back and changing earlier periods.\n\nThe rule: at the end of each reporting period, the seller updates its estimate of variable consideration, including its assessment of the constraint, to reflect the facts at that date. The part of a change that relates to goods or services already transferred is recognized as revenue, or as a reduction of revenue, in the period of the change: a cumulative catch-up.\n\nA retroactive volume rebate shows this well, because reaching the threshold reprices every unit bought in the year:\n\n| | First quarter | Second quarter |\n|---|---|---|\n| Expected price per unit | $180 (rebate expected) | $200 (no rebate expected) |\n| Units bought | 1,000 | 2,000 |\n| Revenue | 1,000 × $180 = $180,000 | 2,000 × $200 + 1,000 × $20 = $420,000 |\n| Refund liability at quarter-end | $20,000 | $0 |\n\nAfter losing a major customer, Grizzly is expected to buy only 4,000 units, short of the 5,000 needed, and Kodiak concludes that a significant reversal is not probable at $200. So all 3,000 units sold so far are priced at $200: cumulative revenue of 3,000 × $200 = $600,000, less the $180,000 recognized in the first quarter, is $420,000 for the second quarter. See [Updating the Estimate Each Period](/bar/technical-accounting-assets-and-revenue/revenue-recognition#updating-the-estimate-each-period).",
       "followups": [
         "Why is the rebate variable consideration at all?",
         "What if Grizzly were expected to buy exactly 5,000 units?",
         "Does the constraint apply when the estimate rises?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00510.mcq-steps.v2",
+      "id": "MCQ-BAR-00510.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Update the estimate.** At 4,000 units, no rebate applies, so every unit is $200.\n2. **Price the second-quarter units.** 2,000 × $200 = $400,000.\n3. **Catch up the first quarter.** 1,000 × ($200 - $180) = $20,000.\n4. **Add.** $400,000 + $20,000 = **$420,000**. This reverses the $20,000 refund liability.\n\nCheck: the units sold to date are 1,000 + 2,000 = 3,000. At $200 that is $600,000, less $180,000 already recognized, or $420,000.",
+      "text": "1. **Update the estimate.** Grizzly is now expected to buy 4,000 units, below 5,000, so every unit will be priced at $200, and Kodiak concludes the constraint is met at that price.\n2. **Price the second-quarter units.** 2,000 × $200 = $400,000.\n3. **Catch up the first-quarter units.** They were recognized at $180. The change is $200 - $180 = $20 a unit: 1,000 × $20 = $20,000.\n4. **Add.** $400,000 + $20,000 = $420,000.\n5. **Check cumulatively.** 3,000 units × $200 = $600,000 to date, less $180,000 recognized in the first quarter = $420,000.\n6. **Clear the liability.** The $20,000 refund liability from the first quarter is reversed into revenue.\n\nThe answer is $420,000.\n\nOn the exam, compute cumulative revenue to date at the new price and subtract what earlier periods recognized. That one subtraction gets the catch-up and its direction right.",
       "followups": [
         "What would Kodiak report as a refund liability at June 30?",
         "What if Grizzly bought 2,500 more units in the third quarter?",
         "Why work cumulatively instead of quarter by quarter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00510.mcq-explain-choices": 1,
-    "MCQ-BAR-00510.mcq-concept": 2,
-    "MCQ-BAR-00510.mcq-steps": 2
+    "MCQ-BAR-00510.mcq-concept": 3,
+    "MCQ-BAR-00510.mcq-steps": 3
   }
 }

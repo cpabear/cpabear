@@ -3,16 +3,16 @@
   "hash": "691291edf8c8",
   "answers": [
     {
-      "id": "MCQ-TCP-00852.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00852.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $264. The senior deduction ends after 2028, so only a 2028 distribution can cost Logan part of it.\n\n**$264.** This is the answer. A December 2028 distribution raises tax by $4,664. A January 2029 one raises it by $4,400. The difference is $264.\n\n**$1,200.** This is the deduction lost, not the tax on it: 22% × $1,200 = $264.\n\n**$1,320.** This assumes the whole $6,000 deduction is lost. Only $1,200 is, since it shrinks by 6 cents per dollar.\n\n**$4,664.** This is the 2028 tax avoided. The distribution is still taxed in 2029.",
+      "text": "The answer is $264. The senior deduction exists only through 2028, so income taken in 2028 can cost part of it while the same income in 2029 cannot. Even at the same bracket rate, waiting saves the tax on the deduction the income would take away.\n\n**$264.** This is the answer. In December 2028, the distribution raises MAGI from $80,000 to $100,000 and cuts the senior deduction by 6% × $20,000 = $1,200, so taxable income rises by $21,200 and tax by $4,664. In January 2029, there is no senior deduction left to lose, so the distribution adds 22% × $20,000 = $4,400. The difference is $264.\n\n**$1,200.** This is the amount of senior deduction the December distribution would take away, not the tax on it. A deduction is worth the marginal rate: 22% × $1,200 = $264.\n\n**$1,320.** This assumes the distribution would wipe out the whole $6,000 senior deduction, 22% × $6,000. The deduction phases out gradually, 6 cents per dollar of MAGI over $75,000, so the extra $20,000 of MAGI costs $1,200 of it, and Logan keeps $4,500.\n\n**$4,664.** This counts the 2028 tax that waiting avoids but forgets that the distribution is still taxed in 2029. A move between years is worth the difference between the two years' tax, $4,664 - $4,400.\n\nThe broader point from the chapter: income deferred past 2028 no longer costs part of the tips, overtime, car loan interest, or senior deductions, because those deductions end after 2028.",
       "followups": [
         "What if Logan's MAGI were already over $175,000?",
         "Which other deductions end after 2028?",
         "How does the SALT cap change in 2030?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00852.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00852.mcq-steps.v1",
+      "id": "MCQ-TCP-00852.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Senior deduction without the distribution (2028).** MAGI of $80,000 is $5,000 over $75,000: $6,000 - 6% × $5,000 = $5,700.\n2. **Senior deduction with it (2028).** MAGI of $100,000 is $25,000 over: $6,000 - 6% × $25,000 = $4,500.\n3. **Taxable income added in 2028.** $20,000 + ($5,700 - $4,500) = $21,200.\n4. **Tax added in 2028.** 22% × $21,200 = $4,664.\n5. **Tax added in 2029.** No senior deduction exists, so 22% × $20,000 = $4,400.\n6. **Compare.** $4,664 - $4,400 = $264.\n\nWaiting saves $264. On the exam, when a deduction ends on a set date, price the income in each year under that year's law.",
+      "text": "1. **What differs between the years.** The bracket is 22% in both. The senior deduction exists in 2028 but not in 2029, so only a 2028 distribution can shrink it.\n2. **Deduction without the distribution.** MAGI of $80,000 is $5,000 over $75,000: $6,000 - 6% × $5,000 = $5,700.\n3. **Deduction with it.** MAGI of $100,000 is $25,000 over: $6,000 - 6% × $25,000 = $4,500.\n4. **Tax if taken in 2028.** Taxable income rises by the distribution and by the deduction lost, $5,700 - $4,500 = $1,200: 22% × $21,200 = $4,664.\n5. **Tax if taken in 2029.** No deduction is at stake: 22% × $20,000 = $4,400.\n6. **Saving.** $4,664 - $4,400 = **$264**.\n\nThe most common slip is to answer $1,200, the deduction lost and not the tax on it. Assuming that the whole $6,000 disappears gives $1,320. Stopping at $4,664 forgets that the distribution is still taxed in 2029.",
       "followups": [
         "What if Logan took only $10,000 in 2028?",
         "How would a QCD affect Logan's senior deduction?",
         "What if Logan were in a higher bracket in 2029?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00852.mcq-explain-choices": 2,
+    "MCQ-TCP-00852.mcq-explain-choices": 3,
     "MCQ-TCP-00852.mcq-concept": 1,
-    "MCQ-TCP-00852.mcq-steps": 1
+    "MCQ-TCP-00852.mcq-steps": 2
   }
 }

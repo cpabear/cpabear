@@ -3,33 +3,33 @@
   "hash": "b2c751a49e90",
   "answers": [
     {
-      "id": "MCQ-FAR-00691.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00691.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Listed shares bought on the exchange from an unrelated investor.\" A purchase price usually equals fair value when the deal is orderly, between independent parties, and in the market where the item would be sold.\n\n**Listed shares bought on the exchange from an unrelated investor.** This is the answer. Bear could sell them in the same market at about that price.\n\n**A building bought from Bear's controlling stockholder at a price she set.** A related-party price may not be on market terms.\n\n**Machinery bought from a supplier forced to sell it within one week.** A seller under duress may accept less than fair value.\n\n**A patent bought with a machine and a customer list for a single price.** The price covers three items, but only the patent is being measured.",
+      "text": "The answer is \"Listed shares bought on the exchange from an unrelated investor.\" A transaction price is an entry price and fair value is an exit price, but the two usually match when the purchase is orderly, between independent parties, and in the market where the item would be sold. ASC 820 names four situations in which they may differ, and each wrong choice is one of them.\n\n**Listed shares bought on the exchange from an unrelated investor.** This is the answer. The exchange is the shares' principal market, the seller is independent, and nothing forced the trade. Bear could sell the shares in the same market at the price it just paid, so the entry price and the exit price coincide.\n\n**A building bought from Bear's controlling stockholder at a price she set.** This is a related-party transaction. A price set by a related party may not reflect market terms, so it is not presumed to be fair value, although it may still be used as an input if it was on market terms.\n\n**Machinery bought from a supplier forced to sell it within one week.** This is a sale under duress. A seller forced to sell quickly may accept less than an orderly sale would bring, so the price may be below fair value. The forced seller's discount does not lower the machinery's fair value, which is still the price an orderly sale would bring.\n\n**A patent bought with a machine and a customer list for a single price.** The unit of account differs. The price covers three items, but the patent alone is being measured, so its fair value must be measured separately rather than read from the price.\n\nThe fourth situation, a purchase in a market other than the principal market, does not appear among the choices.",
       "followups": [
         "Can a related-party price ever be used as an input?",
         "What happens when the price paid differs from fair value?",
         "How is the patent's fair value measured separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00691.mcq-concept.v2",
+      "id": "MCQ-FAR-00691.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A purchase price is an **entry price**. Fair value is an **exit price**: what you would get by selling. They often match, but ASC 820 names four cases where they may not:\n\n1. The parties are related.\n2. The seller is under duress or forced to accept the price.\n3. The unit of account differs: the price covers more than the item measured, or includes transaction costs.\n4. The purchase is not in the principal (or most advantageous) market.\n\nOnly the exchange-traded shares avoid all four. See [Transaction Price and Fair Value](/far/special-topics-and-transactions/fair-value-measurement#transaction-price-and-fair-value).",
+      "text": "This question tests when the price paid for an item can stand in for its fair value at initial recognition.\n\nThe price a buyer pays is an **entry price**. Fair value is an **exit price**, what the holder would receive to sell the item. In many purchases the two are the same: an asset bought in an orderly deal with an independent party, in the market where it would be sold, is usually worth what was just paid for it.\n\nASC 820 names four situations in which the transaction price may not equal fair value at initial recognition:\n\n1. The transaction is between related parties.\n2. The seller acts under duress or is forced to accept the price.\n3. The unit of account differs: the price covers more than the item measured, or includes transaction costs.\n4. The transaction takes place in a market other than the principal (or most advantageous) market.\n\nThree of the choices each fit one of these: the building (related party), the machinery (forced sale), and the patent (bought with other items for one price). Only the listed shares, bought on the exchange from an unrelated investor, avoid all four, so that price is most likely to equal fair value.\n\nWhen a standard requires an item to be measured at fair value at initial recognition and the price differs from fair value, the difference is recognized in earnings unless that standard says otherwise. See [Transaction Price and Fair Value](/far/special-topics-and-transactions/fair-value-measurement#transaction-price-and-fair-value).",
       "followups": [
         "Why is the purchase price called an entry price?",
         "Do transaction costs make the price differ from fair value?",
         "What if a dealer bought from a retail customer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00691.mcq-explain-choices": 2,
-    "MCQ-FAR-00691.mcq-concept": 2,
+    "MCQ-FAR-00691.mcq-explain-choices": 3,
+    "MCQ-FAR-00691.mcq-concept": 3,
     "MCQ-FAR-00691.mcq-remember": 1
   }
 }

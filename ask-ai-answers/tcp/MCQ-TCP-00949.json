@@ -3,32 +3,32 @@
   "hash": "090826644633",
   "answers": [
     {
-      "id": "MCQ-TCP-00949.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00949.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Den Builders and Cub Supply. Each subsidiary must be an includible corporation, owned directly by one or more members at least 80% by vote and by value.\n\n**None of them.** This reads the test as more than 80%. The rule is at least 80%, so both 80% holdings qualify.\n\n**Den Builders only.** This multiplies down the chain: 80% × 80% = 64%. The test looks only at direct ownership by members. Den Builders is a member and directly owns 80% of Cub Supply.\n\n**Den Builders, Cub Supply, and Grizzly Export.** Grizzly Export is a DISC, which is not an includible corporation. Even 100% ownership does not bring it in.\n\n**Den Builders and Cub Supply.** This is the answer. Grizzly directly owns 80% of Den Builders, and Den Builders directly owns 80% of Cub Supply. Both are includible domestic corporations.",
+      "text": "The answer is Den Builders and Cub Supply. Each member other than the common parent must be owned at least 80%, by vote and by value, directly by one or more members, and only includible corporations can be members at all.\n\n**None of them.** This reads the test as \"more than 80%.\" The rule is at least 80% of the total voting power and at least 80% of the total value, so Grizzly's 80% of Den Builders and Den Builders' 80% of Cub Supply both qualify.\n\n**Den Builders only.** This multiplies ownership down the chain: 80% × 80% = 64%, so Grizzly seems to own too little of Cub Supply. The test does not look through the chain. It asks whether members, directly, own 80% of the corporation. Den Builders is a member, and it owns 80% of Cub Supply directly.\n\n**Den Builders, Cub Supply, and Grizzly Export.** This includes the DISC. Section 1504(b) lists the corporations that are not includible: tax-exempt organizations, life insurance companies (unless the group elects), foreign corporations, RICs and REITs, DISCs, and S corporations. Owning 100% of a DISC does not bring it into the group.\n\n**Den Builders and Cub Supply.** This is the answer. Grizzly, the common parent, directly owns 80% of Den Builders. Den Builders, now a member, directly owns 80% of Cub Supply. Both are includible domestic corporations.\n\n| Corporation | Owned directly by a member | Includible? | Member? |\n|---|---|---|---|\n| Den Builders | 80% by Grizzly | Yes | Yes |\n| Cub Supply | 80% by Den Builders | Yes | Yes |\n| Grizzly Export | 100% by Grizzly | No (DISC) | No |",
       "followups": [
         "What if Den Builders owned only 79% of Cub Supply?",
         "Can a wholly owned foreign subsidiary ever join the group?",
         "Does nonvoting preferred stock count in the 80% test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00949.mcq-concept.v2",
+      "id": "MCQ-TCP-00949.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Only an affiliated group may file a consolidated return. It requires high ownership through a chain of corporations that are allowed to join.\n\nUnder §1504(a), a common parent that is an includible corporation must directly own at least 80% of the vote and value of at least one other includible corporation. Every other member must be owned at that same level, directly, by one or more members. Members' holdings can be added together, but they are never multiplied down the chain. Foreign corporations, RICs, REITs, DISCs, and S corporations, among others, cannot join.\n\nSo Den Builders and Cub Supply qualify, even though Grizzly's indirect share of Cub Supply is only 64%. Grizzly Export, a DISC, does not.\n\nSee [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "text": "The question tests who can be in an affiliated group, the only kind of group that may file a consolidated return.\n\nThe idea: a consolidated return treats a parent and its subsidiaries as one taxpayer, but only when the parent controls them through a chain of high ownership, and only when each corporation is a kind the rules allow.\n\nThe rule, from §1504(a): there must be a common parent that is itself an includible corporation and that directly owns stock with at least 80% of the total voting power and at least 80% of the total value of at least one other includible corporation. Every other member must be owned at the same 80% level, directly, by one or more members. Ownership by members can be added together, but it is never multiplied down the chain. Section 1504(b) keeps some corporations out entirely, including foreign corporations, RICs, REITs, DISCs, and S corporations.\n\nApplied here: Grizzly directly owns 80% of Den Builders, so Den Builders is a member. Den Builders directly owns 80% of Cub Supply, so Cub Supply is a member, even though Grizzly's indirect share is only 64%. Grizzly Export is a DISC, so it cannot join, however much of it Grizzly owns.\n\nSee [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group) for the vote and value tests and the list of corporations that are not includible.",
       "followups": [
         "Can stock owned by Grizzly and Den Builders be combined?",
         "Why can't two corporations owned by one individual file together?",
         "What kinds of preferred stock are ignored in the 80% test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00949.mcq-explain-choices": 2,
-    "MCQ-TCP-00949.mcq-concept": 2
+    "MCQ-TCP-00949.mcq-explain-choices": 3,
+    "MCQ-TCP-00949.mcq-concept": 3
   }
 }

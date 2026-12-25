@@ -3,33 +3,33 @@
   "hash": "775c4053b8d7",
   "answers": [
     {
-      "id": "MCQ-BAR-00645.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00645.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A $45,000 decrease in additional paid-in capital.\" Polar keeps control, so this is a deal between owners. The gap between the price and the NCI removed goes to APIC.\n\n**A $45,000 loss in consolidated net income.** While the parent keeps control, buying shares causes no gain or loss.\n\n**A $45,000 decrease in additional paid-in capital.** This is the answer. The NCI falls by half, $450,000 / 2 = $225,000. Polar paid $270,000 - $225,000 = $45,000 more than that, which reduces APIC.\n\n**A $45,000 increase in consolidated goodwill.** Goodwill is measured only when control is obtained. Later purchases do not change it.\n\n**A $15,000 increase in additional paid-in capital.** This uses 15% of the appraisal, $285,000. The NCI is removed at its carrying amount, not fair value.",
+      "text": "The answer is \"A $45,000 decrease in additional paid-in capital.\" Polar controls Kodiak before and after the purchase, so buying shares from the NCI is a transaction between owners: the NCI falls by the carrying amount of the shares bought, and the difference from the price goes to APIC, with no gain or loss.\n\n**A $45,000 loss in consolidated net income.** The $45,000 is the right amount in the wrong place. While the parent keeps control, buying or selling shares is an equity transaction and produces no gain or loss in net income.\n\n**A $45,000 decrease in additional paid-in capital.** This is the answer. The shares bought are half of the NCI, so the NCI falls by $450,000 / 2 = $225,000 (equivalently, 15% × $1,500,000). Polar paid $270,000, and the $270,000 - $225,000 = $45,000 paid above that carrying amount reduces APIC:\n\n```journal\nMar 1, Year 3\nDr. Noncontrolling Interest[e] 225,000\nDr. Additional Paid-In Capital[e] 45,000\nCr. Cash[a] 270,000\n```\n\n**A $45,000 increase in consolidated goodwill.** This treats the extra payment like the price of a new acquisition. Goodwill is measured once, when control is obtained. Buying more shares afterward changes neither goodwill nor the subsidiary's net assets.\n\n**A $15,000 increase in additional paid-in capital.** This measures the shares bought at 15% of the $1,900,000 appraisal, $285,000, and records the $285,000 - $270,000 = $15,000 by which that exceeds the price. But the NCI is reduced by its carrying amount, $225,000, not by fair value, so Polar paid $45,000 more than the amount removed.\n\nThe $1,900,000 appraisal is there to distract: fair value plays no part in an equity transaction.",
       "followups": [
         "What if Polar had paid only $200,000?",
         "Would selling 15% and keeping control work the same way?",
         "Why does the appraisal not matter here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00645.mcq-concept.v2",
+      "id": "MCQ-BAR-00645.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Once Polar controls Kodiak, all of Kodiak is already in the statements. Buying more shares only moves equity from the NCI to Polar's shareholders.\n\nSo while the parent keeps control:\n\n- Adjust the NCI's carrying amount for the change in ownership.\n- Record any difference from the price in additional paid-in capital.\n- Record no gain or loss, and change neither goodwill nor the subsidiary's net assets.\n\nHere Polar paid more than the NCI it removed, so APIC falls. See [Control Is Kept: An Equity Transaction](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction).",
+      "text": "This question tests a change in the parent's ownership when the parent keeps control.\n\nThe idea: once Polar controls Kodiak, the consolidated statements already include all of Kodiak's assets and liabilities. Buying more shares from the outside owners brings nothing new into the group; it moves part of the equity from one set of owners (the NCI) to another (Polar's shareholders). A deal between owners produces no gain or loss, so the difference between the price and the carrying amount of the stake goes straight to equity.\n\nThe rule: if the parent keeps control, it adjusts the NCI's carrying amount for the change in ownership and records any difference from the price in additional paid-in capital. There is no gain or loss, and goodwill and the subsidiary's net assets do not change. Only a loss of control produces a gain or loss in net income.\n\nApplied to Polar:\n\n| | Amount |\n|---|--:|\n| Price paid for 15% of Kodiak | $270,000 |\n| Carrying amount of the NCI removed (half of $450,000, or 15% × $1,500,000) | 225,000 |\n| Paid above carrying amount: decrease in APIC | $45,000 |\n\nPolar's stake rises from 70% to 85%, and the NCI falls from $450,000 to $225,000. The $1,900,000 appraisal does not enter the computation, because the NCI is reduced at its carrying amount. See [Control Is Kept: An Equity Transaction](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction).",
       "followups": [
         "What if the purchase had given Polar 100% of Kodiak?",
         "How does losing control change the accounting?",
         "Can an equity transaction ever increase APIC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00645.mcq-explain-choices": 2,
-    "MCQ-BAR-00645.mcq-concept": 2,
+    "MCQ-BAR-00645.mcq-explain-choices": 3,
+    "MCQ-BAR-00645.mcq-concept": 3,
     "MCQ-BAR-00645.mcq-remember": 1
   }
 }

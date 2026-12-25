@@ -3,33 +3,33 @@
   "hash": "bab85c095aa5",
   "answers": [
     {
-      "id": "MCQ-ISC-00115.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00115.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an incremental extraction that uses change data capture. It is fast enough for the 3-hour window and finds changes in the database's own log, not the timestamp.\n\n**A full extraction of the whole table every night.** It copies all 300 million rows and misses nothing, but takes 9 hours.\n\n**A manual export of the table through the ERP's reports.** This is still a full extraction, done by hand. It is slow and less controlled.\n\n**An incremental extraction that uses change data capture.** This is the answer. It pulls only changed rows, and the log records the pricing script's changes like any others.\n\n**An incremental extraction of rows by their LastModified timestamp.** This is fast, but it misses every row the script changes without updating the timestamp. The warehouse would silently keep old prices.",
+      "text": "The answer is an incremental extraction that uses change data capture. It is the only approach that is both fast enough for the 3-hour window and complete, because it finds changes in the database's own log rather than relying on the timestamp the pricing script skips.\n\n**A full extraction of the whole table every night.** A full extraction copies all 300 million rows, so it is simple and misses nothing. But it takes 9 hours, three times the 3-hour window, so it fails the first requirement.\n\n**A manual export of the table through the ERP's reports.** This is still a full extraction, only done by hand through the application. Exporting 300 million rows that way is slow, depends on someone running it each night, and is less controlled than an automated job.\n\n**An incremental extraction that uses change data capture.** This is the answer. An incremental run pulls only the rows added or changed since the last run, which is what lets it fit the window. Change data capture identifies those rows from the database's own log of changes, and the pricing script's changes are recorded in that log like any other change, so they are picked up even though the script never touches LastModified.\n\n**An incremental extraction of rows by their LastModified timestamp.** This one is fast, and it would catch most changes. But it recognizes a changed row only by its timestamp, so every row the monthly pricing script changes is skipped, and the warehouse keeps the old prices with no warning.\n\nWhichever incremental method is used, a periodic comparison of record counts and control totals with the source is still a useful check that nothing was missed.",
       "followups": [
         "How would an occasional full extraction catch missed rows?",
         "What control totals should Panda compare after each load?",
         "How does ETL handle the rows this extraction pulls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00115.mcq-concept.v2",
+      "id": "MCQ-ISC-00115.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Extractions differ in how much they pull and how they spot changes. A **full extraction** copies every record: simple and complete, but slower as the table grows. An **incremental extraction** pulls only records added or changed since the last run.\n\n| Approach | Fast on a large table? | Catches a change that skips the timestamp? |\n|---|---|---|\n| Full extraction | No | Yes, it copies everything |\n| Incremental, by timestamp | Yes | No |\n| Incremental, by change data capture | Yes | Yes, it reads the database's own change log |\n\nPanda needs both speed and the script's changes, so change data capture fits. Periodic record counts and totals against the source are still a useful check. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
+      "text": "This question tests the two ways extractions differ: how much they pull each run, and how they find what changed.\n\nA **full extraction** copies every record each time. It is simple and complete, but its run time grows with the table. An **incremental extraction** pulls only the records added or changed since the last run, so it is much faster on a large table. Its weak point is how it recognizes a change:\n\n| Approach | Fast on a large table? | Catches a change that skips the timestamp? |\n|---|---|---|\n| Full extraction | No | Yes, it copies everything |\n| Incremental, by timestamp | Yes | No |\n| Incremental, by change data capture | Yes | Yes, it reads the database's own change log |\n\nThe chapter's rule is that a record changed without updating its timestamp can be missed by an incremental run, so a periodic full extraction, or a comparison of record counts and totals with the source, is a useful check.\n\nPanda's facts line up with the rows of the table. The full extraction takes 9 hours against a 3-hour window, so it is out. A timestamp-based run would fit the window but would miss the monthly pricing script's changes, because the script updates rows directly without touching LastModified. Change data capture reads the log the database keeps of every change, the script's included, so it is both incremental and complete. That is why the answer is an incremental extraction that uses change data capture. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
       "followups": [
         "What is the difference between a timestamp and a change log?",
         "When would a full extraction still be the better choice?",
         "How do record counts confirm an incremental load is complete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00115.mcq-explain-choices": 2,
-    "MCQ-ISC-00115.mcq-concept": 2,
+    "MCQ-ISC-00115.mcq-explain-choices": 3,
+    "MCQ-ISC-00115.mcq-concept": 3,
     "MCQ-ISC-00115.mcq-remember": 1
   }
 }

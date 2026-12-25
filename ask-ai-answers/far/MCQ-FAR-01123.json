@@ -3,16 +3,16 @@
   "hash": "8af56352037e",
   "answers": [
     {
-      "id": "MCQ-FAR-01123.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01123.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $462,000. Grizzly's $8,000 of consigned goods were never Bear's, so correct beginning inventory is $82,000. Net purchases are $500,000 less $10,000 of returns, or $490,000.\n\n**$462,000.** This is the answer: $82,000 + $490,000 - $110,000.\n\n**$470,000.** This keeps the reported $90,000 beginning inventory, which still includes goods Bear held for Grizzly.\n\n**$472,000.** This leaves out the $10,000 of purchase returns. Goods sent back to suppliers are no longer available to sell.\n\n**$478,000.** This adds the $8,000 to beginning inventory, making it $98,000. The count already included those goods, so they must come out.",
+      "text": "The answer is $462,000. Cost of goods sold is beginning inventory plus net purchases less ending inventory, and beginning inventory must first be corrected for the consigned goods counted in error.\n\n**$462,000.** This is the answer. Beginning inventory is $90,000 - $8,000 = $82,000, because goods Bear held on consignment belong to Grizzly, the consignor. Net purchases are $500,000 - $10,000 = $490,000. Cost of goods sold is $82,000 + $490,000 - $110,000 = $462,000.\n\n**$470,000.** This uses beginning inventory as reported: $90,000 + $490,000 - $110,000. The $8,000 of consigned goods were never Bear's, so the reported figure overstates beginning inventory and would overstate cost of goods sold by the same amount.\n\n**$472,000.** This corrects beginning inventory but leaves out the purchase returns: $82,000 + $500,000 - $110,000. Goods returned to suppliers are no longer available for sale, so net purchases are $490,000.\n\n**$478,000.** This adds the consigned goods to beginning inventory instead of taking them out: $98,000 + $490,000 - $110,000. The count already included them, which is what overstated it, so the correction is a subtraction.\n\nNet sales of $720,000 do not enter the computation; they matter for gross profit, not cost of goods sold.\n\n| Item | Amount |\n|---|---:|\n| Beginning inventory, corrected | $82,000 |\n| Net purchases | 490,000 |\n| Goods available for sale | $572,000 |\n| Ending inventory | (110,000) |\n| Cost of goods sold | $462,000 |",
       "followups": [
         "How did the error affect Year 1 net income?",
         "Would the error correct itself by the end of Year 2?",
         "What would Bear's Year 2 gross profit be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01123.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01123.mcq-steps.v1",
+      "id": "MCQ-FAR-01123.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Correct beginning inventory.** $90,000 - $8,000 of Grizzly's consigned goods = $82,000.\n2. **Compute net purchases.** $500,000 - $10,000 of purchase returns = $490,000.\n3. **Compute goods available for sale.** $82,000 + $490,000 = $572,000.\n4. **Subtract ending inventory.** $572,000 - $110,000 = $462,000.\n5. **Ignore net sales.** The $720,000 affects gross profit, not cost of goods sold.\n\nCost of goods sold is $462,000. On the exam, check each input to the rollforward, including last year's count, for ownership errors before you compute.",
+      "text": "1. **Beginning inventory.** Goods held on consignment belong to the consignor, Grizzly, so they should never have been in Bear's count. Last year's ending count is this year's beginning inventory, so correct it: $90,000 - $8,000 = $82,000.\n2. **Net purchases.** Goods sent back to suppliers are gone: $500,000 - $10,000 = $490,000.\n3. **Goods available for sale.** $82,000 + $490,000 = $572,000.\n4. **Cost of goods sold.** Under a periodic system, whatever is not in the ending count is treated as sold. That count is correct, so use it as given: $572,000 - $110,000 = **$462,000**.\n5. **Net sales.** The $720,000 stays out. It matters for gross profit, not for cost of goods sold.\n\nThe most common slip is to leave the Year 1 error in place, which gives $470,000, or $8,000 too much. Adding the consigned goods instead of removing them gives $478,000. Skipping the purchase returns gives $472,000.",
       "followups": [
         "What is Bear's Year 2 gross profit?",
         "Is Year 2 ending retained earnings affected by the error?",
-        "How would a perpetual system have caught this error?"
+        "What entry corrects the error at January 1, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01123.mcq-explain-choices": 2,
+    "MCQ-FAR-01123.mcq-explain-choices": 3,
     "MCQ-FAR-01123.mcq-concept": 1,
-    "MCQ-FAR-01123.mcq-steps": 1
+    "MCQ-FAR-01123.mcq-steps": 2
   }
 }

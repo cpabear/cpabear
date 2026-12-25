@@ -3,33 +3,33 @@
   "hash": "0e3603b50b66",
   "answers": [
     {
-      "id": "MCQ-BAR-00823.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00823.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"No, because the benefit amounts must all be in one place.\" Kodiak would split vested and nonvested benefits between a statement and the notes.\n\n**Yes, because benefit information may be reported in the notes.** The notes are fine only for the information as a whole.\n\n**Yes, as long as the total of the benefits is disclosed somewhere.** Showing a total does not cure the split. All the categories must be together.\n\n**No, because benefit information must be a separate statement.** The conclusion is right, but a separate statement is only one option.\n\n**No, because the benefit amounts must all be in one place.** This is the answer. The split is the problem.",
+      "text": "The answer is \"No, because the benefit amounts must all be in one place.\" A defined benefit plan may present its accumulated plan benefit information as a separate statement, on the face of another statement, or in the notes, but in its entirety in one place. Kodiak's plan would split the vested and nonvested benefits between the face of a statement and the notes.\n\n**Yes, because benefit information may be reported in the notes.** The notes are an acceptable location, but only for the information as a whole. Putting the vested benefits on the face of the statement and the nonvested benefits in the notes splits it.\n\n**Yes, as long as the total of the benefits is disclosed somewhere.** Disclosing a total does not cure the split. All the categories of accumulated plan benefits must be reported together, in one location.\n\n**No, because benefit information must be a separate statement.** The conclusion is right but the reason is wrong. A separate statement is one acceptable presentation, not a requirement; the plan may also combine the information with the net asset statements or report it in the notes.\n\n**No, because the benefit amounts must all be in one place.** This is the answer. The problem is the split, not the location. Reporting the changes in accumulated plan benefits in the notes is fine on its own, as long as those changes are also presented in their entirety in one place.",
       "followups": [
         "What three categories make up accumulated plan benefits?",
         "Could Kodiak show all the benefit information on the statement's face?",
         "Why is the end of the year the preferred benefit date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00823.mcq-concept.v2",
+      "id": "MCQ-BAR-00823.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A reader needs to see the whole obligation at once. A defined benefit plan presents:\n\n1. Accumulated plan benefits, in three categories: vested for participants receiving payments, other vested, and nonvested.\n2. The significant effects of the factors that changed them.\n\nEach may be a separate statement, on the face of another statement, or in the notes, but **in its entirety in one place**. So all three categories must be together. The changes may go in the notes if all of them do.\n\nSee [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
+      "text": "This question tests where a defined benefit plan may present its benefit information.\n\nThe idea: a reader judging whether the plan can pay its benefits needs to see the whole obligation at once. If the pieces were scattered, some on the face of a statement and some in the notes, the total would be easy to miss or misread. So the standard is flexible about where the information goes, but strict that all of it goes there.\n\nThe rule: a defined benefit plan presents two kinds of benefit information:\n\n1. The actuarial present value of accumulated plan benefits, in three categories: vested benefits of participants currently receiving payments, other vested benefits, and nonvested benefits.\n2. The significant effects of the factors that changed it during the year.\n\nEach may be presented as a separate statement, combined with the net asset statements, or in the notes, as long as each is presented in its entirety in one place.\n\n| Kodiak's planned presentation | Acceptable? |\n|---|---|\n| Vested benefits on the face of the statement of net assets | No, split from the nonvested benefits |\n| Nonvested benefits in the notes | No, split from the vested benefits |\n| Changes in accumulated plan benefits in the notes | Yes, if they are all there |\n\nTo fix it, Kodiak could put all three categories on the face of the statement, all of them in the notes, or all of them in a separate statement. As planned, the presentation is not acceptable. See [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
       "followups": [
         "As of what date may accumulated plan benefits be measured?",
         "Which changes must the plan show when significant?",
         "Does a defined contribution plan present any benefit information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00823.mcq-explain-choices": 2,
-    "MCQ-BAR-00823.mcq-concept": 2,
+    "MCQ-BAR-00823.mcq-explain-choices": 3,
+    "MCQ-BAR-00823.mcq-concept": 3,
     "MCQ-BAR-00823.mcq-remember": 1
   }
 }

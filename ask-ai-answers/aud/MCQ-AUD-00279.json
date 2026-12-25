@@ -3,33 +3,33 @@
   "hash": "585901fe63b7",
   "answers": [
     {
-      "id": "MCQ-AUD-00279.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00279.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inspect correspondence with the relevant regulatory authorities. For other laws, AU-C 250 requires that and inquiry of management and those charged with governance.\n\n**Confirm with each regulator that no violations have occurred.** No such confirmation is required for laws that determine no amounts.\n\n**Obtain a legal opinion on compliance with each regulation.** This is not required. Counsel may be suggested when a specific matter arises.\n\n**Test compliance in the same way as for income tax laws.** That is for direct-effect laws. These rules determine no amounts.\n\n**Inspect correspondence with the relevant regulatory authorities.** This is the answer. Citations or investigations would show up there.",
+      "text": "The answer is to inspect correspondence with the relevant regulatory authorities. Environmental regulations that determine no amounts are other laws, and for them AU-C 250 requires two specified procedures: inquiry of management and those charged with governance, and inspection of correspondence with the relevant licensing or regulatory authorities. The stem already names the first, so the second is the answer.\n\n**Confirm with each regulator that no violations have occurred.** No such confirmation is required. For other laws the auditor's responsibility is limited to the specified procedures and staying alert during the audit. It is not required to design procedures to detect all noncompliance.\n\n**Obtain a legal opinion on compliance with each regulation.** Whether an act is noncompliance is ultimately a legal determination, outside the auditor's expertise, and the standard does not require the auditor to get a lawyer's opinion on every regulation. When the auditor does find possible noncompliance, it may suggest that the entity consult legal counsel, but that is a response to a specific matter, not a required procedure.\n\n**Test compliance in the same way as for income tax laws.** Income tax laws have a direct effect on amounts in the statements, so compliance with them is tested like any other assertion. Panda's environmental rules do not determine any amounts, so they carry the narrower responsibility.\n\n**Inspect correspondence with the relevant regulatory authorities.** This is the answer. Letters, notices, and reports from the environmental regulators are where a citation or an investigation would show up, so inspecting them is one of the two required procedures for other laws.\n\nThe large possible fines do not change the category: the regulations still determine no amounts.",
       "followups": [
         "What if the correspondence included a notice of violation?",
         "Is reading board minutes one of the required procedures?",
         "How does staying alert help find environmental violations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00279.mcq-concept.v2",
+      "id": "MCQ-AUD-00279.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For other laws, which determine no amounts but could bring material fines, the auditor's duty is narrower. It performs specified procedures to help find noncompliance, but need not design procedures to detect all of it:\n\n1. Inquire of management and those charged with governance about compliance and notices of violation.\n2. Inspect correspondence with licensing and regulatory authorities.\n\nIt also stays alert during other work, such as reading minutes and contracts.\n\nSee [Procedures the Auditor Performs](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#procedures-the-auditor-performs).",
+      "text": "This question tests what the auditor must do for other laws and regulations, those that do not determine amounts in the statements but whose violation could bring material fines.\n\nThe auditor's responsibility for these laws is narrower than for direct-effect laws. It performs specified procedures to help identify noncompliance that may have a material effect, but it is not required to design procedures to detect all of it. AU-C 250 names two:\n\n1. **Inquire** of management and those charged with governance about whether the entity complies with applicable laws and whether it has received notices of violation.\n2. **Inspect correspondence** with the relevant licensing and regulatory authorities.\n\nBeyond those, the auditor stays alert throughout the audit, because ordinary procedures such as reading minutes, inquiring of legal counsel, and reading significant contracts often bring noncompliance to light.\n\n| Kind of law | What the auditor does |\n|---|---|\n| Direct effect (income tax) | Tests compliance as part of its procedures on the affected amounts |\n| Other laws (environmental) | Inquires, inspects regulatory correspondence, and stays alert |\n\nPanda's environmental regulations determine no amounts, so they are other laws. The stem already covers the inquiry, which leaves inspecting correspondence with the regulators as the other required procedure. So the answer is to inspect correspondence with the relevant regulatory authorities. See [Procedures the Auditor Performs](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#procedures-the-auditor-performs).",
       "followups": [
         "What should the auditor look for in regulatory correspondence?",
         "Does the auditor get written representations about these laws?",
         "How does the auditor understand Panda's regulatory framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00279.mcq-explain-choices": 2,
-    "MCQ-AUD-00279.mcq-concept": 2,
+    "MCQ-AUD-00279.mcq-explain-choices": 3,
+    "MCQ-AUD-00279.mcq-concept": 3,
     "MCQ-AUD-00279.mcq-remember": 1
   }
 }

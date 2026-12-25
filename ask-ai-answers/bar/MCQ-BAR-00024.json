@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00024.mcq-concept.v2",
+      "id": "MCQ-BAR-00024.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To see how a transaction moves a ratio, trace the accounts. A cash dividend has two steps:\n\n| Step | Effect |\n|---|---|\n| Declaration | Equity falls, liabilities rise |\n| Payment | Liabilities fall, cash falls |\n\nAfter both, liabilities are unchanged and equity is lower. **Debt-to-equity = Total liabilities ÷ Total stockholders' equity**, so the ratio rises even though Grizzly borrowed nothing. The same debt now rests on less equity.\n\nSee [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
+      "text": "This question tests how to trace a transaction through the balance sheet to a solvency ratio.\n\nThe idea: use the chapter's routine. Which accounts are affected, in which direction, and with what effect on each statement? A cash dividend has two steps, and each moves different accounts:\n\n| Step | Entry | Effect |\n|---|---|---|\n| Declaration | Retained earnings down, dividends payable up | Equity falls, liabilities rise |\n| Payment | Dividends payable down, cash down | Liabilities fall, assets fall |\n| Both together | Retained earnings and cash down | Equity and assets fall $50,000; liabilities unchanged |\n\nThe rule: debt-to-equity = total liabilities ÷ total stockholders' equity. After both steps, liabilities are still $600,000 and equity is $400,000 - $50,000 = $350,000, so the ratio rises from 1.50 to $600,000 ÷ $350,000 = 1.71, the answer.\n\nThe ratio rises even though Grizzly borrowed nothing. Paying owners shrinks the equity cushion under the same debt, so the company is more leveraged. Debt-to-assets tells the same story, rising from 0.60 to $600,000 ÷ $950,000 = 0.63. Between declaration and payment, the ratio would be higher still, $650,000 ÷ $350,000 = 1.86, while the payable is outstanding. See [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
       "followups": [
         "How does a treasury stock purchase compare in its effect?",
         "What if the dividend had been declared in the prior year?",
         "What if Grizzly borrowed the cash to pay the dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00024.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00024.mcq-explain-choices": 1,
-    "MCQ-BAR-00024.mcq-concept": 2,
+    "MCQ-BAR-00024.mcq-concept": 3,
     "MCQ-BAR-00024.mcq-steps": 1
   }
 }

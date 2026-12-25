@@ -3,33 +3,33 @@
   "hash": "89a644a31ecf",
   "answers": [
     {
-      "id": "MCQ-TCP-00164.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00164.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the Polar Inc. stock with a basis of $550,000, expected to double. A gift is valued when made, so each asset uses the same exclusion. What differs is how much later growth leaves Jordan's estate.\n\n**Treasury bonds, expected to hold their value.** With no expected growth, the gift removes only today's value, which every choice removes. It saves the least.\n\n**Kodiak Corp. stock with a basis of $700,000.** Its growth is only 10%, or $60,000, and it carries a $100,000 loss no one could deduct after a gift. Jordan should sell it and give the cash.\n\n**Farmland with a basis of $100,000, expected to rise 40%.** It moves out $240,000 of growth, less than Polar, and passes on a $500,000 built-in gain.\n\n**Polar Inc. stock, expected to double.** This is the answer. $600,000 of growth leaves the estate, saving up to 40% of it, or $240,000. Its built-in gain is only $50,000.",
+      "text": "The answer is the Polar Inc. stock with a basis of $550,000, expected to double. A gift is valued when it is made, so all four assets use the same $600,000 of exclusion (less the annual exclusion). What differs is the growth each one takes out of Jordan's estate afterward.\n\n**Treasury bonds, expected to hold their value.** The bonds remove only their current $600,000 value, which every choice removes. With no expected growth, nothing more leaves the estate, so they save the least.\n\n**Kodiak Corp. stock with a basis of $700,000.** This is loss property: it is worth $100,000 less than its basis. Its expected growth is only 10% × $600,000 = $60,000. After a gift, the child's basis for a loss would be the stock's $600,000 value, so no one could ever deduct the $100,000 decline. The child's $700,000 basis for gain would only keep the expected $60,000 of growth from being taxed. Jordan should sell it, deduct the loss, and give the cash instead.\n\n**Farmland with a basis of $100,000, expected to rise 40%.** The land would keep 40% × $600,000 = $240,000 of growth out of the estate, less than the Polar Inc. stock. It also carries a $600,000 - $100,000 = $500,000 built-in gain that the child would take over with Jordan's carryover basis, gain a step-up at death would have erased.\n\n**Polar Inc. stock, expected to double.** This is the answer. The stock is expected to grow from $600,000 to $1,200,000, so $600,000 of growth stays out of the estate, which could save up to 40% × $600,000 = $240,000 of estate tax. Its built-in gain is only $600,000 - $550,000 = $50,000, so the child gives up little by taking Jordan's basis instead of a stepped-up basis at death.",
       "followups": [
         "Why does giving the Kodiak stock waste part of its loss?",
         "What if Jordan's estate were below the basic exclusion amount?",
         "What basis does the child take in the Polar Inc. stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00164.mcq-concept.v4",
+      "id": "MCQ-TCP-00164.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "Giving property **freezes** its value for transfer tax. A gift is valued on the date it is made, and later growth belongs to the recipient, outside the donor's estate, where it could be taxed at up to 40%.\n\nSo give the property expected to **grow the most**. Then weigh the cost: the recipient takes the donor's basis and owes income tax on built-in gain that a step-up at death would have erased.\n\nAvoid giving loss property, because the drop before the gift can never be deducted.\n\nJordan's Polar Inc. stock grows the most and has little built-in gain.\n\nSee [Choosing Property to Reduce a Future Estate](/tcp/gift-taxation/#choosing-property-to-reduce-a-future-estate).",
+      "text": "This question tests how to choose property for a gift when the goal is to shrink a large future estate.\n\nThe idea is a freeze. A gift is valued at its FMV on the date it is made, and that is all the exclusion it uses. Everything the property earns or gains afterward belongs to the donee and stays out of the donor's estate, where it would otherwise be taxed at up to 40%. So the rule is to **give the property with the highest expected appreciation**, then check the trade-off: the donee takes the donor's carryover basis and owes income tax on the built-in gain that a step-up at death would have erased. Loss property is the wrong gift altogether, because the decline before the gift is never deducted.\n\nEach of Jordan's assets is worth $600,000 today:\n\n| Asset | Expected value later | Growth kept out of estate | Built-in gain (loss) at the gift |\n|---|---:|---:|---:|\n| Treasury bonds | $600,000 | $0 | $0 |\n| Kodiak Corp. stock | 660,000 | 60,000 | (100,000) |\n| Farmland | 840,000 | 240,000 | 500,000 |\n| Polar Inc. stock | 1,200,000 | 600,000 | 50,000 |\n\nThe Polar Inc. stock removes the most growth, $600,000, worth up to $240,000 of estate tax, and loses only $50,000 of step-up. That is why it is the answer. See [Choosing Property to Reduce a Future Estate](/tcp/gift-taxation/#choosing-property-to-reduce-a-future-estate).",
       "followups": [
         "Is the gift's value reduced by the annual exclusion?",
         "How is gift tax added to the donee's basis?",
         "When is holding low-basis property until death better?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00164.mcq-explain-choices": 4,
-    "MCQ-TCP-00164.mcq-concept": 4,
+    "MCQ-TCP-00164.mcq-explain-choices": 5,
+    "MCQ-TCP-00164.mcq-concept": 5,
     "MCQ-TCP-00164.mcq-remember": 3
   }
 }

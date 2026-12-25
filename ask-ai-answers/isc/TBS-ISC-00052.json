@@ -3,45 +3,45 @@
   "hash": "ce78bf1c6218",
   "answers": [
     {
-      "id": "TBS-ISC-00052.tbs-concept.v1",
+      "id": "TBS-ISC-00052.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each application control is designed to catch a particular kind of error, at input, during processing, or at output.\n\n- **Validity.** The value must be on an approved list.\n- **Range or limit.** The value must stay within set bounds.\n- **Reasonableness.** The value must make sense for this particular case.\n- **Completeness.** Required fields must be filled in.\n- **Check digit.** A digit computed from an identification number catches keying errors.\n- **Sequence and duplicate.** These find gaps in a numbered series, or a transaction entered twice.\n\nHere, match each error to what would have exposed it, given what the order screen already checks. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
+      "text": "Every automated check compares an entry with something, and it can catch only the errors that comparison would show. To choose a check, ask what a correct system would have had to look at to notice the mistake.\n\n- **Validity check.** Compares the entry with a list of values that exist. It proves that the value is real, not that it is the one intended.\n- **Range or limit check.** Compares the entry with set bounds, such as a lowest and a highest hourly wage. The same test applies to every entry.\n- **Reasonableness check.** Compares the entry with what would be normal in this case, judged from other information the system holds. An entry can be allowed and still make no sense.\n- **Completeness check.** Looks for blank fields in one record.\n- **Check digit.** Computes one digit of an identification number from the others, so that most keying slips produce a number that fails the formula.\n- **Sequence check.** Looks across a numbered series for gaps and repeats. It finds records that never arrived.\n- **Duplicate check.** Compares a transaction with those already entered.\n\nThe second idea is where a control acts:\n\n- **Input controls** make sure that what enters is complete, accurate, and authorized. Errors are cheapest to stop here.\n- **Processing controls** make sure that nothing is lost or miscalculated while the system works on the data.\n- **Output controls** make sure that the results are right and reach only the people entitled to them.\n\nGo by the moment at which the control works, not by who performs it or whether it uses a computer.\n\nFor Bellhaven, start with what the order screen already tests, because an error that got through has already passed those tests. Then find the comparison that is missing. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
       "followups": [
-        "How does a reasonableness check differ from a range check?",
-        "How does a check digit work?",
-        "What is a run-to-run total?"
+        "What is a hash total used for?",
+        "Which SOC 2 criterion covers controls over inputs?",
+        "What controls does real-time processing rely on?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00052.tbs-steps.v1",
+      "id": "TBS-ISC-00052.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Transposed customer number (first table, B2).** The wrong number belonged to a real, active customer, so a validity check passed it. A check digit would reject the transposition.\n2. **1,500 cases of napkins (B3).** The quantity is within 1 to 9,999, but far above this diner's largest order of 40 cases. That calls for a reasonableness check.\n3. **85% discount (B4).** Policy allows 0% to 15%, so a range or limit check would stop it.\n4. **Blank ship-to address (B5).** The field is optional today. A completeness check would require it.\n5. **Unbilled shipments (B6).** Confirmations use one number series, so a sequence check would show 50412 and 50413 missing.\n6. **Discontinued product code (B7).** A validity check would compare the code with the item master, which the screen does not do.\n7. **Order entered twice (B8).** A duplicate check would match the customer and purchase order number with earlier orders.\n8. **Credit limit (B9).** A limit check would add the balance and the order: $24,300 + $3,800 = $28,100, above the $25,000 limit.\n9. **Manager approval (second table, B2).** Approval authorizes an order before it enters processing, so it is an input control.\n10. **Billing totals and prices (B3, B4).** Comparing totals between billing steps and recomputing prices both check the processing itself. Both are processing controls.\n11. **Invoice register review (B5).** The supervisor reconciles a report and limits who receives it, so it is an output control.",
+      "text": "1. **Transposed customer number (first table, B2): Check digit.** The CSR keyed 418263 for 481263. The screen already checks that a number is active, and 418263 belongs to another active restaurant, so a validity check passes it. A check digit would fail, because swapped digits no longer fit the formula.\n2. **1,500 cases of napkins (B3): Reasonableness check.** The field allows 1 to 9,999, and chains order 2,000 cases or more, so no single limit works. This diner's largest order was 40 cases, and only a comparison with its own history shows the problem.\n3. **85% discount (B4): Range or limit check.** The pricing policy sets fixed bounds, 0% to 15%, but the field accepts 0 to 100. Setting it to the policy's bounds would reject 85%.\n4. **Blank ship-to address (B5): Completeness check.** The field is optional today. Making it required stops the order from being saved.\n5. **Confirmations 50412 and 50413 (B6): Sequence check.** The process narrative says that confirmations are numbered in a single series, so two missing numbers show up as a gap. A completeness check looks for blanks inside a record, and here whole records were absent.\n6. **Product code FS-2210 (B7): Validity check.** The field is free text and is not compared with the item master. A comparison would reject a deleted code.\n7. **Harbor Grill's order (B8): Duplicate check.** Each entry was correct by itself. Comparing the customer and purchase order number 88-1043 with earlier orders would stop the second one.\n8. **Larch & Pine Bistro (B9): Range or limit check.** Add the order to the balance: $24,300 + $3,800 = **$28,100**, which is over the $25,000 credit limit. The order by itself looks harmless.\n9. **Sales manager's approval (second table, B2): Input control.** The order cannot go to the warehouse until it is approved, so the control makes sure that what enters the process is authorized.\n10. **Totals from step to step (B3): Processing control.** These are run-to-run totals. A difference between steps shows that something was lost or changed during the run.\n11. **Recomputed prices (B4): Processing control.** The billing run is checking its own calculation. No one is entering data, and no invoice has been released.\n12. **Invoice register (B5): Output control.** The supervisor agrees finished output to the shipped-value report and limits who receives it. It happens before the invoices are emailed, but after processing is done.",
       "followups": [
-        "Why can't a completeness check find missing shipments?",
-        "Why won't one quantity limit fit every customer?",
-        "What do output controls protect?"
+        "Who should be able to change a customer's credit limit?",
+        "What should happen when a sequence check reports a gap?",
+        "Why can't a batch total find records lost after entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00052.tbs-exhibits.v1",
+      "id": "TBS-ISC-00052.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Order-to-Cash Process Narrative.** This shows where each step happens: order entry, shipping, billing, and receipts. Note how shipment confirmations are numbered and sent to the ERP, and how billing uses them.\n\n**Order Entry Field Settings.** For each error, check what the field accepts today and what it does not compare. That shows which check is missing. Note the quantity range, the discount policy, and what the customer master holds.\n\n**Error Log.** Each entry is one row of the first table. Focus on what made the entry wrong: the value itself, its fit with the customer, a blank, a gap, or a repeat. Use the dollar amounts and limit for error 8. For the second table, use the control descriptions in the task and decide when each control acts.",
+      "text": "**Order-to-Cash Process Narrative.** This shows the path of an order and where data passes from one system to the next.\n\n- **Step 1.** Orders are keyed by people from phone calls, emails, and faxes. Keep that in mind for errors made at the keyboard.\n- **Step 2.** Note how shipment confirmations are numbered and how they travel to the ERP.\n- **Step 3.** Note what billing depends on. An invoice is created only for a confirmation that was received.\n- **Step 4.** This helps you place the last control in the second table in time. The lockbox and the number of restaurants change no answer.\n\n**Order Entry Field Settings.** This is the list of tests an order already passes. For each error, find its field and ask two questions: what does the field accept, and what does it not compare the entry with?\n\n- For quantity, note both the allowed range and what chains order.\n- For the discount, compare the setting with the policy in the same row.\n- For the customer number, note which test is there and which is not.\n- For credit status, note where the limit is held.\n\n**Error Log.** Each error is one row of the first table. Look past the consequence, such as a wrong delivery or a late bill, to the fact that made the entry wrong.\n\n- Ask whether the value did not exist, was outside a fixed bound, was odd for that customer, was blank, was missing from a series, or had been entered before.\n- For error 8, do the arithmetic with the balance, the order, and the limit.\n- The dates change no answer.\n\nThe second table rests on the control descriptions in the task. For each one, decide whether it acts as data enters, while the system works on it, or on the finished result.",
       "followups": [
-        "What makes something an input control?",
-        "How is a validity check different from a limit check?",
-        "What is the customer master used for?"
+        "What does an audit trail let someone do?",
+        "What should an output log record?",
+        "How do batch and real-time processing differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00052.tbs-concept": 1,
-    "TBS-ISC-00052.tbs-steps": 1,
-    "TBS-ISC-00052.tbs-exhibits": 1
+    "TBS-ISC-00052.tbs-concept": 2,
+    "TBS-ISC-00052.tbs-steps": 2,
+    "TBS-ISC-00052.tbs-exhibits": 2
   }
 }

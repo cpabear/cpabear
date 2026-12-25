@@ -3,28 +3,28 @@
   "hash": "c379d2132b64",
   "answers": [
     {
-      "id": "MCQ-TCP-00313.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00313.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $896,000. Add back the 2026 profit now earned, and defer the 2027 profit on goods still held.\n\n**$876,000.** This defers 20% × $120,000 = $24,000 but never takes in the 2026 deferral. Those goods were sold in 2027.\n\n**$896,000.** This is the answer. The 2026 deferral is 40% × $50,000 = $20,000. So CTI is $900,000 + $20,000 - $24,000 = $896,000.\n\n**$920,000.** This releases the $20,000 but fails to defer the $24,000 on goods still held.\n\n**$926,000.** This releases all $50,000 of the 2026 profit. Only $20,000 was deferred; the rest was taxed in 2026.",
+      "text": "The answer is $896,000. The 2027 inventory adjustment has two parts: add back the $20,000 of 2026 profit deferred on goods Sun Bear Sporting sold in 2027, and defer the $24,000 of 2027 profit on goods still in its inventory. CTI is $900,000 + $20,000 - $24,000 = $896,000.\n\n**$876,000.** This defers the 2027 profit on goods still held, 20% × $120,000 = $24,000, but does not take back the profit deferred at the end of 2026: $900,000 - $24,000. Sun Bear Sporting sold those goods to customers in 2027, so Grizzly takes that $20,000 into account now.\n\n**$896,000.** This is the answer. Profit deferred at the end of 2026 is 40% × $50,000 = $20,000, taken into account in 2027. Profit on 2027 sales still in ending inventory is 20% × $120,000 = $24,000, deferred to 2028. $900,000 + $20,000 - $24,000 = $896,000.\n\n**$920,000.** This takes the 2026 profit into account, $900,000 + $20,000, but does not defer the profit on goods from the 2027 sale still in Sun Bear Sporting's inventory. The $900,000 includes the full $120,000, so 20% of it must come out.\n\n**$926,000.** This takes back all $50,000 of the 2026 profit: $900,000 + $50,000 - $24,000. Only the $20,000 on goods still held at the end of 2026 was deferred. The other $30,000 was earned from outsiders in 2026 and was already in that year's CTI.\n\nThe members' separate figures for 2027 do not include the $20,000 from 2026, because separately Grizzly reported all of that profit in 2026. That is why it must be added.",
       "followups": [
         "What would 2026 CTI have included from the first sale?",
         "When does the $24,000 come back?",
         "What if Sun Bear Sporting left the group at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00313.mcq-concept.v2",
+      "id": "MCQ-TCP-00313.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each year has an opening and a closing deferral. When one member sells inventory to another, the seller's profit is deferred until the buyer sells the goods to an outsider. Last year's deferral is taken into account when those goods are sold, and this year's unsold profit is deferred.\n\nHere the group releases $20,000 and defers $24,000, so CTI is $900,000 + $20,000 - $24,000 = $896,000.\n\nSee [Inventory](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
+      "text": "This question tests how intercompany inventory profit rolls from one year to the next.\n\nIn plain English, every year has an opening and a closing deferral, much like opening and closing inventory. Profit deferred at the start of the year is released as the buying member sells those goods, and profit on goods still unsold at year-end is deferred again.\n\nThe rule from the chapter: when one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. In a two-year question, the second year almost always picks up the first year's deferral.\n\n| 2027 adjustment | Computation | Effect on CTI |\n|---|---|---:|\n| Separate taxable incomes | Includes the full 2027 profit | $900,000 |\n| Release the opening deferral | 40% × $50,000, goods sold in 2027 | 20,000 |\n| Defer the closing amount | 20% × $120,000, goods still held | (24,000) |\n| CTI | | $896,000 |\n\nThe net change, $20,000 - $24,000 = $4,000 less income, is the increase in deferred profit from the start of the year to the end. The 2027 CTI of $896,000 reflects all intercompany profit on goods that reached outside customers in 2027, from either year's sales. See [Inventory](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
       "followups": [
         "How did the worked case handle 2027 inventory?",
         "Does Sun Bear Sporting's cost of goods sold need adjusting?",
         "What if the opening deferral were larger than the closing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00313.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00313.mcq-explain-choices": 2,
-    "MCQ-TCP-00313.mcq-concept": 2,
+    "MCQ-TCP-00313.mcq-explain-choices": 3,
+    "MCQ-TCP-00313.mcq-concept": 3,
     "MCQ-TCP-00313.mcq-steps": 1
   }
 }

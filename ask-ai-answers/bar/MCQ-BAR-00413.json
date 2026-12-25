@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00413.mcq-concept.v2",
+      "id": "MCQ-BAR-00413.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The current ratio is current assets ÷ current liabilities. New current assets raise the top number either way. The difference is the bottom one:\n\n- A **bank line** is short-term, so it adds to current liabilities.\n- A **term loan** with nothing due within a year does not.\n\nWhen the same amount is added to both parts of a ratio above 1.0, the ratio falls, even though working capital is unchanged. That is why the line lowers Polar's ratio and the loan raises it.\n\nThe matching principle agrees: a permanent need calls for a permanent source. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "text": "This question tests how the choice of financing for new current assets changes the current ratio, and why the matching principle points the same way.\n\nThe current ratio is current assets ÷ current liabilities. Financing new current assets adds to the numerator either way. What differs is the denominator: short-term borrowing, such as a bank line, is a current liability, while a term loan with nothing due within a year is not. And when equal amounts are added to both parts of a ratio above 1.0, the ratio falls toward 1.0, even though working capital (current assets - current liabilities) does not change.\n\n| | Current assets | Current liabilities | Current ratio | Working capital |\n|---|---:|---:|---:|---:|\n| Today | $8,000,000 | $5,000,000 | 1.60 | $3,000,000 |\n| Bank line | 9,000,000 | 6,000,000 | 1.50 | 3,000,000 |\n| Term loan | 9,000,000 | 5,000,000 | 1.80 | 4,000,000 |\n\nSo the ratio is 1.50 with the line and 1.80 with the term loan. The matching principle gives the same advice: the need is permanent, so it calls for a permanent source, and the line would finance it with short-term money that would not be paid down after the season. The chapter's integrated case shows the same effect for Panda, whose current ratio would fall from 2.00 to 1.73 with the line and rise to 2.33 with the term loan. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
       "followups": [
         "What if Polar's current ratio started below 1.0?",
         "Which option is the aggressive strategy?",
         "Does the term loan cost more than the line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00413.mcq-steps.v1",
+      "id": "MCQ-BAR-00413.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Today's ratio.** $8,000,000 ÷ $5,000,000 = 1.60.\n2. **Bank line.** Current assets rise to $9,000,000 and current liabilities to $6,000,000: $9,000,000 ÷ $6,000,000 = 1.50.\n3. **Term loan.** Current assets rise to $9,000,000. With no principal due within a year, current liabilities stay at $5,000,000: $9,000,000 ÷ $5,000,000 = 1.80.\n4. **Order the answer.** The question says \"respectively,\" line first, then the loan: 1.50; 1.80.\n\nThe answer is 1.50; 1.80.\n\nOn the exam, remember that adding the same amount to both parts of a ratio moves it toward 1.0: down if it starts above 1.0, up if it starts below.",
+      "text": "1. **Starting point.** Today's ratio is $8,000,000 ÷ $5,000,000 = 1.60.\n2. **Current assets.** Under either plan, the new receivables and inventory raise them: $8,000,000 + $1,000,000 = $9,000,000.\n3. **Bank line.** The line is short-term borrowing, so the draw is a current liability: $5,000,000 + $1,000,000 = $6,000,000. The ratio is $9,000,000 ÷ $6,000,000 = 1.50.\n4. **Term loan.** No principal is due within a year, so the loan is all noncurrent and current liabilities stay at $5,000,000. The ratio is $9,000,000 ÷ $5,000,000 = 1.80.\n5. **Order.** The question asks for the line first: **1.50; 1.80**.\n\nThe most common slip is to leave the ratio at 1.60 with the line, because both sides rise by $1,000,000. Working capital does stay the same, but a ratio above 1.0 falls when equal amounts are added to both parts. Reversing the two gives 1.80; 1.50.",
       "followups": [
         "What if Polar needed $2,000,000 instead?",
-        "Is a ratio below 1.0 affected the opposite way?",
-        "How does the matching principle apply here?"
+        "What if $200,000 of the loan were due within a year?",
+        "Which source fits the matching principle here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00413.mcq-explain-choices": 1,
-    "MCQ-BAR-00413.mcq-concept": 2,
-    "MCQ-BAR-00413.mcq-steps": 1
+    "MCQ-BAR-00413.mcq-concept": 3,
+    "MCQ-BAR-00413.mcq-steps": 2
   }
 }

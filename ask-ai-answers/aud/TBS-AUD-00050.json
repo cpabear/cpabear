@@ -3,45 +3,45 @@
   "hash": "f76e2745c128",
   "answers": [
     {
-      "id": "TBS-AUD-00050.tbs-concept.v1",
+      "id": "TBS-AUD-00050.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor must tell management and those charged with governance, in writing, about significant deficiencies and material weaknesses in internal control.\n\n- **Material weakness.** There is a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on time.\n- **Significant deficiency.** It is less severe but merits governance attention.\n- **Remediation.** One fixed during the audit is still communicated.\n- **Limits.** The letter gives no opinion on internal control, never says control is effective, and restricts its use.\n\nThe deadline is 60 days after the report release date for a nonissuer. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "text": "A letter on internal control has to report what the audit found without promising more than the audit did. The auditor looked at controls only to plan its own procedures. The letter must be frank about the problems it lists and equally clear about its limits.\n\n- **Who receives it, and when.** Significant deficiencies and material weaknesses go in writing to those charged with governance and to management. For a nonissuer, the letter is best made by the report release date and is due no later than 60 days after it.\n- **Material weakness.** There is a reasonable possibility, meaning more than remote, that a material misstatement will not be prevented, or detected and corrected, on a timely basis. The test is what could happen. A material misstatement that the auditor found and the controls missed is an indicator of one.\n- **Significant deficiency.** It is less severe than a material weakness but important enough for governance to hear about.\n- **What each description needs.** The letter says what is wrong and explains the potential effects. Both kinds are reported even if management fixed them during the audit.\n- **Limits.** The letter says that the work was not designed to find every deficiency and that no opinion on internal control is given. It may not say that no significant deficiencies were found.\n- **Management's response.** The auditor may attach it, but has not audited it, and can add a paragraph that disclaims an opinion on it.\n- **Restricted use.** The letter is for management, governance, others in the organization, and any authority the auditor must report to.\n\nFor Saltmarsh, test each passage for two faults: saying less than the findings require, or claiming more than the audit supports. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
       "followups": [
-        "What indicates a material weakness?",
-        "Which deficiencies may be communicated orally?",
-        "Who are those charged with governance?"
+        "What other findings are indicators of a material weakness?",
+        "How does the deadline differ for an issuer?",
+        "Can several small deficiencies add up to a material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00050.tbs-steps.v1",
+      "id": "TBS-AUD-00050.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"To the Chief Financial Officer.\"** Address Management, the Audit Committee, and the Board, because governance must receive the letter.\n2. **\"express an opinion on the effectiveness.\"** Say control was considered only to design procedures, and that no opinion on its effectiveness is expressed.\n3. **\"limited purpose.\"** Keep it. The letter must say other significant deficiencies or material weaknesses may exist.\n4. **\"reasonable possibility.\"** Keep it, because it matches the definition of a material weakness.\n5. **\"no potential effect.\"** Replace it with the text about the $640,000 of undetected inventory misstatements and the potential effect. Booking adjustments does not remove that effect.\n6. **\"is not described.\"** Describe the former employees' access and note it was corrected in October, Year 2. Fixed significant deficiencies are still reported.\n7. **\"any other deficiencies.\"** Delete this sentence. The audit cannot show control is effective, and the petty cash deficiency exists.\n8. **\"has been tested.\"** Say management's response was not subjected to audit procedures and no opinion is expressed on it.\n9. **\"furnished to the Company's lenders.\"** Say use by others is not intended. A bank's request does not make it a specified party.\n10. **Letter date.** Use April 20, Year 3. The 60-day deadline after March 4 is May 3, so June 12 is too late.",
+      "text": "1. **\"To the Chief Financial Officer...\"** The Engagement Notes say that an audit committee oversees reporting. The letter must reach governance as well as management, so address it **To Management, the Audit Committee, and the Board of Directors**.\n2. **\"and to express an opinion on the effectiveness...\"** This was a financial statement audit, not an audit of internal control. Choose **but not for the purpose of expressing an opinion**, which also says that no opinion is given. Limited assurance is just as wrong, because the audit gives none on controls.\n3. **\"Our consideration of internal control was for the limited purpose...\"** Keep **[Original text]**. The letter has to warn that other weaknesses may exist. The other versions claim that the work would find them all, or deny the ones listed below it.\n4. **\"a reasonable possibility...\"** Keep **[Original text]**, which matches the definition. More than 50% sets the bar too high, and a remote likelihood sets it too low.\n5. **\"Because the Company recorded the resulting adjustments...\"** The Summary of Control Deficiencies shows $640,000 of inventory misstatements, against materiality of $300,000, that the controls missed. Recording the adjustments fixed this year's numbers, not the control. Use the version that begins **As a result, inventory misstatements totaling $640,000**, which gives the potential effect. Nothing suggests a disclaimer, because the audit was completed.\n6. **\"Because the Company corrected this deficiency...\"** The team found it in March, Year 2, and rated it a significant deficiency. The October fix does not take it out of the letter or lower its rating. Use the version that begins **The Company did not remove the system access**, which describes it and then says that it was corrected.\n7. **\"We did not identify any other deficiencies...\"** Choose **[Delete Text]**. The audit cannot support a conclusion that controls are otherwise effective. The sentence is also untrue: the petty cash deficiency exists, and it was properly told to the controller orally.\n8. **\"has been tested by us...\"** The notes say that the response was not audited. Choose **was not subjected to the auditing procedures applied in the audit of the financial statements and, accordingly, we express no opinion on it**. The version about material modifications is the language of a review, which was not done either.\n9. **\"and may also be furnished to the Company's lenders...\"** Choose **and is not intended to be, and should not be, used by anyone other than these specified parties**. The bank's request does not make it one of them.\n10. **\"June 12, Year 3.\"** The report was released on March 4. Sixty days later is May 3 (27 days left in March, 30 in April, and 3 in May). The April 20 meeting is in time, and June 12 is not: **April 20, Year 3**.",
       "followups": [
-        "Why report a deficiency already corrected?",
-        "Why can't the letter say controls are effective?",
-        "How does the deadline differ for issuers?"
+        "What if the bank account problem had caused no misstatement?",
+        "Could the auditor have reported the access problem in March?",
+        "Does promising a fix let the auditor delay the letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00050.tbs-exhibits.v1",
+      "id": "TBS-AUD-00050.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Summary of Control Deficiencies.** Each row's evaluation and status tell you what the letter must describe. Row 1 gives the facts and the misstatement amount for the reconciliations paragraph. Row 3 is for the former employees' access paragraph. Use rows 2 and 4 to check the other paragraphs, including the draft's sentence about other deficiencies. Overall materiality helps you weigh the misstatement.\n\n**Engagement Notes.** The audit committee is for the addressee. The report release date and meeting dates are for the letter date. The note on management's response is for that paragraph, and the bank's request is for the use restriction. You can skip the revenue and ERP plans.",
+      "text": "**Summary of Control Deficiencies.** This is what the letter has to report. Check each description in the draft against its row.\n\n- **Row 1.** It supplies the facts for the reconciliations paragraph. Set the misstatements beside overall materiality, and note who found them. Then ask what the letter should say about the effect.\n- **Row 2.** The draft already describes this one, and that paragraph is not underlined. Use it as a model of a description followed by a potential effect.\n- **Row 3.** Compare the date it was found, its evaluation, and its status. Then decide whether the draft treats it as it should.\n- **Row 4.** Note how it was rated and how it was communicated. Hold it against the draft's sentence about other deficiencies.\n\n**Engagement Notes.** This is for the wording around the findings, and for who gets the letter and when.\n\n- **The board and its audit committee.** They tell you who must be addressed.\n- **Report date and release date.** Only one of them starts the clock. Count from it, then compare the result with the two meeting dates.\n- **Management's written response.** Note what the firm did, and did not do, to it. That decides what the letter can say.\n- **The bank's request.** Decide whether asking for a copy changes who the letter is meant for.\n- **Year 2 revenue and the new ERP system.** These change no answer.\n\nThe definitions, the statement of purpose, and the paragraph on limits do not depend on any exhibit. Test those passages against AU-C 265 itself.",
       "followups": [
-        "What must a deficiency letter include?",
-        "When is the written communication due?",
-        "How is severity of a deficiency judged?"
+        "Which factors decide how severe a deficiency is?",
+        "Must the letter include management's response?",
+        "Which deficiencies may be communicated orally?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00050.tbs-concept": 1,
-    "TBS-AUD-00050.tbs-steps": 1,
-    "TBS-AUD-00050.tbs-exhibits": 1
+    "TBS-AUD-00050.tbs-concept": 2,
+    "TBS-AUD-00050.tbs-steps": 2,
+    "TBS-AUD-00050.tbs-exhibits": 2
   }
 }

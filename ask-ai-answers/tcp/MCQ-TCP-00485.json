@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00485.mcq-concept.v3",
+      "id": "MCQ-TCP-00485.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A **qualified sponsorship payment** (§513(i)) buys only thanks, so it is excluded from unrelated business income. Advertising is not.\n\n| Acknowledgment (excluded) | Advertising |\n|---|---|\n| Name, logo, and slogans without qualitative or comparative claims | Qualitative or comparative language, such as \"the best\" |\n| Locations, telephone numbers, and web addresses | Prices, discounts, coupons, or other indications of savings or value |\n| A value-neutral list or display of products | An endorsement or an invitation to buy |\n| Naming the exclusive sponsor of the event | Agreeing the sponsor will be the exclusive provider of its kind of product |\n\nA payment also never qualifies if it depends on attendance or ratings, or buys an acknowledgment in a regularly scheduled periodical.\n\nSo the comparison, the discount, and the attendance-based payment fail. Only Panda Foods' acknowledgment qualifies. See [Sponsorship or Advertising](/tcp/entity-tax-compliance/tax-exempt-organizations#sponsorship-or-advertising).",
+      "text": "This question tests the line between a **qualified sponsorship payment**, which is excluded from unrelated business income, and advertising, which is not (§513(i)).\n\nA sponsor that is only thanked receives no substantial return benefit, so its payment is excluded. Once the organization promotes the sponsor's products, the sponsor is buying advertising, and the payment is no longer a qualified sponsorship payment. The line depends on what the message says, not on how large or prominent it is.\n\n| Acknowledgment (excluded) | Advertising |\n|---|---|\n| Name, logo, and slogans without qualitative or comparative claims | Qualitative or comparative language, such as \"the best\" |\n| Locations, telephone numbers, and web addresses | Prices, discounts, coupons, or other indications of savings or value |\n| A value-neutral list or display of products | An endorsement or an invitation to buy |\n| Naming the exclusive sponsor of the event | Agreeing the sponsor will be the exclusive provider of its kind of product |\n\nTwo other limits apply whatever the message: a payment for an acknowledgment in a regularly scheduled periodical never qualifies, and neither does a payment that depends on attendance, ratings, or other measures of public exposure.\n\nPolar Bank's \"best bank\" claim is comparative, Grizzly Coffee's 20% off is a discount, and Kodiak Air's payment rises with attendance. Only Panda Foods' name, logo, and website are pure acknowledgment, so its payment is the qualified sponsorship payment. See [Sponsorship or Advertising](/tcp/entity-tax-compliance/tax-exempt-organizations#sponsorship-or-advertising).",
       "followups": [
         "How much of an advertiser's payment can still qualify?",
         "Would a slogan with no claims still be acknowledgment?",
         "How is the advertising income tested for unrelated business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00485.mcq-explain-choices": 2,
-    "MCQ-TCP-00485.mcq-concept": 3,
+    "MCQ-TCP-00485.mcq-concept": 4,
     "MCQ-TCP-00485.mcq-remember": 1
   }
 }

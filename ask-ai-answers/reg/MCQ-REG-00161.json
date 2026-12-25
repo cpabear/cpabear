@@ -3,33 +3,33 @@
   "hash": "d074cf22d641",
   "answers": [
     {
-      "id": "MCQ-REG-00161.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00161.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is income tax on a return she filed on time, due 4 years before the petition. A discharge wipes out most debts. An income tax survives if it is recent, or if no return or a fraudulent return was filed.\n\n**Child support that was 6 months past due when she filed.** Domestic support, such as child support, is never discharged, however late it is.\n\n**A judgment for injuries she caused by deliberately ramming another car.** Debts for willful and malicious injury are not discharged.\n\n**Income tax on a return she filed on time, due 4 years before the petition.** This is the answer. The return was due more than 3 years before filing, and Ava filed it on time with no sign of fraud.\n\n**Income tax on a return she filed on time, due 18 months before the petition.** The return was due within the last 3 years, so this is a recent tax that survives.",
+      "text": "The answer is income tax on a return she filed on time, due 4 years before the petition. A Chapter 7 discharge wipes out most debts, and an income tax survives only if it is recent (a return due within 3 years before filing) or if no return or a fraudulent return was filed. This tax is neither.\n\n**Child support that was 6 months past due when she filed.** Domestic support obligations, such as child support and alimony, are not dischargeable. Being past due does not change that.\n\n**A judgment for injuries she caused by deliberately ramming another car.** Debts for willful and malicious injury to another person or property are not dischargeable, and deliberately ramming a car is willful and malicious.\n\n**Income tax on a return she filed on time, due 4 years before the petition.** This is the answer. The return was due more than 3 years before the petition, so the tax is not recent, and Ava filed the return on time, with nothing to suggest it was fraudulent. It is discharged with her other ordinary debts.\n\n**Income tax on a return she filed on time, due 18 months before the petition.** Filing on time is not enough. The return was due within the 3 years before the petition, so this is a recent income tax, and it survives the discharge.\n\nThe two tax choices differ only in timing, which is the point of the question: count back 3 years from the petition date.",
       "followups": [
         "Are student loans ever discharged?",
         "What if Ava had never filed that older return?",
         "When can a court deny a discharge entirely?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00161.mcq-concept.v2",
+      "id": "MCQ-REG-00161.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A discharge releases an individual debtor from most debts that arose before the case. Some debts survive, including:\n\n- Domestic support obligations\n- Most student loans, unless repaying them would impose an undue hardship\n- Recent income taxes (generally those for which a return was due within 3 years before filing) and taxes for which no return or a fraudulent return was filed\n- Debts obtained by fraud or false pretenses\n- Debts for willful and malicious injury to another person or property\n- Fines and penalties owed to a government\n- Debts the debtor failed to list in the bankruptcy schedules\n\nAn income tax old enough can be discharged if an honest return was filed. Only Ava's tax due 4 years earlier qualifies. See [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
+      "text": "This question tests which debts survive a Chapter 7 discharge.\n\nA discharge releases an individual debtor from personal liability for most debts that arose before the case. That fresh start has limits. Some debts are not dischargeable, including:\n\n- Domestic support obligations\n- Most student loans, unless repaying them would impose an undue hardship\n- Recent income taxes (generally those for which a return was due within 3 years before filing) and taxes for which no return or a fraudulent return was filed\n- Debts obtained by fraud or false pretenses\n- Debts for willful and malicious injury to another person or property\n- Fines and penalties owed to a government\n- Debts the debtor failed to list in the bankruptcy schedules\n\nIncome taxes are the item to read closely, because they are dischargeable once they are old enough, as long as a return was filed and was not fraudulent. Apply the list to Ava's debts:\n\n| Debt | Discharged? |\n|---|---|\n| Child support past due | No: domestic support |\n| Judgment for deliberately ramming a car | No: willful and malicious injury |\n| Tax, return filed on time, due 4 years before | Yes: not recent, return filed |\n| Tax, return filed on time, due 18 months before | No: recent |\n\nThat is why the older tax is the one most likely discharged. See [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
       "followups": [
         "Does a corporation get a Chapter 7 discharge?",
         "How long before Ava could get another Chapter 7 discharge?",
         "Can Ava choose to keep paying a dischargeable debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00161.mcq-explain-choices": 2,
-    "MCQ-REG-00161.mcq-concept": 2,
+    "MCQ-REG-00161.mcq-explain-choices": 3,
+    "MCQ-REG-00161.mcq-concept": 3,
     "MCQ-REG-00161.mcq-remember": 1
   }
 }

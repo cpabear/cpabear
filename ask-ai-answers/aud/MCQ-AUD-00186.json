@@ -3,33 +3,33 @@
   "hash": "d4fda2ef3092",
   "answers": [
     {
-      "id": "MCQ-AUD-00186.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00186.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a warehouse that recorded a large, unusual sale of inventory in late December. Under AS 2101, audit attention follows risk, and an unusual transaction raises it.\n\n**A warehouse with the most inventory of the 20, though still under 2% of the total.** Size alone does not drive attention, and it is still small.\n\n**A warehouse that recorded a large, unusual sale of inventory in late December.** This is the answer. A year-end sale that is unusual in size and nature could be recorded in the wrong period or be fake.\n\n**A warehouse run by a manager whose records have had no misstatements for years.** A clean record suggests lower risk, so less attention.\n\n**A warehouse that uses the same centralized system and controls as all of the others.** All warehouses do, and the system is tested at headquarters. Nothing sets this one apart.",
+      "text": "The answer is a warehouse that recorded a large, unusual sale of inventory in late December. For an issuer, AS 2101 requires the auditor to correlate the attention it gives each location with the risk of material misstatement associated with it, and significant transactions that are unusual in timing, size, or nature are one of the factors that raise that risk.\n\n**A warehouse with the most inventory of the 20, though still under 2% of the total.** Size alone does not drive audit attention. The largest warehouse is still under 2% of the inventory, and with no specific risk it is no more likely to be materially misstated than the others.\n\n**A warehouse that recorded a large, unusual sale of inventory in late December.** This is the answer. The sale is unusual in size and nature, and its timing, just before year-end, is when a sale recorded in the wrong period or one that never happened would most affect the year's results. That risk sits at this location whatever its size, so it calls for procedures on the sale.\n\n**A warehouse run by a manager whose records have had no misstatements for years.** A long record without misstatements points to lower risk at that location, not higher. It is a reason for less attention.\n\n**A warehouse that uses the same centralized system and controls as all of the others.** Every warehouse does, and Honeycomb tests that system at headquarters. Nothing about this warehouse sets it apart from the other 19.\n\nThe 2% figure and the centralized system are what make the other choices weak: with every warehouse small and the records tested centrally, size and shared controls give no reason to single any one out. Only the unusual year-end transaction does.",
       "followups": [
         "Can Honeycomb skip visiting the other 19 warehouses entirely?",
         "What if the largest warehouse held 20% of inventory?",
         "How does centralized processing reduce location-level work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00186.mcq-concept.v2",
+      "id": "MCQ-AUD-00186.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For an issuer with many locations, AS 2101 says to match audit attention to the **risk of material misstatement** at each, not just its size. Factors include:\n\n- its assets and transactions, including significant ones **unusual in timing, size, or nature**;\n- its materiality and specific risks;\n- whether its risks, combined with others, could be material;\n- how centralized records are; and\n- its control environment and monitoring.\n\nLocations that, alone or combined with others, present no reasonable possibility of material misstatement may be eliminated. An unusual year-end sale raises the risk at its warehouse. See [Locations and Business Units in an Issuer Audit](/aud/audit-planning-and-risk-assessment/planning-the-audit#locations-and-business-units-in-an-issuer-audit).",
+      "text": "This question tests how an issuer's auditor decides where to perform procedures when a company operates from many locations. AS 2101 requires the auditor to decide at which locations or business units to perform procedures, and which procedures, so that it obtains sufficient appropriate evidence about the consolidated statements. The guiding rule is to **correlate audit attention with risk**: assess the risk of material misstatement associated with each location and devote attention to it in line with that risk, not simply with its size.\n\nThe factors AS 2101 lists include:\n\n- The nature and amount of the assets, liabilities, and transactions at the location, including significant transactions that are unusual in their timing, size, or nature\n- The materiality of the location and its specific risks\n- Whether risks at one location also apply at others, so that together they could cause a material misstatement\n- How centralized the records and information processing are\n- How effective the control environment is at the location, and how often the company monitors it\n\nLocations that, alone or combined with others, present no reasonable possibility of material misstatement may be eliminated from further consideration.\n\nAt Polar, every warehouse holds under 2% of the inventory and records transactions in one centralized system tested at headquarters, so size and centralization give no reason to visit any of them. A large, unusual sale in late December is different: it is a significant transaction unusual in timing, size, and nature, and that risk belongs to its warehouse. The chapter's Grizzly Industries example works the same way, with procedures on one branch's unusual year-end sale. See [Locations and Business Units in an Issuer Audit](/aud/audit-planning-and-risk-assessment/planning-the-audit#locations-and-business-units-in-an-issuer-audit).",
       "followups": [
         "Could several small warehouses together create a material risk?",
         "How does the control environment at a location matter?",
         "Which assertions would testing the unusual sale address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00186.mcq-explain-choices": 2,
-    "MCQ-AUD-00186.mcq-concept": 2,
+    "MCQ-AUD-00186.mcq-explain-choices": 3,
+    "MCQ-AUD-00186.mcq-concept": 3,
     "MCQ-AUD-00186.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "79c61b369059",
   "answers": [
     {
-      "id": "MCQ-REG-00076.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00076.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is not adequate, because she has no qualified appraisal. A noncash gift over $5,000 generally needs one.\n\n**It is not adequate, because she has no qualified appraisal.** This is the answer. The $8,000 painting is over the $5,000 line.\n\n**It is adequate, because she has the charity's written acknowledgment.** The acknowledgment, needed for gifts of $250 or more, is necessary but not enough here.\n\n**It is adequate, because the auction catalog supports the $8,000 value.** A catalog of similar paintings may support the value, but it is not a qualified appraisal.\n\n**It is not adequate, because a gift of $250 or more needs a canceled check.** A canceled check documents cash, not a painting. The $250 rule asks for the charity's acknowledgment, which she has.",
+      "text": "The answer is that it is not adequate, because she has no qualified appraisal. Lee's painting is a noncash contribution of more than $5,000, which generally needs a qualified appraisal. The museum's acknowledgment covers a different requirement, and an auction catalog is not an appraisal.\n\n**It is not adequate, because she has no qualified appraisal.** This is the answer. The $8,000 painting is over the $5,000 line for noncash gifts, so Lee needs a qualified appraisal in most cases. She has none.\n\n**It is adequate, because she has the charity's written acknowledgment.** The acknowledgment is necessary but not enough. A contemporaneous written acknowledgment is required for any gift of $250 or more, and Lee has one. But a noncash gift over $5,000 also generally needs a qualified appraisal, and she meets only one of the two requirements.\n\n**It is adequate, because the auction catalog supports the $8,000 value.** The catalog's range of $7,000 to $9,000 for similar paintings may support the value Lee claims, but it is not a qualified appraisal and cannot replace one.\n\n**It is not adequate, because a gift of $250 or more needs a canceled check.** This reaches the right conclusion for the wrong reason. A canceled check documents a cash gift, not a painting, and even for a cash gift of $250 or more the rule is the charity's written acknowledgment, which Lee has. What she lacks is the appraisal.",
       "followups": [
         "What does a $300 cash gift require?",
         "Can an appraisal replace the charity's acknowledgment?",
         "Who bears the burden of proving a deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00076.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00076.mcq-explain-choices": 2,
+    "MCQ-REG-00076.mcq-explain-choices": 3,
     "MCQ-REG-00076.mcq-concept": 1,
     "MCQ-REG-00076.mcq-remember": 1
   }

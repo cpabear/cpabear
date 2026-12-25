@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00766.mcq-concept.v3",
+      "id": "MCQ-TCP-00766.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A condemnation lets the owner defer gain by reinvesting. Gain is recognized only to the extent the award exceeds the replacement's cost, and the deferred gain reduces its basis.\n\nCondemned business or investment **real property** gets looser rules than a casualty: three years to replace, not two, and any like-kind real property qualifies. An office building is like-kind to land.\n\nGrizzly realizes $300,000, recognizes $500,000 - $450,000 = $50,000, and has a basis of $450,000 - $250,000 = $200,000. See [Condemnations Are Not Casualties](/tcp/property-transactions/how-to-review-asset-disposition-schedules#condemnations-are-not-casualties).",
+      "text": "This question tests §1033 deferral for a condemnation, and the two ways condemned real property is treated more generously than a casualty.\n\nWhen property is condemned, the owner can defer the gain by reinvesting the award. Gain is recognized only to the extent the award exceeds the cost of the replacement, and the deferred gain reduces the replacement's basis, so the gain is postponed, not forgiven.\n\nFor condemned real property held for business or investment, two rules are looser than for a casualty:\n\n| Rule | Casualty or theft | Condemned business or investment real property |\n|---|---|---|\n| Replacement period | Two years after the end of the year the gain is realized | Three years after the close of the first tax year in which gain is realized |\n| Qualifying replacement | Similar property | Any like-kind real property |\n\nGrizzly's numbers:\n\n| Grizzly | Amount |\n|---|---:|\n| Award | $500,000 |\n| Adjusted basis | (200,000) |\n| Realized gain | $300,000 |\n| Recognized: award not reinvested, $500,000 - $450,000 | $50,000 |\n| Deferred | $250,000 |\n| Building's basis: $450,000 - $250,000 | $200,000 |\n\nAn office building is like-kind to land, so it qualifies even though it serves a different function, and Grizzly has until December 31, 2029. The answer is $50,000; $200,000. See [Condemnations Are Not Casualties](/tcp/property-transactions/how-to-review-asset-disposition-schedules#condemnations-are-not-casualties).",
       "followups": [
         "Where does a condemnation gain go on Form 4797?",
         "Can a condemnation gain absorb a casualty loss?",
         "What if Grizzly had bought the building in 2030?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00766.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00766.mcq-explain-choices": 2,
-    "MCQ-TCP-00766.mcq-concept": 3,
+    "MCQ-TCP-00766.mcq-concept": 4,
     "MCQ-TCP-00766.mcq-steps": 2
   }
 }

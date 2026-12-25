@@ -3,33 +3,33 @@
   "hash": "7c1b73e58e84",
   "answers": [
     {
-      "id": "MCQ-ISC-00707.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00707.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the company that cleans Grizzly's offices each night. It has nothing to do with the storage service or its commitments, and no reader would assume it was examined.\n\n**The migration of new customers' data by a separate team.** It may lie outside, but customers might assume it was covered, so DC3 asks the description to say it is outside.\n\n**The tool that collects and correlates security alerts.** This tool operates security controls, so it is inside.\n\n**The company that cleans Grizzly's offices each night.** This is the answer. Silence misleads no one.\n\n**The data center a carved-out cloud provider operates.** The provider's services are part of the system. The description discloses it, the criteria its controls are meant to meet, and the CSOCs.",
+      "text": "The answer is the company that cleans Grizzly's offices each night. Office cleaning has nothing to do with providing the storage service or meeting its commitments, and no reader would assume the examination covered it, so the description need not mention it.\n\n**The migration of new customers' data by a separate team.** Converting new customers' data with a separate team and tools can lie outside the system. But customers might assume the examination covered it, so DC3 asks the description to say clearly that it is outside. Silence would leave that assumption in place.\n\n**The tool that collects and correlates security alerts.** This is a SIEM tool, and tools that help operate controls are likely inside the boundaries. It operates Grizzly's security controls, so it is needed to meet the security commitments. Management's premise that it is outside is wrong in the first place.\n\n**The company that cleans Grizzly's offices each night.** This is the answer. The cleaning company does nothing the storage service or its commitments depend on, and no one reading the report would think it was covered. Like item 10 in the chapter's Bear Co. example, it simply has nothing to do with the service.\n\n**The data center a carved-out cloud provider operates.** A carved-out provider's services are part of the system. Its controls are not tested, but the description discloses the provider, the criteria its controls are meant to meet, and the CSOCs. Saying nothing would hide a subservice organization the service depends on.",
       "followups": [
         "What must the description say about the carved-out provider?",
         "Why is a SIEM tool inside the boundaries?",
         "Which functions do the criteria say may lie outside?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00707.mcq-concept.v2",
+      "id": "MCQ-ISC-00707.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Readers fill silence with assumptions, so silence is fine only where no one would assume coverage.\n\n| Group | Treatment | Grizzly's items |\n|---|---|---|\n| Inside the boundaries | Described as part of the system | Alert tool; carved-out provider's data center (with CSOCs) |\n| Outside, but a reader might assume it is covered | Named as outside | Data migration |\n| Outside, and no one would think it is covered | May go unmentioned | Office cleaning |\n\nThe boundaries cover what is needed to provide the services. Management is wrong that the alert tool and data center are outside.\n\nSee [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
+      "text": "This question tests the difference between items the description may leave unmentioned and items it must address, even when management calls them all outside.\n\nThe idea: the description tells readers what the examination covered. Readers fill silence with assumptions, so silence is fine only where no one would assume coverage. Where a reader might assume coverage, the description has to speak, either by including the item or by saying clearly that it is outside.\n\nThe rule: the boundaries are the aspects of the infrastructure, software, people, procedures, and data needed to provide the services. Items fall into three groups:\n\n| Group | Treatment | Grizzly's items |\n|---|---|---|\n| Inside the boundaries | Described as part of the system | The SIEM tool (it operates security controls); the carved-out provider's data center (presented by the carve-out method, with CSOCs) |\n| Outside, but a reader might assume it is covered | Named as outside | The separate data migration |\n| Outside, and no one would think it is covered | May go unmentioned | The office cleaning company |\n\nTwo of management's four premises are wrong: the alert tool and the provider's data center are not outside at all. Of the two items that really are outside, only the cleaning company is far enough from the service that silence is appropriate. See [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
       "followups": [
         "Is the billing system named as outside the boundaries?",
         "What makes a vendor a subservice organization?",
         "What happens if a needed component is left out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00707.mcq-explain-choices": 2,
-    "MCQ-ISC-00707.mcq-concept": 2,
+    "MCQ-ISC-00707.mcq-explain-choices": 3,
+    "MCQ-ISC-00707.mcq-concept": 3,
     "MCQ-ISC-00707.mcq-remember": 1
   }
 }

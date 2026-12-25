@@ -3,33 +3,33 @@
   "hash": "b9427b49eb16",
   "answers": [
     {
-      "id": "MCQ-REG-00095.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00095.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the lender may recover for constructive fraud, because the CPA was grossly negligent. Ultramares limits negligence claims, not fraud or constructive fraud claims.\n\n**The lender cannot recover, because it was not in privity with the CPA.** Privity (a contract) matters for ordinary negligence, not for constructive fraud.\n\n**The lender may recover for constructive fraud, because the CPA was grossly negligent.** This is the answer. The CPA ignored obvious signs, and the lender relied and lost.\n\n**The lender may recover for ordinary negligence, because its reliance was foreseeable.** That is the foreseeable users approach. This state follows Ultramares.\n\n**The lender may recover only by proving that the CPA intended to deceive it.** Intent is needed for actual fraud. Gross negligence is enough for constructive fraud.",
+      "text": "The answer is that the lender may recover for constructive fraud, because the CPA was grossly negligent. Ultramares limits who may sue a CPA for negligence, but those limits fall away for fraud and constructive fraud.\n\n**The lender cannot recover, because it was not in privity with the CPA.** This applies the Ultramares limit to the wrong claim. Under Ultramares, an unknown lender has no claim for ordinary negligence. But a CPA who commits fraud or constructive fraud is liable to any third party who reasonably relied on the work and was harmed, privity or not.\n\n**The lender may recover for constructive fraud, because the CPA was grossly negligent.** This is the answer. Constructive fraud is gross negligence, a reckless disregard of professional duties, treated like fraud even without an intent to deceive. Ignoring obvious signs that Polar's business income was overstated is that kind of recklessness. The lender relied on the return in making the loan and lost money, so it may recover.\n\n**The lender may recover for ordinary negligence, because its reliance was foreseeable.** This is the foreseeable users approach, the broadest of the three, followed by few states. The stem says this state follows Ultramares, the narrowest, under which a lender the CPA never knew about cannot recover for ordinary negligence.\n\n**The lender may recover only by proving that the CPA intended to deceive it.** Knowledge of falsity and intent are elements of actual fraud. Constructive fraud replaces knowledge with gross negligence, so the lender does not need to prove the CPA meant to deceive anyone.\n\nThe key word in the stem is \"gross.\" With ordinary negligence, this unknown lender would lose in an Ultramares state.",
       "followups": [
         "What separates gross negligence from ordinary negligence?",
         "What if the CPA had known the lender would rely?",
         "Would a Restatement state change the negligence result here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00095.mcq-concept.v2",
+      "id": "MCQ-REG-00095.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under **Ultramares**, a third party can sue for ordinary negligence only if the CPA knew it would rely, for a particular purpose. The unknown lender cannot.\n\nThat limit does not protect a CPA whose conduct is treated like fraud. **Constructive fraud** is **gross negligence**, a reckless disregard of professional duties. No intent to deceive is needed, and any third party who reasonably relied and was harmed may recover.\n\nIgnoring obvious signs of overstated income is gross negligence. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
+      "text": "This question combines two rules from the chapter: the limits on third-party negligence claims, and the exception for fraud and constructive fraud.\n\nA third party has no contract with the CPA, so courts limit who can sue for negligence. Ultramares is the narrowest approach: only a third party the CPA knew would rely on the work, for a particular purpose, may sue. The lender here was never known to the CPA, so it has no negligence claim.\n\nBut the limits exist to protect CPAs from unlimited exposure for carelessness. They do not protect a CPA whose conduct is treated like fraud:\n\n| Claim | What the third party must show | Who may sue in an Ultramares state |\n|---|---|---|\n| Ordinary negligence | Failure to meet the standard of reasonable competence | Only a user the CPA knew would rely, for a particular purpose |\n| Constructive fraud | Gross negligence: reckless disregard of professional duties | Any third party who reasonably relied and was harmed |\n| Fraud | Knowing or reckless misrepresentation, with intent | Any third party who reasonably relied and was harmed |\n\nThe CPA prepared Polar's return with gross negligence, ignoring obvious signs that business income was overstated. That is constructive fraud, which needs no intent to deceive. The lender relied on the return in making the loan and lost money, so it may recover despite Ultramares. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
       "followups": [
         "Who could sue for negligence under the Restatement approach?",
         "What must a client prove to win a fraud claim?",
         "Why do courts limit third-party negligence claims at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00095.mcq-explain-choices": 2,
-    "MCQ-REG-00095.mcq-concept": 2,
+    "MCQ-REG-00095.mcq-explain-choices": 3,
+    "MCQ-REG-00095.mcq-concept": 3,
     "MCQ-REG-00095.mcq-remember": 1
   }
 }

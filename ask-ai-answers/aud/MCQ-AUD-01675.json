@@ -3,32 +3,32 @@
   "hash": "26980ab301bc",
   "answers": [
     {
-      "id": "MCQ-AUD-01675.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01675.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is when performing risk assessment procedures. For a nonissuer, AU-C 570 starts going concern consideration there.\n\n**Only after management completes its own evaluation.** Management owns the evaluation, but the auditor does not wait. It asks management to make one if conditions are identified and there is none.\n\n**When performing risk assessment procedures.** This is the answer. The auditor considers whether management has made a preliminary evaluation and notes conditions such as negative cash flows.\n\n**After completing the procedures for other audit objectives.** This is the PCAOB approach for issuers under AS 2415.\n\n**When reviewing subsequent events near the report date.** That is one late source of evidence, not the starting point.",
+      "text": "The answer is when performing risk assessment procedures. For a nonissuer, AU-C 570 makes going concern part of the audit from the start rather than a step saved for the end.\n\n**Only after management completes its own evaluation.** The evaluation is management's responsibility under ASC 205-40, but the auditor does not wait for it. During risk assessment, the auditor considers whether conditions raise substantial doubt and determines whether management has made a preliminary evaluation. If conditions have been identified and management has not evaluated them, the auditor asks management to make an evaluation.\n\n**When performing risk assessment procedures.** This is the answer. AU-C 570 has the auditor consider going concern while performing risk assessment procedures, including whether management has made a preliminary evaluation. The auditor then evaluates management's evaluation and stays alert to new conditions throughout the audit. Kodiak's negative operating cash flows in the second half of the year are exactly the kind of condition the auditor notes at this stage.\n\n**After completing the procedures for other audit objectives.** This borrows from the PCAOB's approach. For an issuer, AS 2415 bases the evaluation on procedures performed for other audit objectives, so the auditor need not design procedures solely to look for going concern problems. Kodiak is a nonissuer, and AU-C 570 starts the consideration during risk assessment rather than after the other work is done.\n\n**When reviewing subsequent events near the report date.** The review of subsequent events is one of the procedures that can surface going concern problems, such as a lost customer or a missed payment in January. But it is one source of evidence late in the audit, not the starting point. The auditor considers going concern from risk assessment onward.\n\nThe length of Kodiak's banking relationship does not change when the auditor starts.",
       "followups": [
-        "What if Kodiak's management never made a preliminary evaluation?",
-        "How does the issuer approach under AS 2415 differ?",
-        "Which procedures usually reveal going concern problems?"
+        "Which procedures usually reveal going concern problems?",
+        "How long a period does the evaluation look ahead for Kodiak?",
+        "What does the report say if substantial doubt remains?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01675.mcq-concept.v3",
+      "id": "MCQ-AUD-01675.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Statements assume the entity will keep operating. Management checks whether that assumption is in question, and the auditor checks management's work.\n\nUnder ASC 205-40, management evaluates whether conditions, in the aggregate, raise substantial doubt, meaning it is probable the entity cannot meet its obligations as they come due within the look-ahead period. For a nonissuer, AU-C 570 has the auditor:\n\n1. consider going concern during risk assessment, including whether management made a preliminary evaluation;\n2. evaluate management's evaluation; and\n3. stay alert throughout the audit.\n\nKodiak's negative cash flows and June credit renewal are noted at risk assessment.\n\nSee [Management's Evaluation and the Auditor's](/aud/completing-the-audit-and-reporting/going-concern#managements-evaluation-and-the-auditors).",
+      "text": "The question tests who evaluates going concern and when the auditor of a nonissuer starts thinking about it.\n\n**The idea.** Financial statements assume the entity will keep operating. Management is responsible for checking whether that assumption is in question, and the auditor checks management's work. The auditor does not predict the future: it judges whether the evidence available up to the report date points to probable trouble within the look-ahead period.\n\n**The rule.** Under ASC 205-40, management evaluates whether conditions and events, considered in the aggregate, raise substantial doubt, meaning it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period. For a nonissuer, AU-C 570 has the auditor:\n\n1. Consider going concern during risk assessment, including whether management has made a preliminary evaluation\n2. Evaluate management's evaluation\n3. Stay alert to new conditions throughout the audit\n\nFor an issuer, AS 2415 instead bases the auditor's evaluation on procedures performed for other audit objectives.\n\n**Applied here.** Kodiak is a nonissuer, so the auditor starts at risk assessment. Kodiak's negative cash flows from operations and a line of credit that must be renewed each June are conditions the auditor would note then, while also asking whether management has looked at going concern yet. The auditor does not wait for management, for the end of fieldwork, or for the review of subsequent events.\n\nSee [Management's Evaluation and the Auditor's](/aud/completing-the-audit-and-reporting/going-concern#managements-evaluation-and-the-auditors).",
       "followups": [
         "What does \"substantial doubt\" mean under ASC 205-40?",
         "Does the auditor prepare the evaluation if management has none?",
         "What look-ahead period applies to Kodiak?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01675.mcq-explain-choices": 3,
-    "MCQ-AUD-01675.mcq-concept": 3
+    "MCQ-AUD-01675.mcq-explain-choices": 5,
+    "MCQ-AUD-01675.mcq-concept": 4
   }
 }

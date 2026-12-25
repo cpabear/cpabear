@@ -3,33 +3,33 @@
   "hash": "2e382656a8d4",
   "answers": [
     {
-      "id": "MCQ-ISC-00486.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00486.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is quarantining the infected files; corrective. The ransomware has already arrived, so the team needs a control that limits the damage.\n\n**Hardening the workstations; preventive.** Hardening is preventive: it shrinks the attack surface before an attack. With ransomware already on the workstations, it comes too late.\n\n**Analyzing the workstations' logs in the SIEM; detective.** Log analysis is detective and would show how the malware arrived. It does not stop the files from running or spreading.\n\n**Quarantining the infected files; detective.** The control is right, but the classification is not. The anti-malware software has already done the detecting. A control that limits damage afterward is corrective.\n\n**Quarantining the infected files; corrective.** This is the answer. Quarantine isolates the files so they cannot run or spread. It acts after the malware arrives, which makes it corrective.",
+      "text": "The answer is quarantining the infected files; corrective. The malware has already arrived and been found, so what the team needs now is a control that limits the damage, and isolating the files so they cannot run or spread does that.\n\n**Hardening the workstations; preventive.** The classification is right for hardening, which shrinks the attack surface before an attack. But the ransomware is already on the three workstations, so a preventive control comes too late to contain it.\n\n**Analyzing the workstations' logs in the SIEM; detective.** The classification is right for log analysis, and it would help the investigation by showing how the malware arrived and where else it went. But it does not stop the files from running or spreading, which is what the team wants first.\n\n**Quarantining the infected files; detective.** The control is right, but the classification is not. The detecting already happened when the anti-malware software flagged the files. Quarantining is the response that follows, and a control that limits damage after an event is corrective.\n\n**Quarantining the infected files; corrective.** This is the answer. Quarantining isolates the malicious files so they cannot run or spread. It acts after the malware has arrived, to limit the damage, which makes it corrective.\n\nThe stem's \"before investigating how the malware got in\" sets the order: contain first, investigate later. That rules out the SIEM choice, however useful it is afterward.",
       "followups": [
         "How would restoring from backups fit in afterward?",
         "Why is anti-malware software listed in all three types?",
         "Are patches preventive or corrective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00486.mcq-concept.v2",
+      "id": "MCQ-ISC-00486.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Controls are classified by when they act relative to a security event:\n\n| Control type | Purpose | Timing | Examples |\n|---|---|---|---|\n| Preventive | Stop the event from happening | Before | Firewalls, encryption, IPS, hardening, training |\n| Detective | Discover that an event is happening or has happened | During or after | IDS, log analysis, monitoring, audit trails |\n| Corrective | Limit the damage and restore normal operations | After | Quarantining infected files, patches, restoring from backups, incident response |\n\nOne tool can play several roles. Anti-malware software can prevent malware from running, detect it, and quarantine it. So classify the particular action by its purpose.\n\nAt Bear, detection is done: the files are flagged. Quarantining them limits the damage after the malware has arrived, so it is corrective. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "text": "This question tests how controls are classified by when they act relative to a security event.\n\n| Control type | Purpose | Timing | Examples |\n|---|---|---|---|\n| Preventive | Stop the event from happening | Before | Firewalls, encryption, IPS, hardening, training |\n| Detective | Discover that an event is happening or has happened | During or after | IDS, log analysis, monitoring, audit trails |\n| Corrective | Limit the damage and restore normal operations | After | Quarantining infected files, patches, restoring from backups, incident response |\n\nA single control can play more than one role, and anti-malware software is the chapter's example: it prevents known malware from running, detects malware already present, and quarantines infected files. So the classification depends on which action the question asks about. When a question asks for the primary classification of one action, classify that action by its purpose.\n\nAt Bear Co., the anti-malware software has already done its detecting: it flagged ransomware on three workstations. The team now wants to stop the files from running and spreading to other machines. Quarantining isolates the infected files, and because it acts after the malware has arrived, to limit the damage, it is corrective. Hardening comes too late, and log analysis helps the investigation but does not contain anything. The chapter's ransomware example at Bear Co. follows the same sequence: preventive controls failed, detective controls spotted the attack, and corrective controls limited the loss. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
       "followups": [
         "Is security awareness training a preventive control?",
         "What corrective controls limited Bear's ransomware loss?",
         "How does an IDS differ from an IPS in classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00486.mcq-explain-choices": 2,
-    "MCQ-ISC-00486.mcq-concept": 2,
+    "MCQ-ISC-00486.mcq-explain-choices": 3,
+    "MCQ-ISC-00486.mcq-concept": 3,
     "MCQ-ISC-00486.mcq-remember": 1
   }
 }

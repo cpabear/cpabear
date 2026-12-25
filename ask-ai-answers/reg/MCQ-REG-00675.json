@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00675.mcq-concept.v2",
+      "id": "MCQ-REG-00675.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the regular method, operating expenses and depreciation cannot create or increase a business loss. Expenses are taken in this order:\n\n1. Business share of mortgage interest and real estate taxes.\n2. Operating expenses, such as utilities, insurance, and repairs.\n3. Depreciation on the home.\n\nThe limit for the last two is gross income, less other expenses, less interest and taxes: $6,000 - $3,500 - $2,000 = $500. So Ana deducts $2,000 plus $500, and the remaining $2,000 carries forward.\n\nThe simplified method also has an income limit, but there the excess is lost. See [Home Office Deduction](/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
+      "text": "This question tests the regular method's ordering and income limit for the home office deduction.\n\nThe idea: a home office deduction may reduce the business's income to zero, but operating expenses and depreciation cannot create or increase a loss. So the expenses are taken in a set order, and the ones that would push the business below zero wait for a later year.\n\nThe order on Form 8829:\n\n1. The business share of mortgage interest and real estate taxes.\n2. Operating expenses, such as utilities, insurance, and repairs.\n3. Depreciation on the home.\n\nThe limit for the second and third tiers is the business's gross income, less its other expenses, less the business share of interest and taxes. Any amount disallowed carries forward to the next year. For Ana, the limit is $6,000 - $3,500 - $2,000 = $500.\n\n| Tier | Expense | Allowed | Carried forward |\n|---|---:|---:|---:|\n| 1. Interest and taxes | $2,000 | $2,000 | $0 |\n| 2. Operating expenses (limit $500) | 1,000 | 500 | 500 |\n| 3. Depreciation (no limit left) | 1,500 | 0 | 1,500 |\n| Total | | $2,500 | $2,000 |\n\nThe simplified method has a similar income limit, but an amount it disallows is lost. See [Home Office Deduction](/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
       "followups": [
         "What if Ana's other expenses had been $5,000?",
         "Could Ana deduct the interest and taxes elsewhere?",
         "Does the home office deduction reduce self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00675.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00675.mcq-explain-choices": 1,
-    "MCQ-REG-00675.mcq-concept": 2,
+    "MCQ-REG-00675.mcq-concept": 3,
     "MCQ-REG-00675.mcq-steps": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "d854153e4ba6",
   "answers": [
     {
-      "id": "MCQ-TCP-00846.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00846.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. Stock given to a private nonoperating foundation is deductible at basis unless it is \"qualified appreciated stock.\" That status ends once the family has given private foundations more than 10% of the company's stock.\n\n**$10,000.** This is the answer. The family is over 10%, so use the $12,000 basis. Subtract the floor, 0.5% × $400,000 = $2,000.\n\n**$11,940.** This applies 0.5% to the $12,000 gift, giving $60. The floor is 0.5% of AGI, $2,000.\n\n**$12,000.** This uses basis correctly but skips the 0.5% floor.\n\n**$48,000.** This deducts the $50,000 value less the $2,000 floor. Trading on a national exchange is not enough, because the 10% limit is exceeded.",
+      "text": "The answer is $10,000. Long-term capital gain property given to a private nonoperating foundation is deductible only at basis unless it is qualified appreciated stock, and stock loses that status once the donor and family have given private foundations more than 10% of the company's stock.\n\n**$10,000.** This is the answer. Because Taylor's family has already given private foundations more than 10% of Grizzly's stock, the exception for qualified appreciated stock is lost, and the deduction is the $12,000 basis. The 0.5% floor, 0.5% × $400,000 = $2,000, leaves $10,000.\n\n**$11,940.** This figures the floor on the gift instead of on the contribution base: 0.5% × $12,000 = $60. The floor is 0.5% of the contribution base, generally AGI, so it is $2,000.\n\n**$12,000.** This gets the basis rule right but leaves out the 0.5% floor, which reduces an itemizer's charitable gifts starting in 2026.\n\n**$48,000.** This treats the gift as qualified appreciated stock, deductible at its $50,000 value less the $2,000 floor. Grizzly trades on a national exchange, which is one requirement, but the 10% limit on the family's gifts to private foundations is the other, and it is not met.\n\nThe 20% of AGI limit for capital gain property given to a private foundation, 20% × $400,000 = $80,000, does not bind. Had Taylor given the same stock to a public charity, it would have been deductible at its $50,000 value, less the floor.",
       "followups": [
         "What if the family had given only 5% of Grizzly?",
         "What AGI limit applies to cash given to the foundation?",
         "Why does closely held stock get only a basis deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00846.mcq-concept.v2",
+      "id": "MCQ-TCP-00846.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Gifts to a family (private nonoperating) foundation get less generous treatment than gifts to a public charity.\n\nAppreciated long-term property is generally deductible only at basis. The exception is **qualified appreciated stock**: long-term stock with readily available market quotes, deductible at full value. It applies only if the donor and family have not given private foundations more than 10% of the company's stock.\n\nTaylor's family has passed that 10%, so only basis counts.\n\nSee [Gifts to Private Foundations](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations).",
+      "text": "This question tests the deduction for appreciated property given to a private nonoperating foundation, and the limit on the qualified appreciated stock exception.\n\nThe idea: gifts to a family foundation are deductible on less favorable terms than gifts to a public charity. The one break is for publicly traded stock, and even that break ends once a family has given private foundations a large share of one company.\n\nThe rules:\n\n- Gifts to a private nonoperating foundation are limited to 30% of AGI for cash and 20% for capital gain property.\n- Appreciated long-term capital gain property is generally deductible only at basis.\n- **Qualified appreciated stock**, long-term stock with market quotations readily available on an established securities market, is deductible at full value, as long as the donor and family have not given private foundations more than 10% of the company's stock.\n\nApplied to Taylor: Grizzly stock trades on a national exchange, but the family has already given private foundations more than 10% of it, so the exception does not apply, and the deduction is the $12,000 basis. That is well under the $80,000 limit, and the 0.5% floor of $2,000 leaves $10,000. A gift of the same stock to a public charity would have been deductible at its $50,000 value.\n\nSee [Gifts to Private Foundations](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations).",
       "followups": [
         "Which property should fund a family foundation?",
         "How would land given to the foundation be deducted?",
         "What if Taylor gave the stock to a public charity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00846.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00846.mcq-explain-choices": 2,
-    "MCQ-TCP-00846.mcq-concept": 2,
+    "MCQ-TCP-00846.mcq-explain-choices": 3,
+    "MCQ-TCP-00846.mcq-concept": 3,
     "MCQ-TCP-00846.mcq-steps": 1
   }
 }

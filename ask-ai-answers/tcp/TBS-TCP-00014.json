@@ -3,45 +3,45 @@
   "hash": "cde8a7a5c891",
   "answers": [
     {
-      "id": "TBS-TCP-00014.tbs-concept.v1",
+      "id": "TBS-TCP-00014.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Personal financial planning turns a household's facts into needs: cash reserves, protection against lost income, and tax-aware saving.\n\n- **Reserves.** An emergency fund covers essential spending with cash.\n- **Life insurance.** Coverage fills the gap between what survivors need and what they already have. Term insurance suits a large but temporary need.\n- **Disability benefits.** They are tax-free only to the extent the employee paid the premiums with after-tax dollars.\n- **Deferrals.** Capture the full employer match first. Pretax beats Roth when the tax rate at withdrawal is lower than today's.\n\nHere, apply the firm's guidelines exactly, including what each one says not to count. See [Insurance for Risk Mitigation](/tcp/personal-financial-planning/#insurance-for-risk-mitigation).",
+      "text": "Personal financial planning compares what a family has with what it would need if something went wrong, or when a goal comes due. Each part of this task asks the same thing: how large is the gap, and what is the best way to fill it after tax?\n\n- **Emergency fund.** It keeps a household going when income stops. So the target counts only spending that cannot be put off, and only money that can be used at once goes toward it.\n- **How much life insurance.** The need is what survivors would have to pay for, less what is already there to pay it. Follow the firm's list exactly, including what it leaves out.\n- **What kind of life insurance.** Match the policy to how long the need lasts. Term insurance covers a set period at a low premium and builds no cash value. Whole life lasts for life, costs much more, and builds cash value.\n- **Disability benefits.** As a rule, tax is paid once: either on the money that buys the coverage or on the benefits that come out. So for each way of paying the premium, ask whether the employee was ever taxed on that money. Who hands it to the insurer does not settle the question.\n- **Pretax or Roth deferrals.** A pretax deferral skips tax now and is taxed when withdrawn. A Roth deferral is taxed now and comes out tax-free. Everything else being equal, the comparison turns on the tax rate today and the rate at withdrawal. An employer match is a separate benefit, so take it in full first.\n\nFor the Ashworths, copy each guideline's inputs from the client summary, and check every item against the list of what not to count. See [Insurance for Risk Mitigation](/tcp/personal-financial-planning/#insurance-for-risk-mitigation).",
       "followups": [
-        "Why does term insurance suit a temporary need?",
-        "When do Roth deferrals beat pretax deferrals?",
-        "How are disability benefits taxed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00014.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Emergency cash (Table 1, B2).** Add the rows that the Client Data Summary marks essential: $2,400 + $450 + $1,100 + $500 + $550 + $1,000 = $6,000 a month, so six months is $36,000. Checking and savings hold $9,000 + $15,000 = $24,000. Add $36,000 - $24,000 = $12,000.\n2. **Life insurance (B3).** Simon reaches 18 in 14 years, so the salary need is 70% × $140,000 × 14 = $1,372,000. With final expenses, the mortgage, and the education goal, total needs are $20,000 + $310,000 + $150,000 + $1,372,000 = $1,852,000. Subtract group insurance and the brokerage account: $1,852,000 - $280,000 - $40,000 = $1,532,000.\n3. **Disability income (B4).** Under C, pretax premiums count as employer-paid, so benefits are taxable: 60% × $140,000 = $84,000.\n4. **Policy and premium (second table, B2, B3).** Pick 20-year level term, since the need is large but temporary. Pick Arrangement B, after-tax payroll deductions, so benefits are tax-free.\n5. **Added match (third table, B2).** Halvard matches up to 4%, so the added 2% earns 2% × $140,000 = $2,800.\n6. **Traditional (B3).** The full $8,000 triples to $24,000 and is taxed at 22%: $24,000 × (1 - 22%) = $18,720.\n7. **Roth (B4).** Only $8,000 × (1 - 24%) = $6,080 is invested after tax. It triples to $18,240, tax-free in a qualified distribution.\n8. **Direction (fourth table, B2).** Choose traditional deferrals, because the expected 22% retirement rate is below today's 24%.",
-      "followups": [
-        "What if the retirement tax rate were higher?",
-        "Why aren't retirement accounts counted against the insurance need?",
-        "Why choose after-tax disability premiums?"
+        "Can life insurance proceeds be included in an estate?",
+        "How do defined benefit and defined contribution plans differ?",
+        "What does an umbrella liability policy cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00014.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Client Data Summary.** Use the spending types and cash accounts to work out the emergency fund shortfall. For life insurance, use the children's ages, Daniel's salary, the mortgage, the education goal, insurance in force, and investments. The two tax rates are for the 401(k) comparison. Mireille's job details do not enter any amount.\n\n**Firm Planning Guidelines.** These set each calculation. Read carefully what counts and what does not, both for cash reserves and for life insurance.\n\n**Halvard Freight Benefits Summary.** Use the disability terms and premium arrangements for the taxability items. Use the match terms and Daniel's current deferral for the added match. The group life row also confirms the employer-paid coverage already on Daniel.",
+      "id": "TBS-TCP-00014.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Emergency fund (first table, B2).** Add the rows marked Essential in the client summary: $2,400 + $450 + $1,100 + $500 + $550 + $1,000 = $6,000 a month. Six months is $36,000. Only checking and savings count, $9,000 + $15,000 = $24,000, so the gap is $36,000 - $24,000 = **$12,000**. Counting dining and travel would raise the target to $45,000.\n2. **Life insurance on Daniel (B3).** Simon, the youngest, is 4, so he turns 18 in 14 years. The income need is 70% × $140,000 × 14 = $1,372,000. Add final expenses, the mortgage, and the education goal: $20,000 + $310,000 + $150,000 + $1,372,000 = $1,852,000. Subtract the group policy and the brokerage account: $1,852,000 - $280,000 - $40,000 = **$1,532,000**. The guideline says not to count the 401(k) or the cash.\n3. **Taxable disability benefits (B4).** Under arrangement C, pretax premiums are treated as paid by Halvard, so all of the benefits are income: 60% × $140,000 = **$84,000**.\n4. **Kind of policy (second table, B2).** The need is large, but it shrinks as the children grow up and the mortgage is paid down. Choose **20-year level term life insurance**. Whole and universal life charge far more for cash value that the family does not need, and an annuity does not replace a lost salary.\n5. **Premium arrangement (B3).** Only after-tax premiums make the benefits tax-free. Choose **Arrangement B**. It gives up a small exclusion on $62 a month in exchange for $84,000 a year free of tax if Daniel is disabled.\n6. **Added match (third table, B2).** Halvard matches dollar for dollar up to 4% of salary, and Daniel defers 2% now. The next 2% brings 2% × $140,000 = **$2,800**.\n7. **Traditional deferral (B3).** The full $8,000 goes in and triples to $24,000. It is taxed at the 22% expected in retirement: $24,000 × (1 - 22%) = **$18,720**.\n8. **Roth deferral (B4).** Tax at 24% comes out first: $8,000 × (1 - 24%) = $6,080. It triples to 3 × $6,080 = **$18,240**, with no tax at withdrawal.\n9. **Recommendation (fourth table, B2).** $18,720 is more than $18,240, because Daniel deducts at 24% and pays at 22%. Choose **As traditional deferrals, because his marginal rate in retirement is expected to be lower than today**. The match does not decide it, since Halvard matches Roth deferrals too.",
       "followups": [
-        "Which expenses belong in an emergency fund target?",
-        "How is a life insurance need estimated?",
-        "Why should the employer match come first?"
+        "What if Daniel's retirement rate were 28%?",
+        "What if Halvard and Daniel split the disability premiums?",
+        "Why might a client still want some Roth savings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00014.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Client Data Summary.** This supplies most of the inputs. Match each table to the guideline that uses it.\n\n- **Household members.** For the life insurance need, use Daniel's salary and the age of one child. Read the guideline to see which child. Mireille's age and job change no answer.\n- **Monthly spending.** The Type column tells you which rows go into the emergency fund target.\n- **Assets and debts.** Several balances could look like money that is available. For each one, ask whether it counts as cash reserves, as an offset to the insurance need, or as neither. The home's value and the car loan balance change no answer.\n- **The notes below the tables.** They give the insurance already in force, the education goal, and the two tax rates. Decide which rate goes with money taxed now and which with money taxed at withdrawal. The homeowners, auto, and umbrella policies do not enter the life insurance formula.\n\n**Firm Planning Guidelines.** This is the method. Work with it open beside the client summary.\n\n- **Emergency fund.** Note the number of months, the accounts that count, and the spending that does not.\n- **Life insurance on a parent.** List every item to add and every item to subtract before you put in a number. The last sentence names two things that must stay out.\n- **Retirement savings.** It tells you what to do about the employer match, and how much the investments grow before withdrawal.\n\n**Halvard Freight Benefits Summary.** This is for the disability questions and the 401(k).\n\n- **401(k) plan.** Compare the highest percentage that Halvard matches with what Daniel defers now. Check which kinds of deferrals are matched before you make the final recommendation.\n- **Long-term disability.** Use the benefit percentage for a year of benefits. For each arrangement, ask whether Daniel was ever taxed on the money that paid the premium.\n- **Group term life.** This is the same coverage that the client summary lists, so do not subtract it twice.",
+      "followups": [
+        "How does an own-occupation disability policy differ?",
+        "When are cash value withdrawals from life insurance taxable?",
+        "How much can an employee borrow from a 401(k)?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00014.tbs-concept": 1,
-    "TBS-TCP-00014.tbs-steps": 2,
-    "TBS-TCP-00014.tbs-exhibits": 2
+    "TBS-TCP-00014.tbs-concept": 2,
+    "TBS-TCP-00014.tbs-steps": 3,
+    "TBS-TCP-00014.tbs-exhibits": 3
   }
 }

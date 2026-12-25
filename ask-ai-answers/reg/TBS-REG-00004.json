@@ -3,45 +3,45 @@
   "hash": "6ba5ff60a1f2",
   "answers": [
     {
-      "id": "TBS-REG-00004.tbs-concept.v1",
+      "id": "TBS-REG-00004.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A taxpayer disputing an IRS examination moves through set steps, and each court has its own price of entry.\n\n- **30-day letter.** It offers an Appeals conference, with no payment needed.\n- **90-day letter.** The IRS must mail this notice of deficiency before it may assess additional income tax.\n- **Courts.** The Tax Court takes cases before payment. The District Court and Court of Federal Claims hear refund suits only, and only the District Court offers a jury.\n- **Time limits.** The IRS generally has three years to assess, and six if the omission exceeds 25% of gross income.\n\nImani wants to avoid paying first and would like a jury, so check how those goals fit. See [The Federal Judicial Process](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#the-federal-judicial-process).",
+      "text": "A tax dispute moves through fixed steps, and each step has its own deadline, its own decision maker, and sometimes a price. A letter to a client has to keep them apart.\n\n- **30-day letter.** It offers a conference with the Independent Office of Appeals. This is a step inside the IRS, meant to settle cases without a court.\n- **Notice of deficiency, or 90-day letter.** The law requires it before the IRS may assess more income tax. It opens the time to petition the Tax Court, 90 days, or 150 if it is addressed to a taxpayer outside the United States. Congress set that period, not the IRS.\n- **Trial courts.** The Tax Court decides before the tax is paid, without a jury. The district courts and the Court of Federal Claims hear only refund suits, after payment, and only a district court offers a jury. A refund claim has its own deadline.\n- **Small tax cases.** For disputes of $50,000 or less a year, the Tax Court has an informal procedure. Its decisions are final and are not precedent.\n- **Time to assess.** The general period is 3 years from the later of the due date and the filing date. It is 6 years if the return omits more than 25% of gross income, which for a business means gross receipts before cost of goods sold.\n\nImani wants to fight without paying and also wants a jury, so ask whether any one court gives her both. For 2023, work out the 25% test and the starting date yourself. See [The Federal Judicial Process](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#the-federal-judicial-process).",
       "followups": [
-        "What happens at an Appeals conference?",
-        "What is a small tax case?",
-        "How is gross income measured for the six-year period?"
+        "What are the hazards of litigation?",
+        "Where do appeals from the Court of Federal Claims go?",
+        "When does the burden of proof shift to the IRS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00004.tbs-steps.v1",
+      "id": "TBS-REG-00004.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"You have 30 days...\"** The 30-day letter does allow 30 days to ask for an Appeals conference. Keep the original text.\n2. **\"To request the conference...\"** Appeals requires no payment or court petition first. Delete the text.\n3. **\"If you do not respond...\"** The IRS cannot assess right away. Choose the version saying it mails a notice of deficiency and waits out the Tax Court petition period.\n4. **\"You will then have 90 days...\"** The statute fixes this period for Imani, who is in Columbus. Choose the 90-day version saying the IRS cannot extend it.\n5. **\"The Tax Court is the only...\"** The other trial courts hear refund suits after payment. Keep the original text.\n6. **\"If the decision in a small...\"** The $45,600 dispute is within $50,000, but small tax case decisions cannot be appealed. Choose the version saying so, and that the decision is not precedent.\n7. **\"you would pay the tax...\"** Only the District Court offers a jury. Choose the version with a refund suit in the U.S. District Court.\n8. **\"A claim for refund...\"** Three years from filing or two years from payment, whichever is later, is correct. Keep the original text.\n9. **\"Because the $120,000...\"** Gross income for a business counts receipts before cost of goods sold: $640,000 + $10,000 = $650,000. A quarter of that is $162,500, which is more than the $120,000 omitted. The return counts as filed April 15, 2024. Choose the three-year version ending April 15, 2027, unless she agrees to extend.",
+      "text": "1. **\"You have 30 days from the date\".** Keep it. The IRS letter gives 30 days to ask for a conference, and Appeals is separate from the examiners and may settle on the hazards of litigation.\n2. **\"To request the conference\".** Delete it. Appeals asks for no payment, in full or in part, and a Tax Court petition comes later. Every version is wrong, so nothing should replace it.\n3. **\"If you do not respond to the letter\".** Replace it with the version about a statutory notice of deficiency. The 30-day letter is only administrative. The IRS must mail that notice, then wait until the time to petition has passed, or the Tax Court has decided the case, before it may assess.\n4. **\"You will then have 90 days\".** Replace it with the version that says the IRS cannot extend the 90 days. The number is right, because Imani lives in Columbus and not abroad, but the promise of more time is not.\n5. **\"The Tax Court is the only trial court\".** Keep it. The other two hear a case only after the tax is paid.\n6. **\"If the decision in a small tax case\".** Replace it with the version that says neither side can appeal and the decision is not precedent. The dispute, $38,000 + $7,600 = $45,600, is within the $50,000 limit. The Sixth Circuit would hear an appeal only from a regular Tax Court case.\n7. **\"you would pay the tax\".** Replace it with the version that ends in the U.S. District Court, the only one with a jury. The Court of Federal Claims also needs payment first, but a judge decides there. The version with no payment is wrong, because a district court hears only refund suits.\n8. **\"A claim for refund must be filed\".** Keep it. The deadline is 3 years from filing or 2 years from payment, whichever is later.\n9. **\"Because the $120,000 of receipts\".** Replace it with the version that applies the three-year period through April 15, 2027. For a business, the base is gross receipts plus other income: $640,000 + $10,000 = $650,000, and 25% of that is $162,500. The $120,000 is less. The draft measured it against income after cost of goods sold, $640,000 - $360,000 + $10,000 = $290,000. The return was filed early, on March 2, 2024, so it counts as filed on April 15, 2024. That is why the version ending on March 2, 2027, is wrong too.",
       "followups": [
-        "Why can't Imani have a jury without paying first?",
         "Should Imani sign the form extending 2023?",
-        "What if Imani lived outside the United States?"
+        "What if the 2023 omission had been $180,000?",
+        "What if the tax for 2024 had been $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00004.tbs-exhibits.v1",
+      "id": "TBS-REG-00004.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**IRS 30-Day Letter (Excerpt).** Check the draft's opening passages against its date and response deadline. The tax and penalty amounts matter for the passages on small tax cases.\n\n**Email from Client.** This gives Imani's goals: no payment first, and a jury. Check the passages on the courts against both. It also raises the 2023 receipts and the request for more time, and says where she lives, which matters for the petition and appeal passages.\n\n**Return Data.** Use the 2023 column for the last passage. Find the filing date and due date, and decide which income lines measure the 25% test. The 2024 column changes no passage.",
+      "text": "**IRS 30-Day Letter (Excerpt).** This is for the opening paragraphs, which describe what happens next.\n\n- **The kind of letter.** It proposes changes and offers a conference. Ask what the IRS must still send before it can assess tax.\n- **The date and the 30 days.** Compare them with the draft's first deadline, and check whether the letter asks for any payment.\n- **The amounts.** Add the tax and the penalty for the passage on small tax cases. The total is what you compare with the limit.\n\n**Email from Client.** This gives Imani's goals and her questions.\n\n- **No payment first, and a jury.** Take the two wishes separately, and match each to the trial courts.\n- **The 2023 receipts.** You need the $120,000 for the last passage.\n- **The form giving the IRS more time.** She has not signed it. Consider what that means for the date in the last passage.\n- **Where she lives.** Columbus matters twice: for the number of days to petition the Tax Court, and for the circuit named in the passage on appeals.\n\n**Return Data.** This is for the last passage only, and only the 2023 column.\n\n- **Date filed and due date.** Decide which one starts the assessment period.\n- **Gross receipts, cost of goods sold, and interest.** Decide which of these belong in gross income for the 25% test. Then compare the omitted receipts with a quarter of the total.\n- **The 2024 column.** It changes no answer.\n- **The note below the table.** With no fraud and no agreement to extend, only the 3-year and 6-year periods are possible. It also names the circuit for Columbus.",
       "followups": [
-        "When does the time to assess a return start?",
-        "Which court appeals are open to a taxpayer?",
-        "When must a refund claim be filed?"
+        "What is a field audit?",
+        "Can a disclosed item count as omitted income?",
+        "How long does the IRS have to collect assessed tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00004.tbs-concept": 1,
-    "TBS-REG-00004.tbs-steps": 1,
-    "TBS-REG-00004.tbs-exhibits": 1
+    "TBS-REG-00004.tbs-concept": 2,
+    "TBS-REG-00004.tbs-steps": 2,
+    "TBS-REG-00004.tbs-exhibits": 2
   }
 }

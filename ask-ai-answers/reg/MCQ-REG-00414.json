@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00414.mcq-concept.v2",
+      "id": "MCQ-REG-00414.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A final Form 1040 runs from January 1 to the date of death. A cash-method taxpayer reports only income actually or constructively received before death. Income earned but not yet received is **income in respect of a decedent (IRD)**: taxed to whoever receives it, with the same character and no step-up in basis.\n\n| Item | Received | Reported by |\n|---|---|---|\n| Salary, $90,000 | Before death | Ruth's final return |\n| Dividends, $2,000 | Before death | Ruth's final return |\n| Final paycheck, $6,000 | October 15, by the estate | Estate, as IRD (wages) |\n| CD interest, $500 | December 31, by the estate | Estate, as IRD (interest) |\n| Life insurance, $100,000 | By her son | No one: excluded under §101 |\n\nSo the final return reports $92,000.\n\nSee [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
+      "text": "This question tests what goes on a decedent's final return, and what is left for the estate.\n\nWhen a taxpayer dies, a final Form 1040 covers January 1 through the date of death. For a cash-method taxpayer, it includes only income actually or constructively received before death. Income she had earned but not yet received is **income in respect of a decedent (IRD)**. IRD is taxed to whoever receives it, the estate or an heir, keeps the character it would have had to the decedent, and gets no step-up in basis.\n\n| Item | Received | Reported by |\n|---|---|---|\n| Salary, $90,000 | Before death | Ruth's final return |\n| Dividends, $2,000 | Before death | Ruth's final return |\n| Final paycheck, $6,000 | October 15, by the estate | Estate, as IRD (wages) |\n| CD interest, $500 | December 31, by the estate | Estate, as IRD (interest) |\n| Life insurance, $100,000 | By her son | No one: excluded under §101 |\n\nSo Ruth's final return reports $90,000 + $2,000 = $92,000. The paycheck and the interest still get taxed: the estate reports them, with the same character they would have had to Ruth. See [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
       "followups": [
         "Is an inherited IRA balance IRD too?",
         "What if the interest had been credited before her death?",
         "What basis does an heir take in inherited stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00414.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00414.mcq-explain-choices": 1,
-    "MCQ-REG-00414.mcq-concept": 2,
+    "MCQ-REG-00414.mcq-concept": 3,
     "MCQ-REG-00414.mcq-steps": 1
   }
 }

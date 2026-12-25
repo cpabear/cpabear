@@ -3,33 +3,33 @@
   "hash": "3253dec2d7af",
   "answers": [
     {
-      "id": "MCQ-AUD-00458.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00458.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"They need procedures of their own, since they could be materially misstated.\" Confirming every balance over $50,000 tests specific items, so the results describe only those balances.\n\n**Misstated by about $9,000, applying the 0.5% rate.** This projects the rate, $21,000 ÷ $4,200,000 = 0.5%, to $1,800,000. But large balances were not chosen to represent the rest.\n\n**No further testing, because the confirmations covered 70% of the total.** Coverage is $4,200,000 ÷ $6,000,000 = 70%, but it says nothing about the other $1,800,000.\n\n**No further testing, because $21,000 is far below performance materiality.** The $21,000 describes only the confirmed balances. It says nothing about misstatements in the untested ones.\n\n**They need procedures of their own, since they could be materially misstated.** This is the answer. The untested $1,800,000 is 12 times performance materiality of $150,000. The auditor could sample it or use substantive analytics.",
+      "text": "The answer is \"They need procedures of their own, since they could be materially misstated.\" Confirming every balance over $50,000 is selecting specific items, not audit sampling, so the results describe only the balances confirmed.\n\n**Misstated by about $9,000, applying the 0.5% rate.** This treats the confirmed balances as a sample and projects their error rate: $21,000 ÷ $4,200,000 = 0.5%, and 0.5% × $1,800,000 = $9,000. But the large balances were chosen because they were large, not to represent the rest, so their results are not projected to other items.\n\n**No further testing, because the confirmations covered 70% of the total.** Coverage is $4,200,000 ÷ $6,000,000 = 70%, which is high, but coverage of the largest balances gives no evidence about the rest. The untested $1,800,000 is still unaudited.\n\n**No further testing, because $21,000 is far below performance materiality.** The $21,000 describes only the confirmed balances. It says nothing about the $1,800,000 that was not tested, which could hold misstatements of its own.\n\n**They need procedures of their own, since they could be materially misstated.** This is the answer. The untested balances total $1,800,000 ÷ $150,000 = 12 times performance materiality, so they could easily hold a material misstatement. The auditor obtains evidence about them separately, for example by confirming a sample of them or performing substantive analytical procedures. The $21,000 found is accumulated as a misstatement of the confirmed balances.",
       "followups": [
         "How would the auditor sample the remaining $1,800,000?",
         "What happens to the $21,000 misstatement already found?",
         "When could the untested balances be left untested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00458.mcq-concept.v2",
+      "id": "MCQ-AUD-00458.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **sample** is chosen to represent a population, so its results can be projected to it. A selection of **specific items**, such as all balances over a threshold, is picked for size or risk and stands only for itself. The untested items need their own evidence if they could be materially misstated.\n\nGrizzly confirmed $4,200,000 of $6,000,000, so $1,800,000 is untested, far above performance materiality of $150,000. The error rate found cannot be projected to it. See [Selecting Items for Testing](/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing).",
+      "text": "This question tests the difference between **selecting specific items** and **audit sampling**, the distinction the chapter says matters most in selecting items.\n\nThe idea in plain English: a sample is chosen to stand for a population, so its results can be projected to that population. A selection of specific items, such as every balance over a threshold, is chosen for another reason, usually size or risk. It stands only for itself.\n\n| | Specific items | Audit sampling |\n|---|---|---|\n| How items are chosen | Because they are large, key, or risky | To represent the population |\n| What the results describe | Only the items tested | The population, by projection |\n| What it leaves | The untested items, which need their own evidence if they could be materially misstated | Sampling risk |\n\nApplied to Grizzly:\n\n1. Confirming every balance over $50,000 covers $4,200,000 of the $6,000,000 total, 70%.\n2. The $21,000 found applies only to those balances. Projecting it at 0.5% to the rest would treat a specific-item selection as a sample.\n3. The remaining balances total $1,800,000, which is $1,800,000 ÷ $150,000 = 12 times performance materiality, so they could be materially misstated.\n\nSo the auditor obtains evidence about the smaller balances separately, by sampling them or performing substantive analytical procedures. See [Selecting Items for Testing](/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing).",
       "followups": [
         "Why are specific-item results never projected?",
         "Can the auditor combine specific items and sampling in one test?",
         "What would a substantive analytical procedure on receivables involve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00458.mcq-explain-choices": 2,
-    "MCQ-AUD-00458.mcq-concept": 2,
+    "MCQ-AUD-00458.mcq-explain-choices": 3,
+    "MCQ-AUD-00458.mcq-concept": 3,
     "MCQ-AUD-00458.mcq-remember": 1
   }
 }

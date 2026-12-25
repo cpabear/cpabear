@@ -3,33 +3,33 @@
   "hash": "85c1dabcee0b",
   "answers": [
     {
-      "id": "MCQ-TCP-00535.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00535.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to elect S status and sell the land after its fifth S year. The election itself is not taxed, and after 5 years the built-in gains tax no longer applies.\n\n**Convert the corporation into an LLC taxed as a partnership.** This counts as a liquidation. Grizzly is taxed on all its appreciation, and the shareholders are taxed again.\n\n**Liquidate the corporation and form a new S corporation.** The liquidation taxes both Grizzly and the shareholders. The new S corporation undoes neither tax.\n\n**Elect S status and sell the land in its third S year.** The election is right, but a sale within the 5-year recognition period brings the built-in gains tax, at 21%, on appreciation that existed at conversion.\n\n**Elect S status and sell the land after its fifth S year.** This is the answer. The gain passes through to the owners and is taxed only once. Both are U.S. citizens, so they are eligible shareholders.",
+      "text": "The answer is to elect S status and sell the land after its fifth S year. An S election causes no immediate corporate tax, and once the 5-year recognition period ends, the built-in gains tax no longer reaches the land's appreciation.\n\n**Convert the corporation into an LLC taxed as a partnership.** Converting a C corporation into a partnership or LLC is treated as a liquidation of the corporation followed by a contribution to the partnership. Grizzly would be taxed on all of its appreciation, the land included, and the shareholders would be taxed again: the most expensive conversion there is.\n\n**Liquidate the corporation and form a new S corporation.** The liquidation itself is the problem. Grizzly is taxed on the land's appreciation as if it sold the land, and the shareholders are taxed on what they receive. Forming a new S corporation afterward does not undo either tax.\n\n**Elect S status and sell the land in its third S year.** The election is the right move, but the timing is not. A sale within the 5-year recognition period that begins on the first day of the first S year triggers the built-in gains tax, at 21%, on the appreciation that existed at conversion.\n\n**Elect S status and sell the land after its fifth S year.** This is the answer. The election causes no immediate tax, and a sale after the recognition period ends is free of the built-in gains tax. The gain passes through to the two owners and is taxed once, at their rates. Both owners are U.S. citizens, so they are eligible shareholders.",
       "followups": [
         "What if Grizzly used LIFO for its inventory?",
-        "When does the recognition period begin?",
-        "What if the land were distributed in the fourth S year?"
+        "What if the land were distributed in the fourth S year?",
+        "What if Grizzly had accumulated E&P and mostly passive income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00535.mcq-concept.v2",
+      "id": "MCQ-TCP-00535.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The routes out of C status are taxed as the transactions they resemble:\n\n| Route | Tax result |\n|---|---|\n| C corporation to partnership or LLC | Treated as a liquidation: corporate and shareholder tax on all appreciation |\n| Liquidate, then form a new entity | The same liquidation, with the same two levels of tax |\n| C corporation to S corporation | No immediate tax, but the built-in gains tax applies to appreciation that existed at conversion and is recognized within 5 years |\n\nSo only the S election avoids an immediate tax. Its price is waiting: the built-in gains tax covers a 5-year period starting on the first day of the first S year. Grizzly's owners can simply hold the land past that. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "text": "This question tests the planning choice for a C corporation whose owners want pass-through treatment: which route out of C status avoids taxing the corporation's existing appreciation.\n\nThe idea: the routes look alike but are taxed very differently, because the law treats each one as the transaction it resembles.\n\n| Route | Tax result |\n|---|---|\n| C corporation to partnership or LLC | Treated as a liquidation: corporate and shareholder tax on all appreciation |\n| Liquidate, then form a new entity | The same liquidation, with the same two levels of tax |\n| C corporation to S corporation | No immediate tax, but the built-in gains tax applies to appreciation that existed at conversion and is recognized within 5 years |\n\nThe S election is the only route that does not trigger tax at once. Its cost is a waiting period: for 5 years from the first day of the first S year, a sale of the land would bring the built-in gains tax, at 21%, on the gain that existed at conversion. After that, the corporate-level tax on that appreciation disappears, and a sale is taxed once, to the shareholders.\n\nFor Grizzly, with two U.S. citizen owners who plan to sell the land eventually, the plan is to elect S status and hold the land past the fifth S year. The book's advice runs the same way: a client who wants pass-through treatment for an existing C corporation usually does better with an S election, which defers the corporate tax and eliminates it for gain recognized after the recognition period. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
       "followups": [
         "How is the built-in gains tax computed on a sale?",
         "Can Grizzly switch back to C status later?",
         "Does the land's appreciation after conversion face the tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00535.mcq-explain-choices": 2,
-    "MCQ-TCP-00535.mcq-concept": 2,
+    "MCQ-TCP-00535.mcq-explain-choices": 4,
+    "MCQ-TCP-00535.mcq-concept": 3,
     "MCQ-TCP-00535.mcq-remember": 1
   }
 }

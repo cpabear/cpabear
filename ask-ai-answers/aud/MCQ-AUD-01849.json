@@ -3,32 +3,32 @@
   "hash": "66282a3747e7",
   "answers": [
     {
-      "id": "MCQ-AUD-01849.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01849.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to issue a disclaimer making clear that no assurance is provided. When the statement cannot go on each page, AR-C 70 allows a disclaimer, a compilation instead, or withdrawal.\n\n**Let Panda submit the statements with no statement about assurance.** The insurer would not know that no CPA provides assurance.\n\n**Perform a review instead, disclosing the lack of independence.** A review requires independence, and no disclosure can fix a lack of it. Disclosure is how a compilation handles this.\n\n**Issue a compilation report that does not mention independence.** A compilation is permitted, but the report must say the accountant is not independent.\n\n**Issue a disclaimer.** This is the answer. Preparation needs no independence, so the spouse's shares do not matter.",
+      "text": "The answer is to issue a disclaimer making clear that no assurance is provided. A preparation engagement has no report; a statement on each page of the financial statements takes its place, and when that statement cannot be included, AR-C 70 offers three ways out: a disclaimer, a compilation instead, or withdrawal.\n\n**Let Panda submit the statements with no statement about assurance.** The legend exists so that no user mistakes CPA-prepared statements for assured ones. Without it, the insurer would have nothing telling it that no CPA provides any assurance. AR-C 70 does not allow the statements to go out with nothing in the legend's place.\n\n**Perform a review instead, disclosing the lack of independence.** A review requires independence. The engagement partner's spouse owns Panda shares, so Birch & Burrow is not independent, and no disclosure can fix that. Disclosing a lack of independence is how a compilation report handles it, not a review report.\n\n**Issue a compilation report that does not mention independence.** Switching to a compilation is one of the three permitted responses, so the mistake is in the report, not in the choice of engagement. A compilation report by an accountant who is not independent must say so: \"We are not independent with respect to Panda Industries.\"\n\n**Issue a disclaimer.** This is the answer. The disclaimer does the legend's job, making clear that no assurance is provided on the statements. Independence is not required in a preparation engagement, so the spouse's shares do not affect it.\n\n| Response | Allowed here? |\n|---|---|\n| Disclaimer that no assurance is provided | Yes |\n| Compilation, with the independence statement | Yes |\n| Withdraw | Yes |\n| Review | No, independence is required |",
       "followups": [
         "What does the legend on each page say?",
         "Can a preparation engagement leave out the notes?",
         "Why can a compilation be done without independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01849.mcq-concept.v3",
+      "id": "MCQ-AUD-01849.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "In a preparation engagement under AR-C 70, there is no report or assurance, so each page carries a legend such as \"No CPA provides any assurance on these financial statements.\"\n\nIf that cannot be done, the accountant issues a disclaimer making clear no assurance is provided, performs a compilation, or withdraws. A preparation needs no independence. Neither does a compilation, but its report must disclose the lack. A review requires it.\n\nPanda's online form leaves no room for a legend. See [Omitted Disclosures and Lack of Independence](/aud/attestation-and-review-engagements/sample-accountant-reports#omitted-disclosures-and-lack-of-independence).",
+      "text": "The question tests what happens in a preparation engagement when the usual protection for users cannot be applied.\n\nThe idea: in a preparation engagement under AR-C 70, the accountant prepares the financial statements but issues no report and gives no assurance. Users still need to know that no CPA vouches for the numbers, so each page of the statements carries a legend such as \"No CPA provides any assurance on these financial statements.\" The legend does the work a report would do.\n\nThe rule: if the accountant cannot include that legend, the accountant must do one of three things: issue a disclaimer that makes clear no assurance is provided, perform a compilation instead, or withdraw. Independence is not required for a preparation engagement. It is not required for a compilation either, but a compilation report must then state that the accountant is not independent. A review, by contrast, is impossible without independence.\n\nApplied to Panda: the figures will be keyed into the insurer's online form, so no legend can sit on each page. Birch & Burrow may issue a disclaimer. It could also compile the statements, with a report stating \"We are not independent with respect to Panda Industries,\" or withdraw. It may not let the statements go out with no statement at all, and it may not perform a review, because the engagement partner's spouse owns Panda shares.\n\nThe chapter covers preparation engagements and the independence statement in [Omitted Disclosures and Lack of Independence](/aud/attestation-and-review-engagements/sample-accountant-reports#omitted-disclosures-and-lack-of-independence).",
       "followups": [
         "Must the report give the reasons for not being independent?",
         "How does omitting disclosures change a compilation report?",
         "What does the omitted-disclosures paragraph warn users about?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01849.mcq-explain-choices": 3,
-    "MCQ-AUD-01849.mcq-concept": 3
+    "MCQ-AUD-01849.mcq-explain-choices": 4,
+    "MCQ-AUD-01849.mcq-concept": 4
   }
 }

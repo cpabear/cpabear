@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00217.mcq-concept.v2",
+      "id": "MCQ-TCP-00217.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Tenants in common each own a separate share, which each can sell or leave by will, like property owned alone. Joint tenants with right of survivorship hold it together, and the survivor takes it automatically.\n\n| Ownership | How the decedent's interest passes | Included in the gross estate |\n|---|---|---|\n| Tenancy in common | By will or intestacy, through probate | The decedent's share |\n| JTWROS, not spouses | To the surviving owners, without probate | In proportion to the decedent's contribution to the price |\n| JTWROS, spouses | To the survivor, without probate | 50% |\n\nBen's estate includes half the land's value, with no discount as the question directs. Who paid the price does not matter in a tenancy in common. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
+      "text": "This question tests how tenancy in common differs from joint tenancy with right of survivorship, both in how a share passes and in how much is included in the gross estate.\n\nIn plain English, tenants in common each own a separate fractional share, which each can sell or leave to anyone, just like property owned alone. Nothing passes automatically to the other owner. Joint tenants with right of survivorship, by contrast, hold the property together, and the survivor takes it all at a death.\n\nThe rules from the chapter:\n\n| Ownership | How the decedent's interest passes | Included in the gross estate |\n|---|---|---|\n| Tenancy in common | By will or intestacy, through probate | The decedent's share |\n| JTWROS, not spouses | To the surviving owners, without probate | In proportion to the decedent's contribution to the price |\n| JTWROS, spouses | To the survivor, without probate | 50% |\n\nBen and Cara are tenants in common with one-half interests. Ben's estate includes his half at its value: $600,000 × 50% = $300,000, with no fractional-interest discount, as the question directs. His interest passes under his will to his son, through probate. The 80% of the price Ben paid would matter only under the JTWROS contribution rule; had they been joint tenants, $480,000 would have been included and the land would have passed to Cara outside probate. So the answer is $300,000; under his will, through probate. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
       "followups": [
         "Which forms of ownership avoid probate?",
         "What basis does Ben's son take in the half?",
         "What creditor protection does tenancy by the entirety give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00217.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00217.mcq-explain-choices": 1,
-    "MCQ-TCP-00217.mcq-concept": 2,
+    "MCQ-TCP-00217.mcq-concept": 3,
     "MCQ-TCP-00217.mcq-steps": 1
   }
 }

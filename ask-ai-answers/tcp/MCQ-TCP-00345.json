@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00345.mcq-concept.v2",
+      "id": "MCQ-TCP-00345.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A buyer starts with a basis equal to cost. From then on, the items allocated to the shares for the buyer's days adjust that basis in the usual way, and the buyer reports them from a K-1.\n\n- Items are allocated per share, per day, unless the books are closed.\n- The seller is treated as owning the stock on the day of the sale, so the buyer's days begin **the day after** it.\n- Income raises basis first. Distributions, nondeductible expenses, and losses then reduce it.\n\nKim adds to the $400,000 cost only the income for her own days, August 10 through December 31. Income for days 1 through 221 belongs to the seller. See [The Seller's and the Buyer's Basis](/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis).",
+      "text": "This question tests the buyer's side of a mid-year sale of S corporation stock.\n\nA buyer starts with cost, like any purchaser. From then on, the buyer is a shareholder, so the items allocated to the shares for the days the buyer owns them adjust that basis in the usual way, and the buyer reports them from a K-1 for the year.\n\nThe rules:\n\n- Items are allocated per share, per day, unless the books are closed.\n- The seller is treated as owning the stock on the day of the sale, so the buyer's days begin **the day after** the sale.\n- The buyer's items adjust basis in the usual order: income up, then distributions, nondeductible expenses, and losses down.\n\n| Kim | Amount |\n|---|---:|\n| Cost of 250 shares | $400,000 |\n| Polar's income per day ($1,460,000 / 365) | $4,000 |\n| Kim's share per day (250 of 1,000 shares) | $1,000 |\n| Days owned (August 10 through December 31) | 144 |\n| Income allocated to Kim ($1,000 × 144) | $144,000 |\n| Basis at December 31, 2026 | $544,000 |\n\nKim's basis reflects only her own days; the income for days 1 through 221 belongs to the seller. The answer is $544,000. See [The Seller's and the Buyer's Basis](/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis).",
       "followups": [
         "Does Kim take over the seller's suspended losses?",
         "What if the books had been closed on August 9?",
         "How is the seller's basis adjusted before the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00345.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00345.mcq-explain-choices": 1,
-    "MCQ-TCP-00345.mcq-concept": 2,
+    "MCQ-TCP-00345.mcq-concept": 3,
     "MCQ-TCP-00345.mcq-steps": 1
   }
 }

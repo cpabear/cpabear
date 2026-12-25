@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00667.mcq-steps.v1",
+      "id": "MCQ-REG-00667.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Book expense.** The books expensed all $41,000 in 2026.\n2. **First-year deduction.** The costs are under $50,000, so the full $5,000 is allowed.\n3. **Amount to amortize.** $41,000 - $5,000 = $36,000.\n4. **Monthly amortization.** $36,000 ÷ 180 = $200 a month.\n5. **Months in 2026.** The business began July 1, so July through December: 6 × $200 = $1,200.\n6. **Total tax deduction.** $5,000 + $1,200 = $6,200.\n7. **Add-back.** $41,000 - $6,200 = $34,800.\n\nOn the exam, start the 180 months in the month the active business begins, not the month the costs were paid or January.",
+      "text": "1. **Book expense.** The books deducted all $41,000 in 2026. The add-back is the part the return does not allow yet.\n2. **First-year deduction.** The return allows $5,000 at once. That amount shrinks only when start-up costs exceed $50,000, and Cub's do not.\n3. **Amortization.** The remaining $41,000 - $5,000 = $36,000 is spread over 180 months, or $200 a month, starting in the month the business begins. July through December is 6 months: 6 × $200 = $1,200.\n4. **Tax deduction for 2026.** $5,000 + $1,200 = $6,200.\n5. **Add-back.** $41,000 - $6,200 = **$34,800**. It is a temporary difference, because Cub deducts the rest in later years.\n\nThe most common slip is to amortize for a full year, which gives $33,600. Another is to stop after the $5,000 and forget the amortization, which gives $36,000. Adding back all $41,000 treats start-up costs as if none were deductible.",
       "followups": [
         "What if the business had begun on October 1?",
         "What if Cub's start-up costs were $20,000?",
         "How would Schedule M-3 show this difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00667.mcq-explain-choices": 1,
     "MCQ-REG-00667.mcq-concept": 1,
-    "MCQ-REG-00667.mcq-steps": 1
+    "MCQ-REG-00667.mcq-steps": 2
   }
 }

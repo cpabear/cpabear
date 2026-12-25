@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00464.mcq-steps.v1",
+      "id": "MCQ-REG-00464.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the reimbursement.** Doctor and hospital bills: $7,000 - $2,000 = $5,000.\n2. **Keep only qualifying expenses.** Add the premiums paid with after-tax dollars ($2,400) and the prescriptions ($800). Drop the over-the-counter pain relievers and vitamins ($300).\n3. **Total.** $5,000 + $2,400 + $800 = $8,200.\n4. **Compute the floor.** $60,000 × 7.5% = $4,500.\n5. **Subtract.** $8,200 - $4,500 = $3,700.\n\nThe answer is $3,700. On the exam, keep the floors apart: 7.5% of AGI is the medical floor, and 10% of AGI belongs to personal casualty losses.",
+      "text": "1. **Doctor and hospital bills.** Only what Felix pays himself counts, so take out the reimbursement: $7,000 - $2,000 = $5,000.\n2. **Insurance premiums.** The $2,400 counts because he paid it with after-tax dollars. Premiums paid with pretax dollars have already escaped tax.\n3. **Medicines.** The $800 of prescription drugs counts. The $300 of over-the-counter items does not, because insulin is the only medicine that counts without a prescription.\n4. **Total.** $5,000 + $2,400 + $800 = $8,200.\n5. **Floor.** The deduction covers only expenses above 7.5% of AGI: $60,000 × 7.5% = $4,500.\n6. **Deduction.** $8,200 - $4,500 = **$3,700**.\n\nThe most common slip is to use a 10% floor, which gives $2,200. The 10% floor belongs to personal casualty losses. Forgetting the reimbursement gives $5,700, and counting the over-the-counter items gives $4,000.",
       "followups": [
         "What if Felix's AGI were $100,000?",
         "What if insurance had reimbursed $5,000 instead?",
         "Would a gym membership count toward the total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00464.mcq-explain-choices": 1,
     "MCQ-REG-00464.mcq-concept": 1,
-    "MCQ-REG-00464.mcq-steps": 1
+    "MCQ-REG-00464.mcq-steps": 2
   }
 }

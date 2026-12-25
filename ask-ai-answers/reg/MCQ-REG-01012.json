@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01012.mcq-steps.v2",
+      "id": "MCQ-REG-01012.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check the writing rule.** The claim is 800 lamps × $25 = $20,000, which is $500 or more, and Polar signed nothing.\n2. **Apply payment.** Polar accepted $5,000 for 200 lamps, so 200 are enforceable.\n3. **Apply the admission.** Polar's pleading admits 500 lamps.\n4. **Take the larger, without adding.** The 200 are part of the 500, so use 500, not 700.\n5. **Price it.** 500 × $25 = **$12,500**.",
+      "text": "1. **Check whether the Statute of Frauds applies.** 800 × $25 = $20,000, which is $500 or more, so the contract needs a writing signed by Polar, the party being sued. There is none.\n2. **Look for exceptions.** Two apply: payment made and accepted, and an admission in court.\n3. **Measure the payment exception.** Kodiak paid $5,000 for 200 lamps, and Polar accepted it: 200 lamps are enforceable.\n4. **Measure the admission exception.** Polar's pleading admits a contract for 500 lamps: enforceable up to 500 lamps.\n5. **Take the larger quantity, without adding.** The 200 paid-for lamps are part of the 500 admitted, so the enforceable quantity is 500, not 700.\n6. **Price it.** 500 × $25 = $12,500.\n\nThe answer is $12,500. On the exam, measure each exception by its own quantity, and remember that no exception reaches beyond what it proves.",
       "followups": [
         "What if Polar had denied any contract in its pleading?",
         "Can the payment exception cover lamps not yet paid for?",
         "Does the Statute of Frauds apply to a $450 sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01012.mcq-explain-choices": 1,
     "MCQ-REG-01012.mcq-concept": 1,
-    "MCQ-REG-01012.mcq-steps": 2
+    "MCQ-REG-01012.mcq-steps": 3
   }
 }

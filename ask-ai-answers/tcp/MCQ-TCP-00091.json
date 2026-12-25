@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00091.mcq-concept.v2",
+      "id": "MCQ-TCP-00091.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A missed RMD draws an excise tax on the shortfall:\n\n| Situation | Rate |\n|---|---|\n| Not corrected in time | 25% |\n| Missed amount taken and Form 5329 filed in the correction window | 10% |\n| IRS waives it for reasonable error, on request | 0% |\n\nThe window generally ends with the second year after the shortfall year, or earlier if the IRS assesses the tax or mails a deficiency notice. Leslie is well inside it. The $12,000 is 2027 income.\n\nSee [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "text": "This question tests the excise tax for a missed RMD and how correcting the shortfall reduces it.\n\nThe idea: the law wants the required amount out of the IRA each year, so a shortfall draws a penalty tax, but the penalty is cut when the client fixes the mistake promptly.\n\n| Situation | Excise tax on the shortfall |\n|---|---:|\n| Shortfall not corrected in time | 25% |\n| Missed amount taken and Form 5329 filed within the correction window | 10% |\n| IRS waives it for a reasonable error being corrected, on the client's request | 0% |\n\nThe correction window generally ends with the second year after the year of the shortfall, or earlier if the IRS assesses the tax or mails a deficiency notice first.\n\nLeslie's 2026 RMD was $30,000 and $18,000 came out, so the shortfall is $12,000. Leslie withdrew it in March 2027 and filed Form 5329 with the 2026 return, well inside a window that runs to the end of 2028, with no IRS notice. Leslie did not ask for a waiver, so the 10% rate applies: 10% × $12,000 = $1,200. The $12,000 itself is 2027 income, because that is when Leslie received it. See [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
       "followups": [
         "Why can't an RMD be rolled over?",
         "Do the first dollars out each year count toward the RMD?",
         "What if Leslie found the error in 2029?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00091.mcq-steps.v1",
+      "id": "MCQ-TCP-00091.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the shortfall.** Required $30,000 - withdrawn $18,000 = $12,000.\n2. **Check the correction.** Leslie took the missing $12,000 and filed Form 5329 with the 2026 return. The window for a 2026 shortfall runs to the end of 2028, and no IRS notice closed it sooner, so the correction is timely.\n3. **Pick the rate.** Corrected in time: 10% instead of 25%. No waiver was requested, so the tax is not removed.\n4. **Compute.** 10% × $12,000 = $1,200.\n\nAnswer: $1,200.\n\nApply the excise tax to the shortfall, not the whole RMD, and then ask whether the correction came within the window.",
+      "text": "1. **Shortfall.** The tax falls only on what should have come out and did not: $30,000 - $18,000 = $12,000.\n2. **Starting rate.** A missed RMD costs 25% of the shortfall.\n3. **Was it corrected in time?** The rate drops to 10% if the owner takes the missing amount and reports the tax within the correction window. For a 2026 shortfall, that runs through the end of 2028, unless the IRS acts first. Leslie did both in 2027, and no notice had come.\n4. **Can it be waived?** Only on request, for a reasonable error. Leslie did not ask, so the 10% stands.\n5. **Tax.** 10% × $12,000 = **$1,200**.\n\nThe most common slip is to stop at 25%, which gives $3,000. Expecting a quick correction to erase the tax gives $0, but that takes a waiver. Applying 25% to the whole RMD gives $7,500, as if the $18,000 had never been withdrawn.",
       "followups": [
-        "What would Leslie owe without the correction?",
         "In which year is the $12,000 taxed?",
-        "Could Leslie have avoided the tax entirely?"
+        "How would Leslie ask for a waiver?",
+        "How is the amount of an RMD computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00091.mcq-explain-choices": 1,
-    "MCQ-TCP-00091.mcq-concept": 2,
-    "MCQ-TCP-00091.mcq-steps": 1
+    "MCQ-TCP-00091.mcq-concept": 3,
+    "MCQ-TCP-00091.mcq-steps": 2
   }
 }

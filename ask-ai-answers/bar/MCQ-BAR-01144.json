@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01144.mcq-concept.v2",
+      "id": "MCQ-BAR-01144.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Assets reduce the liability only if they truly belong to the plan. A trust qualifies only if all three criteria are met:\n\n1. Contributions are **irrevocable**.\n2. The assets are **dedicated** to providing OPEB.\n3. The assets are **legally protected** from creditors.\n\nIf one fails, the plan is treated as not in a trust. The government reports the **total** OPEB liability, nothing subtracted, discounted at the 20-year, tax-exempt municipal bond rate (AA/Aa or higher) for all periods.\n\nBear's trust fails the first test, so the $2,000,000 stays on its books as its own asset.\n\nSee [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75).",
+      "text": "This question tests the fork at the heart of GASB 75: whether an OPEB plan is administered through a qualifying trust.\n\nThe idea: assets count against the liability only if they truly belong to the plan. If the government can take the money back, it is still the government's money, so it cannot reduce what the government owes retirees. A trust qualifies only if all three criteria are met:\n\n1. Contributions are **irrevocable**.\n2. The assets are **dedicated** to providing OPEB.\n3. The assets are **legally protected** from creditors.\n\nBear City's trust fails the first, so the plan is accounted for as one not administered through a trust. That one failure changes two things at once:\n\n| | Qualifying trust | No qualifying trust (Bear City) |\n|---|---|---|\n| Liability reported | Net OPEB liability: total OPEB liability less fiduciary net position | Total OPEB liability, nothing subtracted |\n| Discount rate | Blended: expected return while assets last, then the municipal bond rate | 20-year, tax-exempt municipal bond rate for all periods |\n| Bear's result | Would be $7,500,000 - $2,000,000 = $5,500,000 | $9,000,000 |\n\nSo Bear reports $9,000,000, and the $2,000,000 in the trust stays on its books as an asset. See [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75).",
       "followups": [
         "How does the city report benefit payments with no qualifying trust?",
         "Does a non-trust plan have investment earnings differences to defer?",
         "How do the governmental funds report this OPEB liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01144.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01144.mcq-explain-choices": 1,
-    "MCQ-BAR-01144.mcq-concept": 2,
+    "MCQ-BAR-01144.mcq-concept": 3,
     "MCQ-BAR-01144.mcq-steps": 1
   }
 }

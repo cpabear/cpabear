@@ -3,16 +3,16 @@
   "hash": "f49872ff1762",
   "answers": [
     {
-      "id": "MCQ-TCP-01029.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01029.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000; $9,000. Suspended passive losses are added to basis before the gift (§469(j)(6)), but the basis for a loss cannot exceed FMV at the gift.\n\n**$6,000; $6,000.** This omits the $14,000 of passive losses that increase basis.\n\n**$9,000; $9,000.** This uses FMV for both, as for inherited property. A donee takes the donor's basis; FMV only limits losses.\n\n**$20,000; $9,000.** This is the answer. The gain basis is $6,000 + $14,000 = $20,000, and the loss basis is the $9,000 FMV. A sale between them gives neither gain nor loss.\n\n**$20,000; $20,000.** This ignores the FMV cap on the basis for a loss.",
+      "text": "The answer is $20,000; $9,000. On a gift, suspended passive losses are added to the basis of the interest just before the transfer (§469(j)(6)), the donee takes that basis under §1015, and her basis for figuring a loss cannot exceed the FMV at the time of the gift.\n\n**$6,000; $6,000.** This carries over Sam's $6,000 basis without the $14,000 of suspended passive losses. Neither Sam nor his daughter ever deducts those losses; instead, they increase the basis of the stock immediately before the gift.\n\n**$9,000; $9,000.** This gives the daughter the stock's $9,000 FMV for both purposes, the rule for property acquired from a decedent. A donee takes the donor's basis, here adjusted for the passive losses, and FMV only limits a loss.\n\n**$20,000; $9,000.** This is the answer. Basis for a gain: $6,000 + $14,000 = $20,000. Because $20,000 exceeds the $9,000 FMV at the time of the gift, the basis for figuring a loss is $9,000.\n\n**$20,000; $20,000.** This ignores the limit on a donee's basis for a loss. When the donor's basis, after the passive losses are added, exceeds the FMV at the time of the gift, a later loss is figured from the FMV.\n\n| Daughter later sells for | Basis used | Result |\n|---|---|---|\n| More than $20,000 | $20,000 | Gain |\n| $9,000 to $20,000 | Neither | No gain or loss |\n| Less than $9,000 | $9,000 | Loss |",
       "followups": [
         "What if the stock were worth $25,000 at the gift?",
         "What would happen if Sam died holding the stock?",
         "What becomes of losses suspended under the basis limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01029.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01029.mcq-steps.v1",
+      "id": "MCQ-TCP-01029.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the passive losses to Sam's basis.** $6,000 + $14,000 = $20,000, immediately before the gift.\n2. **Carry that basis to the daughter.** Her basis for figuring a gain is $20,000.\n3. **Compare it with the FMV at the gift.** $20,000 exceeds $9,000.\n4. **Set the loss basis.** Because basis exceeds FMV, her basis for figuring a loss is $9,000.\n\nThe answer is $20,000; $9,000. On the exam, whenever a donor's basis exceeds FMV at the gift, write two bases for the donee, one for a gain and one for a loss.",
+      "text": "1. **Suspended passive losses.** A gift is not a taxable sale, so it does not release them as a deduction. They are added to the basis of the stock just before the transfer: $6,000 + $14,000 = $20,000.\n2. **Basis for a gain.** A donee takes the donor's basis, $20,000. Sam pays no gift tax, so there is nothing more to add.\n3. **Basis for a loss.** A donor cannot pass a built-in loss to someone else. When the donor's basis is above FMV at the gift, the donee measures a loss from FMV, $9,000.\n4. **Answer in the order asked.** Gain, then loss: **$20,000; $9,000**.\n5. **In between.** A sale for an amount between $9,000 and $20,000 gives neither gain nor loss, so part of Sam's losses may never save any tax.\n\nThe most common slip is to stop at step 2 and use $20,000 for both. Leaving out the passive losses gives $6,000 for both. Using $9,000 for both is the rule for inherited property.",
       "followups": [
         "What if the daughter sells for $5,000?",
         "What if the stock were worth $30,000?",
         "Would Sam's §1366(d) losses follow the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01029.mcq-explain-choices": 2,
+    "MCQ-TCP-01029.mcq-explain-choices": 3,
     "MCQ-TCP-01029.mcq-concept": 1,
-    "MCQ-TCP-01029.mcq-steps": 1
+    "MCQ-TCP-01029.mcq-steps": 2
   }
 }

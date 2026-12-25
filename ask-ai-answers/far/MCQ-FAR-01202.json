@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01202.mcq-concept.v2",
+      "id": "MCQ-FAR-01202.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A loss contingency needs a condition that exists at the balance sheet date. Choosing not to buy insurance causes no loss. Future accidents create no obligation today.\n\n- Do not accrue general business risks or self-insurance for losses that have not happened.\n- Do accrue a loss from an event that **has** happened, if it is probable and reasonably estimable, insured or not.\n- A board may appropriate retained earnings to flag a risk, but no loss is charged to it.\n\nSo Panda accrues the December claim, $35,000, and not the $60,000 average.\n\nSee [Common Traps](/far/liabilities/contingencies-and-commitments#common-traps) and [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
+      "text": "This question tests one of the chapter's common traps: booking reserves for future risks, including self-insurance.\n\nThe idea: a contingency needs a condition that already exists at the balance sheet date. A company that decides not to buy insurance has not suffered any loss by making that decision. Its future accidents, fires, or floods have not happened, so they create no obligation today.\n\nThe rule:\n\n- General business risks, such as recessions, tariffs, and future fires, are not contingencies. Neither is self-insurance against losses that have not happened. None is accrued.\n- A loss from an event that **has** happened is a loss contingency like any other. It is accrued when probable and reasonably estimable, whether or not the company has insurance.\n- A board that wants to signal future risk may appropriate retained earnings, but no loss is ever charged against the appropriation.\n\nApplied to Panda: its experience says accident losses average $60,000 a year, but no accident other than the December one occurred in Year 1. That expected amount is a future risk and is not accrued. The December accident is an existing condition: a pedestrian was injured, a claim has been filed, a loss is probable, and counsel estimates $35,000. Panda accrues $35,000.\n\nThe chapter lists this trap in [Common Traps](/far/liabilities/contingencies-and-commitments#common-traps), and the underlying rule is in [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
       "followups": [
         "How would Panda record the $35,000 accrual?",
         "What if counsel gave a range for the pedestrian's claim?",
         "Is an unreported December accident ever accrued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01202.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01202.mcq-explain-choices": 1,
-    "MCQ-FAR-01202.mcq-concept": 2,
+    "MCQ-FAR-01202.mcq-concept": 3,
     "MCQ-FAR-01202.mcq-steps": 1
   }
 }

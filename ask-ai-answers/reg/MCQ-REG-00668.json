@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00668.mcq-steps.v1",
+      "id": "MCQ-REG-00668.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the starting point.** $395,000 is net income per books, after all $120,000 of income tax expense.\n2. **Sort the tax expense.** Federal: $84,000 current + $21,000 deferred = $105,000. State: $15,000.\n3. **Add back the federal tax.** $395,000 + $105,000 = $500,000.\n4. **Leave the state tax alone.** It is deductible on the return as it is on the books.\n5. **Subtract the excess tax depreciation.** $500,000 - $100,000 = $400,000.\n\nOn the exam, when income tax expense is broken into pieces, add back every federal piece, current or deferred, and none of the state pieces.",
+      "text": "1. **Starting point.** The $395,000 is what is left after all $120,000 of income tax expense. Taxable income is figured before federal income tax, so the federal part has to go back.\n2. **Federal income tax.** It is never deductible on the federal return, whether current or deferred: $84,000 + $21,000 = $105,000.\n3. **State income tax.** The $15,000 is deductible on the return, as it is on the books, so it needs no adjustment.\n4. **Add back the federal tax.** $395,000 + $105,000 = $500,000.\n5. **Depreciation.** The return deducts $100,000 more than the books, so subtract it: $500,000 - $100,000 = **$400,000**.\n6. **Check.** Book income before tax is $395,000 + $120,000 = $515,000. Take off the state tax and the extra depreciation: $515,000 - $15,000 - $100,000 = $400,000.\n\nThe most common slip is to add back only the current federal tax, which gives $379,000. Adding back the state tax as well gives $415,000.",
       "followups": [
         "What if book depreciation exceeded tax depreciation instead?",
         "What if all $120,000 were federal income tax?",
-        "What would Kodiak's book income before tax be?"
+        "Why does the $100,000 create $21,000 of deferred tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00668.mcq-explain-choices": 1,
     "MCQ-REG-00668.mcq-concept": 1,
-    "MCQ-REG-00668.mcq-steps": 1
+    "MCQ-REG-00668.mcq-steps": 2
   }
 }

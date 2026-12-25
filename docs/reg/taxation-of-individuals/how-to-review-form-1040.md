@@ -236,7 +236,7 @@ Provisional income is AGI before the benefits (\$22,000), plus tax-exempt intere
 
 An IRA owner who is 70½ or older can have the IRA's custodian pay part of a distribution straight to a charity. This **qualified charitable distribution** (QCD) is excluded from gross income, up to \$100,000 a year (indexed for inflation since 2024), and it counts toward the owner's required minimum distribution for the year. The price of the exclusion is that the gift is not also deductible as a charitable contribution. Even for an owner who itemizes, the exclusion is usually worth more than the deduction, because it keeps AGI lower, and AGI drives the medical and charitable floors and the taxation of Social Security benefits.
 
-A transfer qualifies only if it meets every condition. It must come from an IRA, not a 401(k) or other employer plan. It must go directly from the custodian to the charity, not through the owner's hands. And the charity must be a public charity, not a donor-advised fund, a supporting organization, or most private foundations. The custodian reports the whole distribution on Form 1099-R, often with all of it shown as taxable, so the return reports the gross distribution, leaves the QCD out of the taxable amount, and notes "QCD" beside it, as the Form 1040 instructions direct.
+A transfer qualifies only if it meets every condition. It must come from an IRA, not a 401(k) or other employer plan. It must go directly from the custodian to the charity, not through the owner's hands. And the charity must be a public charity, not a donor-advised fund, a supporting organization, or most private foundations. The custodian reports the whole distribution on Form 1099-R, often with all of it shown as taxable, so the return reports the gross distribution, leaves the QCD out of the taxable amount, and checks the "QCD" box on line 4c.
 
 > **Example:** Ruth, age 78, must take a \$20,000 required minimum distribution from her IRA in 2026. She has the custodian send \$5,000 directly to her church and the rest to her. Her Form 1099-R reports a \$20,000 distribution. She reports \$20,000 as the gross distribution and \$15,000 as the taxable amount, and she does not deduct the \$5,000 on Schedule A.
 
@@ -253,7 +253,7 @@ Vera, age 74, itemizes deductions. Her 2026 required minimum distribution from h
 - \$18,000; \$7,000
   > This is the draft's treatment. The QCD exclusion is not optional: the \$7,000 is left out of income, and no deduction is allowed for it.
 
-Vera is over 70½, and the \$7,000 went directly from her IRA to a public charity, so it is a qualified charitable distribution. It is excluded from gross income and counts toward her \$18,000 required minimum distribution. The return reports \$18,000 as the gross distribution and \$11,000 as the taxable amount, with "QCD" noted, and Schedule A drops the \$7,000. Her AGI falls by \$7,000, which also lowers her medical and charitable floors.
+Vera is over 70½, and the \$7,000 went directly from her IRA to a public charity, so it is a qualified charitable distribution. It is excluded from gross income and counts toward her \$18,000 required minimum distribution. The return reports \$18,000 as the gross distribution and \$11,000 as the taxable amount, with the "QCD" box checked, and Schedule A drops the \$7,000. Her AGI falls by \$7,000, which also lowers her medical and charitable floors.
 
 </MultipleChoice>
 

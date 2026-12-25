@@ -3,33 +3,33 @@
   "hash": "f8b8bcf7ac16",
   "answers": [
     {
-      "id": "MCQ-AUD-00194.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00194.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak moved its general ledger and billing to a new cloud-based system. A new system changes Kodiak's IT environment, controls, and the auditor's approach.\n\n**Kodiak hired a new controller who previously worked at a large CPA firm.** The plan should be updated for new key personnel. But this changes who runs the accounting, not the systems.\n\n**Kodiak's revenue grew 8%, in line with growth across its industry.** Growth that matches the industry is expected. It may affect revenue hours, but it does not change the IT environment.\n\n**Kodiak moved its general ledger and billing to a new cloud-based system.** This is the answer. The auditor needs to understand and test the new system and its controls, and check that balances were converted correctly.\n\n**Kodiak repaid its bank loan early and now has no long-term debt outstanding.** This removes debt and covenant work. It does not affect information systems.",
+      "text": "The answer is that Kodiak moved its general ledger and billing to a new cloud-based system. New systems are one of the changes the auditor updates the prior-year plan for, and the IT environment shapes both Kodiak's controls and the auditor's approach, so a new system calls for IT audit work on the system, its controls, and the conversion of balances from the old one.\n\n**Kodiak hired a new controller who previously worked at a large CPA firm.** A change in key personnel is something the plan is updated for, so this change matters. But it changes who runs the accounting, not the systems it runs on, so it does not by itself call for IT audit work.\n\n**Kodiak's revenue grew 8%, in line with growth across its industry.** Growth consistent with the industry fits expectations. It may affect the hours budgeted for revenue, but it does not change Kodiak's IT environment.\n\n**Kodiak moved its general ledger and billing to a new cloud-based system.** This is the answer. The general ledger holds every balance, and billing drives revenue and receivables. The auditor needs to understand and test the new system and its controls, and to check that balances carried over from the old system were converted correctly. The chapter's Polar example handles a mid-year system change the same way: IT audit work on the new system and the data conversion, more budgeted hours, and a conversion reconciliation added to the client assistance request list.\n\n**Kodiak repaid its bank loan early and now has no long-term debt outstanding.** Repaying the loan removes the debt and covenant work from this year's plan. It does not affect Kodiak's information systems.\n\nEvery choice is a real change the auditor should note in updating last year's plan. The question asks which one leads to IT audit work, and only the system change touches IT.",
       "followups": [
         "What should the auditor test in the data conversion?",
         "How would the new system change the PBC list?",
         "What other changes should the prior-year plan be updated for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00194.mcq-concept.v2",
+      "id": "MCQ-AUD-00194.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most audits recur, so planning starts with last year's plan. The auditor then updates it for what has changed, such as:\n\n- New accounting standards\n- New systems\n- Acquisitions or disposals\n- New key personnel\n- Last year's misstatements and control deficiencies\n\nIT matters because it shapes both the entity's controls and the auditor's approach. With a new system, last year's controls may be gone, and balances may have been converted wrongly. So Kodiak's move to a cloud ledger and billing system calls for IT audit work. The other three changes do not change how transactions are processed. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
+      "text": "This question tests how the auditor updates last year's plan. Most audits are recurring, so the starting point is usually the prior-year audit plan. The danger is simply rolling last year's work forward. The auditor updates the plan for what has changed:\n\n- New accounting standards\n- New systems\n- Acquisitions or disposals\n- Changes in key personnel\n- The misstatements and control deficiencies found last year\n\nEach change points to a different kind of update. Among the factors that shape planning, information technology stands out because the IT environment shapes both the entity's controls and the auditor's approach, including data analytics. When the system that records transactions changes, the controls the auditor relied on last year may no longer exist, and balances moved from the old system to the new one could have been converted incorrectly.\n\nAt Kodiak, the new controller is a personnel change, the 8% growth matches the industry, and the loan repayment removes debt work. None of them changes how Kodiak's transactions are processed. Moving the general ledger and billing to a new cloud-based system does, so it leads the auditor to add IT audit work on the new system, its controls, and the conversion of balances. The chapter's Polar example shows the same response, along with more budgeted hours and a conversion reconciliation on the client assistance request list. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
       "followups": [
         "How does a new system affect a controls reliance strategy?",
         "Would the new controller change any part of the plan?",
         "Why are last year's control deficiencies a planning input?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00194.mcq-explain-choices": 2,
-    "MCQ-AUD-00194.mcq-concept": 2,
+    "MCQ-AUD-00194.mcq-explain-choices": 3,
+    "MCQ-AUD-00194.mcq-concept": 3,
     "MCQ-AUD-00194.mcq-remember": 1
   }
 }

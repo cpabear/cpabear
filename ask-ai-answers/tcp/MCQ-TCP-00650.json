@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00650.mcq-concept.v2",
+      "id": "MCQ-TCP-00650.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section 1033 is relief for gains only. When property is destroyed, stolen, or condemned and the owner receives more than its basis, the owner may elect to defer the gain by reinvesting the proceeds. When the owner receives less than basis, there is nothing to defer. The ordinary loss rules apply, and a casualty or theft loss on business property is deductible. That differs from §1031, which also defers losses.\n\nBear received $22,000 for a truck with a $30,000 basis, so it has a deductible $8,000 theft loss. The replacement is simply a purchase, with a $40,000 cost basis and a new holding period. See [The Rule](/tcp/property-transactions/nontaxable-disposition-of-assets#the-rule).",
+      "text": "This question tests the scope of §1033: it is a relief provision for gains only.\n\nWhen property is destroyed, stolen, or condemned and the owner receives more than its basis, §1033 lets the owner elect to defer the gain by reinvesting the proceeds. When the owner receives less than its basis, there is nothing to defer, and §1033 simply does not apply. The loss is handled under the ordinary loss rules: a casualty or theft loss on business property is deductible.\n\nThis is the opposite of §1031, which reaches losses too:\n\n| Rule | Gains | Losses |\n|---|---|---|\n| §1031 like-kind exchange | Deferred, except to the extent of boot received | Always deferred, never recognized |\n| §1033 involuntary conversion | Deferred if the owner elects and reinvests | Not covered; deductible under the ordinary rules for business property |\n\nBear's truck had a $30,000 basis, and the insurer paid $22,000, so Bear has an $8,000 theft loss, deductible because the truck was used in its business. Buying a new truck two months later does not change that: the new truck is a purchase with a $40,000 cost basis and a new holding period. So the answer is $8,000; $40,000. See [The Rule](/tcp/property-transactions/nontaxable-disposition-of-assets#the-rule).",
       "followups": [
         "When is a personal casualty loss deductible?",
         "Would a gain on the stolen truck be deferrable?",
         "Could Bear defer the loss by trading trucks instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00650.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00650.mcq-explain-choices": 1,
-    "MCQ-TCP-00650.mcq-concept": 2,
+    "MCQ-TCP-00650.mcq-concept": 3,
     "MCQ-TCP-00650.mcq-steps": 1
   }
 }

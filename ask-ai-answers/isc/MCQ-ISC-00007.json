@@ -3,33 +3,33 @@
   "hash": "5fd0e8e0b5dd",
   "answers": [
     {
-      "id": "MCQ-ISC-00007.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00007.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is rapid elasticity; measured service. Servers added and removed automatically with traffic show the first, and billing only for hours used shows the second.\n\n**On-demand self-service; measured service.** The second half is right. But self-service describes a different fact: Polar's staff set up the system without contacting anyone at the provider.\n\n**Resource pooling; measured service.** The second half is right. Resource pooling is the provider serving many customers from a shared pool. Capacity that follows Polar's own traffic is rapid elasticity.\n\n**Rapid elasticity; resource pooling.** The first half is right. But billing for hours used depends on the provider metering Polar's use, which is measured service.\n\n**Rapid elasticity; measured service.** This is the answer. Scaling out for the holidays and back in during January is rapid elasticity. Metering use and charging only for it is measured service.",
+      "text": "The answer is rapid elasticity; measured service. Servers added automatically as traffic rises and removed as it falls show rapid elasticity, and an invoice for only the server hours used shows measured service.\n\n**On-demand self-service; measured service.** The second half is right, but on-demand self-service describes a different fact in the stem: Polar's staff setting up the system through the portal without contacting anyone at the provider. Capacity that grows and shrinks with demand is rapid elasticity.\n\n**Resource pooling; measured service.** The second half is right again. Resource pooling describes the provider's side: it serves many customers from a shared pool, assigning and reassigning resources among them. The question asks about the capacity serving Polar growing and shrinking with Polar's own traffic, which is rapid elasticity.\n\n**Rapid elasticity; resource pooling.** The first half is right, but billing for the hours used depends on the provider metering Polar's use. That is measured service. The shared pool behind a public cloud does not produce the invoice.\n\n**Rapid elasticity; measured service.** This is the answer. Scaling out for the holidays and back in during January, automatically, is rapid elasticity. Metering use so that it can be monitored, reported, and billed, and charging Polar only for the hours it used, is measured service.\n\nThe setup through the web portal is there to distract. It is a real NIST characteristic, on-demand self-service, but the question asks only about the scaling and the billing, in that order.",
       "followups": [
         "What would broad network access look like for Polar?",
         "How does resource pooling differ from rapid elasticity?",
         "How does measured service help Polar control cloud costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00007.mcq-concept.v2",
+      "id": "MCQ-ISC-00007.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "NIST's definition of cloud computing names five essential characteristics. To answer, match each fact to one:\n\n- **On-demand self-service:** the customer sets up resources without asking the provider's staff.\n- **Broad network access:** many kinds of devices reach the service over a network.\n- **Resource pooling:** the provider serves many customers from a shared pool.\n- **Rapid elasticity:** capacity quickly scales out and back with demand.\n- **Measured service:** use is metered, so it can be monitored, reported, and billed.\n\nDo not confuse elasticity, which is one customer's capacity changing, with pooling, which is sharing among customers. Polar's automatic scaling is rapid elasticity, and its bill for hours used is measured service. See [Cloud Computing](/isc/information-systems/it-infrastructure#cloud-computing).",
+      "text": "This question tests the five essential characteristics that NIST's widely used definition uses to sum up cloud computing.\n\n| Characteristic | What it means | In Polar's facts |\n|---|---|---|\n| On-demand self-service | The customer sets up resources itself, without asking anyone at the provider | Staff set up the system through the portal |\n| Broad network access | The service is reached over the network from many kinds of devices | Not at issue here |\n| Resource pooling | The provider serves many customers from a shared pool, reassigning resources as demand changes | The public cloud's shared infrastructure |\n| Rapid elasticity | Capacity scales out and back in quickly, often automatically, to match demand | Servers added for the holidays, removed in January |\n| Measured service | Use is metered, so it can be monitored, controlled, reported, and billed | An invoice for the server hours used |\n\nThe skill the exam tests is matching each fact in a scenario to one characteristic. Two pairs are easy to confuse. Rapid elasticity and resource pooling both involve resources shifting with demand, but elasticity is about one customer's capacity growing and shrinking, while pooling is about the provider sharing resources among many customers. On-demand self-service and rapid elasticity both mean getting capacity without waiting, but self-service is the customer setting things up itself, and elasticity is capacity that follows the load.\n\nThe question asks about two facts, respectively: the automatic scaling, which is rapid elasticity, and the billing for hours used, which is measured service. See [Cloud Computing](/isc/information-systems/it-infrastructure#cloud-computing).",
       "followups": [
         "Is rapid elasticity always automatic?",
         "Why do some controls move to the provider in the cloud?",
         "How does the service model decide which controls move?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00007.mcq-explain-choices": 2,
-    "MCQ-ISC-00007.mcq-concept": 2,
+    "MCQ-ISC-00007.mcq-explain-choices": 3,
+    "MCQ-ISC-00007.mcq-concept": 3,
     "MCQ-ISC-00007.mcq-remember": 1
   }
 }

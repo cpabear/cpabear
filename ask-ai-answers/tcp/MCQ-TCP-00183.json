@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00183.mcq-concept.v2",
+      "id": "MCQ-TCP-00183.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonqualified annuity is bought with after-tax money and grows tax-deferred. What comes out first depends on the contract:\n\n| Contract | What comes out first |\n|---|---|\n| Annuity, before annuitization | Earnings, taxed as ordinary income |\n| Annuity, after annuitization | Each payment split by the exclusion ratio |\n| Life insurance that is not a MEC (modified endowment contract) | Basis |\n| MEC | Earnings, like an annuity |\n\nBefore 59½, the taxable part of an annuity withdrawal also bears a 10% additional tax.\n\nTaylor's contract has not been annuitized and holds more earnings than Taylor withdraws.\n\nSee [Annuities](/tcp/personal-financial-planning/#annuities).",
+      "text": "This question tests how a withdrawal from a nonqualified deferred annuity is taxed before the contract is annuitized.\n\nIn plain English, a nonqualified annuity is bought with after-tax money and grows tax-deferred. While it is still building value, the law treats any withdrawal as coming from the untaxed growth first. Only after all the earnings are out does the owner get the investment back tax-free. That is the opposite of a life insurance policy that is not a MEC, where basis comes out first.\n\nThe rules from the chapter, with the contracts the question's distractors borrow from:\n\n| Contract | What comes out first |\n|---|---|\n| Annuity, before annuitization | Earnings, taxed as ordinary income |\n| Annuity, after annuitization | Each payment split by the exclusion ratio |\n| Life insurance that is not a MEC | Basis |\n| Modified endowment contract (MEC) | Earnings, like an annuity |\n\nBefore 59½, the taxable part of an annuity withdrawal also bears a 10% additional tax.\n\nTaylor's contract is worth $100,000 against a $60,000 investment, so it holds $40,000 of earnings. The $30,000 withdrawal is all earnings and all ordinary income, and because Taylor is 50, the additional tax is $3,000. The answer is $30,000; $3,000. See [Annuities](/tcp/personal-financial-planning/#annuities).",
       "followups": [
         "When does an annuity owner start recovering basis tax-free?",
         "Does buying an annuity inside an IRA add anything?",
         "How do annuity costs compare with mutual fund fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00183.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00183.mcq-explain-choices": 1,
-    "MCQ-TCP-00183.mcq-concept": 2,
+    "MCQ-TCP-00183.mcq-concept": 3,
     "MCQ-TCP-00183.mcq-steps": 1
   }
 }

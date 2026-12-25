@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00354.mcq-concept.v2",
+      "id": "MCQ-REG-00354.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Section 179 cannot exceed taxable income from the taxpayer's active trades or businesses. Any excess carries forward.\n\nFor an individual, add income from every active business, so one business's loss reduces another's income. Wages count too, because being an employee is a trade or business. Investment income, such as dividends and interest, does not. The total is figured before the Section 179 deduction, the deduction for half of self-employment tax, and any net operating loss carryover.\n\nMateo's limit is $35,000 - $10,000 + $40,000 = $65,000. He deducts that and carries $25,000 to 2027.\n\nSee [The Business Income Limit for Individuals](/reg/property-transactions/how-to-review-a-depreciation-schedule#the-business-income-limit-for-individuals).",
+      "text": "This question tests the Section 179 business income limit for an individual. Section 179 cannot exceed the taxable income from the taxpayer's active trades or businesses, and any amount elected above the limit carries forward. For an individual, drafts often draw the limit from the wrong set of income.\n\nWhat counts:\n\n- taxable income from every trade or business the individual actively conducts, added together, so a loss from one reduces the income from another, and\n- wages, salaries, and tips earned as an employee, because working as an employee is treated as a trade or business.\n\nWhat does not: investment income, such as interest on personal savings, dividends, and gains from a brokerage account. The total is figured before the Section 179 deduction itself, the deduction for one-half of self-employment tax, and any net operating loss carryover, and on a joint return both spouses' amounts are combined.\n\n| Mateo's item | Amount |\n|---|---:|\n| Landscaping profit before Section 179 | $35,000 |\n| Snow-removal loss | (10,000) |\n| Wages from the nursery | 40,000 |\n| Dividends | Left out |\n| Business income limit | $65,000 |\n\nMateo elected $90,000, so he deducts $65,000 and carries the remaining $25,000 to 2027, where it is deductible subject to that year's limits. See [The Business Income Limit for Individuals](/reg/property-transactions/how-to-review-a-depreciation-schedule#the-business-income-limit-for-individuals).",
       "followups": [
         "What if the snow-removal loss had been $50,000?",
         "Why do wages count as business income here?",
         "How does a corporation's business income limit differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00354.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00354.mcq-explain-choices": 1,
-    "MCQ-REG-00354.mcq-concept": 2,
+    "MCQ-REG-00354.mcq-concept": 3,
     "MCQ-REG-00354.mcq-steps": 1
   }
 }

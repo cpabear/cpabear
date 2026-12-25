@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00327.mcq-concept.v2",
+      "id": "MCQ-FAR-00327.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The bonus is 10% of net income after the bonus and taxes, so the bonus depends on itself. A bigger bonus also lowers tax, because the bonus is deductible.\n\nWrite one equation for each, then substitute:\n\n- Bonus: B = 10% × (Income - B - T)\n- Tax: T = 25% × (Income - B)\n\nThis gives B = 10% × 75% × ($473,000 - B). Accrue the bonus in the year it is earned.\n\nSee [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "text": "This question tests how to compute a bonus whose base depends on the bonus itself.\n\nIn plain English: the president gets 10% of net income, but net income is computed after subtracting the bonus and the income taxes. Paying a bigger bonus shrinks net income, and because the bonus is deductible it also shrinks the tax, which in turn raises net income a little. So the bonus and the tax have to be solved together.\n\nThe rule: write one equation for each, then substitute.\n\n- Bonus: B = 10% × (Income - B - T)\n- Tax: T = 25% × (Income - B)\n\nSubstituting the tax equation into the bonus equation leaves Income - B - 25% × (Income - B) = 75% × (Income - B), so:\n\nB = 10% × 75% × ($473,000 - B) = 0.075 × ($473,000 - B)\n\nSolving gives 1.075B = $35,475 and B = $33,000. Polar accrues it in the year the president earns it:\n\n```journal\nDec 31\nDr. Bonus expense[x] 33,000\nCr. Bonus payable[l] 33,000\n```\n\nThe wrong choices come from reading the base wrongly: before both items ($47,300), after the bonus only ($43,000), or with tax on the full income ($32,250). See [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
       "followups": [
         "How do I check a bonus answer quickly?",
         "Why does the bonus's deductibility change the tax?",
         "When is a bonus accrued as a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00327.mcq-steps.v2",
+      "id": "MCQ-FAR-00327.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Bonus equation.** B = 10% × (Income - B - T).\n2. **Tax equation.** T = 25% × ($473,000 - B).\n3. **Substitute.** B = 0.075 × ($473,000 - B) = $35,475 - 0.075B.\n4. **Solve.** 1.075B = $35,475, so B = **$33,000**.\n5. **Check.** $440,000 after the bonus, less $110,000 tax, is $330,000, and 10% is $33,000.",
+      "text": "1. **Write the bonus equation.** B = 10% × (Income - B - T).\n2. **Write the tax equation.** The bonus is deductible, so T = 25% × ($473,000 - B).\n3. **Simplify net income.** Income after the bonus and tax is ($473,000 - B) × (1 - 25%) = 75% × ($473,000 - B).\n4. **Substitute.** B = 10% × 75% × ($473,000 - B) = 0.075 × ($473,000 - B) = $35,475 - 0.075B.\n5. **Solve.** B + 0.075B = $35,475, so 1.075B = $35,475 and B = $35,475 ÷ 1.075 = $33,000.\n6. **Check.** $473,000 - $33,000 = $440,000. Tax: 25% × $440,000 = $110,000. Net income: $440,000 - $110,000 = $330,000. Bonus: 10% × $330,000 = $33,000.\n\nThe answer is $33,000. On the exam, always run the check: plug the answer back into the formula as written. It catches a misread base in seconds.",
       "followups": [
         "What would the bonus be at a 20% tax rate?",
         "What if the bonus were 10% of income before taxes?",
         "How much income tax does Polar owe here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00327.mcq-explain-choices": 1,
-    "MCQ-FAR-00327.mcq-concept": 2,
-    "MCQ-FAR-00327.mcq-steps": 2
+    "MCQ-FAR-00327.mcq-concept": 3,
+    "MCQ-FAR-00327.mcq-steps": 3
   }
 }

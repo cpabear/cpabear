@@ -3,45 +3,45 @@
   "hash": "c1d25cd86587",
   "answers": [
     {
-      "id": "TBS-ISC-00061.tbs-concept.v2",
+      "id": "TBS-ISC-00061.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A walkthrough compares the process as documented with the process as it runs, then sorts each difference by what it means for control.\n\n- **Documentation update.** The process changed for a good reason and the risk is still covered.\n- **Process inefficiency.** A step adds cost but prevents and detects nothing.\n- **Control gap.** The design fails, so the control would miss the problem even if performed perfectly.\n- **Deviation.** A well-designed control was not performed as designed.\n- **No difference.** The process matches its documentation.\n\nBrackenfield's narrative, ERP settings, and walkthrough notes must be read together, because a setting can differ from what the narrative says. The better control for a risk is the one that compares exactly what could go wrong.\n\nSee [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "text": "When a process does not run the way its documentation says, the difference may be good news, a waste of time, or a real weakness. Two questions sort them. Does the difference affect a control, a step that prevents or detects an error or fraud? If so, would that control work if people performed it perfectly?\n\n- **Documentation update.** The process changed for a good reason and the risk is still covered. The paper is behind the practice.\n- **Process inefficiency.** The step costs time and controls nothing.\n- **Control gap.** The answer to the second question is no. The control was never designed, was never put in place, or would miss the problem even on its best day. This is a fault in design, and the fix is to add or redesign a control.\n- **Deviation.** The control is sound, but someone skipped it or did it differently. This is a fault in operation. The fix is to enforce it as designed.\n- **No difference.** Record this too, since it shows that the step was checked.\n\nAn automated control does what its setting says, not what the narrative says. So a system can run without a fault and still leave a risk open.\n\nTo choose a control for a risk, ask what would have to be compared with what for the problem to show. Then look for the control that makes exactly that comparison.\n\nFor Brackenfield, read each note with the matching step of the narrative and the matching ERP setting. See [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
       "followups": [
-        "What should an auditor do after finding a deviation?",
-        "How is a control gap fixed?",
-        "Can one difference be both a gap and a deviation?"
+        "When does a compensating control lower the risk?",
+        "What is the difference between a blocking and a warning control?",
+        "What could process mining show that a walkthrough cannot?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00061.tbs-steps.v2",
+      "id": "TBS-ISC-00061.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **W-1 (first table, B2).** The ERP workflow log in the Walkthrough Notes shows approval before the $41,800 PO was sent. That is what step 1 requires, so choose No difference.\n2. **W-2 (B3).** EDI is a channel the narrative omits. It came through a tested change that the CFO approved, with the same checks applied. No control was lost, so choose Documentation update.\n3. **W-3 (B4).** The price was ($32.10 - $30.00) ÷ $30.00 = 7% above the PO. The narrative allows 2%, but the ERP has been set at 10% since go-live. The documented control was never in place, so choose Control gap.\n4. **W-4 (B5).** The duplicate check needs an exact match, so INV-58817 and 58817 both passed. It worked as configured but cannot catch this, so choose Control gap.\n5. **W-5 (B6).** No one reviews the printout, and the report can be run at any time. It adds cost and no control, so choose Process inefficiency.\n6. **W-6 (B7).** The treasurer's comparison is well designed but was skipped on October 13 and 27. Choose Deviation.\n7. **Overpriced invoice (second table, B2).** Only the match compares invoice price with PO price. Choose the 2% unit price tolerance, with approved and tested changes.\n8. **Reformatted duplicate (B3).** Choose the duplicate check that strips prefixes, spaces, and leading zeros, so the two numbers match.\n9. **Altered payment file (B4).** Choose the treasurer's agreement of the batch's record count and total to the approved proposal. It catches added or dropped payments before release.\n10. **Missing ledger postings (B5).** Choose the monthly subledger reconciliation to the control account, which shows invoices that reached only one ledger.\n11. **Next step on W-6 (third table, B2).** One walkthrough shows a failure happened, not how often. Choose to select payment runs from across Year 2 and inspect each batch report.",
+      "text": "1. **W-1 (first table, B2): No difference.** Step 1 sends a PO of $25,000 or more to the purchasing manager. The workflow log shows the approval of this $41,800 PO before it went out.\n2. **W-2 (B3): Documentation update.** The narrative omits EDI. The ERP Configuration Report shows that it came in through a tested change that the CFO approved, with the same validations as manual entry. No control was lost.\n3. **W-3 (B4): Control gap.** The price was over the PO by ($32.10 - $30.00) ÷ $30.00 = 7%. The narrative says 2%, but the ERP has been set at 10% since go-live. The documented control was never put in place, so no one skipped anything.\n4. **W-4 (B5): Control gap.** The duplicate check needs an exact match, and INV-58817 is not the same as 58817. It ran as configured and still missed the duplicate, so the design is at fault.\n5. **W-5 (B6): Process inefficiency.** No one reviews the binder, and the ERP can run the report for any date.\n6. **W-6 (B7): Deviation.** Comparing the batch with the approved proposal is a sound control, and it was done on October 6 and 20. It was skipped on October 13 and 27 because the bank's cutoff was near.\n7. **Price above the PO (second table, B2): A 2% unit price tolerance in the ERP's three-way match, with changes to it approved and tested.** Only the match compares the two prices. The rule on releasing held invoices helps only after an invoice is held.\n8. **Same invoice in another format (B3): A duplicate check that strips prefixes, spaces, and leading zeros from invoice numbers before comparing them.** INV-58817 would then become 58817 and be blocked.\n9. **Payments added or dropped (B4): The treasurer's agreement of the bank batch's record count and total to the approved payment proposal.** It compares what the bank will pay with what the controller approved. A check number sequence is no use, because Brackenfield pays by ACH.\n10. **Failed interface batch (B5): Monthly reconciliation of the AP subledger to the general ledger control account.** Invoices that reached only one ledger leave a difference.\n11. **Next step on W-6 (third table, B2): Select payment runs from across Year 2 and inspect each batch report for the treasurer's comparison.** Internal audit knows that the control failed twice in October, but not how often in the year. The subledger reconciliation cannot compensate, because both ledgers record what was approved, not what the bank paid.",
       "followups": [
-        "Why can't the subledger reconciliation compensate for W-6?",
-        "Who should be able to change the price tolerance?",
-        "Why not use a check number sequence check?"
+        "How could Brackenfield keep the bank cutoff from forcing a skipped comparison?",
+        "What should replace the evening printout?",
+        "Should internal audit look for other invoices like Fenmarsh's?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00061.tbs-exhibits.v1",
+      "id": "TBS-ISC-00061.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Procure-to-Pay Narrative.** This is the documented process. Compare each walkthrough note with its matching step, noting the thresholds in steps 1 and 5. Steps 7 and 8 also help with the risks in the second table.\n\n**ERP Configuration Report.** Check what the system actually does against the narrative. Look at the invoice entry channels and their change history, the duplicate check fields, and the price tolerance. These bear on W-2, W-3, and W-4.\n\n**Walkthrough Notes.** Each note drives one row of the first table. For each, ask whether the control was designed to catch the problem, whether it was performed, and whether the step does anything at all. For W-6, also note which payment runs were inspected. You can skip the monthly invoice and vendor counts.",
+      "text": "**Procure-to-Pay Narrative.** This is the process as documented. For each walkthrough note, find its step first.\n\n- **Steps 1 and 5.** Write down the dollar threshold and the two tolerances, since you will compare them with other exhibits.\n- **Step 4.** Note exactly which fields the check compares.\n- **Steps 7 and 8.** Some of the choices in the second table are controls described here. For each, note what it compares with what.\n\n**ERP Configuration Report.** This is what the system really does.\n\n- Compare each value with the narrative, one setting at a time.\n- Use the last column to see whether a setting was changed later or has been the same since go-live, and whether any change was tested and approved.\n- **Duplicate check fields.** Read the words after the comma.\n- **Validations applied to EDI invoices.** Compare them with those for manual entry.\n\n**Walkthrough Notes.** Each note is one row of the first table.\n\n- Ask first whether a control is involved at all. If it is, ask whether it would have worked if it had been performed as it is set up. That separates a fault in design from a fault in operation.\n- **W-3.** Work out the percentage by which the price differs, and hold it against both the narrative and the setting.\n- **W-4.** Compare the two invoice numbers character by character.\n- **W-6.** Note how many runs were inspected, what each showed, and the treasurer's reason. The third table asks what comes next.\n- **The numbers of invoices and vendors.** These change no answer.",
       "followups": [
-        "What does a walkthrough not show?",
-        "How do you tell design from operation problems?",
-        "Why read system settings during a walkthrough?"
+        "What does a three-way match compare?",
+        "Why should configuration changes go through change management?",
+        "What evidence should an auditor inspect in a walkthrough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00061.tbs-concept": 2,
-    "TBS-ISC-00061.tbs-steps": 2,
-    "TBS-ISC-00061.tbs-exhibits": 1
+    "TBS-ISC-00061.tbs-concept": 3,
+    "TBS-ISC-00061.tbs-steps": 3,
+    "TBS-ISC-00061.tbs-exhibits": 2
   }
 }

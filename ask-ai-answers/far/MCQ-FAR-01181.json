@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01181.mcq-concept.v2",
+      "id": "MCQ-FAR-01181.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An exit cost liability is recorded at present value. It grows toward the payments as they get closer. That growth is **accretion expense**, which is not interest cost and is never capitalized.\n\nUnder ASC 420, accretion and any change in estimated cash flows, up or down, use the rate from the first measurement. An asset retirement obligation differs: an increase uses the current rate.\n\nSo Bear ignores the new 10% rate. See [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities).",
+      "text": "This question tests how an exit cost liability changes after it is first recognized. A liability measured at present value is smaller than the cash that will be paid. As the payment dates approach, the discount unwinds and the liability grows toward the payments; that growth is accretion expense.\n\nThe rule, under ASC 420: the liability changes for two reasons. The passage of time increases it through accretion expense, which is not interest cost and is never capitalized. A revision of the estimated cash flows is remeasured using the credit-adjusted risk-free rate used when the liability was first measured, whether the estimate rises or falls. Both use the original rate, so a later change in the company's rate affects neither. This differs from an asset retirement obligation, where an increase in the estimate is discounted at the current rate.\n\nApplied to Bear: the liability started at $25,000 × 3.312127 = $82,803 at 8%. Year 2 accretion of $6,624 and the $25,000 payment brought it to $64,427, the present value of the three payments left ($25,000 × 2.577097). Year 3 accretion is $64,427 × 8% = $5,154. The rise in Bear's rate to 10% changes nothing, because the original rate governs.\n\nThe chapter's section on [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities) works a similar contract at 6%.",
       "followups": [
         "How would a $5,000 increase in each payment be measured?",
         "Where is a remeasurement reported in the income statement?",
         "How does this compare with revising an asset retirement obligation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01181.mcq-steps.v1",
+      "id": "MCQ-FAR-01181.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the carrying amount at the start of Year 3.** Three payments of $25,000 remain, discounted at the original 8%: $25,000 × 2.577097 = $64,427.\n2. **Check by rolling forward.** The original liability is $25,000 × 3.312127 = $82,803; add Year 2 accretion of $82,803 × 8% = $6,624 and subtract the $25,000 payment: $64,427.\n3. **Pick the rate.** Use the original 8%, not the current 10%.\n4. **Compute Year 3 accretion.** $64,427 × 8% = $5,154.\n\nAccretion expense for Year 3 is $5,154. Exam habit: discount the remaining payments at the original rate to get the carrying amount directly, then apply that same rate.",
+      "text": "1. **Remaining payments.** Bear made the Year 2 payment, so three of the four payments remain at the start of Year 3.\n2. **Carrying amount.** The liability is their present value at the original 8%: $25,000 × 2.577097 = $64,427.\n3. **Check by rolling forward.** The liability began at $25,000 × 3.312127 = $82,803. Year 2 accretion added $82,803 × 8% = $6,624, and the payment removed $25,000: $82,803 + $6,624 - $25,000 = $64,427.\n4. **Rate.** Keep the 8% used when the liability was first measured. The current 10% stays out, because accretion only unwinds the original discount.\n5. **Year 3 accretion.** The payments are a year closer, so the liability grows by $64,427 × 8% = **$5,154**.\n\nThe most common slip is to switch to the current 10% rate, which gives $6,443. Another is to take 8% of the $75,000 of undiscounted payments, which gives $6,000. Repeating Year 2's accretion gives $6,624.",
       "followups": [
         "What is the liability at the end of Year 3?",
-        "What if Bear's rate had fallen to 6% instead?",
+        "What if Bear revised its estimate of the remaining payments?",
         "What entry records the Year 3 accretion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01181.mcq-explain-choices": 1,
-    "MCQ-FAR-01181.mcq-concept": 2,
-    "MCQ-FAR-01181.mcq-steps": 1
+    "MCQ-FAR-01181.mcq-concept": 3,
+    "MCQ-FAR-01181.mcq-steps": 2
   }
 }

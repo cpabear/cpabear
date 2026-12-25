@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01128.mcq-concept.v2",
+      "id": "MCQ-AUD-01128.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When management chooses its framework, it is responsible for choosing an acceptable one.\n\nBefore accepting, the auditor learns the statements' purpose, intended users, and how management decided the framework is acceptable.\n\n| Who picked the framework | Effect |\n|---|---|\n| A regulator, law, or agreement | Management follows it; no added choosing responsibility |\n| Management, which could have used another | The engagement letter and report cover management's responsibility for determining it is acceptable |\n\nA regulator, a loan agreement, and state law prescribe the other three clients' bases. Only Sloth Bear chose its cash basis freely. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
+      "text": "This question tests a rule that runs from acceptance through the report: when management chooses its framework, it is responsible for choosing an acceptable one.\n\nBefore accepting any engagement to audit special-purpose statements, the auditor obtains an understanding of the purpose of the statements, the intended users, and the steps management took to determine that the framework is acceptable in the circumstances. What follows depends on who picked the framework:\n\n| Who picked the framework | Engagement letter and report |\n|---|---|\n| A regulator, a law, or an agreement | Management follows the prescribed basis; no added responsibility for choosing it |\n| Management, which could have used another framework | The engagement letter describes management's responsibility for choosing an acceptable framework, and the report's description of management's responsibilities includes determining that it is acceptable in the circumstances |\n\nA prescribed framework is someone else's decision; a chosen one is management's.\n\nGrizzly Mutual's insurance regulator, Polar's loan agreement, and the state law that governs Bear City each prescribe a basis, so none of those managements made a choice. Nothing requires Sloth Bear's cash basis, and it could have used GAAP, so its management made the choice and takes on the responsibility. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
       "followups": [
         "What does the engagement letter cover in these audits?",
         "Which frameworks do regulators typically prescribe?",
         "Where in the report does this responsibility appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01128.mcq-explain-choices": 1,
-    "MCQ-AUD-01128.mcq-concept": 2,
+    "MCQ-AUD-01128.mcq-concept": 3,
     "MCQ-AUD-01128.mcq-remember": 1
   }
 }

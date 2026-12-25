@@ -3,16 +3,16 @@
   "hash": "529919ebdd8a",
   "answers": [
     {
-      "id": "MCQ-REG-01099.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01099.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,000; long-term. A gift recipient takes the donor's basis and holding period. The lower value at the gift applies only to a sale at a loss.\n\n**$3,000; long-term.** This is the answer: $13,000 - $10,000, with the father's holding period from 2015.\n\n**$3,000; short-term.** This starts the holding period at the gift. That happens only when the lower value is used for a loss.\n\n**$6,000; long-term.** This uses the $7,000 value: $13,000 - $7,000. That is for losses only.\n\n**$6,000; short-term.** This applies the loss rule to a gain, using both the value and the gift date.",
+      "text": "The answer is $3,000; long-term. A gift recipient takes the donor's basis and holding period, and the lower fair market value at the gift replaces the donor's basis only for a sale at a loss.\n\n**$3,000; long-term.** This is the answer. Pam sold for $13,000, above her father's $10,000 basis, so she uses his basis: $13,000 - $10,000 = $3,000. Because she uses his basis, his holding period from 2015 tacks on, and the gain is long-term.\n\n**$3,000; short-term.** This measures the gain correctly but starts the holding period on March 1, 2026, the date of the gift. The holding period starts at the gift only when the lower fair market value is used for a loss.\n\n**$6,000; long-term.** This uses the $7,000 value at the date of the gift as basis: $13,000 - $7,000. That lower value is used only when the property is sold at a loss.\n\n**$6,000; short-term.** This applies the loss rule to a gain, using both the $7,000 value and a holding period that starts at the gift. A sale at a gain uses the donor's basis and holding period.\n\n| Sale price | Basis used | Holding period |\n|---|---|---|\n| Above the donor's basis | Donor's basis | Donor's tacks on |\n| Below the value at the gift | Value at the gift | Starts at the gift |",
       "followups": [
         "What if Pam sold the stock for $6,000?",
         "How does inherited stock's basis differ?",
         "What if the stock had been worth $12,000 at the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01099.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01099.mcq-explain-choices": 2,
+    "MCQ-REG-01099.mcq-explain-choices": 3,
     "MCQ-REG-01099.mcq-concept": 1,
     "MCQ-REG-01099.mcq-steps": 1
   }

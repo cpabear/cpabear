@@ -3,45 +3,45 @@
   "hash": "1e4ba3181dbe",
   "answers": [
     {
-      "id": "TBS-AUD-00047.tbs-concept.v2",
+      "id": "TBS-AUD-00047.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "With comparative statements, the report deals with both years. What it says about Year 1 depends on who did what for that year, and whether anything changed.\n\n- **Same auditor audited Year 1.** Update the Year 1 opinion, and explain it if it differs from the original.\n- **Consistency.** A material change in accounting principle or a corrected material misstatement calls for an emphasis-of-matter paragraph. A change in estimate alone does not.\n- **Predecessor.** If it reissues its report, the successor adds nothing. If not, an other-matter paragraph describes it.\n- **Year 1 not audited.** An other-matter paragraph states what service, if any, was performed.\n\nFor each client, check these in turn. See [Reporting on Prior Periods](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods).",
+      "text": "When two years are shown side by side, the report has to tell readers what kind of assurance stands behind each one, and whether the two can fairly be compared. Two questions settle it.\n\n**Who did what for Year 1?**\n\n- **The same firm audited it.** The opinion covers both years, and the Year 1 opinion is updated for what the firm knows now. If it differs from the one originally issued, an other-matter paragraph gives the earlier report's date, the type of opinion, the reasons for it, and the fact that it has changed.\n- **Another firm audited it.** What matters is whether that firm reissues its report. If it does, readers can see its opinion for themselves. If it does not, an other-matter paragraph has to supply the facts.\n- **Nobody audited it.** The opinion covers Year 2 only, and an other-matter paragraph says what service, if any, Year 1 received.\n\n**Did anything break the comparison?**\n\n- A material change in accounting principle and the correction of a material misstatement both do, and each calls for an emphasis-of-matter paragraph.\n- A change in accounting estimate does not, unless it comes about through a change in principle, such as a new depreciation method.\n\nThe two kinds of paragraph do different work. Emphasis-of-matter points to something in the financial statements. Other-matter is about something outside them, such as the audit or an earlier report.\n\nA predecessor that reissues its report is still responsible for it, so it first looks for anything that has come up since. For each client, ask the first question, then the second. See [Reporting on Prior Periods](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods).",
       "followups": [
-        "What affects the consistency of financial statements?",
-        "When is a report dual-dated?",
-        "How does comparative information differ from comparative statements?"
+        "How do issuers report a change in accounting principle?",
+        "When does a consistency paragraph continue in later years?",
+        "What work does a new auditor do on opening balances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00047.tbs-steps.v2",
+      "id": "TBS-AUD-00047.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Brightwater (B2).** The firm's Year 1 opinion changes from qualified to unmodified. Give opinions on both years and an other-matter paragraph explaining the difference.\n2. **Copperline and Dunmore (B3, B4).** Give opinions on both years. Add an emphasis-of-matter paragraph on Copperline's corrected misstatement and on Dunmore's change in principle.\n3. **Elkhorn (B5).** Longer useful lives are a change in estimate, not principle, so give opinions on both years with no added paragraph.\n4. **Fairhaven (B6).** The predecessor will not reissue. Report on Year 2 only, and state in an other-matter paragraph that other auditors audited Year 1, with date and opinion type.\n5. **Glenrock (B7).** The predecessor reissues, so report on Year 2 only with no paragraph about Year 1.\n6. **Harlow (B8).** Year 1 was only reviewed. Report on Year 2 only. The other-matter paragraph states that Year 1 was reviewed, gives the review report's date, and says a review is substantially less in scope than an audit.\n7. **Ivers (B9).** No CPA did any work on Year 1. Report on Year 2 only, and state in an other-matter paragraph that Year 1 was not audited, reviewed, or compiled and that the firm assumes no responsibility for it.\n8. **Reading and letters (second table, B2, B3, B4).** Before reissuing, the predecessor reads the Year 2 statements and gets representation letters from management and Tolland & Reese. All three are required.\n9. **Working papers (second table, B5).** It need not review the successor's audit documentation, because it relies on reading the statements and on the two letters.\n10. **Dual-dating (second table, B6).** It is required only if a later event forces a revision. Otherwise, the report keeps its original date.",
+      "text": "1. **Brightwater (first table, B2).** The firm audited both years. Its Year 1 opinion was qualified, and the updated one is unmodified. Readers need to know why it changed: **Opinions on both years; other-matter paragraph explaining that the opinion on Year 1 differs from the one originally issued**. Nothing was restated, so no emphasis-of-matter paragraph is needed.\n2. **Copperline (B3).** Year 1 was restated to correct a material error, which affects consistency: **Opinions on both years; emphasis-of-matter paragraph on the correction of a misstatement**. The Year 1 opinion was unmodified before and still is, so there is no change of opinion to explain.\n3. **Dunmore (B4).** FIFO to weighted average is a change from one accepted principle to another: **Opinions on both years; emphasis-of-matter paragraph on the change in accounting principle**. That the change is justified and disclosed keeps the opinion unmodified, but it does not remove the paragraph.\n4. **Elkhorn (B5).** Moving from 8 to 10 years revises a useful life, which is an estimate: **Opinions on both years; no added paragraph**. Treating it as a change in principle is the tempting mistake.\n5. **Fairhaven (B6).** Another firm audited Year 1 and will not reissue its report, so this report has to say so: **Opinion on Year 2 only; other-matter paragraph stating that other auditors audited Year 1, with the date and type of their opinion**. The paragraph gives March 9, Year 2, and unmodified. It does not name the firm, because the two have not merged.\n6. **Glenrock (B7).** The predecessor's own report will be presented, so readers already have an opinion on Year 1: **Opinion on Year 2 only; no paragraph about Year 1**.\n7. **Harlow (B8).** Tolland & Reese reviewed Year 1 but did not audit it, and being the same firm does not turn a review into an audit: **Opinion on Year 2 only; other-matter paragraph stating that Year 1 was reviewed and that a review is substantially less in scope than an audit**.\n8. **Ivers (B9).** No CPA did any work on Year 1: **Opinion on Year 2 only; other-matter paragraph stating that Year 1 was not audited, reviewed, or compiled and that the firm assumes no responsibility for it**.\n9. **Reading and letters (second table, B2, B3, and B4).** The predecessor stays responsible for its report. It reads the Year 2 statements for anything that affects Year 1, and it asks both management and Tolland & Reese, in letters, whether anything has come up. All three are **Required before reissuing**.\n10. **Tolland & Reese's audit documentation (B5).** The predecessor is not auditing Year 2, and the reading and the two letters are enough: **Not required**.\n11. **Dual-dating (B6).** A reissued report keeps its original date. A second date is added only when something is revised: **Required only if a later event requires revising the report or the Year 1 statements**.",
       "followups": [
-        "Why does a change in estimate need no paragraph?",
-        "Why is the predecessor not named?",
-        "What does a predecessor's representation letter cover?"
+        "What if Copperline had refused to restate Year 1?",
+        "What if Harlow's Year 1 statements had only been compiled?",
+        "What if Dunmore could not justify its new method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00047.tbs-exhibits.v1",
+      "id": "TBS-AUD-00047.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Year 2 Reporting Matters.** For each client, find who worked on Year 1 and at what level of service. Then check whether that report will be reissued, whether anything was changed or restated, and whether the change is one of principle or estimate. For Brightwater, compare the original and updated Year 1 opinions. For Fairhaven and Glenrock, the reissuance facts decide the Year 1 wording. You can skip the fee range. The second table comes from the standards, not the exhibit.",
+      "text": "**Year 2 Reporting Matters.** This one table supplies every fact for the first table in the task. Read each client's row in the same order.\n\n- **Who worked on Year 1, and at what level.** Audit, review, or nothing at all. This tells you which years the opinion can cover. Check the service as well as the firm's name.\n- **Whether an earlier report will be seen again.** For the two clients that had another auditor, this is the fact that separates them. Note any date and type of opinion, in case the new report has to state them.\n- **What the Year 1 opinion was, and what it is now.** Compare the two wherever both are given.\n- **Whether the numbers changed, and why.** Sort each change into one of three kinds: an error, a principle, or an estimate. The words \"justified\" and \"adequately disclosed\" tell you whether the opinion itself has to be modified, which is a separate question from adding a paragraph.\n- **The opening note.** Every client is a nonissuer, and every Year 2 opinion is unmodified. So the only open points are the years covered and the paragraph.\n- **The range of audit fees.** It changes no answer.\n\nThe second table rests on the standards, not on the exhibit. For each step, ask what a firm would need to do to stand behind its old report again without auditing the new year.",
       "followups": [
-        "What does a successor auditor's report say about Year 1?",
-        "What is a continuing auditor?",
-        "Which changes affect consistency?"
+        "Who asks the predecessor to reissue its report?",
+        "What if the successor finds an error in Year 1?",
+        "Is a reclassification a consistency matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00047.tbs-concept": 2,
-    "TBS-AUD-00047.tbs-steps": 2,
-    "TBS-AUD-00047.tbs-exhibits": 1
+    "TBS-AUD-00047.tbs-concept": 3,
+    "TBS-AUD-00047.tbs-steps": 3,
+    "TBS-AUD-00047.tbs-exhibits": 2
   }
 }

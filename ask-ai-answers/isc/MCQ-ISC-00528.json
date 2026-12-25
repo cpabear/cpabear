@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00528.mcq-concept.v2",
+      "id": "MCQ-ISC-00528.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A finding must be matched to the specific criterion it affects. Ask where the information is when the weakness bites:\n\n| Criterion | Where it looks | A finding it would cover |\n|---|---|---|\n| CC6.1 | The access architecture inside the system | Staff share one account, so the system cannot tell who signed in |\n| CC6.6 | The boundary with the outside world | A firewall rule that lets anyone on the internet reach a database |\n| CC6.7 | Information on its way out | Customer files sent over the internet unencrypted, or copied to unencrypted USB drives |\n| CC6.8 | Software running on the entity's devices | Laptops without anti-malware software |\n\nBear's unencrypted payroll reports are leaving its system and crossing the internet. Sign-in controls, firewall, and anti-malware all work. Nothing protects the data in transit, so the criterion is CC6.7.",
+      "text": "This question tests matching a finding to the specific CC6 criterion it affects.\n\nThe idea: the service auditor's conclusion is about each criterion, not just each series. So a finding has to land on the criterion it actually affects, and the CC6 series has eight that sit close together. The way to tell neighbors apart is to ask where the information is when the weakness bites.\n\nThe chapter singles out the neighbors that are easy to confuse:\n\n| Criterion | Where it looks | A finding it would cover |\n|---|---|---|\n| CC6.1 | The access architecture inside the system | Staff share one account, so the system cannot tell who signed in |\n| CC6.6 | The boundary with the outside world | A firewall rule that lets anyone on the internet reach a database |\n| CC6.7 | Information on its way out | Customer files sent over the internet unencrypted, or copied to unencrypted USB drives |\n| CC6.8 | Software running on the entity's devices | Laptops without anti-malware software |\n\nBear's support staff email payroll reports to clients as unencrypted attachments. The information is leaving Bear's system and crossing the internet without protection. Inside the system, sign-in controls work (CC6.1). At the boundary, the firewall works (CC6.6). Anti-malware works (CC6.8). Nothing protects the reports in transit, which is what CC6.7 addresses.\n\nSo the service auditor evaluates the finding under CC6.7.",
       "followups": [
         "How does CC6.2 differ from CC6.3?",
         "What does CC6.4 cover in a data center?",
         "Why evaluate findings by criterion rather than series?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00528.mcq-explain-choices": 1,
-    "MCQ-ISC-00528.mcq-concept": 2,
+    "MCQ-ISC-00528.mcq-concept": 3,
     "MCQ-ISC-00528.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00303.mcq-concept.v2",
+      "id": "MCQ-AUD-00303.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A thief must take the asset and also hide the theft, usually by changing records. So three functions should be separated (ARC):\n\n| Function | In Grizzly's sales and cash receipts |\n|---|---|\n| Authorization of transactions | Approving credit limits and sales returns |\n| Recordkeeping | Recording sales, posting to the general ledger, posting customer payments |\n| Custody of the related assets | Opening the mail, receiving and depositing checks |\n\nThe dangerous pair is custody with recordkeeping. The other three choices pair duties of the same kind. See [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
+      "text": "This question tests segregation of duties, which keeps any one person from being able to both commit and conceal an error or fraud.\n\nThe idea: taking an asset is only half the problem for a thief. The other half is hiding it, and hiding it usually means changing the records. If the person who can reach the asset cannot touch the records, a theft shows up as a difference someone else will notice.\n\nSo three functions should be separated, sometimes remembered as ARC:\n\n| Function | In Grizzly's sales and cash receipts |\n|---|---|\n| Authorization of transactions | Approving credit limits and sales returns |\n| Recordkeeping | Recording sales, posting to the general ledger, posting customer payments |\n| Custody of the related assets | Opening the mail, receiving and depositing checks |\n\nThe dangerous combination is custody with recordkeeping, because it gives one person both the opportunity to take the asset and the means to cover it up.\n\nThree choices pair two duties from the same row: two authorizations, two recordkeeping steps, or two custody steps. The employee who receives checks and posts payments to customer accounts crosses custody and recordkeeping, and could pocket a check while keeping the customer's account looking paid by lapping later receipts. So that combination gives the greatest opportunity to steal cash and conceal the theft. See [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
       "followups": [
         "Why does collusion defeat segregation of duties?",
         "Is authorization combined with custody also a problem?",
-        "What does ARC stand for again?"
+        "What compensating control helps when Grizzly can't separate the duties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00303.mcq-explain-choices": 1,
-    "MCQ-AUD-00303.mcq-concept": 2,
+    "MCQ-AUD-00303.mcq-concept": 4,
     "MCQ-AUD-00303.mcq-remember": 1
   }
 }

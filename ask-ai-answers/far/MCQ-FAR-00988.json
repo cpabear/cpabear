@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00988.mcq-concept.v2",
+      "id": "MCQ-FAR-00988.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A customer who pays in advance for a service has not yet received it. The company owes the service, so the cash is first recorded as a liability. Here it is called deferred membership fees.\n\nThe liability turns into revenue as the service is provided. A membership gives access evenly over a year, so Polar recognizes the fee ratably, month by month.\n\nOctober through December is 3 of 12 months. So $300,000 is revenue, and $900,000 remains a current liability. See [Costco](/far/financial-statement-presentation/sample-financial-statements#costco).",
+      "text": "This question tests revenue recognized over time for a fee collected in advance, the way Costco reports its membership fees.\n\nA membership fee buys a year of access to the warehouses. Polar collects the cash on day one, but it has not yet done anything to earn it: it owes members a year of shopping. So the cash comes in with a liability, and the liability turns into revenue as Polar provides the access, month by month. Costco calls the liability **deferred membership fees** and recognizes the fees ratably over the one-year membership period.\n\nThe rule: when a customer pays in advance for a service provided evenly over a period, revenue is recognized ratably over that period, and the unearned part is a liability until it is earned.\n\nFor Polar:\n\n| Item | Amount |\n|---|---:|\n| Fees collected October 1, Year 2: 20,000 × $60 | $1,200,000 |\n| Earned in Year 2: 3/12, October through December | 300,000 |\n| Deferred membership fees at December 31, Year 2: 9/12 | 900,000 |\n\nSo Polar reports $300,000 of membership fee revenue for Year 2 and $900,000 of deferred membership fees. Because the remaining access will all be provided within a year, the $900,000 is a current liability, which is where Costco reports its deferred membership fees. See [Costco](/far/financial-statement-presentation/sample-financial-statements#costco).",
       "followups": [
         "Where do the fees appear in the statement of cash flows?",
         "Why does Costco show membership fees as a separate line?",
-        "What happens to the $900,000 in Year 3?"
+        "How would expected membership refunds change what Polar reports?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00988.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00988.mcq-explain-choices": 1,
-    "MCQ-FAR-00988.mcq-concept": 2,
+    "MCQ-FAR-00988.mcq-concept": 4,
     "MCQ-FAR-00988.mcq-steps": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00050.mcq-steps.v1",
+      "id": "MCQ-FAR-00050.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute net sales.** Deduct both sales returns and allowances and sales discounts from sales: $1,200,000 - $40,000 - $20,000 = $1,140,000.\n2. **Subtract cost of goods sold.** $1,140,000 - $700,000 = $440,000.\n3. **Leave out the rest.** Freight-out of $30,000 is a selling expense, deducted after gross profit. Interest revenue of $5,000 is nonoperating, added after operating income.\n\nGross profit: $440,000.\n\nOn the exam, anything that reduces what customers pay (returns, allowances, discounts) comes off sales before gross profit. Anything spent to get goods to customers is a selling expense after it.",
+      "text": "1. **Net sales.** Revenue is what Polar expects to keep from its customers. Returns, allowances, and discounts all reduce that amount, so they come off sales and are not expenses: $1,200,000 - $40,000 - $20,000 = $1,140,000.\n2. **Gross profit.** This is what is left after paying for the goods themselves: $1,140,000 - $700,000 = **$440,000**.\n3. **Freight-out.** The $30,000 stays out. Delivering goods to customers is a selling expense, and a multiple-step statement deducts it below gross profit.\n4. **Interest revenue.** The $5,000 stays out too. It does not come from selling goods, so it is a nonoperating item, reported after operating income.\n\nThe most common slip is to deduct every cost in the table that has to do with sales. Taking off the freight-out gives $410,000. The opposite slip is to start from gross sales, which gives $500,000. Deducting the returns but treating the discounts as an expense gives $460,000.",
       "followups": [
         "What if the sales discounts were $35,000?",
         "What subtotal comes after gross profit?",
-        "Why are sales returns subtracted before gross profit?"
+        "What is Polar's gross profit percentage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00050.mcq-explain-choices": 1,
     "MCQ-FAR-00050.mcq-concept": 1,
-    "MCQ-FAR-00050.mcq-steps": 1
+    "MCQ-FAR-00050.mcq-steps": 2
   }
 }

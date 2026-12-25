@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00340.mcq-concept.v2",
+      "id": "MCQ-BAR-00340.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An **interest rate cap** is an option. The borrower pays a premium. When the reference rate is above the cap rate, the seller pays the difference times the notional amount.\n\nSo the borrower's cost has a ceiling but still falls when rates fall. A swap would instead fix the rate.\n\nWith SOFR above the 4.5% cap, Polar is at its ceiling: 4.5% + 1.5% spread + 0.5% premium = 6.5%. See [Interest Rate Caps and Collars](/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars).",
+      "text": "This question tests how an interest rate cap limits a borrower's cost. A cap is an option on a rate. The borrower pays a premium, and for each period in which the reference rate is above the cap rate, the seller pays the borrower the difference times the notional amount. The borrower keeps the benefit if rates fall, and its cost has a ceiling if they rise. That flexibility is what the premium buys; a swap would fix the rate and give up the benefit of falling rates.\n\nThe rule: add every rate the borrower pays, including the premium, and subtract every rate it receives.\n\n| Item | Rate | Amount |\n|---|---:|---:|\n| Loan interest (6% + 1.5%) | 7.5% | $600,000 |\n| Received under the cap (6% - 4.5%) | (1.5%) | (120,000) |\n| Premium ($40,000 ÷ $8,000,000) | 0.5% | 40,000 |\n| Net cost | 6.5% | $520,000 |\n\nWith SOFR above the cap rate, Polar's cost sits at its ceiling: cap rate 4.5% + spread 1.5% + premium 0.5% = 6.5%. However high SOFR goes, Polar pays no more. Had SOFR fallen to 3% instead, the cap would pay nothing and Polar would pay 3% + 1.5% + 0.5% = 5%. See [Interest Rate Caps and Collars](/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars).",
       "followups": [
         "How would a collar change Polar's cost?",
         "Who pays when SOFR is below the cap rate?",
         "Why does a cap cost a premium when a swap doesn't?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00340.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00340.mcq-explain-choices": 1,
-    "MCQ-BAR-00340.mcq-concept": 2,
+    "MCQ-BAR-00340.mcq-concept": 3,
     "MCQ-BAR-00340.mcq-steps": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "c23311c431aa",
   "answers": [
     {
-      "id": "TBS-FAR-00078.tbs-concept.v1",
+      "id": "TBS-FAR-00078.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When a contract is satisfied over time, revenue follows the progress of the work, not the bills sent or the cash collected.\n\n- **Progress.** Divide the cost to date by the total expected cost. Multiply by the price to get revenue to date, then subtract the revenue of earlier years.\n- **Bonus.** Count it in the price only if it is probable that no significant part of the revenue will be reversed later.\n- **New estimates.** Catch up the whole effect to date in the current year. Earlier years stand.\n- **Expected loss.** Recognize all of it as soon as it is expected.\n- **Balances.** Compare revenue to date with billings, one contract at a time.\n\nGillmoor learned something new about each contract in Year 2, so estimate each price and cost again. See [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
+      "text": "On a contract satisfied over time, the customer receives the work bit by bit, so revenue follows progress. Bills and payments follow dates in the contract, and those dates may run ahead of the work or behind it. Each year-end the company works out where the contract stands from the start, then subtracts what earlier years reported.\n\n- **Progress.** Under the cost-to-cost method, divide costs incurred to date by total expected costs. The total is the cost to date plus the latest estimate of the cost to complete. This is an input measure. A survey of the finished work is an output measure.\n- **The price.** A bonus enters the price only when it is probable that including it will not lead to a significant reversal of revenue. Judge that again at every year-end.\n- **New estimates.** A change in expected cost or price is a change in estimate, not an error. The whole effect to date goes into the year of the change, and earlier years stand as reported.\n- **Expected loss.** If total costs are expected to exceed the price, the whole loss is recognized at once, not only the share for work already done. Waiting would leave out a loss that the company already expects.\n- **Balances.** Amounts billed and not collected are receivables. Beyond that, compare revenue to date with billings to date, one contract at a time. Unbilled work is a contract asset, and billing ahead of the work is a contract liability.\n\nFor Gillmoor, collect the price, the cost to date, and the total cost as they were known at each year-end, and see what the director's memo changes. See [Contract Balances on Long-Term Contracts](/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts).",
       "followups": [
         "What makes a performance obligation satisfied over time?",
-        "What if progress cannot be measured reliably?",
-        "How does a receivable differ from a contract asset?"
+        "What if progress cannot be reasonably measured yet?",
+        "When does a contract asset become a receivable?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00078.tbs-steps.v1",
+      "id": "TBS-FAR-00078.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Year 1 revenue (B2, C2).** Progress is cost to date over cost to date plus cost to complete. Carraway is $1,950,000 ÷ $6,500,000 = 30% complete, and its bonus was not yet probable: $8,000,000 × 30% = $2,400,000. Dunholme is $900,000 ÷ $4,500,000 = 20% complete: $5,000,000 × 20% = $1,000,000.\n2. **Carraway, Year 2 (B3, B4).** The bonus is now probable, so the price is $8,600,000. Progress is $4,900,000 ÷ $7,000,000 = 70%, and revenue to date is $6,020,000. Year 2 gets $6,020,000 - $2,400,000 = $3,620,000. Costs in Year 2 were $4,900,000 - $1,950,000 = $2,950,000, so gross profit is $670,000.\n3. **Dunholme revenue, Year 2 (C3).** Progress is $3,120,000 ÷ $5,200,000 = 60%, so revenue to date is $3,000,000. Year 2 gets $3,000,000 - $1,000,000 = $2,000,000. The bonus stays out, because the work will miss its deadline.\n4. **Dunholme gross loss (C4).** The contract will lose $5,200,000 - $5,000,000 = $200,000. Year 2 takes all of that and also reverses the $100,000 profit from Year 1, which adds up to a gross loss of $300,000. Enter it as -$300,000.\n5. **Provision (the entry).** Costs to date already exceed revenue to date by $3,120,000 - $3,000,000 = $120,000. The rest of the loss is $200,000 - $120,000 = $80,000. Debit Contract costs and credit Liability for contract losses.\n6. **Receivables (second table, B2).** These are bills not yet collected, $400,000 for Carraway and $250,000 for Dunholme: $650,000.\n7. **Contract balances (second table, B3, B4).** Dunholme has $3,000,000 - $2,600,000 = $400,000 of unbilled work, a contract asset. Carraway was billed $6,300,000 - $6,020,000 = $280,000 ahead of the work, a contract liability. Do not net them.\n8. **New facts (third table).** The bonus (B2) and the deeper fuel (B3) change estimates: leave Year 1 unchanged, and report the whole effect to date in Year 2. The engineer's 75% (B4) is not the measure that Gillmoor uses, so it has no effect on either year.",
+      "text": "1. **Year 1 revenue (first table, B2 and C2).** The cost report gives cost to date and cost to complete. Carraway: $1,950,000 ÷ ($1,950,000 + $4,550,000) = 30%. The director could not call the bonus likely then, so the price was $8,000,000, and $8,000,000 × 30% = **$2,400,000**. Dunholme: $900,000 ÷ ($900,000 + $3,600,000) = 20%, and $5,000,000 × 20% = **$1,000,000**.\n2. **Carraway, Year 2 (B3 and B4).** The bonus is now probable, so the price is $8,600,000. Progress is $4,900,000 ÷ ($4,900,000 + $2,100,000) = 70%, and revenue to date is $8,600,000 × 70% = $6,020,000. Year 2 gets $6,020,000 - $2,400,000 = **$3,620,000**. The year's costs were $4,900,000 - $1,950,000 = $2,950,000, so gross profit is $3,620,000 - $2,950,000 = **$670,000**.\n3. **Dunholme revenue, Year 2 (C3).** Total cost is now $3,120,000 + $2,080,000 = $5,200,000, and progress is $3,120,000 ÷ $5,200,000 = 60%. The work will miss June 30, so the bonus stays out: $5,000,000 × 60% = $3,000,000 to date, and $3,000,000 - $1,000,000 = **$2,000,000** for the year.\n4. **Dunholme gross loss, Year 2 (C4).** The contract will lose $5,200,000 - $5,000,000 = $200,000. Year 1 reported a profit of $1,000,000 - $900,000 = $100,000, which has to be reversed as well. The result is -$100,000 - $200,000 = **-$300,000**.\n5. **Provision (the entry).** Costs to date already exceed revenue to date by $3,120,000 - $3,000,000 = $120,000. Only the rest of the loss needs an entry, $200,000 - $120,000 = $80,000. Recording $200,000 would count $120,000 twice. Carraway is profitable and needs none.\n\n```journal\nDr. Contract costs[x] 80,000\nCr. Liability for contract losses[l] 80,000\n```\n\n6. **Accounts receivable (second table, B2).** Take billed less collected: ($6,300,000 - $5,900,000) + ($2,600,000 - $2,350,000) = **$650,000**.\n7. **Contract assets and liabilities (B3 and B4).** Dunholme has done more than it has billed: $3,000,000 - $2,600,000 = **$400,000**, a contract asset. Carraway has been billed ahead: $6,300,000 - $6,020,000 = **$280,000**, a contract liability. They are different contracts, so do not net them.\n8. **New facts (third table).** For the bonus (B2) and the deeper fuel (B3), choose **Leave Year 1 unchanged, and report the whole effect to date in Year 2**. Both are new information about an estimate. For the engineer's 75% (B4), choose **No effect on either year**, because Gillmoor measures progress by cost, and its own figure is 70%.",
       "followups": [
-        "Why recognize the whole loss before the work is done?",
-        "What if Carraway's bonus is never earned?",
-        "Why isn't Year 1 restated for the new costs?"
+        "What if Dunholme's loss had been expected in Year 1?",
+        "What if Carraway fails the water quality tests?",
+        "What if Dunholme had been billed $3,200,000 by year-end?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00078.tbs-exhibits.v1",
+      "id": "TBS-FAR-00078.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Contract Summary.** Take the two fixed prices and the terms of each bonus. Do not add a bonus to a price until you have read the memo. Each contract has one performance obligation, so each needs one measure of progress.\n\n**Project Cost and Billing Report.** The first two lines are for the first table. The cost to complete is not the total cost, so add it to the cost incurred. All amounts are cumulative, so Year 2 alone is a difference between two columns. The lines for amounts billed and collected are for the balance sheet lines in the second table.\n\n**Memo from Project Director.** For each bonus, ask what was probable at the end of Year 1 and at the end of Year 2. For Dunholme, compare the new total cost with the price before you prepare the entry. The third table asks about three facts from this memo, including the engineer's figure, so decide whether each changes an estimate that Gillmoor uses.\n\n**Accounting Policies.** The first policy tells you how to measure progress. The second names the two accounts for the provision, says what the provision covers, and gives its liability a line of its own.",
+      "text": "**Contract Summary.** This gives the two prices and the terms of the two bonuses.\n\n- **Fixed price.** This is where each transaction price starts.\n- **Bonus.** Note what each one depends on, a test result or a date. Do not add either until you have read the memo.\n- **Performance obligations.** Each contract has one, satisfied over time, so each needs one measure of progress.\n- **The 30-day payment term.** It changes no amount.\n\n**Project Cost and Billing Report.** Every calculation uses this. All its amounts run from the start of the contract, so a single year is the difference between two columns.\n\n- **Cost lines.** Add the cost to complete to the cost incurred to get the total expected cost, at each year-end separately.\n- **Billed and collected.** These are for the balance sheet lines. Compare billed with collected for one line, and billed with revenue to date for the other two.\n\n**Memo from Project Director.** This decides the prices, and the third table asks about three of its facts.\n\n- **Carraway bonus.** Separate what was believed at the end of Year 1 from what is believed at the end of Year 2.\n- **Carraway progress.** Ask whether an engineer's inspection is the way Gillmoor measures progress.\n- **Dunholme.** Set the new total cost beside the price, and the new finish date beside the bonus deadline. The higher cost is already in the report, so do not add anything for it.\n\n**Accounting Policies.** Each policy answers a question.\n\n- **The first** names the measure of progress.\n- **The second** names both accounts for the provision and says how much of the loss it covers. Work out how much of the loss is already in revenue and costs.\n- **The third** tells you which estimates belong to which year.",
       "followups": [
-        "When does a bonus belong in the transaction price?",
-        "What is an output measure of progress?",
-        "How is a change in estimate reported?"
+        "When is expected value used to estimate a bonus?",
+        "Can an expected loss arise on a point-in-time contract?",
+        "What is the journal entry to record revenue before billing?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00078.tbs-concept": 1,
-    "TBS-FAR-00078.tbs-steps": 1,
-    "TBS-FAR-00078.tbs-exhibits": 1
+    "TBS-FAR-00078.tbs-concept": 2,
+    "TBS-FAR-00078.tbs-steps": 2,
+    "TBS-FAR-00078.tbs-exhibits": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "65db445da35c",
   "answers": [
     {
-      "id": "MCQ-FAR-01283.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01283.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $213,210. Rent tied to the consumer price index (CPI) is measured using the index at commencement, so each payment is $52,000. Payments for use are left out.\n\n**$205,010.** This discounts the $50,000 stated rent. The CPI is already 4% above the base at commencement.\n\n**$213,210.** This is the answer: $52,000 × 4.100197. Later CPI changes are expensed as they happen.\n\n**$228,135.** This uses the annuity due factor, but rent is paid at the end of each year.\n\n**$229,611.** This adds the expected $4,000 of hourly charges. Payments for use are expensed as incurred, however predictable.",
+      "text": "The answer is $213,210. Payments that depend on an index are lease payments, measured using the index at commencement, and payments based on usage are left out.\n\n**$205,010.** This discounts the $50,000 base rent stated in the lease: $50,000 × 4.100197. But the rent is tied to the CPI, and at commencement the CPI is 4% above the base, so each payment at that level is $52,000. The liability uses the index at commencement, not at the base month.\n\n**$213,210.** This is the answer: $52,000 × 4.100197 = $213,210.24. Expected future CPI increases are not built in. When the CPI changes later, the difference is recognized in expense as it occurs, and the liability is not remeasured for that change alone.\n\n**$228,135.** This uses the annuity due factor: $52,000 × 4.387211. Rent is due at the end of each year, so the ordinary annuity factor applies.\n\n**$229,611.** This adds the expected $4,000 a year of hourly charges: $56,000 × 4.100197. Payments based on usage or performance are excluded from the lease liability entirely and expensed as incurred, however predictable they seem.\n\n| Payment | In the liability? | Amount used |\n|---|---|---|\n| CPI-linked rent | Yes | $52,000, at the commencement CPI |\n| Expected future CPI increases | No | Expensed as they occur |\n| $2 per hour of use | No | Expensed as incurred |",
       "followups": [
         "How does Polar record a CPI increase in Year 2?",
         "Would rent tied to an interest rate work the same way?",
         "Are the hourly charges part of Polar's lease cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01283.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01283.mcq-explain-choices": 2,
+    "MCQ-FAR-01283.mcq-explain-choices": 3,
     "MCQ-FAR-01283.mcq-concept": 1,
     "MCQ-FAR-01283.mcq-steps": 1
   }

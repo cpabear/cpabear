@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00384.mcq-concept.v2",
+      "id": "MCQ-BAR-00384.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A credit policy has four parts. Loosening any of them wins sales but raises bad debts, collection costs, and receivables.\n\n| Part | Question it answers |\n|---|---|\n| Credit standards | Who gets credit? |\n| Credit terms | How long, and is there a discount? |\n| Credit limits | How much may each customer owe? |\n| Collection policy | How hard are late payers pursued? |\n\nGrizzly now grants credit to weaker customers, so standards loosened and bad debts rise. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "text": "This question tests the four parts of a credit policy and which way a change moves bad debts.\n\nA credit policy answers four separate questions. Each can be loosened to win sales or tightened to protect cash, and looser policy in any part brings the same trade-off: more sales, but also more bad debts, more collection costs, and more money tied up in receivables. Tighter policy does the reverse.\n\n| Part | Question it answers | A looser version |\n|---|---|---|\n| Credit standards | Who gets credit? | Selling on credit to weaker customers |\n| Credit terms | How long, and is there a discount? | Net 60 instead of net 30 |\n| Credit limits | How much may each customer owe? | Higher limits |\n| Collection policy | How hard are late payers pursued? | Pursuing them less hard |\n\nGrizzly now sells on credit to customers with weaker credit ratings who used to pay cash on delivery. That changes who qualifies for credit, so it is a change in credit standards. The terms stay net 30, so they have not changed. Weaker customers default more often, so bad debts rise, which makes the answer credit standards; increase.\n\nWhether the change is worth making is a separate calculation: the added contribution margin must exceed the added costs, as in [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
       "followups": [
         "What are the five Cs of credit?",
         "Why do riskier customers raise carrying costs too?",
         "How would an aging schedule reveal weaker customers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00384.mcq-explain-choices": 1,
-    "MCQ-BAR-00384.mcq-concept": 2,
+    "MCQ-BAR-00384.mcq-concept": 3,
     "MCQ-BAR-00384.mcq-remember": 1
   }
 }

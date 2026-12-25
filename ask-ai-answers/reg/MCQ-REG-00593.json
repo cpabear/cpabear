@@ -3,33 +3,33 @@
   "hash": "4867f0cb870b",
   "answers": [
     {
-      "id": "MCQ-REG-00593.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00593.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is medical expenses. Only the part above 7.5% of AGI is deductible, so $12,000 more AGI raises that floor by $900.\n\n**Home mortgage interest.** It depends on the home loan and the interest paid, not on AGI.\n\n**Real property taxes.** The SALT cap phases down only when MAGI passes $505,000. The couple's rises to about $162,000, and their taxes are well under the cap.\n\n**Half of self-employment tax.** This exists only with self-employment income. Neither spouse has any, and bank interest is not self-employment income.\n\n**Medical expenses.** This is the answer. The floor rises by $12,000 × 7.5% = $900, so the deduction falls by up to $900, but not below zero.",
+      "text": "The answer is medical expenses. The medical expense deduction is the amount above 7.5% of AGI, so adding the $12,000 of interest raises the floor by $12,000 × 7.5% = $900 and lowers the deduction by up to that amount.\n\n**Home mortgage interest.** Qualified residence interest depends on the acquisition debt and the interest the couple paid, not on AGI. More interest income leaves it unchanged.\n\n**Real property taxes.** These fall under the SALT cap, and the cap does phase down as income rises, but only for MAGI above $505,000. The couple's AGI moves from about $150,000 to about $162,000, far below that, and their taxes are well below the cap anyway, so the deduction stays the same.\n\n**Half of self-employment tax.** This adjustment to income exists only when someone has self-employment income. Neither spouse does, and bank interest is investment income, not self-employment income, so there is nothing here to recompute.\n\n**Medical expenses.** This is the answer. The deduction is medical expenses minus 7.5% of AGI. With AGI $12,000 higher, the floor rises by $900, so the deduction falls by $900, or to zero if the expenses were less than $900 above the old floor.\n\nThe question is about the order of a review: fix gross income and the adjustments first, because AGI drives the floors, caps, and phase-outs that come after it, and then recheck every deduction that depends on AGI.",
       "followups": [
         "Which other floors and phase-outs depend on AGI?",
         "Why fix gross income before reviewing deductions?",
         "Does the missing interest also change the charitable floor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00593.mcq-concept.v2",
+      "id": "MCQ-REG-00593.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AGI is more than a subtotal. Many later deductions are measured against it, so a change to gross income flows into every deduction with an AGI-based floor, cap, or phase-out. These include the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket.\n\nSo a reviewer fixes gross income and adjustments first, then rechecks each of those deductions. For this couple, that means medical expenses, whose floor is 7.5% of AGI. See [How to Work a Diagnostic Message](/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message).",
+      "text": "This question tests why the order of a Form 1040 review matters. AGI is not just a subtotal. Several deductions below it are measured against it, so when a correction changes gross income, the change does not stop at AGI. It flows into every deduction with an AGI-based floor, cap, or phase-out.\n\nThe chapter lists what AGI drives: the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket. So a reviewer fixes gross income and the adjustments first, then reviews every deduction that depends on AGI.\n\nApply that to the couple's itemized deductions:\n\n| Deduction | Depends on AGI? | Effect of $12,000 more AGI |\n|---|---|---|\n| Medical expenses | Yes: only the excess over 7.5% of AGI is deductible | Floor rises $900; deduction falls by up to $900 |\n| Real property taxes | Only through the SALT cap phase-down, above $505,000 of MAGI | None at about $162,000 |\n| Home mortgage interest | No: depends on the debt and the interest paid | None |\n\nHalf of self-employment tax is not in play at all, since neither spouse has self-employment income and bank interest is not self-employment income.\n\nSo the reviewer recomputes the medical expense deduction, whose floor rises by 7.5% × $12,000 = $900. See [How to Work a Diagnostic Message](/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message).",
       "followups": [
         "How would the IRS notice the missing Form 1099-INT?",
         "What steps should a reviewer follow for every message?",
         "Why not just override the computed line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00593.mcq-explain-choices": 2,
-    "MCQ-REG-00593.mcq-concept": 2,
+    "MCQ-REG-00593.mcq-explain-choices": 3,
+    "MCQ-REG-00593.mcq-concept": 3,
     "MCQ-REG-00593.mcq-remember": 1
   }
 }

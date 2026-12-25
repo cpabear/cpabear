@@ -3,33 +3,33 @@
   "hash": "bb3837888956",
   "answers": [
     {
-      "id": "MCQ-AUD-00814.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00814.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 4, Year 2. The report is dated no earlier than when the auditor has enough evidence, including that the complete statements are prepared and management has taken responsibility for them.\n\n**February 26, Year 2.** Fieldwork was done, but the notes were unfinished and management had not approved the statements.\n\n**March 4, Year 2.** This is the answer. The statements were completed and approved, and the auditor finished work on the notes.\n\n**March 8, Year 2.** This is the report release date. It governs how the auditor handles later-discovered facts, not the report date.\n\n**March 15, Year 2.** This is the issuance date, to which the report date is not tied. It would also needlessly extend the subsequent events search by eleven days.",
+      "text": "The answer is March 4, Year 2. The report is dated no earlier than the date the auditor has sufficient appropriate evidence for its opinion, including evidence that the complete statements, with notes, have been prepared and that management has taken responsibility for them. Both were true on March 4.\n\n**February 26, Year 2.** Fieldwork was done, but the notes were not finished and management had not approved the complete set or taken responsibility for it. Without complete statements to report on, the auditor's evidence was not yet sufficient, so the report cannot carry this date.\n\n**March 4, Year 2.** This is the answer. On March 4, management finished the notes and approved the complete set, taking responsibility for it, and the auditor completed its work on the notes the same day. That is the first date both conditions were met.\n\n**March 8, Year 2.** This is the report release date, when the auditor gave Panda permission to use the report. The release date governs what happens to facts the auditor learns about later, but it does not set the report date, which depends on when the evidence was obtained.\n\n**March 15, Year 2.** This is the date Panda issued its statements. The report date is not tied to issuance. Dating the report this late would also stretch the auditor's search for subsequent events eleven days past the point where its evidence was complete, for no reason.\n\nThe date matters because the report date ends the auditor's responsibility to search for subsequent events.",
       "followups": [
         "What changes for the auditor after March 4?",
         "What if the auditor learned of a fact on March 6?",
         "How is the report release date different from the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00814.mcq-concept.v2",
+      "id": "MCQ-AUD-00814.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The report is dated no earlier than the date the auditor has sufficient appropriate evidence for the opinion. That includes evidence that:\n\n- the complete financial statements, with notes, have been prepared; and\n- management has taken responsibility for them.\n\nSo evidence sets the date, not the end of fieldwork, release, or issuance. Both conditions were first met on March 4.\n\nThe date matters because it ends the auditor's responsibility to search for subsequent events. After it, the auditor performs no further procedures and responds only to facts that come to its attention.\n\nSee [The Report Date Ends the Search](/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search).",
+      "text": "This question tests how the auditor's report is dated and why the date matters.\n\nThe rule: the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence to support the opinion. That evidence includes evidence that:\n\n- the complete financial statements, with notes, have been prepared; and\n- management has taken responsibility for them.\n\nSo the report date is driven by evidence, not by the end of fieldwork, the release of the report, or the issuance of the statements. Four dates in this question can be told apart this way:\n\n| Date | What happened | Role |\n|---|---|---|\n| February 26 | Fieldwork finished | Too early: no complete statements yet |\n| March 4 | Notes finished, statements approved, auditor's work done | Report date |\n| March 8 | Permission to use the report | Report release date |\n| March 15 | Statements issued | Entity's event, not the auditor's |\n\nThe report date matters because it ends the auditor's responsibility to search for subsequent events. After it, the auditor has no obligation to perform audit procedures and responds only to facts that come to its attention. The release date then decides how the auditor responds to such a fact: by fixing the report before release, or by acting on a report already released.\n\nFor Panda, both conditions were first met on March 4, Year 2, so that is the earliest date the report may carry. See [The Report Date Ends the Search](/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search).",
       "followups": [
         "Why must management take responsibility before the report date?",
         "What is a subsequently discovered fact?",
         "Does a later report date mean more work for the auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00814.mcq-explain-choices": 2,
-    "MCQ-AUD-00814.mcq-concept": 2,
+    "MCQ-AUD-00814.mcq-explain-choices": 3,
+    "MCQ-AUD-00814.mcq-concept": 3,
     "MCQ-AUD-00814.mcq-remember": 1
   }
 }

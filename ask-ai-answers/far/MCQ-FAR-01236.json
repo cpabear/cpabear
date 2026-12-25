@@ -3,16 +3,16 @@
   "hash": "f4e0fb0dccfe",
   "answers": [
     {
-      "id": "MCQ-FAR-01236.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01236.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $40,000. Preferred stock the issuer must redeem on a fixed date is a liability, so payments on it are interest expense.\n\n**$0.** The name \"preferred stock\" does not decide this. Panda must redeem the 8% stock for cash, so it is a liability.\n\n**$24,000.** This is the dividend on the callable stock, 8,000 × $50 × 6%. Panda may redeem it but does not have to, so it stays in equity.\n\n**$40,000.** This is the answer: 5,000 × $100 × 8% on the stock Panda must redeem.\n\n**$64,000.** This treats both issues as liabilities: $40,000 + $24,000. The $24,000 is a dividend charged to retained earnings.",
+      "text": "The answer is $40,000. Under ASC 480, preferred stock the issuer must redeem on a fixed date is a liability, and the payments on it are reported as interest expense. Callable preferred stock stays in equity, and its dividends reduce retained earnings.\n\n**$0.** This treats both issues as equity because both are called preferred stock. The label does not decide the classification: Panda has an unconditional obligation to redeem the 8% stock for cash on June 30, Year 7, which makes it a liability.\n\n**$24,000.** This is the dividend on the callable stock, 8,000 × $50 × 6%. It picks the wrong issue: a call option lets Panda redeem the stock but does not require it to, so redemption is not certain and the stock stays in equity.\n\n**$40,000.** This is the answer: 5,000 × $100 × 8%. The mandatorily redeemable stock is a liability, so the payments on it are interest expense.\n\n**$64,000.** This treats both issues as liabilities: $40,000 + $24,000. Only the stock that must be redeemed is a liability; the $24,000 on the callable stock is a dividend charged to retained earnings.\n\n| Issue | Classification | Payment reported as |\n|---|---|---|\n| 8%, must be redeemed June 30, Year 7 | Liability | Interest expense, $40,000 |\n| 6% cumulative, callable at $52 | Equity | Dividend, $24,000 |\n\nThe $52 call price affects neither amount.",
       "followups": [
         "How would convertible preferred stock be classified?",
         "What if holders could require Panda to redeem the stock?",
         "Where are undeclared cumulative dividends reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01236.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01236.mcq-steps.v1",
+      "id": "MCQ-FAR-01236.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each issue.** The 8% stock must be redeemed on a fixed date: liability. The 6% stock is callable at Panda's option: equity.\n2. **Compute the payment on the liability.** 5,000 × $100 × 8% = $40,000, reported as interest expense.\n3. **Compute the payment on the equity issue.** 8,000 × $50 × 6% = $24,000, a dividend charged to retained earnings.\n4. **Answer with the liability's payment only.** Interest expense is $40,000.\n\nPanda reports $40,000 of interest expense. On the exam, classify each preferred issue by who controls redemption before computing anything: a required redemption makes it debt.",
+      "text": "1. **The 8% stock.** Panda must pay this stock off in cash on June 30, Year 7, and cannot avoid it. That is an obligation, so the stock is a liability, even though it is called preferred stock.\n2. **The 6% stock.** Panda may call this stock but never has to. With no obligation to redeem it, it stays in equity.\n3. **Interest expense.** Payments on a liability are a cost of borrowing: 5,000 × $100 × 8% = **$40,000**.\n4. **Dividends on the 6% stock.** Payments on equity are distributions to owners: 8,000 × $50 × 6% = $24,000. They reduce retained earnings and never appear in the income statement.\n5. **Call price.** The $52 stays out. It matters only if Panda calls the stock, and dividends are figured on par.\n\nThe most common slip is to treat both issues alike. Calling both liabilities gives $64,000, and calling both equity gives $0. Ask whether Panda must redeem the stock, not whether it can.",
       "followups": [
-        "Would the callable stock's dividends ever reach net income?",
-        "How does a holder's redemption right change the answer?",
+        "Where does the redeemable stock appear on the balance sheet?",
+        "What if the 8% stock were convertible instead of redeemable?",
         "How is preferred stock issued above par recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01236.mcq-explain-choices": 2,
+    "MCQ-FAR-01236.mcq-explain-choices": 3,
     "MCQ-FAR-01236.mcq-concept": 1,
-    "MCQ-FAR-01236.mcq-steps": 1
+    "MCQ-FAR-01236.mcq-steps": 2
   }
 }

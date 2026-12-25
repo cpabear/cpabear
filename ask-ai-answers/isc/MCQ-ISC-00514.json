@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00514.mcq-concept.v2",
+      "id": "MCQ-ISC-00514.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A risk rating combines two things: how likely the weakness is to cause harm, and how much harm would follow. Many organizations score each from 1 to 5, multiply, and map the product to a band. Likelihood depends on facts such as exposure and compensating controls. Impact depends on the data and systems exposed.\n\n| Product | Rating |\n|---|---|\n| 1 to 4 | Low |\n| 5 to 9 | Medium |\n| 10 to 16 | High |\n| 20 to 25 | Critical |\n\nGrizzly's server cannot be reached from the internet, which holds likelihood at 3. It holds customer contracts, so impact is 4. The product, 12, falls in the high band. See [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).",
+      "text": "This question tests how a finding's risk rating is set from likelihood and impact.\n\nThe idea: a rating measures risk, and risk has two parts. How likely is the weakness to be exploited or to cause harm? And how much harm would follow if it were? A serious-sounding weakness can still carry a moderate rating if it is hard to reach, and a minor-sounding one can rate high if it exposes something important.\n\nThe rule: many organizations score each part on a scale of 1 to 5, multiply the scores, and map the product to a rating band. The rating follows the organization's own scale, which the report should state. Likelihood depends on the facts around the weakness, including exposure and compensating controls. Impact depends on the data, systems, and processes the weakness exposes.\n\nGrizzly's bands:\n\n| Product | Rating |\n|---|---|\n| 1 to 4 | Low |\n| 5 to 9 | Medium |\n| 10 to 16 | High |\n| 20 to 25 | Critical |\n\nApplied to the file server: likelihood is 3, held down because the server cannot be reached from the internet, and impact is 4 for a server holding customer contracts. The product is 3 × 4 = 12, in the high band.\n\nThe chapter's Bear Co. example shows how much exposure matters: default passwords on an internet-facing payroll server score 4 × 5 = 20, critical, while the same passwords on an isolated lab server score 2 × 2 = 4, low. See [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).",
       "followups": [
         "How does a heat map show the same rating?",
         "Does accepting the risk change the finding's rating?",
         "Why does the same condition get different ratings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00514.mcq-explain-choices": 1,
-    "MCQ-ISC-00514.mcq-concept": 2,
+    "MCQ-ISC-00514.mcq-concept": 3,
     "MCQ-ISC-00514.mcq-remember": 1
   }
 }

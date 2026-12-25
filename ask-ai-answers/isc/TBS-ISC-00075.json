@@ -3,45 +3,45 @@
   "hash": "83a8cd0aa931",
   "answers": [
     {
-      "id": "TBS-ISC-00075.tbs-concept.v1",
+      "id": "TBS-ISC-00075.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A threat model asks what could go wrong at each point in a system, and a risk register then rates each risk and records the response.\n\n- **STRIDE** sorts threats by what they defeat: spoofing (a false identity), tampering (changed data), repudiation (a deniable action), information disclosure (data seen without a right), denial of service (a system made unavailable), and elevation of privilege (rights never granted).\n- **Inherent risk** is the rating before any control. **Residual risk** is what remains after the controls that really operate.\n- **The response** depends on the company's appetite. It can accept, reduce, share, avoid, or, for an opportunity, pursue a risk.\n\nA planned control does not lower today's residual risk. Selwick's rating scale supplies the scores and the limits, so use them rather than your own judgment. See [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
+      "text": "A threat model asks what can go wrong at each point of a system. A risk register then rates each of those risks and records what the company will do about it. Doing this before launch is cheaper than repairing the system afterward.\n\n**Sorting threats.** STRIDE has six types, and each is the opposite of a quality you want. To classify a weakness, ask which quality is lost.\n\n- **Spoofing** defeats proof of identity.\n- **Tampering** defeats the accuracy of data or code.\n- **Repudiation** defeats proof of who did something.\n- **Information disclosure** defeats secrecy.\n- **Denial of service** defeats availability.\n- **Elevation of privilege** defeats the limits on a user's rights.\n\n**Rating risks.** The **inherent** rating supposes no controls, and the **residual** rating is what remains after controls that really work. A control can make an event rarer, make it cost less, or both, so rate likelihood and impact separately each time. A control that is only planned protects no one yet.\n\n**Responding.** The answer depends on how the residual rating compares with the risk the board is willing to carry.\n\n- **Accept:** take no further action.\n- **Reduce:** act to lower the likelihood or the impact.\n- **Share:** move part of the loss to someone else, as insurance does.\n- **Avoid:** do not carry on the activity that brings the risk.\n- **Pursue:** take on more risk to gain more.\n\nFor Selwick, the board has approved its own scale. Take the scores, the special rules, and the limits from that scale and not from your own sense of how serious a risk is. See [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
       "followups": [
-        "How does spoofing differ from elevation of privilege?",
-        "What is risk appetite?",
-        "When would a company share a risk?"
+        "How does PASTA differ from STRIDE?",
+        "What is an attack tree?",
+        "How often should a company reassess its threats?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00075.tbs-steps.v1",
+      "id": "TBS-ISC-00075.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sign-in page (B2).** A thief with a stolen password can sign in as the customer. Pretending to be someone else is spoofing.\n2. **Payment messages (B3).** Someone could change an amount on its way, and the billing system would post it. Changing data is tampering.\n3. **Bill storage (B4).** Strangers could open bills and read customers' details, and nothing is changed. That is information disclosure.\n4. **Refund accounts (B5).** With one shared ID, a representative can deny making a change. That is repudiation.\n5. **Administration page (B6).** Contractors sign in as themselves but could use an administrator's rights. That is elevation of privilege.\n6. **R-1 ratings (second table, B2, C2).** Twice a year scores 4, and $620,000 scores 4, so the inherent rating is 4 × 4 = 16. The daily comparison is in place and cuts the loss to $60,000, which scores 2. The residual rating is 4 × 2 = 8, because the digital signature is not in place yet.\n7. **R-1 response (second table, D2).** At 8, more controls must be added to bring the rating down, so the response is Reduce.\n8. **R-2 ratings (second table, B3, C3).** Once in 3 years scores 3. The dollar loss would score 3, but exposing 90,000 customers' data scores at least 4, so the inherent rating is 3 × 4 = 12. The sign-in rule cuts the likelihood to 1 and leaves the impact at 4: 1 × 4 = 4.\n9. **R-2 response (second table, D3).** A rating of 4 is within the board's appetite, so the response is Accept.\n10. **R-3 ratings (second table, B4, C4).** Once in 3 years scores 3, and $2,400,000 scores 5: 3 × 5 = 15. The only control is still being built, so the residual rating is also 15.\n11. **R-3 response (second table, D4).** At 15, the page is left out of the launch. Not starting the activity is Avoid.",
+      "text": "1. **Sign-in page (first table, B2).** A password is all the page asks for, so someone with a stolen one can pose as the customer: **Spoofing**.\n2. **Payment messages (B3).** Someone could change the amount on its way, and the billing system would post it: **Tampering**. The notes do not say that anyone could read the message, so this is not information disclosure.\n3. **Bill storage (B4).** Strangers could open bills and see names, addresses, and usage. Nothing is changed: **Information disclosure**.\n4. **Refund accounts (B5).** With one ID shared by 30 representatives, anyone could deny having made a change, and the log could not prove otherwise: **Repudiation**.\n5. **Administration page (B6).** Contractors sign in as themselves, so this is not spoofing. A read-only user could gain an administrator's rights: **Elevation of privilege**.\n6. **R-1, inherent (second table, B2).** On the scale, twice a year scores 4 for likelihood, and $620,000 scores 4 for impact: 4 × 4 = **16**.\n7. **R-1, residual (C2).** Only the daily comparison is in place. It cuts the loss to $60,000, an impact of 2, but the event is no rarer: 4 × 2 = **8**. The digital signature is not due until March, so it does not count on December 1.\n8. **R-1, response (D2).** A rating of 6 to 14 lets the portal launch, but more controls must follow by a set date: **Reduce**. Accepting is allowed only up to 5.\n9. **R-2, inherent (B3).** Once every 3 years scores 3. A loss of $150,000 would also score 3, but 90,000 customers' personal data would be exposed, so the impact is at least 4: 3 × 4 = **12**. Using the dollar loss alone gives 9.\n10. **R-2, residual (C3).** The sign-in rule is in place and tested, and once in 20 years scores 1. The worksheet says the exposure stays the same, so the impact stays at 4: 1 × 4 = **4**.\n11. **R-2, response (D3).** A rating of 1 to 5 is within the board's appetite, and the risk is left as it is: **Accept**.\n12. **R-3, inherent (B4).** Once every 3 years scores 3, and $2,400,000 scores 5: 3 × 5 = **15**.\n13. **R-3, residual (C4).** The check of users' rights is still being built, and it is the only control. Nothing counts yet, so the rating stays at 3 × 5 = **15**.\n14. **R-3, response (D4).** At 15 or more, the part that creates the risk is left out of the launch. Not starting an activity because of its risk is **Avoid**. Reduce would fit only if the page could launch while the check was being finished.",
       "followups": [
-        "Why doesn't a planned control lower residual risk?",
-        "Can a control lower impact but not likelihood?",
-        "Which control best answers repudiation?"
+        "What will R-1's residual rating be once the signature is tested?",
+        "Can the administration page be added after May?",
+        "Which control would fix the refund account problem?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00075.tbs-exhibits.v1",
+      "id": "TBS-ISC-00075.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Design Review Notes.** This is for the first table. For each part of the portal, ask what an attacker or an insider could do and what that harms: proof of identity, the accuracy of data, a record of who acted, secrecy, or limits on rights. The table at the end explains the six STRIDE types. Whether a part sits in the cloud or the data center does not decide its type of threat.\n\n**Risk Rating Scale.** Use the first table here to turn each estimate into two scores, then multiply them. Read the three points under it closely. One sets a lowest impact score for some events, and one says which controls a residual rating may count. The last table links the residual rating to the response.\n\n**Risk Register Worksheet.** The second column gives the facts for each inherent rating. In the third column, check the status of every control as of December 1, Year 2, and whether it changes how often the event happens, how much it costs, or both. The launch date changes no rating.",
+      "text": "**Design Review Notes.** This is for the first table, which has one row for each numbered note.\n\n- **Notes 1 to 5.** In each, find the sentence that says what is missing. Then picture someone using that weakness, and ask what is lost: secrecy, the limits on a user's rights, the service itself, proof of who acted, accuracy, or proof of identity.\n- **Similar cases.** When two types both seem to fit, ask whether the person acts under their own name, and whether anything is changed or only seen.\n- **The table of threat types.** Use its wording as the test. A type may be used more than once or not at all.\n- **Cloud or data center.** Where a part runs changes no answer.\n\n**Risk Rating Scale.** This gives every rule for the second table.\n\n- **The score table.** Turn each estimate into two scores. For likelihood, change \"once every so many years\" into the matching band. For impact, use the loss from one event and not the loss for a year.\n- **The three points under it.** Read them before you multiply. One can override the dollar loss, and the other two say which controls each rating may count.\n- **The response table.** It works from the residual rating. It describes what Selwick does in its own words, so match that action with one of the five responses.\n\n**Risk Register Worksheet.** This gives the facts for each risk.\n\n- **With no controls.** Use this column for the inherent rating. Look for anything besides the dollar loss that the scale cares about.\n- **Controls.** For each one, check its status on December 1, Year 2. Then ask whether it changes how often the event happens, what it costs, or both.\n- **The launch date.** It changes no rating, because the ratings are as of December 1.",
       "followups": [
-        "What other methods of threat modeling are there?",
-        "What belongs in a risk register?",
-        "Who should set the scale for rating risks?"
+        "What are the four questions of threat modeling?",
+        "What does an organization's threat landscape depend on?",
+        "How do digital signatures support non-repudiation?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00075.tbs-concept": 1,
-    "TBS-ISC-00075.tbs-steps": 1,
-    "TBS-ISC-00075.tbs-exhibits": 1
+    "TBS-ISC-00075.tbs-concept": 2,
+    "TBS-ISC-00075.tbs-steps": 2,
+    "TBS-ISC-00075.tbs-exhibits": 2
   }
 }

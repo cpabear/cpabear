@@ -3,33 +3,33 @@
   "hash": "89ea6f6beb5f",
   "answers": [
     {
-      "id": "MCQ-AUD-00182.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00182.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the engagement partner, who assigned the work. Under AU-C 220, the partner has overall responsibility for quality, including being satisfied that evidence is sufficient and appropriate.\n\n**The senior, who designed and performed the procedures.** Doing the work does not transfer responsibility. Others direct and review it.\n\n**The manager, who reviewed the senior's work.** The partner may assign the review, but not the responsibility.\n\n**The engagement quality reviewer, who evaluates the significant judgments.** The reviewer is outside the engagement team and takes no responsibility from the partner.\n\n**The engagement partner, who assigned the work.** This is the answer. The partner stays responsible for the evidence even when others do the work.",
+      "text": "The answer is the engagement partner, who assigned the work. Under AU-C 220, as revised by SAS 146, the engagement partner takes overall responsibility for managing and achieving quality on the engagement, and that includes being satisfied that sufficient appropriate evidence supports the conclusions and that the auditor's report is appropriate.\n\n**The senior, who designed and performed the procedures.** Performing the work does not transfer responsibility for it. The senior is directed, supervised, and reviewed by others on the team, which is how the partner stays responsible for work the partner did not do personally.\n\n**The manager, who reviewed the senior's work.** The engagement partner may assign reviews to other team members, but assigning a task does not assign away the partner's responsibility. The manager's review supports the partner's conclusion; it does not replace it.\n\n**The engagement quality reviewer, who evaluates the significant judgments.** The engagement quality reviewer performs an objective evaluation of the team's significant judgments and conclusions. The reviewer is not a member of the engagement team and does not take on the partner's responsibility, however senior the reviewer is.\n\n**The engagement partner, who assigned the work.** This is the answer. The partner may delegate the design and performance of procedures and the review of them, but must be sufficiently and appropriately involved throughout the engagement and remains responsible for the evidence being sufficient.\n\nEach wrong choice names someone who really did touch the revenue work. That is the point of the question: doing, reviewing, or evaluating the work is not the same as being responsible for it.",
       "followups": [
         "What does \"sufficiently and appropriately involved\" require of the partner?",
         "Which PCAOB standard sets the partner's duties for issuers?",
         "When does SAS 146 take effect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00182.mcq-concept.v2",
+      "id": "MCQ-AUD-00182.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The engagement partner may assign tasks to others, but cannot assign away responsibility for the audit and its quality (AU-C 220, with similar terms in PCAOB AS 1000 for issuers).\n\nThat responsibility includes:\n\n- making sure the team has the competence and time;\n- directing, supervising, and reviewing its work;\n- making sure consultation happens on difficult matters; and\n- being **satisfied that sufficient appropriate evidence** supports the conclusions and the report is appropriate.\n\nSo doing or reviewing the revenue work does not move that responsibility. See [Engagement Partner Responsibilities](/aud/audit-planning-and-risk-assessment/planning-the-audit#engagement-partner-responsibilities).",
+      "text": "This question tests where responsibility sits on an audit team. The engagement partner is responsible for the audit and its quality. Under AU-C 220, as revised by SAS 146 for engagements for periods beginning on or after December 15, 2025, the partner takes overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout it. PCAOB AS 1000 sets out the partner's responsibilities for issuer audits in similar terms.\n\nThe partner's responsibilities include:\n\n- Making sure the team collectively has the competence and capabilities, and the time, to perform the audit\n- Directing, supervising, and reviewing the work of team members\n- Making sure consultation takes place on difficult or contentious matters\n- Being satisfied that sufficient appropriate evidence supports the conclusions and that the auditor's report is appropriate\n\nThe key idea is that the partner may assign tasks to others but cannot assign away that responsibility. The book's Panda Industries example shows it: the partner finds an inventory sample too small for the assessed risk and has the team expand it, because the partner, not the senior who chose the sample, is responsible for the evidence being sufficient.\n\nAt Grizzly, the senior designed and performed the revenue procedures and the manager reviewed them, both tasks the partner assigned. The engagement quality reviewer evaluates the team's significant judgments from outside the team. None of them takes over the partner's responsibility, so the engagement partner is responsible for being satisfied that the evidence on revenue is sufficient and appropriate. See [Engagement Partner Responsibilities](/aud/audit-planning-and-risk-assessment/planning-the-audit#engagement-partner-responsibilities).",
       "followups": [
         "Can the partner assign the review of the revenue work?",
         "Is the engagement quality reviewer part of the engagement team?",
         "What is the partner's role in consultation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00182.mcq-explain-choices": 2,
-    "MCQ-AUD-00182.mcq-concept": 2,
+    "MCQ-AUD-00182.mcq-explain-choices": 3,
+    "MCQ-AUD-00182.mcq-concept": 3,
     "MCQ-AUD-00182.mcq-remember": 1
   }
 }

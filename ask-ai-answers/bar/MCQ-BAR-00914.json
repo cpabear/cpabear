@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00914.mcq-concept.v2",
+      "id": "MCQ-BAR-00914.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a proprietary fund, **investing** is narrower than under FASB: buying and selling investments and receiving interest and dividends.\n\n| Item | GASB (proprietary fund) | FASB |\n|---|---|---|\n| Purchase and sale of investments | Investing | Investing |\n| Interest and dividends received | Investing | Operating |\n| Interest paid on capital-related debt | Capital and related financing | Operating |\n| Purchase of capital assets | Capital and related financing | Investing |\n\nSo the interest on the treatment plant bonds and the pump station purchase are left out of investing. See [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
+      "text": "This question tests how a proprietary fund's **investing activities** category is narrower than FASB's.\n\nThe idea: in a FASB statement, investing activities include buying property, plant, and equipment, and interest received is operating. GASB pulls capital assets out into their own category, capital and related financing, and moves interest received into investing. What is left in investing is the fund's handling of financial investments and the return they earn.\n\nThe rule: investing activities are buying and selling investments and receiving interest and dividends. Capital asset purchases and sales, and the interest paid on debt that financed them, are capital and related financing.\n\n| Item | GASB (proprietary fund) | FASB |\n|---|---|---|\n| Purchase and sale of investments | Investing | Investing |\n| Interest and dividends received | Investing | Operating |\n| Interest paid on capital-related debt | Capital and related financing | Operating |\n| Purchase of capital assets | Capital and related financing | Investing |\n\nFor the water utility fund:\n\n| Cash flow | Amount |\n|---|--:|\n| Purchase of investments | ($2,500,000) |\n| Proceeds from sales of investments | 1,800,000 |\n| Interest received on investments | 150,000 |\n| Net cash used by investing activities | ($550,000) |\n\nSee [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
       "followups": [
         "Where does a program loan fund report its loan collections?",
         "How would the pump station purchase appear under FASB?",
         "Do purchases of cash equivalents count as investing activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00914.mcq-steps.v2",
+      "id": "MCQ-BAR-00914.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Pick the investment flows.** Purchases, sales proceeds, and interest received.\n2. **Exclude capital items.** The $420,000 of interest and $1,000,000 pump station are capital and related financing.\n3. **Net.** $1,800,000 + $150,000 - $2,500,000 = -$550,000, so **$550,000** used.",
+      "text": "1. **Pick out the investment flows.** Purchase of investments ($2,500,000), sales proceeds $1,800,000, and interest received $150,000.\n2. **Exclude the capital items.** Interest on the treatment plant bonds ($420,000) and the pump station ($1,000,000) are capital and related financing.\n3. **Net the investing flows.** -$2,500,000 + $1,800,000 + $150,000 = -$550,000. The negative result means the fund used cash: it bought more investments than it sold.\n4. **Place the excluded items.** Capital and related financing shows ($420,000) + ($1,000,000) = ($1,420,000) from these two lines.\n\nThe answer is $550,000 of net cash used by investing activities.\n\nOn the exam, list GASB's four categories as headings and drop each cash flow under one. Interest received on investments goes under investing, and anything tied to a capital asset goes under capital and related financing, which is where the FASB habits pull the wrong way.",
       "followups": [
         "Where would the bond principal payments go?",
         "What if the fund also received $30,000 of dividends?",
         "Would a gain on selling investments change the cash flows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00914.mcq-explain-choices": 1,
-    "MCQ-BAR-00914.mcq-concept": 2,
-    "MCQ-BAR-00914.mcq-steps": 2
+    "MCQ-BAR-00914.mcq-concept": 3,
+    "MCQ-BAR-00914.mcq-steps": 3
   }
 }

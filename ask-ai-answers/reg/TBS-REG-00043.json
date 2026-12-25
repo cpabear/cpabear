@@ -3,45 +3,45 @@
   "hash": "679f8e9a5aca",
   "answers": [
     {
-      "id": "TBS-REG-00043.tbs-concept.v2",
+      "id": "TBS-REG-00043.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A current distribution is usually tax free. It first reduces the member's outside basis, which is the member's tax basis in the LLC interest.\n\n- **Order.** Add the year's income, including tax-exempt income, before subtracting distributions.\n- **Money.** A drop in a member's share of liabilities counts as cash. Only money in excess of basis is gain.\n- **Land.** Money comes off first. The land then takes the LLC's basis, but no more than the basis the member has left.\n- **Character.** The gain is treated as gain from selling the partnership interest, except for ordinary income tied to items such as inventory or receivables.\n\nEach member here starts with a different basis, so run the order separately for each. See [Nonliquidating (current) distributions](/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions).",
+      "text": "A member of an LLC taxed as a partnership has already been taxed on the income that built up his or her basis. Taking that value out is therefore usually tax free. Outside basis, the member's tax basis in the interest, keeps the count: income raises it, distributions lower it, and it never goes below zero.\n\n- **Income comes first.** Add the member's share of every income item for the year, tax-exempt income included, before subtracting distributions. Tax-exempt income counts because leaving it out would tax it later.\n- **Money comes next.** Money includes cash and any drop in the member's share of the LLC's liabilities, since being freed from a debt is like receiving cash. Only money can cause a gain, and only the part above basis.\n- **Property comes last.** Distributed land takes the LLC's adjusted basis, but never more than the outside basis the member has left after the money. Its appraised value is not used, and it does not cause a gain. The member gives up the same amount of outside basis that the land takes.\n- **Character.** A gain is treated as if the member had sold the interest, which is a capital asset, except for any part tied to receivables or inventory. How long the member has held the interest decides between short-term and long-term.\n\nAll three Pinecrest members have the same income and the same change in liabilities. What differs is the basis each one starts with and what each one receives, so run the steps in the same order for each member. See [Nonliquidating (current) distributions](/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions).",
       "followups": [
-        "Why doesn't distributed land create gain?",
-        "How is a liquidating distribution different?",
-        "What if the LLC's land basis exceeds the member's remaining basis?"
+        "When can a member recognize a loss on a distribution?",
+        "How do distributions affect losses in the same year?",
+        "How is liability relief different in an S corporation?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00043.tbs-steps.v1",
+      "id": "TBS-REG-00043.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Common figures.** The Schedule K-1 Summary gives each member $40,000 + $1,500 + $2,000 + $500 = $44,000 of income. Each member's share of liabilities fell from $9,000 to $3,000, so $6,000 counts as cash.\n2. **Rosa's gain (B2).** The Basis Workpaper and that income give Rosa $60,000 + $44,000 = $104,000 of basis. Money is $20,000 + $6,000 = $26,000, which is less, so the gain is 0.\n3. **Rosa's land (C2).** Basis left after money is $78,000. The Minutes of Members' Meeting give Parcel 7 a $40,000 LLC basis, which fits, so Rosa takes it. The appraised value is not used.\n4. **Rosa's year-end basis (D2).** Take Parcel 7's $40,000 basis off the $78,000 left after money, which leaves $38,000.\n5. **Martin's gain (B3).** Martin's basis is $10,000 + $44,000 = $54,000. It exceeds the $26,000 of money, so the gain is 0.\n6. **Martin's land (C3).** Only $54,000 - $26,000 = $28,000 of basis is left. Parcel 9 takes $28,000, not the LLC's $32,000.\n7. **Martin's year-end basis (D3).** Parcel 9 takes all the basis Martin had left, so the year ends at 0.\n8. **Greta's gain (B4).** Greta's basis is $12,000 + $44,000 = $56,000. Money is $75,000 + $6,000 = $81,000. The excess, $81,000 - $56,000 = $25,000, is gain.\n9. **Greta's year-end basis (D4).** Money used up the whole basis, so it is 0.\n10. **Character (second table, B2).** The gain is treated as from selling the interest, a capital asset held since March 2023. With no inventory or receivables, it is a long-term capital gain.",
+      "text": "1. **Figures all three share.** The K-1 summary gives each member $40,000 + $1,500 + $2,000 + $500 = $44,000 of income items. The tax-exempt $500 counts. Each share of liabilities fell from $9,000 to $3,000, so each member is treated as receiving $6,000 of cash on top of the actual cash in the minutes.\n2. **Rosa's gain (first table, B2).** Her basis before the distribution is $60,000 + $44,000 = $104,000. Money is $20,000 + $6,000 = $26,000, well within that, so the gain is **$0**.\n3. **Rosa's land (C2).** Money comes off first: $104,000 - $26,000 = $78,000. Parcel 7 takes the LLC's basis, which fits under $78,000: **$40,000**. The $55,000 appraised value is not used.\n4. **Rosa's ending basis (D2).** Take off what the land used: $78,000 - $40,000 = **$38,000**.\n5. **Martin's gain (B3).** His basis is $10,000 + $44,000 = $54,000, and his money is the same $26,000: **$0**. It is tempting to see a gain because Parcel 9 costs more basis than he has left, but land does not cause one.\n6. **Martin's land (C3).** He has $54,000 - $26,000 = $28,000 left. The LLC's basis in Parcel 9 is $32,000, and he cannot take more than he has: **$28,000**.\n7. **Martin's ending basis (D3).** The land used all of it: $28,000 - $28,000 = **$0**.\n8. **Greta's gain (B4).** Her basis is $12,000 + $44,000 = $56,000. She received only money: $75,000 + $6,000 = $81,000. The part above basis is gain: $81,000 - $56,000 = **$25,000**. Forgetting the drop in liabilities gives $19,000.\n9. **Greta's ending basis (D4).** The money used up everything, and basis stops at zero: **$0**.\n10. **Character (second table, B2).** The gain is treated as coming from a sale of her interest, a capital asset. Pinecrest has no inventory or receivables to make part of it ordinary. The workpaper shows that she bought the interest in March 2023, more than a year earlier: **Long-term capital gain**. The property that Pinecrest itself holds does not turn it into a §1231 gain.",
       "followups": [
-        "What would change if Pinecrest had receivables?",
-        "Why does tax-exempt interest increase outside basis?",
-        "What would a §754 election change after a distribution?"
+        "What if Martin had received $75,000 in cash instead?",
+        "What gain would Rosa have if she later sold Parcel 7?",
+        "What if Rosa had received Parcel 9 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00043.tbs-exhibits.v1",
+      "id": "TBS-REG-00043.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Schedule K-1 Summary.** Every member's row needs these. Use the income lines, including tax-exempt interest, to update basis. Compare the two liability lines, because the change affects the money each member is treated as receiving.\n\n**Minutes of Members' Meeting.** Take each member's cash and parcel. For the parcels, use the column that drives basis and decide whether appraised value matters. The note that percentage interests stay the same tells you these are not liquidating distributions. The $18,000 repaid on the mortgage is already reflected in the liability lines.\n\n**Basis Workpaper.** Start each member from the January 1 basis. The acquisition dates matter for the character of any gain, especially Greta's. The note on the §754 election changes no member's answer here.",
+      "text": "**Schedule K-1 Summary.** Every row of the first table needs this exhibit. The three columns are the same, so you can do this part once.\n\n- **The four income lines.** Add up what increases a member's basis. Decide whether the tax-exempt line belongs in the total.\n- **The two liability lines.** Compare January 1 with December 31, and decide what a change in a member's share is treated as. It affects the amount of money each member is considered to receive.\n\n**Minutes of Members' Meeting.** This says who received what.\n\n- **Paragraph 1.** The rents, the parcel sold, and the mortgage payment are already in the K-1 figures. Do not count them again.\n- **Paragraph 2.** Separate cash from land for each member, because the two are handled in different steps. The sentence about percentage interests tells you that these are current distributions, not liquidating ones.\n- **The parcel table.** It offers two amounts for each parcel. Decide which one a distribution uses, then compare it with the basis that member has left after the money comes off.\n\n**Basis Workpaper.** This is where each member starts.\n\n- **Outside basis on January 1.** Add the year's income before you test the distribution against it.\n- **How and when each interest was acquired.** You need this for the second table. For Greta, count from the date she bought her interest.\n- **The note on §754.** Without an election, the LLC makes no adjustment to the basis of its own land. It changes no member's amounts here.",
       "followups": [
-        "How does a fall in liabilities affect a member?",
-        "What order applies to basis adjustments in a year?",
-        "Which basis does distributed land take?"
+        "Is rent from farmland self-employment income to a member?",
+        "What do the letters in BASE stand for?",
+        "How does an LLC with several members get taxed by default?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00043.tbs-concept": 2,
-    "TBS-REG-00043.tbs-steps": 1,
-    "TBS-REG-00043.tbs-exhibits": 1
+    "TBS-REG-00043.tbs-concept": 3,
+    "TBS-REG-00043.tbs-steps": 2,
+    "TBS-REG-00043.tbs-exhibits": 2
   }
 }

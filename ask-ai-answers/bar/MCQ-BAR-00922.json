@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00922.mcq-steps.v1",
+      "id": "MCQ-BAR-00922.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the investments at fair value.** Use $18,600,000, not the $16,000,000 cost.\n2. **Total the assets.** Cash $450,000 + investments $18,600,000 + contributions receivable $700,000 = $19,750,000. The receivable counts because fiduciary funds use the accrual basis.\n3. **Total the liabilities.** Accounts payable $90,000 + benefits payable $310,000 = $400,000.\n4. **Subtract.** $19,750,000 - $400,000 = $19,350,000.\n\nThe answer is $19,350,000.\n\nOn the exam, treat a cost figure in parentheses beside investments as a signal: fiduciary funds use the fair value, and the cost is there to tempt.",
+      "text": "1. **Investments.** The statement shows what the fund holds to pay benefits, so investments are reported at what they are worth now: $18,600,000. Their $16,000,000 cost stays out.\n2. **Contributions receivable.** Fiduciary funds use the accrual basis. The county owes the $700,000 at year-end, so it is an asset although the cash has not arrived.\n3. **Total assets.** $450,000 + $18,600,000 + $700,000 = $19,750,000.\n4. **Total liabilities.** Both amounts are owed already, so they are not available for future benefits: $90,000 + $310,000 = $400,000.\n5. **Net position restricted for OPEB.** $19,750,000 - $400,000 = **$19,350,000**. All of it is held in trust for retirees' health benefits.\n\nThe most common slip is to use the investments' cost, which gives $16,750,000. Leaving out the receivable, as if the fund used the cash basis, gives $18,650,000. Stopping at total assets gives $19,750,000.",
       "followups": [
         "What if the investments' fair value were $15,000,000?",
-        "What if the county had paid its contribution by June 30?",
+        "Does the fund report a liability for future OPEB benefits?",
         "How does this net position tie to the statement of changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00922.mcq-explain-choices": 1,
     "MCQ-BAR-00922.mcq-concept": 1,
-    "MCQ-BAR-00922.mcq-steps": 1
+    "MCQ-BAR-00922.mcq-steps": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "2ee3910cc632",
   "answers": [
     {
-      "id": "TBS-TCP-00054.tbs-concept.v2",
+      "id": "TBS-TCP-00054.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A partnership's tax choices follow set rules, both for its own year and elections and for distributions to partners.\n\n- **Tax year.** Use the year shared by partners who own more than 50%. If there is none, use the year all principal partners (5% or more) share. Failing that, use the year with the least aggregate deferral.\n- **Start-up and organization costs.** Deduct up to $5,000 of each, less any excess of that kind over $50,000, and amortize the rest over 180 months. Syndication costs are never deducted.\n- **Distributions.** A partner generally has gain only when cash exceeds outside basis. With a §754 election, §734(b) adds to the partnership's remaining property that gain and any basis the partner could not take over.\n\nQuillmont needs the first two, and Ashby Creek needs the third. See [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
+      "text": "Partners are taxed on partnership income in the year in which the partnership's year ends. A partnership free to pick any year, or to deduct any cost at once, could push its partners' tax into the future. So the law sets the year, spreads the opening costs, and says who makes each choice.\n\n- **Required tax year.** Try three tests in order. First, the year shared by partners who own more than 50% of profits and capital. Next, the year shared by all principal partners, those with 5% or more. Last, the year with the least aggregate deferral: for each possible year-end, multiply each partner's months of deferral by the partner's share, and add.\n- **Organization and start-up costs.** The first create the entity, and the second get the business ready to open. Test each group alone. Up to $5,000 is deducted at once, reduced by any excess over $50,000. The rest is amortized over 180 months, starting with the month in which business begins. Syndication costs, paid to sell interests, are never deducted.\n- **Distributions.** Cash comes out of the partner's basis first, and only cash above basis is gain. In a distribution that does not end the interest, property takes the partnership's basis or, if less, the basis the partner has left.\n- **Section 734(b).** With a §754 election, the partnership raises the basis of its remaining property by the partner's gain and by any basis in the distributed property that the partner could not take over. Without it, the same amount could be taxed twice.\n- **Who elects.** Most elections that affect partnership income belong to the partnership. A few are left to the partners.\n\nFor Quillmont, watch the year-ends and the opening date. For Ashby Creek, watch how much of Dunmere's basis the cash uses. See [Partnership and Partner Elections](/tcp/entity-tax-compliance/partnerships#partnership-and-partner-elections).",
       "followups": [
-        "How is aggregate deferral measured?",
-        "How does a §743(b) adjustment differ from §734(b)?",
-        "Which elections do partners make themselves?"
+        "Can a partnership ever use a different tax year?",
+        "When is a basis adjustment mandatory without an election?",
+        "Can a §754 election be revoked?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00054.tbs-steps.v2",
+      "id": "TBS-TCP-00054.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **December 31 deferral (first table, B2).** Dunmere's year ends 3 months later, and Corbray's 9 months: 3 × 35% + 9 × 30% = 3.75. The December members add nothing.\n2. **Required year (B3).** No same-year group holds over 50%, and principal partners' years differ, so the year with the least deferral applies. From September 30, Dunmere's year ends 6 months later and the December members' 3 months later: 6 × 35% + 3 × 35% = 3.15. That beats 3.75 for December 31 and 4.95 for March 31, so choose September 30.\n3. **Organization costs (second table, B2).** The agreement, filing, and accounting fees total $16,500 + $1,200 + $5,300 = $23,000. Deduct $5,000 and amortize the other $18,000 for the six months from April to September: $18,000 × 6 ÷ 180 = $600. Enter $5,600. The offering memorandum is a syndication cost, so leave it out.\n4. **Start-up costs (B3).** The study, training wages, and advertising total $18,000 + $21,400 + $13,000 = $52,400. That is $2,400 over $50,000, so the $5,000 falls to $2,600. Amortize the other $49,800 for six months: $49,800 × 6 ÷ 180 = $1,660. Enter $4,260.\n5. **Dunmere's gain (third table, B2).** The $55,000 of cash exceeds Dunmere's $40,000 basis, so the excess of $15,000 is gain.\n6. **Parcel C basis (B3).** The cash used up all outside basis, so Parcel C takes a basis of 0.\n7. **§734(b) increase (B4).** Add the $15,000 gain to the $30,000 basis Dunmere could not take over: $45,000.\n8. **Where it goes (fourth table).** It goes to the remaining land parcels, which are capital gain property like Parcel C.\n9. **§754 election (last table, B2).** The partnership makes it, because it affects how partnership income is computed.\n10. **Other elections (B3, B4).** Each partner chooses on its own return whether to deduct or credit foreign taxes. The choice to capitalize organization costs belongs to the partnership.",
+      "text": "1. **Deferral with a December 31 year (first table, B2).** From December 31, Dunmere's year ends 3 months later and Corbray's 9 months later. The December members have none: 3 × 35% + 9 × 30% = 1.05 + 2.70 = **3.75**.\n2. **Required year (B3).** The largest group with one year-end is the December members, at 30% + 5% = 35%, so there is no majority year. The three members with 5% or more have three different years, so the second test fails too. Compare total deferral:\n   - September 30: 6 × 35% + 3 × 35% = 2.10 + 1.05 = 3.15\n   - March 31: 9 × 35% + 6 × 30% = 3.15 + 1.80 = 4.95\n   - December 31: 3.75\n\n   Choose **September 30, under the least aggregate deferral test**. The largest member's year does not win by size alone.\n3. **Organization costs (second table, B2).** The agreement, filing, and accounting fees total $16,500 + $1,200 + $5,300 = $23,000. Deduct $5,000 and amortize $18,000. The first year has six months, April through September: $18,000 × 6 ÷ 180 = $600. $5,000 + $600 = **$5,600**. The $4,000 offering memorandum is a syndication cost, so leave it out.\n4. **Start-up costs (B3).** The study, training wages, and advertising total $18,000 + $21,400 + $13,000 = $52,400. The excess over $50,000 cuts the first deduction: $5,000 - $2,400 = $2,600. Amortize $52,400 - $2,600 = $49,800: $49,800 × 6 ÷ 180 = $1,660. $2,600 + $1,660 = **$4,260**. The equipment is depreciated instead.\n5. **Dunmere's gain (third table, B2).** Cash of $55,000 exceeds the $40,000 basis: **$15,000**.\n6. **Basis in Parcel C (B3).** The cash used up all of the basis, so nothing is left for the land: **$0**, not Ashby Creek's $30,000.\n7. **Section 734(b) increase (B4).** Add Dunmere's gain to the $30,000 of basis that it could not take over: $15,000 + $30,000 = **$45,000**.\n8. **Where the increase goes (fourth table, B2).** Choose **To its remaining land parcels, which are capital gain property**. Parcel C was land of the same kind. The adjustment belongs to the partnership as a whole, not to Dunmere.\n9. **Who elects (fifth table).** The §754 election (B2) is made by **The partnership**. Deducting or crediting foreign taxes (B3) is a choice for **Each partner separately**. Capitalizing organization costs (B4) is a choice for **The partnership**, once for all members.",
       "followups": [
-        "What would a §444 election have allowed?",
-        "What if the cash had been less than Dunmere's basis?",
-        "Who benefits from the §734(b) increase?"
+        "What if one member owned 51% of Quillmont?",
+        "What if the cash distribution had been only $25,000?",
+        "What if this distribution had ended Dunmere's interest?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00054.tbs-exhibits.v2",
+      "id": "TBS-TCP-00054.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Quillmont Ownership Summary.** Use the members' shares and year-ends for the tax year table. Check which members share a year-end and who owns 5% or more. The April 1 start date tells you when amortization begins. The last sentence rules out a business purpose year or a §444 election.\n\n**Costs Paid Before Opening.** Sort each cost into organization, start-up, syndication, or equipment. Only some of them belong in the second table. The note that Quillmont will not elect to capitalize matters too.\n\n**Email from Dunmere's Tax Director.** Use the Ashby Creek facts for the third table: the cash, Dunmere's prior basis, and what Parcel C cost Ashby Creek. Decide whether Parcel C's current value plays any part. Dunmere keeps an interest, so this is not a liquidating distribution. Note the lack of liabilities, receivables, inventory, and contributed property.",
+      "text": "**Quillmont Ownership Summary.** This is for the tax year, and it also dates the amortization.\n\n- **The table.** Group the members by year-end and add each group's share. Then list the members with 5% or more, and see whether they agree on a year.\n- **The five employees.** Use them as one 5% line for the deferral. Ask whether any one of them is a principal partner.\n- **January 12 and April 1.** One is when the LLC was organized, and the other is when it began business. Decide which one starts the 180 months.\n- **The last sentence.** It rules out a business purpose year and a §444 election.\n\n**Costs Paid Before Opening.** Ask what each payment was for: creating the LLC, selling its units, preparing to open, or buying an asset.\n\n- **The first three lines.** Two are legal or accounting work and one is a filing fee. Check what the work was done for.\n- **The offering memorandum.** It is legal work as well, but look at its purpose.\n- **The study, the wages, and the advertising.** Add them, and compare the total with $50,000.\n- **The equipment.** It has its own cost recovery rules.\n- **The note.** Quillmont will not elect to capitalize, so the usual deduction applies.\n\n**Email from Dunmere's Tax Director.** This is for Ashby Creek, in the last three tables.\n\n- **The cash and Dunmere's basis.** Compare these two before you look at the land.\n- **Parcel C.** You have its cost and its current value. Decide which one the rules use.\n- **The drop from 25% to 15%.** Dunmere is still a partner, which decides which distribution rules apply.\n- **What Ashby Creek does not have.** With no liabilities, receivables, inventory, or contributed property, several special rules drop out.\n- **The §754 question.** The third table tells you to assume the election is made. The fifth asks who can make it.",
       "followups": [
-        "How are organization costs different from start-up costs?",
-        "What is the least aggregate deferral test?",
-        "How does a partner's basis change after a distribution?"
+        "How much deferral does a §444 election allow?",
+        "What happens to the partnership's basis without the election?",
+        "What kinds of cost count as syndication costs?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00054.tbs-concept": 2,
-    "TBS-TCP-00054.tbs-steps": 2,
-    "TBS-TCP-00054.tbs-exhibits": 2
+    "TBS-TCP-00054.tbs-concept": 3,
+    "TBS-TCP-00054.tbs-steps": 3,
+    "TBS-TCP-00054.tbs-exhibits": 3
   }
 }

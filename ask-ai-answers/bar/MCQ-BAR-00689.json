@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00689.mcq-concept.v2",
+      "id": "MCQ-BAR-00689.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A highly inflationary economy has cumulative inflation of approximately 100% or more over three years. Cumulative means compounded: 1.25 × 1.30 × 1.30 - 1 = 111%.\n\nSo this economy is highly inflationary, which overrides the economic indicators. The subsidiary is remeasured as if the dollar were its functional currency. Nonmonetary assets then keep historical dollar amounts instead of shrinking with the currency. The gain or loss goes to net income.\n\nThe 100% figure is a guide, not a bright line, and the trend also matters. See [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
+      "text": "This question tests the highly inflationary override and how to measure inflation for it.\n\nThe idea: when a currency loses value fast, translating at the current rate makes long-lived assets shrink in dollars just because the currency fell, the \"disappearing plant\" problem. So U.S. GAAP sets the indicators aside for a highly inflationary economy and remeasures the subsidiary as if the dollar were its functional currency. Nonmonetary assets then keep historical dollar amounts.\n\nThe rule: a highly inflationary economy has cumulative inflation of approximately 100% or more over a three-year period. Cumulative means compounded, because each year's inflation builds on the higher prices of the year before:\n\n| Approach | Calculation | Result |\n|---|---|--:|\n| Simple sum (wrong) | 25% + 30% + 30% | 85% |\n| Compounded (right) | 1.25 × 1.30 × 1.30 - 1 | 111% |\n\nAt 111%, the economy is highly inflationary. So Bear remeasures the subsidiary's Year 4 statements with the temporal method: monetary items at the current rate, nonmonetary items at historical rates, and the remeasurement gain or loss in net income. The 100% figure is a guide rather than a bright line, and the trend matters too, but 111% is past it, and the indicators no longer decide the method. See [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
       "followups": [
         "What if inflation were 20%, 25%, and 40%?",
         "What happens to the CTA when the switch happens?",
         "Which items keep historical rates after the switch?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00689.mcq-explain-choices": 1,
-    "MCQ-BAR-00689.mcq-concept": 2,
+    "MCQ-BAR-00689.mcq-concept": 3,
     "MCQ-BAR-00689.mcq-remember": 1
   }
 }

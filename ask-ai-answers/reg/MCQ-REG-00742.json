@@ -3,16 +3,16 @@
   "hash": "7e87cebe6ae1",
   "answers": [
     {
-      "id": "MCQ-REG-00742.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00742.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is either method, because its average receipts are $32 million or less. The average for 2023 through 2025 is ($22 + $30 + $41) million ÷ 3 = $31 million, under the $32 million threshold. A C corporation that passes may use the cash method but need not.\n\n**Only the accrual method, because its 2025 receipts exceed $32 million.** The test averages the three prior years. One high year does not fail it.\n\n**Only the accrual method, because it is a C corporation.** A C corporation must use accrual only if it fails the gross receipts test.\n\n**Only the cash method, because its average receipts are $32 million or less.** Passing the test permits the cash method. It does not require it.\n\n**Either method, because its average receipts are $32 million or less.** This is the answer. Polar passes, so it may choose either method for 2026.",
+      "text": "The answer is either method, because its average receipts are $32 million or less. Polar's average annual gross receipts for 2023 through 2025 are ($22 + $30 + $41) million ÷ 3 = $31 million, at or below the $32 million threshold for 2026. A C corporation that meets the gross receipts test may use the cash method, but it does not have to.\n\n**Only the accrual method, because its 2025 receipts exceed $32 million.** This looks at the latest year alone. The test uses the average annual gross receipts for the three tax years before the current year, so one year above the threshold does not fail it.\n\n**Only the accrual method, because it is a C corporation.** A C corporation must use the accrual method only if it fails the gross receipts test. One at or below the threshold may use the cash method.\n\n**Only the cash method, because its average receipts are $32 million or less.** This turns a permission into a requirement. Passing the test allows the cash method; it does not force a corporation off the accrual method.\n\n**Either method, because its average receipts are $32 million or less.** This is the answer. The $31 million average passes the test, so Polar may choose the cash method or the accrual method for 2026.\n\nThe statement that Polar is not a tax shelter keeps any other restriction out of play, so the answer turns only on the gross receipts test.",
       "followups": [
         "What if Polar's 2023 receipts had been $26 million?",
         "What is the threshold for 2027?",
         "May Polar value its inventory using LIFO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00742.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00742.mcq-explain-choices": 2,
+    "MCQ-REG-00742.mcq-explain-choices": 3,
     "MCQ-REG-00742.mcq-concept": 1,
     "MCQ-REG-00742.mcq-remember": 1
   }

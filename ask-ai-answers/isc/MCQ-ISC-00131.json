@@ -3,33 +3,33 @@
   "hash": "0d3e4e086885",
   "answers": [
     {
-      "id": "MCQ-ISC-00131.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00131.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the inner join dropped store customers missing from the mapping table. The data is $8,000,000 - $7,850,000 = $150,000 short of the ledger, so sales were lost.\n\n**Customer names are spelled differently in the two systems.** The link uses customer IDs and the mapping table, not names.\n\n**Sales to customers who buy through both channels were included twice in the data.** Double counting would make the total larger, not smaller.\n\n**The two systems update their data on different schedules.** Both extracts were taken after Year 2 closed, so both hold the full year.\n\n**The inner join dropped store customers missing from the mapping table.** This is the answer. An inner join keeps only matching rows, so an unmapped customer's sales vanish. A left join from the store data finds them.",
+      "text": "The answer is that the inner join dropped store customers missing from the mapping table. The combined data set is $8,000,000 - $7,850,000 = $150,000 short of the ledger, so sales were lost, and an inner join through an incomplete mapping table loses them without warning.\n\n**Customer names are spelled differently in the two systems.** The data is linked through customer IDs and the mapping table, not through names. Spelling differences can create duplicate customer records, but they do not remove sales from the total.\n\n**Sales to customers who buy through both channels were included twice in the data.** Counting sales twice would make the combined total larger than the ledger's $8,000,000, not smaller. The difference runs the wrong way.\n\n**The two systems update their data on different schedules.** Timing differences matter when data is pulled during a period, when one source may hold transactions the other does not have yet. Both extracts were taken after the books for Year 2 were closed, so both hold the full year.\n\n**The inner join dropped store customers missing from the mapping table.** This is the answer. An inner join keeps only rows with a match in both tables. A store customer ID that was never added to the mapping table has no match, so all of that customer's sales fall out of the combined data. To find them, the analyst lists the store customers with no match, using a left join from the store data to the mapping table and keeping the rows with no ERP customer number, adds them to the mapping table, and reruns the integration until the total agrees with $8,000,000.\n\nThe date conversion is a necessary step, but it changes formats, not amounts.",
       "followups": [
         "How does a left join reveal the unmatched customers?",
         "What would a total above $8,000,000 suggest?",
         "What reconciliation should follow every data integration?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00131.mcq-concept.v2",
+      "id": "MCQ-ISC-00131.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Combining two systems means linking records that were never designed to match. Each link can lose or double data.\n\nSo reconcile the integrated result to the sources, for example with record counts and control totals. The difference's direction is a clue:\n\n| Combined total compared with the ledger | What it suggests |\n|---|---|\n| Lower | Rows were lost, often by an inner join that found no match |\n| Higher | Rows were counted twice, or an amount includes more than revenue |\n\nBear's total is lower, and its link runs through a mapping table, so unmapped customers likely dropped out. See [Data Integration](/isc/data-management/#data-integration).",
+      "text": "This question tests two things the chapter pairs in data integration: the challenges of combining sources, and reconciling the result back to them.\n\nThe idea: combining data from two systems means linking records that were never designed to match. Every link is a chance to lose or double something, so the combined result has to be checked against an independent total.\n\nThe chapter lists the integration challenges (format differences, duplicate records, data quality, timing, and meaning) and says that, whatever the method, the integrated result is reconciled to the sources, for example by comparing record counts and control totals. Reading a reconciliation difference starts with its direction:\n\n| Combined total compared with the ledger | What it suggests |\n|---|---|\n| Lower | Rows were lost, often by an inner join that found no match |\n| Higher | Rows were counted twice, or an amount includes more than revenue |\n\nBear's combined data is $150,000 below the ledger's $8,000,000, so lost rows are the likely cause, not duplication. Both extracts were taken after the books for Year 2 were closed, which rules out timing, and the link runs through customer IDs and a mapping table, not names. An inner join keeps only rows with a match in both tables, so sales to any store customer missing from the mapping table drop out silently. That is the answer. The chapter's Panda Industries example describes the same kind of gap: a shortfall that could come from customers left out of the mapping table and dropped by an inner join. See [Data Integration](/isc/data-management/#data-integration).",
       "followups": [
         "Why does an inner join drop rows without warning?",
         "What does a mapping table do in data integration?",
         "Which integration method carries the highest risk of error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00131.mcq-explain-choices": 2,
-    "MCQ-ISC-00131.mcq-concept": 2,
+    "MCQ-ISC-00131.mcq-explain-choices": 3,
+    "MCQ-ISC-00131.mcq-concept": 3,
     "MCQ-ISC-00131.mcq-remember": 1
   }
 }

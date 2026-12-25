@@ -6,46 +6,47 @@
       "hash": "384331d40dfd",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.ownership-levels.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The real question behind the percentages is how much say you have.\n\nWith a small stake you are a spectator. You own something with a price, so you report the price. With a fifth to a half of the votes you have a seat at the table, and the company's results are partly your doing, so you take your share of its profit into your own income. With more than half, you make the decisions. The company is in effect part of yours, so its numbers are added to yours line by line.",
+          "id": "far-consolidated-financial-statements.ownership-levels.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The percentages stand for how much say the investor has, and the method follows from that.\n\n**Less than 20%.** The investor usually has little influence. It holds something with a price, so it reports fair value, and changes in value go to net income. Dividends are income. If the investor does have significant influence, such as a seat on the board, it uses the equity method even with a small stake.\n\n**20% to 50%.** Significant influence is presumed. The investor helps to shape the company's results, so it reports its share of the profit, whether or not it is paid out. Dividends reduce the investment account.\n\n**More than 50%.** Control is presumed. The two companies run as one, so all of the subsidiary's assets, liabilities, revenues, and expenses are added in, and the other owners' share is shown separately as the noncontrolling interest.\n\n**The percentages are presumptions, not rules.** Facts can overturn each of them:\n\n- A 25% owner with no real influence does not use the equity method.\n- A 60% owner without control, for example when the company is in bankruptcy, does not consolidate.\n- The primary beneficiary of a variable interest entity consolidates it, even with no majority of votes.\n\nWatch the edges. Exactly 50% is in the middle group, because control needs more than half. The rule also counts votes, so nonvoting preferred stock does not help to reach 50%.",
           "followups": [
-            "What counts as significant influence?",
-            "Can a company consolidate without a majority of votes?",
-            "Can a majority owner ever not consolidate?"
+            "When does a majority owner not consolidate?",
+            "What is the noncontrolling interest?",
+            "How much of a 60%-owned subsidiary is consolidated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.ownership-levels.card-example.v1",
+          "id": "far-consolidated-financial-statements.ownership-levels.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. buys voting stock in three companies. Each earns $100,000 and pays $20,000 of dividends.\n\n- **10% of Koala Co.:** Bear carries the stock at fair value and reports its $2,000 of dividends as income.\n- **30% of Panda Industries:** Bear reports 30% × $100,000 = $30,000 as its share of earnings. Its $6,000 of dividends reduces the investment account.\n- **60% of Cub Co.:** Bear adds in all of Cub's revenues and expenses. Of Cub's $100,000, $40,000 is attributed to the other owners.\n\nIf the 10% stake came with a real say in Koala's policies, Bear would use the equity method there too.",
+          "text": "Bear Co. holds voting stock in three companies. Each earns $100,000 and pays $20,000 of dividends this year.\n\n1. **10% of Koala Co., no influence: fair value.** Bear reports 10% × $20,000 = $2,000 of dividend income, plus any change in the stock's fair value.\n2. **30% of Panda Industries: equity method.** Bear reports 30% × $100,000 = $30,000 of income. Its $6,000 of dividends reduces the investment account.\n3. **60% of Sloth Bear Co.: consolidation.** Bear adds in all of its revenues and expenses, which bring in the full $100,000. Of that, 40% × $100,000 = $40,000 is attributed to the noncontrolling interest.\n\n**Change one fact.** Suppose the 10% of Koala came with a board seat and a real part in setting its policies. Bear would have significant influence and use the equity method there too. It would report 10% × $100,000 = $10,000 of income, and the $2,000 of dividends would reduce the investment. The percentage has not changed, but the influence has.",
           "followups": [
-            "Why are 100% of Cub's revenues included?",
-            "What happens to Cub's dividends in consolidation?",
-            "What if Cub went into bankruptcy?"
+            "What if Bear owned exactly 50% of Sloth Bear?",
+            "What happens to Sloth Bear's dividends in consolidation?",
+            "What if Sloth Bear were in bankruptcy?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.ownership-levels.card-matters.v1",
+          "id": "far-consolidated-financial-statements.ownership-levels.card-matters.v2",
           "preset": "card-matters",
-          "text": "The method decides how much of the other company a reader gets to see. Under the equity method, a business with $50 million of debt appears as one line, the investment. Consolidated, all $50 million of that debt is on the balance sheet, along with everything it paid for.\n\nA company that controls another but treats it as a mere investment hides those debts from its lenders. One that consolidates without having control does the opposite: it shows cash and sales it cannot direct. The percentages are starting points, and the facts about influence and control can move an investment from one row to another.",
+          "text": "The method decides how much of the other company a reader gets to see, above all its debts.\n\nSuppose Grizzly Inc. has $10,000,000 of its own debt and owns 60% of a shipping company that owes $50,000,000. Grizzly controls it but uses the equity method.\n\n- **On the balance sheet,** the shipping company is one line, the investment. Its $50,000,000 of debt appears nowhere.\n- **Liabilities** are **understated** by $50,000,000. The group seems to owe $10,000,000 when it owes $60,000,000.\n- **Net income to Grizzly's owners** may be right, because the equity method picks up 60% of the profit, so nothing looks strange there.\n\nA bank lends Grizzly another $20,000,000, believing that it has little debt. When shipping rates fall, the money that was to repay the bank goes to the ships' lenders first.\n\nThe opposite mistake flatters in a different way. A company that owned 30% of the shipper and consolidated it would show sales and cash that it cannot direct. Investors would think it far larger than it is, and its managers could not spend a dollar of that cash if they needed it.",
           "followups": [
             "What is a controlling financial interest?",
-            "What is the variable interest entity model?",
-            "How does the equity method treat dividends?"
+            "What is a variable interest entity?",
+            "Is the noncontrolling interest a liability?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.ownership-levels.card-plain": 1,
-        "far-consolidated-financial-statements.ownership-levels.card-example": 1,
-        "far-consolidated-financial-statements.ownership-levels.card-matters": 1
+        "far-consolidated-financial-statements.ownership-levels.card-example": 2,
+        "far-consolidated-financial-statements.ownership-levels.card-matters": 2,
+        "far-consolidated-financial-statements.ownership-levels.card-detail": 2
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "83856170eed9",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.majority-owned-not-consolidated.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Owning most of the votes normally puts you in charge. But suppose a judge is now running the company, or a government will not let it send money out of the country. You still have the votes, but they no longer decide anything.\n\nConsolidation follows power, not the percentage. The statements are meant to show what one group of managers controls as a unit. When the parent cannot direct the subsidiary or get at its resources, adding its numbers in would describe a group that does not work as one.",
+          "id": "far-consolidated-financial-statements.majority-owned-not-consolidated.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Consolidation follows control, and in rare cases a majority of the votes does not give it. More than 50% creates a presumption. These situations overturn it:\n\n- **Legal reorganization or bankruptcy.** A court now approves the major decisions. The parent still has its shares, but its votes no longer decide what happens.\n- **Severe government restrictions.** Exchange controls or other rules may stop the parent from moving money or running the business. They must be serious enough to cast significant doubt on its control. An ordinary tax or permit does not count.\n\nIn these cases, adding the numbers together would describe a group that does not work as one.\n\n**What does not excuse a parent.** Know this list for the exam as well as the first:\n\n- The subsidiary is in a different business. A bank owned by a builder is consolidated.\n- The noncontrolling interest is large, or has a negative balance.\n- The parent plans to sell the subsidiary.\n- The subsidiary loses money or has heavy debts.\n- It is in another country, with no severe restrictions.\n\nNone of these takes away the parent's power to direct the company.\n\n**A way to decide.** Ask who picks the board and sets the policies today. If it is the parent, consolidate. If a court or a government has taken that power away, do not. A parent that intends to give up control next year still has it now.",
           "followups": [
-            "What if the parent plans to sell the subsidiary?",
-            "Does a very different business excuse consolidation?",
-            "What does control presumed mean?"
+            "What happens in the accounts when control is lost?",
+            "At what ownership level is control presumed?",
+            "Can a company consolidate without majority ownership?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.majority-owned-not-consolidated.card-example.v1",
+          "id": "far-consolidated-financial-statements.majority-owned-not-consolidated.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. owns 90% of two companies.\n\nThe first files for bankruptcy, and a court must now approve its major decisions. Grizzly's votes no longer control it, so Grizzly **stops consolidating** it.\n\nThe second makes toys, while Grizzly sells building supplies, and Grizzly hopes to sell it next year. Neither fact takes away control: Grizzly still picks its board and sets its policies. It **stays in the consolidated statements** until it is sold, however different its business looks from the rest.",
+          "text": "Grizzly Inc. owns 90% of three companies:\n\n1. **Company A files for bankruptcy.** A court must approve its major decisions. Grizzly's votes no longer control it, so Grizzly **stops consolidating** it.\n2. **Company B makes toys, and Grizzly sells building supplies.** Grizzly also hopes to sell it next year. Neither fact takes away control. Grizzly still picks its board, so it **consolidates** B until the sale.\n3. **Company C is abroad.** Its government has blocked all payments out of the country and must approve C's prices, wages, and managers. The restrictions cast significant doubt on Grizzly's control, so Grizzly **does not consolidate** C.\n\n**Change one fact.** Suppose Company C's government only charged a 10% tax on dividends sent abroad. Grizzly would receive less from each dividend, but it would still choose C's managers and policies. A cost is not a loss of control, so Grizzly would consolidate C, including 100% of its assets and debts, with a 10% noncontrolling interest.",
           "followups": [
-            "What if the toy company lost money every year?",
-            "What if its government blocked dividend payments?",
-            "What percentage normally creates control?"
+            "What if Company B lost money every year?",
+            "How is Company B's 10% outside interest shown?",
+            "What if Grizzly owned 45% of Company B?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.majority-owned-not-consolidated.card-matters.v1",
+          "id": "far-consolidated-financial-statements.majority-owned-not-consolidated.card-matters.v2",
           "preset": "card-matters",
-          "text": "A group that goes on consolidating a company it no longer controls shows assets it cannot reach. Suppose $8 million of the group's cash sits in a country that will not let it out. A lender adding up the cash available to repay a loan would count money that will never arrive.\n\nThe rule has to be narrow, though, or it becomes an excuse. A parent with a failing subsidiary would love to call it \"different\" and leave out its losses and debts. Only a real loss of control removes a company from the statements, not embarrassment or a plan to sell.",
+          "text": "A group's statements should show what its managers can actually use. A subsidiary they cannot direct does not belong there, however many shares they hold.\n\nSuppose Koala Co. shows $12,000,000 of cash. Of that, $9,000,000 is held by a foreign subsidiary whose government has blocked all payments abroad and taken over its main decisions. Koala still consolidates it.\n\n- **Cash** Koala can reach is **overstated** by $9,000,000.\n- **A lender** sees $12,000,000 and accepts a $6,000,000 loan due next year as safe.\n- **At the due date,** Koala has $3,000,000 it can use, and the lender is short by half.\n\nThe exception has to stay narrow, because parents would like to use it. Suppose instead that a subsidiary owes $20,000,000 and loses money, and the parent leaves it out because it is \"a different line of business\". The group's debts and losses would shrink on paper. Investors would buy shares in a parent that looks healthy, and learn about the subsidiary when the parent has to rescue it. Only a real loss of control takes a company out of the statements.",
           "followups": [
-            "What happens when a parent loses control?",
-            "Does a large noncontrolling interest prevent consolidation?",
-            "Which entities are consolidated without majority ownership?"
+            "Does a plan to sell a subsidiary matter?",
+            "What does control presumed mean?",
+            "How are cash flows between group members treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.majority-owned-not-consolidated.card-plain": 1,
-        "far-consolidated-financial-statements.majority-owned-not-consolidated.card-example": 1,
-        "far-consolidated-financial-statements.majority-owned-not-consolidated.card-matters": 1
+        "far-consolidated-financial-statements.majority-owned-not-consolidated.card-example": 2,
+        "far-consolidated-financial-statements.majority-owned-not-consolidated.card-matters": 2,
+        "far-consolidated-financial-statements.majority-owned-not-consolidated.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "88b9f707831a",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.full-consolidation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent owns 80% of the shares, but it does not run 80% of the factory. It decides what every machine makes and where every dollar goes. So the consolidated statements show all of what it controls.\n\nThen they say who owns it. A fifth of the subsidiary's net assets belongs to other shareholders, and that is the noncontrolling interest. Those people are owners, not lenders. The company has not promised to pay them back on any date, so their share sits in equity beside the parent's.",
+          "id": "far-consolidated-financial-statements.full-consolidation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The parent controls the whole subsidiary, not 80% of each machine, so the statements include everything it controls and then say who owns it.\n\n**Step one: all of it goes in.** Every asset, liability, revenue, and expense of the subsidiary is added at 100%. If the subsidiary owes a bank $10,000,000, the group must find $10,000,000, not $8,000,000.\n\n**Step two: the outside share is shown.** The other owners have a claim on 20% of the subsidiary's net assets. That is the noncontrolling interest, reported in equity but apart from the parent's equity. The income statement also divides consolidated net income between the two groups of owners.\n\n**Why it is equity and not a liability.** The outside shareholders are owners. The company has not promised to repay them on any date, and they take their share of losses as well as profits. Their balance can even fall below zero.\n\n**Why it is not an expense.** Their share of income is included in consolidated net income. The line below it only divides the total.\n\n**What does not go in.** The subsidiary's own stockholders' equity is eliminated against the parent's investment account and the noncontrolling interest. Balances between the two companies are eliminated too, also at 100%.\n\nWrong choices on the exam offer 80% of the balances, or put the 20% between liabilities and equity. Both are old ideas that GAAP does not accept.",
           "followups": [
-            "How is the NCI's share of income shown?",
-            "What if the NCI balance turns negative?",
-            "Are intercompany balances also handled at 100%?"
+            "How is the noncontrolling interest's share of income computed?",
+            "What changes the noncontrolling interest balance each year?",
+            "What does the investment elimination do?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.full-consolidation.card-example.v1",
+          "id": "far-consolidated-financial-statements.full-consolidation.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. owns 80% of Cub Co. Cub has assets of $500,000, liabilities of $200,000, sales of $600,000, and expenses of $500,000. Its book amounts equal fair values, and there is no goodwill.\n\nKodiak adds in all $500,000 of assets, not $400,000, and all $200,000 of liabilities. The other owners' claim is 20% × ($500,000 - $200,000) = **$60,000**, shown in equity.\n\nAll $600,000 of sales and $500,000 of expenses go in too. Of the $100,000 of income they produce, 20% × $100,000 = **$20,000** is attributed to the noncontrolling interest.",
+          "text": "Kodiak Co. owns 80% of Panda Industries. Panda has assets of $500,000, liabilities of $200,000, sales of $600,000, and expenses of $500,000. Its book amounts equal fair values, there is no goodwill, and the two companies do not trade with each other.\n\n1. **Balance sheet.** Kodiak adds all $500,000 of assets and all $200,000 of liabilities.\n2. **Noncontrolling interest in equity.** 20% × ($500,000 - $200,000) = **$60,000**.\n3. **Income statement.** All $600,000 of sales and $500,000 of expenses go in, adding $100,000 to consolidated net income.\n4. **Attribution.** 20% × $100,000 = **$20,000** goes to the noncontrolling interest, and $80,000 to Kodiak.\n\n**Change one fact.** Suppose Kodiak owned 60%. The $500,000, $200,000, $600,000, and $500,000 would not change by a dollar, because Kodiak would still control all of Panda. Only the split would move: 40% × $300,000 = $120,000 in equity, and 40% × $100,000 = $40,000 of income for the noncontrolling interest.",
           "followups": [
-            "What if Cub also owed Kodiak money?",
-            "How would Cub's dividends change the $60,000?",
-            "What if Kodiak bought Cub in midyear?"
+            "What if Panda owed Kodiak $30,000?",
+            "What if Panda paid $10,000 of dividends?",
+            "What if Kodiak bought Panda on July 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.full-consolidation.card-matters.v1",
+          "id": "far-consolidated-financial-statements.full-consolidation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Bring in only 80%, and the group's sales and debts are both too small. If the subsidiary owes a bank $10 million, the group would show $8 million, yet the whole $10 million has to be repaid out of a business the parent controls. A lender would think there is less debt ahead of it than there is.\n\nCalling the other owners' share a liability is wrong in the opposite way. It adds a debt with no due date and no one entitled to collect it, which makes the group look more heavily borrowed than it is.",
+          "text": "A lender or investor needs to see the whole business that the parent runs. A percentage of it would show something that does not exist anywhere.\n\nSuppose Polar Inc. owns 80% of a subsidiary with $10,000,000 of bank debt and $15,000,000 of sales, and it includes only 80% of each.\n\n- **Debt** is **understated** by $2,000,000. The bank is owed all $10,000,000, out of a business that Polar controls.\n- **Sales** are $3,000,000 too low, so the group looks smaller than it is.\n- **The noncontrolling interest** is missing, so readers do not learn that anyone else owns part of the group.\n\nA new lender who sets a limit on the group's debt thinks there is $2,000,000 of room that has been used up already.\n\nShowing the outside interest as a liability misleads the other way. It adds a debt with no due date and nobody entitled to collect it. If the interest is $4,000,000, the group seems to owe that much more, and it could appear to have broken a loan limit when it has not. The bank might raise its rate, and Polar's shareholders would pay for a label.",
           "followups": [
-            "Where is the NCI shown within equity?",
-            "Does full consolidation change the parent's own income?",
-            "What is a controlling financial interest?"
+            "Can the noncontrolling interest be negative?",
+            "Where is the split of comprehensive income shown?",
+            "When is a majority-owned company left out?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.full-consolidation.card-plain": 1,
-        "far-consolidated-financial-statements.full-consolidation.card-example": 1,
-        "far-consolidated-financial-statements.full-consolidation.card-matters": 1
+        "far-consolidated-financial-statements.full-consolidation.card-example": 2,
+        "far-consolidated-financial-statements.full-consolidation.card-matters": 2,
+        "far-consolidated-financial-statements.full-consolidation.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "61969ac44479",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You cannot owe yourself money. If your left pocket borrows $40 from your right pocket, you are no richer and no deeper in debt. Seen as one company, Bear and Polar are in that position.\n\nWhy not remove just 70%? Because the statements have already added in **all** of Bear's receivables and **all** of Polar's payables. If all of it went in, all of it has to come out. The other 30% of Polar's shares belongs to outsiders, but they own part of Polar's equity, not part of this debt.",
+          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-detail.v2",
+          "preset": "card-detail",
+          "text": "All of it comes out, because all of it went in. The consolidated statements start by adding 100% of Bear's receivables and 100% of Polar's payables. The $40,000 is in both, and seen as one company the group owes that money to itself.\n\n**Why the 30% does not matter.** The outside shareholders own part of Polar's equity. They do not own part of this debt, and none of them owes or is owed any of the $40,000. Removing 70% would leave a $12,000 receivable that no outsider will ever pay.\n\n**Why income does not change.** The entry removes an asset and a liability of the same size. The same is true of intercompany interest or service fees: one member's revenue and the other's expense fall together.\n\n**What does change income.** Profit on goods or equipment sold within the group and not yet sold or used up. That profit has to be deferred. It is also eliminated at 100%, but if the subsidiary was the seller, the reduction is shared with the noncontrolling interest. So the ownership percentage can affect who bears an elimination, and never how much is eliminated.\n\n**Where the entry is made.** Only in the consolidation worksheet. Bear still has a real claim on Polar in its own books, and next year's worksheet starts again from both sets of books.\n\nOne wrong choice is $28,000, 70% of the balance.",
           "followups": [
-            "Why does net income stay the same?",
-            "Are intercompany loans treated the same way?",
-            "Is the entry recorded in either company's books?"
+            "What are the three kinds of consolidation eliminations?",
+            "How is an intercompany loan with interest eliminated?",
+            "Which intercompany profits are shared with the noncontrolling interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-example.v1",
+          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries owns 60% of Koala Co. During the year it charges Koala $25,000 of management fees, and $10,000 is still unpaid at year-end. Consolidation removes:\n\n- $25,000 from fee revenue and $25,000 from fee expense\n- $10,000 from receivables and $10,000 from payables\n\nNet income is unchanged, since revenue and expense fall by the same amount.\n\nRemoving only 60% would leave $10,000 of revenue the group \"earned\" from itself and a $4,000 receivable that no outsider will ever pay.",
+          "text": "Panda Industries owns 60% of Koala Co. During the year Panda charges Koala $25,000 of management fees, and $10,000 is still unpaid at year-end. The worksheet removes:\n\n1. **The fees,** in full:\n\n```journal\nDr. Management fee revenue (Panda)[r] 25,000\nCr. Management fee expense (Koala)[x] 25,000\n```\n\n2. **The unpaid part,** in full:\n\n```journal\nDr. Accounts payable (Koala)[l] 10,000\nCr. Accounts receivable (Panda)[a] 10,000\n```\n\n3. **Net income.** Revenue and expense both fall by $25,000, so it does not change.\n\nRemoving only 60% would leave $10,000 of revenue that the group \"earned\" from itself and a $4,000 receivable from no one.\n\n**Change one fact.** Suppose Koala had paid the whole $25,000 by year-end. The second entry would not be needed, because no balance is left. The first would still be made in full, since the revenue and the expense are still in the two income statements. Payment settles the balance, not the need to remove the transaction.",
           "followups": [
-            "Does the 40% NCI bear any of this?",
-            "What if Koala had sold goods to Panda?",
-            "What does the fee elimination entry look like?"
+            "Would the cash payment appear in the consolidated cash flows?",
+            "What if Koala had charged Panda the fee?",
+            "What if Panda had sold Koala goods instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-matters.v1",
+          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-matters.v2",
           "preset": "card-matters",
-          "text": "Remove only 70%, or $28,000, and $12,000 stays in both receivables and payables. The group then seems to have a customer who owes it $12,000 and a supplier it owes $12,000, and neither exists. A lender comparing short-term assets with short-term debts is working with made-up numbers.\n\nThe mistake is easy to miss, because net income is right and the balance sheet still balances. On a larger scale it matters more: a group whose members lend to each other could seem to do far more business than it does with the outside world.",
+          "text": "Consolidated statements are meant to show what the group owes to outsiders and is owed by them. Anything left over from inside is a made-up number.\n\nSuppose Kodiak Co. owns 75% of a subsidiary and has lent it $4,000,000. The worksheet removes 75%, or $3,000,000.\n\n- **Receivables and debt** are both **overstated** by $1,000,000.\n- **Net income** is right, and the balance sheet balances, so nothing draws attention to it.\n- **Interest** is left in too. At 6%, $60,000 of revenue and $60,000 of expense remain that no outsider paid or received.\n\nA bank that limits Kodiak's total debt sees $1,000,000 too much and may refuse a loan that the group could easily repay. A supplier making a quick check of short-term assets might make the opposite mistake and count the $1,000,000 as money coming in. No one will ever send it.\n\nThe problem grows with the group. In one with twenty companies that lend to one another all year, partial eliminations could fill both sides of the balance sheet with balances that exist only between its own offices.",
           "followups": [
-            "Which intercompany items do change net income?",
-            "What are the three kinds of eliminations?",
-            "How are intercompany interest and loans removed?"
+            "Do intercompany eliminations ever change net income?",
+            "Is the elimination recorded in the companies' own books?",
+            "How are intercompany bonds treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-elimination-percentage.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-example": 1,
-        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-matters": 1
+        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-example": 2,
+        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-matters": 2,
+        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-detail": 2
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "83a4a330e89e",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three quarters of this dividend never left the family. The subsidiary paid $30,000 to its parent, which is like moving cash from one drawer to another in the same house. Nothing happened as far as the group is concerned, so it is removed.\n\nThe other $10,000 really did leave. It went to the outside shareholders, who own a quarter of the subsidiary. They took some of their stake out in cash, so what the group shows as their stake gets smaller by $10,000. A payment to owners is not an expense, and receiving one from yourself is not income.",
-          "followups": [
-            "What did the parent record when it received $30,000?",
-            "Where does the $10,000 appear in cash flows?",
-            "What increases the NCI balance?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Split the dividend by ownership.** Parent: 75% × $40,000 = $30,000. Outside shareholders: 25% × $40,000 = $10,000.\n2. **Eliminate the parent's part.** The **$30,000** is removed against whatever the parent recorded: dividend income under the cost method, or a smaller investment account under the equity method.\n3. **Reduce the NCI.** The **$10,000** lowers the noncontrolling interest in equity.\n4. **Check income.** Nothing from the $40,000 remains in consolidated net income.\n\nThe slip is to leave the parent's $30,000 in dividend income. The subsidiary's profits are already in the statements, so its dividend would count them again.",
+          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The dividend goes to two kinds of owners, and only one of them is outside the group.\n\n**The parent's $30,000.** The cash moved from the subsidiary's bank account to the parent's. The group has the same cash as before, so the consolidated statements show nothing. What has to be removed depends on the parent's own books:\n\n- **Cost method:** the parent recorded dividend income, so the worksheet debits dividend income.\n- **Equity method:** the parent reduced its investment account, so the dividend is eliminated along with that account.\n\n**The outside owners' $10,000.** This cash did leave the group. It went to people who own a quarter of the subsidiary, so their claim on its net assets gets smaller. The noncontrolling interest balance falls by $10,000, and the payment is a financing outflow.\n\n**Why there is no income.** The subsidiary's profit is already in consolidated net income, sale by sale. A dividend only hands out profit that was counted before. Counting it again would report the same money twice.\n\n**What about retained earnings?** Consolidated retained earnings belongs to the parent's shareholders. It falls only for the dividends the parent itself declares, not for the subsidiary's.\n\nAn exam question may ask for the dividends reported in the consolidated statement of changes in equity. The answer has the parent's own dividends and the $10,000 to outside owners, and never the $30,000.",
           "followups": [
             "What if the subsidiary were wholly owned?",
-            "How does the full NCI rollforward work?",
-            "What does the elimination entry debit?"
+            "How does income change the noncontrolling interest balance?",
+            "Where do dividends to outside owners appear in cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Leave the $30,000 in as dividend income, and the group reports the same profit twice: once when the subsidiary earned it from customers, and again when it passed the cash upstairs. Net income is $30,000 too high. A parent could even raise its reported profit whenever it liked, by telling the subsidiary to pay a dividend.\n\nMiss the other part, and the noncontrolling interest is $10,000 too high. The outside owners would seem to have a larger stake in the subsidiary's net assets than what is left after they took their cash.",
+          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Split the dividend by ownership.** Parent: 75% × $40,000 = **$30,000**. Outside owners: 25% × $40,000 = **$10,000**.\n2. **Eliminate the parent's part.** The cash never left the group. Under the cost method, remove $30,000 from dividend income. Under the equity method, it comes out with the investment account.\n3. **Reduce the noncontrolling interest.** The outside owners took $10,000 of their claim in cash, so their balance falls by $10,000.\n4. **Check cash.** The group paid out $10,000 in all. That is the only amount in the consolidated statement of cash flows, under financing.\n5. **Check income.** Nothing from the $40,000 is left in consolidated net income.\n\nAn easy mistake is to leave the parent's $30,000 in income. Net income is then $30,000 too high, because the subsidiary's profit is already there. Another is to reduce the noncontrolling interest by the full $40,000, which takes $30,000 from owners who never received it.",
           "followups": [
-            "Do dividends change consolidated retained earnings?",
-            "How does the equity method record these dividends?",
-            "What happens to NCI if the subsidiary loses money?"
+            "What if the subsidiary had declared but not yet paid it?",
+            "What if the parent also paid $50,000 of dividends?",
+            "What is the full noncontrolling interest rollforward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-matters.v2",
+          "preset": "card-matters",
+          "text": "If a dividend from a subsidiary counted as income, a parent could raise its profit whenever it liked by asking for one.\n\nSuppose Bear Co. earns $400,000 by itself, and its 80%-owned subsidiary earns $200,000, all of it from customers. Consolidated net income is $600,000. In December Bear has the subsidiary pay a $150,000 dividend and leaves its $120,000 share in dividend income.\n\n- **Net income** is $720,000, **overstated** by $120,000.\n- **Customers** paid nothing extra. The same profit is there twice, once when it was earned and again when it was handed over.\n- **The noncontrolling interest** should fall by $30,000. If that is missed as well, the outside owners seem to have a claim on cash that is already in their pockets.\n\nAn investor sees 20% more profit than there was and pays a higher price for Bear's shares. The next year Bear needs an even larger dividend to keep up, and the subsidiary is slowly drained of cash. Its lenders carry that risk, while the group's income statement tells everyone that business has never been better.",
+          "followups": [
+            "How does the equity method treat dividends received?",
+            "Is the noncontrolling interest part of equity?",
+            "Which other intercompany items are eliminated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.subsidiary-dividends.card-plain": 1,
-        "far-consolidated-financial-statements.subsidiary-dividends.card-steps": 1,
-        "far-consolidated-financial-statements.subsidiary-dividends.card-matters": 1
+        "far-consolidated-financial-statements.subsidiary-dividends.card-steps": 3,
+        "far-consolidated-financial-statements.subsidiary-dividends.card-matters": 2,
+        "far-consolidated-financial-statements.subsidiary-dividends.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "b98c0ed18d27",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.parent-books-method.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A parent keeps a record of its subsidiary in its own books, and it can do so in a simple way, counting the dividends, or a fuller way, counting its share of the profits. That record is a summary, a kind of placeholder.\n\nWhen the consolidated statements are prepared, the placeholder is thrown out. In its place goes the real thing: every sale, cost, asset, and debt of the subsidiary. Since the same real numbers go in whichever placeholder came out, the result has to be the same.",
+          "id": "far-consolidated-financial-statements.parent-books-method.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Whatever the parent recorded about the subsidiary is taken out in the worksheet, so it cannot affect the result.\n\n**Two ways to keep the parent's books.** A parent may carry its subsidiary at cost and record dividends as income. Or it may use the equity method and record its share of the subsidiary's profit, after depreciation and amortization of the fair value adjustments made at the acquisition. Dividends then reduce the investment account.\n\n**What the worksheet does.** It removes the investment account and the income the parent recorded from the subsidiary. In their place it puts the real items: all of the subsidiary's assets, liabilities, revenues, and expenses. The entries differ, because they have different balances to remove, but the final amounts are the same.\n\n**A useful check.** Under the equity method, the parent's own net income equals consolidated net income attributable to the parent, as long as there are no intercompany profits to adjust for. If the two do not match, look for an error. The cost method has no such check.\n\n**Do not confuse two uses of the equity method.** For a 30% investment, it is the method in the published statements. For a subsidiary, it is only a way of keeping the parent's own books, because the published statements are consolidated.\n\nThe exam may say that the parent \"uses the cost method\" and wait for you to change the consolidated figure. The information matters only if the question asks for an elimination entry or for the parent's separate income.",
           "followups": [
-            "What does equity in the subsidiary's earnings include?",
-            "How do dividends affect each method?",
-            "Which parent income equals consolidated income to the parent?"
+            "What does the investment elimination replace?",
+            "Why are the subsidiary's dividends not consolidated income?",
+            "What happens if equity in earnings is not eliminated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.parent-books-method.card-example.v1",
+          "id": "far-consolidated-financial-statements.parent-books-method.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. owns 80% of Cub Co. and earns $200,000 on its own. Cub earns $50,000 and pays $20,000 of dividends. There are no fair value adjustments or intercompany sales.\n\n| | Cost | Equity |\n|---|---:|---:|\n| Grizzly's own operations | $200,000 | $200,000 |\n| From Cub, on Grizzly's books | $16,000 | $40,000 |\n| Removed in the worksheet | -$16,000 | -$40,000 |\n| Cub's full income added | $50,000 | $50,000 |\n| **Consolidated net income** | **$250,000** | **$250,000** |\n\nEither way, $10,000 goes to the noncontrolling interest and $240,000 to Grizzly.",
+          "text": "Grizzly Inc. owns 80% of Koala Co. and earns $200,000 on its own. Koala earns $50,000 and pays $20,000 of dividends. There are no fair value adjustments or intercompany sales.\n\n| | Cost | Equity |\n|---|---:|---:|\n| Grizzly's own operations | $200,000 | $200,000 |\n| From Koala, on Grizzly's books | $16,000 | $40,000 |\n| Removed in the worksheet | ($16,000) | ($40,000) |\n| All of Koala's income added | $50,000 | $50,000 |\n| **Consolidated net income** | **$250,000** | **$250,000** |\n\n1. **Cost.** Grizzly records its dividends: 80% × $20,000 = $16,000.\n2. **Equity.** It records its share of profit: 80% × $50,000 = $40,000.\n3. **Attribution.** Either way, 20% × $50,000 = $10,000 goes to the noncontrolling interest and $240,000 to Grizzly.\n\n**Change one fact.** Suppose Koala had paid no dividends. Under the cost method Grizzly would record nothing from Koala, and its own books would show $200,000, not $216,000. Consolidated net income would still be $250,000, because the worksheet adds what Koala earned, not what it paid out.",
           "followups": [
-            "Why does Grizzly's equity-method income match $240,000?",
-            "What if there were step-up depreciation?",
-            "What if Cub had paid no dividends?"
+            "Which method's parent income matches the $240,000?",
+            "What if step-up depreciation were $5,000?",
+            "How do the two methods change the investment account?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.parent-books-method.card-matters.v1",
+          "id": "far-consolidated-financial-statements.parent-books-method.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the method did change the result, a parent could raise or lower the group's profit by picking a different way to keep its own records. Investors would have to find out which one it used before they could compare it with anyone else.\n\nThe practical danger is forgetting to take the placeholder out. Leave a parent's $40,000 of equity in earnings in place and add the subsidiary's revenues and expenses as well, and the same profit is counted twice. Income is $40,000 too high, and the investment account still sits on the balance sheet beside the very assets it stands for.",
+          "text": "A group's results should come from its business, not from a choice in the parent's bookkeeping. Making both methods lead to the same place protects anyone who compares groups.\n\nSuppose Panda Industries keeps its books on the equity method. Its 80%-owned subsidiary earns $500,000, and Panda has recorded $400,000 of equity in earnings. The worksheet adds the subsidiary's revenues and expenses, but the $400,000 is not removed.\n\n- **Net income** is **overstated** by $400,000. The subsidiary's $500,000 is there, and so is Panda's share of the same profit.\n- **Assets** are too high as well, if the investment account stays on the balance sheet beside the factories and inventory it stands for.\n- **The entry in Panda's own books** was right. Only the consolidation is wrong, so an auditor checking those books alone finds nothing.\n\nAn investor pays a price based on $400,000 of income that was never earned. When a later worksheet is prepared correctly, profit seems to collapse, though the business has not changed. The investor sells at a loss, for a reason that has nothing to do with how either company was run.",
           "followups": [
-            "How is the investment account eliminated?",
-            "Does the worksheet change either company's books?",
-            "When is the equity method used without consolidation?"
+            "Which entries exist only in the consolidation worksheet?",
+            "When is the equity method used in published statements?",
+            "How do intercompany profits affect the parent's check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.parent-books-method.card-plain": 1,
-        "far-consolidated-financial-statements.parent-books-method.card-example": 1,
-        "far-consolidated-financial-statements.parent-books-method.card-matters": 1
+        "far-consolidated-financial-statements.parent-books-method.card-example": 2,
+        "far-consolidated-financial-statements.parent-books-method.card-matters": 2,
+        "far-consolidated-financial-statements.parent-books-method.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "041e4f5c4a8c",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Goods moved inside the family at a profit, and they have not reached a customer yet. The profit is premature, so it has to come out. The only question is whose books it is sitting in.\n\nIf the parent was the seller, it is in the parent's income, so the parent's owners give it up. If the subsidiary was the seller, it is in the subsidiary's income. Part of that income belongs to the subsidiary's outside shareholders, so they give up their part as well. The total removed is the same. Only the split is different.",
+          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The unrealized profit is taken from whoever recorded it, and the direction of the sale tells you who that was.\n\n**Downstream: parent to subsidiary.** The profit is in the parent's own income. The outside shareholders own part of the subsidiary, not of the parent, so none of the profit was ever theirs. The parent's owners give up all of it, and the noncontrolling interest's share of income is not touched.\n\n**Upstream: subsidiary to parent.** The profit is in the subsidiary's income, and the outside shareholders own part of that. Their share is computed after the unrealized profit is removed, so they give up their percentage of it.\n\n**What the direction does not change.** The entries, the amount eliminated, and consolidated net income. The full unrealized profit comes out either way.\n\n**The next year.** When the goods are sold to a customer, the profit is earned. It goes back to those who gave it up: all to the parent if downstream, and shared if upstream.\n\n**Beyond inventory.** The same rule covers land and equipment. For equipment sold upstream, the noncontrolling interest shares in the gain removed and in the part realized each year.\n\n**How to keep the names straight.** Picture the parent at the top of a stream. Goods floating down go to the subsidiary. In a question, find the seller first. If the seller is the parent, ignore the profit when computing the noncontrolling interest's share. If it is the subsidiary, subtract it first.",
           "followups": [
-            "When is the unrealized profit finally earned?",
-            "Is the same rule used for equipment sales?",
-            "Does the direction change consolidated net income?"
+            "How is unrealized profit computed from a markup?",
+            "What entry removes the unrealized profit?",
+            "What else adjusts the noncontrolling interest's share of income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-example.v1",
+          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. owns 70% of Koala Co. At year-end, $10,000 of intercompany profit is still in inventory. Koala reports net income of $100,000, with no other adjustments.\n\n- **Polar sold the goods (downstream).** The NCI's share stays at 30% × $100,000 = $30,000. Polar's share absorbs the whole $10,000.\n- **Koala sold the goods (upstream).** Koala's income is cut to $90,000, so the NCI's share is 30% × $90,000 = $27,000. The $10,000 is shared: $3,000 by the NCI and $7,000 by Polar.\n\nConsolidated net income falls by $10,000 in both cases.",
+          "text": "Polar Inc. owns 70% of Koala Co. At year-end, $10,000 of intercompany profit is still in inventory. Polar earns $300,000 by itself, and Koala reports net income of $100,000. There are no other adjustments.\n\n1. **Consolidated net income, either way.** $300,000 + $100,000 - $10,000 = **$390,000**.\n2. **If Polar was the seller (downstream).** The noncontrolling interest gets 30% × $100,000 = **$30,000**, and Polar gets $360,000. Polar bears all $10,000.\n3. **If Koala was the seller (upstream).** Koala's income is first reduced to $90,000. The noncontrolling interest gets 30% × $90,000 = **$27,000**, and Polar gets $363,000. They bear $3,000 and $7,000.\n\n**Change one fact.** Suppose the goods are sold to customers the next year, when Koala again reports $100,000 and nothing new is left in inventory. The $10,000 is now earned. If the sale was upstream, Koala's adjusted income is $110,000, and the noncontrolling interest gets 30% × $110,000 = $33,000. If it was downstream, it gets $30,000 again.",
           "followups": [
-            "What happens next year when the goods are sold?",
-            "What entry removes the $10,000?",
-            "What if Koala were wholly owned?"
+            "What if Koala were wholly owned?",
+            "What if the goods had all been sold by year-end?",
+            "How would the same rule work for equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-matters.v2",
+          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-matters.v3",
           "preset": "card-matters",
-          "text": "The consolidated total is right even if you get the direction wrong, so nothing on the face of the statements gives the error away. It hides in the split. Treat a $10,000 upstream profit as downstream with a 30% NCI, and the outside owners are credited with $3,000 too much and the parent's owners with $3,000 too little.\n\nThat second figure is the one the parent's stockholders care about, because earnings per share is built on it. The balance of the noncontrolling interest is off as well, and a price to buy those owners out may be worked out from it.",
+          "text": "The direction moves income between two sets of owners without changing any total, so a mistake can go unseen for a long time.\n\nSuppose Kodiak Co. owns 60% of a subsidiary that reports net income of $1,000,000. At year-end, $200,000 of the subsidiary's profit is on goods still in Kodiak's warehouse. The sale was upstream, but the accountant treats it as downstream.\n\n- **Outside owners** are credited with 40% × $1,000,000 = $400,000. The right figure is 40% × $800,000 = $320,000.\n- **Kodiak's owners** are shown $80,000 too little.\n- **Consolidated net income** is right, so the statement looks fine.\n\nKodiak has 100,000 shares, so its earnings per share are $0.80 too low. Some shareholders sell at a price that reflects weaker earnings than Kodiak had.\n\nThe outside owners' balance in equity is $80,000 too high as well. If Kodiak then offers to buy them out at a price based on that balance, it pays for profit that no customer has paid yet. The outsiders gain what Kodiak's shareholders lose, and all because someone did not ask who the seller was.",
           "followups": [
-            "Which other items adjust the NCI's income share?",
-            "How does EPS use income attributable to the parent?",
-            "When is the unrealized profit finally recognized?"
+            "When is the deferred profit finally recognized?",
+            "How does earnings per share use the parent's share of income?",
+            "Why does the elimination amount ignore ownership percentages?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.upstream-vs-downstream.card-plain": 1,
-        "far-consolidated-financial-statements.upstream-vs-downstream.card-example": 1,
-        "far-consolidated-financial-statements.upstream-vs-downstream.card-matters": 2
+        "far-consolidated-financial-statements.upstream-vs-downstream.card-example": 2,
+        "far-consolidated-financial-statements.upstream-vs-downstream.card-matters": 3,
+        "far-consolidated-financial-statements.upstream-vs-downstream.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "84bfe1810ce7",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two things need undoing. First, the \"sale\" itself. The parent sold to its own subsidiary, so for the group no customer was involved. The parent's $120,000 of sales and the subsidiary's $120,000 of purchase cost both come out.\n\nSecond, the price tag on what is left. The subsidiary still has 30% of the goods and carries them at the marked-up price. The group really paid less. The extra $9,000 is profit that no customer has paid for, so inventory is brought back down to what the goods cost the group.",
+          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two entries undo two different things: a sale that was not a sale to anyone outside, and a price on the goods that the group never paid.\n\n**Entry 1: the sale, $120,000.** The parent recorded sales of $120,000. The subsidiary recorded a cost of $120,000 for the same goods, partly in cost of goods sold and partly in inventory. The entry takes the full price out of both sales and cost of goods sold, as if every item had been resold.\n\n**Entry 2: the profit still on the shelf, $9,000.** Not every item was resold. Entry 1 took too much out of cost of goods sold for the 30% on hand, and the inventory is still at the marked-up price. Entry 2 fixes both. It adds $9,000 to cost of goods sold and cuts inventory to what the group paid.\n\n**What is left.** Sales to customers, the original cost of the goods they bought, and inventory at $27,000, which is 30% of $90,000. The group keeps $21,000 of the parent's profit, on the 70% that went to customers.\n\n**What direction changes.** This sale is downstream, so the parent's owners bear the whole $9,000. If the subsidiary had been the seller, the entries would be the same and the noncontrolling interest would share it.\n\nThe trap is to combine the two and lose a piece. Sales fall by $120,000, but cost of goods sold falls by a net $111,000. A question may ask for either figure.",
           "followups": [
             "What happens to the $9,000 next year?",
-            "What if the subsidiary had resold everything?",
-            "What if the subsidiary had been the seller?"
+            "What if every item had been resold by year-end?",
+            "How do I find the profit from a markup percentage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps.v1",
+          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the sale.** Take the full $120,000 out of sales and out of cost of goods sold.\n2. **Find the profit on the whole shipment.** $120,000 - $90,000 = $30,000.\n3. **Find the part not yet earned.** 30% of the goods are still on hand: 30% × $30,000 = **$9,000**.\n4. **Remove it.** Debit Cost of Goods Sold and credit Inventory for $9,000.\n5. **Check the inventory.** The subsidiary shows 30% × $120,000 = $36,000. Less $9,000, that is $27,000, which is 30% of the $90,000 cost.\n\nThe slip is to defer the whole $30,000. The profit on the 70% that customers bought has been earned.",
+          "text": "1. **Remove the sale.** No outside customer was involved, so take the full **$120,000** out of sales and out of cost of goods sold.\n2. **Find the profit on the whole shipment.** $120,000 - $90,000 = $30,000.\n3. **Find the part not yet earned.** 30% of the goods are still on hand: 30% × $30,000 = **$9,000**.\n4. **Remove it.** Debit Cost of goods sold, which lowers income, and credit Inventory, for $9,000.\n5. **Check the inventory.** The subsidiary shows 30% × $120,000 = $36,000. Less $9,000, that is $27,000, which equals 30% of the $90,000 original cost.\n\nAn easy mistake is to defer the whole $30,000. Income would then be $21,000 too low, because the profit on the 70% that customers bought has been earned. Another is to take 30% of the $120,000 price, $36,000, which would remove the goods themselves and not just the profit in them.",
           "followups": [
-            "What is the net change in cost of goods sold?",
-            "How much of the profit is left in income?",
-            "What if only the markup percentage were given?"
+            "What if 50% of the goods were still on hand?",
+            "What if the goods had been sold at a loss?",
+            "What if the subsidiary had sold these goods to the parent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-matters.v1",
+          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skip the second entry, and a parent could create profit whenever it wanted. Ship a warehouse full of goods to the subsidiary on December 30 at a high price, and income goes up, though no customer has bought anything. Here inventory and income would each be $9,000 too high.\n\nSkip the first, and profit is right but the group looks bigger than it is, with $120,000 of sales that never reached the outside world. An investor following sales growth, or a lender counting inventory as security, needs figures that only outside customers can change.",
+          "text": "Without these entries, a group could create sales and profit by moving boxes between its own buildings.\n\nSuppose Grizzly Inc. is $300,000 short of its profit target on December 30. It ships goods that cost $500,000 to its subsidiary for $800,000. No customer has bought anything.\n\n- **Sales** are **overstated** by $800,000 if the first entry is skipped.\n- **Inventory** is $800,000, when the group paid $500,000. If the second entry is skipped, inventory and income are both too high by $300,000.\n- **The target** is met, exactly.\n\nA lender whose loan is secured by inventory believes that it is covered for $800,000. If Grizzly fails, the goods will bring what goods like that usually bring, not the price that one part of Grizzly charged another. An investor who bought on the news of a good quarter paid for a delivery truck's trip.\n\nThe next year starts with a hole. The subsidiary has to sell goods at a \"cost\" of $800,000, its margin disappears, and Grizzly needs an even bigger shipment in December to hide it.",
           "followups": [
-            "Why is the elimination made at 100%?",
-            "Does this change the NCI's share of income?",
-            "How is profit in beginning inventory handled?"
+            "Why are the eliminations made at 100%?",
+            "When does the group finally earn the deferred profit?",
+            "Do these entries appear in either company's books?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-inventory-entries.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps": 1,
-        "far-consolidated-financial-statements.intercompany-inventory-entries.card-matters": 1
+        "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps": 3,
+        "far-consolidated-financial-statements.intercompany-inventory-entries.card-matters": 2,
+        "far-consolidated-financial-statements.intercompany-inventory-entries.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "bcd529743b2d",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "These goods were sold twice on paper: once by the parent to its subsidiary, and once by the subsidiary to a real customer. Only the second sale brought money into the group, so only that one should count.\n\nThe first sale left two marks. The parent recorded $50,000 of sales, and the subsidiary, when it resold the goods, recorded the same $50,000 as its cost. Take out both, and what is left is one sale to a customer and one true cost, the amount the parent first paid.",
+          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The same goods were sold twice on paper, and only the second sale brought in money from outside. The group should show one sale and one cost.\n\n**Where the $50,000 is.** The parent recorded $50,000 of sales. The subsidiary recorded $50,000 as the cost of the goods it then resold. The parent's own cost, what the group really paid, is in the parent's $600,000 and stays there. The subsidiary's price to the customer is in its $400,000 and stays too.\n\n**Why both fall by the same amount.** Everything was resold, so the full $50,000 reached the subsidiary's cost of goods sold. Taking equal amounts from sales and from cost leaves gross profit at $450,000.\n\n**If some goods were still on hand.** You would still take $50,000 from both, then add the unrealized profit to cost of goods sold. Suppose the parent had made $15,000 on the shipment and one-fifth was unsold. Cost of goods sold would be $800,000 + $3,000 = $803,000, and gross profit $447,000.\n\n**What does not matter here.** The parent's percentage of ownership, since the elimination is at 100%, and the direction of the sale, since no unrealized profit is left. The parent's markup does not matter either, because every item was resold.\n\nAn exam question may ask for just one of the two totals. The words to look for are \"all resold\" or \"still in ending inventory\". They decide whether there is a second adjustment to cost of goods sold.",
           "followups": [
-            "What if some goods were still in inventory?",
-            "What if the subsidiary had sold to the parent?",
-            "Why does gross profit stay the same?"
+            "Who bears the unrealized profit when goods are unsold?",
+            "How do I find unrealized profit from a markup?",
+            "What if the subsidiary was acquired in midyear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps.v1",
+          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the sales.** $900,000 + $400,000 = $1,300,000.\n2. **Take out the intercompany sale.** $1,300,000 - $50,000 = **$1,250,000**.\n3. **Add the costs.** $600,000 + $250,000 = $850,000.\n4. **Take out the same amount.** $850,000 - $50,000 = **$800,000**.\n5. **Check gross profit.** Before: $1,300,000 - $850,000 = $450,000. After: $1,250,000 - $800,000 = $450,000.\n\nThe slip is to take the $50,000 out of sales alone, which cuts gross profit to $400,000. No unrealized profit has to be removed, because every item has been resold.",
+          "text": "1. **Add the sales.** $900,000 + $400,000 = $1,300,000.\n2. **Take out the sale inside the group.** No customer made it: $1,300,000 - $50,000 = **$1,250,000**.\n3. **Add the costs.** $600,000 + $250,000 = $850,000.\n4. **Take out the same $50,000.** It is the price the subsidiary paid the parent, not a cost paid to outsiders: $850,000 - $50,000 = **$800,000**.\n5. **Look for unsold goods.** There are none, so no profit has to be deferred.\n6. **Check gross profit.** Before: $1,300,000 - $850,000 = $450,000. After: $1,250,000 - $800,000 = $450,000.\n\nAn easy mistake is to take the $50,000 out of sales alone, which leaves cost of goods sold at $850,000 and cuts gross profit to $400,000. A second is to remove the parent's original cost from cost of goods sold. That cost is real, because the group paid it to an outside supplier.",
           "followups": [
-            "What if 20% of the goods were unsold?",
-            "Does the parent's cost for the goods matter?",
-            "What elimination entry does this?"
+            "What if 20% of the goods were still on hand?",
+            "What single entry makes this elimination?",
+            "What if the subsidiary had sold to the parent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-matters.v1",
+          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors treat sales as the measure of how much a company does with the world outside. Leave the $50,000 in, and the group reports $1,300,000 when customers paid $1,250,000. The more the members trade with each other, the bigger the group would look, without one more customer.\n\nThe margin suffers too. $450,000 of gross profit is 36% of the correct sales, but only about 34.6% of the inflated figure. So the group would look larger and less profitable than it is, both at once, while net income gave no hint of a problem.",
+          "text": "Sales are the usual measure of how much a business does with the outside world. If trades inside the group counted, a company could grow without a single new customer.\n\nSuppose Polar Inc. splits its factory and its shops into two companies. The factory sells everything to the shops for $6,000,000, and the shops sell it to customers for $10,000,000. Polar reports both.\n\n- **Sales** are $16,000,000, **overstated** by $6,000,000. Customers paid $10,000,000, the same as before the split.\n- **Gross profit** is right, say $4,000,000.\n- **The margin** looks like 25%, when it is really 40%.\n\nAn investor who cares about growth sees sales up by 60% in one year and pays for it. Another, who compares margins, sees Polar fall behind its rivals and sells. Both are wrong, and in opposite directions, because of the same missing entry.\n\nNet income gives no hint, since it is correct in every version. A lender whose agreement sets a minimum for sales would be watching a number that Polar could raise at will, by passing goods through one more company on the way to the customer.",
           "followups": [
-            "Which error would change net income?",
-            "Are intercompany service fees removed as well?",
-            "How does midyear acquisition affect these totals?"
+            "Which intercompany errors do change net income?",
+            "Are intercompany service fees removed in the same way?",
+            "What is included for a subsidiary bought during the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-plain": 1,
-        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps": 1,
-        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-matters": 1
+        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps": 3,
+        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-matters": 2,
+        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "7136682120be",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Last year, one member of the group sold goods to another at a profit, and the goods were still on the shelf in December. The group put that profit on hold, since no customer had paid for it.\n\nThis year a customer bought them, so the hold comes off. It shows up as a lower cost of goods sold. The member that resold the goods counted their marked-up price as its cost, but the group originally paid less. Bringing the cost down to what the group really paid lets the waiting profit through.",
+          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Profit in beginning inventory was put on hold last year, and this year it is earned. It reaches income through a lower cost of goods sold.\n\n**What happened last year.** One member of the group sold goods to another at a profit, and they were unsold in December. The worksheet removed the profit from inventory and from income.\n\n**What happens this year.** The goods go to a customer. The member that sells them records its own cost, which is the marked-up price inside the group. The group paid less, so cost of goods sold in the combined figures is too high by the old profit. Taking it out lets the profit through.\n\n**Why an entry is needed every year.** The worksheet starts from the two companies' own books, and neither has a record of last year's deferral. The other side of the entry goes to the seller's beginning retained earnings, which still includes the profit, or to the investment account if the parent uses the equity method.\n\n**Both ends together.** Subtract the profit in beginning inventory and add the profit in ending inventory.\n\n**Who gets the released profit.** Whoever gave it up. For a downstream sale, the parent. For an upstream sale, the parent and the noncontrolling interest, in proportion to ownership.\n\nAn exam question may test the sign. Remember that beginning inventory flows into cost of goods sold. Inventory that was too high at the start makes the cost too high, so you subtract.",
           "followups": [
+            "What if the goods are still unsold at this year-end?",
             "Which entry deferred the profit last year?",
-            "What if the goods are still unsold this year?",
-            "Does the NCI share in the released profit?"
+            "How does this affect the noncontrolling interest's share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-example.v1",
+          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. buys goods from its parent, Grizzly Inc. Cub's beginning inventory holds $4,000 of Grizzly's profit, and its ending inventory holds $7,000. After removing the intercompany sales, cost of goods sold is $500,000.\n\n- Beginning profit, now earned: -$4,000\n- Ending profit, not yet earned: +$7,000\n\nConsolidated cost of goods sold is $500,000 - $4,000 + $7,000 = **$503,000**.\n\nCompared with doing nothing, income is $3,000 lower this year, because more profit is waiting on the shelf at the end than at the start.",
+          "text": "Koala Co. buys goods from its parent, Grizzly Inc. In Year 2, Koala's beginning inventory holds $4,000 of Grizzly's profit, and its ending inventory holds $7,000. After the intercompany sales are removed, cost of goods sold is $500,000.\n\n1. **Beginning profit.** Those goods were sold to customers in Year 2, so the profit is earned: subtract $4,000.\n2. **Ending profit.** Those goods are unsold, so the profit is deferred: add $7,000.\n3. **Consolidated cost of goods sold.** $500,000 - $4,000 + $7,000 = **$503,000**.\n4. **Effect on Year 2 income.** $3,000 lower than with no adjustments, because more profit is waiting at the end than at the start.\n\n**Change one fact.** Suppose Koala stopped buying from Grizzly, and nothing from Grizzly was left at the end of Year 2. There would be no ending profit to defer. Cost of goods sold would be $500,000 - $4,000 = $496,000, and Year 2 income would be $4,000 higher than the unadjusted figure. The profit held back in Year 1 would be fully released.",
           "followups": [
-            "What if both inventories held the same profit?",
-            "What happens to the $7,000 next year?",
-            "How would an upstream sale change this?"
+            "What if both inventories held $5,000 of profit?",
+            "What would Year 3 look like with the $7,000?",
+            "What if Koala had sold the goods to Grizzly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters.v2",
+          "id": "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters.v3",
           "preset": "card-matters",
-          "text": "Skip this step and last year's deferred profit is lost: it was removed then and never put back, so cost of goods sold is overstated. It is easy to forget because neither company's books show it.",
+          "text": "Deferring a profit only makes sense if it is reported when it is earned. The step for beginning inventory is what brings it back.\n\nSuppose Panda Industries deferred $200,000 of intercompany profit at the end of Year 1. The goods are sold to customers in Year 2, but nobody makes the adjustment.\n\n- **Cost of goods sold** in Year 2 is **overstated** by $200,000.\n- **Net income** is **understated** by the same amount.\n- **Over the two years,** Panda reports $200,000 less than it earned. The profit was taken out of Year 1 and never put into Year 2.\n\nManagers whose bonus depends on Year 2 income lose pay that they earned. Shareholders who sell after the weak report get too low a price for their shares. If the sale was upstream, the outside owners of the subsidiary lose their part too.\n\nThe error is easy to make, because neither company's books mention the $200,000. It exists only in last year's worksheet. A new accountant who starts from this year's trial balances has no reason to look for it, which is why groups keep a list of deferred profits and carry it forward from year to year.",
           "followups": [
-            "What is unrealized profit?",
-            "Why is the profit deferred in the first place?",
-            "How is the profit worked out from a markup?"
+            "What is unrealized intercompany profit?",
+            "Why was the profit deferred in Year 1?",
+            "How is a gain on equipment released over time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.profit-in-beginning-inventory.card-plain": 1,
-        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-example": 1,
-        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters": 2
+        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-example": 2,
+        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-matters": 3,
+        "far-consolidated-financial-statements.profit-in-beginning-inventory.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "ab3f3339f56d",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.markup-on-cost.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Always ask: 20% of what? Here it is 20% of what the goods **cost** the subsidiary. Something that cost $100 is sold for $120. The $20 of profit is a fifth of the cost, but only a sixth of the $120 price.\n\nThe parent's shelves are valued at the price it paid, so the $60,000 is the bigger number, with cost and profit both inside it. A sixth of it is profit, $10,000, and the other $50,000 is what the goods really cost the group.",
+          "id": "far-consolidated-financial-statements.markup-on-cost.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A percentage means nothing until you know what it is a percentage of. Here it is 20% of what the goods cost the subsidiary.\n\n**From cost to price.** Goods that cost $100 sell for $120. The $20 of profit is 20/100 of the cost, but only 20/120 of the price, one-sixth.\n\n**Why the price is the base you need.** The parent is the buyer, and its inventory is recorded at what it paid. So the $60,000 already includes the profit. To find the profit inside it, use the profit's share of the price: $60,000 × 20/120 = $10,000. The other $50,000 is the cost to the group, and it is what the consolidated balance sheet shows.\n\n**When the percentage is a gross margin.** A gross margin, or gross profit rate, is already a share of the selling price. Multiply directly: $60,000 × 20% = $12,000. The formula is not needed.\n\n**Which one is it?** Look at the wording:\n\n- \"Markup of 20% on cost\" or \"at 120% of cost\": use 20/120.\n- \"Gross margin of 20%\", \"gross profit rate\", or \"20% of selling price\": use 20%.\n\n**What to do with the $10,000.** Debit Cost of goods sold and credit Inventory. The subsidiary was the seller, so this is an upstream sale, and the noncontrolling interest bears its share.\n\nIf the question gives the inventory at the seller's cost instead of at the transfer price, multiply that by 20% directly, because then cost is the base.",
           "followups": [
-            "What is a gross margin on sales?",
-            "Who bears this elimination, the parent or both?",
-            "What share of the price is a 50% markup?"
+            "What share of the price is a 50% markup on cost?",
+            "When does the group earn this $10,000?",
+            "How does an upstream sale change the noncontrolling interest's income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.markup-on-cost.card-steps.v1",
+          "id": "far-consolidated-financial-statements.markup-on-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Restate the markup as a share of the price.** 20% ÷ (1 + 20%) = 20/120, or 1/6.\n2. **Apply it to the inventory at the selling price.** $60,000 × 20/120 = **$10,000**.\n3. **Check by going forward.** The cost is $60,000 - $10,000 = $50,000, and $50,000 × 20% = $10,000 of markup, which brings it back to $60,000.\n\nThe slip is to take 20% of the $60,000, which gives $12,000. That would leave a cost of $48,000, and a 20% markup on $48,000 gives a price of only $57,600, not $60,000. The check shows the error at once.",
+          "text": "1. **Name the base.** \"Markup on cost\" means that the profit is 20% of the seller's cost.\n2. **Restate it as a share of the price.** The inventory is at the selling price, so you need a percentage of that: 20% ÷ (1 + 20%) = 20/120, or one-sixth.\n3. **Apply it.** $60,000 × 20/120 = **$10,000** of unrealized profit.\n4. **Find the group's cost.** $60,000 - $10,000 = $50,000, the inventory in the consolidated balance sheet.\n5. **Check by going forward.** $50,000 × 20% = $10,000 of markup, and $50,000 + $10,000 = $60,000.\n\nAn easy mistake is to take 20% of $60,000, which gives $12,000. It leaves a cost of $48,000. A 20% markup on $48,000 gives a price of $57,600, not $60,000, so the check in step 5 exposes the error at once.",
           "followups": [
-            "What if the markup were 25%?",
-            "What entry removes the $10,000?",
-            "What if the goods were sold downstream?"
+            "What if the markup were 25% on cost?",
+            "What if only half of these goods were unsold?",
+            "What entry removes the $10,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.markup-on-cost.card-matters.v2",
+          "id": "far-consolidated-financial-statements.markup-on-cost.card-matters.v3",
           "preset": "card-matters",
-          "text": "Use $12,000, and the group's inventory is reported at $48,000 when it paid $50,000 for the goods. Income is $2,000 too low this year and $2,000 too high next year, when the goods are sold.\n\nThe outside shareholders of the subsidiary are affected too, because their income is reduced by their part of whatever is removed. The bigger the markup, the wider the gap. At a 100% markup, half of the price is profit, but someone who applies 100% to the inventory would wipe it off the balance sheet altogether.",
+          "text": "Using the wrong base takes out the wrong amount of profit, and the error comes back with the opposite sign a year later.\n\nSuppose Bear Co. holds $3,000,000 of goods bought from its 70%-owned subsidiary at a markup of 50% on cost. The profit inside is $3,000,000 × 50/150 = $1,000,000. The accountant takes 50% of the inventory, $1,500,000.\n\n- **Inventory** is $1,500,000 instead of $2,000,000, **understated** by $500,000.\n- **Income** this year is understated by $500,000. Next year, when the goods are sold, it is overstated by the same amount.\n- **The outside owners** are shown $150,000 too little this year (30% × $500,000).\n\nAn outside owner who sells its stake after the weak year gives up part of the value. The buyer collects the rebound. Bear's own shareholders see profits jump the next year and may think that a new strategy is working.\n\nThe size of the error grows with the markup. At a markup of 100% on cost, half of the price is profit. Someone who applied 100% would remove the whole inventory from the balance sheet, and that at least would be hard to miss.",
           "followups": [
-            "How do I tell markup from gross margin?",
-            "When is this profit finally recognized?",
-            "What if the parent were the seller instead?"
+            "How do I tell a markup from a gross margin?",
+            "Which direction of sale affects the outside owners?",
+            "How is this profit released next year?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.markup-on-cost.card-plain": 1,
-        "far-consolidated-financial-statements.markup-on-cost.card-steps": 1,
-        "far-consolidated-financial-statements.markup-on-cost.card-matters": 2
+        "far-consolidated-financial-statements.markup-on-cost.card-steps": 3,
+        "far-consolidated-financial-statements.markup-on-cost.card-matters": 3,
+        "far-consolidated-financial-statements.markup-on-cost.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "8343fcac558b",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.intercompany-land.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If you sell your land to your brother for more than you paid, you may feel richer, but the family is not. It owns the same land. The family is better off only when a stranger pays more for it.\n\nThe group is the family here. It bought the land for $70,000, and that figure stays, whatever its members charge each other. In Year 4 an outsider pays $110,000. The whole climb, from $70,000 to $110,000, becomes real at that moment, so all $40,000 is reported then.",
-          "followups": [
-            "What do the worksheets for Years 2 and 3 do?",
-            "What gain does the subsidiary record itself?",
-            "How does equipment differ from land here?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-consolidated-financial-statements.intercompany-land.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Year 1: remove the inside gain.** $95,000 - $70,000 = $25,000 comes out of income, and the land goes back to $70,000.\n2. **Years 2 and 3: keep it there.** No gain, and the land stays at $70,000 in the consolidated balance sheet.\n3. **Year 4: start from the subsidiary's gain.** Its books show $110,000 - $95,000 = $15,000.\n4. **Add the gain that was waiting.** $15,000 + $25,000 = **$40,000**.\n5. **Check.** Outside price less original cost: $110,000 - $70,000 = $40,000.\n\nThe slip is to report only the subsidiary's $15,000. The $25,000 held back in Year 1 would then never be reported by the group.",
+          "id": "far-consolidated-financial-statements.intercompany-land.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group gains only when an outsider pays, and then it gains the whole difference between that price and what the group first paid.\n\n**Year 1.** The parent records a $25,000 gain. The group still has the same land, and no outsider has paid anything. The worksheet removes the gain and brings the land back to $70,000.\n\n**Years 2 and 3.** The subsidiary's books still say $95,000, and the parent's retained earnings still include the $25,000. So the worksheet repeats the correction each year. It credits Land for $25,000 and charges the seller's beginning retained earnings, or the investment account if the parent uses the equity method. No income is affected.\n\n**Year 4.** The subsidiary sells for $110,000 and records $110,000 - $95,000 = $15,000. The $25,000 that was waiting is now earned too, so the group reports $40,000.\n\n**Why land is simpler than equipment.** Land is not depreciated, so none of the gain is released while the group holds it. With equipment, a part is released each year as the group uses it.\n\n**If the inside sale had been at a loss.** The loss would be eliminated in the same way, and the land would stay at $70,000.\n\n**If the subsidiary had been the seller.** The totals would be the same, and the noncontrolling interest would share in both the elimination in Year 1 and the gain in Year 4.\n\nQuestions may ask about Year 2 or 3, where the answers are no gain and land of $70,000.",
           "followups": [
             "What entry eliminates the gain in Year 1?",
+            "How does the group release a gain on equipment?",
+            "What does the subsidiary record in its own books in Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-consolidated-financial-statements.intercompany-land.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Year 1: find the inside gain.** $95,000 - $70,000 = **$25,000**. No outsider paid it, so remove it from income.\n2. **Reset the land.** $95,000 - $25,000 = $70,000, the group's original cost.\n3. **Years 2 and 3: hold it there.** Consolidated gain is $0 and the land stays at $70,000.\n4. **Year 4: start with the subsidiary's gain.** Its books show $110,000 - $95,000 = $15,000.\n5. **Add the gain that was waiting.** The land has left the group, so the $25,000 is earned: $15,000 + $25,000 = **$40,000**.\n6. **Check.** Outside price less original cost: $110,000 - $70,000 = $40,000.\n\nAn easy mistake is to report only the subsidiary's $15,000 in Year 4. The $25,000 removed in Year 1 would then never appear in any year. Another is to report $25,000 in Year 1 and $15,000 in Year 4. The total is right, but the first part comes three years too early.",
+          "followups": [
             "What if the outsider had paid only $80,000?",
+            "What if the land were never sold outside?",
             "Which account is charged in Years 2 and 3?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-land.card-matters.v1",
+          "id": "far-consolidated-financial-statements.intercompany-land.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the elimination, a group could make its own profits. Sell the same field from one member to another each December at a higher price, and every year shows a gain. Nobody outside has paid a cent.\n\nIn this case, Year 1 income and the land would each be $25,000 too high, and Year 4's gain would be $25,000 too low. An investor would credit managers with a good Year 1 and see little in Year 4, when the real sale took place. A lender holding the land as security would see it valued at a price that no outside buyer had agreed to.",
+          "text": "Land inside a group can change hands as often as the group likes, at any price it likes. Only the elimination stops those prices from turning into profit.\n\nSuppose Kodiak Co. has a poor year and earns $100,000. In December it sells a field that cost $400,000 to its subsidiary for $1,000,000.\n\n- **Net income** would be $700,000 without the elimination, **overstated** by $600,000.\n- **Land** would be $1,000,000, overstated by the same amount.\n- **Cash** in the group has not changed, because the subsidiary paid the parent.\n\nA bank asked for a loan sees strong profit and land worth $1,000,000 as security. No outside buyer ever agreed to that price. If Kodiak defaults and the field brings $450,000, the bank loses the difference.\n\nInvestors are misled over a longer time. When the field is sold to an outsider years later for $1,050,000, the group would report a gain of only $50,000. The managers of that year, who found the buyer, would seem to have done little, while those who moved a title deed between two offices had already taken the credit.",
           "followups": [
+            "Does an upstream land sale affect the noncontrolling interest?",
             "What if the land had been sold inside at a loss?",
-            "Does an upstream land sale affect the NCI?",
-            "Is land ever depreciated in consolidation?"
+            "Is cash paid between group members reported in cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-land.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-land.card-steps": 1,
-        "far-consolidated-financial-statements.intercompany-land.card-matters": 1
+        "far-consolidated-financial-statements.intercompany-land.card-steps": 3,
+        "far-consolidated-financial-statements.intercompany-land.card-matters": 2,
+        "far-consolidated-financial-statements.intercompany-land.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "bcfc24705f85",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "For the group, nothing happened. The equipment is the same machine, doing its work under a different member's name. So the worksheet puts everything back to where it was before the sale.\n\nThree things have to be undone. The $30,000 gain comes out, because no outsider paid it. The equipment, which the buyer lists at the $90,000 it paid, goes back up to its original $100,000. And the $40,000 of past depreciation, which disappeared when the seller removed the machine from its books, comes back.",
+          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-detail.v2",
+          "preset": "card-detail",
+          "text": "For the group nothing happened, so the entry puts three amounts back to where they were before the sale.\n\n**The gain, $30,000.** The parent sold equipment with a book value of $60,000 for $90,000. No outsider paid the difference, so the gain comes out of income.\n\n**The cost, $10,000.** The subsidiary lists the equipment at the $90,000 it paid. The group paid $100,000. The debit surprises people, because the equipment seems overpriced already. But two things hide inside the $90,000: the gain, which makes it too high, and the missing history, which makes it too low.\n\n**The accumulated depreciation, $40,000.** When the parent sold the equipment, it took the old depreciation off its books. The subsidiary started again from zero. For the group, the equipment is still a used machine that is 40% depreciated.\n\n**The result.** Cost of $100,000 less $40,000, for a carrying amount of $60,000, the same as before the sale.\n\n**What comes next.** The subsidiary will depreciate $90,000, and the group only $60,000, so a second entry removes the excess each year.\n\n**Later years.** The gain is then in the parent's beginning retained earnings, so the debit goes there, or to the investment account under the equity method. The other two lines stay the same.\n\nA question may ask for only one line, such as the amount of accumulated depreciation, so know what each line does.",
           "followups": [
-            "Why is equipment debited when it was overpriced?",
-            "What happens to depreciation after this?",
-            "What if the sale had been at a loss?"
+            "How much excess depreciation is removed each year?",
+            "When does the group report the $30,000 gain?",
+            "How does the entry for land differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps.v1",
+          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the seller's book value.** $100,000 - $40,000 = $60,000.\n2. **Find the gain to remove.** $90,000 - $60,000 = $30,000, a debit.\n3. **Restore the cost.** The buyer shows $90,000 and the group paid $100,000, so debit Equipment for $10,000.\n4. **Restore the accumulated depreciation.** The buyer started from zero, so credit $40,000.\n5. **Check.** Debits are $30,000 + $10,000 = $40,000, equal to the credit. The equipment is back at $100,000 - $40,000 = **$60,000**.\n\nThe slip is to credit Equipment for the $30,000 gain. The net $60,000 is right, but the cost and the depreciation history are both $40,000 too low.",
+          "text": "1. **Find the seller's book value.** $100,000 - $40,000 = $60,000.\n2. **Find the gain to remove.** $90,000 - $60,000 = **$30,000**. Debit the gain, because no outsider paid it.\n3. **Restore the cost.** The subsidiary shows $90,000, and the group paid $100,000. Debit Equipment for **$10,000**.\n4. **Restore the accumulated depreciation.** The subsidiary started from zero. Credit Accumulated depreciation for **$40,000**.\n5. **Check the entry.** Debits of $30,000 + $10,000 = $40,000, equal to the credit.\n6. **Check the asset.** $100,000 - $40,000 = $60,000, the book value before the sale.\n\nAn easy mistake is to treat the equipment like land and credit it for the $30,000 gain. The net amount, $60,000, happens to be right. But the cost would show $60,000 instead of $100,000, and accumulated depreciation $0 instead of $40,000. A question that asks for either balance would catch it.",
           "followups": [
-            "What yearly entry follows this one?",
-            "Is this entry repeated in later years?",
-            "What if the subsidiary had sold to the parent?"
+            "What if the subsidiary had paid $110,000?",
+            "What if it had paid only $50,000?",
+            "What depreciation entry follows if 5 years are left?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-matters.v1",
+          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the sale alone, and the group reports a $30,000 profit on moving a machine from one building to another. Income and equipment are both $30,000 too high, and any manager short of the year's target would know where to find more.\n\nThe $10,000 and the $40,000 matter as well. Without them the machine appears as a $90,000 purchase with no wear on it. An analyst who compares accumulated depreciation with cost, to judge how soon equipment will need replacing, would take a machine that is 40% depreciated for a new one.",
+          "text": "Restoring the full history, and not only removing the gain, keeps two different groups of readers from being misled.\n\n**Readers of income.** Suppose Grizzly Inc. sells its subsidiary machines with a book value of $600,000 for $1,000,000. Without the entry, the group reports a $400,000 gain on moving machines from one building to another. Income and equipment are both **overstated** by $400,000, and a manager short of a target knows where to find more next year.\n\n**Readers of the balance sheet.** Suppose those machines first cost $2,000,000 and are 70% depreciated. If Grizzly removes the gain but does not restore the history, the group shows machines at a cost of $600,000 with no depreciation. The net amount is right.\n\n- **An analyst** compares accumulated depreciation with cost to judge the age of the equipment. It seems new.\n- **In truth** it is 70% used up, and Grizzly will soon need about $2,000,000, or more, to replace it.\n- **A lender** who relies on that picture agrees to a long loan with no thought for the replacement. When the machines wear out, Grizzly has to borrow again or fall behind on the first loan.",
           "followups": [
-            "When does the group realize this gain?",
-            "How does the entry differ for land?",
-            "Who bears the gain in an upstream sale?"
+            "Who bears the gain if the subsidiary was the seller?",
+            "How is the gain realized over the machine's life?",
+            "What does the entry look like in the second year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-equipment-entry.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps": 1,
-        "far-consolidated-financial-statements.intercompany-equipment-entry.card-matters": 1
+        "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps": 3,
+        "far-consolidated-financial-statements.intercompany-equipment-entry.card-matters": 2,
+        "far-consolidated-financial-statements.intercompany-equipment-entry.card-detail": 2
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "0ea8c3314f95",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.excess-depreciation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The buyer paid a relative $30,000 too much for this machine, as the group sees it. It now spreads that extra $30,000 over the five years left, along with the real cost. So every year its depreciation is $6,000 higher than the group's own figure.\n\nThe worksheet takes the $6,000 back out. Year by year this also lets the gain through. The group removed $30,000 of profit in the year of the sale, and it gets $6,000 back each year in lower expense. By the end of five years, the two have evened out.",
+          "id": "far-consolidated-financial-statements.excess-depreciation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The buyer is depreciating a profit that one member of the group charged another. The group never paid that $30,000 to anyone, so it cannot be a cost of using the equipment.\n\n**Why $6,000.** The buyer's cost is $30,000 higher than the seller's book value. Spread over the 5 years left, that adds $6,000 to each year's depreciation. The rest of the buyer's depreciation is a true cost and stays.\n\n**Why Accumulated depreciation is debited.** The buyer built it up too fast, by $6,000 a year. The debit brings it back to the group's figure.\n\n**How this realizes the gain.** In the year of the sale, the worksheet took $30,000 out of income. Each year of use then puts $6,000 back, through a lower expense. The idea is that the group earns the gain by using the equipment to make goods for customers. After five years it is all back.\n\n**What the entry looks like later.** In Year 3, $6,000 still comes out of that year's depreciation. The $12,000 from Years 1 and 2 is corrected through beginning retained earnings.\n\n**If the equipment is sold to an outsider early,** whatever part of the gain is left is realized at once.\n\n**A partial first year** needs care. If the sale was on July 1, only half a year's excess, $3,000, is removed in Year 1.\n\nUse the life left after the sale, not the original life. An exam question may give both.",
           "followups": [
-            "How much of the gain is unrealized after two years?",
-            "What if the machine is sold to an outsider?",
-            "Why is accumulated depreciation debited?"
+            "What entry removes the $30,000 gain itself?",
+            "Who gets the $6,000 if the subsidiary was the seller?",
+            "Why does intercompany land need no such entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.excess-depreciation.card-steps.v1",
+          "id": "far-consolidated-financial-statements.excess-depreciation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find why depreciation is too high.** The buyer's cost includes the $30,000 gain, so $30,000 too much is being depreciated.\n2. **Spread it over the life left.** $30,000 ÷ 5 = **$6,000 a year**.\n3. **Remove it.** Debit Accumulated Depreciation, which was built up too fast, and credit Depreciation Expense.\n4. **Follow the gain.** After Year 1, $30,000 - $6,000 = $24,000 is still unrealized. After five years, 5 × $6,000 = $30,000, and nothing is left.\n\nThe slip is to use the machine's original life instead of the years left after the sale. Another is to remove the buyer's whole depreciation charge, when only the excess is wrong.",
+          "text": "1. **Find why depreciation is too high.** The buyer's cost includes the $30,000 gain, so $30,000 too much is being depreciated.\n2. **Spread it over the life left.** $30,000 ÷ 5 years = **$6,000 a year**.\n3. **Remove it from expense.** Credit Depreciation expense for $6,000, which raises consolidated income.\n4. **Remove it from the balance.** Debit Accumulated depreciation for $6,000, because the buyer has recorded that much too much.\n5. **Follow the gain.** After Year 1, $30,000 - $6,000 = $24,000 is still unrealized. After five years, 5 × $6,000 = $30,000, and nothing is left.\n\nAn easy mistake is to spread the gain over the equipment's original life. If that was 10 years, the answer would be $3,000, half of what it should be. Another is to remove the buyer's entire depreciation. Only the part caused by the gain is wrong, since the group really is using up the equipment.",
           "followups": [
-            "What entry removes the original gain?",
-            "What if there were ten years left?",
-            "How does this affect the NCI in an upstream sale?"
+            "What if there were 10 years left?",
+            "What if the sale had been on July 1?",
+            "What if the inside sale had produced a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.excess-depreciation.card-matters.v1",
+          "id": "far-consolidated-financial-statements.excess-depreciation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skip this entry, and the group's income is $6,000 too low for each of five years. The gain was taken out in the year of the sale and never comes back, so over the machine's life the group would report $30,000 less profit than it earned.\n\nAnyone who works out what it costs to make a product would be misled too, because the machine's cost would include a profit that one member charged another. A manager might raise prices, or drop a product, on the strength of an expense the group does not really have.",
+          "text": "Taking the gain out in the first year is only half of the job. Unless the extra depreciation comes out as well, the group is charged for a profit it was never allowed to report.\n\nSuppose Panda Industries eliminates a $500,000 intercompany gain on machines with 5 years left, and then forgets the yearly entry.\n\n- **Depreciation expense** is **overstated** by $100,000 in each of five years.\n- **Income** is **understated** by $100,000 a year.\n- **Over the five years** the group reports $500,000 less than it earned, because the gain was removed and never came back.\n\nThe harm reaches decisions as well as reports. A manager works out what each product costs, using depreciation that includes one member's profit on another. A product that really earns $40,000 a year seems to lose $60,000. The manager drops it, lets workers go, and gives up customers to a rival.\n\nShareholders see weaker results year after year and may accept a low offer for their shares. A buyer who notices the error gets the benefit: once the entry is made properly, income rises by $100,000 a year, and the seller has given that away.",
           "followups": [
-            "What is the consolidated carrying amount after one year?",
-            "Does intercompany land need this entry?",
-            "What if the intercompany sale had been at a loss?"
+            "What is the equipment's consolidated carrying amount after a year?",
+            "How does excess depreciation affect the noncontrolling interest?",
+            "What if the machines are sold to an outsider early?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.excess-depreciation.card-plain": 1,
-        "far-consolidated-financial-statements.excess-depreciation.card-steps": 1,
-        "far-consolidated-financial-statements.excess-depreciation.card-matters": 1
+        "far-consolidated-financial-statements.excess-depreciation.card-steps": 3,
+        "far-consolidated-financial-statements.excess-depreciation.card-matters": 2,
+        "far-consolidated-financial-statements.excess-depreciation.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "234be3369f0a",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The outside shareholders own 30% of what the subsidiary really earned. The subsidiary's $80,000 includes $25,000 from selling equipment to its own parent, and no outsider has paid that yet, so it comes out.\n\nSome of it is earned back each year, though. The parent will use the equipment for five years, so a fifth of the gain, $5,000, counts this year. That makes $60,000 of real income, and 30% of it is $18,000. The other four fifths of the gain will reach the NCI's share over the next four years.",
+          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The outside shareholders get 30% of what the subsidiary has really earned, and a gain on a sale to its own parent is not yet earned. It is earned a little at a time, as the parent uses the equipment.\n\n**Take out $25,000.** The subsidiary was the seller, so the gain is in its $80,000. No outsider has paid it.\n\n**Add back $5,000.** The parent will use the equipment for 5 years, so one-fifth of the gain is realized in Year 1. It is the same $5,000 as the excess depreciation that the worksheet removes: the parent's depreciation is too high because it paid a price that includes the gain.\n\n**Why the subsidiary's owners get the $5,000,** when the depreciation is on the parent's books. The add-back is a part of the subsidiary's own gain coming through. Those who gave up the gain get it back.\n\n**Later years.** In each of Years 2 to 5, add $5,000 and subtract nothing. If the subsidiary reports $80,000 again in Year 2, its adjusted income is $85,000, and the noncontrolling interest gets $25,500.\n\n**If the sale had been downstream,** neither adjustment would apply. The noncontrolling interest would get 30% × $80,000 = $24,000, and the parent would bear the whole effect.\n\n**Check the date of the sale.** January 1 gives a full year of use. A sale on July 1 would release only $2,500 in Year 1.",
           "followups": [
-            "What is the parent's share of the $60,000?",
-            "What if the parent had sold the equipment instead?",
-            "What is the NCI's share next year?"
+            "What worksheet entries go with this sale?",
+            "How are upstream inventory profits treated differently?",
+            "How does step-up depreciation affect the 30% share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-steps.v1",
+          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the unrealized gain.** $80,000 - $25,000 = $55,000.\n2. **Find the part realized this year.** $25,000 ÷ 5 years = $5,000. The sale was on January 1, so a full year counts.\n3. **Add it back.** $55,000 + $5,000 = $60,000.\n4. **Take the NCI's percentage.** The parent owns 70%, so 30% × $60,000 = **$18,000**.\n\nTwo slips are common. Taking 30% of the reported $80,000 gives $24,000 and ignores the sale. Stopping after Step 1 gives 30% × $55,000 = $16,500 and forgets the year of use.",
+          "text": "1. **Find the seller.** The subsidiary sold to the parent, so this is upstream and the noncontrolling interest shares it.\n2. **Take out the unrealized gain.** $80,000 - $25,000 = $55,000.\n3. **Find the part realized this year.** $25,000 ÷ 5 years = $5,000, a full year because the sale was on January 1.\n4. **Add it back.** $55,000 + $5,000 = **$60,000** of adjusted income.\n5. **Take the outside percentage.** 100% - 70% = 30%, and 30% × $60,000 = **$18,000**.\n\nAn easy mistake is to use the reported income: 30% × $80,000 = $24,000. That gives the outside owners a share of a gain no one has paid. Another is to stop after step 2, which gives 30% × $55,000 = $16,500 and forgets the year of use. A third is to multiply by 70%, which answers a different question.",
           "followups": [
             "What if the sale had been on July 1?",
-            "How does Year 2 work with the same income?",
-            "What if there were also step-up depreciation?"
+            "What is the share in Year 2 with $80,000 again?",
+            "What if the equipment had 10 years left?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-matters.v1",
+          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-matters.v2",
           "preset": "card-matters",
-          "text": "Use the reported $80,000, and the outside owners are credited with $24,000 instead of $18,000. The $6,000 comes straight out of the income shown for the parent's own stockholders, so the parent's earnings per share are too low and the NCI balance is too high.\n\nThe later years catch people out as well. If nobody adds the $5,000 back in Years 2 through 5, the outside owners lose $1,500 of income each year that is rightly theirs. Someone who agrees to buy or sell those shares based on the subsidiary's earnings would be working from the wrong figure.",
+          "text": "A subsidiary controlled by its parent can be told to sell it almost anything at almost any price. Adjusting the outside owners' share keeps such deals from moving income between the two groups of owners.\n\nSuppose Koala Co., 60% owned by Polar Inc., reports income of $500,000. That includes a $300,000 gain on machines sold to Polar on January 1, with 10 years left. Adjusted income is $500,000 - $300,000 + $30,000 = $230,000.\n\n- **With no adjustment,** the outside owners are credited with 40% × $500,000 = $200,000.\n- **The right share** is 40% × $230,000 = $92,000.\n- **Polar's shareholders** are shown $108,000 too little, and Polar's earnings per share fall short of the truth.\n\nAn outside owner who sells its stake now can point to a fine year. The buyer pays for it, and then sees Koala's income drop back to $200,000 when there are no more machines to sell to Polar.\n\nThe later years matter to the outside owners too. If nobody adds back the $30,000 in Years 2 to 10, they lose $12,000 of income a year that is rightly theirs, for nine years.",
           "followups": [
-            "Would a downstream sale change the NCI's share?",
-            "Which worksheet entries go with this?",
-            "How do upstream inventory profits compare?"
+            "Would a downstream sale change the outside owners' share?",
+            "How is the parent's earnings per share computed?",
+            "What else adjusts the noncontrolling interest's income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.upstream-equipment-nci.card-plain": 1,
-        "far-consolidated-financial-statements.upstream-equipment-nci.card-steps": 1,
-        "far-consolidated-financial-statements.upstream-equipment-nci.card-matters": 1
+        "far-consolidated-financial-statements.upstream-equipment-nci.card-steps": 3,
+        "far-consolidated-financial-statements.upstream-equipment-nci.card-matters": 2,
+        "far-consolidated-financial-statements.upstream-equipment-nci.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "6973d7d573c2",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.constructive-retirement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent owes $500,000 on its bonds, and now the person it owes is its own subsidiary. As one family, they owe nobody. The debt has in effect been paid off.\n\nIt was paid off cheaply. The books carried it at $490,000, and it took only $480,000 to buy the bonds, so the group came out $10,000 ahead. Neither company recorded that. The parent still sees a debt, and the subsidiary still sees an investment. Only when the two are put together does the gain appear, which is why it is called \"constructive\".",
-          "followups": [
-            "What if the subsidiary had paid $495,000?",
-            "What happens to the interest on these bonds?",
-            "What if it bought only half the bonds?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-consolidated-financial-statements.constructive-retirement.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Find what the books say is owed.** Face less discount: $500,000 - $10,000 = $490,000.\n2. **Compare it with the price paid.** $490,000 - $480,000 = **$10,000 gain**, because the group settled the debt for less than its carrying amount.\n3. **Remove both sides.** Debit Bonds Payable $500,000, and credit the $10,000 discount and the $480,000 investment.\n4. **Check.** The credits are $10,000 + $480,000 + $10,000 of gain = $500,000.\n\nThe slip is to compare the price with the face amount, which gives $20,000. Half of that is only the discount that had not been charged to interest yet.",
-          "followups": [
-            "What if the bonds had been issued at a premium?",
-            "What if the price had been above $490,000?",
-            "Does either company record this entry?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-consolidated-financial-statements.constructive-retirement.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Without this entry, the group shows $490,000 of debt that no outsider holds and a $480,000 investment in its own bonds. A lender deciding how much more the group can borrow would think it is close to its limit, when it has just cut its debt by nearly half a million dollars.\n\nThe $10,000 gain would go missing as well, since it is in neither company's books. If the price had been above the carrying amount, it would be a loss that stayed hidden, and owners would not learn what it cost to buy back the debt early.",
+          "id": "far-consolidated-financial-statements.constructive-retirement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Once the subsidiary holds the parent's bonds, nobody outside the group is owed anything on them. For the group, that is the same as paying off the debt.\n\n**Why \"constructive\".** The parent's books still show a debt, and the subsidiary's still show an investment. Neither recorded a retirement. The gain appears only when the two are put together.\n\n**Why there is a gain.** The group's books valued the debt at $490,000, and it cost $480,000 to get it back from outsiders. The $10,000 left over is a gain in consolidated income in the year of the purchase. A price above $490,000 would give a loss.\n\n**The four parts of the entry.** The debt comes off at its $500,000 face. The unamortized discount of $10,000 belongs to that debt, so it goes too. The investment of $480,000 is removed. What is left is the gain.\n\n**Interest afterward.** The parent goes on paying interest to the subsidiary. It is intercompany, so the interest expense and interest revenue are eliminated each year.\n\n**If the subsidiary buys only some of the bonds,** only that part is retired. For half, compare half of the carrying amount, $245,000, with the price paid.\n\n**Who must sell the bonds.** Outsiders. If the parent issues bonds straight to its subsidiary, the group never owed anyone, and the two balances are simply eliminated with no gain or loss.\n\nThe main trap is to compare the price with the face amount.",
           "followups": [
             "When is the constructive gain reported?",
-            "What if the subsidiary bought only part of the bonds?",
-            "Are other intercompany loans eliminated without a gain?"
+            "How are ordinary intercompany loans eliminated?",
+            "What if the bonds had an unamortized premium?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-consolidated-financial-statements.constructive-retirement.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Find what the books say is owed.** Face less unamortized discount: $500,000 - $10,000 = **$490,000**.\n2. **Compare it with the price paid.** The group settled a $490,000 debt for $480,000, so there is a **$10,000 gain**.\n3. **Remove the debt.** Debit Bonds payable for $500,000 and credit the discount for $10,000.\n4. **Remove the investment.** Credit it for the $480,000 the subsidiary paid.\n5. **Record the gain.** Credit $10,000.\n6. **Check.** Credits are $10,000 + $480,000 + $10,000 = $500,000, equal to the debit.\n\nAn easy mistake is to compare the price with the face amount: $500,000 - $480,000 = $20,000, twice the right gain. Half of that is only discount that had not yet been charged to interest. Another mistake is to report no gain, because neither company recorded one. The group did settle its debt for less than it was carried at.",
+          "followups": [
+            "What if the subsidiary had paid $495,000?",
+            "What if it had bought only half of the bonds?",
+            "What if the parent's carrying amount were $510,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-consolidated-financial-statements.constructive-retirement.card-matters.v3",
+          "preset": "card-matters",
+          "text": "A group that has bought back its bonds has less debt, and its statements should say so, whichever member wrote the check.\n\nSuppose Bear Co. has $8,000,000 of bonds outstanding at that carrying amount, and interest rates have risen. Its subsidiary buys them all on the market for $7,400,000. No elimination is made.\n\n- **Liabilities** are **overstated** by $8,000,000 that no outsider holds.\n- **Assets** are overstated by $7,400,000, an investment in the group's own bonds.\n- **Income** is **understated** by the $600,000 gain, which is in neither company's books.\n\nA bank asked for a loan to build a new plant sees $8,000,000 of debt and turns Bear down, or charges a higher rate. Bear had spent its cash to reduce debt and gets no credit for it. Shareholders lose the return from a plant that was never built.\n\nThe entry is just as important when the news is bad. If the subsidiary had paid $8,500,000, the group would have a $500,000 loss. With no entry, no one would see it, and managers could buy back debt at any price without having to explain the cost.",
+          "followups": [
+            "Does either company record the entry in its books?",
+            "What happens to interest between the two companies?",
+            "Which other intercompany balances are eliminated without a gain?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.constructive-retirement.card-plain": 1,
-        "far-consolidated-financial-statements.constructive-retirement.card-steps": 1,
-        "far-consolidated-financial-statements.constructive-retirement.card-matters": 2
+        "far-consolidated-financial-statements.constructive-retirement.card-steps": 3,
+        "far-consolidated-financial-statements.constructive-retirement.card-matters": 3,
+        "far-consolidated-financial-statements.constructive-retirement.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "c651af31416f",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.nci-share-of-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Outside shareholders own a quarter of the subsidiary, so they get a quarter of its income. But it has to be the income as the group sees it, not as the subsidiary reports it.\n\nThe group sees two differences. When it bought the subsidiary, some assets were marked up to fair value, and wearing out the extra costs $15,000 this year. And $5,000 of the subsidiary's profit came from goods that are still in the parent's stockroom, so no customer has paid it. That leaves $100,000, and a quarter is $25,000.",
+          "id": "far-consolidated-financial-statements.nci-share-of-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The outside owners get a quarter of the subsidiary's income as the group sees it, which is not the figure the subsidiary reports. Two adjustments bring one to the other.\n\n**Step-up depreciation, $15,000.** When the parent bought the subsidiary, the consolidated statements recorded its assets at fair value, all of them, including the part that belongs to the outside owners. The extra value is used up over the years. The subsidiary's own books usually do not show it, so its $120,000 is too high for this purpose. Amortization of intangible assets recorded at the acquisition works the same way.\n\n**Unrealized upstream profit, $5,000.** The subsidiary sold goods to the parent, and some are still in the parent's inventory. The profit is in the subsidiary's income, but no customer has paid it.\n\n**What you do not subtract.**\n\n- Unrealized profit on downstream sales. It is in the parent's income.\n- The subsidiary's dividends. They reduce the noncontrolling interest's balance, not its share of income.\n- The parent's own costs of any kind.\n\n**Next year.** When the goods are sold to customers, the $5,000 is added back to the subsidiary's income, and the outside owners get their quarter of it then.\n\n**On the statement.** Consolidated net income comes first and includes everything. The $25,000 is then shown as attributable to the noncontrolling interest, and the rest to the parent. A loss is shared in the same way.",
           "followups": [
-            "Why does downstream profit not count?",
-            "Where does the $25,000 appear on the statement?",
-            "What if the subsidiary had a loss?"
+            "What is the parent's share of this adjusted income?",
+            "How does the $25,000 change the noncontrolling interest's balance?",
+            "How does an upstream equipment sale change the share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-share-of-income.card-steps.v1",
+          "id": "far-consolidated-financial-statements.nci-share-of-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take off the step-up depreciation.** $120,000 - $15,000 = $105,000.\n2. **Take off the upstream unrealized profit.** $105,000 - $5,000 = $100,000. The subsidiary was the seller, so its owners share this.\n3. **Find the NCI's percentage.** 100% - 75% = 25%.\n4. **Multiply.** 25% × $100,000 = **$25,000**.\n\nThe slip is to take 25% of the reported $120,000, which gives $30,000. The other trap is the direction of the sale. Had the parent sold to the subsidiary, Step 2 would drop out and the answer would be 25% × $105,000 = $26,250.",
+          "text": "1. **Start with reported income.** $120,000.\n2. **Take off the step-up depreciation.** The group carries the subsidiary's assets at fair value from the acquisition date, so its expense is higher: $120,000 - $15,000 = $105,000.\n3. **Check the direction of the sale.** The subsidiary sold to the parent, so it is upstream, and the profit is in the subsidiary's income.\n4. **Take off the unrealized profit.** $105,000 - $5,000 = **$100,000**.\n5. **Find the outside percentage.** 100% - 75% = 25%.\n6. **Multiply.** 25% × $100,000 = **$25,000**.\n\nAn easy mistake is to use the reported income: 25% × $120,000 = $30,000. A second is to treat every unrealized profit alike. If the parent had been the seller, step 4 would drop out, and the answer would be 25% × $105,000 = $26,250. A third is to use 75%, which gives $75,000, the parent's share.",
           "followups": [
-            "What is the parent's share of the $100,000?",
-            "What changes next year when the goods are sold?",
-            "How does this move the NCI balance?"
+            "What if the subsidiary had a loss of $40,000?",
+            "What if the goods had all been resold by year-end?",
+            "What if step-up depreciation were $35,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-share-of-income.card-matters.v1",
+          "id": "far-consolidated-financial-statements.nci-share-of-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "Consolidated net income does not depend on this split, so a mistake moves profit from one set of owners to the other without upsetting any total. Use $30,000 instead of $25,000, and the parent's own stockholders are shown $5,000 less than they earned.\n\nThat is the number behind the parent's earnings per share, and so behind what investors will pay for its stock. The outside owners are misled in the other direction: they would think their stake is earning $5,000 more than it is, and their balance in equity would grow by too much.",
+          "text": "Two groups of owners divide one income figure, and each relies on the split being right. The total cannot reveal a mistake, because it is the same whichever way it is divided.\n\nSuppose Panda Industries owns 60% of a subsidiary that reports $900,000. Step-up depreciation is $200,000. The accountant forgets it when computing the split.\n\n- **Outside owners** are credited with 40% × $900,000 = $360,000. The right figure is 40% × $700,000 = $280,000.\n- **Panda's shareholders** are shown $80,000 too little, every year until the assets are fully depreciated.\n- **Consolidated net income** is right, since the depreciation itself was recorded.\n\nAfter five years, the outside owners' balance in equity is $400,000 too high. If Panda buys them out at a price based on that balance, its shareholders pay for income that never existed.\n\nPanda's earnings per share have been too low all that time as well. An investor comparing it with a rival chooses the rival. A shareholder who sold in those years took a lower price than the results deserved and cannot get the difference back when the error is found.",
           "followups": [
-            "How is EPS computed for the parent?",
-            "What else changes the NCI balance?",
-            "How is step-up depreciation computed?"
+            "How is earnings per share computed for the parent?",
+            "Where is the split shown on the income statement?",
+            "What else can change the noncontrolling interest's balance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.nci-share-of-income.card-plain": 1,
-        "far-consolidated-financial-statements.nci-share-of-income.card-steps": 1,
-        "far-consolidated-financial-statements.nci-share-of-income.card-matters": 1
+        "far-consolidated-financial-statements.nci-share-of-income.card-steps": 3,
+        "far-consolidated-financial-statements.nci-share-of-income.card-matters": 2,
+        "far-consolidated-financial-statements.nci-share-of-income.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "968b16eab1b4",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.nci-rollforward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Treat it like a savings account that belongs to the outside owners. It opens with $90,000. Their share of the year's profit goes in, 20% of $60,000. Their share of the dividends comes out, 20% of $20,000, because that is money they have already taken home. What remains is $98,000.\n\nIf the subsidiary loses money, their share of the loss comes out as well. Unlike a savings account, this one is allowed to go below zero, because the losses belong to those owners in the same way the profits do.",
+          "id": "far-consolidated-financial-statements.nci-rollforward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The balance is the outside owners' claim on the subsidiary's net assets. It goes up with their share of what the subsidiary earns and down with what they take out.\n\n**Opening balance, $90,000.** It started at the fair value of their interest on the acquisition date and has moved in this way each year since.\n\n**Income, $12,000.** Use the adjusted figure, after step-up depreciation and unrealized upstream profit. If a question gives only reported income along with those items, adjust it first.\n\n**Dividends, $4,000.** Only their part of the dividend. The other $16,000 went to the parent and is eliminated. Dividends reduce the balance and have nothing to do with their share of income.\n\n**Other things that move it.**\n\n- Their share of the subsidiary's other comprehensive income.\n- Changes in ownership. If the parent buys some of their shares, the balance falls. If it sells shares and keeps control, the balance rises.\n\n**Losses.** They are shared in the same way, with no floor. Suppose a balance of $5,000 and a loss share of $12,000. The balance becomes a negative $7,000, and the parent does not absorb the extra. It is still shown in equity.\n\n**Where it is reported.** In equity on the consolidated balance sheet, apart from the parent's equity, and in its own column in the statement of changes in equity.\n\nA quick check: growth equals 20% of income kept in the business, or 20% × $40,000 = $8,000.",
           "followups": [
-            "How is the opening NCI balance set at acquisition?",
-            "What does adjusted net income mean here?",
-            "Where is the ending balance reported?"
+            "Why is the noncontrolling interest not a liability?",
+            "What if the parent buys more of the subsidiary's shares?",
+            "Where do dividends to outside owners go in cash flows?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-rollforward.card-steps.v1",
+          "id": "far-consolidated-financial-statements.nci-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** $90,000.\n2. **Add the NCI's share of income.** 20% × $60,000 = $12,000, so $90,000 + $12,000 = $102,000.\n3. **Subtract its share of the dividends.** 20% × $20,000 = $4,000, so $102,000 - $4,000 = **$98,000**.\n\nYou can also do it in one step: 20% × ($60,000 - $20,000) = $8,000 of growth, and $90,000 + $8,000 = $98,000.\n\nThe slip is to subtract the whole $20,000 dividend. The other $16,000 went to the parent and is eliminated. Also use the adjusted income, not the figure the subsidiary reported.",
+          "text": "1. **Start with the opening balance.** The outside owners' claim is **$90,000**.\n2. **Add their share of income.** 20% × $60,000 = $12,000. The $60,000 is already adjusted, so no further changes are needed.\n3. **Subtract their share of dividends.** 20% × $20,000 = $4,000, cash they have taken out.\n4. **Find the ending balance.** $90,000 + $12,000 - $4,000 = **$98,000**.\n5. **Check in one step.** The subsidiary kept $60,000 - $20,000 = $40,000, and 20% × $40,000 = $8,000 of growth.\n\nAn easy mistake is to subtract the whole $20,000 dividend, which gives $82,000. The other $16,000 went to the parent and is eliminated. A second is to leave dividends out and report $102,000. If a question gives the ending balance and asks for the subsidiary's income, run the same steps backward.",
           "followups": [
             "What if the subsidiary had lost $50,000?",
-            "Where do the $4,000 of dividends appear in cash flows?",
-            "What if the parent bought more shares?"
+            "What if no dividends had been paid?",
+            "What if other comprehensive income were $10,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-rollforward.card-matters.v1",
+          "id": "far-consolidated-financial-statements.nci-rollforward.card-matters.v2",
           "preset": "card-matters",
-          "text": "Forget the dividends, and the NCI shows $102,000. The outside owners seem to have $4,000 more in the business than they do, though they already have that cash in the bank. If the parent is planning to buy them out, it could start from the wrong figure.\n\nStopping the balance at zero in bad years does more damage. Every loss after that point would fall on the parent's stockholders, who would look worse off than they are. Then, once profits returned, the outside owners would be credited with gains without having carried their part of the losses.",
+          "text": "The balance tells outside owners what part of the group's equity is theirs, and it tells the parent's shareholders what part is not. An error helps one at the other's expense.\n\nSuppose Kodiak Co. owns 70% of a subsidiary, and the outside balance is $150,000. The subsidiary loses $1,000,000 in Year 1, so the outside share of the loss is $300,000. The accountant stops the balance at zero and charges the other $150,000 to Kodiak's shareholders.\n\n- **Kodiak's income** is **understated** by $150,000. The noncontrolling interest should be a negative $150,000.\n- **In Year 2** the subsidiary earns $1,000,000. The outside owners are credited with $300,000.\n- **After two years** the subsidiary is back where it started, but the outside balance is $300,000 when it should be $150,000. The outsiders have $150,000 that Kodiak's shareholders paid for.\n\nA Kodiak shareholder who sold after Year 1 took a price that reflected too large a loss. If Kodiak then buys out the outside owners, the price talks start from a balance that is twice what it should be. Sharing losses as fully as profits keeps the two groups even.",
           "followups": [
-            "Is the NCI a liability or equity?",
-            "What happens to NCI when the parent sells shares?",
-            "How is NCI shown in changes in equity?"
+            "How is the opening balance set at acquisition?",
+            "What does adjusted net income include?",
+            "How does the statement of changes in equity show this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.nci-rollforward.card-plain": 1,
-        "far-consolidated-financial-statements.nci-rollforward.card-steps": 1,
-        "far-consolidated-financial-statements.nci-rollforward.card-matters": 1
+        "far-consolidated-financial-statements.nci-rollforward.card-steps": 3,
+        "far-consolidated-financial-statements.nci-rollforward.card-matters": 2,
+        "far-consolidated-financial-statements.nci-rollforward.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "33cb8ca21cf9",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.ownership-change-with-control.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The parent still runs the subsidiary, so the group still has the same factories, debts, and customers. All that has happened is that its owners swapped some shares among themselves. A company does not make a profit when its owners trade places, just as it makes none when it issues its own stock.\n\nSo the outside owners' balance is adjusted for the new percentages, and whatever is left over goes to the parent's APIC. Losing control is another matter. Then the parent really has given up a business, and a gain or loss is reported.",
+          "id": "far-consolidated-financial-statements.ownership-change-with-control.card-detail.v1",
+          "preset": "card-detail",
+          "text": "As long as the parent keeps control, a trade in the subsidiary's shares is a deal between two groups of the group's own owners. A company does not make a profit or loss by dealing with its owners, just as it reports none when it issues or buys back its own stock.\n\n**What changes.** The noncontrolling interest's balance is adjusted to the new percentage. Any difference between the cash and that adjustment goes to the parent's additional paid-in capital.\n\n**What does not change.** The subsidiary's assets and liabilities, including goodwill, stay at their consolidated amounts. Nothing is measured again at fair value, because the group still runs the same business.\n\n**It works both ways.**\n\n- **Selling shares:** cash comes in and the noncontrolling interest goes up. If the cash is larger, APIC is credited.\n- **Buying shares:** cash goes out and the noncontrolling interest goes down. If the price is larger, APIC is debited. The extra is not goodwill.\n\n**When control is lost.** Falling from 80% to 40% is different. The parent gives up the business, removes the subsidiary's assets and liabilities, and recognizes a gain or loss in net income.\n\n**Cash flows match.** Trades that keep control are financing activities, not investing.\n\nOn the exam, find the percentage after the trade. Above 50%, look for APIC. At 50% or less, look for a gain or loss. A choice that reports a \"gain on sale of investment\" at 70% is wrong.",
           "followups": [
-            "What if the parent buys more shares instead?",
-            "Which cash flow section do these deals go in?",
-            "What does deconsolidation mean?"
+            "How is the noncontrolling interest's new balance computed?",
+            "What does deconsolidation mean for the statements?",
+            "Why is a later share purchase not an investing activity?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.ownership-change-with-control.card-example.v1",
+          "id": "far-consolidated-financial-statements.ownership-change-with-control.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. owns 90% of Koala Co., whose net assets are carried at $600,000 in the consolidated statements. Bear sells 10% of Koala for $70,000 and keeps 80%.\n\nThe noncontrolling interest grows by 10% × $600,000 = $60,000:\n\n```journal\nDr. Cash[a] 70,000\nCr. Noncontrolling interest[e] 60,000\nCr. Additional paid-in capital[e] 10,000\n```\n\nThe extra **$10,000 is not a gain**. Bear still controls Koala, so it sold to a fellow owner. Had Bear sold enough to drop to 40% and lose control, it would remove Koala from its statements and report a gain or loss.",
+          "text": "Bear Co. owns 90% of Koala Co., whose net assets are carried at $600,000 in the consolidated statements. Bear sells 10% of Koala for $70,000 and keeps 80%.\n\n1. **Check control.** 80% is more than half, so Bear keeps control. No gain or loss.\n2. **Adjust the noncontrolling interest.** 10% × $600,000 = $60,000.\n3. **Send the difference to APIC.** $70,000 - $60,000 = **$10,000**.\n\n```journal\nDr. Cash[a] 70,000\nCr. Noncontrolling interest[e] 60,000\nCr. Additional paid-in capital[e] 10,000\n```\n\n**Change one fact.** Suppose Bear had received only $55,000. The noncontrolling interest would still grow by $60,000, because the outside owners now hold 10% more of Koala. The $5,000 shortfall would be debited to APIC. It would not be a loss, though Bear sold for less than the carrying amount. If Bear had instead sold enough shares to drop to 40%, it would lose control, remove Koala from its statements, and report a gain or loss.",
           "followups": [
-            "What if Bear had received only $55,000?",
-            "How does the sale change the NCI's income share?",
-            "What if Bear bought the 10% back later?"
+            "What if Bear later buys the 10% back for $80,000?",
+            "How does the sale change the split of Koala's income?",
+            "Where does the $70,000 appear in the cash flow statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.ownership-change-with-control.card-matters.v1",
+          "id": "far-consolidated-financial-statements.ownership-change-with-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "Picture a parent that sells 2% of a rising subsidiary every quarter and books each gain as income. It gives up no factory and no customer, yet profits climb. Investors would be paying for growth that came from selling off pieces of ownership, and one day the pieces run out.\n\nSending the difference to APIC keeps it out of earnings while still showing that the owners put in more than the carrying amount. It applies in reverse too. A parent that pays a high price to buy out the other owners takes the extra from APIC, and does not call it goodwill.",
+          "text": "If these trades produced gains, a parent could report profit by selling a successful subsidiary to outsiders a slice at a time, without giving up anything it runs.\n\nSuppose Grizzly Inc. earns a steady $1,000,000 a year. It owns 95% of a subsidiary whose net assets are carried at $4,000,000, but whose shares have become valuable. Each year it sells 5% for $500,000. The carrying amount of each slice is $200,000.\n\n- **Counted as a gain,** each sale adds $300,000 of income. Net income is $1,300,000, **overstated** by 30%.\n- **Sent to APIC,** income stays at $1,000,000, and equity still rises by the cash received.\n\nAn investor who sees the first version thinks that Grizzly has become more profitable and pays a higher price. After several years Grizzly nears 50% and has to stop. The \"profit\" vanishes. Meanwhile, the outside owners' share of the subsidiary's income has grown each year, so less is left for Grizzly's own shareholders.\n\nWith APIC, readers see what happened: owners put in more than the carrying amount, and the business earned what it always had.",
           "followups": [
-            "When exactly does a parent lose control?",
-            "How is the NCI adjusted for new percentages?",
-            "Do treasury stock transactions work the same way?"
+            "What happens when the parent loses control?",
+            "Does treasury stock follow the same idea?",
+            "How does a higher outside percentage affect the parent's income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.ownership-change-with-control.card-plain": 1,
-        "far-consolidated-financial-statements.ownership-change-with-control.card-example": 1,
-        "far-consolidated-financial-statements.ownership-change-with-control.card-matters": 1
+        "far-consolidated-financial-statements.ownership-change-with-control.card-example": 2,
+        "far-consolidated-financial-statements.ownership-change-with-control.card-matters": 2,
+        "far-consolidated-financial-statements.ownership-change-with-control.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "ca68231cc5aa",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.consolidated-eps.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Earnings per share answers one question for the parent's stockholders: how much profit is behind each of my shares?\n\nSo only their profit counts. Some of the group's income belongs to the subsidiary's other owners, and some goes to the parent's preferred stockholders, so both come out first. And only the parent's shares count. Outsiders' shares in the subsidiary are a claim on the subsidiary, and those owners' part of the profit has already been taken out. The ones the parent holds are just part of the group.",
+          "id": "far-consolidated-financial-statements.consolidated-eps.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Earnings per share tells the parent's common stockholders how much profit stands behind each share they hold. So only their profit is on top and only their shares are below.\n\n**On top: three steps.**\n\n1. Start with consolidated net income.\n2. Take out the noncontrolling interest's share. It belongs to other owners.\n3. Subtract the parent's preferred dividends. Preferred stockholders come before common.\n\nA question may give net income attributable to the parent directly. Then step 2 is already done, and subtracting the noncontrolling interest again would be an error.\n\n**Below: the parent's shares only.** Use the weighted average for the year. The subsidiary's shares are left out completely. Those the parent holds are inside the group, and the income of those held by outsiders has already been removed.\n\n**What about the subsidiary's own dividends?** They do not enter. Its common dividends are only a transfer of profit that has been counted already.\n\n**Discontinued operations.** If there are any, the earnings per share amounts for continuing operations, discontinued operations, and net income each use the part attributable to the parent.\n\n**Diluted earnings per share** starts from the same numerator and then adjusts for the potential shares.\n\nTwo traps appear together: consolidated net income in the numerator, and the subsidiary's shares added to the denominator. Each comes from thinking that \"consolidated\" should apply to everything. This figure is for one group of owners.",
           "followups": [
-            "What if there are discontinued operations?",
-            "Does diluted EPS start from the same income?",
-            "How is the NCI's share of income found?"
+            "How is the noncontrolling interest's share of income computed?",
+            "How do intercompany profits affect the numerator?",
+            "Where does the income statement show the parent's share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.consolidated-eps.card-example.v1",
+          "id": "far-consolidated-financial-statements.consolidated-eps.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. reports consolidated net income of $900,000, of which $60,000 belongs to the noncontrolling interest. It pays $40,000 of preferred dividends and has 200,000 common shares outstanding all year. Its subsidiary has 50,000 shares.\n\n($900,000 - $60,000 - $40,000) ÷ 200,000 = **$4.00**\n\nLeaving the $900,000 as it is gives $4.50. Adding in the subsidiary's shares gives $900,000 ÷ 250,000 = $3.60. Neither describes what a Polar stockholder earned.",
+          "text": "Polar Inc. reports consolidated net income of $900,000, of which $60,000 belongs to the noncontrolling interest. It declares $40,000 of preferred dividends and has 200,000 common shares outstanding all year. Its subsidiary has 50,000 shares.\n\n1. **Income attributable to Polar.** $900,000 - $60,000 = $840,000.\n2. **Income for common stockholders.** $840,000 - $40,000 = $800,000.\n3. **Shares.** Polar's own 200,000. The subsidiary's 50,000 are left out.\n4. **Basic earnings per share.** $800,000 ÷ 200,000 = **$4.00**.\n\nLeaving in the $60,000 gives $860,000 ÷ 200,000 = $4.30. Adding the subsidiary's shares gives $800,000 ÷ 250,000 = $3.20. Neither describes what a Polar stockholder earned.\n\n**Change one fact.** Suppose Polar owned 100% of the subsidiary. Nothing would belong to outside owners, so the numerator would be $900,000 - $40,000 = $860,000, and earnings per share would be $4.30. The shares below would still be 200,000, because the subsidiary's shares would all be held inside the group.",
           "followups": [
-            "What if Polar issued shares in midyear?",
-            "What if Polar owned 100% of the subsidiary?",
-            "Why are preferred dividends subtracted?"
+            "What if Polar issued 40,000 shares on July 1?",
+            "What if the $900,000 were already attributable to Polar?",
+            "What if the subsidiary paid dividends to outside owners?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.consolidated-eps.card-matters.v1",
+          "id": "far-consolidated-financial-statements.consolidated-eps.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many investors price a stock as a multiple of its earnings per share. Say a company earns $4.00 a share for its own stockholders, but reports $4.50 because it left in the other owners' profit. Someone who pays 15 times earnings would offer $67.50 instead of $60.00, and the extra $7.50 buys income that goes to other people.\n\nThe gap grows with the size of the outside stake. A parent could own just over half of a large, profitable subsidiary, consolidate all of it, and advertise earnings of which nearly half belong to someone else.",
+          "text": "Investors often price a share as a multiple of its earnings, so an error in this one figure is multiplied too.\n\nSuppose Sloth Bear Co. owns 55% of a large, profitable subsidiary. Consolidated net income is $10,000,000, and $4,000,000 of it belongs to the outside owners. Sloth Bear has 2,000,000 shares and no preferred stock.\n\n- **Correct:** $6,000,000 ÷ 2,000,000 = **$3.00**.\n- **Using consolidated income:** $10,000,000 ÷ 2,000,000 = $5.00, **overstated** by two-thirds.\n\nAn investor who pays 15 times earnings offers $75 a share instead of $45. The extra $30 buys income that will be paid to other people. When the subsidiary pays a dividend, 45% of it goes to them, and the investor learns what was missing.\n\nManagers with a bonus tied to earnings per share would be tempted by the higher figure too. They could raise it by buying just over half of any profitable company and counting all of its income as theirs. Taking out the outside owners' share means that an acquisition helps earnings per share only by what it brings to the parent's own stockholders.",
           "followups": [
-            "Where does the income statement show each share?",
-            "Do intercompany profits affect EPS?",
-            "Which shares count if the parent holds treasury stock?"
+            "Does diluted earnings per share start from the same income?",
+            "What happens to earnings per share with discontinued operations?",
+            "How does an unrealized upstream profit change the parent's share?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.consolidated-eps.card-plain": 1,
-        "far-consolidated-financial-statements.consolidated-eps.card-example": 1,
-        "far-consolidated-financial-statements.consolidated-eps.card-matters": 1
+        "far-consolidated-financial-statements.consolidated-eps.card-example": 2,
+        "far-consolidated-financial-statements.consolidated-eps.card-matters": 2,
+        "far-consolidated-financial-statements.consolidated-eps.card-detail": 2
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "1fad95a5fafe",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.midyear-acquisition-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The group became a group on July 1. Before that, the subsidiary was working for its old owners, and its profits were theirs. The parent paid for the company as it stood that day, so what it had already earned was part of what was bought, not something the parent went on to earn.\n\nFrom July 1 the parent is in charge, and everything the subsidiary sells and spends counts, all 100% of it. The parent's own year was not interrupted, so its twelve months go in as usual.",
+          "id": "far-consolidated-financial-statements.midyear-acquisition-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group came into being on July 1, so the subsidiary's results count from that day. Anything it earned before belonged to its former owners.\n\n**Why the earlier income is left out.** The parent paid for the company as it stood on July 1. Profit from January to June was already in its net assets, and so in the price. Counting it as the group's income would report as earned something that was bought.\n\n**Why the parent's year is complete.** The parent did not change. Its own twelve months go in as usual.\n\n**From July 1, all of it.** 100% of the subsidiary's revenues and expenses for the six months, whatever the parent's percentage. The noncontrolling interest then gets its share of those six months only.\n\n**Adjust the extras for time too.** Step-up depreciation on fair value adjustments starts on July 1, so it is half of a full year's. Intercompany sales are eliminated only from July 1, since earlier sales between the two were with an outsider.\n\n**Other statements.**\n\n- **Cash flows:** only those after the acquisition.\n- **Balance sheet:** all of the subsidiary's assets and liabilities at year-end. A balance sheet is for a date, so there is no half.\n\n**Earlier years are not restated.** Last year's statements still show the parent without the subsidiary.\n\nAn exam question may give the subsidiary's income for the whole year and expect you to cut it. Check whether it says the income was earned evenly.",
           "followups": [
-            "How is the NCI's share computed for the half year?",
-            "Are the subsidiary's cash flows treated the same way?",
-            "What about the subsidiary's balance sheet at year-end?"
+            "How is the noncontrolling interest's share for the half year found?",
+            "How is the cash paid for the acquisition reported?",
+            "What happens to the subsidiary's retained earnings at acquisition?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.midyear-acquisition-income.card-example.v1",
+          "id": "far-consolidated-financial-statements.midyear-acquisition-income.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. earns $500,000 for the year. On October 1 it buys 75% of Cub Co., which earns a steady $10,000 a month. There are no fair value adjustments or intercompany sales.\n\nOnly October through December counts: 3 × $10,000 = $30,000. Consolidated net income is $500,000 + $30,000 = **$530,000**, of which 25% × $30,000 = $7,500 belongs to the noncontrolling interest.\n\nTwo figures to avoid: $620,000, which adds Cub's whole year, and $522,500, which adds only Grizzly's 75%.",
+          "text": "Grizzly Inc. earns $500,000 for Year 1. On October 1 it buys 75% of Koala Co., which earns a steady $10,000 a month. There are no fair value adjustments or intercompany sales.\n\n1. **Count Koala's months.** October to December: 3 × $10,000 = $30,000.\n2. **Add 100% of them.** $500,000 + $30,000 = **$530,000** of consolidated net income.\n3. **Divide it.** 25% × $30,000 = $7,500 to the noncontrolling interest, and $522,500 to Grizzly.\n\nTwo wrong answers to avoid: $620,000, which adds Koala's whole year, and $522,500 as consolidated net income, which adds only Grizzly's 75%.\n\n**Change one fact.** Suppose Grizzly had bought Koala on April 1. Nine months would count: 9 × $10,000 = $90,000. Consolidated net income would be $590,000, with 25% × $90,000 = $22,500 for the noncontrolling interest. Koala's year was the same in both cases. The group simply owned it for longer.",
           "followups": [
-            "What will next year's income include?",
-            "What if there were step-up depreciation too?",
-            "Which revenues of Cub appear for the year?"
+            "What will Koala add to the group's income in Year 2?",
+            "What if a full year of step-up depreciation were $12,000?",
+            "How much of Koala's cash is in the year-end balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.midyear-acquisition-income.card-matters.v1",
+          "id": "far-consolidated-financial-statements.midyear-acquisition-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the whole year counted, a company with a bad year could buy its way out. Sign a deal on December 30, add twelve months of someone else's profits, and income jumps overnight. An investor would see strong results that the managers had nothing to do with.\n\nThe rule leaves readers something to watch for next year. The group's sales will rise simply because the subsidiary is in for twelve months instead of six. That is not growth, and someone who takes it for growth may pay too much for the stock.",
+          "text": "If the whole year counted, a company could buy its results. The rule makes the group report only what it earned under its own management.\n\nSuppose Panda Industries has a bad year and earns $1,000,000, against $3,000,000 the year before. On December 28 it buys a company that earned $2,500,000 that year.\n\n- **With the whole year included,** Panda reports $3,500,000, its best result ever.\n- **With the rule,** it reports about $1,000,000, because the new subsidiary was in the group for only a few days.\n\nUnder the first version, an investor would pay for a recovery that never happened. Panda's own business had lost two-thirds of its profit, and the purchase would hide that. Income is **overstated** by about $2,500,000, all of it earned for the subsidiary's former owners and paid for in the price.\n\nThe rule leaves readers one thing to watch. In the next year the subsidiary counts for twelve months, so sales and income will jump even if neither company sells more. An investor who takes that for growth can overpay as well. Comparing the parent's own results with last year's shows how much is real.",
           "followups": [
-            "Is the acquisition itself an investing cash flow?",
-            "What happens to pre-acquisition retained earnings?",
-            "Is comprehensive income treated the same way?"
+            "Are earlier years restated for the new subsidiary?",
+            "How does the rule apply to cash flows?",
+            "Is step-up depreciation counted for a partial year too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.midyear-acquisition-income.card-plain": 1,
-        "far-consolidated-financial-statements.midyear-acquisition-income.card-example": 1,
-        "far-consolidated-financial-statements.midyear-acquisition-income.card-matters": 1
+        "far-consolidated-financial-statements.midyear-acquisition-income.card-example": 2,
+        "far-consolidated-financial-statements.midyear-acquisition-income.card-matters": 2,
+        "far-consolidated-financial-statements.midyear-acquisition-income.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "cfa8ff79d2da",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine paying $500 for a coat and finding $60 in its pocket that comes with it. You are down $440, not $500.\n\nThe parent paid $500,000 and got control of a company with $60,000 in the bank, so the group's cash fell by $440,000. Why all $60,000, when it bought 80%? Because the consolidated balance sheet now includes every dollar of the subsidiary's cash. The outside owners' 20% is shown as their claim in equity, not by leaving some of the cash out.",
+          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The group's cash went down by $440,000. It paid out $500,000 and took in a company with $60,000 in the bank.\n\n**Why net.** The consolidated balance sheet includes the subsidiary's cash from the day control passes. If the statement showed the full $500,000, it would explain too large a drop in cash.\n\n**Why all $60,000.** A subsidiary is consolidated at 100%, cash included. The outside owners' 20% is shown as their claim in equity. They do not hold 20% of the bank account.\n\n**Why investing.** The parent bought a business. Paying cash to obtain control is an investing outflow, on one line, net of cash acquired. The subsidiary's inventory, equipment, and debts that came with it are not cash flows, so they do not appear as separate lines.\n\n**What would change the figure.**\n\n- **Paying partly in stock.** Only cash counts. Shares issued are a noncash activity, disclosed separately.\n- **Buying more shares later.** The parent already has control, so that payment is financing.\n- **A subsidiary with more cash than the price.** The net amount would be an inflow, still in investing.\n\n**Working out other lines.** Under the indirect method, the changes in receivables and inventory must leave out the balances that came with the subsidiary. Those rose because of the purchase, not because of operations.\n\nExam choices may include $500,000, $452,000, and $440,000 labeled as financing. Check the amount and the section separately.",
           "followups": [
-            "What if part of the price were paid in stock?",
-            "What if the parent later buys the other 20%?",
-            "Which subsidiary cash flows are included afterward?"
+            "Which of the subsidiary's cash flows are included afterward?",
+            "How are dividends to outside owners classified?",
+            "Does the parent's percentage affect how much is consolidated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps.v1",
+          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash that went out.** $500,000, paid to the sellers.\n2. **Find the cash that came in with the company.** All $60,000, because a subsidiary is consolidated at 100%.\n3. **Net them.** $500,000 - $60,000 = **$440,000**.\n4. **Place it.** Paying cash to obtain control is an investing activity, reported as one net outflow.\n\nThe slip is to count only 80% of the subsidiary's cash: 80% × $60,000 = $48,000, which gives $452,000. The other is to report the full $500,000, which leaves $60,000 of the group's cash unexplained.",
+          "text": "1. **Find the cash paid.** The sellers received **$500,000**. If part of the price had been stock, only the cash part would count.\n2. **Find the cash that came with the company.** All **$60,000**. The subsidiary is consolidated at 100%, so every dollar of its cash is now in the group's balance.\n3. **Net them.** $500,000 - $60,000 = **$440,000**.\n4. **Choose the section.** The payment obtained control of a business, so it is an investing outflow.\n5. **Check against the balance.** The parent's cash fell by $500,000, and the group's rose by $60,000 when the subsidiary joined. The net drop is $440,000.\n\nAn easy mistake is to take only the parent's 80% of the subsidiary's cash: 80% × $60,000 = $48,000, which gives $452,000. Another is to report $500,000, which leaves $60,000 of the group's cash with no explanation. The percentage acquired does not enter the computation at all.",
           "followups": [
             "What if the subsidiary held $600,000 of cash?",
-            "Where do dividends to outside owners go?",
-            "How does the acquisition appear on the balance sheet?"
+            "What if $200,000 of the price were paid in stock?",
+            "What if the parent later bought the other 20%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-matters.v1",
+          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Report $500,000, and the statement does not work: the group's cash would be $60,000 higher than its listed flows explain. Someone would have to invent an inflow to make it balance, perhaps in operating activities, where it would look like money earned from customers.\n\nTaking 80% of the cash creates a smaller version of the same hole, $12,000. For an investor the net figure is also the useful one. It is what the expansion really took out of the group's bank accounts, and so what has to be replaced from operations or new borrowing.",
+          "text": "A cash flow statement has to explain the change in cash exactly. A wrong figure here pushes an error into some other line, where it can do more harm.\n\nSuppose Koala Co. pays $5,000,000 for a company that has $1,200,000 in the bank, and reports the full $5,000,000 as an investing outflow. The statement no longer agrees with the balance sheet by $1,200,000. To make it balance, someone adds the $1,200,000 to operating activities.\n\n- **Operating cash flow** is **overstated** by $1,200,000. It looks like money collected from customers.\n- **Investing outflows** are overstated by the same amount.\n- **The change in cash** is right, so the total raises no question.\n\nA lender reads operating cash flow to judge whether Koala can repay a loan each year. Suppose it was really $800,000 and is reported as $2,000,000. The lender approves payments of $1,500,000 a year, far more than Koala's operations bring in.\n\nThe net figure is the more useful one for owners as well. It says what the deal took out of the group's bank accounts, $3,800,000, which is the amount that has to be earned back.",
           "followups": [
-            "Are later share purchases also investing?",
-            "Are the parent's loans to the subsidiary shown?",
-            "What if the acquisition were in midyear?"
+            "Why are later purchases of shares not investing?",
+            "How are intercompany cash flows treated?",
+            "Where does operating cash flow start under the indirect method?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.cash-paid-for-acquisition.card-plain": 1,
-        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps": 1,
-        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-matters": 1
+        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps": 3,
+        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-matters": 2,
+        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-detail": 1
       }
     },
     {
@@ -1040,37 +1062,37 @@
       "hash": "091e7677af14",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.nci-cash-flows.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money that moves between a company and its owners is financing: dividends, buying back shares, selling new ones. The subsidiary's outside shareholders are owners too, because their stake is part of the group's equity. So paying them a dividend, or buying them out, is a deal with owners.\n\nPaying to **get** control is different. That brings in a business the group did not have, so it is investing. Once the group has control, buying a few more shares adds no factory and no customer. It only changes who owns what is already there.",
+          "id": "far-consolidated-financial-statements.nci-cash-flows.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The outside shareholders own part of consolidated equity, so cash that passes between them and the group is a deal with owners. Deals with owners are financing.\n\n**Financing:**\n\n- Dividends the subsidiary pays to outside shareholders.\n- Cash the parent pays to buy more shares from them, when it already has control.\n- Cash the parent receives when it sells some shares and keeps control.\n\n**Investing:** cash paid to obtain control in the first place, net of the cash acquired. That brings a new business into the group. A later purchase of shares brings in no new factory or customer. It only changes who owns what the group already runs.\n\n**Not reported at all:** dividends the subsidiary pays to the parent, and loans or payments between members. The group's cash is the same before and after.\n\n**Why operating activities start from consolidated net income.** The statement covers all of the subsidiary's cash flows, 100% of them. Its customers' payments all come into the group, including those that produced the outside owners' share of profit. Dividing income between two sets of owners moves no cash. So their share is not subtracted at the start, and it is not added back later either.\n\nA trap in the indirect method is to start from net income attributable to the parent. If a question gives only that figure, add the outside owners' share to get to consolidated net income first.",
           "followups": [
-            "What if the parent sells shares and keeps control?",
-            "Are dividends paid to the parent reported?",
-            "Why is the NCI's income not subtracted?"
+            "How is an ownership change recorded when control is kept?",
+            "Why are dividends to the parent eliminated?",
+            "How is cash paid to obtain control computed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-cash-flows.card-example.v1",
+          "id": "far-consolidated-financial-statements.nci-cash-flows.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries owns 70% of Koala Co. During the year:\n\n- Koala pays $60,000 of dividends: $42,000 to Panda and $18,000 to outside owners.\n- Panda pays $80,000 for another 10% of Koala.\n- Panda pays $300,000, net of cash acquired, for control of Kodiak Co.\n\n**Financing** outflows are $18,000 + $80,000 = $98,000. **Investing** outflows are $300,000. The $42,000 stayed inside the group, so it is eliminated.\n\nPanda bought shares twice, but only Kodiak was new to the group.",
+          "text": "Panda Industries owns 70% of Koala Co. During Year 2:\n\n- Koala pays $60,000 of dividends.\n- Later, Panda pays $80,000 for another 10% of Koala.\n- Panda pays $320,000 for control of Kodiak Co., which has $20,000 of cash.\n\n1. **Split the dividends.** 70% × $60,000 = $42,000 went to Panda and is eliminated. 30% × $60,000 = $18,000 went to outside owners.\n2. **Financing outflows.** $18,000 + $80,000 = **$98,000**. Both went to Koala's outside owners.\n3. **Investing outflow.** $320,000 - $20,000 = **$300,000**, because Kodiak is new to the group.\n\n**Change one fact.** Suppose Panda had held only 45% of Koala, using the equity method, and the $80,000 for another 10% had given it control. The payment would have brought Koala into the group, so it would be an investing outflow, net of all of Koala's cash. The shares, the seller, and the price would be the same. What matters is whether Panda had control before it paid.",
           "followups": [
-            "What if Panda had sold 5% of Koala instead?",
-            "Where does operating cash flow start?",
-            "How does the 10% purchase change APIC?"
+            "What if Panda had sold 5% of Koala and kept control?",
+            "What effect does the 10% purchase have on APIC?",
+            "Is Koala's net income included in full in operating activities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-cash-flows.card-matters.v2",
+          "id": "far-consolidated-financial-statements.nci-cash-flows.card-matters.v3",
           "preset": "card-matters",
-          "text": "Investing outflows look like a company building its future. If the cost of buying out other owners lands there, readers think that the group is expanding, when it has only paid some shareholders to leave. The money is gone and there is nothing new to show for it.\n\nThe starting point matters too. Take the outside owners' share off net income, and operating cash flow is too low by that amount, though the statement is meant to cover all of the subsidiary's cash flows. A lender judging whether operations can cover the loan payments would think that they fall short.",
+          "text": "Readers use the three sections for different questions: what the business earns in cash, what it is building, and how it deals with lenders and owners. A payment in the wrong section answers the wrong question.\n\nSuppose Grizzly Inc. pays $3,000,000 to buy out some of a subsidiary's outside owners and reports it as investing.\n\n- **Investing outflows** are **overstated** by $3,000,000, and an investor thinks that Grizzly is expanding.\n- **In truth** it runs the same factories as before. The cash is gone, and there will be no new sales to pay it back.\n\nThe starting point matters just as much. Suppose the outside owners' share of income is $400,000, and Grizzly begins its reconciliation from the parent's share.\n\n- **Operating cash flow** is **understated** by $400,000, and the statement no longer explains the change in cash.\n- **A bank** that requires operating cash flow of $2,000,000 sees $1,700,000, when the right figure is $2,100,000. It declares that Grizzly has broken its loan agreement.\n\nGrizzly then pays a fee to keep a loan it was entitled to, because a division of income was treated as if cash had left the building.",
           "followups": [
-            "What if the NCI's share is a loss?",
-            "Which cash flows between affiliates are eliminated?",
-            "What if the parent sells some shares but keeps control?"
+            "Which cash flows between group members are eliminated?",
+            "What changes the noncontrolling interest's balance besides dividends?",
+            "Is the parent's own dividend also a financing outflow?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1078,8 +1100,9 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.nci-cash-flows.card-plain": 1,
-        "far-consolidated-financial-statements.nci-cash-flows.card-example": 1,
-        "far-consolidated-financial-statements.nci-cash-flows.card-matters": 2
+        "far-consolidated-financial-statements.nci-cash-flows.card-example": 2,
+        "far-consolidated-financial-statements.nci-cash-flows.card-matters": 3,
+        "far-consolidated-financial-statements.nci-cash-flows.card-detail": 2
       }
     }
   ]

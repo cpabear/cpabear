@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01358.mcq-steps.v1",
+      "id": "MCQ-BAR-01358.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the noncash fixed costs.** Depreciation of $180,000 + amortization of $60,000 = $240,000.\n2. **Find cash fixed costs.** $900,000 - $240,000 = $660,000.\n3. **Divide by the CM ratio.** $660,000 ÷ 40% = $1,650,000.\n4. **Compare with accounting breakeven.** $900,000 ÷ 40% = $2,250,000.\n5. **Leave out taxes.** There is no operating income to tax below $2,250,000.\n\nCash breakeven is $1,650,000 of sales. On the exam, strip out every noncash fixed cost, amortization as well as depreciation, before you divide.",
+      "text": "1. **Noncash fixed costs.** Depreciation and patent amortization both spread the cost of assets bought earlier, and neither uses cash now: $180,000 + $60,000 = $240,000.\n2. **Cash fixed costs.** Cash breakeven has to cover only what Grizzly pays in cash: $900,000 - $240,000 = $660,000.\n3. **Cash breakeven sales.** The answer is in dollars, so divide by the contribution margin ratio: $660,000 ÷ 40% = **$1,650,000**.\n4. **Tax rate.** Accounting breakeven is $900,000 ÷ 40% = $2,250,000. Below that, Grizzly has no operating income to tax, so the 25% stays out.\n5. **Budgeted sales.** The $3,000,000 also stays out. Breakeven depends on fixed costs and the ratio, not on the sales Grizzly expects.\n\nThe most common slip is to remove the depreciation but keep the amortization. That leaves $720,000 to cover and gives $1,800,000. Dividing the $240,000 of noncash costs by the ratio gives $600,000, which covers the wrong part of the fixed costs.",
       "followups": [
         "What is cash breakeven in units at a $50 price?",
         "How far can sales fall before cash runs short?",
         "What if the patent amortization were $120,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01358.mcq-explain-choices": 1,
     "MCQ-BAR-01358.mcq-concept": 1,
-    "MCQ-BAR-01358.mcq-steps": 1
+    "MCQ-BAR-01358.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "00fcaaed783e",
   "answers": [
     {
-      "id": "MCQ-ISC-00953.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00953.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,500. A date with no time means midnight at the start of that day, so the range ends at the first instant of December 31.\n\n**$6,000.** This leaves out lines 21 and 23, posted exactly at midnight. `BETWEEN` includes both endpoints.\n\n**$7,500.** This leaves out line 23, which equals the upper endpoint exactly, so it is included.\n\n**$10,500.** This is the answer. Lines 21 ($1,500), 22 ($6,000), and 23 ($3,000) total $1,500 + $6,000 + $3,000 = $10,500.\n\n**$26,500.** This adds lines 24 and 25, posted later on December 31. They fall after the upper endpoint.",
+      "text": "The answer is $10,500. A date entered with no time stands for midnight at the start of that day, so `BETWEEN` January 1 and December 31 stops at the first instant of December 31.\n\n**$6,000.** This leaves out lines 21 and 23, both posted exactly at midnight, as if `BETWEEN` excluded its endpoints. `BETWEEN x AND y` means greater than or equal to x and less than or equal to y, so a posting exactly at either endpoint is included.\n\n**$7,500.** This keeps line 21 but leaves out line 23, as if `BETWEEN` excluded only its upper endpoint, the way the half-open form does. Line 23, at 12:00 a.m. on December 31, equals `@YearEnd` exactly, so `BETWEEN` includes it.\n\n**$10,500.** This is the answer. Lines 21 ($1,500), 22 ($6,000), and 23 ($3,000) fall between midnight on January 1 and midnight at the start of December 31.\n\n**$26,500.** This counts lines 24 and 25 too, as if the upper endpoint meant the end of December 31. It means the start. Postings at 4:45 p.m. and 11:10 p.m. on December 31 are later than the endpoint, so they are lost.\n\n| Line | Posted | Within the range? |\n|---|---|---|\n| 21 | Jan 1, Year 2, 12:00 a.m. | Yes, the lower endpoint |\n| 22 | Dec 30, Year 2, 5:05 p.m. | Yes |\n| 23 | Dec 31, Year 2, 12:00 a.m. | Yes, the upper endpoint |\n| 24 | Dec 31, Year 2, 4:45 p.m. | No |\n| 25 | Dec 31, Year 2, 11:10 p.m. | No |\n| 26 | Jan 1, Year 3, 9:10 a.m. | No |\n\nThe lost $16,000 sits on the last day of the year, exactly where a cutoff test looks hardest. Writing the range as `PostDate >= @YearStart AND PostDate < @NextYearStart` captures the whole day.",
       "followups": [
         "Why is the half-open form safer for dates?",
         "What if PostDate stored dates without times?",
         "How should the revenue total be reconciled afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00953.mcq-concept.v2",
+      "id": "MCQ-ISC-00953.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "`BETWEEN x AND y` includes both endpoints. When a column stores a time, a date entered with no time means midnight at the start of that day. So the upper endpoint is the first instant of December 31, and later postings that day are silently left out.\n\nThe remedy is the half-open form: on or after the first day, and before the first day of the next period. Here lines 24 and 25, $16,000 posted on December 31, are lost, exactly where a cutoff test matters most. Also agree the total to the general ledger. See [Example: Revenue Journal Entries](/isc/data-management/sql-joins-and-query-review#example-revenue-journal-entries).",
+      "text": "The question tests a trap from the revenue journal entries example: `BETWEEN` on a date column that also stores a time.\n\n`BETWEEN x AND y` includes both endpoints. On a column that stores only dates, `BETWEEN` January 1 and December 31 captures the whole year. But when the column carries a time, a date entered with no time stands for midnight at the start of that day, so the upper endpoint is the first instant of December 31. Everything posted later that day falls outside the range, with no warning.\n\nThe chapter's remedy: on dates that may carry a time, use the half-open form, greater than or equal to the first day and less than the first day of the next period. That captures every moment of the last day.\n\nApplied to Polar, the range runs from 12:00 a.m. on January 1, Year 2, to 12:00 a.m. on December 31, Year 2. Line 21, at exactly the lower endpoint, and line 23, at exactly the upper endpoint, are included, along with line 22. Lines 24 and 25, $16,000 posted during December 31, are lost, and line 26 belongs to Year 3. The query picks up $10,500 from these lines.\n\nThose lost December 31 postings are the ones a cutoff test most needs, which is why the chapter's example insists on the half-open form and on agreeing the corrected total to the revenue activity in the general ledger. See [Example: Revenue Journal Entries](/isc/data-management/sql-joins-and-query-review#example-revenue-journal-entries).",
       "followups": [
         "How does the sign convention affect a revenue query?",
         "Why check LIKE '4%' against the chart of accounts?",
         "Should line 26 be tested for cutoff too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00953.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00953.mcq-explain-choices": 2,
-    "MCQ-ISC-00953.mcq-concept": 2,
+    "MCQ-ISC-00953.mcq-explain-choices": 3,
+    "MCQ-ISC-00953.mcq-concept": 3,
     "MCQ-ISC-00953.mcq-steps": 1
   }
 }

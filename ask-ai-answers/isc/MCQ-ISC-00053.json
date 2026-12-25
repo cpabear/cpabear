@@ -3,33 +3,33 @@
   "hash": "d1f5cd8ab0c1",
   "answers": [
     {
-      "id": "MCQ-ISC-00053.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00053.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the common criteria plus PI1.1 through PI1.5. Every SOC 2® engagement uses the common criteria, and processing integrity adds five of its own.\n\n**The common criteria plus PI1.1 through PI1.5.** This is the answer. The five cover specifications, inputs, processing, outputs, and storage.\n\n**PI1.1 through PI1.5 only, because processing integrity is in scope.** The category's criteria are added to the common criteria, not substituted for them.\n\n**The common criteria only, because they already cover processing integrity.** They do not address concerns such as complete and accurate inputs, so the category has its own.\n\n**PI1.1 through PI1.5 plus the criteria of every other category.** Availability, confidentiality, or privacy criteria apply only if that category is in scope.",
+      "text": "The answer is the common criteria plus PI1.1 through PI1.5. The common criteria apply to every SOC 2® engagement, and including processing integrity adds its own five criteria on top of them.\n\n**The common criteria plus PI1.1 through PI1.5.** This is the answer. Every SOC 2® engagement uses the common criteria. Each additional Trust Services category in scope adds its own criteria, and processing integrity adds five: defining and communicating specifications (PI1.1), and controls over inputs (PI1.2), processing (PI1.3), outputs (PI1.4), and storage (PI1.5).\n\n**PI1.1 through PI1.5 only, because processing integrity is in scope.** This treats the category's criteria as a replacement for the common criteria. They are added to the common criteria, not used in their place.\n\n**The common criteria only, because they already cover processing integrity.** The common criteria do not address processing integrity's specific concerns, such as whether inputs are complete and accurate and whether output is delivered in line with specifications. That is why the category has five criteria of its own.\n\n**PI1.1 through PI1.5 plus the criteria of every other category.** Only the categories in scope add criteria. Availability, confidentiality, and privacy criteria apply only if those categories are included in the engagement.\n\nIn practice, the service auditor maps the entity's input, processing, and output controls to the five processing integrity criteria and its other controls to the common criteria.",
       "followups": [
         "What does each processing integrity criterion cover?",
         "Can one SOC 2® engagement include several categories?",
         "Where would an input edit check be mapped?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00053.mcq-concept.v2",
+      "id": "MCQ-ISC-00053.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A SOC 2® engagement builds its criteria in layers. Every engagement uses the **common criteria**. Each extra Trust Services category in scope adds its own.\n\nProcessing integrity means processing is complete, valid, accurate, timely, and authorized. It adds PI1.1 (specifications), PI1.2 (inputs), PI1.3 (processing), PI1.4 (outputs), and PI1.5 (storage). Categories left out of scope add nothing. So the claims system is judged against the common criteria plus those five. See [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
+      "text": "This question tests how the criteria for a SOC 2® engagement are assembled.\n\nProcessing integrity is one of the five Trust Services categories, and it means that system processing is complete, valid, accurate, timely, and authorized. The criteria a service auditor uses are built in layers:\n\n| Layer | Applies when | Criteria |\n|---|---|---|\n| Common criteria | Every SOC 2® engagement | The common criteria |\n| Processing integrity | Processing integrity is in scope | PI1.1 through PI1.5 |\n| Availability, confidentiality, privacy | Only if each is in scope | That category's own criteria |\n\nProcessing integrity's five criteria follow the flow of data: PI1.1 defines and communicates what the entity processes, PI1.2 covers inputs, PI1.3 processing, PI1.4 outputs, and PI1.5 storage. The common criteria do not reach those specific concerns, which is why the category adds criteria rather than relying on the common set. And because only the categories in scope add criteria, the others stay out unless the engagement includes them.\n\nHoneycomb & Hollow's engagement includes processing integrity, so it evaluates the claims processing system's controls against the common criteria plus PI1.1 through PI1.5. That is the answer. See [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
       "followups": [
         "How are findings classified in a SOC 2® engagement?",
         "Which criterion covers delivering output on time?",
         "Why does PI1.1 come before the control criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00053.mcq-explain-choices": 2,
-    "MCQ-ISC-00053.mcq-concept": 2,
+    "MCQ-ISC-00053.mcq-explain-choices": 3,
+    "MCQ-ISC-00053.mcq-concept": 3,
     "MCQ-ISC-00053.mcq-remember": 1
   }
 }

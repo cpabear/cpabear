@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01383.mcq-steps.v1",
+      "id": "MCQ-BAR-01383.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **New debt.** $2,000,000 existing + $2,000,000 borrowed = $4,000,000.\n2. **New equity.** The repurchase pays $2,000,000 of cash to shareholders and reduces equity: $6,000,000 - $2,000,000 = $4,000,000.\n3. **Divide.** $4,000,000 ÷ $4,000,000 = 1.00.\n4. **Compare with the start.** Before the recapitalization, debt-to-equity was $2,000,000 ÷ $6,000,000 = 0.33, so it has tripled.\n5. **Set aside the rest.** EBIT and interest matter for times interest earned, which falls from $1,000,000 ÷ $160,000 = 6.25 to $1,000,000 ÷ $320,000 = 3.13, not for debt-to-equity.\n\nDebt-to-equity is 1.00. On the exam, when borrowed money is used to buy back stock, change both the numerator and the denominator.",
+      "text": "1. **New debt.** The loan is added to what Panda already owes: $2,000,000 + $2,000,000 = $4,000,000.\n2. **New equity.** Buying back shares returns cash to shareholders, so it shrinks their stake: $6,000,000 - $2,000,000 = $4,000,000. The cost of the shares reduces equity whether they are retired or held as treasury stock.\n3. **Debt-to-equity.** $4,000,000 ÷ $4,000,000 = **1.00**.\n4. **Compare with the start.** The ratio was $2,000,000 ÷ $6,000,000 = 0.33, so it has tripled. The same $2,000,000 raised the top and lowered the bottom.\n5. **EBIT and interest.** They stay out. They measure whether Panda can cover its interest, not how it is financed.\n\nThe most common slip is to add the debt but leave equity alone, which gives $4,000,000 ÷ $6,000,000 = 0.67. That would be right only if the cash had been spent on assets. Dividing by total capital of $8,000,000 gives 0.50.",
       "followups": [
         "What if Panda issued stock to repay $1,000,000 of debt?",
-        "What if Panda spent the cash on equipment instead?",
-        "What is debt-to-total capital after the buyback?"
+        "How far does times interest earned fall?",
+        "How might the buyback affect Panda's EPS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01383.mcq-explain-choices": 1,
     "MCQ-BAR-01383.mcq-concept": 1,
-    "MCQ-BAR-01383.mcq-steps": 1
+    "MCQ-BAR-01383.mcq-steps": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "af6761dced2c",
   "answers": [
     {
-      "id": "MCQ-TCP-01024.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01024.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000. A recourse share is what a partner must contribute if the assets became worthless (Reg. §1.752-2(b)).\n\n**$5,000.** This is the answer. The $100,000 constructive loss gives Pat 25%, $25,000, against her $20,000 capital, leaving a $5,000 deficit.\n\n**$15,000.** This applies 25% to the $60,000 loan. That works only when capital accounts match the loss ratio, and here each partner contributed equally.\n\n**$25,000.** This is Pat's share of the loss before using her $20,000 capital.\n\n**$30,000.** This splits the loan 50/50 by profits. Recourse debt follows who would pay, not profits.",
+      "text": "The answer is $5,000. A partner's share of a recourse liability is the amount she would have to contribute to pay it if the partnership's assets became worthless, found by a constructive liquidation (Reg. §1.752-2(b)).\n\n**$5,000.** This is the answer. The constructive liquidation produces a $100,000 loss, of which Pat bears 25%, or $25,000. Her $20,000 capital account falls to a $5,000 deficit, which she would have to contribute to pay the lender.\n\n**$15,000.** This applies Pat's 25% loss share directly to the $60,000 loan. The loss ratio gives the right answer only when capital accounts are in proportion to loss shares. Here each partner contributed $20,000, so the shortcut fails.\n\n**$25,000.** This is Pat's share of the constructive liquidation loss before her capital account absorbs it. She bears only the deficit left after her $20,000 of capital is used up: $25,000 - $20,000 = $5,000.\n\n**$30,000.** This shares the loan by the 50:50 profit ratio, the usual last tier for nonrecourse debt. A recourse loan goes to the partners who would have to pay it, which here depends on loss shares and capital accounts.\n\n| | Sam | Pat |\n|---|---:|---:|\n| Capital contributed | $20,000 | $20,000 |\n| Share of the $100,000 constructive loss | ($75,000) | ($25,000) |\n| Deficit to restore | $55,000 | $5,000 |\n| Share of the $60,000 recourse loan | $55,000 | $5,000 |",
       "followups": [
         "What is Sam's share of the recourse loan?",
         "How would a nonrecourse loan be shared here?",
         "Does the loss ratio work if capital is 75:25?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01024.mcq-concept.v2",
+      "id": "MCQ-TCP-01024.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To share recourse debt, the regulations run a **constructive liquidation** (Reg. §1.752-2(b)). All assets, including cash, become worthless (property securing nonrecourse debt goes to that lender), all debts come due, and the loss is allocated under the agreement. Each partner bears the debt to the extent she must restore a capital account deficit.\n\nThe loss ratio gives the answer only when capital accounts are proportional to loss shares. Here contributions were equal but losses are 75:25, so capital absorbs most of Pat's loss. See [Recourse Debt When Loss and Profit Shares Differ](/tcp/entity-tax-compliance/how-to-review-basis-schedules#recourse-debt-when-loss-and-profit-shares-differ).",
+      "text": "The question tests how recourse debt is shared when partners split losses differently from profits. The test is economic: who would actually have to pay the lender if the partnership's assets were gone?\n\nThe rule: the regulations run a constructive liquidation (Reg. §1.752-2(b)). Every partnership asset, cash included, is treated as worthless, except that property securing a nonrecourse loan goes to that lender; every liability comes due; and the assets are treated as sold for nothing. The resulting loss is allocated under the partnership agreement, and each partner bears the recourse debt to the extent she would have to contribute to make up a deficit in her capital account. When capital accounts are in proportion to loss shares, that is simply the loss ratio. Nonrecourse debt is still shared by profits.\n\nApplied here, Grizzly's only asset is $100,000 of equipment, so the constructive loss is $100,000: $75,000 to Sam and $25,000 to Pat. Their $20,000 capital accounts become deficits of $55,000 and $5,000, which together repay the $60,000 loan. Pat's share is $5,000, not the $15,000 the loss ratio suggests, because the equal capital accounts are not in the 75:25 loss proportion. The reviewer reads the partnership agreement for loss shares and deficit restoration, and the capital accounts for the rest.\n\nSee [Recourse Debt When Loss and Profit Shares Differ](/tcp/entity-tax-compliance/how-to-review-basis-schedules#recourse-debt-when-loss-and-profit-shares-differ).",
       "followups": [
         "How does Pat's share affect her outside basis?",
         "Why is nonrecourse debt shared by profits instead?",
         "What if Pat had contributed $5,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01024.mcq-steps.v1",
+      "id": "MCQ-TCP-01024.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Treat every asset as worthless.** Grizzly's $100,000 of equipment produces a $100,000 loss.\n2. **Allocate the loss.** Sam, 75%: $75,000. Pat, 25%: $25,000.\n3. **Run each capital account.** Sam: $20,000 - $75,000 leaves a $55,000 deficit. Pat: $20,000 - $25,000 leaves a $5,000 deficit.\n4. **Check the deficits against the loan.** $55,000 + $5,000 = $60,000, the recourse loan.\n5. **Read off Pat's share.** $5,000.\n\nThe answer is $5,000. On the exam, use the loss ratio only after confirming that the capital accounts are in the same proportion; otherwise, run the constructive liquidation.",
+      "text": "1. **What the rule asks.** A partner's share of recourse debt is what she would have to pay if the partnership could not. To find it, suppose that every asset is worthless and the loan is due.\n2. **The loss.** All of Grizzly's cash went into the equipment: $20,000 + $20,000 + $60,000 = $100,000.\n3. **Pat's share of it.** Losses are split 75/25: $100,000 × 25% = $25,000.\n4. **Pat's deficit.** Her own capital absorbs the first $20,000: $25,000 - $20,000 = $5,000. She must restore that deficit, so her share of the loan is **$5,000**.\n5. **Check with Sam.** His deficit is $75,000 - $20,000 = $55,000, and $55,000 + $5,000 = $60,000, the whole loan.\n\nThe most common slip is to apply the 25% loss share to the loan itself, which gives $15,000. That works only when capital accounts are in the same 75/25 proportion, and here they are equal. The profit ratio, used for nonrecourse debt, gives $30,000.",
       "followups": [
         "What is Pat's outside basis after the purchase?",
-        "What if the loan were nonrecourse?",
+        "What if they had contributed $30,000 and $10,000?",
         "Who bears a recourse loan in a limited partnership?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01024.mcq-explain-choices": 2,
-    "MCQ-TCP-01024.mcq-concept": 2,
-    "MCQ-TCP-01024.mcq-steps": 1
+    "MCQ-TCP-01024.mcq-explain-choices": 3,
+    "MCQ-TCP-01024.mcq-concept": 3,
+    "MCQ-TCP-01024.mcq-steps": 2
   }
 }

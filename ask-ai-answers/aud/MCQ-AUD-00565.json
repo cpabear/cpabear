@@ -3,33 +3,33 @@
   "hash": "adb65df2f9aa",
   "answers": [
     {
-      "id": "MCQ-AUD-00565.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00565.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is requests listing the open invoices, asking the customers to confirm each. A request works only if the respondent can check it, and these customers track invoices one at a time.\n\n**Negative requests.** Silence proves little, and negative requests suit many small balances, not the largest customers.\n\n**Blank requests.** A blank form still asks for a total these systems cannot produce.\n\n**The same balance requests, then alternative procedures.** This plans on failure and gives up evidence that could be obtained.\n\n**Requests listing the open invoices.** This is the answer. Customers can check each invoice's number, date, amount, and unpaid status, so more reply and each reply is more reliable.",
+      "text": "The answer is requests listing the open invoices, asking the customers to confirm each. A confirmation request works only if the respondent can answer it from its own records, and these customers' payment systems track invoices one at a time.\n\n**Negative requests.** Negative requests treat silence as agreement, which tells the auditor little when the respondents cannot easily check what they are asked. They also suit large numbers of small, homogeneous balances, and these are Polar's largest customers, owing $1,800,000 in total.\n\n**Blank requests.** A blank form is generally more reliable than a formatted one, but it still asks for a total balance, which these customers' systems cannot produce. It would draw even fewer useful replies.\n\n**The same balance requests, then alternative procedures.** This plans for nonresponses instead of designing a request the customers can answer. The auditor would give up external evidence it could have obtained for a large share of the receivables.\n\n**Requests listing the open invoices.** This is the answer. Customers that track invoices individually can check each listed invoice's number, date, and amount, and whether it was unpaid at year-end, against their own records. More of them reply, and each reply is more reliable because they are checking something their records actually contain. Any part of the balance the request leaves out is covered with other procedures, such as examining payments received after year-end.",
       "followups": [
         "Why do voucher systems make balance confirmations hard to answer?",
         "How does the auditor cover invoices the request leaves out?",
         "Who at the customer should receive these requests?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00565.mcq-concept.v2",
+      "id": "MCQ-AUD-00565.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A confirmation is only as good as the respondent's ability to check it, so the auditor considers whether the party can readily provide what is asked. Some large companies and governments pay through voucher systems that track invoices but keep no running balance per supplier.\n\nFor them, the auditor asks about individual invoices: numbers, dates, amounts, and whether unpaid at year-end. More reply, and more reliably. Any part of the balance not covered is tested another way, such as with payments received after year-end.\n\nSee [Confirming Invoices Instead of Balances](/aud/audit-evidence-and-procedures/external-confirmations#confirming-invoices-instead-of-balances).",
+      "text": "This question tests how the auditor designs a positive confirmation request around what the respondent can confirm.\n\nA confirmation is only as good as the respondent's ability to check it. In designing a positive request, the auditor considers whether the confirming party can readily confirm or provide the information asked for. Some customers, especially large companies and governments, pay through voucher systems that track each invoice separately and never compute a running balance owed to each supplier. Asked to confirm a total, they often cannot answer, or they answer without really checking.\n\nFor those customers, the auditor asks instead about the individual invoices that make up the balance: their numbers, dates, and amounts, and whether each was unpaid at year-end. Two things improve. More customers reply, and each reply is more reliable, because the respondent checks the request against records it actually keeps. The auditor covers any part of the balance the request leaves out with other procedures, such as examining payments received after year-end.\n\nApplied to Polar: several large customers, owing $1,800,000, have said in past years that they cannot report a total balance. A negative request would treat their silence as agreement, a blank request still asks for a total, and planning on alternative procedures gives up evidence the auditor could have obtained. Listing the open invoices and asking the customers to confirm each one is the design that fits. See [Confirming Invoices Instead of Balances](/aud/audit-evidence-and-procedures/external-confirmations#confirming-invoices-instead-of-balances).",
       "followups": [
         "Does an invoice-level request still count as a positive confirmation?",
         "What if a customer confirms some invoices but not others?",
         "Why would a negative request tell the auditor little here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00565.mcq-explain-choices": 2,
-    "MCQ-AUD-00565.mcq-concept": 2,
+    "MCQ-AUD-00565.mcq-explain-choices": 3,
+    "MCQ-AUD-00565.mcq-concept": 3,
     "MCQ-AUD-00565.mcq-remember": 1
   }
 }

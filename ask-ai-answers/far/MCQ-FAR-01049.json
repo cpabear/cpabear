@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01049.mcq-steps.v1",
+      "id": "MCQ-FAR-01049.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the paid-in capital.** Preferred $100,000 + common $300,000 + APIC $450,000 = $850,000.\n2. **Add retained earnings.** $850,000 + $520,000 = $1,370,000.\n3. **Subtract the accumulated other comprehensive loss.** It is a debit balance: $1,370,000 - $35,000 = $1,335,000.\n4. **Subtract treasury stock at cost.** $1,335,000 - $66,000 = $1,269,000.\n5. **Leave the share counts out of the total.** They are disclosed, not added.\n\nTotal stockholders' equity is $1,269,000. On the exam, mark the sign of each line before adding: AOCI can go either way, and treasury stock always subtracts.",
+      "text": "1. **Paid-in capital.** Start with what the owners invested, par value and the excess over par: $100,000 + $300,000 + $450,000 = $850,000.\n2. **Retained earnings.** Add the past income Polar has kept: $850,000 + $520,000 = $1,370,000.\n3. **Accumulated other comprehensive loss.** Unrealized losses on AFS debt securities skip net income and build up in this account. A debit balance reduces equity: $1,370,000 - $35,000 = $1,335,000.\n4. **Treasury stock.** Polar paid $66,000 to buy back its own shares. That returned capital to owners, so it is a deduction from equity, not an asset: $1,335,000 - $66,000 = **$1,269,000**.\n5. **Share counts.** The 200,000 authorized and 60,000 issued shares are disclosed. They add nothing, because the dollar balances already reflect the shares issued.\n\nNearly every wrong turn here is a sign. Adding the accumulated other comprehensive loss gives $1,339,000, and adding the treasury stock gives $1,401,000. Both are debit balances inside equity, so both subtract.",
       "followups": [
         "What if AOCI had a $35,000 credit balance?",
         "How is the number of outstanding shares found?",
-        "Where are cash dividends payable reported?"
+        "What if Polar resold the treasury stock above cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01049.mcq-explain-choices": 1,
     "MCQ-FAR-01049.mcq-concept": 1,
-    "MCQ-FAR-01049.mcq-steps": 1
+    "MCQ-FAR-01049.mcq-steps": 2
   }
 }

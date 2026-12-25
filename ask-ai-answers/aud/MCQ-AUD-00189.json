@@ -3,33 +3,33 @@
   "hash": "a3c6541f0602",
   "answers": [
     {
-      "id": "MCQ-AUD-00189.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00189.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is occurrence. The auditor starts with recorded sales and looks for the documents behind them (vouching), which tests whether they actually happened.\n\n**Completeness.** That is tested the other way, from shipping documents to the journal. A sample from the journal cannot find a missing sale.\n\n**Cutoff.** This tests the period, using transactions near year-end. This sample covers the whole year.\n\n**Occurrence.** This is the answer. A recorded sale with no shipping document could be fictitious.\n\n**Rights and obligations.** This concerns account balances, such as who owns receivables, not whether sales happened.",
+      "text": "The answer is occurrence. The procedure starts from entries already recorded in the sales journal and looks for the documents behind them, which is vouching, and vouching tests whether recorded transactions actually happened and pertain to the entity.\n\n**Completeness.** Completeness is tested in the opposite direction: starting from shipping documents and tracing them into the sales journal to see whether every shipment was recorded. A sample drawn from the sales journal can never reveal a sale that is missing from it.\n\n**Cutoff.** A cutoff test focuses on transactions near year-end to see whether they were recorded in the right period, usually by comparing recording dates with shipping dates. This sample is drawn from the whole year, and the test asks whether the sales happened, not when.\n\n**Occurrence.** This is the answer. For each recorded sale, the auditor looks for a customer order, a shipping document, and a sales invoice. A sales journal entry with no shipping document behind it would suggest a fictitious sale, which is an occurrence problem.\n\n**Rights and obligations.** Rights and obligations is an assertion about account balances, such as whether Grizzly owns its receivables or whether its liabilities are its own obligations. It does not address whether recorded sales took place.\n\nThe documents the auditor examines would serve several tests, so they do not decide the assertion. Where the sample starts does: here, in the records.",
       "followups": [
         "How would the auditor test completeness of sales instead?",
         "What would a shipment with no recorded sale mean?",
         "Which assertion does confirming receivables mainly test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00189.mcq-concept.v2",
+      "id": "MCQ-AUD-00189.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An assertion is a claim management makes in the statements. For sales, **occurrence** means recorded sales happened and belong to the entity. **Completeness** means all sales that should be recorded are.\n\nThe direction of testing often tells which:\n\n| Test | From and to | Assertion |\n|---|---|---|\n| Vouching | Records to supporting documents | Existence or occurrence |\n| Tracing | Source documents to records | Completeness |\n\nHere the auditor starts in the sales journal and goes to the documents, so it is vouching. See [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
+      "text": "This question tests how to match a procedure to the assertion it addresses. Assertions are the representations, explicit or implicit, that management makes when it presents financial statements. For a class of transactions such as sales, occurrence means the recorded transactions actually happened and pertain to the entity, and completeness means everything that should have been recorded was.\n\nThe direction of a test often decides which assertion it addresses:\n\n| Test | Starts from | Moves to | Assertion |\n|---|---|---|---|\n| Vouching | An item in the records | The documents that support it | Existence or occurrence |\n| Tracing | Source documents | The records | Completeness |\n\nThe logic follows from what each direction can find. Starting from the records, the auditor can find entries with nothing real behind them, such as a recorded sale with no shipping document. Starting from the documents, the auditor can find real events that never made it into the records, such as a shipment with no matching sale.\n\nGrizzly's auditor selects entries recorded in the sales journal and examines the customer order, shipping document, and sales invoice for each. That is vouching from the records to the support, so it addresses whether the recorded sales occurred. The sample spans the whole year rather than the days around year-end, so it is not a cutoff test, and rights and obligations concerns balances, not sales transactions. See [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
       "followups": [
         "How do PCAOB standards group these assertions?",
         "Does vouching ever test existence of a balance?",
         "Which assertion does searching for unrecorded liabilities test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00189.mcq-explain-choices": 2,
-    "MCQ-AUD-00189.mcq-concept": 2,
+    "MCQ-AUD-00189.mcq-explain-choices": 3,
+    "MCQ-AUD-00189.mcq-concept": 3,
     "MCQ-AUD-00189.mcq-remember": 1
   }
 }

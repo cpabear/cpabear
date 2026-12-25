@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01092.mcq-steps.v1",
+      "id": "MCQ-FAR-01092.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set up the roll-forward.** Beginning + additions - disposals = ending.\n2. **Fill in what you know.** $1,800,000 + additions - $250,000 = $2,100,000.\n3. **Solve for additions.** $2,100,000 - $1,800,000 + $250,000 = $550,000.\n4. **Remove the noncash addition.** $550,000 - $150,000 bought with the note = $400,000.\n5. **Set aside the other facts.** Accumulated depreciation, depreciation expense, and the $90,000 of proceeds do not change equipment at cost.\n\nCash purchases of equipment are $400,000. On the exam, write the T-account, solve for the missing amount, and then ask whether each piece used cash.",
+      "text": "1. **All additions.** The statements do not give the year's purchases, so solve for them from the equipment account. The sale took $250,000 of cost out, so additions had to cover that as well as the increase in the balance: $2,100,000 - $1,800,000 + $250,000 = $550,000.\n2. **Additions paid in cash.** The seller took a $150,000 note for part of the equipment. No cash moved, so that part is only disclosed as a noncash activity: $550,000 - $150,000 = **$400,000**.\n3. **What stays out.** The $180,000 of accumulated depreciation and the $210,000 of depreciation expense belong to a different account. The $90,000 is cash received from the sale, and it is not netted against purchases.\n\nThe most common slip is to use the net change in the account, $300,000, and forget that the sale hid part of the additions. Taking the note off that figure gives $150,000. Another is to leave the note in, which gives $550,000.",
       "followups": [
         "What gain does Kodiak report on the sale?",
         "Where does the $90,000 of proceeds go?",
         "How is the note purchase disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01092.mcq-explain-choices": 1,
     "MCQ-FAR-01092.mcq-concept": 1,
-    "MCQ-FAR-01092.mcq-steps": 1
+    "MCQ-FAR-01092.mcq-steps": 2
   }
 }

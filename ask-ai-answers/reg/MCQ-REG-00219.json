@@ -3,28 +3,28 @@
   "hash": "25312c2543d5",
   "answers": [
     {
-      "id": "MCQ-REG-00219.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00219.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $45,000. The $45,000 loss on the equipment is shared equally, $15,000 each, leaving Dee $60,000 - $15,000 = $45,000. Finn's account falls $5,000 below zero and Finn must pay that in, so there is enough cash.\n\n**$33,000.** This splits the $55,000 of cash by capital: 60% × $55,000 = $33,000. The loss must first be charged equally.\n\n**$42,500.** This charges the loss correctly but then makes Dee bear half of Finn's $5,000 deficit, which is $2,500: $45,000 - $2,500 = $42,500. Finn has ample assets and must pay it all.\n\n**$45,000.** This is the answer. Finn's $10,000 account less $15,000 is a $5,000 deficit. Once Finn pays it, $55,000 + $5,000 = $60,000 covers Dee's $45,000 and Eve's $15,000.\n\n**$60,000.** This is Dee's account before the sale. Dee's $15,000 share of the loss must be charged to it first.",
+      "text": "The answer is $45,000. The $45,000 loss on the equipment is charged to the partners equally, $15,000 each, which leaves Dee with $60,000 - $15,000 = $45,000. Finn's account falls to a $5,000 deficit, which he must contribute, so there is enough cash to pay Dee in full.\n\n**$33,000.** This divides the $55,000 of cash in proportion to the capital accounts before the sale: Dee's $60,000 is 60% of $100,000, and 60% × $55,000 = $33,000. The $45,000 loss must first be charged to the partners in their loss-sharing ratio, which is equal.\n\n**$42,500.** This charges the loss correctly but then spreads Finn's $5,000 deficit between Dee and Eve: $45,000 - $2,500 = $42,500. A partner whose account ends in a deficit must contribute that amount, and Finn has ample personal assets to pay it.\n\n**$45,000.** This is the answer. The loss is $100,000 - $55,000 = $45,000, or $15,000 each. The capital accounts become Dee $45,000, Eve $15,000, and Finn a $5,000 deficit. Finn pays in $5,000, so the partnership has $55,000 + $5,000 = $60,000, exactly enough to pay Dee $45,000 and Eve $15,000.\n\n**$60,000.** This pays Dee her capital account as it stood before the sale. Her $15,000 share of the loss on the equipment must be charged to her account first.\n\nFinn's ample personal assets are the key fact: they mean his deficit is paid in, rather than left for Dee and Eve to bear.",
       "followups": [
         "What if Finn had no personal assets at all?",
         "What would Eve receive in the final distribution?",
         "What if the equipment sold for $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00219.mcq-concept.v2",
+      "id": "MCQ-REG-00219.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In winding up, after outside creditors are paid:\n\n1. Charge the gain or loss on the sale to the capital accounts in the profit and loss ratio.\n2. A partner left with a deficit must contribute that amount.\n3. Each other partner receives the final capital balance.\n\nA deficit is what the partner owes the partnership. When that partner can pay, as Finn can, the others receive their full balances and do not share the shortfall. The loss here is split equally, not by capital. See [Dissociation and Dissolution](/reg/business-law/business-structures#dissociation-and-dissolution).",
+      "text": "This question tests the final distribution in winding up a general partnership, including a partner whose capital account ends in a deficit.\n\nIn plain English, the partnership sells its assets, charges the gain or loss to the partners, and then pays each partner the final balance of his or her account. A partner who ends up owing the partnership must pay in.\n\nAfter the creditors are paid, the rule has three steps:\n\n1. **Allocate the gain or loss on the sale** to the capital accounts in the profit and loss ratio.\n2. **A partner with a deficit contributes** that amount to the partnership.\n3. **Each partner receives the final balance** of his or her capital account.\n\n| | Dee | Eve | Finn |\n|---|---:|---:|---:|\n| Capital before the sale | $60,000 | $30,000 | $10,000 |\n| Share of the $45,000 loss | (15,000) | (15,000) | (15,000) |\n| Balance after the loss | $45,000 | $15,000 | (5,000) |\n| Finn's contribution | | | 5,000 |\n| Paid out | $45,000 | $15,000 | 0 |\n\nCash available is $55,000 from the sale plus Finn's $5,000, or $60,000, exactly the $45,000 + $15,000 owed to Dee and Eve. The loss is shared equally, not by capital, and Finn's deficit is his to pay, so Dee receives $45,000. See [Dissociation and Dissolution](/reg/business-law/business-structures#dissociation-and-dissolution).",
       "followups": [
         "Why is the loss shared equally rather than by capital?",
         "Who gets paid before the partners in winding up?",
         "Does dissolution end the partnership right away?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00219.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00219.mcq-explain-choices": 2,
-    "MCQ-REG-00219.mcq-concept": 2,
+    "MCQ-REG-00219.mcq-explain-choices": 3,
+    "MCQ-REG-00219.mcq-concept": 3,
     "MCQ-REG-00219.mcq-steps": 1
   }
 }

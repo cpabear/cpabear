@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00877.mcq-concept.v2",
+      "id": "MCQ-BAR-00877.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fund balances measure only current financial resources. Government-wide net position measures all economic resources. The reconciliation moves from one to the other:\n\n- **Add** capital assets, which the funds leave out.\n- **Subtract** long-term liabilities the funds have not recorded.\n- **Add** unavailable revenue, because full accrual already counts it as revenue.\n- **Add** the net position of an internal service fund that mainly serves governmental departments.\n\nHere the matured $100,000 of compensated absences is already a general fund liability, so only $800,000 is subtracted. See [Fund Balance to Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position).",
+      "text": "This question tests the reconciliation of total governmental fund balances to the net position of governmental activities.\n\nThe idea: both numbers describe the same governmental activities, but the funds measure only current financial resources, while the government-wide statements measure all economic resources. The reconciliation adds back what the funds leave out on the asset side and subtracts what they leave out on the liability side.\n\n| Item | Why | Amount |\n|---|---|--:|\n| Total fund balances | Starting point | $6,000,000 |\n| Capital assets, net | Not reported in the funds | 30,000,000 |\n| General obligation bonds | Long-term, not in the funds | (18,000,000) |\n| Compensated absences not already in the funds, $900,000 - $100,000 | Long-term, not in the funds | (800,000) |\n| Net pension liability | Long-term, not in the funds | (7,000,000) |\n| Unavailable revenue | Revenue under full accrual | 400,000 |\n| Internal service fund net position | Part of governmental activities | 600,000 |\n| Net position of governmental activities | | $11,200,000 |\n\nTwo items need care. Only the part of a liability that the funds have not already recorded is reconciled, so the matured $100,000 of compensated absences is not subtracted again. And unavailable revenue moves the opposite way from how it looks: removing a deferred inflow adds to net position. See [Fund Balance to Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position).",
       "followups": [
         "How does accrued interest on bonds affect the reconciliation?",
         "What if the internal service fund mainly served enterprise funds?",
         "Why are deferred inflows for pensions subtracted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00877.mcq-steps.v1",
+      "id": "MCQ-BAR-00877.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with fund balances.** $6,000,000.\n2. **Add capital assets.** $6,000,000 + $30,000,000 = $36,000,000.\n3. **Subtract long-term liabilities not in the funds.** Bonds of $18,000,000, compensated absences of $900,000 - $100,000 = $800,000, and the net pension liability of $7,000,000 total $25,800,000. $36,000,000 - $25,800,000 = $10,200,000.\n4. **Add unavailable revenue.** Full accrual recognizes it as revenue: $10,200,000 + $400,000 = $10,600,000.\n5. **Add the internal service fund.** It mainly serves governmental departments: $10,600,000 + $600,000 = $11,200,000.\n\nThe answer is $11,200,000.\n\nOn the exam, before subtracting a liability, check whether part of it is already in the funds. Matured amounts are, so subtract only the rest.",
+      "text": "1. **Starting point.** The funds report only current financial resources. Begin with their $6,000,000 and add or subtract what they leave out.\n2. **Capital assets.** The funds counted them as expenditures when bought, so add them: $6,000,000 + $30,000,000 = $36,000,000.\n3. **Long-term liabilities.** The funds report none of the bonds or the pension liability. They already report $100,000 of the compensated absences, so only $900,000 - $100,000 = $800,000 is missing. $36,000,000 - $18,000,000 - $7,000,000 - $800,000 = $10,200,000.\n4. **Unavailable revenue.** The funds deferred the taxes because cash will come too late. Full accrual counts them as revenue now: $10,200,000 + $400,000 = $10,600,000.\n5. **Internal service fund.** It is a proprietary fund, so it is not in the starting figure, but it mainly serves governmental departments: $10,600,000 + $600,000 = **$11,200,000**.\n\nThe most common slip is to subtract the full $900,000 of compensated absences, which counts the $100,000 twice and gives $11,100,000. Subtracting the unavailable revenue instead of adding it gives $10,400,000. Leaving out the internal service fund gives $10,600,000.",
       "followups": [
-        "What if none of the compensated absences had matured?",
+        "What if the internal service fund mainly served the utilities?",
         "Where would accrued interest payable fit in these steps?",
         "How is the change in net position reconciled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00877.mcq-explain-choices": 1,
-    "MCQ-BAR-00877.mcq-concept": 2,
-    "MCQ-BAR-00877.mcq-steps": 1
+    "MCQ-BAR-00877.mcq-concept": 3,
+    "MCQ-BAR-00877.mcq-steps": 2
   }
 }

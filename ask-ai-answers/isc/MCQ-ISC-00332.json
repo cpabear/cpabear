@@ -3,33 +3,33 @@
   "hash": "b6571d656427",
   "answers": [
     {
-      "id": "MCQ-ISC-00332.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00332.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to record it as agreeing, with the evidence inspected. A reconciliation compares every documented step with what was observed, matches included.\n\n**Leave it out, because the table records only differences.** A step left out looks the same as one never examined, so a reader could not tell the comparison was complete.\n\n**Record it as agreeing, with the evidence inspected.** This is the answer. It shows the prepared, reviewed, and approved reconciliation was examined and found as documented.\n\n**Classify it as a documentation update to confirm the narrative.** That applies when the process has changed. This step has not.\n\n**Classify it as an inefficiency, since it raised no exceptions.** A reconciliation that finds nothing is still a control for detecting errors.",
+      "text": "The answer is to record it as agreeing, with the evidence inspected. A reconciliation compares every documented step with what was observed, so a step that matches is a result too, and it belongs in the table.\n\n**Leave it out, because the table records only differences.** The table's job is to compare each documented step, document, person, and tool with what was observed. If agreeing steps were left out, a step that was examined and found as documented would look the same as one that was never examined. A reader of the table could not tell whether the comparison was complete.\n\n**Record it as agreeing, with the evidence inspected.** This is the answer. Recording \"no difference\" along with the evidence seen, here the prepared, reviewed, and approved reconciliation, shows that the step was examined and found as documented. That completes the comparison. The Polar Inc. case does the same with difference 6, the monthly AP reconciliation, which was \"performed as documented.\"\n\n**Classify it as a documentation update to confirm the narrative.** A documentation update applies when the process has changed for an acceptable reason and the narrative needs rewriting. This step has not changed, so the narrative needs nothing.\n\n**Classify it as an inefficiency, since it raised no exceptions.** An inefficiency is a step that adds cost but no control. A reconciliation that finds nothing is still a control: it is there to detect errors, and a month with none to detect does not remove its purpose.\n\nAgreement in a walkthrough shows that the step has been implemented. Whether the reconciliation operated every month of the year still takes testing over the period.",
       "followups": [
         "What columns does a reconciliation table have?",
         "What would testing the reconciliation over the year involve?",
         "What if the reconciliation was prepared but never reviewed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00332.mcq-concept.v2",
+      "id": "MCQ-ISC-00332.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough compares each documented item with what was observed, and each can agree or differ. Recording only differences leaves silence, which could mean \"checked and fine\" or \"never looked.\"\n\nSo agreeing steps go in the table too, noted as performed as documented, no difference, with the evidence inspected. Differences get a classification: documentation update, inefficiency, control gap, or deviation.\n\nPanda's reconciliation matches the narrative, so record it as agreeing. That shows implementation, not operation all year.\n\nSee [The Walkthrough](/isc/data-management/reconciling-and-improving-processes#the-walkthrough).",
+      "text": "This question tests what a reconciliation of the observed process to the documented process covers: every step, not just the differences.\n\nThe idea in plain English: a walkthrough is a comparison, and a comparison has two possible results for each item, agree or differ. Writing down only the differences leaves silence where the agreements are, and silence is ambiguous. It could mean the step was checked and found fine, or that nobody looked.\n\nThe chapter's rule: record each difference as a row of a reconciliation table, with the documented step (and a reference), the observed step and the evidence seen, the difference, its cause, the risk, its classification, and a recommendation with an owner. Steps that agree go in too. In the Polar Inc. case, row 6 reads: monthly AP reconciliation (step 7), performed as documented, no difference. The case's comment on it is that difference 6 is a reminder to record what agrees as well as what does not.\n\n| Kind of result | Recorded as |\n|---|---|\n| The process changed for a good reason, risk covered | Documentation update |\n| A step adds cost but no control | Inefficiency |\n| No control addresses a risk | Control gap |\n| A well-designed control is not performed as designed | Deviation |\n| Performed as documented | No difference, with the evidence inspected |\n\nPanda Industries' payroll clearing account reconciliation was prepared, reviewed, and approved exactly as the narrative describes, so it goes in the table as agreeing, with the evidence seen. Like any walkthrough result, that shows implementation, not operation all year. See [The Walkthrough](/isc/data-management/reconciling-and-improving-processes#the-walkthrough).",
       "followups": [
         "Why should a cause be asked rather than guessed?",
         "How is a reconciliation table kept readable when it gets wide?",
         "Does agreement mean the reconciliation needs no more testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00332.mcq-explain-choices": 2,
-    "MCQ-ISC-00332.mcq-concept": 2,
+    "MCQ-ISC-00332.mcq-explain-choices": 3,
+    "MCQ-ISC-00332.mcq-concept": 3,
     "MCQ-ISC-00332.mcq-remember": 1
   }
 }

@@ -153,7 +153,7 @@ Major program: test controls over compliance?
 
 **Yes, generally.** The auditor must plan the testing to support a **low assessed level of control risk** and perform the tests as planned.
 
-In a financial statement audit, testing controls is optional unless the auditor plans to rely on them.
+In a financial statement audit, testing controls is required only when the auditor plans to rely on them or when substantive procedures alone are not enough.
 
 ## single-audit-reports
 title: Opinions in a single audit

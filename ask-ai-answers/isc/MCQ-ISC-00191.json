@@ -3,33 +3,33 @@
   "hash": "2bb319130a41",
   "answers": [
     {
-      "id": "MCQ-ISC-00191.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00191.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Invoices and InvoiceLines, the chain between the two. Customers and Products share no field, so the query follows the foreign keys through sales.\n\n**Invoices only, because it holds each sale's CustomerID.** It has no ProductID, so the query cannot reach products.\n\n**InvoiceLines only, because it holds each sale's ProductID.** It has no CustomerID, so the query cannot reach customers.\n\n**None, since Customers and Products can be joined directly.** The two tables have no field in common, so there is nothing to join them on. They connect only through sales.\n\n**Invoices and InvoiceLines, the chain between the two.** This is the answer. The joins run from customer to invoice to line to product.",
+      "text": "The answer is Invoices and InvoiceLines, the chain between the two. Customers and Products share no field, so the query must follow the foreign keys from customer to invoice to line to product.\n\n**Invoices only, because it holds each sale's CustomerID.** Invoices links each sale to its customer, but it holds no ProductID: the products on an invoice are in InvoiceLines. With only Invoices, the query reaches the customers but cannot get to the products.\n\n**InvoiceLines only, because it holds each sale's ProductID.** This is the mirror image. InvoiceLines links each line to its product, but it holds no CustomerID; it knows the customer only through its InvoiceID. With only InvoiceLines, the query reaches the products but not the customers.\n\n**None, since Customers and Products can be joined directly.** Customers (CustomerID, CustomerName, State, CreditLimit) and Products (ProductID, ProductName, ListPrice) have no field in common, so there is nothing to join them on. Customers and products are linked only through the sales.\n\n**Invoices and InvoiceLines, the chain between the two.** This is the answer. The joins follow the foreign keys:\n\n```sql\nSELECT DISTINCT c.CustomerName, p.ProductName\nFROM Customers AS c\nJOIN Invoices AS i ON i.CustomerID = c.CustomerID\nJOIN InvoiceLines AS l ON l.InvoiceID = i.InvoiceID\nJOIN Products AS p ON p.ProductID = l.ProductID;\n```\n\n`DISTINCT` lists each pairing once, since Polar Inc. bought tents on two invoices, 5001 and 5003. Leaving out a link either breaks the query or, if an analyst joins on some other field, produces pairings that never happened.",
       "followups": [
         "Would Sun Bear Sporting appear in the result?",
         "Why can't Invoices hold a ProductID field?",
         "What makes InvoiceLines a junction table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00191.mcq-concept.v2",
+      "id": "MCQ-ISC-00191.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Tables are linked only where one holds the other's key, so a query must walk those links one at a time.\n\nCustomers and products have a many-to-many relationship, resolved through the sales. Invoices links to customers, and InvoiceLines, the junction table, links invoices to products. So a query pairing customer names with product names joins all four tables. Leaving out a link either breaks the query or, if tables are joined on an unrelated field, produces pairings that never happened. See [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
+      "text": "This question tests how relationships chain together, and how a many-to-many relationship is resolved through a junction table.\n\nTables are linked only where one holds the other's key. To get from one table to another, a query has to walk along those links one foreign key at a time, like changing trains: there is no direct line between two stations that no track connects. In Bear Co.'s database the links are:\n\n| From | To | Through | Cardinality |\n|---|---|---|---|\n| Customers | Invoices | Invoices.CustomerID | One-to-many |\n| Invoices | InvoiceLines | InvoiceLines.InvoiceID | One-to-many |\n| Products | InvoiceLines | InvoiceLines.ProductID | One-to-many |\n\nCustomers and products have a many-to-many relationship: a customer buys many products, and a product is sold to many customers. The database does not store that relationship directly; it resolves it through the sales. Invoices sits on the many side of Customers, and InvoiceLines is the junction table between Invoices and Products, turning that many-to-many into two one-to-many relationships.\n\nSo a query that pairs customer names with product names must join all four tables, adding Invoices and InvoiceLines between the two that hold the names. Leave out a link and the query either breaks or, if joined on some other field, produces pairings that never happened. See [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
       "followups": [
         "What else does InvoiceLines store about each pairing?",
         "How is a one-to-one relationship built instead?",
         "Why not list products in a field of Invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00191.mcq-explain-choices": 2,
-    "MCQ-ISC-00191.mcq-concept": 2,
+    "MCQ-ISC-00191.mcq-explain-choices": 3,
+    "MCQ-ISC-00191.mcq-concept": 3,
     "MCQ-ISC-00191.mcq-remember": 1
   }
 }

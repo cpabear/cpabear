@@ -3,33 +3,33 @@
   "hash": "3a1a04e017ba",
   "answers": [
     {
-      "id": "MCQ-REG-00126.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00126.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Enforceable; not enforceable.\" A covenant not to compete must be ancillary to (part of) a legitimate transaction and reasonable in time and area.\n\n**Enforceable; enforceable.** Dee's promise fails. She sold nothing to Grizzly and did not work for it, so the promise only removes a competitor.\n\n**Enforceable; not enforceable.** This is the answer. The owner's promise protects the goodwill Grizzly bought, and 5 miles for 3 years is reasonable. Dee's is tied to no transaction, has no time limit, and covers a county.\n\n**Not enforceable; enforceable.** This reverses them. Courts enforce covenants tied to a business sale and refuse bare promises not to compete.\n\n**Not enforceable; not enforceable.** Not every covenant fails. Courts are more generous to covenants in a business sale than in employment.",
+      "text": "The answer is \"Enforceable; not enforceable.\" A covenant not to compete is enforceable only if it is ancillary to a legitimate transaction, such as the sale of a business or an employment contract, and reasonable in duration and geographic area. The promise by Cub's owner meets both tests; Dee's meets neither.\n\n**Enforceable; enforceable.** This gets the owner's promise right but upholds Dee's. Dee sold nothing to Grizzly and did not work for it, so her promise is not tied to any legitimate transaction. A bare promise not to compete, made only to remove a competitor, is unenforceable.\n\n**Enforceable; not enforceable.** This is the answer. Cub's owner made the promise as part of selling the bakery and its goodwill, and Grizzly needs it to keep the goodwill it paid for. Five miles for 3 years is a reasonable limit for a small-town bakery. Dee's promise is ancillary to nothing, and it also has no time limit and covers the whole county.\n\n**Not enforceable; enforceable.** This reverses the two. The covenant tied to the sale of a business is the kind courts enforce, and the bare promise to stay out of the market is the kind they refuse.\n\n**Not enforceable; not enforceable.** Courts do not refuse every covenant not to compete. They treat covenants in the sale of a business more generously than those in employment, and one that is ancillary and reasonable in scope is enforced.\n\nThe $20,000 Grizzly paid Dee is there to distract. It is consideration for her promise, but consideration does not save a restraint of trade that is ancillary to nothing.",
       "followups": [
         "How do courts treat noncompetes for employees?",
         "What if Dee had sold her bakery to Grizzly?",
         "What makes a time and area limit reasonable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00126.mcq-concept.v2",
+      "id": "MCQ-REG-00126.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A promise not to compete restrains trade, so courts enforce it only when it serves a legitimate purpose and goes no further than needed. It must be:\n\n1. **Ancillary:** part of a legitimate transaction, such as a business sale or an employment contract.\n2. **Reasonable:** limited in duration and area.\n\nA buyer of goodwill is paying for returning customers, which the seller could lure away by reopening nearby. So the owner's promise is enforceable. Dee sold nothing, so her promise is ancillary to nothing, and the $20,000 cannot save it.",
+      "text": "This question tests when a promise not to compete will be enforced. Such a promise restrains trade, which public policy disfavors, so courts enforce one only when it serves a legitimate purpose and goes no further than that purpose needs.\n\nThe rule has two parts:\n\n1. **Ancillary.** The covenant must be part of a legitimate transaction, such as the sale of a business or an employment contract.\n2. **Reasonable.** It must be reasonable in duration and geographic area to protect the buyer's goodwill or the employer's legitimate interests.\n\nThe sale of a business is the clearest case. A buyer who pays for goodwill is paying for customers who keep coming back. If the seller could open a new bakery down the street the next day, those customers could follow, and the buyer would lose much of what it paid for.\n\n| Promise | Ancillary? | Reasonable? | Result |\n|---|---|---|---|\n| Cub's owner: no bakery within 5 miles for 3 years | Yes, to the sale of the bakery and its goodwill | Yes, for a small-town bakery | Enforceable |\n| Dee: never open a bakery in the county | No, Dee sold nothing | No, it has no time limit | Not enforceable |\n\nDee's promise fails at the first step. Made only to remove a competitor, it is a bare restraint of trade, and the $20,000 Grizzly paid cannot save it. That is why the answer is enforceable for the owner and not enforceable for Dee.",
       "followups": [
         "What if the owner's promise had no time limit?",
         "Why would the chapter's sales manager promise be enforced?",
         "Do some states refuse most employee noncompetes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00126.mcq-explain-choices": 2,
-    "MCQ-REG-00126.mcq-concept": 2,
+    "MCQ-REG-00126.mcq-explain-choices": 3,
+    "MCQ-REG-00126.mcq-concept": 3,
     "MCQ-REG-00126.mcq-remember": 1
   }
 }

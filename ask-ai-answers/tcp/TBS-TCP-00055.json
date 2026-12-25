@@ -3,45 +3,45 @@
   "hash": "82a1995f802d",
   "answers": [
     {
-      "id": "TBS-TCP-00055.tbs-concept.v2",
+      "id": "TBS-TCP-00055.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A grantor who keeps certain powers or benefits is taxed on the trust's income. Otherwise the trust is a separate taxpayer, either simple or complex.\n\n- **Grantor trust.** Examples are a power to revoke, income for the grantor or spouse, or control over who benefits.\n- **Simple or complex.** A simple trust must distribute all income currently, and for the year it pays nothing to charity and distributes no corpus. Any other separate trust is complex.\n- **Distribution deduction.** A trust deducts what it distributes, up to its distributable net income (DNI), less the tax-exempt part. DNI generally leaves out capital gains allocated to corpus.\n- **Filing.** A return is needed for any taxable income, $600 of gross income, or a nonresident alien beneficiary.\n\nEleanor's powers in each instrument decide who reports the income. See [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts).",
+      "text": "Before you compute a trust's income, find out whose income it is. If the person who created the trust kept enough control or benefit, the tax law looks through the trust and taxes that person. If not, the trust is a separate taxpayer.\n\n- **Grantor trusts.** Each rule covers one way of holding on: a power to revoke, income that is or may be paid to or saved for the grantor or the grantor's spouse, power to decide who gets income or corpus, and a right to get the property back that is worth more than 5% of the trust. The same power in the hands of an independent trustee usually does not count against the grantor.\n- **Simple and complex trusts.** A separate trust is simple for a year if its instrument requires all accounting income to be paid out currently and it makes no charitable gift or corpus distribution. Every other one is complex.\n- **Accounting income and DNI.** The instrument sets accounting income. Distributable net income (DNI) is a tax measure. It takes in every deductible expense, whichever account paid it, and leaves out capital gains allocated to corpus.\n- **Distribution deduction.** A trust deducts what it distributes, up to DNI, less the tax-exempt income included.\n- **Filing.** Any one of three facts requires a return: taxable income of any amount, gross income of $600 or more, or a beneficiary who is a nonresident alien.\n\nFor the Fairweather trusts, ask what Eleanor or Everett can still do or receive, then what the trustee must pay out. For the return, keep the instrument's figures and the tax figures in separate columns. See [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts).",
       "followups": [
-        "What exemption does each kind of trust get?",
-        "How does DNI differ from trust accounting income?",
-        "Why is tax-exempt income removed from the deduction?"
+        "What happens to a living trust when the grantor dies?",
+        "Which administrative powers can make a trust a grantor trust?",
+        "Does a living trust keep assets out of the estate?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00055.tbs-steps.v2",
+      "id": "TBS-TCP-00055.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Living Trust (first table, B2).** Eleanor can revoke it, so it is a grantor trust under §676.\n2. **Support Trust (B3).** The trustee may pay the income to Eleanor's husband or save it for him, with no adverse party's consent. That makes it a grantor trust under §677.\n3. **Maren and Education Trusts (B4, B6).** Eleanor keeps no power. Maren's trust must pay all income and distributed no corpus, so it is simple. The Education trustee may accumulate, so it is complex.\n4. **Family Trust (B5).** Eleanor chooses who benefits, so it is a grantor trust under §674.\n5. **Accounting income (second table, B2).** Add interest, dividends, and exempt interest, then charge half the fee: $42,000 + $18,000 + $12,000 - $3,600 = $68,400.\n6. **DNI (B3).** Taxable interest and dividends are $42,000 + $18,000 = $60,000. Exempt interest, net of its share of the fee, is $12,000 - $1,200 = $10,800. The rest of the fee, $7,200 - $1,200 = $6,000, is deductible. Leave out the capital gain: $60,000 + $10,800 - $6,000 = $64,800.\n7. **Distribution deduction (B4).** Payments exceed DNI, so take DNI less net exempt interest: $64,800 - $10,800 = $54,000.\n8. **Taxable income (B5).** Gross income includes the capital gain: $42,000 + $18,000 + $20,000 = $80,000. Subtract the fee, deduction, and $300 exemption: $80,000 - $6,000 - $54,000 - $300 = $19,700.\n9. **Education Trust facts (third table, B2).** Income of $560 less $420 distributed and the $100 exemption leaves $40 taxable, so it must file.\n10. **$640 case (B3).** Nothing is taxable, but gross income reaches $600, so it must file.",
+      "text": "1. **Living Trust (first table, B2).** Eleanor may amend or revoke it at any time: **Grantor trust: the grantor may revoke it (§676)**.\n2. **Support Trust (B3).** The trustee may pay the income to Eleanor's husband or save it for him. Choose **Grantor trust: income may be paid to, or accumulated for, the grantor's spouse (§677)**. The trustee is independent but has nothing to lose by paying Everett, so its consent does not prevent the rule from applying.\n3. **Maren Trust (B4).** Eleanor keeps nothing. All accounting income must be paid to Maren, and no corpus or charitable gift went out in 2026: **Simple trust**. Keeping the capital gain in corpus does not change that.\n4. **Family Trust (B5).** Neither Eleanor nor Everett can benefit, but as trustee she picks who does: **Grantor trust: the grantor controls who enjoys the income or corpus (§674)**.\n5. **Education Trust (B6).** Here an independent trustee makes the choices, so no grantor rule applies. It may add income to corpus, so this is a **Complex trust**.\n6. **Trust accounting income (second table, B2).** Add the interest and dividends, exempt interest included, and take off the half of the fee charged to income: $42,000 + $18,000 + $12,000 - $3,600 = **$68,400**.\n7. **DNI (B3).** Of the $7,200 fee, $1,200 belongs to the exempt interest, which leaves $10,800 of it. The other $6,000 is deductible, and all of it reduces DNI, even the part charged to corpus: $42,000 + $18,000 + $10,800 - $6,000 = **$64,800**. The gain stays out.\n8. **Income distribution deduction (B4).** Maren received $68,400, more than DNI, so DNI is the ceiling. Remove the exempt interest: $64,800 - $10,800 = **$54,000**.\n9. **Taxable income (B5).** Now the gain comes in: $42,000 + $18,000 + $20,000 = $80,000. Subtract the $6,000 fee, the $54,000 deduction, and the $300 exemption: **$19,700**, the gain less the exemption.\n10. **Education Trust, actual facts (third table, B2).** Gross income of $560 is under $600, but $560 - $420 paid out - $100 exemption = $40 of taxable income. Choose **Required: the trust has taxable income**. Stopping at the $600 test gives the wrong answer.\n11. **The $640 case (B3).** Paying out everything leaves no taxable income, but $640 passes the other test: **Required: the trust has gross income of $600 or more**.",
       "followups": [
-        "Why does the whole deductible fee reduce DNI?",
-        "Who pays tax on the capital gain?",
-        "What if an independent trustee ran the Family Trust?"
+        "What if Corriveau had also paid Maren some corpus?",
+        "What if the instrument allocated capital gains to income?",
+        "What if Eleanor's sister were trustee of the Family Trust?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00055.tbs-exhibits.v2",
+      "id": "TBS-TCP-00055.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Summary of Trust Instruments.** For each trust, check what power or benefit Eleanor or Everett keeps, who the trustee is, and whether income must be paid out. This feeds the first table. The closing paragraph covers reversions, the trustee's independence, and charitable gifts, which also bear on the first table. It covers nonresident alien beneficiaries too, which bear on the filing rules in the third.\n\n**Maren Fairweather Trust: 2026 Activity.** Use these amounts for the second table. Note which items go to income or corpus, how the fee splits, and the $1,200 tied to tax-exempt interest. Then note what was paid to Maren.\n\n**Fairweather Education Trust: 2026 Activity.** Use the interest, the tuition payment, and the retained amount to test each filing trigger in the third table. The $640 variation in the task changes only those figures.",
+      "text": "**Summary of Trust Instruments.** This is for the first table. Read each paragraph with the same three questions: what can Eleanor do, what can Eleanor or Everett receive, and what must the trustee pay out?\n\n- **Trusts 1 and 4.** Eleanor is the trustee of both. Look past the title to the power that she holds and who can benefit from it.\n- **Trust 2.** Look at who may receive the income, or have it saved for him, and how that person is related to Eleanor.\n- **Trust 3.** Check the payout terms first. The terms on capital gains and the trustee's fee are for the second table.\n- **Trust 5.** Compare the holder of the power to choose with the holder in trust 4. Then look at whether income has to go out.\n- **The closing paragraph.** It rules out one of the options and tells you about the trustee's independence, charitable gifts, and nonresident aliens. Use the last of these for the filing rows.\n\n**Maren Fairweather Trust: 2026 Activity.** This is for the second table.\n\n- **Income lines.** Decide for each whether it belongs to income or corpus, and whether it is taxable.\n- **Trustee's fee.** It is divided in two ways. The instrument splits it between income and corpus for accounting income, and the $1,200 splits it between exempt and taxable income for the tax figures.\n- **What Maren received.** Compare it with DNI before you compute the deduction.\n\n**Fairweather Education Trust: 2026 Activity.** This is for the third table.\n\n- **Interest, tuition, and the amount kept.** Work out both gross income and taxable income, because each has its own filing test. You need the trust's type from the first table for its exemption.\n- **No fee.** Nothing else has to be deducted.\n- **The second situation.** Run both tests again with the new figures.",
       "followups": [
-        "Which powers make a trust a grantor trust?",
-        "What is trust accounting income?",
-        "When must a trust file Form 1041?"
+        "How does a grantor trust report its income?",
+        "When are distributed capital gains included in DNI?",
+        "When is a calendar-year trust's return due?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00055.tbs-concept": 2,
-    "TBS-TCP-00055.tbs-steps": 2,
-    "TBS-TCP-00055.tbs-exhibits": 2
+    "TBS-TCP-00055.tbs-concept": 3,
+    "TBS-TCP-00055.tbs-steps": 3,
+    "TBS-TCP-00055.tbs-exhibits": 3
   }
 }

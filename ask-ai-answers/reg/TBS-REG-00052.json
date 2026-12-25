@@ -3,45 +3,45 @@
   "hash": "f64379a01914",
   "answers": [
     {
-      "id": "TBS-REG-00052.tbs-concept.v2",
+      "id": "TBS-REG-00052.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A deduction survives only if the taxpayer can substantiate it, and the IRS can assess tax only within a limited time.\n\n- **Proof.** A car needs adequate records or sufficient evidence, not an estimate. A single gift of $250 or more needs the charity's written acknowledgment. Noncash gifts over $5,000, except publicly traded securities, need a qualified appraisal.\n- **Penalty.** The 20% accuracy penalty can rest on negligence or a substantial understatement. Disclosure on Form 8275 can protect a position that has a reasonable basis, but not an unsubstantiated item.\n- **Time.** The usual period is 3 years from filing, or from the due date if filed early. It is 6 years for omitting over 25% of gross income, not counting amounts the return discloses. It is unlimited if no return is filed or the return is fraudulent.\n\nOdile's items and years are each tested on their own facts. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
+      "text": "Two things limit what the IRS can take from a taxpayer: proof and time. A deduction stands only if the taxpayer can prove it in the way the law asks, and the IRS can add tax only while the assessment period is open.\n\n- **Proof.** Being right is not enough. The business use of a car needs adequate records or sufficient evidence, not an estimate. A single gift of $250 or more needs a written acknowledgment from the charity, and a smaller cash gift can rest on a bank record. A noncash gift of more than $5,000 usually needs a qualified appraisal.\n- **The 20% penalty.** It can rest on negligence, which includes failing to keep records, or on a substantial understatement. Disclosure on Form 8275 protects a position that has a reasonable basis. It is no cure for an item the taxpayer cannot substantiate.\n- **When time starts.** The general period is 3 years. It runs from the due date if the return was early or on time, and from the actual filing date if it was filed later. If no return is filed, it does not start.\n- **When time is longer.** It is 6 years if the return omits more than 25% of the gross income stated in it. An amount described on the return clearly enough to show its nature and size is not counted as omitted, and overstated deductions are not omitted income.\n\nFor Odile, test each item by its own proof and each year by its own dates. See [Statute of Limitations](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations).",
       "followups": [
-        "What is reasonable cause for a penalty?",
-        "What makes a written acknowledgment contemporaneous?",
+        "What would count as reasonable cause for a penalty?",
+        "When does a business expense need a receipt?",
         "Can a taxpayer agree to extend the assessment period?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00052.tbs-steps.v2",
+      "id": "TBS-REG-00052.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Car expenses (first table, B2).** A car needs adequate records or sufficient evidence, and an estimate is neither, so the whole deduction is disallowed. Failing to keep records is negligence, so the 20% penalty applies. Form 8275 does not protect an item with no records.\n2. **St. Anselm (B3).** Each $150 check is a separate gift under $250, so canceled checks are enough. Allow it in full.\n3. **Food bank (B4).** This single $2,000 gift needs a written acknowledgment, and there is none. Disallow it, with the 20% penalty, because failing to substantiate a deduction is also negligence.\n4. **Armoire (B5).** A noncash gift over $5,000 needs a qualified appraisal, and Odile's estimate is not one. Disallow all of it, with the penalty for the same reason.\n5. **Settlement (B6).** Odile concedes it. It was disclosed, has a reasonable basis, and involved no negligence. Disallow it with no penalty.\n6. **Penalty (second table, B2).** Add the tax effects of the car, food bank, and armoire: $2,765 + $480 + $1,630 = $4,875. Then take 20%: $4,875 × 20% = $975.\n7. **2021 (third table, B2).** With no return filed, the period never starts, so there is no limit.\n8. **2023 (B3).** The retainer was disclosed in a statement attached to the return, so it is not counted as omitted, and 3 years applies. The early return counts as filed April 15, 2024, so choose April 15, 2027.\n9. **2024 (B4).** Disallowed deductions are not omitted income. The period runs 3 years from the October 6, 2025 filing: October 6, 2028.\n10. **2025 (B5).** A late return starts 3 years when filed, June 11, 2026: June 11, 2029.",
+      "text": "1. **Car and truck (first table, B2).** The agent's report says there is no mileage log or other record. An estimate cannot support a car, so nothing is allowed, not even a reasonable share. Failing to keep records is negligence, and Form 8275 does not protect an item without records: **Deduction disallowed; 20% penalty applies**.\n2. **St. Anselm Church (B3).** Each $150 check is a separate gift under $250, so the canceled checks are enough. The $1,800 total does not matter: **Deduction allowed in full; no adjustment**.\n3. **Eastside Food Bank (B4).** This is one gift of $2,000, and a canceled check cannot replace the charity's written acknowledgment: **Deduction disallowed; 20% penalty applies**, because the item was not properly substantiated.\n4. **Armoire (B5).** It was claimed at $6,800, more than $5,000, with no qualified appraisal. Odile's own expertise does not count, and the first $5,000 is not saved: **Deduction disallowed; 20% penalty applies**.\n5. **Settlement (B6).** Odile concedes the deduction. It was disclosed, it has a reasonable basis, and the agent found no negligence: **Deduction disallowed; no penalty**.\n6. **Penalty (second table, B2).** Use the tax effects of the car, the food bank, and the armoire: $2,765 + $480 + $1,630 = $4,875, and $4,875 × 20% = **$975**. The agent's figure on all five would be $9,147 × 20% = $1,829.\n7. **2021 return (third table, B2).** Odile never filed, so the period has not started: **No limit, because no return has been filed**. A substitute return prepared by the IRS would not start it.\n8. **2023 return (B3).** The $70,000 retainer is 28.7% of $240,000 + $4,000 = $244,000, which looks like a 6-year case. But the attached statement described it and gave its amount, so it is not counted as omitted. The February filing counts as made on the due date, April 15, 2024: **April 15, 2027**.\n9. **2024 return (B4).** The agent disallows deductions and does not change income, so the period is 3 years. Odile filed on October 6, 2025, during the extension, and the period starts that day: **October 6, 2028**.\n10. **2025 return (B5).** A late return starts the 3 years when it is filed, June 11, 2026: **June 11, 2029**.",
       "followups": [
         "What if each monthly church check had been $300?",
-        "How does a substitute return affect the assessment period?",
-        "How long can the IRS collect assessed tax?"
+        "What if the armoire had been claimed at $4,800?",
+        "What if no statement about the retainer had been attached?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00052.tbs-exhibits.v1",
+      "id": "TBS-REG-00052.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Revenue Agent's Proposed Adjustments.** The amounts and agent's notes drive the first table: what proof exists for each item, and whether Form 8275 was attached. The tax effect column is for the penalty, so decide which items carry it before adding. The paragraph below the table says what the agent found about negligence on item 5.\n\n**Return Filing History.** This drives the third table. For each year, compare the due date with the date filed. For 2023, weigh the retainer against the income reported, and note the attached statement. The line below the table covers fraud and extension agreements.\n\n**Email from Odile Marchetti.** It confirms the monthly pattern of the church checks and that Odile is not contesting the settlement. Treat the preparer's claim about Form 8275 and the armoire value as points you must test. The LLC plan changes no answer.",
+      "text": "**Revenue Agent's Proposed Adjustments.** This is for the first table and the penalty.\n\n- **The agent's notes.** They say what proof exists for each item and what is missing. Set each against the rule for that kind of deduction.\n- **Items 2 and 3.** Both are cash gifts shown by canceled checks, but they were made in different ways. Look at the size of each payment, not only at the total.\n- **Item 4.** Compare the amount claimed with the appraisal threshold, and ask who made the estimate.\n- **Items 1 and 5.** Both were described on Form 8275. Ask what the form can and cannot protect.\n- **Tax effect column.** The penalty is taken on these amounts, not on the deductions. Add only the items that carry it.\n- **The paragraph on the penalty.** It says what the agent found about negligence for item 5.\n\n**Return Filing History.** This is for the third table. Take one year at a time.\n\n- **Due date and date filed.** For each year, decide which one starts the period, or whether anything has started it. Decide whether the 2024 extension matters.\n- **2023.** Compare the retainer with the income reported, and then read what was attached to the return.\n- **2024.** Note whether the agent's changes concern income or deductions.\n- **The line below the table.** With no fraud and no agreement to extend, those two exceptions are out.\n\n**Email from Odile Marchetti.** This mixes useful facts with claims to test.\n\n- **Facts.** The monthly church checks, her decision not to contest the settlement, and the year she did not file.\n- **Claims.** What her old preparer said about Form 8275, her opinion of the armoire's value, and how she used the car. Ask whether any of them is the proof that the law wants.\n- **The LLC.** It changes no answer.",
       "followups": [
-        "What records substantiate business use of a car?",
-        "When does a gift need a qualified appraisal?",
-        "What does adequate disclosure on Form 8275 do?"
+        "What must records of business travel show?",
+        "How long does the IRS have to collect assessed tax?",
+        "What must the IRS prove for civil fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00052.tbs-concept": 2,
-    "TBS-REG-00052.tbs-steps": 2,
-    "TBS-REG-00052.tbs-exhibits": 1
+    "TBS-REG-00052.tbs-concept": 3,
+    "TBS-REG-00052.tbs-steps": 3,
+    "TBS-REG-00052.tbs-exhibits": 2
   }
 }

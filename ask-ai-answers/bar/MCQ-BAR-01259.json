@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01259.mcq-steps.v1",
+      "id": "MCQ-BAR-01259.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add up the borrowings.** $250,000 current + $1,750,000 noncurrent = $2,000,000.\n2. **Find cash after the dividend.** $500,000 - $300,000 = $200,000.\n3. **Compute net debt.** $2,000,000 - $200,000 = $1,800,000.\n4. **Keep EBITDA as it is.** The dividend is not an expense, so EBITDA stays at $600,000.\n5. **Divide.** $1,800,000 ÷ $600,000 = 3.00x.\n\nNet leverage is 3.00x, up from 2.50x before the dividend. On the exam, update cash for every transaction in the question before you subtract it from debt.",
+      "text": "1. **Borrowings.** Bear's measure counts current and noncurrent debt, and the dividend changes neither: $250,000 + $1,750,000 = $2,000,000.\n2. **Cash after the dividend.** The dividend is paid from cash: $500,000 - $300,000 = $200,000.\n3. **Net debt.** Less cash is left to set against the same debt: $2,000,000 - $200,000 = $1,800,000.\n4. **EBITDA.** It stays at $600,000. A dividend is a distribution to owners, not an expense, and the question uses Year 2 EBITDA.\n5. **Ratio.** $1,800,000 ÷ $600,000 = **3.00x**.\n6. **Interest expense.** The $110,000 stays out, because EBITDA is already given before interest.\n\nThe most common slip is to use the year-end balances, which gives 2.50x, the ratio before the dividend. Net leverage rises even though Bear borrowed nothing. Another is to subtract the dividend from EBITDA as well, which gives 6.00x. Leaving out cash gives 3.33x.",
       "followups": [
-        "What was Bear's net leverage before the dividend?",
         "What if Bear had borrowed to pay the dividend?",
-        "Does restricted cash reduce net debt?"
+        "What if the dividend had been paid in stock?",
+        "How does net leverage differ from debt-to-equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01259.mcq-explain-choices": 1,
     "MCQ-BAR-01259.mcq-concept": 1,
-    "MCQ-BAR-01259.mcq-steps": 1
+    "MCQ-BAR-01259.mcq-steps": 2
   }
 }

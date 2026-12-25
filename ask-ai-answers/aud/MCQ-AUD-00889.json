@@ -3,33 +3,33 @@
   "hash": "36eef782c450",
   "answers": [
     {
-      "id": "MCQ-AUD-00889.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00889.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is goodwill impairment for a material reporting unit, which required especially subjective judgment. A critical audit matter was communicated, or required to be communicated, to the audit committee, relates to material accounts or disclosures, and involved especially challenging, subjective, or complex judgment.\n\n**Goodwill impairment for a material reporting unit.** This is the answer. It meets both tests.\n\n**Fair value of an immaterial private company investment.** The judgment was complex, but the account is not material.\n\n**Existence of material cash balances.** It is material, but clean confirmations needed no hard judgment.\n\n**The firm's independence from Polar.** It was communicated to the committee, but it relates to no account or disclosure in the statements.",
+      "text": "The answer is goodwill impairment for a material reporting unit, which required especially subjective judgment. A critical audit matter is a matter communicated or required to be communicated to the audit committee that (1) relates to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. All four matters went to Polar's audit committee, so the question turns on the two tests.\n\n**Goodwill impairment for a material reporting unit.** This is the answer. It meets both tests: the account is material, and the judgment was especially subjective. Goodwill impairment is a common CAM because it rests on forecasts and discount rates.\n\n**Fair value of an immaterial private company investment.** This passes the judgment test, since the valuation model was complex, but fails the materiality test. A CAM must relate to accounts or disclosures that are material to the financial statements.\n\n**Existence of material cash balances.** This is the mirror image: the account is material, but every bank confirmed without exception or difficulty, so the work involved no especially challenging, subjective, or complex judgment.\n\n**The firm's independence from Polar.** The auditor did communicate it to the audit committee, but that is only the starting point. Independence does not relate to any account or disclosure in the financial statements, so it cannot be a CAM.\n\nThe question is built so that each wrong choice fails at least one test. A CAM needs both. And because Polar is an issuer that is not an emerging growth company, the CAM requirements apply to its audit.",
       "followups": [
         "What must the report say about each CAM?",
         "Does the auditor have to find at least one CAM?",
         "Would goodwill be a CAM if impairment testing were simple?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00889.mcq-concept.v2",
+      "id": "MCQ-AUD-00889.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A critical audit matter is a matter communicated, or required to be communicated, to the audit committee that:\n\n1. relates to accounts or disclosures that are **material** to the financial statements; and\n2. involved **especially challenging, subjective, or complex** auditor judgment.\n\nMany matters reach the committee; only those meeting both are CAMs. The auditor weighs factors such as assessed risk, subjectivity, audit effort, and unusual transactions.\n\nOnly the goodwill impairment passes both. See [Critical Audit Matters (Issuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers).",
+      "text": "This question tests the definition of a critical audit matter, the PCAOB's way of telling investors about the hardest parts of an issuer audit. In plain English, a CAM is a matter that was both important to the statements and hard for the auditor.\n\nThe rule: a CAM is any matter arising from the audit that was communicated or required to be communicated to the audit committee, and that:\n\n1. Relates to accounts or disclosures that are **material** to the financial statements, and\n2. Involved **especially challenging, subjective, or complex** auditor judgment.\n\nMany matters reach the audit committee; only those that meet both tests are CAMs. In deciding, the auditor considers factors such as the assessed risk of material misstatement, the degree of judgment and subjectivity, the nature and extent of audit effort (including the need for specialized skill), the nature of the evidence, and whether the matter involved significant unusual transactions.\n\nPolar is an issuer and not an emerging growth company, so its report must include CAMs. Running its four matters through the tests:\n\n| Matter | Material account or disclosure? | Especially challenging judgment? | CAM? |\n|---|---|---|---|\n| Goodwill impairment, material reporting unit | Yes | Yes | Yes |\n| Fair value of an immaterial investment | No | Yes | No |\n| Existence of material cash | Yes | No | No |\n| Independence | No account or disclosure | Not applicable | No |\n\nOnly goodwill impairment passes both, so it is the CAM. See [Critical Audit Matters (Issuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers).",
       "followups": [
         "Which issuers are exempt from reporting CAMs?",
         "Does a CAM mean something is wrong with goodwill?",
         "What does the auditor document for matters that aren't CAMs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00889.mcq-explain-choices": 2,
-    "MCQ-AUD-00889.mcq-concept": 2,
+    "MCQ-AUD-00889.mcq-explain-choices": 3,
+    "MCQ-AUD-00889.mcq-concept": 3,
     "MCQ-AUD-00889.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01019.mcq-steps.v1",
+      "id": "MCQ-FAR-01019.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with accrual expense.** $340,000.\n2. **Prepaid expenses.** $13,000 - $8,000 = $5,000 increase. Cash went out ahead of the expense, so add it: $345,000.\n3. **Accrued expenses payable.** $21,000 - $15,000 = $6,000 decrease. Cash paid off earlier accruals, so add it: $351,000.\n4. **Skip the noise.** The $520,000 of revenue is not needed, and there are no noncash expenses to remove.\n\nThe answer is $351,000. Exam habit: for each balance, ask whether cash left before or after the expense; a rising prepaid balance or a falling accrued balance means more cash out.",
+      "text": "1. **Starting point.** Accrual expense, $340,000, is the cost of what Panda used in Year 2. To turn it into cash, look at each balance that separates paying from using.\n2. **Prepaid expenses.** They rose by $13,000 - $8,000 = $5,000. Panda paid that much for later periods, so it is cash out but not yet expense: $340,000 + $5,000 = $345,000.\n3. **Accrued expenses payable.** They fell by $21,000 - $15,000 = $6,000. Panda paid its Year 2 expenses and also $6,000 of older ones: $345,000 + $6,000 = **$351,000**.\n4. **Noncash expenses.** There are none, so nothing comes out. Depreciation would have been subtracted.\n5. **Revenue.** The $520,000 stays out, because it says nothing about payments.\n\nThe most common slip is to subtract the $6,000 because the liability went down, which gives $339,000. A liability falls when cash is paid, so the decrease means more cash out. Reversing both adjustments gives $329,000.",
       "followups": [
         "What if accrued expenses had increased by $6,000?",
         "How do I find accrual expense from cash paid?",
-        "How would a $2,000 depreciation charge change the answer?"
+        "How would the same steps turn revenue into cash collected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01019.mcq-explain-choices": 1,
     "MCQ-FAR-01019.mcq-concept": 1,
-    "MCQ-FAR-01019.mcq-steps": 1
+    "MCQ-FAR-01019.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "b65dbd9a31cd",
   "answers": [
     {
-      "id": "MCQ-TCP-01189.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01189.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000. The gross profit percentage, gross profit over contract price, is fixed in the year of sale and applied to each year's principal.\n\n**$36,667.** This takes the $200,000 mortgage out of the $420,000 gross profit too, which gives a 36.67% percentage. The mortgage comes out only of the price, to get the contract price.\n\n**$52,500.** This is the draft: $420,000 ÷ the $800,000 selling price. The assumed mortgage comes out of the contract price.\n\n**$70,000.** This is the answer. Gross profit is $800,000 - $350,000 - $30,000 = $420,000. The contract price is $800,000 - $200,000 = $600,000, so the percentage is 70%, and 70% × $100,000 = $70,000.\n\n**$86,800.** This applies 70% to the $24,000 of interest too. Interest is ordinary income on its own.",
+      "text": "The answer is $70,000. The gross profit percentage is fixed in the year of sale as gross profit divided by the contract price, and each later year applies that same percentage to the principal received.\n\n**$36,667.** This subtracts the $200,000 mortgage twice: once from the contract price, where it belongs, and again from the gross profit, where it does not. Gross profit is the selling price less basis and selling expenses, $420,000, so the percentage is 70%, not $220,000 ÷ $600,000 = 36.67%.\n\n**$52,500.** This is the draft's figure. It divides the $420,000 gross profit by the $800,000 selling price, for 52.5%. A mortgage the buyer assumes is not a payment unless it exceeds the seller's basis, so it comes out of the contract price, the denominator of the percentage.\n\n**$70,000.** This is the answer. Gross profit is $800,000 - $350,000 - $30,000 = $420,000, the contract price is $800,000 - $200,000 = $600,000, and $420,000 ÷ $600,000 = 70%. Applied to the $100,000 of principal received in 2026, the gain is $70,000.\n\n**$86,800.** This applies 70% to $124,000, the principal plus the $24,000 of interest. Interest on the note is interest income, reported in full on its own. It is not a payment of the price, so the gross profit percentage never applies to it.\n\nThe reviewer's check is to tie the percentage to the year-of-sale Form 6252 rather than accept a converted figure, and to tie the principal to the note's amortization schedule.",
       "followups": [
         "What if the mortgage had exceeded Polar's basis?",
         "How is the interest on the note reported?",
         "What happens if Polar sells the note next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01189.mcq-concept.v2",
+      "id": "MCQ-TCP-01189.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each dollar of principal is partly basis and partly gain, in a proportion fixed in the year of sale.\n\nThat gross profit percentage is gross profit (selling price less basis, selling expenses, and any recapture already taxed) divided by the contract price (selling price less an assumed mortgage, plus any excess of the mortgage over basis and selling expenses). Apply it to each year's principal. Interest is separate income.\n\nSo Polar's percentage is $420,000 ÷ $600,000 = 70%, not the draft's 52.5%, which a software conversion can produce. See [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale).",
+      "text": "The question tests how an installment sale is reported in the years after the sale. The idea is that the seller's gain rides along with the cash: each dollar of principal is partly a recovery of basis and partly gain, in a fixed proportion set in the year the property is sold.\n\nThe rule: the gross profit percentage is the gross profit (selling price less adjusted basis, selling expenses, and any recapture recognized up front) divided by the contract price (selling price less a mortgage the buyer assumes, unless the mortgage exceeds basis). That percentage does not change. Each later year's Form 6252 applies it to the principal received that year. Interest on the note is not part of the price; it is interest income reported in full.\n\nHere, gross profit is $800,000 - $350,000 - $30,000 = $420,000. The $200,000 mortgage is less than Polar's basis plus selling expenses, so it is not a payment, and the contract price is $600,000. The percentage is 70%, so the $100,000 of 2026 principal brings $70,000 of §1231 gain, and the $24,000 of interest is reported separately. The draft's 52.5% came from dividing by the selling price, the kind of error that creeps in after a software conversion.\n\nThe chapter's section on [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale) lists the other errors to look for in later years.",
       "followups": [
         "What later events trigger the deferred gain all at once?",
         "Can a sale to a controlled entity use the installment method?",
         "Why is recapture added to basis in the percentage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01189.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01189.mcq-explain-choices": 2,
-    "MCQ-TCP-01189.mcq-concept": 2,
+    "MCQ-TCP-01189.mcq-explain-choices": 3,
+    "MCQ-TCP-01189.mcq-concept": 3,
     "MCQ-TCP-01189.mcq-steps": 1
   }
 }

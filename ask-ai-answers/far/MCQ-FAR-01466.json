@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01466.mcq-concept.v2",
+      "id": "MCQ-FAR-01466.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **certified check** is deducted from the account when certified. So it is never outstanding.\n\nA **stale check** has been outstanding a long time, often six months or more. Voiding it removes it from the list and puts the cash back on the books. It does not cancel the debt, so the liability is reinstated, never income. Unclaimed amounts eventually go to the state.\n\nPanda's outstanding checks are $14,600 - $2,500 - $700 = $11,400, so cash is $50,500. The books reach it by debiting cash and crediting wages payable for $700.\n\nSee [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
+      "text": "The question tests two kinds of checks on the outstanding list that need a second look.\n\nA **certified check** is one the bank has guaranteed. When Panda asks its bank to certify a check, the bank deducts the amount from Panda's account at once and holds it to pay the check. The balance per bank already reflects the payment, even if the payee has not cashed it, so a certified check is never outstanding; listing it subtracts it twice.\n\nA **stale check** has been outstanding for a long time, often six months or more. Banks are not required to pay checks more than six months old, and many companies void them. Voiding takes the check off the outstanding list and puts the cash back on the books, but it does not cancel the debt: the void reinstates the liability, never income. If the payee cannot be found, state unclaimed property laws require the amount to be remitted to the state after a dormancy period.\n\nFor Panda:\n\n- Listed outstanding checks: $14,600\n- Less the certified check: $2,500\n- Less the voided stale check: $700\n- Outstanding checks: $11,400\n\nThe adjusted balance per bank is $58,000 + $3,900 - $11,400 = $50,500. On the books, the void debits cash $700 and credits wages payable, so the book side rises by $700 too and reaches the same $50,500.\n\nSee [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
       "followups": [
         "What entry records a later remittance to the state?",
         "Is a certified check recorded when issued or when cashed?",
         "How long before a check is considered stale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01466.mcq-steps.v1",
+      "id": "MCQ-FAR-01466.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the listed outstanding checks.** $14,600.\n2. **Remove the certified check.** The bank deducted it when it certified it: $14,600 - $2,500 = $12,100.\n3. **Remove the voided check.** It will never be paid: $12,100 - $700 = $11,400.\n4. **Compute the adjusted balance per bank.** $58,000 + $3,900 - $11,400 = $50,500.\n5. **Check the book side.** The void adds $700 back to the books (debit cash, credit wages payable), so they reach the same figure.\n\nCash is $50,500. On the exam, test every check on the list: has the bank already taken it, or will it never take it?",
+      "text": "1. **What outstanding means.** A check belongs on the list only if the books have deducted it, the bank has not, and the bank still will. Test the two unusual checks against that.\n2. **Certified check.** The bank deducted the $2,500 when it certified the check, so its balance already reflects it: $14,600 - $2,500 = $12,100.\n3. **Voided check.** The bank will never pay the $700, so it comes off too: $12,100 - $700 = $11,400.\n4. **Cash.** Adjust the bank's balance for what it has not yet recorded: $58,000 + $3,900 - $11,400 = **$50,500**.\n5. **Books.** Voiding the check adds $700 back to cash per books, but Panda still owes the wages, so it also records a $700 liability.\n\nThe most common slip is to leave the certified check on the list because the supplier has not cashed it, which gives $48,000. Leaving the voided check on the list gives $49,800.",
       "followups": [
         "How would the answer change without the void?",
         "What entry settles the reinstated wages payable?",
-        "How does the void affect the book side of the reconciliation?"
+        "When may a company void a stale check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01466.mcq-explain-choices": 1,
-    "MCQ-FAR-01466.mcq-concept": 2,
-    "MCQ-FAR-01466.mcq-steps": 1
+    "MCQ-FAR-01466.mcq-concept": 3,
+    "MCQ-FAR-01466.mcq-steps": 2
   }
 }

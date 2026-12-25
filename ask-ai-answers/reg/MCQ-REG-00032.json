@@ -3,33 +3,33 @@
   "hash": "7ee88e7f1a10",
   "answers": [
     {
-      "id": "MCQ-REG-00032.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00032.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Casey has not met the requirement, and her board may suspend or not renew her license. Her 80 hours meet the total, but she has no ethics hours.\n\n**She has met it, because the ethics hours apply only to CPAs doing attest work.** That limit belongs to the accounting and auditing hours. The ethics component applies to every licensee.\n\n**She has not met it, and her board may suspend or not renew her license.** This is the answer. She needs no accounting and auditing hours, but she still needs the ethics course.\n\n**She has not met it, and the AICPA may revoke her license until she does.** Only the board that issued a license can suspend or revoke it.\n\n**She has met it, because only the total number of hours counts.** The total is necessary but not enough. Each component must also be met.",
+      "text": "The answer is that Casey has not met the requirement, and her board may suspend or not renew her license. Her 80 hours meet the total, but every licensee must also complete the ethics component.\n\n**She has met it, because the ethics hours apply only to CPAs doing attest work.** This swaps the two special components. The part of the rule limited to CPAs who perform attest work is the minimum in accounting and auditing. The ethics component applies to every licensee. Casey is right that she needs no accounting and auditing hours, but she still needs ethics.\n\n**She has not met it, and her board may suspend or not renew her license.** This is the answer. A typical CPE rule has more than one test: about 40 hours a year (here 80 over two years), an ethics component, and accounting and auditing hours for CPAs who perform attest work. Casey meets the total and is exempt from the accounting and auditing minimum, but she has no ethics hours. A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license by the board.\n\n**She has not met it, and the AICPA may revoke her license until she does.** The first half is right, but the AICPA cannot touch a license. It is a voluntary association, and only the board that issued a license can suspend or revoke it. CPE for keeping a license is a board requirement.\n\n**She has met it, because only the total number of hours counts.** This ignores the components. Meeting the total is necessary, but it is not enough.\n\nHer courses from sponsors registered with NASBA count as qualified hours, which is why the total is met. The sponsors are not the problem; the missing ethics course is.",
       "followups": [
         "How many ethics hours does a typical board require?",
         "What CPE does a CPA doing attest work need?",
         "Who counts as a qualified CPE sponsor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00032.mcq-concept.v2",
+      "id": "MCQ-REG-00032.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A CPA must keep learning to keep a license active. A board looks at both how many hours a CPA completes and what kind. A typical rule requires:\n\n- **A total,** about 40 hours a year, from qualified sponsors, such as those registered with NASBA.\n- **An ethics component,** for every licensee.\n- **Accounting and auditing hours,** only for CPAs who perform attest work.\n\nA CPA who misses any part that applies can face nonrenewal or suspension by the board. The AICPA has no power over a license.\n\nCasey meets the total and does no attest work, but she has no ethics course. See [Continuing Professional Education](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#continuing-professional-education).",
+      "text": "This question tests the CPE a CPA must complete to keep a license active, and who enforces it.\n\nIn plain English, a license is not earned once and kept forever. A board requires its licensees to keep learning, and it checks not only how many hours they take but also what kind.\n\nA typical rule has these parts:\n\n| Part | Who it applies to | Casey |\n|---|---|---|\n| About 40 hours a year (here 80 over two years) | Every licensee | Met: 80 hours |\n| An ethics component, often a few hours each period | Every licensee | Not met: no ethics course |\n| Minimum hours in accounting and auditing | CPAs who perform attest work | Does not apply: no attest work |\n| Courses from qualified sponsors, such as those registered with NASBA | Every licensee | Met |\n\nThe board, which licensed Casey under state law, enforces the requirement. A CPA who falls short can face nonrenewal or suspension of the license. The AICPA has no power over a license.\n\nCasey's tax courses carry her through every part except ethics, and one missing part is enough to fail the requirement. So she has not met it, and her board may suspend or not renew her license. See [Continuing Professional Education](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#continuing-professional-education).",
       "followups": [
         "What CPE period lengths do boards commonly use?",
         "Does CPE apply before a CPA is licensed?",
         "What sanctions can a board impose besides suspension?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00032.mcq-explain-choices": 2,
-    "MCQ-REG-00032.mcq-concept": 2,
+    "MCQ-REG-00032.mcq-explain-choices": 3,
+    "MCQ-REG-00032.mcq-concept": 3,
     "MCQ-REG-00032.mcq-remember": 1
   }
 }

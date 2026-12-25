@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01119.mcq-steps.v2",
+      "id": "MCQ-TCP-01119.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find Sun Bear's basis.** A contribution carries over the partner's basis: $70,000.\n2. **Compute the tax gain.** $210,000 - $70,000 = $140,000.\n3. **Find the built-in gain.** FMV at contribution minus basis: $160,000 - $70,000 = $90,000, allocated to Alex.\n4. **Find the later appreciation.** $140,000 - $90,000 = $50,000, which is also $210,000 - $160,000.\n5. **Share the later appreciation.** Pat: 60% × $50,000 = $30,000. Alex: 40% × $50,000 = $20,000.\n6. **Check.** Alex $90,000 + $20,000 = $110,000; Pat $30,000; total $140,000.\n\nPat's gain is $30,000. On the exam, split a contributed property's gain into \"before contribution\" and \"after contribution\" before applying any percentages.",
+      "text": "1. **Tax gain.** Sun Bear takes over Alex's $70,000 basis, because the contribution was not taxed: $210,000 - $70,000 = $140,000.\n2. **Built-in gain.** The land was already worth more than its basis when it came in: $160,000 - $70,000 = $90,000. Pat had no part in that growth, so §704(c) gives all of it to Alex.\n3. **Later appreciation.** $140,000 - $90,000 = $50,000. It arose while the partnership held the land, so the partners share it as agreed.\n4. **Pat's share.** 60% × $50,000 = **$30,000**.\n5. **Check.** Alex gets $90,000 + 40% × $50,000 = $110,000, and $110,000 + $30,000 = $140,000. All of the gain is accounted for.\n\nThe most common slip is to apply the 60% to the whole gain, which gives $84,000 and taxes Pat on growth that came before the partnership. Giving Alex everything because he contributed the land leaves Pat with $0.",
       "followups": [
         "What if Sun Bear sold the land for $150,000?",
         "How does the gain change Alex's outside basis?",
         "How would a built-in loss be split instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01119.mcq-explain-choices": 2,
     "MCQ-TCP-01119.mcq-concept": 2,
-    "MCQ-TCP-01119.mcq-steps": 2
+    "MCQ-TCP-01119.mcq-steps": 3
   }
 }

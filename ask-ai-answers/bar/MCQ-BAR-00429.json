@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00429.mcq-concept.v2",
+      "id": "MCQ-BAR-00429.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A cost that rises with inflation **compounds**: each year's increase applies to the previous year's higher price.\n\nMultiply today's cost by (1 + inflation rate) once for each year of growth. Year 3 is two years after Year 1, so use two factors, not three.\n\nUnderstating inflation leads to cost overruns. The 6% loan rate does not change what the contract costs. See [Effects on Investments, Debt, and Future Expenses](/bar/business-analysis-prospective/economic-and-market-influences#effects-on-investments-debt-and-future-expenses).",
+      "text": "This question tests how inflation affects the budget for a future expense.\n\nThe idea: a cost that rises with inflation is higher every year, and each year's increase is figured on the previous year's already higher price. A budget that carries today's price forward, or adds the same flat increase each year, comes up short, and understating inflation leads to cost overruns.\n\nThe rule: grow today's cost at the expected inflation rate once for each year until the cost is paid. For Cub's contract:\n\n| Year | Computation | Budget |\n|---|---|---:|\n| 1 | Given | $400,000 |\n| 2 | $400,000 × 1.04 | $416,000 |\n| 3 | $416,000 × 1.04 | $432,640 |\n\nCount the years of growth carefully. Year 3 is two years after Year 1, so it takes two factors of 1.04, not three. The chapter's own example works the same way: a $200,000 maintenance contract rising with 3% inflation costs about $200,000 × 1.03 × 1.03 × 1.03 = $218,545 three years later.\n\nThat is why the answer is $432,640. The same section explains the other fact in the stem: inflation benefits borrowers with fixed-rate debt, so Cub's 6% loan has a real cost of only about 2%. That helps Cub, but it does not change the contract's budget. See [Effects on Investments, Debt, and Future Expenses](/bar/business-analysis-prospective/economic-and-market-influences#effects-on-investments-debt-and-future-expenses).",
       "followups": [
         "How does inflation affect bondholders?",
         "Why does FIFO report higher profit during inflation?",
         "What does deflation do to the real burden of debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00429.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00429.mcq-explain-choices": 1,
-    "MCQ-BAR-00429.mcq-concept": 2,
+    "MCQ-BAR-00429.mcq-concept": 3,
     "MCQ-BAR-00429.mcq-steps": 1
   }
 }

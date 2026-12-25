@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00532.mcq-concept.v2",
+      "id": "MCQ-ISC-00532.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough compares how a procedure is actually performed with what the policy requires. It runs in six steps:\n\n| Step | What it means here |\n|---|---|\n| 1. Select the procedure | Granting system access to new hires |\n| 2. Read the documentation | The policy: no access until the background check is complete |\n| 3. Observe or trace | Pick a recent hire and obtain the check completion date and the access grant date |\n| 4. Ask questions | Talk with the HR manager and IT staff who grant access |\n| 5. Compare | Set the two dates side by side against the policy's requirement |\n| 6. Document | Record any difference and ask why it exists |\n\nThe comparison needs the requirement and evidence from a real instance. For Illini, that is a recent hire's check date set against the date access was granted. Reading the manual is step 2, asking the HR manager is step 4, and the vendor contract plays no part. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
+      "text": "This question tests the steps of a walkthrough, and which step does the comparing.\n\nThe idea: a walkthrough follows a procedure from start to finish to see how the entity actually performs it, then compares what was observed with what the documented policy requires. The comparison needs both halves: the requirement, and evidence of practice for a real instance.\n\nThe chapter's six steps, applied to Illini's onboarding:\n\n| Step | What it means here |\n|---|---|\n| 1. Select the procedure | Granting system access to new hires |\n| 2. Read the documentation | The policy: no access until the background check is complete |\n| 3. Observe or trace | Pick a recent hire and obtain the check completion date and the access grant date |\n| 4. Ask questions | Talk with the HR manager and IT staff who grant access |\n| 5. Compare | Set the two dates side by side against the policy's requirement |\n| 6. Document | Record any difference and ask why it exists |\n\nThe comparison step is the one that matches observed practice against the documented requirement. For a policy that access must wait for the background check, that is the two dates for an actual hire. Reading the manual is step 2, asking the HR manager is step 4, and the vendor contract is not part of the comparison at all.\n\nSo the step that compares practice with the requirement is comparing a recent hire's check date with the date access was granted. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
       "followups": [
         "Why does a walkthrough include inquiry if it is weak evidence?",
         "What are the three usual reasons practice differs from policy?",
         "What does a human resources walkthrough look for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00532.mcq-explain-choices": 1,
-    "MCQ-ISC-00532.mcq-concept": 2,
+    "MCQ-ISC-00532.mcq-concept": 3,
     "MCQ-ISC-00532.mcq-remember": 1
   }
 }

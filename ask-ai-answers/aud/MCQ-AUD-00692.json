@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00692.mcq-concept.v2",
+      "id": "MCQ-AUD-00692.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Rights and obligations asks whether the entity holds the right to collect a receivable. Sales, factoring, and pledges move that right or give someone else a claim on it. Such receivables are also a presentation and disclosure matter.\n\n| Finding | Whose receivable? | Reporting |\n|---|---|---|\n| $400,000 sold to a factor without recourse | The factor's | Not reported as Kodiak's asset |\n| Remaining receivables pledged for a bank line | Still Kodiak's | Reported, and disclosed as collateral |\n\nThe customers still owe, so existence is not in doubt. Nothing went unrecorded, and neither arrangement changes collectibility. Agreements, minutes, and bank confirmations are the usual evidence. See [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#presentation-and-disclosure).",
+      "text": "This question tests the rights and obligations assertion for receivables. An entity reports a receivable as its asset only if it holds the right to collect it. Transactions that move that right to someone else, or give someone else a claim on it, bear on this assertion, not on whether the customer owes the money.\n\nThe chapter lists what the auditor checks in the notes and the balance sheet: receivables that have been pledged, factored, or sold (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the revenue recognition policies, and the disaggregation of revenue and contract balances under ASC 606.\n\n| Finding | Whose receivable? | Reporting |\n|---|---|---|\n| $400,000 sold to a factor without recourse | The factor's | Not reported as Kodiak's asset |\n| Remaining receivables pledged for a bank line | Still Kodiak's | Reported, and disclosed as collateral |\n\nThe customers still owe both groups, so existence is not in question, and nothing went unrecorded. Valuation turns on collectibility, which neither arrangement changes. What changed is who holds the rights, and what claim the bank has, so the findings bear most directly on rights and obligations.\n\nAgreements, minutes, and bank confirmations are the usual sources of this evidence, which is how the auditor learned of both arrangements. See [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#presentation-and-disclosure).",
       "followups": [
         "Why does a bank confirmation reveal pledged receivables?",
         "Which assertion does confirming receivables mainly support?",
         "How are concentrations of credit risk disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00692.mcq-explain-choices": 1,
-    "MCQ-AUD-00692.mcq-concept": 2,
+    "MCQ-AUD-00692.mcq-concept": 3,
     "MCQ-AUD-00692.mcq-remember": 1
   }
 }

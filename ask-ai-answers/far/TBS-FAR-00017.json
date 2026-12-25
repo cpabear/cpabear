@@ -3,45 +3,45 @@
   "hash": "b5b01eedb4bd",
   "answers": [
     {
-      "id": "TBS-FAR-00017.tbs-concept.v2",
+      "id": "TBS-FAR-00017.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A not-for-profit's liquidity note shows which financial assets it can use for general spending within a year.\n\n- **Financial assets.** Start with cash, receivables, and investments. Supplies, prepaid expenses, and property are not financial assets.\n- **Subtractions.** Remove amounts not convertible to cash within a year, amounts donors restrict to long-term purposes or in perpetuity, and board designations.\n- **Qualitative notes.** A credit line is not an asset, so it is only described.\n\nA time restriction that ends within the year does not block availability if donors set no other purpose. Fernhill's items get sorted by these rules. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
+      "text": "A not-for-profit can look rich on its statement of financial position and still be short of money for payroll. Much of what it holds may be promised to a building, locked in an endowment, or not cash at all. The liquidity note answers one question: how much could it spend on ordinary operations in the next year?\n\n- **Start with financial assets.** These are cash, receivables, investments, and other rights to receive cash. Assets that will be used up in operations rather than turned into cash never enter the count.\n- **Subtract what cannot be reached in a year.** Three things put an amount out of reach: it will not turn into cash within the year, a donor restricted it to a long-term purpose or in perpetuity, or the board set it aside for a specific purpose.\n- **Donor restrictions need a closer look.** A restriction matters here only if it keeps the money from general use during the year. One that ends within the year, with no other purpose attached, does not.\n- **Board designations are subtracted too.** They are not donor restrictions, and the board can reverse them. But they are limits in force today, so the note takes them out and explains them.\n- **Some resources are only described.** The table counts assets that exist at the date of the statement. Other ways to raise cash belong in the text on how the entity manages its liquidity.\n\nFor each of Fernhill's items, ask first whether it is a financial asset, then who limited it, and until when. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
       "followups": [
-        "Why are board designations subtracted if the board can reverse them?",
-        "What goes in the qualitative liquidity information?",
-        "What makes something a financial asset?"
+        "How is a term endowment treated in the note?",
+        "Where are board designations shown on the statement?",
+        "How are pledges due after one year measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00017.tbs-steps.v1",
+      "id": "TBS-FAR-00017.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Credit line and supplies (first table, B2, B3).** The line is only a promise to lend: Left out of the table: described only in the qualitative information. Supplies will be used, not turned into cash: Left out of the table: not a financial asset.\n2. **Near-term pledges (B4).** The $70,000 arrives within the year for general operations: Included as available for general expenditures.\n3. **Trust and reserve (B5, B6).** Fernhill never gets the trust principal, and only the board's emergency vote frees the reserve. Both are Included in financial assets, then subtracted as not available.\n4. **Total financial assets (second table, B2).** Add cash, restricted cash, patient and grant receivables, pledges, investments, and the trust: $640,000 + $120,000 + $185,000 + $90,000 + $310,000 + $1,650,000 + $400,000 = $3,395,000.\n5. **Donor limits (B3).** Add building cash, building pledges, the whole endowment, and the trust: $120,000 + $240,000 + $900,000 + $400,000 = $1,660,000.\n6. **Board limit (B4).** The board set aside the operating reserve, so enter its $300,000 as the amount designated.\n7. **Available (B5).** The amount left for general spending is the total less both limits: $3,395,000 - $1,660,000 - $300,000 = $1,435,000.",
+      "text": "1. **Line of credit (first table, B2).** The Controller's Notes call it unused. It is only the bank's promise to lend, and drawing on it would bring a debt as large as the cash. Choose **Left out of the table: described only in the qualitative information**.\n2. **Medical supplies (B3).** The clinic will use the supplies, not collect cash on them. Choose **Left out of the table: not a financial asset**.\n3. **Pledges of $70,000 (B4).** They are due by March 31, Year 4, inside the year, and the donors named no purpose beyond general operations. The time restriction ends when they are collected, so choose **Included as available for general expenditures**. Sitting in net assets with donor restrictions today does not change that.\n4. **Ravel trust (B5).** A right to receive income from the trust is a financial asset, so it is counted. But Fernhill will never receive the principal, so choose **Included in financial assets, then subtracted as not available**.\n5. **Operating reserve (B6).** The reserve is invested in financial assets, but it takes a board vote in an emergency to spend it. The policy's third reason applies: **Included in financial assets, then subtracted as not available**.\n6. **Total financial assets (second table, B2).** From the Statement of Financial Position, add cash, restricted cash, patient receivables, grants, pledges, investments, and the trust: $640,000 + $120,000 + $185,000 + $90,000 + $310,000 + $1,650,000 + $400,000 = **$3,395,000**. Prepaid expenses, supplies, and property stay out.\n7. **Donor restrictions (B3).** Add the building cash, the building pledges, the whole endowment, and the trust: $120,000 + $240,000 + $900,000 + $400,000 = **$1,660,000**. The endowment's $150,000 of return counts, because the board has not appropriated it. Taking all $1,730,000 of net assets with donor restrictions would wrongly subtract the $70,000 of pledges from step 3.\n8. **Board designation (B4).** Subtract the reserve, **$300,000**. The row asks for a positive number.\n9. **Available within one year (B5).** $3,395,000 - $1,660,000 - $300,000 = **$1,435,000**. Adding the $250,000 line would count money Fernhill does not have.",
       "followups": [
-        "Why not subtract all net assets with donor restrictions?",
-        "Why does the endowment's unappropriated return get subtracted?",
-        "How does this compare with the 90-day goal?"
+        "Does Fernhill meet its goal of 90 days of expenses?",
+        "What happens if the board appropriates the endowment's return?",
+        "What if the $70,000 of pledges were due in Year 5?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00017.tbs-exhibits.v1",
+      "id": "TBS-FAR-00017.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Statement of Financial Position.** This supplies the amounts for total financial assets. Decide which asset lines are financial assets. The liabilities and net asset totals are not table amounts.\n\n**Controller's Notes.** These explain the limits on each asset. For pledges and cash, check the donor's purpose and the due date. For investments, separate the endowment, the board reserve, and the unrestricted securities. For the trust and the credit line, ask what Fernhill can actually receive or draw. The expense figure and the 90-day goal change no amount here.\n\n**Liquidity Policy.** Its three reasons for unavailability are your test for each item in the first table and for both subtraction rows in the second.",
+      "text": "**Statement of Financial Position.** This gives the amounts, and you need only the asset lines for the table.\n\n- **Assets.** Go down the list and ask of each line whether it is cash, a right to receive cash, or something the clinic will use up. Add the ones that pass to get the first row of the second table.\n- **Liabilities.** They change no answer, because the note does not net debts against assets.\n- **Net assets.** The two class totals are tempting shortcuts. Check them against the details in the Controller's Notes before you use either one as an amount to subtract.\n\n**Controller's Notes.** This explains what limits each asset. Take the items one at a time.\n\n- **Pledges.** The balance has two parts with different due dates and purposes, so test each part on its own.\n- **Cash for the building.** Note the donors' purpose and when construction begins.\n- **Grants.** Note how soon they are collected, and whether the costs have already been incurred.\n- **Investments.** Split the total into its three parts. For each, ask who set the limit, if anyone, and whether the accumulated return is free to spend.\n- **Trust and line of credit.** Ask what Fernhill has today and what it will ever receive.\n- **Expenses.** The yearly total and the 90-day goal belong in the text of the note. They change no amount in the table.\n\n**Liquidity Policy.** This is the test for every row.\n\n- **The starting point.** The policy begins with financial assets, so an item that is not one never reaches the subtractions.\n- **The three reasons.** Match each limit in the Controller's Notes to one of them. An item that matches none is available. The second and third reasons go to different rows of the second table, so keep them apart.\n- **General expenditures.** The definition covers programs as well as support, which helps you judge gifts for ordinary operations.",
       "followups": [
-        "What makes a financial asset unavailable within one year?",
-        "Is an unused line of credit an asset?",
-        "What are general expenditures?"
+        "Why are board-designated funds not donor-restricted?",
+        "What does qualitative liquidity information include?",
+        "Why must cash for long-term purposes be shown separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00017.tbs-concept": 2,
-    "TBS-FAR-00017.tbs-steps": 1,
-    "TBS-FAR-00017.tbs-exhibits": 1
+    "TBS-FAR-00017.tbs-concept": 3,
+    "TBS-FAR-00017.tbs-steps": 2,
+    "TBS-FAR-00017.tbs-exhibits": 2
   }
 }

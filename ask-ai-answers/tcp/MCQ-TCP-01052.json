@@ -3,32 +3,32 @@
   "hash": "4def0685d53f",
   "answers": [
     {
-      "id": "MCQ-TCP-01052.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01052.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 10, 2024. Filing Form 1023 within 27 months from the end of the month of formation makes recognition retroactive to the formation date.\n\n**March 10, 2024.** This is the answer. The 27 months run from March 31, 2024, to June 30, 2026, and Polar filed on June 20, 2026.\n\n**March 31, 2024.** The month's end starts the 27-month count, but recognition reaches back to the formation date itself.\n\n**June 20, 2026.** This treats the filing as late by counting from March 10, 2024, to June 10, 2026. The deadline is June 30, 2026.\n\n**November 2, 2026.** The determination letter is the recognition, but for a timely filing it is retroactive.",
+      "text": "The answer is March 10, 2024. An organization that files Form 1023 within 27 months from the end of the month in which it was formed is recognized as exempt retroactively to the date it was formed.\n\n**March 10, 2024.** This is the answer. Polar was formed in March 2024, so its 27 months start at the end of that month, March 31, 2024, and run to June 30, 2026. It filed on June 20, 2026, inside the window, so recognition reaches back to the day it was formed.\n\n**March 31, 2024.** This confuses where the window starts with where recognition starts. The end of the month of formation is the starting point for counting the 27 months, but a timely application makes recognition retroactive to the date of formation itself.\n\n**June 20, 2026.** This treats the application as late, which is what happens if the 27 months are counted from the formation date: March 10, 2024, plus 27 months is June 10, 2026, and June 20 would be past it. The period runs from the end of the month of formation, so Polar's deadline is June 30, 2026, and it filed in time.\n\n**November 2, 2026.** This treats the determination letter as the start of the exemption. The letter is the IRS's recognition of the exemption; when the application is timely, that recognition is retroactive to formation.\n\nA note on who must apply: Polar is not a church, and its gross receipts are well above $5,000, so neither exception from applying fits it. That is why the timing of its application matters at all.",
       "followups": [
         "Which organizations do not need to apply for recognition?",
         "Who can use Form 1023-EZ instead of Form 1023?",
         "Is a new §501(c)(3) organization presumed to be a private foundation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01052.mcq-concept.v3",
+      "id": "MCQ-TCP-01052.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Organizations often operate for a while before applying. If one that must apply files Form 1023 (or 1023-EZ) within **27 months from the end of the month of formation**, recognition is retroactive to the formation date.\n\nChurches, and organizations other than private foundations with gross receipts normally $5,000 or less, need not apply. Polar is neither.\n\nIts window runs from the end of March 2024 to June 30, 2026, so the June 20 filing is timely. The exemption dates from March 10, 2024, not from the November letter. See [Applying for Recognition](/tcp/entity-tax-compliance/tax-exempt-organizations#applying-for-recognition).",
+      "text": "The question tests the timing rule for applying for recognition of §501(c)(3) status.\n\nThe idea in plain English: an organization usually operates for a while before it applies. The Code gives it a grace period, and if it applies within that period, the IRS treats it as exempt from the very start, so its early years are covered too.\n\nThe rule: an organization that must apply files Form 1023, or the shorter Form 1023-EZ if it is small enough. If it files within **27 months from the end of the month in which it was formed**, recognition is retroactive to the date of formation. The result is an IRS determination letter. Churches, and organizations other than private foundations whose gross receipts are normally $5,000 or less, need not apply.\n\nApplied to Polar: it is not a church, and its receipts of about $90,000 are far above $5,000, so it must apply. It was formed on March 10, 2024. The 27 months run from the end of March 2024 to June 30, 2026. It filed on June 20, 2026, inside the window. The determination letter in November recognizes the exemption, and because the application was timely, recognition goes back to March 10, 2024.\n\nTwo traps are worth noticing: the count starts at the end of the month, not on the formation date, and recognition reaches back to the formation date, not to the end of the month.\n\nThe rules are in [Applying for Recognition](/tcp/entity-tax-compliance/tax-exempt-organizations#applying-for-recognition).",
       "followups": [
         "Why does being a private foundation matter after recognition?",
         "Would a church formed in 2024 need to file Form 1023?",
         "What if Polar's receipts were normally under $5,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01052.mcq-explain-choices": 3,
-    "MCQ-TCP-01052.mcq-concept": 3
+    "MCQ-TCP-01052.mcq-explain-choices": 4,
+    "MCQ-TCP-01052.mcq-concept": 4
   }
 }

@@ -3,16 +3,16 @@
   "hash": "aacfa8ed1c8c",
   "answers": [
     {
-      "id": "MCQ-FAR-01067.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01067.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $110,000. The ending balances add to $1,050,000, so equity rose $150,000. Net income is the one missing row.\n\n**$100,000.** This uses only the $30,000 of dividends paid. Equity falls by the $40,000 declared, paid or not.\n\n**$110,000.** This is the answer: $150,000 - $90,000 of stock - $10,000 of OCI + $40,000 of dividends + $20,000 of treasury stock.\n\n**$120,000.** This treats the $10,000 of OCI as part of net income. OCI has its own row and explains part of the increase by itself.\n\n**$200,000.** This adds the treasury stock balance instead of deducting it, making ending equity $1,140,000. Treasury stock reduces equity.",
+      "text": "The answer is $110,000. The Total column must equal both the beginning total plus every row and the sum of the ending balances across the bottom row, so a single missing row can be solved for.\n\n**$100,000.** This adds back only the $30,000 of dividends paid instead of the $40,000 declared. Equity is reduced when a dividend is declared; the $10,000 still unpaid sits in dividends payable, a liability, and has already reduced equity.\n\n**$110,000.** This is the answer. The bottom row sums to $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000, so equity rose by $150,000 from $900,000. Of that, $90,000 came from the stock issued and $10,000 from OCI, while dividends took away $40,000 and treasury stock $20,000. Net income is $150,000 - $90,000 - $10,000 + $40,000 + $20,000 = $110,000.\n\n**$120,000.** This treats the $10,000 of OCI as part of net income. OCI has its own row in the AOCI column, so it explains $10,000 of the increase in equity on its own.\n\n**$200,000.** This adds the $45,000 treasury stock balance across the bottom row instead of deducting it, which makes ending equity $1,140,000. Treasury stock is a deduction from equity in the statement and on the balance sheet.\n\n| Total column | Amount |\n|---|---:|\n| January 1, Year 2 | $900,000 |\n| Net income (solved for) | 110,000 |\n| Other comprehensive income | 10,000 |\n| Common stock issued | 90,000 |\n| Cash dividends declared | (40,000) |\n| Treasury stock purchased | (20,000) |\n| December 31, Year 2 | $1,050,000 |",
       "followups": [
         "How would I find the ending retained earnings instead?",
         "Why must the bottom row equal the Total column?",
         "Does a stock dividend change the Total column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01067.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01067.mcq-steps.v1",
+      "id": "MCQ-FAR-01067.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sum the bottom row.** $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000.\n2. **Find the total change.** $1,050,000 - $900,000 = $150,000.\n3. **Remove the known increases.** Stock issued and OCI: $150,000 - $90,000 - $10,000 = $50,000.\n4. **Add back the known decreases.** Dividends declared and treasury stock bought: $50,000 + $40,000 + $20,000 = $110,000.\n5. **Ignore the unpaid dividend.** The $10,000 still payable is part of the $40,000 declared and already counted.\n\nNet income is $110,000. On the exam, write the Total column out row by row and solve for the one missing amount.",
+      "text": "1. **Ending equity.** Add the year-end balances. Treasury stock is what Grizzly paid for its own shares, so it is deducted: $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000.\n2. **Change to explain.** $1,050,000 - $900,000 = $150,000. Net income is the only cause of change not given, so remove the others.\n3. **Other increases.** Take out what raised equity without being net income: $150,000 - $90,000 of stock issued - $10,000 of OCI = $50,000.\n4. **Decreases.** Dividends and treasury stock pulled equity down, so net income had to be that much larger: $50,000 + $40,000 + $20,000 = **$110,000**.\n5. **Unpaid dividend.** The $10,000 changes nothing. Equity fell by all $40,000 when the dividends were declared.\n\nThe most common slip is to add back only the $30,000 of dividends paid, which gives $100,000. Another is to leave OCI in, which gives $120,000. Adding treasury stock to equity instead of deducting it gives $200,000.",
       "followups": [
-        "How would I check the retained earnings column here?",
+        "What was Grizzly's retained earnings balance at January 1?",
         "Does dividends payable appear anywhere in the statement?",
         "What if the dividends had been stock dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01067.mcq-explain-choices": 2,
+    "MCQ-FAR-01067.mcq-explain-choices": 3,
     "MCQ-FAR-01067.mcq-concept": 1,
-    "MCQ-FAR-01067.mcq-steps": 1
+    "MCQ-FAR-01067.mcq-steps": 2
   }
 }

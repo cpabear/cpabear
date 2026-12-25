@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00691.mcq-concept.v2",
+      "id": "MCQ-REG-00691.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A business deducts its expenses even when they create a loss, which can offset other income, subject to the at-risk, passive activity, and excess business loss limits. A hobby (§183) is taxed on its income with no deduction for expenses.\n\nNine factors decide which it is, and a profit in 3 of the last 5 years creates a presumption of a profit motive. Nora had profits in 2022, 2024, and 2025, with nothing to rebut the presumption.\n\nSo she deducts all $12,000, which gives a $3,000 loss. She materially participates, and the other limits do not restrict her.\n\nSee [Losses and Hobby Activities](/reg/taxation-of-entities/sole-proprietorship#losses-and-hobby-activities).",
+      "text": "This question tests the line between a business and a hobby, and why it matters so much.\n\n**Why it matters.** A business reports its income and deducts its expenses on Schedule C, even when they create a loss, and the loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules, and the excess business loss limit. A hobby, an activity not engaged in for profit under §183, is taxed on its income with no deduction for its expenses at all.\n\n**How to tell.** Whether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption that it is engaged in for profit.\n\n| Year | 2022 | 2023 | 2024 | 2025 | 2026 |\n|---|---|---|---|---|---|\n| Result | Profit | Loss | Profit | Profit | Loss |\n\nThree profit years out of five meets the test, and no other facts show a lack of profit motive, so the presumption stands. Nora's dog breeding is a business.\n\n**The result.** Nora reports $9,000 of income and deducts all $12,000 of expenses on Schedule C, for a $3,000 net loss. She materially participates, so the passive rules do not limit the loss, and the at-risk and excess business loss limits do not restrict her, so the loss offsets her $150,000 of other income. See [Losses and Hobby Activities](/reg/taxation-of-entities/sole-proprietorship#losses-and-hobby-activities).",
       "followups": [
         "What if Nora did not materially participate?",
         "Does a loss year end the presumption?",
         "How would the answer change if this were a hobby?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00691.mcq-steps.v2",
+      "id": "MCQ-REG-00691.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count the profit years.** 2022, 2024, and 2025 make 3 of the last 5.\n2. **Apply the presumption.** Nora has a profit motive, and no facts rebut it, so this is a business.\n3. **Figure the Schedule C result.** $9,000 - $12,000 = ($3,000).\n4. **Check the limits.** She materially participates, and the at-risk and excess business loss limits do not restrict her.\n\nShe deducts **$12,000** of expenses. The $3,000 is the net loss, not the expense deduction.",
+      "text": "1. **Count the profit years.** 2022, 2024, and 2025: 3 of the 5 years from 2022 through 2026.\n2. **Apply the presumption.** A profit in 3 of the last 5 years creates a presumption of a profit motive, and no other facts rebut it. The activity is a business.\n3. **Report on Schedule C.** Income $9,000, expenses $12,000: net loss $9,000 - $12,000 = ($3,000).\n4. **Check the loss limits.** Nora materially participates, so the passive rules do not apply, and the at-risk and excess business loss limits do not restrict her.\n5. **Answer.** All $12,000 of expenses is deductible, and the $3,000 loss offsets her other income.\n\nOn the exam, read what the question asks for. \"Expenses deducted\" ($12,000) and \"net loss\" ($3,000) are different numbers, and both are among the choices.",
       "followups": [
         "Would the result differ for a single-member LLC?",
         "What if the expenses had been $8,000?",
         "What if Nora's other income were only $2,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00691.mcq-explain-choices": 1,
-    "MCQ-REG-00691.mcq-concept": 2,
-    "MCQ-REG-00691.mcq-steps": 2
+    "MCQ-REG-00691.mcq-concept": 3,
+    "MCQ-REG-00691.mcq-steps": 3
   }
 }

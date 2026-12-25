@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00030.mcq-concept.v2",
+      "id": "MCQ-TCP-00030.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Money goes into a health savings account (HSA) untaxed and grows tax free. It comes out tax free only for qualified medical expenses.\n\nAny other withdrawal is ordinary income. It also bears a 20% additional tax, unless the holder is 65 or older, disabled, or has died.\n\nSo at 62, Avery owes both. After 65, the same vacation withdrawal would cost only the income tax, like a traditional IRA distribution. The line is 65, not the IRA's 59½.\n\nSee [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
+      "text": "This question tests the tax on an HSA distribution that is not used for medical care.\n\nThe HSA's triple tax advantage depends on how the money comes out. Contributions go in pretax and earnings grow tax-free, but distributions are tax-free only when they pay qualified medical expenses. Money taken for anything else loses that last benefit and, for most account holders, pays a price on top.\n\nThe rule for a nonqualified distribution:\n\n1. It is included in gross income and taxed at the account holder's ordinary rate.\n2. It also bears a 20% additional tax, unless the account holder is 65 or older, disabled, or has died.\n\n| Avery's $6,000 withdrawal | At 62 | At 65 or older |\n|---|---:|---:|\n| Income tax at 24% | $1,440 | $1,440 |\n| 20% additional tax | 1,200 | 0 |\n| Total | $2,640 | $1,440 |\n\nAt 62, Avery owes both. After 65, the same withdrawal would cost only the income tax, like a distribution from a traditional IRA. That is why a client who can pay current medical bills out of pocket can let the HSA grow as a supplemental retirement account. Note that the age is 65, not the 59½ that governs IRA penalties. See [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
       "followups": [
         "How is this different from the 10% testing period tax?",
         "Can Avery keep contributing after enrolling in Medicare?",
         "Why is the HSA called a triple tax advantage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00030.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00030.mcq-explain-choices": 1,
-    "MCQ-TCP-00030.mcq-concept": 2,
+    "MCQ-TCP-00030.mcq-concept": 3,
     "MCQ-TCP-00030.mcq-steps": 1
   }
 }

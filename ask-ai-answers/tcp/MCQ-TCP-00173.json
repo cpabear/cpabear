@@ -3,16 +3,16 @@
   "hash": "33202bd49459",
   "answers": [
     {
-      "id": "MCQ-TCP-00173.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00173.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0. Alex's basis is $70,000 for gain and $40,000 for loss, and his $42,000 sale price falls between them.\n\n**$0.** This is the answer. The gift-date value is the average, ($36 + $44) ÷ 2 = $40, times 1,000 shares, or $40,000. The price is below the gain basis and above the loss basis.\n\n**$1,000 loss.** This uses the $43 close, a $43,000 value for 1,000 shares: $42,000 - $43,000. Listed stock uses the high-low average.\n\n**$2,000 gain.** This figures a gain from the $40,000 value. That value applies only to losses.\n\n**$28,000 loss.** This figures a loss from the grandmother's $70,000 basis. For a loss, the lower gift-date value applies.",
+      "text": "The answer is $0. Alex's basis is $70,000 for figuring gain and $40,000 for figuring loss, and a $42,000 sale falls between them.\n\n**$0.** This is the answer. The gift is valued at the mean of the day's high and low: ($36 + $44) ÷ 2 = $40 a share, or $40,000, less than the grandmother's $70,000 basis. So Alex has two bases. For gain, $70,000: $42,000 is less, so there is no gain. For loss, $40,000: $42,000 is more, so there is no loss.\n\n**$1,000 loss.** This uses the $43 closing price as the FMV at the gift date: $42,000 - $43,000. Listed stock is valued at the mean of the day's high and low, $40 a share, so the basis for loss is $40,000.\n\n**$2,000 gain.** This uses the $40,000 FMV at the gift date to figure a gain: $42,000 - $40,000. The FMV basis applies only in figuring a loss. For gain, Alex uses his grandmother's $70,000 basis, which the sale price does not exceed.\n\n**$28,000 loss.** This uses the grandmother's $70,000 basis to figure a loss: $70,000 - $42,000. When gifted property is worth less than the donor's basis at the gift, the donee's basis for loss is the lower FMV at the date of the gift.\n\nThe $30,000 decline before the gift is lost for good. The grandmother could have deducted it by selling the stock herself and giving Alex the cash.",
       "followups": [
         "What if Alex had sold the shares for $35,000?",
         "What if Alex had sold them for $75,000?",
         "Why doesn't the closing price set the value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00173.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00173.mcq-steps.v2",
+      "id": "MCQ-TCP-00173.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Value the shares.** ($36 + $44) ÷ 2 = $40, and 1,000 × $40 = $40,000.\n2. **Compare with basis.** $40,000 is below $70,000, so there are two bases.\n3. **Test for gain.** $42,000 is below $70,000, so none.\n4. **Test for loss.** $42,000 is above $40,000, so none.\n\nThe answer is **$0**.",
+      "text": "1. **Value the shares at the gift date.** Mean of high and low: ($36 + $44) ÷ 2 = $40. 1,000 × $40 = $40,000.\n2. **Compare with the donor's basis.** $40,000 is less than $70,000, so the dual-basis rule applies.\n3. **Test for gain.** The basis for gain is $70,000. The $42,000 sale price is below it, so there is no gain.\n4. **Test for loss.** The basis for loss is $40,000. The $42,000 sale price is above it, so there is no loss.\n5. **Conclude.** The sale falls between the two bases: no gain or loss.\n\nAnswer: $0.\n\nOn the exam, a sale price between the donor's basis and the lower FMV always means no gain or loss. Find the FMV with the high-low mean first, since the lower edge of that range depends on it.",
       "followups": [
         "What if the grandmother had paid gift tax?",
         "At what sale price would Alex have a loss?",
         "What if the shares were worth $80,000 at the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00173.mcq-explain-choices": 2,
+    "MCQ-TCP-00173.mcq-explain-choices": 3,
     "MCQ-TCP-00173.mcq-concept": 1,
-    "MCQ-TCP-00173.mcq-steps": 2
+    "MCQ-TCP-00173.mcq-steps": 3
   }
 }

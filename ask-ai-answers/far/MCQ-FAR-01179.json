@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01179.mcq-concept.v2",
+      "id": "MCQ-FAR-01179.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Choosing to self-insure creates no obligation. An obligation arises only when a loss event happens, here when an employee receives care.\n\nClaims for events before the balance sheet date are accrued when probable and reasonably estimable. That includes IBNR claims: the care happened, but no claim is filed yet. Future events are never accrued.\n\nSo the Year 2 expense is the cost of Year 2 care, paid or unpaid. The expected Year 3 claims are ignored. See [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
+      "text": "This question tests what a self-insurer records. Self-insurance means the company bears its own risk rather than buying insurance. Choosing to bear a risk creates no obligation by itself; an obligation arises only when a loss event occurs.\n\nThe rule: once a loss event has occurred, the ordinary loss contingency rules apply. Claims for events before the balance sheet date are accrued when the loss is probable and reasonably estimable, including claims incurred but not reported (IBNR), where the event has happened but no claim has been filed. Nothing is accrued for future events, however likely.\n\nSo the expense for a year is the cost of that year's loss events. For Sloth, the loss events are the medical care employees received in Year 2:\n\n- Claims for Year 2 care already paid: $150,000 - $40,000 = $110,000. The $40,000 was Year 1 care, expensed in Year 1.\n- Claims submitted but unpaid: $35,000.\n- IBNR claims for Year 2 care: $20,000.\n\nThe total is $165,000. The liability account gives the same answer: ending liability of $55,000, plus payments of $150,000, less the beginning liability of $40,000, is $165,000. The $170,000 expected for Year 3 is ignored.\n\nThe chapter's section on [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance) shows the year-end entry for medical claims.",
       "followups": [
         "How does Sloth estimate claims nobody has submitted yet?",
         "What entry records the year-end self-insurance accrual?",
         "Does self-insuring a warehouse against fire create a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01179.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01179.mcq-explain-choices": 1,
-    "MCQ-FAR-01179.mcq-concept": 2,
+    "MCQ-FAR-01179.mcq-concept": 3,
     "MCQ-FAR-01179.mcq-steps": 1
   }
 }

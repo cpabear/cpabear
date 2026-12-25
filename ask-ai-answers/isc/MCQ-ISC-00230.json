@@ -3,33 +3,33 @@
   "hash": "be20c9605b1d",
   "answers": [
     {
-      "id": "MCQ-ISC-00230.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00230.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `WHERE CustomerID = 102 OR CustomerID = 104`. `IN` is shorthand for one equality test per value, joined by `OR`.\n\n**`WHERE CustomerID = 102 AND CustomerID = 104`.** No row holds both IDs at once, so this returns nothing.\n\n**`WHERE CustomerID BETWEEN 102 AND 104`.** `BETWEEN` also includes 103, adding invoices 5004 and 5008.\n\n**`WHERE CustomerID NOT IN (101, 103)`.** This also keeps customer 199 on invoice 5007, which is not in the list.\n\n**`WHERE CustomerID = 102 OR CustomerID = 104`.** This is the answer. It returns invoices 5002, 5005, and 5006, the same as `IN`.",
+      "text": "The answer is `WHERE CustomerID = 102 OR CustomerID = 104`. `IN` matches any value in its list, so it is shorthand for one equality test per value, joined by `OR`. Both clauses return invoices 5002 and 5005 for Grizzly Inc. and 5006 for Kodiak Partners, $82,000 in all.\n\n**`WHERE CustomerID = 102 AND CustomerID = 104`.** No row can hold two customer IDs at once, so the two tests are never true together, and this returns nothing. `IN` stands for tests joined by `OR`, not `AND`.\n\n**`WHERE CustomerID BETWEEN 102 AND 104`.** `BETWEEN` matches the whole range, both endpoints included, so it also picks up 103, which lies between them. That adds Panda Industries' invoices 5004 and 5008: five rows instead of three.\n\n**`WHERE CustomerID NOT IN (101, 103)`.** This lists what to leave out rather than what to keep. If the only customers on invoices were 101 through 104, it would happen to match. But Invoices also holds customer 199, on orphan invoice 5007, and `NOT IN` sweeps it in: four rows instead of three.\n\n**`WHERE CustomerID = 102 OR CustomerID = 104`.** This is the answer. Written out, `IN (102, 104)` is exactly these two equality tests joined by `OR`.\n\nWhen the population is a known list of values, `IN` states it exactly. A range sweeps in everything between its ends, and an exclusion list sweeps in everything not named, including values nobody expected.",
       "followups": [
         "When is BETWEEN the right choice instead of IN?",
         "Why does customer 199 keep turning up in these queries?",
         "What would IN (102, 104, 199) return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00230.mcq-concept.v2",
+      "id": "MCQ-ISC-00230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "`IN (102, 104)` means \"102 or 104\". It matches only the values named.\n\n| Clause | Matches |\n|---|---|\n| `IN (102, 104)` | Exactly 102 and 104 |\n| `BETWEEN 102 AND 104` | 102, 103, and 104 |\n| `NOT IN (101, 103)` | Everything else, including 199 |\n\n`= 102 AND = 104` matches nothing. A range or an exclusion list can pull in values nobody expected. See [IN, BETWEEN, and LIKE](/isc/data-management/sql-queries#in-between-and-like).",
+      "text": "This question tests what `IN` means, and why two other ways of describing a set of values, a range and an exclusion list, are not the same thing.\n\nIn plain English, `IN (102, 104)` says \"the customer is 102, or the customer is 104.\" The rule: `IN` matches any value in its list, so it is shorthand for one equality test per value, joined by `OR`. It matches only the values named.\n\nTwo neighbors look similar but define different populations:\n\n| Clause | What it matches | Invoices returned |\n|---|---|---|\n| `IN (102, 104)` | Exactly 102 and 104 | 5002, 5005, 5006 |\n| `BETWEEN 102 AND 104` | Every value from 102 to 104, endpoints included | Also 5004 and 5008, for customer 103 |\n| `NOT IN (101, 103)` | Every value except 101 and 103 | Also 5007, for customer 199 |\n\n`= 102 AND = 104` is not a population at all: no row holds both values, so it returns nothing.\n\nSo the clause that returns the same rows is `WHERE CustomerID = 102 OR CustomerID = 104`: invoices 5002 and 5005 for Grizzly Inc. and 5006 for Kodiak Partners, $82,000 in all.\n\nThe lesson for reviewing a query is that the population should be stated the way it is known. When the objective names a list of customers, `IN` states it exactly; a range or an exclusion list can quietly sweep in values nobody expected, such as the orphan customer 199. See [IN, BETWEEN, and LIKE](/isc/data-management/sql-queries#in-between-and-like).",
       "followups": [
         "How is NOT IN related to a chain of <> conditions?",
         "What would BETWEEN 102 AND 103 return?",
         "What does LIKE 'P%' return from the Customers table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00230.mcq-explain-choices": 2,
-    "MCQ-ISC-00230.mcq-concept": 2,
+    "MCQ-ISC-00230.mcq-explain-choices": 3,
+    "MCQ-ISC-00230.mcq-concept": 3,
     "MCQ-ISC-00230.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "25e725ff2274",
   "answers": [
     {
-      "id": "MCQ-ISC-00592.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00592.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Isolate it from the network, then capture its memory. This stops the transfer while the server stays on, so the most fleeting evidence survives.\n\n**Power the server off at once.** This erases memory, including running processes, connections, and encryption keys in use.\n\n**Isolate it from the network, then capture its memory.** This is the answer. The team can then image the disk, record its hash, and only later remove malware.\n\n**Restore the server from the backup made two days ago.** This overwrites evidence, and the backup may already hold the attacker's tools.\n\n**Run antivirus software to delete the malware.** This alters the disk and loses evidence, and may miss other footholds.",
+      "text": "The answer is to isolate the server from the network, then capture its memory. Disconnecting the server stops the transfer without powering it off, so the analyst can capture memory, the most volatile evidence, before anything else.\n\n**Power the server off at once.** Shutting down does stop the transfer, but it erases the server's memory: the running processes, open network connections, and encryption keys in use that show what the attacker is doing and how. Bear's plan calls for preserving evidence in case of prosecution, and this step would destroy the most fleeting part of it.\n\n**Isolate it from the network, then capture its memory.** This is the answer. Disconnecting contains the attack, since the server can no longer send data out, and it keeps memory intact for capture. The team can then make a forensic image of the disk, record its hash, and only afterward remove the malware and restore clean data.\n\n**Restore the server from the backup made two days ago.** Restoring overwrites the evidence before it is collected, and a two-day-old backup may already hold the attacker's tools, so it may not even be clean. Recovery comes after containment and evidence collection.\n\n**Run antivirus software to delete the malware.** Deleting the malware changes the disk and loses evidence of how the attack works, and it may miss other footholds the attacker left. Eradication follows evidence collection.\n\nThe age of the last backup is there to distract: it matters for recovery, later, not for the first step.",
       "followups": [
         "What is a forensic image, and why record its hash?",
         "What does a chain-of-custody record show?",
         "Which NIST phase includes preserving evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00592.mcq-concept.v2",
+      "id": "MCQ-ISC-00592.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fast fixes such as shutting down or wiping can destroy evidence needed for a lawsuit, regulator, insurer, or prosecution. So collect evidence in **order of volatility**, most fleeting first:\n\n1. **Memory**, which vanishes at power-off.\n2. **Disk**, as a bit-for-bit forensic image with a recorded hash.\n3. Then remove the threat and restore.\n\nDisconnecting the network contains the server while keeping memory intact. Bear's server is running and sending data out, so isolate it and capture memory first.\n\nSee [Preserving Evidence](/isc/confidentiality-privacy-and-incident-response/incident-response#preserving-evidence).",
+      "text": "This question tests how a responder balances containment with preserving evidence.\n\nThe two pull in opposite directions. The quickest ways to stop an attack, shutting a server down or wiping it, can destroy what the team needs to learn how the attacker got in and what was taken, and what the entity may later need for a lawsuit, a regulator, an insurance claim, or a prosecution. The plan's documentation and evidence component sets out how to do both.\n\nThe rule is to collect evidence in **order of volatility**, the most fleeting first:\n\n1. **Memory.** Running processes, open network connections, and encryption keys in use vanish when a machine is powered off, so responders capture memory before any shutdown.\n2. **Disk.** Next comes a forensic image, an exact bit-for-bit copy, with its hash recorded so later analysis can show the image has not changed.\n3. **Then** the team removes the threat and restores operations.\n\nTo contain the machine without losing memory, responders disconnect it from the network instead of turning it off.\n\nBear's server is still running and sending data out, and the plan calls for preserving evidence for possible prosecution. Isolating it from the network stops the transfer at once, and the server keeps running, so its memory can be captured first. Powering off, restoring from backup, or running antivirus would each destroy evidence before it was collected. The chapter's Illini Security example follows the same order: disconnect, capture memory, then shut down and image. See [Preserving Evidence](/isc/confidentiality-privacy-and-incident-response/incident-response#preserving-evidence).",
       "followups": [
         "Why do analysts work on copies of the image?",
         "What happens if the chain of custody has a gap?",
         "When is it safe to restore from backup?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00592.mcq-explain-choices": 2,
-    "MCQ-ISC-00592.mcq-concept": 2,
+    "MCQ-ISC-00592.mcq-explain-choices": 3,
+    "MCQ-ISC-00592.mcq-concept": 3,
     "MCQ-ISC-00592.mcq-remember": 1
   }
 }

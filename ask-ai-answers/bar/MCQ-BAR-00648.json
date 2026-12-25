@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00648.mcq-concept.v2",
+      "id": "MCQ-BAR-00648.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Translating Kodiak's euro statements built up translation gains in AOCI while Bear held Kodiak. Losing control is treated as selling the subsidiary, so those gains now move to net income.\n\n$$\\text{Gain or loss} = (\\text{FV received} + \\text{FV of retained investment} + \\text{NCI carrying amount}) - \\text{Subsidiary's net assets}$$\n\nThen reclassify any AOCI related to the subsidiary into the result. A credit balance (a gain) adds to it, and a debit balance reduces it. See [Control Is Lost: Deconsolidation](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-lost-deconsolidation).",
+      "text": "This question tests the full loss-of-control computation, including the release of a foreign subsidiary's cumulative translation adjustment.\n\nThe idea: while Bear consolidated Kodiak, translating Kodiak's euro statements into dollars produced translation gains that went to other comprehensive income and built up in AOCI, where they waited while Bear held Kodiak. Losing control is treated as a sale of the subsidiary, so those accumulated gains now move into net income along with the rest of the gain.\n\nThe rule: on a loss of control, the parent deconsolidates and recognizes in net income:\n\n$$\\text{Gain or loss} = (\\text{FV received} + \\text{FV of retained investment} + \\text{NCI carrying amount}) - \\text{Subsidiary's net assets}$$\n\nAmounts in AOCI that relate to the subsidiary, such as the cumulative translation adjustment, are reclassified into that gain or loss.\n\n| | Amount |\n|---|--:|\n| Cash received for 80% | $2,600,000 |\n| Fair value of the retained 20% | 650,000 |\n| Carrying amount of the NCI (Bear owned 100%) | 0 |\n| Less: carrying amount of Kodiak's net assets | (3,000,000) |\n| Gain before reclassification | $250,000 |\n| Add: cumulative translation adjustment reclassified from AOCI | 120,000 |\n| Gain in net income | $370,000 |\n\nA credit balance is an accumulated gain, so it adds to the result; a debit balance would reduce it. See [Control Is Lost: Deconsolidation](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-lost-deconsolidation).",
       "followups": [
         "How did the translation adjustment build up in AOCI?",
         "Would a remeasured subsidiary have any adjustment in AOCI?",
         "How is Bear's retained 20% accounted for afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00648.mcq-steps.v2",
+      "id": "MCQ-BAR-00648.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check control.** 100% - 80% = 20%. Control is lost.\n2. **Apply the formula.** $2,600,000 + $650,000 + $0 NCI = $3,250,000. Then $3,250,000 - $3,000,000 = $250,000.\n3. **Release the AOCI.** The $120,000 credit is a gain: $250,000 + $120,000 = **$370,000**.\n\nCheck the AOCI sign before adding: credit is a gain, debit is a loss.",
+      "text": "1. **Decide whether control is lost.** 100% - 80% = 20%, which gives significant influence only. Bear deconsolidates Kodiak, and the result goes to net income.\n2. **Apply the formula.** Cash $2,600,000 + retained 20% at fair value $650,000 + NCI $0 = $3,250,000. Less Kodiak's carrying amount: $3,250,000 - $3,000,000 = $250,000.\n3. **Reclassify the AOCI.** The $120,000 credit balance of cumulative translation adjustment relates to Kodiak. A credit is a gain, so it increases the result: $250,000 + $120,000 = $370,000.\n4. **Check by parts.** Shares sold: $2,600,000 - 80% × $3,000,000 = $200,000. Retained 20%: $650,000 - 20% × $3,000,000 = $50,000. AOCI: $120,000. Total: $200,000 + $50,000 + $120,000 = $370,000.\n\nThe answer is $370,000.\n\nOn the exam, when a deconsolidation stem mentions AOCI, decide its sign before you add: a credit balance is a gain and increases the result, and a debit balance is a loss and decreases it.",
       "followups": [
         "What if the retained 20% were worth $600,000?",
         "What entry records this deconsolidation?",
         "What if Bear sold the 80% for $2,400,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00648.mcq-explain-choices": 1,
-    "MCQ-BAR-00648.mcq-concept": 2,
-    "MCQ-BAR-00648.mcq-steps": 2
+    "MCQ-BAR-00648.mcq-concept": 3,
+    "MCQ-BAR-00648.mcq-steps": 3
   }
 }

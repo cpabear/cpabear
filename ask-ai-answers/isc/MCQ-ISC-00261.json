@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00261.mcq-concept.v2",
+      "id": "MCQ-ISC-00261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A taxpayer ID has nine digits. The query removes dashes with `REPLACE` and counts what is left with `LENGTH`. Functions work from the inside out, and `REPLACE` removes only what it names, so a space still counts.\n\nA function applied to NULL returns NULL. `WHERE` keeps only true rows, so Cub Consulting, with no ID at all, slips through. That is a worse gap than a malformed number. Adding `OR TaxID IS NULL` catches it. A stricter test would also check that every remaining character is a digit. See [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).",
+      "text": "This question tests a data-quality query built from string functions, and the NULL gap it leaves.\n\nA U.S. taxpayer identification number has nine digits. To test that, the query strips the dashes with `REPLACE(TaxID, '-', '')` and counts what is left with `LENGTH`. Functions work from the inside out, and each does only what it names: this `REPLACE` removes dashes and nothing else.\n\n| Vendor | TaxID | After `REPLACE` | `LENGTH` | `<> 9` |\n|---|---|---|---:|---|\n| Arctic Paper | 36-1234567 | 361234567 | 9 | False |\n| Glacier Freight | 361234568 | 361234568 | 9 | False |\n| Tundra Supply | 36-555001 | 36555001 | 8 | True |\n| Fjord Tools | 36 7654321 | 36 7654321 | 10 | True |\n| Cub Consulting | NULL | NULL | NULL | Unknown |\n\n`WHERE` keeps only rows whose condition is true, so the query returns Tundra Supply and Fjord Tools. Cub Consulting, with no TIN at all, slips through, because a function applied to NULL returns NULL. The chapter's version of this query adds `OR TaxID IS NULL` for exactly that reason, and a stricter test would also remove spaces or check that every remaining character is a digit. See [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).",
       "followups": [
         "Why does a function applied to NULL return NULL?",
         "What does the chapter's Vendors version of this query return?",
         "Is a nine-character TIN always a valid one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00261.mcq-explain-choices": 1,
-    "MCQ-ISC-00261.mcq-concept": 2,
+    "MCQ-ISC-00261.mcq-concept": 3,
     "MCQ-ISC-00261.mcq-remember": 1
   }
 }

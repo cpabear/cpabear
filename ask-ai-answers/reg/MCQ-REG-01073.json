@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01073.mcq-steps.v1",
+      "id": "MCQ-REG-01073.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each item.** The trade name from a business purchase is a Section 197 intangible: 180 months. The loan fees are loan costs: the 36-month loan term.\n2. **Find the start month.** Both start in October 2026, so 2026 has 3 months.\n3. **Trade name.** $108,000 ÷ 180 = $600 a month. $600 × 3 = $1,800.\n4. **Loan fees.** $18,000 ÷ 36 = $500 a month. $500 × 3 = $1,500.\n5. **Add.** $1,800 + $1,500 = $3,300. Leave the $9,000 of interest out.\n\nKodiak's 2026 amortization is $3,300. On the exam, give each intangible its own row with its own period and start month.",
+      "text": "1. **Trade name.** Bought along with a business, it is a Section 197 intangible, spread over 180 months however long the name stays useful: $108,000 ÷ 180 = $600 a month.\n2. **Loan fees.** They are the cost of having the loan, so they follow its 36-month term: $18,000 ÷ 36 = $500 a month.\n3. **Months in 2026.** Amortization runs by the month, with no half-year convention. Both items start in October, so each gets 3 months.\n4. **2026 amortization.** The trade name gives $600 × 3 = $1,800 and the loan fees $500 × 3 = $1,500: $1,800 + $1,500 = **$3,300**.\n5. **Interest.** The $9,000 is a separate deduction for the use of the money, not amortization.\n\nThe most common slip is to amortize the loan fees over 180 months too, because they came with the same purchase, which gives $2,100. Deducting the fees at once gives $19,800, and taking half a year of each gives $6,600.",
       "followups": [
         "What is Kodiak's 2027 amortization for these items?",
         "How would goodwill from the purchase be amortized?",
         "What if the loan had a 5-year term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01073.mcq-explain-choices": 1,
     "MCQ-REG-01073.mcq-concept": 1,
-    "MCQ-REG-01073.mcq-steps": 1
+    "MCQ-REG-01073.mcq-steps": 2
   }
 }

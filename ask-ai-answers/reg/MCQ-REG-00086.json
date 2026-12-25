@@ -3,33 +3,33 @@
   "hash": "52aa8cadb025",
   "answers": [
     {
-      "id": "MCQ-REG-00086.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00086.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar Bank only. Under the Restatement, a CPA is liable for negligence to the client and to people or a limited group the CPA knew would rely on the work.\n\n**Neither Polar Bank nor the vendor.** Panda told the CPA about the bank and the loan, so the bank is a foreseen user.\n\n**The vendor only.** This reverses it. The vendor is the user the CPA never knew about.\n\n**Both Polar Bank and the vendor.** This is the foreseeable users approach, which few states follow. The CPA never knew about the vendor.\n\n**Polar Bank only.** This is the answer. The CPA knew the bank would rely. The error was negligent, not fraudulent, so the vendor has no other route.",
+      "text": "The answer is Polar Bank only. Under the Restatement (Second) of Torts approach, a CPA is liable for negligence to the client and to the persons or limited group the CPA knew would receive and rely on the work. The CPA knew about Polar Bank and never knew about the vendor.\n\n**Neither Polar Bank nor the vendor.** This is too narrow. Panda told the CPA, before the work was done, that it would give the returns to Polar Bank to support a loan application. That makes the bank a foreseen user. The bank would likely recover even under Ultramares, the narrowest approach, because the CPA knew both the bank's identity and the purpose of its reliance.\n\n**The vendor only.** This reverses the result. The vendor is the user the CPA never knew about, and Polar Bank is the one the CPA knew would rely.\n\n**Both Polar Bank and the vendor.** This is the result under the foreseeable users approach, which reaches anyone the CPA could reasonably foresee would rely on the work. Few states follow it. The Restatement stops at the persons or limited group the CPA actually knew about, and Panda gave the vendor copies only after the returns were finished.\n\n**Polar Bank only.** This is the answer. The CPA knew the returns would go to Polar Bank for the loan, so the bank is a foreseen user and can recover for the negligent error. The vendor was not a user the CPA knew about, so it has no negligence claim in a Restatement state. It could recover only in a state following the foreseeable users approach, or if the CPA had committed fraud, and the stem describes a negligent error, not fraud.",
       "followups": [
         "What if Panda had said only \"a lender\" would get the returns?",
         "Could the vendor recover if the CPA was grossly negligent?",
         "Why does the timing of what the CPA knew matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00086.mcq-concept.v2",
+      "id": "MCQ-REG-00086.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Courts limit which third parties (non-clients) can sue a CPA for negligence:\n\n| Approach | Who can sue |\n|---|---|\n| Ultramares | Only one the CPA knew would rely, for a particular purpose |\n| Restatement (Second) of Torts, the majority | A person or limited group the CPA knew would receive and rely on the work |\n| Foreseeable users, few states | Anyone the CPA could reasonably foresee would rely |\n\nWhat counts is what the CPA knew while doing the work. These limits do not apply to fraud. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
+      "text": "This question tests how far a CPA's liability for negligence reaches beyond the client.\n\nA third party, such as a lender or a supplier, has no contract with the CPA. If every reader of a return could sue for a careless error, a CPA's exposure would have no limit, so courts restrict who can bring a negligence claim. They have developed three approaches, from narrowest to broadest:\n\n| Approach | Who can sue the CPA for negligence | Polar Bank | The vendor |\n|---|---|---|---|\n| Ultramares | Only a third party the CPA knew would rely, for a particular purpose | Likely yes: identity and purpose known | No |\n| Restatement (Second) of Torts, the majority | A person or limited group the CPA knew would receive and rely on the work | Yes | No |\n| Foreseeable users, few states | Anyone the CPA could reasonably foresee would rely | Yes | Yes |\n\nThe test turns on what the CPA knew when doing the work. Panda told the CPA about Polar Bank and the loan before the returns were finished, so the bank is a foreseen user. The vendor appeared only afterward, and the CPA never knew about it. In a Restatement state, then, only Polar Bank can recover. These limits apply only to negligence; a CPA who commits fraud is liable to any third party who reasonably relied on the work and was harmed. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
       "followups": [
         "Must the CPA know the user's name under the Restatement?",
         "Which approach is tested most often on the exam?",
         "How does fraud change who can sue the CPA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00086.mcq-explain-choices": 2,
-    "MCQ-REG-00086.mcq-concept": 2,
+    "MCQ-REG-00086.mcq-explain-choices": 3,
+    "MCQ-REG-00086.mcq-concept": 3,
     "MCQ-REG-00086.mcq-remember": 1
   }
 }

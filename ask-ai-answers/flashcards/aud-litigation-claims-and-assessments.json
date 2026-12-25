@@ -6,46 +6,47 @@
       "hash": "66abff3cc23c",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.three-things-per-matter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A lawsuit turns up in the audit. Before anyone can say what the statements should show, three plain questions need answers. When did the thing they are suing about happen? Are we likely to lose? If so, how much?\n\nThe first question surprises people. The date on the court papers matters less than the date of the accident, the faulty product, or the broken contract. If the harm was done in November, it is this year's problem, even if the lawyers did not write until February. The other two answers decide between recording a loss, describing it, or saying nothing.",
+          "id": "aud-litigation-claims-and-assessments.three-things-per-matter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The accounting for a loss contingency has three moving parts, and each kind of evidence settles one of them.\n\n1. **When the cause occurred** settles which year is affected. What counts is the accident, the faulty product, or the broken contract, not the date of the court papers. If the cause came before year-end, the loss may belong in this year's statements even if nobody sued until February.\n2. **How likely a loss is** settles the treatment. A probable loss is accrued if it can be estimated. A reasonably possible loss is disclosed. A remote loss generally needs nothing.\n3. **How much it could cost** settles the figure. If one amount in a range is the best estimate, accrue it. If none is better than another, accrue the minimum and disclose the rest. If no estimate can be made, the notes say so.\n\nThe evidence comes from different places. Contracts, incident reports, and sales records show the date. The lawyer's reply to the inquiry letter is the main support for likelihood and amount, and it corroborates what management has said.\n\nThe amount the plaintiff demands is not an estimate of the loss. Plaintiffs often ask for much more than they expect to receive.\n\nAn exam question may offer the filing date as a trap: a suit filed in January over goods sold in November. The cause existed at year-end, so an accrual may be required.",
           "followups": [
-            "When does a loss have to be accrued?",
-            "Who provides evidence about the likelihood?",
-            "What if the cause came after year-end?"
+            "What if the loss is probable but cannot be estimated?",
+            "How does the auditor learn that a suit exists?",
+            "What if no one has made a claim yet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.three-things-per-matter.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.three-things-per-matter.card-example.v2",
           "preset": "card-example",
-          "text": "On February 10, a customer sues Koala Co. for $600,000 over a ladder that broke. The auditor of the December 31 statements asks three things:\n\n- **When was the cause?** The ladder broke on November 20, so it belongs to the year being audited.\n- **How likely is a loss?** Koala's lawyer writes that it is probable.\n- **How much?** $150,000 to $200,000, with $180,000 the best estimate.\n\nKoala should accrue **$180,000** at December 31. Had the ladder broken on January 15, the cause would belong to the next year, and there would be nothing to accrue at December 31, although the notes might still have to mention it.",
+          "text": "On February 10, a customer sues Koala Co. for $600,000 over a ladder that broke. The auditor of the December 31 statements works through the three questions.\n\n1. **When did the cause occur?** The ladder broke on November 20. Koala's incident report confirms the date, so the matter belongs to the year being audited.\n2. **How likely is a loss?** Koala's lawyer writes that an unfavorable outcome is probable.\n3. **How much?** The lawyer's range is $150,000 to $200,000, with $180,000 the best estimate.\n\nKoala accrues **$180,000** at December 31. The $600,000 demanded plays no part in that figure.\n\n**Change one fact.** The ladder broke on January 15. The cause now falls in the next year, so Koala accrues nothing at December 31. Because the statements have not been issued, the auditor would still consider whether the notes should mention the claim, if leaving it out would mislead readers.",
           "followups": [
+            "What if the lawyer had called the loss reasonably possible?",
             "What if no amount in the range were a better estimate?",
-            "What if the lawyer called the loss reasonably possible?",
-            "Does the $600,000 claimed matter?"
+            "What if Koala settled the suit before issuing its statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.three-things-per-matter.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.three-things-per-matter.card-matters.v2",
           "preset": "card-matters",
-          "text": "Get any one of the three wrong and the statements go wrong in its own way. Look at the filing date instead of the cause, and a loss from this year's products is pushed into next year. Accept \"we'll win\" without support, and a likely loss is never recorded. Skip the amount, and readers know there is a suit but not whether it could sink the company.\n\nThe people who pay are those who buy in or lend between year-end and the verdict. They asked for the statements to learn about exactly this, and management seldom raises it on its own.",
+          "text": "Each of the three questions protects against a different misstatement, so an auditor who skips one leaves a specific gap.\n\nSuppose Panda Industries is sued in January for injuries caused by heaters it sold in the fall. Management tells the auditor that this is next year's lawsuit. The auditor sees the January filing date and agrees.\n\nThe lawyer would have said that a loss is probable and would cost about $750,000. Because the timing question was answered wrongly, nobody asked the other two. Liabilities are understated by $750,000 and pretax income is overstated by the same amount.\n\nA bank extends Panda's loan in March on the strength of that income. In the summer, Panda pays the claim and cannot make its loan payments. The cause of the loss had been sitting in customers' homes since October, well before year-end.\n\nThe other mistakes do their own damage. Accept \"we expect to win\" without support, and a likely loss is never recorded. Leave out the amount, and readers know that a suit exists but not whether it could sink the company.",
           "followups": [
-            "How does the auditor find lawsuits nobody mentioned?",
-            "What does the lawyer's letter say about each matter?",
-            "What does the note disclose about a lawsuit?"
+            "Who gives independent evidence about the likelihood of a loss?",
+            "What does the note say when a loss is reasonably possible?",
+            "What does management represent about litigation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.three-things-per-matter.card-plain": 1,
-        "aud-litigation-claims-and-assessments.three-things-per-matter.card-example": 1,
-        "aud-litigation-claims-and-assessments.three-things-per-matter.card-matters": 1
+        "aud-litigation-claims-and-assessments.three-things-per-matter.card-example": 2,
+        "aud-litigation-claims-and-assessments.three-things-per-matter.card-matters": 2,
+        "aud-litigation-claims-and-assessments.three-things-per-matter.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "5c0391c80133",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company will probably lose, and nobody can say whether it will cost one million, four million, or something between. The middle feels like a fair guess, but it is only a guess. No evidence points to $2,500,000 any more than to $1,300,000.\n\nWhat is known is that it will cost at least $1,000,000. So that is what goes on the books, and the notes tell the reader about the other $3,000,000 that might follow. The number recorded is the one the evidence supports, and the words carry the rest.",
+          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule turns on whether any amount in the range is a better estimate than the others. If one is, accrue it. If none is, accrue the minimum.\n\nThe reason is about evidence. The entity will probably lose at least $1,000,000, so that much of the loss is supported. Nothing shows that the next dollar is likely to be lost, and the same is true of every dollar up to $4,000,000. Picking the middle feels balanced, but no fact points to $2,500,000 any more than to $1,300,000.\n\nWhat the statements then say has two parts:\n\n- **On the balance sheet and income statement:** a liability and a loss of $1,000,000.\n- **In the notes:** the nature of the suit and the possible additional loss of up to $3,000,000.\n\nSo the reader is not left with a figure that looks too optimistic. The words carry what the number cannot.\n\nThree nearby situations have different answers. If $3,000,000 were the best estimate, the accrual would be $3,000,000. If the loss were only reasonably possible, nothing would be accrued, and the range would be disclosed. If the loss were probable but could not be estimated at all, the notes would say that.\n\nThe exam may defend the midpoint as conservative or neutral. An accrual above the supported amount is a misstatement, even when it lowers income.",
           "followups": [
-            "What if one amount were a better estimate?",
-            "What does the note say about the range?",
-            "What if the loss were only reasonably possible?"
+            "What evidence would make one amount a better estimate?",
+            "Does the auditor ask the lawyer for the range?",
+            "What if the suit settles before the statements are issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps.v1",
+          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that an accrual is due.** The loss is probable and can be estimated as a range, so yes.\n2. **Pick the amount.** No figure in the range is better than another, so use the minimum: $1,000,000.\n3. **Compare it with the books:** $2,500,000 - $1,000,000 = $1,500,000 too much.\n\nThe auditor proposes **reducing the accrual by $1,500,000**, which raises pretax income by the same amount. The notes then disclose the possible additional loss: $4,000,000 - $1,000,000 = $3,000,000. The $2,500,000 came from averaging the two ends, ($1,000,000 + $4,000,000) ÷ 2, which is the usual slip here.",
+          "text": "1. **Confirm that an accrual is due.** The loss is probable, and it can be estimated as a range. Both conditions are met.\n2. **Choose the amount.** No figure in the range is a better estimate than another, so use the minimum: **$1,000,000**.\n3. **Compare it with the books.** $2,500,000 - $1,000,000 = **$1,500,000** too much.\n4. **State the adjustment.** Reduce the accrual and the loss by $1,500,000. Pretax income rises by the same amount.\n\n```journal\nDr. Lawsuit liability[l] 1,500,000\nCr. Loss from litigation[lo] 1,500,000\n```\n\n5. **Check the disclosure.** The notes describe the suit and the possible additional loss: $4,000,000 - $1,000,000 = $3,000,000.\n\nAn easy mistake is averaging the ends of the range: ($1,000,000 + $4,000,000) ÷ 2 = $2,500,000. That is the figure already on the books, so a candidate who does this concludes that no adjustment is needed.",
           "followups": [
-            "What entry makes this adjustment?",
             "What if $3,000,000 were the best estimate?",
-            "Does the auditor object to being too cautious?"
+            "What if management had accrued the maximum of the range?",
+            "Would the auditor's opinion change if management refused to adjust?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-matters.v2",
           "preset": "card-matters",
-          "text": "Recording too much looks prudent, so people are slow to object. But an extra $1,500,000 is a reserve the company can use as it likes. Release it in a poor year, and profit appears from nowhere.\n\nReaders are misled at both ends: this year's owners see income that is too low, and next year's see income that is too high. The minimum, with the rest explained in the notes, keeps management's mood out of the income statement and gives readers the full range to judge for themselves.",
+          "text": "Recording too much looks prudent, so people are slow to object to it. But an unsupported reserve gives management something it can use later.\n\nSuppose Grizzly Inc. has a strong Year 1 and accrues $2,500,000 for this suit when only $1,000,000 is supported. Year 1 pretax income is understated by $1,500,000. In Year 2, sales fall, and the suit is settled for $1,000,000. The unused $1,500,000 is released into income. Year 2 looks steady, although the business had a poor year.\n\nReaders are misled twice. An owner who sold shares at the end of Year 1 received too little, because income looked lower than it was. A lender who renewed a loan in Year 2 saw a profit that came from an old reserve, not from customers.\n\nSmoothing of this kind is hard to see in any single year, since the extra accrual came with a neat explanation. That is why the auditor questions a liability that is too high as firmly as one that is too low. The minimum, with the rest explained in the notes, leaves the reader with facts and leaves management without a cushion.",
           "followups": [
-            "How does this relate to earnings smoothing?",
-            "What if management accrued nothing at all?",
-            "Who supplies the range of the loss?"
+            "What if management had accrued nothing at all?",
+            "Who supplies independent evidence about the range?",
+            "Why might a litigation reserve be a critical audit matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-plain": 1,
-        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps": 1,
-        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-matters": 1
+        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps": 3,
+        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-matters": 2,
+        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "59edc9033bc4",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Suppose you scratched a stranger's parked car and nobody saw. You might owe for the repair, but for now nobody is asking. Before working out the cost, the first thing to judge is whether the owner will ever come to you.\n\nAccounting asks the same. The person who could sue does not know there is anything to sue about. If they are unlikely ever to find out, the statements stay silent, because announcing it would create the claim. Only when someone will probably come forward do the usual questions, how likely a loss is and how large, get asked.",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-detail.v2",
+          "preset": "card-detail",
+          "text": "An unasserted claim is one that nobody has made. A product has a defect no customer has complained about, or a store owes a sales tax the state has not asked about. When the person who could claim has shown no awareness of it, there is one extra question before the usual ones: is it probable that the claim will be made?\n\n- **Not probable:** stop. Nothing is accrued or disclosed.\n- **Probable:** continue as for any other loss contingency. Ask how likely a loss is and whether it can be estimated.\n\nThe size of the loss does not matter at the first step. A claim that could cost $50,000,000 is left out if no one is likely to bring it. This surprises people, but the reason is practical. A note describing the claim would tell the potential claimant about it. The disclosure itself could cause the loss.\n\nThe first question applies only when the claimant has shown no awareness. Once a customer has written to complain or a regulator has opened a file, that step is over.\n\nThe judgment needs support. \"No one will notice\" is an opinion. A recall, a request for information, or similar claims against competitors all suggest that someone will come forward.\n\nOn the exam, watch for a stem that says assertion is not probable and then gives a large, estimable, probable loss. The answer is still neither accrue nor disclose.",
           "followups": [
-            "What if the claimant already knows about it?",
-            "What happens once assertion is probable?",
-            "Does the auditor still need to know about such a claim?"
+            "How is the matter treated once assertion becomes probable?",
+            "Which unasserted claims go into the inquiry letter?",
+            "Would the lawyer tell the auditor about such a claim?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. learns that a pattern on its mugs may copy a drawing by a small studio. The studio has closed and has shown no sign of knowing. Bear and its lawyer think it unlikely that anyone will come forward.\n\nBecause assertion is **not probable**, Bear neither accrues nor discloses anything, even though a claim could cost $90,000.\n\nNow change one fact. In December the artist writes to ask how many mugs were sold and who drew the pattern. Assertion has become probable, so Bear evaluates the matter like any lawsuit. If its lawyer thinks that a loss is probable and puts it at $90,000, Bear accrues **$90,000**.",
+          "text": "Bear Co. learns that a pattern on its mugs may copy a drawing by a small studio. The studio has closed and has shown no sign of knowing.\n\n1. **Has anyone made a claim?** No. It is unasserted.\n2. **Is it probable that someone will?** Bear and its lawyer look at the facts. The studio is gone, the mugs sold in one town, and nobody has asked about them. Assertion is **not probable**.\n3. **Conclude.** Bear neither accrues nor discloses anything, though a claim could cost $90,000.\n\n**Change one fact.** In December, the artist writes to ask how many mugs were sold and who drew the pattern. The artist is now aware, and a claim is likely to follow. Bear evaluates the matter like any other lawsuit. Its lawyer thinks that a loss is probable and puts it at $90,000, so Bear accrues **$90,000** at December 31. The possible cost never changed. What changed was the chance that someone would ask for it.",
           "followups": [
-            "What if a loss were only reasonably possible?",
-            "How would the auditor learn about the mugs?",
-            "What does the inquiry letter say about such matters?"
+            "What if the lawyer thought a loss only reasonably possible?",
+            "Should the mug pattern be listed in the inquiry letter?",
+            "How might the auditor learn about the pattern at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-matters.v2",
           "preset": "card-matters",
-          "text": "The rule protects against two harms. Without it, a company would have to publish every mistake it ever noticed, and lawyers would read the notes looking for clients. The claim might never have been made otherwise.\n\nBut the question can also be used to hide. \"Nobody will ever notice\" is a convenient belief when a defect is hurting people, and it keeps a real exposure out of sight of investors. So the auditor does not take that answer on trust, and asks what supports it: is there a recall, a complaint, a regulator asking? Any of these makes silence hard to defend.",
+          "text": "The question balances two harms, and the auditor has to watch for both.\n\n**Too much disclosure.** Without the first question, a company would have to publish every mistake it noticed. Suppose Polar Inc. described in its notes a minor labeling error that no customer had noticed. A law firm could read the note and look for customers willing to sue. Polar might pay $400,000 on claims that would never have been made, and its owners would bear a cost created by the note.\n\n**Too little.** The same question can be used to hide something. Suppose Polar finds a wiring defect in 20,000 heaters. Two dealers have asked about overheating. Management tells the auditor that no claim is likely and that nothing needs to be disclosed.\n\nIf the auditor accepts that, the notes say nothing. Investors buy shares in February. In April, the claims arrive, and Polar's possible loss of $3,000,000 becomes public. Management had known about the defect and the dealers' questions all along.\n\nSo the auditor does not take \"not probable\" on trust. The dealers' letters were evidence that someone was already aware, and they should have ended the first question.",
           "followups": [
-            "What evidence suggests that a claim will be asserted?",
-            "Why won't the lawyer list these for the auditor?",
+            "What does Polar do if a loss becomes reasonably possible?",
+            "Where might the auditor find the dealers' letters?",
             "How is an unchallenged tax position treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-plain": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-example": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-matters": 1
+        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-example": 2,
+        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-matters": 2,
+        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-detail": 2
       }
     },
     {
@@ -147,37 +150,37 @@
       "hash": "01a7448f6d88",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "There are two hurdles, one after the other. Will somebody make a claim? Here, probably yes. Then, will the company lose? Here, maybe.\n\nClearing the first hurdle does not clear the second. It only means that the matter now counts as if the claim had already arrived. From there, \"maybe we lose\" gets the treatment that a \"maybe\" always gets: tell the reader about it, and how much it could be, but do not record a loss. An amount goes on the books only when losing is likely and the cost can be estimated.",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The word \"probable\" appears twice in this area, and it answers a different question each time.\n\n**First: will someone make the claim?** The card says that this is probable. That only moves the matter into the ordinary rules, as if the claim had already arrived.\n\n**Second: will the entity lose?** The card says that this is reasonably possible, meaning more than remote but less than likely. Under the ordinary rules, that calls for disclosure and no accrual.\n\nThe full set of outcomes, once assertion is probable:\n\n| Chance of a loss | Treatment |\n|---|---|\n| Probable and can be estimated | Accrue and disclose |\n| Probable, cannot be estimated | Disclose, and say so |\n| Reasonably possible | Disclose the nature and the possible loss or range |\n| Remote | Generally nothing |\n\nThe disclosure describes the matter and gives the possible loss or range, or states that an estimate cannot be made. A reader should be able to see what could happen and how large it might be.\n\nAn easy mistake is to let the first \"probable\" do the work of the second, and accrue. A claim that will surely be made may still be one the entity will win. The reverse mistake is to say that nothing is reported because no customer has complained. Lack of a claim matters only when assertion is not probable.",
           "followups": [
-            "What if a loss were probable but could not be estimated?",
-            "What does the disclosure say?",
-            "What if assertion were unlikely?"
+            "What makes assertion of a claim probable?",
+            "What does the lawyer say about this in the reply?",
+            "When is a remote loss still disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries discovers that a batch of its strollers has weak brakes. It has begun a recall, so some buyers will probably come forward. None has yet.\n\nIts lawyers think that a loss is reasonably possible, between $300,000 and $900,000. Panda **discloses** the matter and the range, and records nothing.\n\nA month later, before the statements are issued, tests show that the brakes fail nearly every time, and the lawyers change their view: a loss is now probable, with $700,000 the best estimate. The defect existed at year-end, so Panda accrues **$700,000**. Nothing about assertion changed. What changed was the chance of losing.",
+          "text": "Panda Industries discovers in December that a batch of its strollers has weak brakes. It starts a recall. No buyer has made a claim yet.\n\n1. **Will someone claim?** The recall tells buyers about the defect, and some have probably been hurt or had damage. Assertion is **probable**.\n2. **Will Panda lose?** Its lawyers think that a loss is **reasonably possible**, between $300,000 and $900,000.\n3. **Treatment.** Panda discloses the matter and the range, and accrues nothing for the claims.\n\n**Change one fact.** Before the statements are issued, tests show that the brakes fail nearly every time. The lawyers now say that a loss is probable, with $700,000 the best estimate. The defect existed at year-end, so Panda accrues **$700,000** at December 31 and discloses the matter. The chance of a claim was probable all along. The answer changed because the chance of losing did.",
           "followups": [
-            "What if no amount in the range were best?",
-            "Is the recall's own cost treated separately?",
-            "How would the auditor check the lawyers' view?"
+            "What if no amount in the range were a better estimate?",
+            "What evidence would the auditor want about the brake tests?",
+            "Would this matter appear in the letter to the lawyers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters.v2",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two different \"probables\" sit close together here, and mixing them up misstates the accounts. Treat a probable claim as a probable loss, and the company records an expense it may never pay. Read \"only reasonably possible\" as \"nothing to report\", and investors never hear about a defect that could cost $900,000.\n\nThe second is worse for them. A disclosure costs the company some embarrassment and lets a buyer adjust the price. Silence lets the buyer find out afterward, in court papers. The auditor keeps the two questions apart so that a warning does not get lost between them.",
+          "text": "Mixing up the two questions misstates the accounts in one direction or hides a risk in the other.\n\nSuppose Cub Co. sold 5,000 space heaters with a loose wire and has announced a recall. Its lawyers think that a loss is reasonably possible, up to $900,000.\n\n**Treating a likely claim as a likely loss.** Cub accrues $900,000. Income is understated by $900,000 for a loss that may never come. An owner who sells shares that month gets too little.\n\n**Treating a possible loss as nothing.** Cub tells the auditor that no customer has sued and no loss is probable, so there is nothing to report. Both statements are true, and the conclusion is wrong. An investor buys a third of the company with no idea that $900,000 may be at stake.\n\nThe second is worse for outsiders. A note costs Cub some embarrassment and lets the investor adjust the price. Silence lets the investor find out afterward.\n\nThe auditor who asks the two questions separately ends up in the right place: the claim is likely, the loss is possible, and the reader is told about it in words and not in a charge to income.",
           "followups": [
-            "What does reasonably possible mean exactly?",
-            "When is a remote loss disclosed?",
-            "What does the auditor do if management omits the note?"
+            "How would the auditor check the $900,000 figure?",
+            "What happens to the opinion if Cub refuses the note?",
+            "What does management represent about possible claims?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -185,8 +188,9 @@
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-plain": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-example": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters": 2
+        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-example": 2,
+        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters": 3,
+        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-detail": 2
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "04276e259bdb",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On December 31 the company was already being sued, and it guessed that losing would cost $200,000. In February the guess was replaced by a fact: $275,000.\n\nNothing new happened to create the debt. The trouble was there at year-end, and February only told everyone its price. Since the statements have not gone out yet, there is no reason to publish an old guess when the answer is known. So December's figure is brought up to the real amount, as if the company had known all along.",
+          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two dates decide the answer: when the condition existed and when the information arrived.\n\n**The condition.** The lawsuit was pending on December 31, so the obligation belongs to that year. The settlement did not create the loss. It showed how large the loss was.\n\n**The information.** The settlement came before the statements were issued. Statements should reflect what is known up to that point about conditions at the balance sheet date. That makes it a recognized subsequent event, and the year-end figure is adjusted.\n\nSo the liability at December 31 is $275,000, with $75,000 more loss in the year that ended. Nothing is left for the next year.\n\nChange either date and the answer can change:\n\n- If the event behind the suit happened **after** year-end, the condition did not exist at December 31. Nothing is accrued, and the matter may need disclosure.\n- If the suit settled **after** the statements were issued, the $200,000 stands, assuming that it was a fair estimate when made. The extra $75,000 falls in the next year.\n\nThe adjustment also works downward. A settlement for $150,000 would reduce the accrual.\n\nOne caution: the rule covers losses. A gain from a suit the entity brought is not recognized before it is realized, even if a favorable verdict comes before issuance. An exam question may place the two side by side.",
           "followups": [
-            "What if the event sued over happened in January?",
-            "What if it settled after the statements were issued?",
-            "What if the settlement were less than the accrual?"
+            "How does the auditor learn about settlements after year-end?",
+            "How is a favorable verdict under appeal treated?",
+            "What evidence supports the $275,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps.v1",
+          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether the settlement counts for December 31.** The suit was pending at year-end, and it settled before the statements were issued, so it is a recognized subsequent event.\n2. **Set the liability to the settlement:** $275,000.\n3. **Find the adjustment:** $275,000 - $200,000 = $75,000 more expense and liability at December 31.\n\nDecember 31 shows a **$275,000 liability**. The usual slip is to leave $200,000 in place and record the $75,000 in February, on the theory that the deal was made then. The deal fixed the amount of a loss that belonged to the year that ended.",
+          "text": "1. **Decide whether the settlement affects December 31.** The suit was pending at year-end, and it settled before the statements were issued. Both conditions for a recognized subsequent event are met.\n2. **Set the liability to the settlement: $275,000.** An actual amount replaces the estimate.\n3. **Compare it with the accrual.** $275,000 - $200,000 = **$75,000** more is needed.\n4. **Record it in the year that ended.** The loss and the liability both rise by $75,000, so pretax income falls by $75,000.\n\n```journal\nDr. Loss from litigation[lo] 75,000\nCr. Lawsuit liability[l] 75,000\n```\n\nAn easy mistake is to leave $200,000 at December 31 and charge the $75,000 to February, because that is when the deal was signed. That understates the year-end liability by $75,000 and pushes part of the loss into the wrong year. Another slip is to add the full settlement to the accrual, which gives $200,000 + $275,000 = $475,000.",
           "followups": [
-            "What entry records the $75,000?",
-            "What if no accrual had been made at all?",
-            "Does the note still describe the lawsuit?"
+            "What if the settlement had been $150,000?",
+            "What if no accrual had been recorded at year-end?",
+            "What if the event behind the suit occurred in January?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leaving the old estimate in place means publishing a number management knows is wrong. Anyone reading the statements in March would believe that the suit costs $200,000 when the check has already been written for $275,000.\n\nIt would also hand $75,000 of last year's loss to next year's owners. A partner who sells their share on the December figures would be paid too much, at the buyer's expense. This is the main reason the auditor keeps asking about lawsuits after year-end. A question put in January and not repeated in February would have missed it.",
+          "text": "Once the amount is known, publishing the old estimate means giving readers a figure that management knows is wrong.\n\nSuppose Sloth Bear Co. accrues $200,000 for a customer's suit and settles in February for $275,000. The statements are issued in March with the $200,000 unchanged. The controller says that the extra amount is a February event.\n\nYear-end liabilities are understated by $75,000 and pretax income is overstated by $75,000. A partner who leaves at year-end is paid a share of income based on those statements. With a one-third share, the partner receives $25,000 too much, before tax. The remaining partners bear it, because the $75,000 lands in the year after the partner has gone.\n\nThis is one reason the auditor keeps asking about lawsuits after year-end. A question put to the lawyer in January, and never repeated, would have produced the answer \"still pending\", which was true at the time and useless by March.\n\nThe rule leaves no room for choice about which year carries the bad news. The loss goes where its cause was, at the amount now known.",
           "followups": [
-            "How does the auditor learn of a February settlement?",
-            "How is a win by the company treated?",
-            "What is a nonrecognized subsequent event?"
+            "When must the auditor get an update from the lawyer?",
+            "Which other subsequent events change year-end figures?",
+            "Why does the rule differ for a gain contingency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.settlement-before-issuance.card-plain": 1,
-        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps": 1,
-        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-matters": 1
+        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps": 3,
+        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-matters": 2,
+        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "cf3b31c01e08",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody enjoys telling an auditor about a lawsuit. So besides asking, the auditor reads the places where legal trouble leaves tracks.\n\nTrouble gets discussed, so the minutes of the board and its committees mention it. Trouble costs money, so a lawyer sends a bill, and the bill names the matter. And trouble comes from promises and rules, so contracts and letters from regulators or the tax office show where a dispute may start. None of these was written for the auditor, which is what makes them good evidence.",
+          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each kind of document records legal trouble at a different stage, and none was written with the auditor in mind.\n\n1. **Minutes: where trouble is discussed.** Boards hear reports from counsel, approve settlements, and talk about investigations. The audit committee and other committees have minutes too, so reading only the board's is not enough.\n2. **Legal expense accounts and invoices: where trouble costs money.** An invoice does two jobs. It identifies a law firm that may be missing from management's list, and its description often names the matter.\n3. **Contracts, loan agreements, and correspondence: where trouble begins.** They reveal guarantees, penalties, indemnifications, and disputed taxes. A letter from a regulator may be the first sign of a claim.\n\nThese support other procedures and do not replace them. The auditor also asks management, including in-house counsel, using broad questions. Management may not think of a tax dispute or a demand letter from a former employee as \"litigation\". The auditor also obtains a description and evaluation of each matter, with a representation that the list is complete.\n\nThe order matters. This search produces the names of the lawyers who should receive an inquiry letter. If a firm is missed here, the letter cannot make up for it.\n\nOn the exam, \"examine lawyers' invoices\" is the answer to how the auditor finds an attorney management did not mention. Confirming receivables is a common distractor.",
           "followups": [
-            "What does the auditor do with a newly found law firm?",
-            "How should the inquiry of management be worded?",
-            "Do bank confirmations help here?"
+            "What does the auditor do after finding a new law firm?",
+            "How can a bank confirmation reveal a contingency?",
+            "When can the auditor skip the inquiry letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. tells its auditor that there is \"no litigation\". The auditor reads on.\n\nIn the legal expense account is a $38,000 invoice from Moss & Reed, a firm nobody mentioned. Its description reads \"Response to EPA notice of violation, river site\". The board minutes of October 4 record a report on \"the river matter\". A letter in the regulator's file names a possible penalty of $1 million.\n\nManagement says that it did not think of a government notice as litigation. The auditor adds Moss & Reed to the list of lawyers who receive an **inquiry letter**, and asks Grizzly for its evaluation.",
+          "text": "Grizzly Inc. tells its auditor that there is no litigation. The auditor reads the three kinds of documents anyway.\n\n1. **Legal expense.** The account includes a $38,000 invoice from Moss & Reed, a firm nobody mentioned. The description reads \"Response to notice of violation, river site\".\n2. **Minutes.** On October 4, the board heard a report on \"the river matter\".\n3. **Correspondence.** A letter from the environmental agency names a possible penalty of $1,000,000.\n\nManagement explains that it did not think of a government notice as litigation. The auditor adds Moss & Reed to the lawyers who will receive an inquiry letter, and asks Grizzly for its evaluation of the matter.\n\n**Change one fact.** The bookkeeper had recorded the $38,000 as consulting expense. The legal expense account would show nothing unusual. The minutes and the agency's letter would still point to the matter, which is why the auditor reads all three.",
           "followups": [
-            "What does this say about management's representations?",
-            "How would Grizzly account for the possible penalty?",
-            "What if the minutes had been silent?"
+            "How should the auditor word the question to management?",
+            "What does this say about management's other statements?",
+            "How would Grizzly account for the possible penalty?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-matters.v2",
           "preset": "card-matters",
-          "text": "An inquiry letter reaches only the lawyers the auditor knows about, and asks mainly about the matters on management's list. If a lawsuit is left out at that stage, everything afterward can go well and still miss it.\n\nAn unknown claim can be larger than the company. Investors then read notes that mention no legal trouble, weeks before a settlement that takes a year's profit. The three kinds of documents work because each was made for another purpose, by people who did not have the auditor in mind. A lawyer always sends the bill, even when the client keeps quiet.",
+          "text": "The inquiry letter goes only to lawyers the auditor knows about. If a firm or a matter is missed at the search stage, every later step can be done well and still leave it out.\n\nSuppose Kodiak Co. lists two small lawsuits and one law firm. The auditor writes to that firm, gets a clear reply, and closes the work on litigation. A second firm is defending Kodiak in a $4,000,000 claim over a collapsed roof. Its invoices, $62,000 in total, are in the legal expense account. The auditor noted the account's total and did not open the invoices.\n\nThe second firm would have said that a loss is probable, with a best estimate of $2,500,000. Liabilities are understated and pretax income is overstated by $2,500,000, and the notes do not mention the roof. Investors read the statements in March. The case is lost in May.\n\nThe first law firm was not at fault. It answered for the matters it knew. Management said nothing, and the auditor had the evidence in a file and did not read it.\n\nLawyers send bills even when their clients keep quiet, which makes the invoices one of the most reliable places to look.",
           "followups": [
             "What legal matters do managers tend to forget?",
-            "Which committees' minutes should be read?",
-            "How do loan agreements reveal contingencies?"
+            "Which committees' minutes should the auditor read?",
+            "What would happen if the second firm refused to reply?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.litigation-search-procedures.card-plain": 1,
-        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-example": 1,
-        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-matters": 1
+        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-example": 2,
+        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-matters": 2,
+        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-detail": 2
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "4a28af111247",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management says that the lawsuit is nothing to worry about. Management would like that to be true, and is not a lawyer. The person who has read the case and will argue it in court is a much better source.\n\nSo the auditor asks that person directly. The letter does not ask the lawyer to start from nothing. It sets out what management has said and asks, is this right, and is anything missing? The point is to test management's account against that of an outsider who knows the facts.",
+          "id": "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Corroborate means to support or contradict with evidence from another source. Management is the starting point for information about lawsuits, since it knows what happened. But management is also the party being sued, and has reasons to be hopeful. The outside lawyer has studied the case and does not prepare the financial statements.\n\nSo the letter does not ask the lawyer to produce the information from nothing. It sets out management's list and evaluation and asks two things: do you agree, and is anything missing?\n\nSome points about its reach:\n\n- **Which lawyers?** Each external lawyer the entity consulted about litigation, claims, or assessments. One firm cannot speak for another's cases.\n- **When can it be skipped?** Only when the other procedures show that no actual or potential legal matters exist. Management's statement that there are none is not enough by itself.\n- **What about in-house counsel?** The auditor writes to in-house counsel too when that person is responsible for legal matters. It helps, but it does not replace communication with outside counsel.\n- **Does it replace management's representations?** No. The auditor needs both, because each serves a different purpose.\n\n\"Primary means of corroborating\" is not the same as \"primary means of finding\". The auditor finds matters mainly through inquiry, minutes, and legal invoices. An exam choice that gives the letter's main purpose as discovering lawsuits confuses the two.",
           "followups": [
-            "What exactly does the letter ask the lawyer?",
-            "When can the auditor skip the letter?",
-            "Does the letter replace management's own representations?"
+            "What does the letter ask about each listed matter?",
+            "Who prepares the letter, and who receives the reply?",
+            "What happens if the lawyer's reply is unclear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s management describes a patent suit: \"Loss remote. We expect to win.\" The auditor sends an inquiry to each of the two outside firms Polar consulted.\n\nThe first, handling the patent suit, replies that a loss is **reasonably possible**, between $400,000 and $1.1 million. The second replies that it is also defending Polar against a dismissed employee, a case that management had not listed.\n\nManagement had been wrong once and incomplete once. The auditor asks for the patent suit and its range to be disclosed, evaluates the employee case, and gives more thought to management's other answers.",
+          "text": "Polar Inc.'s management describes one legal matter, a patent suit: \"Loss remote. We expect to win.\" The auditor sends an inquiry to each of the two outside firms Polar consulted during the year.\n\n1. **First firm.** It is defending the patent suit. It replies that a loss is **reasonably possible**, between $400,000 and $1,100,000. That contradicts management's evaluation.\n2. **Second firm.** It is defending Polar against a dismissed employee, a case that management had not listed.\n3. **Response.** The auditor asks Polar to disclose the patent suit and its range, evaluates the employee's case, and gives more thought to management's other answers.\n\n**Change one fact.** Polar's in-house counsel had answered instead of the two firms, and had agreed with management. The auditor could not stop there. In-house counsel is an employee, and the letters to the outside firms would still be needed. In this case they would have changed both conclusions.",
           "followups": [
-            "What if the two firms had confirmed everything?",
-            "Is a letter to in-house counsel enough?",
-            "How does the auditor handle an unclear reply?"
+            "How did the auditor learn about the second firm?",
+            "What will the auditor ask about the employee's case?",
+            "What wording would have supported a remote loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the letter, the auditor has management's opinion on the matter about which management is least neutral. The person being accused is the one describing the accusation.\n\nSuppose that opinion is accepted and the company loses $10 million the next year. Investors will ask what the lawyers thought at the time, and it may turn out that they expected it. The auditor could have known by asking. Writing to every outside lawyer consulted matters as well, because the bad news is often with the firm that management forgets to mention.",
+          "text": "On most subjects the auditor can check management's statements against documents. On the likely outcome of a lawsuit there is no document, only judgment, and management's judgment is the least neutral one available.\n\nSuppose Bear Co. is sued for $10,000,000 over a failed product. Management tells the auditor that the suit has no merit. The auditor writes this down and does not contact the lawyer, because the statement came from a senior officer and sounded confident.\n\nThe lawyer's view was that a loss was probable, at about $6,000,000. Liabilities are understated by $6,000,000, pretax income is overstated by the same amount, and the notes are silent. Bondholders buy Bear's new bonds in April. The verdict comes in August.\n\nWhen investors ask what was known, the lawyer's file answers them. The auditor could have had the same answer in February by asking for it.\n\nWriting to every outside firm matters as much as writing at all. If a company has bad news with one firm and good news with another, management can truthfully mention only the second. The auditor's list of firms has to come from more than management's memory.",
           "followups": [
-            "How does the auditor find every firm consulted?",
-            "What if the lawyer will not answer?",
-            "What if management forbids the letter?"
+            "What if management refuses to allow the letter?",
+            "How should the auditor document the lawyer's reply?",
+            "What if management and the lawyer disagree?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-plain": 1,
-        "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-example": 1,
-        "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-matters": 1
+        "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-example": 2,
+        "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-matters": 2,
+        "aud-litigation-claims-and-assessments.purpose-of-the-inquiry-letter.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "faba7f75dd56",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A lawyer may not discuss a client's business with a stranger, and the auditor is a stranger. The client has to give permission. That is why the letter comes from management, on the company's paper: it says, \"Please tell our auditor about these matters.\"\n\nThe answer is another story. If it came back to management first, a worrying sentence could be softened or a page lost on the way. So it goes straight to the auditor. Who puts the letter in the mail depends on the rules: the auditor for a private company, management for a public one.",
+          "id": "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each step belongs to the party that can do it properly.\n\n- **Management prepares it, on its own letterhead.** The attorney-client relationship belongs to the client. A lawyer may not discuss the client's affairs with the auditor unless the client permits it, and the letter gives that permission.\n- **Sending depends on the standards.** For a nonissuer, AU-C 501 has the auditor send it. For an issuer, AS 2505 has the auditor ask management to send it.\n- **The reply goes straight to the auditor.** This never varies. If management received the reply first, it could change, delay, or lose it, and the auditor would no longer have independent evidence.\n\nThe difference in who sends the letter is small, but an exam question may ask about it. Read the stem for \"nonissuer\" or \"issuer\", then choose. If a choice says that the auditor prepares the letter, it is wrong in both cases.\n\nThe arrangement resembles other confirmations, where the client authorizes the request and the outsider answers the auditor directly. The aim in both is evidence that has not passed through the entity's hands.\n\nIf management will not prepare or allow the letter, the matter becomes a scope limitation imposed by management, which is much more serious than a slow reply. The auditor cannot get around it by writing to the lawyer directly, because the lawyer would have no permission to answer.",
           "followups": [
-            "What if management will not sign the letter?",
-            "Why can't the auditor write the letter?",
-            "What if the reply comes to management by mistake?"
+            "What does management list in the letter?",
+            "What happens to the opinion if management refuses?",
+            "Should the auditor also write to in-house counsel?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private. Its finance director signs a letter on Bear's letterhead that lists two lawsuits, and gives it to the auditor. **The auditor mails it** to the law firm. The reply arrives at the auditor's office.\n\nPanda Industries is public. Its general counsel prepares and signs the letter, and at the auditor's request, **Panda mails it**. The reply still goes to the auditor.\n\nLater, Panda's controller emails the auditor \"the lawyer's response, scanned for convenience\". The auditor does not rely on that copy, and asks the law firm to send its reply directly.",
+          "text": "Two clients of Honeycomb & Hollow LLP each have an outside law firm.\n\n1. **Bear Co., a nonissuer.** The finance director signs a letter on Bear's letterhead that lists two lawsuits. **The auditor sends it** to the law firm. The reply arrives at the auditor's office.\n2. **Panda Industries, an issuer.** The general counsel prepares and signs the letter. At the auditor's request, **Panda sends it**. The reply still comes to the auditor.\n3. **A shortcut that fails.** Later, Panda's controller emails the auditor \"the lawyer's response, scanned for convenience\". The auditor does not rely on that copy. It passed through Panda, so the auditor asks the law firm to reply directly.\n\n**Change one fact.** Bear's finance director offers to save time by letting the auditor write and sign the letter alone. The law firm would have no permission from its client to answer, and would decline. The letter has to come from Bear, even though the auditor sends it.",
           "followups": [
-            "Why would a scanned copy be weaker evidence?",
-            "How does the auditor check that Panda sent it?",
-            "What should the letter list?"
+            "When should the letters go out?",
+            "Why might a scanned copy be weaker evidence?",
+            "What if Bear's law firm never replies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each part of the arrangement guards something. If the auditor wrote the letter without the client, the lawyer would refuse to answer, and time would be lost at the end of the audit. If the reply passed through management, the one independent opinion on the lawsuit would no longer be independent.\n\nA changed word is enough. \"Reasonably possible\" turned into \"remote\" removes the lawsuit from the notes, and lenders never learn of it. The auditor would have a signed letter in the file, and it would say what management wanted.",
+          "text": "The lawyer's opinion is valuable because it comes from outside. Every step in the arrangement exists to keep it that way.\n\nSuppose Cub Co.'s lawyer writes that a $700,000 loss is reasonably possible. The reply is addressed to Cub, \"to be passed to your auditor\". The controller retypes the page before sending it on, and \"reasonably possible\" becomes \"remote\".\n\nThe auditor files a letter that appears to come from the law firm. Cub leaves the suit out of its notes. A lender extends a $2,000,000 loan without knowing about it, and learns of the suit when the judgment is reported.\n\nPretax income was not affected, because no accrual was due. What failed was disclosure. The auditor had what looked like strong evidence, and it said what management wanted it to say.\n\nThe other step protects time. If the auditor wrote to the lawyer without Cub's permission, the lawyer would have to refuse. That would be discovered in the last weeks of the audit, when a second letter could no longer be answered before the report was due. Getting both steps right costs nothing. Getting either wrong leaves the auditor with no reliable view of the suit.",
           "followups": [
-            "What if the lawyer replies only by phone?",
-            "Does the same rule apply to other confirmations?",
-            "When should the letter go out?"
+            "How can the auditor confirm that a reply is genuine?",
+            "What does a lawyer's reply need to say for each matter?",
+            "What if the auditor learns that Cub changed law firms?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-plain": 1,
-        "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-example": 1,
-        "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-matters": 1
+        "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-example": 2,
+        "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-matters": 2,
+        "aud-litigation-claims-and-assessments.who-prepares-and-sends.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "95eb59798912",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Where does the case stand? Will we lose? What will it cost? Those are the three things anyone facing a lawsuit asks their lawyer, and the auditor wants the same answers, because the accounting turns on them.\n\nThen comes one more request, and it may be the most useful: look at this list, and tell us what is not on it. Management wrote the list. Only someone who knows the company's legal affairs from the inside can notice that a case is missing, and the lawyer is that someone.",
+          "id": "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three points match the three decisions the auditor has to make about each matter.\n\n1. **Nature and progress.** What is the dispute about, and where does it stand? This shows whether the cause came before year-end and whether anything has changed since management wrote its list.\n2. **Likelihood of an unfavorable outcome.** This decides the treatment: accrue, disclose, or neither. The lawyer's words need care. A clear \"without merit\" supports remote, while \"we have meritorious defenses\" does not.\n3. **Estimate of the loss or range.** This decides the amount. If the lawyer cannot give one, the notes say that an estimate cannot be made.\n\nThe request about missing matters covers something different: completeness. Management wrote the list, so management may have left something off. The lawyer knows what the firm is working on and can name a pending or threatened matter that is not there.\n\nThat request has a limit. It covers **pending or threatened** matters. The lawyer is not asked to name unlisted unasserted claims, because revealing one could breach confidentiality and invite the claim.\n\nThe auditor compares each answer with management's own evaluation, which is in the letter. Agreement adds support. Disagreement is a reason to ask more questions, perhaps in a meeting with the lawyer and management.\n\nThe exam may add a fourth request, such as an opinion on whether the statements comply with GAAP. The lawyer is not asked for that.",
           "followups": [
-            "What if the lawyer will not estimate the loss?",
-            "Does the lawyer list unasserted claims as well?",
-            "How does each answer affect the accounting?"
+            "What does the letter say about unasserted claims?",
+            "What date should the lawyer's reply cover?",
+            "How does the auditor handle vague wording?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s letter lists one matter, a contract dispute. The lawyer replies:\n\n- **Nature and progress:** a supplier claims $250,000, and trial is set for May.\n- **Likelihood:** a loss is probable.\n- **Estimate:** $140,000.\n- **Missing matters:** \"We also represent the company in a claim by a former tenant, which is not on your list.\"\n\nKodiak had accrued $100,000 for the supplier. The auditor proposes $140,000 - $100,000 = **$40,000** more, and asks management about the tenant. The last line of the reply mattered as much as the first three.",
+          "text": "Kodiak Co.'s letter lists one matter, a contract dispute, and Kodiak has accrued $100,000 for it. The lawyer replies on each point.\n\n1. **Nature and progress.** A supplier claims $250,000 for a canceled order from August. Trial is set for May.\n2. **Likelihood.** A loss is probable.\n3. **Estimate.** The best estimate is $140,000. The auditor proposes $140,000 - $100,000 = **$40,000** more.\n4. **Missing matters.** \"We also represent the company in a claim by a former tenant, which is not on your list.\" The auditor asks management why it was left out and what it thinks the claim will cost.\n\n**Change one fact.** The letter had asked only about the supplier. The lawyer could answer fully and truthfully, and the tenant's claim would not come up. The auditor would have made the $40,000 adjustment and believed that the work on litigation was complete.",
           "followups": [
-            "What will the auditor ask about the tenant's claim?",
-            "What if the lawyer said only \"we expect to do well\"?",
-            "What if the lawyer's estimate were a range?"
+            "What if the lawyer gave a range with no best estimate?",
+            "What does the omission say about management's representations?",
+            "What if the lawyer had said only \"we expect to do well\"?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each answer feeds one decision. The likelihood says whether to record the loss, describe it, or leave it out. The estimate says how much. Without either, a real liability of $140,000 ends up in the notes as \"various legal matters\", which tells a lender nothing.\n\nThe question about missing matters covers the largest risk. A lawyer who is asked only about the matters listed can answer truthfully and never mention another suit. If the letter does not ask, nobody lied, and investors still did not hear about it until the verdict.",
+          "text": "A lawyer's reply is useful only if it answers the questions the accounting depends on. Incomplete questions produce a polite letter and no evidence.\n\nSuppose the auditor of Koala Co. receives this reply about a supplier's suit: \"The matter is ongoing, and we are defending it vigorously.\" It covers progress, more or less. It says nothing about likelihood or amount. The deadline is close, and the reply goes into the file.\n\nKoala had left the suit out of its accounts. The lawyer, if asked, would have said that a loss of $320,000 was probable. Liabilities are understated and pretax income is overstated by $320,000. A lender compares Koala's income with the loan's minimum and sees that it passes, when it does not.\n\nThe missing-matters request protects against a larger risk. If the lawyer is not asked, silence about another suit is not a false statement. Nobody lied, and yet no one told the auditor.\n\nWith all four parts in the letter, a gap in the reply is visible. The auditor can see which question was not answered and go back to the lawyer before the report is issued, not after the verdict.",
           "followups": [
-            "What limits may a lawyer place on the reply?",
-            "How are vague phrases in the reply handled?",
-            "What if the lawyer and management disagree?"
+            "What limits may a lawyer reasonably place on a reply?",
+            "What if the lawyer cannot predict the outcome?",
+            "What if the lawyer refuses to answer at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-plain": 1,
-        "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-example": 1,
-        "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-matters": 1
+        "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-example": 2,
+        "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-matters": 2,
+        "aud-litigation-claims-and-assessments.what-the-lawyer-is-asked.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "863549f87390",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Every business has things that might, one day, lead to a complaint. Listing all of them would be endless and would invite trouble. So management lists only those that pass two tests.\n\nWill someone probably bring this claim? And if they do, is there a real chance that we lose? A \"no\" to either keeps it off the list. The two tests match what would have to be disclosed anyway, so the lawyer ends up commenting on the claims that could change the financial statements, and on no others.",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company cannot list every mistake that might one day lead to a complaint. Two tests decide what goes in, and both must be met.\n\n- **Probable of assertion.** Someone is likely to make the claim.\n- **At least a reasonable possibility of an unfavorable outcome.** If the claim is made, the chance of losing is more than remote.\n\nThese are the same tests that decide disclosure under ASC 450 when a claimant has shown no awareness. So the list contains the claims that could change the financial statements, and leaves out the rest.\n\nNotice who does what. **Management** applies the tests and writes the list. **The lawyer** is asked to comment where the lawyer's views differ from management's. The auditor uses the comments to judge the accounting.\n\nCompare the treatment of three groups:\n\n| Matter | In the letter |\n|---|---|\n| Pending or threatened litigation | Listed, and the lawyer names any that are missing |\n| Unasserted claims that meet both tests | Listed by management, and the lawyer comments |\n| Unasserted claims not listed | Not named by the lawyer to the auditor |\n\nA common wrong choice asks management to list \"all\" unasserted claims, or only those where a loss is probable. The first is too broad, since it would put on paper claims nobody was going to make. The second is too narrow, because a reasonably possible loss is enough.",
           "followups": [
-            "What does the lawyer do with the listed claims?",
-            "What if the lawyer knows of one not listed?",
-            "How is this different from pending litigation?"
+            "What if the lawyer knows of a claim that is not listed?",
+            "What is an unasserted claim?",
+            "How are claims that meet both tests reported in the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. considers three problems that nobody has raised yet:\n\n- A leaking tank has reached a neighbor's well. The neighbor has ordered a water test. A claim is probable, and Cub might well lose. **List it.**\n- Cub's old logo resembles a defunct company's. Nobody is left to object. A claim is not probable. Leave it off.\n- A former employee talks of suing over a bonus and probably will, but the contract plainly shows that none was due. The chance of losing is remote. Leave it off.\n\nOnly the tank goes into the inquiry letter, with Cub's own evaluation, and the lawyer comments where the firm sees it differently.",
+          "text": "Cub Co. has three problems that nobody has raised with it as claims. Management applies both tests to each.\n\n1. **A leaking tank has reached a neighbor's well.** The neighbor has ordered a water test, so a claim is probable. Cub might well lose. Both tests are met: **list it**.\n2. **Cub's old logo resembles that of a defunct company.** Nobody is left to object, so a claim is not probable. It fails the first test: **leave it off**.\n3. **A former employee will probably sue over a bonus.** The contract plainly shows that none was due, so the chance of losing is remote. It fails the second test: **leave it off**.\n\nOnly the tank goes into the letter, with Cub's evaluation of it.\n\n**Change one fact.** The former employee's lawyer has now sent a letter demanding $20,000. The claim is no longer unasserted. It moves to the list of pending or threatened matters, and the two tests no longer apply to it. The lawyer is asked about its nature, likelihood, and amount.",
           "followups": [
-            "How would Cub account for the tank?",
-            "What if the neighbor had already sued?",
-            "What if the lawyer disagrees about the bonus?"
+            "How would Cub account for the leaking tank?",
+            "What if the lawyer disagrees about the bonus?",
+            "How might the auditor learn about the tank otherwise?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters.v2",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters.v3",
           "preset": "card-matters",
-          "text": "A list that is too long does harm. Claims nobody would have made are put in writing and sent around, and one may reach the people who could make them. That costs the company and its owners for no reason.\n\nA list that is too short does harm the other way. If management leaves off a leaking fuel tank, the lawyer is not asked to comment on it, and the notes may say nothing about a cleanup that investors will pay for. Two clear tests give the auditor something to hold management to when a known problem is missing.",
+          "text": "A list that is too long and a list that is too short both do harm, to different people.\n\n**Too long.** Suppose Grizzly Inc. lists fifteen small faults that no customer has noticed. The letter is read at the law firm, at the audit firm, and by several people at Grizzly. If word of one reaches customers, Grizzly may face claims that would never have been made. The owners pay for an excess of caution.\n\n**Too short.** Suppose Grizzly also has a fuel tank that has been leaking toward a neighbor's land, and the neighbor has begun testing the soil. A cleanup could cost $800,000. Management leaves it off the letter and says nothing to the auditor.\n\nThe lawyer is asked to comment on the claims that are listed, so the reply does not mention the tank by name. The notes omit it. An investor buys a share of Grizzly and later pays part of an $800,000 cleanup that management saw coming.\n\nThe two tests give the auditor something firm to use. If minutes or invoices reveal the tank, the auditor can ask a direct question: a claim is probable and a loss is possible, so why is it not on the list?",
           "followups": [
-            "How else could the auditor learn of the tank?",
-            "Why is the lawyer not asked to list more?",
-            "Who judges whether a claim is probable?"
+            "Why is the lawyer not asked to name unlisted claims?",
+            "Which documents might mention the leaking tank?",
+            "What does this omission suggest about management's representations?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-plain": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-example": 1,
-        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters": 2
+        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-example": 2,
+        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-matters": 3,
+        "aud-litigation-claims-and-assessments.unasserted-claims-listed.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "facaa2e886e9",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Clients tell lawyers things they would tell nobody else, and the whole arrangement depends on that. A lawyer who wrote to the auditor, \"By the way, there is a problem they have not mentioned,\" would be giving away a secret, and might tip off the person who could sue.\n\nSo the auditor asks for a promise, not a list. If the lawyer thinks that the client ought to disclose such a claim, the lawyer will say so to the client and talk it through. The pressure lands on the company, whose job it is to disclose.",
+          "id": "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Clients tell their lawyers about problems because the lawyer will keep them private. If a lawyer reported an unlisted claim to the auditor, two things could go wrong. The client's confidence would be broken, and the information might reach the person who could make the claim.\n\nSo the letter uses a different route:\n\n1. The lawyer forms a professional view that an unasserted claim requires disclosure.\n2. The lawyer **advises the client** of that and consults with the client about it.\n3. The client, which prepares the statements, makes the disclosure.\n\nWhat the auditor gets is the lawyer's confirmation that this is how the lawyer will act. It is a promise about process and not information about any claim.\n\nThat leaves a gap the auditor must recognize. A reply that contains the confirmation does **not** say that no unlisted claims exist. The auditor covers the gap by asking management directly, reading minutes and correspondence, and obtaining management's written representation.\n\nThere is a further safeguard. A lawyer whose client ignores advice to disclose may be required to resign. If the auditor learns that a lawyer has resigned, the auditor considers asking why.\n\nDo not extend this rule to lawsuits. The lawyer **is** asked to identify pending or threatened matters missing from management's list. An exam question may switch the two.",
           "followups": [
-            "Does the lawyer name pending cases left off the list?",
-            "What if the client ignores the lawyer's advice?",
-            "How else might the auditor hear of the claim?"
+            "Which unasserted claims does management list in the letter?",
+            "What does management represent about possible claims?",
+            "Why would a client's change of law firm interest the auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co.'s lawyer knows that a former partner could claim a share of a patent worth $2 million. The partner has no idea. Koala has not listed it.\n\nIn reply to the auditor, the lawyer comments on the listed matters and writes: \"We confirm that whenever we conclude that an unasserted claim requires disclosure, we will advise the company and consult with it.\" The patent is not mentioned.\n\nSeparately, the lawyer tells Koala that the partner is likely to find out and that a note is needed. Koala adds one. Had Koala refused, the lawyer **might have had to resign**, and the auditor would ask why the lawyer had left.",
+          "text": "Koala Co.'s outside lawyer knows that a former partner could claim a share of a patent worth $2,000,000. The partner does not know it yet. Koala has not listed the matter in its inquiry letter.\n\n1. **What the lawyer tells the auditor.** The reply covers the listed matters and says: \"Whenever we conclude that an unasserted claim requires disclosure, we will advise the company and consult with it.\" The patent is not mentioned.\n2. **What the lawyer tells Koala.** The partner is about to receive old project files and is likely to learn of the claim. The lawyer advises Koala that a note is required.\n3. **What Koala does.** It adds the note, and the auditor evaluates it.\n\n**Change one fact.** Koala refuses to add the note. The lawyer might have to resign. The auditor hears that Koala has changed law firms and asks why. The answer, or a refusal to give one, tells the auditor that something about Koala's disclosures needs more work.",
           "followups": [
-            "Why does a lawyer's resignation matter to the auditor?",
-            "What does the auditor do if the confirmation is missing?",
-            "What if Koala had listed the claim itself?"
+            "What if the reply had left out the confirmation?",
+            "What if the partner had already written to Koala?",
+            "Would the lawyer have named a pending lawsuit missing from the list?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-matters.v2",
           "preset": "card-matters",
-          "text": "The auditor needs to understand the limit of what the reply shows. A clean answer from the lawyer does not mean that no unasserted claims exist. An auditor who thinks it does will report on notes that omit one, and will not have asked anyone else.\n\nThe rule protects people on both sides. If lawyers had to tell auditors everything, clients would stop confiding in them, and companies would find out about their legal problems later. With the promise in place, investors rely on the lawyer to press the company, and on the auditor to ask management directly.",
+          "text": "The rule protects clients' ability to speak freely, and it puts a limit on what the auditor can learn from the lawyer. An auditor who misses the limit will rely on something the letter never said.\n\nSuppose Panda Industries has made cribs with a paint that may be harmful. Its lawyer has advised it that claims are likely and must be disclosed. Management ignores the advice. The lawyer's reply to the auditor comments on two small lawsuits and includes the usual confirmation about unasserted claims.\n\nThe auditor reads this as \"no other claims\" and closes the file without asking management. The notes say nothing about a possible loss of $5,000,000. Investors buy shares, and parents begin to sue in the spring.\n\nThe letter had not misled anyone. It said what the lawyer would do, and the lawyer had done it.\n\nIf lawyers were made to tell auditors everything, clients would stop telling lawyers everything. Companies would then learn of their legal problems later, which would help nobody. So the auditor accepts the limit and asks management a direct question about known defects, then compares the answer with minutes, complaints, and recalls.",
           "followups": [
-            "What does management represent about these claims?",
             "What signs might reveal an unlisted claim?",
-            "How are listed unasserted claims handled?"
+            "What might happen after a client ignores its lawyer's advice?",
+            "When does an unasserted claim require disclosure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-plain": 1,
-        "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-example": 1,
-        "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-matters": 1
+        "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-example": 2,
+        "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-matters": 2,
+        "aud-litigation-claims-and-assessments.unlisted-unasserted-claims.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "737f1d7ffc70",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A lawyer's letter is a photograph of the cases on one day. If the photograph is from January and the report is signed in April, a lot could have happened in between: a ruling, a new suit, a settlement.\n\nThe auditor's report speaks as of its own date. To support that, the auditor needs a lawyer's view that is nearly as fresh. So the letter is timed to arrive toward the end of the audit, and if the finish slips by some weeks, the auditor goes back to the lawyer and asks, has anything changed?",
+          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor's report covers events up to its own date. A lawyer's reply covers events up to its effective date. Any time between the two is a period for which the auditor has no evidence from the lawyer.\n\nThree dates are easy to confuse:\n\n- **The balance sheet date.** Cases move after year-end, and a settlement or ruling before issuance can change the year-end accrual. A reply effective December 31 would miss all of that.\n- **The date on the lawyer's letter.** A letter written on March 10 may say that it speaks as of February 20. The effective date is what counts.\n- **The date of the auditor's report.** This is the target. The reply should be effective as close to it as practical.\n\nThat is why the auditor plans the timing. A letter answered too early will be out of date, and one requested too late may not arrive. The inquiry letter states the date the response should cover.\n\nIf the audit runs late and significant time passes, the auditor asks for an update. It may be short, stating what has changed or that nothing has.\n\nWrong answers on the exam may offer the balance sheet date, because account balances are tested as of that date, or the date the statements are issued. The reply supports the auditor's report, so it follows the report.",
           "followups": [
-            "How much delay is too much?",
-            "What form can the update take?",
-            "What if something did change?"
+            "What if the update reveals a new lawsuit?",
+            "How does a settlement after year-end affect the accrual?",
+            "What other work continues up to the report date?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s lawyer replies on February 3, effective January 31: one suit, loss reasonably possible, up to $500,000. The report was planned for February 15.\n\nA dispute over inventory delays the audit, and the report is now to be dated April 9. The auditor asks for an **update**. The lawyer replies on April 6 that the judge ruled against Grizzly in March, and that a loss is now probable, best estimated at $420,000.\n\nThe suit existed at year-end, so Grizzly accrues **$420,000** where it had only a note. On the February letter alone, the auditor would have signed off on statements that were already out of date.",
+          "text": "Grizzly Inc. has a December 31 year-end, and the audit report is planned for February 15.\n\n1. **First reply.** The lawyer writes on February 3, effective January 31. There is one suit, and a loss is reasonably possible, up to $500,000. That is close enough to February 15.\n2. **Delay.** A disagreement about inventory pushes the report to April 9. The reply is now more than two months old.\n3. **Update.** The auditor asks again. On April 6, the lawyer writes that the court ruled against Grizzly in March. A loss is now probable, with a best estimate of $420,000.\n4. **Effect.** The suit existed at year-end, so Grizzly accrues **$420,000** at December 31, where it had planned only a note.\n\n**Change one fact.** The inventory question is settled in a day, and the report is dated February 16. No significant time has passed, so no update is needed, and the planned note stands. The March ruling comes after the report.",
           "followups": [
-            "What if the update had said nothing changed?",
-            "Could the auditor have asked Grizzly instead?",
-            "What other procedures run up to the report date?"
+            "What if the April update had said that nothing changed?",
+            "Could the auditor rely on Grizzly's own word instead?",
+            "Would a gain from a suit Grizzly brought be treated alike?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-matters.v2",
+          "id": "aud-litigation-claims-and-assessments.response-effective-date.card-matters.v3",
           "preset": "card-matters",
-          "text": "The gap is a natural place for bad news to disappear. Suppose the lawyer replies in February and the company loses the case in March. Management may say nothing, or point to the letter, once true.\n\nInvestors read the auditor's report as covering everything up to its date, because that is what it says. If a judgment was handed down three weeks earlier and does not appear, those who bought shares on the statements have a grievance, and the auditor has an old letter as an answer. A short email to the lawyer at the end costs very little.",
+          "text": "Bad news about a lawsuit often arrives between the lawyer's reply and the end of the audit. If nobody asks again, the file contains a letter that used to be true.\n\nSuppose Sloth Bear Co.'s lawyer replies in January that a loss is remote. The report is dated April 2, because a branch count had to be repeated. On March 12, a key witness changed sides, and the lawyer now expects to lose $900,000. Management knows. When asked, it hands the auditor the January letter.\n\nLiabilities are understated by $900,000, and pretax income is overstated by $900,000. The bank renews Sloth Bear's credit on April 10. When the judgment comes in June, the bank asks how a report dated April 2 could say nothing about a case that had turned three weeks earlier.\n\nManagement did not lie about the letter. It simply did not mention that the letter was old. The auditor had the date in the file and did not compare it with the date of the report.\n\nAn update takes one short message, and it is the only step that covers those weeks.",
           "followups": [
-            "When should the first letter be sent?",
-            "How do subsequent events procedures fit in?",
-            "Is the effective date the same as the letter's date?"
+            "When should the first inquiry letter be sent?",
+            "How do subsequent events procedures support this step?",
+            "What does management represent about litigation at the report date?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.response-effective-date.card-plain": 1,
-        "aud-litigation-claims-and-assessments.response-effective-date.card-example": 1,
-        "aud-litigation-claims-and-assessments.response-effective-date.card-matters": 2
+        "aud-litigation-claims-and-assessments.response-effective-date.card-example": 2,
+        "aud-litigation-claims-and-assessments.response-effective-date.card-matters": 3,
+        "aud-litigation-claims-and-assessments.response-effective-date.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "e3ac1b7b1c4f",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.acceptable-response-limits.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A lawyer who answers \"I can only speak for the cases I worked on\" is being accurate, not evasive. The firm may have filed one form for the company in another matter and have no opinion worth giving on it.\n\nThe same goes for size. If the auditor and the lawyer have agreed that claims under $25,000 do not matter for a company this large, leaving them out saves everyone's time. In both cases the auditor still learns everything that could change the statements. A limit becomes a problem when it hides something the auditor needs.",
+          "id": "aud-litigation-claims-and-assessments.acceptable-response-limits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A limit is acceptable if the auditor can still get everything that could matter to the statements.\n\n**Substantive attention.** A lawyer can evaluate only the matters the lawyer has worked on. If a firm merely filed a form for the entity on another case, it has no opinion worth giving. The auditor writes to every outside firm consulted, so another firm should cover what this one leaves out.\n\n**An agreed materiality threshold.** The lawyer and the auditor may agree that small matters need not be covered. The word \"agreed\" is essential. The auditor sets materiality for the audit and has to be satisfied that the excluded matters are unimportant, even added together. A lawyer who picks an amount alone has not met the condition.\n\nA third reply is often confused with these. A lawyer may say that an outcome is **too uncertain to evaluate**. That is not a limitation on the audit at all. It is an inherent uncertainty, and the auditor looks at whether the notes disclose it properly.\n\nWhat is not acceptable is a **refusal** to furnish information the lawyer has. That is a scope limitation. If the auditor cannot get the evidence elsewhere, the opinion is qualified or disclaimed.\n\nThe letter asks the lawyer to explain any limitation, so the auditor can tell which kind it is. On the exam, look for the reason behind the limit before choosing its effect on the report.",
           "followups": [
-            "What kind of limit is not acceptable?",
-            "Is \"too uncertain to evaluate\" a limit?",
-            "How is the threshold chosen?"
+            "How does a lawyer's refusal change the opinion?",
+            "What happens if management, not the lawyer, imposes the limit?",
+            "What should the notes say when an outcome is uncertain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.acceptable-response-limits.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.acceptable-response-limits.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s auditor receives three replies.\n\n- Firm A covers \"only the matters to which we have devoted substantive attention\". Acceptable.\n- Firm B covers \"only matters above $50,000, as agreed with you\". Materiality for Polar is $900,000. Acceptable, though the auditor considers whether many small claims could add up.\n- Firm C writes, \"We decline to comment on the pollution suit.\" That suit seeks $6 million.\n\nFirm C's reply is different. It is a **refusal** on the one matter that counts, and unless the auditor can get the evidence elsewhere, the opinion cannot be unmodified.",
+          "text": "Polar Inc.'s auditor has set materiality at $900,000 and receives three replies from law firms.\n\n1. **Firm A** covers \"only the matters to which we have devoted substantive attention\". **Acceptable.** The auditor checks that another firm covers the rest.\n2. **Firm B** covers \"only matters above $50,000, as agreed with you\". **Acceptable.** The threshold is far below materiality, and the auditor considers whether many smaller claims could add up.\n3. **Firm C** writes, \"We decline to comment on the pollution suit.\" The suit seeks $6,000,000. **Not acceptable.** This is a refusal on the one matter that counts. Unless the auditor finds the evidence elsewhere, the opinion cannot be unmodified.\n\n**Change one fact.** Firm C writes instead, \"Testing at the site has just begun, and we cannot yet evaluate the outcome or the loss.\" It has answered the question. The outcome is uncertain, the audit has not been limited, and the auditor turns to whether Polar's note describes the suit adequately.",
           "followups": [
-            "What would the auditor do about Firm C?",
-            "What if Firm B chose $50,000 on its own?",
-            "Who covers the matters Firm A left out?"
+            "What if Firm B had chosen $50,000 without asking?",
+            "What other evidence might exist about the pollution suit?",
+            "What opinion fits if Firm C's refusal cannot be overcome?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.acceptable-response-limits.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.acceptable-response-limits.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treating every limit as a scope problem would lead to modified opinions for companies with nothing to hide, and their lenders would react to a warning that means nothing. Treating none as a problem is worse. \"We are not commenting on the pollution suit\" would pass as routine wording, and nobody would tell investors that evidence on a $6 million claim was missing.\n\nThe auditor therefore reads the limits as carefully as the evaluations. The question for each is the same: after this limit, is anything left out that could change what a reader decides?",
+          "text": "A reply full of limits takes some reading. If the auditor treats all limits alike, the report ends up wrong one way or the other.\n\n**Every limit treated as a problem.** Bear Co.'s lawyer covers only claims above $25,000, as agreed. A new staff member calls this a scope limitation, and the opinion is qualified. Bear's lender reads the qualification as a sign of trouble and raises the interest rate. Nothing was missing.\n\n**No limit treated as a problem.** Cub Co.'s lawyer writes three paragraphs of standard wording. In the middle is this sentence: \"We are not in a position to discuss the claim by the former distributor.\" The auditor sees familiar language and files the letter. The claim is for $3,500,000, and management had called it minor.\n\nThe opinion on Cub is unmodified. Investors take it to mean that the auditor had enough evidence, when there was none about a claim larger than a year's income. When the distributor wins, they learn that the auditor's own file contained the warning.\n\nReading each limit for its reason avoids both. The question is what is left out, and whether it could matter.",
           "followups": [
-            "How does a refusal affect the opinion?",
-            "Should limits be explained in the letter?",
-            "What if two firms each disclaim the same case?"
+            "Why must a threshold be agreed and not simply stated?",
+            "What could the auditor do about the distributor's claim?",
+            "How does the letter ask the lawyer to explain limits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.acceptable-response-limits.card-plain": 1,
-        "aud-litigation-claims-and-assessments.acceptable-response-limits.card-example": 1,
-        "aud-litigation-claims-and-assessments.acceptable-response-limits.card-matters": 1
+        "aud-litigation-claims-and-assessments.acceptable-response-limits.card-example": 2,
+        "aud-litigation-claims-and-assessments.acceptable-response-limits.card-matters": 2,
+        "aud-litigation-claims-and-assessments.acceptable-response-limits.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "0e836ab9fcf3",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"We have some good arguments\" and \"They have no case\" are very different things to hear from your lawyer.\n\n\"Meritorious defenses\" is the first. It means that the arguments are respectable enough for a judge to listen to. People with respectable arguments lose all the time. \"Without merit\" is the second: the other side has nothing. Only that kind of statement lets the auditor treat a loss as so unlikely that readers need not hear about it. When the wording lies in between, so does the risk, and the notes have to say so.",
+          "id": "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Remote is a strong claim. It generally removes the matter from the financial statements, so the auditor needs wording that clearly says the entity is not expected to lose.\n\n**Wording that does the job:**\n- \"We are of the opinion that this action will not result in any liability to the company.\"\n- \"We believe that the plaintiff's case against the company is without merit.\"\n\n**Wording that falls short:**\n- \"The company has **meritorious defenses**.\" The arguments deserve to be heard. That says nothing about whether they will win.\n- \"The company has **a substantial chance of prevailing**.\" So does the other side, perhaps.\n- \"The action **can be settled for less** than the damages claimed.\" This suggests that some payment is expected.\n\nThe two phrases on the card look alike because both contain the word \"merit\". Ask whose merit is being described. \"Without merit\" is about the plaintiff's case, and says it has none. \"Meritorious defenses\" is about the company's arguments, and says they have some.\n\nWhen the wording is unclear, the auditor asks the lawyer to clarify, in a letter or in a meeting that includes management, and documents the result. If the lawyer still cannot give a clear view, the matter is an inherent uncertainty. It is then disclosed as such.\n\nAn unclear reply is never treated as remote by default. That is the exam's main point here.",
           "followups": [
-            "What does the auditor do with unclear wording?",
-            "What does \"can be settled for less\" tell the auditor?",
-            "What if the lawyer refuses to be clearer?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. faces a $1 million suit. Management calls the loss remote and leaves it out of the notes. The lawyer's reply says: \"The company has meritorious defenses and will contest the action vigorously.\"\n\nThe auditor does not accept that as support for \"remote\", and asks the lawyer to clarify. The second reply reads: \"We believe that an unfavorable outcome is **reasonably possible**, with a loss of up to $600,000.\"\n\nBear has to disclose the suit and the possible loss. If the lawyer had written, \"In our opinion, the plaintiff's case is without merit\", leaving it out would have been supported.",
-          "followups": [
-            "What if the lawyer had not answered again?",
-            "Does \"contest vigorously\" say anything about the outcome?",
-            "How should the auditor document this exchange?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Lawyers write carefully to avoid promising too much, and a reader in a hurry hears what they hoped to hear. Management may even point to \"meritorious defenses\" as proof that there is no risk.\n\nIf the auditor agrees, a $1 million lawsuit disappears from the statements on the strength of a polite phrase. When the company loses, shareholders will read the same letter and see that the lawyer never said it would win. The auditor's safest course is one more question, asked before the report, when the lawyer can still answer it.",
-          "followups": [
-            "Which other phrases sound better than they are?",
+            "How is a matter reported when a loss is reasonably possible?",
             "When is a remote loss still disclosed?",
-            "What if management and the lawyer disagree?"
+            "What if management and the lawyer describe the case differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. faces a $1,000,000 suit. Management calls the loss remote and leaves the suit out of the notes.\n\n1. **Read the reply.** The lawyer writes: \"The company has meritorious defenses and will contest the action vigorously.\"\n2. **Test the wording.** The first half says that the defenses are respectable. The second half says what Bear will do. Neither says that Bear is unlikely to lose. This does not support remote.\n3. **Ask again.** The auditor requests clarification. The lawyer replies: \"An unfavorable outcome is **reasonably possible**, with a loss of up to $600,000.\"\n4. **Respond.** Bear has to disclose the suit and the possible loss. It accrues nothing.\n\n**Change one fact.** The lawyer's first reply says: \"In our opinion, the plaintiff's case against the company is without merit.\" That wording is clear. It supports management's view, and leaving the suit out of the notes would be acceptable.",
+          "followups": [
+            "What if the lawyer still could not say after being asked?",
+            "How should the auditor document the two replies?",
+            "What would \"can be settled for less\" have told the auditor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Lawyers write to avoid promising too much. A reader in a hurry hears what they hoped to hear, and management may encourage it.\n\nSuppose Panda Industries is sued for $4,000,000. Its lawyer writes that Panda \"has a reasonable opportunity to succeed at trial\". Management tells the auditor that the lawyer expects to win. The auditor agrees that the loss is remote, and the notes do not mention the suit.\n\nA reasonable opportunity to succeed leaves plenty of room to fail. The lawyer, if asked, would have said that a loss was reasonably possible. Panda's income and liabilities are not misstated, because no accrual was due. The missing note is the misstatement.\n\nA supplier reads the statements and ships $500,000 of goods on credit. In the fall, Panda loses the case and cannot pay its suppliers. The supplier's lawyer obtains the audit file and finds the letter. It never said that Panda would win.\n\nOne more question to the lawyer, asked while there was still time to change the notes, would have warned the supplier and protected the auditor.",
+          "followups": [
+            "What are other phrases that sound better than they are?",
+            "What does a disclosure of a possible loss include?",
+            "What if Panda refused to add the note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-plain": 1,
-        "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-example": 1,
-        "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-matters": 1
+        "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-example": 2,
+        "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-matters": 2,
+        "aud-litigation-claims-and-assessments.wording-that-supports-remote.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "bb6dd6a003d5",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine buying a house from someone who says, \"The roof is fine, but I won't let you talk to the roofer.\" You would not only be missing the roofer's view. You would wonder why.\n\nThat is the auditor's position. The lawyer is the best source on the lawsuits, and management has closed the door. Because management chose to close it, the auditor cannot simply note a gap and carry on. The report cannot be clean, and the auditor may have to say, \"We can give no opinion,\" or leave the engagement altogether.",
+          "id": "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things have gone wrong at once. The auditor lacks the best evidence about the lawsuits, and management is the reason.\n\n**The missing evidence** makes this a scope limitation, so the opinion must be modified.\n\n**The source of the limit** makes it more serious than an ordinary gap. When management prevents the auditor from contacting the lawyer, the auditor has to ask what the lawyer would have said. The doubt spreads to management's other statements, and an audit depends on many of those. That is why AU-C 501 points past a qualified opinion to a disclaimer, or to withdrawal from the engagement when practicable.\n\nThe same treatment applies whether management refuses to prepare the letter, refuses to have it sent, or forbids the lawyer to talk.\n\nCompare the neighboring case. When the **lawyer** refuses and management has cooperated, there is still a scope limitation, but the client's honesty is not in question in the same way. The opinion is qualified or disclaimed, depending on how pervasive the possible effect is.\n\nBefore reaching a conclusion, the auditor explains the consequence to management and discusses it with those charged with governance. A refusal sometimes ends there.\n\nExam traps include an adverse opinion, which is for statements known to be materially misstated, and an unmodified opinion with an emphasis paragraph, which cannot repair missing evidence.",
           "followups": [
-            "What if management gives a good reason?",
-            "How is a lawyer's own refusal different?",
-            "What if the auditor cannot withdraw?"
+            "How does this differ from a lawyer who cannot predict?",
+            "Would examining legal invoices be enough instead?",
+            "What if management later allows the contact?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a private company, faces a suit it describes as \"minor\". When the auditor asks for the inquiry letter, the owner refuses: \"Our lawyer is not to be contacted.\"\n\nThe auditor explains the consequence and speaks with those charged with governance. The owner does not change position.\n\nThis is a limitation **imposed by management**. The auditor cannot judge how large the suit is, and now doubts what else is being held back. The auditor either withdraws or issues a **disclaimer of opinion**, and the bank waiting for Cub's audited statements learns that there is no opinion to rely on.",
+          "text": "Cub Co., a private company, faces a suit that it calls \"minor\". The auditor asks for the inquiry letter, and the owner refuses: \"Our lawyer is not to be contacted.\"\n\n1. **Explain.** The auditor tells the owner that this will affect the report, and raises it with those charged with governance. The owner does not change position.\n2. **Classify.** Management imposed the limit, and the lawyer never had a chance to answer.\n3. **Consider the reach.** The auditor cannot judge the size of the suit, and now doubts what else Cub is holding back.\n4. **Conclude.** The auditor withdraws if that is practicable, or issues a **disclaimer of opinion**.\n\n**Change one fact.** After the discussion, the owner signs the letter. The lawyer replies that the suit is for $30,000 and that a loss is remote. The scope limitation is gone, and the opinion need not be modified for it. The auditor still asks why the owner objected, because the answer bears on other representations.",
           "followups": [
-            "What would the disclaimer say?",
-            "Would testing legal invoices be enough instead?",
-            "What if the owner later agrees?"
+            "What if the lawyer had refused and the owner had agreed?",
+            "What would the bank waiting for the statements learn?",
+            "When might withdrawal not be practicable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-matters.v2",
           "preset": "card-matters",
-          "text": "A client that blocks the lawyer is usually protecting something. If the auditor gives in and writes \"management believes the suit is minor\", the refusal has worked, and the lender reads a clean report over a claim that may exceed the company's assets.\n\nIt also reflects on everything else. An auditor relies on management's word for many things, and a management that hides one source cannot be assumed to be open about the others. That is why the standards point beyond a mere qualification: the damage is to trust in the whole set of statements, not to one line of them.",
+          "text": "A client that keeps the auditor away from its lawyer usually has a reason. If the refusal carried no consequence, it would be an easy way to hide a lawsuit.\n\nSuppose Kodiak Co. is sued for $8,000,000, and its total assets are $6,000,000. Management tells the auditor that the claim is frivolous and that contacting the lawyer would be too expensive. The auditor accepts this, writes \"per management, no material exposure\", and issues an unmodified opinion.\n\nThe lawyer had already told Kodiak that it would probably lose. A bank lends $1,500,000 on the audited statements. Within a year, Kodiak is bankrupt, and the bank recovers little.\n\nThe auditor's file shows that management blocked the one source that could have contradicted it, and that the auditor let it. The refusal was the most informative piece of evidence in the file.\n\nA disclaimer or a withdrawal would have told the bank that something was wrong without the auditor having to know what. That is the purpose of the strong response. It makes hiding the lawyer at least as costly for management as whatever the lawyer would have said.",
           "followups": [
-            "How do scope limitations by management differ from others?",
-            "Does the auditor tell the board first?",
-            "What does withdrawing from an engagement involve?"
+            "What does management represent in writing about litigation?",
+            "Would this suit raise a going concern question?",
+            "How else might the auditor have learned about the claim?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-plain": 1,
-        "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-example": 1,
-        "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-matters": 1
+        "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-example": 2,
+        "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-matters": 2,
+        "aud-litigation-claims-and-assessments.management-refuses-inquiry.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "76a98a7c9387",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Here the client is willing, but the lawyer will not talk. The auditor is left with a lawsuit and no independent view of it. If nothing else can fill the gap, the auditor simply does not know whether a large loss belongs in the statements, and cannot pretend to.\n\nHow strongly the report says so depends on how far the unknown could reach. If it affects one liability, the report says, \"except for this, the statements are fair.\" If it could upset the whole picture, the auditor gives no opinion at all.",
+          "id": "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The lawyer has information and will not give it, in writing or orally. The auditor cannot tell whether a material loss belongs in the statements. That is a lack of evidence, so the report changes for a **scope limitation**.\n\nWork through it in order:\n\n1. **Can the evidence be found elsewhere?** Under AU-C 501, alternative procedures may fill the gap, such as reading court filings or getting an evaluation from another law firm. The card says that there is no other evidence, so the opinion must be modified.\n2. **How far could the possible effect reach?**\n   - Material but **not pervasive**: a **qualified opinion**, \"except for the possible effects\" of the matter.\n   - Material **and pervasive**: a **disclaimer of opinion**.\n\nPervasive means that the effect could spread through the statements, or represent a large part of them, or be fundamental to understanding them.\n\nAn adverse opinion is wrong here. It says that the statements are materially misstated, and the auditor does not know that.\n\nTwo similar facts have different results. If the lawyer answers that the outcome **cannot be predicted**, the auditor has a reply and there is no scope limitation. If **management** blocked the contact, the doubt extends to management, and the standards point to a disclaimer or withdrawal.\n\nOn the exam, first find out who refused and why. Then ask how pervasive the effect could be.",
           "followups": [
-            "What makes a possible effect pervasive?",
-            "Could other evidence replace the lawyer's reply?",
-            "How is this different from a lawyer who is unsure?"
+            "What limits on a lawyer's reply are acceptable?",
+            "What if the lawyer refused because management told it to?",
+            "What does an auditor do when the outcome is simply uncertain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-example.v2",
           "preset": "card-example",
-          "text": "Two clients' lawyers refuse to answer, and in neither case can the auditor get evidence elsewhere.\n\nKodiak Co. has total assets of $20 million and is sued for $1.5 million over one contract. That is material, and it is limited to one matter. The auditor issues a **qualified opinion**, \"except for the possible effects\" of the suit.\n\nPanda Industries has total assets of $20 million and is sued for $35 million over its main product. A loss could wipe the company out and touch nearly every line. The effect could be pervasive, so the auditor issues a **disclaimer of opinion**.",
+          "text": "The lawyers for two private companies refuse to answer the auditor. In neither case can the auditor get the evidence elsewhere. Each company has total assets of $20,000,000.\n\n1. **Kodiak Co.** is sued for $1,500,000 over one contract. The amount is material, and the effect is limited to one liability and one loss. The auditor issues a **qualified opinion**.\n2. **Panda Industries** is sued for $35,000,000 over its main product. A loss would exceed its total assets and could affect nearly every line, including whether assets can be reported on a going concern basis. The effect could be pervasive. The auditor issues a **disclaimer of opinion**.\n\n**Change one fact.** For Kodiak, the court file is public. It contains a settlement offer that both sides have accepted for $200,000. The auditor now has sufficient evidence without the lawyer. If Kodiak has accrued $200,000 and disclosed the matter as needed, the opinion can be unmodified, even though the lawyer never replied.",
           "followups": [
-            "What if the lawyer agreed to talk by phone?",
-            "Does the auditor's report describe the suit?",
-            "What if Panda's lawyer said the outcome is unclear?"
+            "What if Panda's lawyer said that the outcome was unclear?",
+            "What if Kodiak had told its lawyer not to answer?",
+            "What other alternative procedures might help the auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-matters.v2",
           "preset": "card-matters",
-          "text": "Silence from a lawyer is easy to file as \"no response received\" and forget in the final week. The statements then go out with a clean opinion, although nobody with knowledge of the case has said what it might cost.\n\nA lender who reads \"unmodified\" takes it to mean that the auditor had enough evidence. If the suit is lost, the file will show a refusal and no follow-up. A modified opinion is unwelcome, and that is useful too: once the client understands what the silence will cost, the lawyer often finds a way to answer.",
+          "text": "Silence from a lawyer is easy to overlook in the last week of an audit. \"No response received\" goes on the list of open items, someone marks it as followed up, and the report is issued.\n\nSuppose this happens at Grizzly Inc., which is being sued for $2,200,000. The lawyer had declined to discuss the case. The audit file has a copy of the request, a note that the lawyer refused, and nothing else. The opinion is unmodified.\n\nAn unmodified opinion says that the auditor obtained sufficient appropriate evidence. About this suit, the auditor had none. A lender relies on the report and advances $1,000,000. The suit is lost, at a cost of $1,800,000, and the lender finds that liabilities were understated and that the auditor knew the evidence was missing.\n\nA qualified opinion would have told the lender exactly where the gap was. It also has a practical effect before it is issued. Once a client learns that its lawyer's silence will change the report, it has a strong reason to ask the lawyer to answer. The rule protects readers partly by making the silence less likely.",
           "followups": [
-            "Which alternative procedures might help?",
-            "What if the client had told the lawyer not to answer?",
-            "Is an adverse opinion ever right here?"
+            "What makes the possible effect of a suit pervasive?",
+            "Why is an adverse opinion not used here?",
+            "How should the auditor follow up an unanswered letter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-plain": 1,
-        "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-example": 1,
-        "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-matters": 1
+        "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-example": 2,
+        "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-matters": 2,
+        "aud-litigation-claims-and-assessments.lawyer-refuses-to-respond.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "b903344983fd",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"I won't tell you\" and \"Nobody can know yet\" are different answers. The first keeps evidence from the auditor. The second is the evidence: an expert has looked and says that the outcome is open.\n\nA trial that starts next month is uncertain for everyone, management, lawyer, and judge alike, and no further audit work will change that. So the auditor has not been limited. What is left to check is whether the notes are honest about it: here is the suit, here is what is at stake, and nobody can say how it ends.",
+          "id": "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A scope limitation means that evidence exists, or should exist, and the auditor cannot get it. Here the auditor has the evidence. An expert looked at the case and reported that the outcome is open. More audit work would not make a judge decide sooner.\n\nSo the question moves from evidence to disclosure. The auditor reads the note and asks whether it tells the reader:\n\n- what the suit is about;\n- that a loss is at least reasonably possible; and\n- the possible loss or range, or that an estimate cannot be made.\n\n**If the note is adequate,** the opinion is unmodified. The auditor may add an emphasis-of-matter paragraph to point readers to the note. That is a choice, and it does not change the opinion.\n\n**If the note is missing or inadequate,** the statements depart from the framework. The opinion is qualified or adverse. The reason is a misstatement, not a lack of evidence, so a disclaimer is wrong.\n\nIf the suit is large enough to threaten the entity's survival, there is a second question about going concern. Inability to predict the outcome still does not turn into a scope limitation.\n\nAn exam question may contrast two replies: \"We cannot evaluate the outcome\" and \"We will not comment\". The first is an answer. The second is a refusal, and it can lead to a modified opinion.",
           "followups": [
-            "What should the note say about the suit?",
-            "When does the auditor add an emphasis-of-matter paragraph?",
-            "What if the note is missing or vague?"
+            "What happens to the report if the suit threatens survival?",
+            "Which replies from a lawyer are true scope limitations?",
+            "What is an emphasis-of-matter paragraph for?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-example.v1",
+          "id": "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a private company, is sued for $4 million. Its lawyer answers fully: discovery has just begun, key documents are not in, and \"we cannot express a view on the likely outcome or the amount\".\n\nThe auditor reads Grizzly's note. It describes the suit and the $4 million claimed, and says that a loss is reasonably possible and cannot be estimated. That is adequate, so the opinion is **unmodified**. The auditor may add an emphasis-of-matter paragraph pointing to the note.\n\nIf Grizzly had refused to include the note, the opinion would be qualified or adverse, for inadequate disclosure and not for missing evidence.",
+          "text": "Grizzly Inc., a private company, is sued for $4,000,000. Its lawyer replies fully: the case has just begun, key documents have not been produced, and \"we cannot express a view on the likely outcome or the amount\".\n\n1. **Was the audit limited?** No. The lawyer answered, and the answer is that nobody can know yet.\n2. **Is the note adequate?** It describes the suit and the $4,000,000 claimed, and says that a loss is reasonably possible and cannot be estimated. Yes.\n3. **What is the opinion?** **Unmodified.** The auditor may add an emphasis-of-matter paragraph that refers to the note.\n\n**Change one fact.** Grizzly refuses to include the note, because it might worry customers. The auditor's evidence is the same as before. But the statements now leave out something that the framework requires. The opinion becomes qualified or adverse, for inadequate disclosure.",
           "followups": [
-            "What if the lawyer had refused to comment at all?",
-            "Does this suit raise a going concern question?",
-            "What is an emphasis paragraph for?"
+            "What if the lawyer had declined to comment on the suit?",
+            "When would this suit raise substantial doubt about going concern?",
+            "Does the auditor need to add the emphasis paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-matters.v1",
+          "id": "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who mistakes honest uncertainty for a missing answer would modify the report of every company with an undecided lawsuit. Lenders would be warned that evidence was missing when it was not, and a healthy company could lose its credit because a trial date had not arrived.\n\nThe opposite mistake is to treat \"can't predict\" as \"nothing to worry about\". Then a $4 million claim is left out of the notes, and shareholders never hear about it. The uncertainty belongs in front of the reader, described plainly, and that is the part the auditor has to insist on.",
+          "text": "Many companies have a lawsuit whose outcome nobody can predict. The rule keeps an honest \"we don't know\" from being treated as missing evidence, or as good news.\n\n**Treated as missing evidence.** Suppose Koala Co. is sued for $1,000,000 and discloses it fully. The lawyer cannot say who will win. The auditor qualifies the opinion for a scope limitation. Koala's bank requires an unmodified opinion, so it calls the loan. A sound company loses its financing because a trial date is a year away.\n\n**Treated as good news.** Suppose instead that the auditor reads \"cannot predict\" as \"no loss expected\". Management drops the note. Nothing in the statements shows the $1,000,000 claim. An investor buys in, and learns of the suit when Koala loses. No figure was wrong, yet the reader was deprived of the one fact that would have changed the price.\n\nThe right result puts the uncertainty in front of the reader in plain words, under a clean opinion. The bank and the investor can then judge the risk for themselves. The auditor's task is to make sure that they have been told about it.",
           "followups": [
-            "Which situations are true scope limitations?",
-            "How does this work if the suit threatens survival?",
-            "Could this be a critical audit matter for an issuer?"
+            "What should an adequate note about the suit say?",
+            "Could such a suit be a critical audit matter for an issuer?",
+            "What if the lawyer's wording is vague and not clearly uncertain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-plain": 1,
-        "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-example": 1,
-        "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-matters": 1
+        "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-example": 2,
+        "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-matters": 2,
+        "aud-litigation-claims-and-assessments.lawyer-cannot-predict.card-detail": 1
       }
     }
   ]

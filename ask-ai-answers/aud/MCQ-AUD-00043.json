@@ -3,33 +3,33 @@
   "hash": "53ec30767bef",
   "answers": [
     {
-      "id": "MCQ-AUD-00043.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00043.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assign someone to argue the opposite view on each allowance. Adjusting too little from last year's figure is anchoring bias. A change in how the team works counters it, and reminders do not.\n\n**Send staff a memo reminding them to avoid bias in estimates.** Biases are unconscious, so people do not notice them. A memo leaves the team's process as it was.\n\n**Keep the same senior on each client so knowledge carries over.** A senior who knows last year's figure well is likely to anchor on it even more.\n\n**Require larger samples of customer accounts in each test.** More evidence does not move the starting point. The team would still adjust last year's figure too little.\n\n**Assign someone to argue the opposite view on each allowance.** This is the answer. The challenge pushes the team to build the estimate from current credit conditions.",
+      "text": "The answer is to assign someone to argue the opposite view on each allowance. The teams' error, starting from last year's allowance and adjusting too little for sharp changes in customers' credit, is anchoring bias, and because biases are unconscious, structure counters them where reminders do not.\n\n**Send staff a memo reminding them to avoid bias in estimates.** Biases are systematic errors in thinking that the auditor usually does not notice. Telling auditors to be less biased does not work, and a memo leaves the team's process exactly as it was.\n\n**Keep the same senior on each client so knowledge carries over.** This makes the problem worse. A senior who knows last year's allowance well is even more likely to start from it, and long association also invites overconfidence and a familiarity threat.\n\n**Require larger samples of customer accounts in each test.** More testing does not change how the team weighs what it finds. The bias lies in the starting point, last year's figure, not in the amount of evidence. A larger sample evaluated against the same anchor gives the same result.\n\n**Assign someone to argue the opposite view on each allowance.** This is the answer. A person whose job is to challenge the estimate pushes the team to build it from current conditions, including the sharp changes in customers' credit, rather than nudge last year's number. Assigning someone to argue the opposite view is one of the structural safeguards the chapter names, along with brainstorming alternative explanations, explicit decision criteria, consultation on difficult matters, and review by someone outside the team.",
       "followups": [
         "What other structural safeguards counter unconscious biases?",
         "How is anchoring different from confirmation bias?",
         "Why does long association with a client feed overconfidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00043.mcq-concept.v2",
+      "id": "MCQ-AUD-00043.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Anchoring bias** is relying too heavily on a starting point, such as last year's allowance, and adjusting too little.\n\nBiases go unnoticed, so willpower and reminders do not fix them. Changing the process does:\n\n- brainstorming alternative explanations;\n- assigning someone to argue the opposite view;\n- explicit criteria for decisions;\n- consultation on difficult matters; and\n- review by someone outside the team, such as an engagement quality reviewer.\n\nOf the choices, only assigning an opposing view challenges the anchor. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
+      "text": "This question tests two linked ideas: recognizing anchoring bias, and knowing what actually counters an unconscious bias.\n\n**Anchoring bias** is relying too heavily on a starting point. In the chapter's own example, the auditor starts from last year's allowance for doubtful accounts and adjusts too little for a sharp change in customers' credit. That is exactly what Honeycomb & Hollow's inspection found.\n\n**Why reminders fail.** Biases are systematic errors in thinking that the auditor usually does not notice. An auditor cannot correct, by effort of will, a tilt it does not see, so telling auditors to \"be less biased\" does not work.\n\n**What works is structure.** The chapter lists the safeguards:\n\n- brainstorming sessions that invite alternative explanations;\n- assigning someone to argue the opposite view;\n- explicit criteria for decisions;\n- consultation on difficult matters; and\n- review by someone outside the team, such as an engagement quality reviewer.\n\nEach one changes the process so that a challenge happens whether or not the team notices its own bias.\n\nApplying that to the choices: a memo is a reminder; keeping the same senior strengthens the anchor; and larger samples add evidence without changing the starting point it is measured from. Assigning someone to argue the opposite view on each allowance attacks the anchor directly, by forcing the team to defend an estimate built from current credit conditions. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
       "followups": [
         "What does anchoring look like outside the allowance?",
         "How does an engagement quality reviewer counter bias?",
         "Why would explicit decision criteria help with estimates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00043.mcq-explain-choices": 2,
-    "MCQ-AUD-00043.mcq-concept": 2,
+    "MCQ-AUD-00043.mcq-explain-choices": 3,
+    "MCQ-AUD-00043.mcq-concept": 3,
     "MCQ-AUD-00043.mcq-remember": 1
   }
 }

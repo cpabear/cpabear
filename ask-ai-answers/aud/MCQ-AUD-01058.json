@@ -3,33 +3,33 @@
   "hash": "a4ff34eea543",
   "answers": [
     {
-      "id": "MCQ-AUD-01058.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01058.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management has justified the new method as preferable. Bear's change is voluntary, so management must justify it, and the auditor evaluates that justification.\n\n**A new FASB standard requires Bear to make the change.** That is the other kind of change, where the standard setter has established preferability. A voluntary change needs no standard.\n\n**The auditor itself prefers the weighted-average method.** The auditor does not substitute its own preference. It evaluates management's justification.\n\n**Management has justified the new method as preferable.** This is the answer. FIFO and weighted-average cost are both accepted, so management must say why it is switching.\n\n**Bear applies the new method prospectively from Year 2 on.** Under ASC 250, most changes in principle are applied retrospectively, so this would be improper accounting.",
+      "text": "The answer is that management has justified the new method as preferable. Bear's change is voluntary, so management must justify that weighted-average cost is preferable, and the auditor evaluates that justification, along with whether the new method is generally accepted and whether the change is properly accounted for and disclosed.\n\n**A new FASB standard requires Bear to make the change.** That describes the other kind of change. For a change required by a new standard, the standard setter has established preferability. A voluntary change needs no standard behind it; it needs management's justification.\n\n**The auditor itself prefers the weighted-average method.** The auditor does not substitute its own preference. Management makes the accounting choice and must justify it, and the auditor evaluates whether that justification holds up.\n\n**Management has justified the new method as preferable.** This is the answer. FIFO and weighted-average cost are both generally accepted, so the question is why Bear is moving from one to the other, and answering it is management's job.\n\n**Bear applies the new method prospectively from Year 2 on.** Under ASC 250, most changes in principle are applied retrospectively: the prior periods presented are adjusted as if the new principle had always been used. Prospective application here would be improper accounting for the change.\n\nThat the change lowers Year 2 net income is there to distract. Whether a change raises or lowers income is not one of the criteria.",
       "followups": [
         "What report language goes with a justified change?",
         "What if Bear couldn't justify the change as preferable?",
         "Is a change in depreciation method handled the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01058.mcq-concept.v2",
+      "id": "MCQ-AUD-01058.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A change in accounting principle moves from one generally accepted principle to another, including a change in how it is applied. Since both are acceptable, the question is why, and who must answer:\n\n| Kind of change | Example | Who establishes preferability |\n|---|---|---|\n| Voluntary | Bear switching from FIFO to weighted-average cost | Management must justify it; the auditor evaluates the justification |\n| Required by a new standard | Adopting a new FASB standard on leases or credit losses | The standard setter |\n\nFor any change, the auditor evaluates whether the new principle is generally accepted, a voluntary change is justified as preferable, the accounting is proper (under ASC 250, usually retrospective), and disclosure is adequate.\n\nBear's change is voluntary, so management must justify it. See [Change in Accounting Principle](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle).",
+      "text": "This question tests what makes a change in accounting principle acceptable to the auditor.\n\nA change in accounting principle is a change from one generally accepted principle to another, including a change in the method of applying a principle. Because both the old and new principles are acceptable, the real question is why the entity is changing, and who answers that depends on the kind of change:\n\n| Kind of change | Example | Who establishes preferability |\n|---|---|---|\n| Voluntary | Bear switching from FIFO to weighted-average cost | Management must justify it; the auditor evaluates the justification |\n| Required by a new standard | Adopting a new FASB standard on leases or credit losses | The standard setter |\n\nFor any change, the auditor evaluates whether:\n\n- the new principle is generally accepted,\n- a voluntary change is justified as preferable,\n- the change is properly accounted for (under ASC 250, most changes are applied retrospectively, adjusting the prior periods presented), and\n- the change is adequately disclosed.\n\nBear's change is voluntary, so the condition that must be true is that management has justified weighted-average cost as preferable. A new standard is not needed, the auditor's own preference is beside the point, and prospective application would be the wrong accounting. If everything holds up and the effect is material, the auditor's report carries an emphasis-of-matter paragraph about the change, with the opinion unmodified. The direction of the effect on income plays no part. See [Change in Accounting Principle](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle).",
       "followups": [
         "Why does ASC 250 apply most changes retrospectively?",
         "When does a change in principle modify the opinion?",
         "How is a change in estimate different from this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01058.mcq-explain-choices": 2,
-    "MCQ-AUD-01058.mcq-concept": 2,
+    "MCQ-AUD-01058.mcq-explain-choices": 3,
+    "MCQ-AUD-01058.mcq-concept": 3,
     "MCQ-AUD-01058.mcq-remember": 1
   }
 }

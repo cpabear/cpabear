@@ -3,33 +3,33 @@
   "hash": "f7f25c1b9f5b",
   "answers": [
     {
-      "id": "MCQ-AUD-00115.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00115.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline to continue, because a precondition for the audit is missing. Management must acknowledge its responsibility for internal control, and no law requires this audit.\n\n**Continue under the original letter, which the former officers signed.** Their acknowledgment does not stand in for the new CFO's.\n\n**Continue, and plan a fully substantive approach to make up for it.** This changes how accounts are tested. It does not supply the missing acknowledgment.\n\n**Continue, and get the acknowledgment in the representation letter at the end.** Preconditions must be present when deciding to continue. Written representations confirm an acknowledgment; they do not replace it.\n\n**Decline to continue, because a precondition for the audit is missing.** This is the answer. The new CFO has refused, and no law requires the audit.",
+      "text": "The answer is to decline to continue, because a precondition for the audit is missing. The auditor accepts or continues an audit only when the preconditions are present, and management's acknowledgment of its responsibility for internal control is one of them. With no law or regulation requiring the audit, the firm should not go on.\n\n**Continue under the original letter, which the former officers signed.** A change in senior management is exactly what calls for a revised letter, so that the new officers acknowledge their responsibilities. The old letter records what the former officers accepted; it does not stand in for the new CFO's acknowledgment.\n\n**Continue, and plan a fully substantive approach to make up for it.** A substantive approach changes how the auditor tests the accounts, but it does not supply a missing precondition. The acknowledgment is about whose responsibility internal control is, not about whether the auditor relies on it.\n\n**Continue, and get the acknowledgment in the representation letter at the end.** The preconditions must be present when the auditor decides to accept or continue. Management that refuses the acknowledgment now gives no reason to expect it at the end, and the written representations confirm responsibilities already acknowledged rather than replacing the acknowledgment.\n\n**Decline to continue, because a precondition for the audit is missing.** This is the answer. The revised letter did its job: it surfaced that the new CFO will not accept a responsibility the audit is premised on. Because no law or regulation requires Grizzly's audit, the firm should not continue.",
       "followups": [
         "What if a regulation required Grizzly to be audited?",
         "What other changes would call for a revised letter?",
         "What does management confirm in the written representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00115.mcq-concept.v2",
+      "id": "MCQ-AUD-00115.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonissuer's auditor checks each year whether the engagement terms need revising. A change in senior management usually calls for a revised letter, so the new officers acknowledge their responsibilities.\n\nThe preconditions apply to **continuing** an engagement as well as accepting one:\n\n- an acceptable financial reporting framework; and\n- management's acknowledgment of its responsibility for the statements, for relevant internal control, and for access.\n\nIf one is missing, the auditor should not proceed unless law or regulation requires the audit.\n\nGrizzly's new CFO refuses the internal control responsibility, so the firm declines to continue.\n\nSee [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
+      "text": "This question combines two sections of the chapter: recurring engagements and the preconditions for an audit.\n\n**Recurring engagements.** A nonissuer's auditor does not have to issue a new engagement letter every year, but it assesses each year whether the terms need revising. A change in senior management usually calls for a new or revised letter, so that the people now running the entity understand and acknowledge management's responsibilities.\n\n**Preconditions.** The auditor proceeds only when two preconditions are present: an acceptable financial reporting framework, and management's acknowledgment and understanding of its responsibilities for the financial statements, for internal control relevant to their preparation, and for access. If a precondition is missing, the auditor should not proceed unless law or regulation requires it.\n\nThe link between them is that the objective of AU-C 210 applies to **continuing** an engagement as well as accepting one. A long relationship does not exempt the audit from its own premise. Each year's decision to go on rests on the same preconditions as the first year's decision to start.\n\nGrizzly's board replaced its CEO and CFO, so the firm properly sent a revised letter. The new CFO refuses to acknowledge management's responsibility for internal control, so a precondition is missing. No law or regulation requires the audit. The firm should decline to continue. See [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
       "followups": [
         "Would the answer differ for a first-year client?",
         "Can a substantive approach ever replace management's acknowledgment?",
         "Which responsibilities does the engagement letter list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00115.mcq-explain-choices": 2,
-    "MCQ-AUD-00115.mcq-concept": 2,
+    "MCQ-AUD-00115.mcq-explain-choices": 3,
+    "MCQ-AUD-00115.mcq-concept": 3,
     "MCQ-AUD-00115.mcq-remember": 1
   }
 }

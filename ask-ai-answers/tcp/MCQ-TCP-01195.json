@@ -3,28 +3,28 @@
   "hash": "6873538554bb",
   "answers": [
     {
-      "id": "MCQ-TCP-01195.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01195.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a $15,000 net §1231 gain. A condemnation is not a casualty, so it goes directly to Form 4797, while Form 4684 takes only the fire.\n\n**($25,000).** This nets all three: $25,000 - $40,000 - $10,000. A net casualty loss stays out of the main netting.\n\n**($10,000).** This is the draft: the condemnation gain on Form 4684 absorbs part of the fire loss. It cannot.\n\n**$15,000.** This is the answer. The $25,000 condemnation gain and the $10,000 truck loss go in Part I.\n\n**$25,000.** This treats the truck loss as ordinary. It is §1231.",
+      "text": "The answer is a $15,000 net §1231 gain. A condemnation is not a casualty, so it goes directly on Form 4797 and nets with the year's other §1231 gains and losses, while the casualty netting on Form 4684 takes only the fire.\n\n**($25,000).** This puts all three items in the main §1231 netting: $25,000 - $40,000 - $10,000. But a net casualty loss from Form 4684 never enters the main netting. When casualty losses exceed casualty gains, they are ordinary losses.\n\n**($10,000).** This is the draft's result. With the condemnation on Form 4684, its $25,000 gain offsets part of the $40,000 casualty loss, leaving a $15,000 net casualty loss, and only the truck's $10,000 loss reaches Part I. A condemnation gain cannot absorb a casualty loss.\n\n**$15,000.** This is the answer. The land is not depreciable, so its $25,000 condemnation gain goes in Part I with the truck's $10,000 §1231 loss. The net is a $15,000 §1231 gain, and with no net §1231 losses in the prior five years, it is treated as long-term capital gain.\n\n**$25,000.** This keeps the condemnation gain in Part I but treats the truck's loss as ordinary. A truck used in the business for more than a year and sold at a loss is §1231 property, and it goes in Part I.\n\n| Item | Where it goes | Amount |\n|---|---|---:|\n| Fire (casualty) | Form 4684, then an ordinary loss | ($40,000) |\n| Condemnation of land | Form 4797, Part I | $25,000 |\n| Truck sold at a loss | Form 4797, Part I | ($10,000) |\n| Net §1231 gain | Form 4797, Part I | $15,000 |",
       "followups": [
         "What if the land had been held only six months?",
         "Could Sun Bear defer the condemnation gain under §1033?",
         "What if the fire had produced a gain instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01195.mcq-concept.v3",
+      "id": "MCQ-TCP-01195.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A condemnation is involuntary, like a fire, but Form 4684 is only for casualties and thefts.\n\nCondemned business or investment property held more than one year goes on Form 4797: Part III if depreciable with a gain, otherwise Part I. So its gain cannot absorb a casualty loss.\n\nSun Bear's fire loss is a net casualty loss, ordinary. The land gain and truck loss net to a $15,000 §1231 gain, long-term capital gain here. The draft's $25,000 total net loss was right in amount but wrong in character. See [Condemnations Are Not Casualties](/tcp/property-transactions/how-to-review-asset-disposition-schedules#condemnations-are-not-casualties).",
+      "text": "The question tests why a condemnation is kept off Form 4684.\n\nThe idea: a condemnation, in which a government takes property for public use, is an involuntary conversion like a fire or a theft, so drafts often send it through the casualty form. But the tax law treats the two differently. Casualties and thefts have their own netting, and condemnations do not belong in it.\n\nThe rule: Form 4684 is only for casualties and thefts. A condemnation of business or investment property held more than one year goes directly on Form 4797: Part III if it is depreciable property with a gain, so the recapture is computed, and otherwise Part I. It never enters the casualty netting, so a condemnation gain cannot absorb a casualty loss, and a condemnation loss nets with the year's other §1231 gains and losses.\n\nApplied here: the fire is Sun Bear's only casualty, so its $40,000 loss is a net casualty loss and is ordinary. The condemned land is not depreciable, so its $25,000 gain goes in Part I, where it nets with the truck's $10,000 §1231 loss for a $15,000 net §1231 gain. The draft reached the same total, a $25,000 net loss, but with the wrong character: the corrected return has a $40,000 ordinary loss and a $15,000 §1231 gain, which is treated as long-term capital gain.\n\nSee [Condemnations Are Not Casualties](/tcp/property-transactions/how-to-review-asset-disposition-schedules#condemnations-are-not-casualties).",
       "followups": [
         "How long does Sun Bear have to replace condemned land?",
         "Is condemned investment land also §1231 property?",
         "What if the condemnation had produced a loss instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01195.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01195.mcq-explain-choices": 3,
-    "MCQ-TCP-01195.mcq-concept": 3,
+    "MCQ-TCP-01195.mcq-explain-choices": 4,
+    "MCQ-TCP-01195.mcq-concept": 4,
     "MCQ-TCP-01195.mcq-steps": 2
   }
 }

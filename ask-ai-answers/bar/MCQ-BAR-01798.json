@@ -3,45 +3,45 @@
   "hash": "92a030c13e32",
   "answers": [
     {
-      "id": "MCQ-BAR-01798.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01798.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000. The subscription asset is $300,000 + $60,000 + $40,000 = $400,000, amortized over the 5-year term.\n\n**$50,000.** This uses the 8-year useful life: $400,000 ÷ 8. Use the shorter of the term and the useful life.\n\n**$60,000.** This amortizes only the liability: $300,000 ÷ 5. The payment at commencement and the configuration and testing costs belong in the asset too.\n\n**$80,000.** This is the answer. The $300,000 liability, $60,000 paid at commencement, and $40,000 of implementation costs make $400,000. Spread over 5 years, that is $80,000.\n\n**$84,000.** This adds the $20,000 of training, making the asset $400,000 + $20,000 = $420,000, then divides by 5. Training is always expensed.",
+      "text": "The answer is $80,000. The subscription asset is the subscription liability plus payments at commencement and capitalizable initial implementation costs, amortized over the shorter of the subscription term or the useful life of the underlying IT assets.\n\n**$50,000.** This builds the asset correctly at $400,000 but amortizes it over the software's 8-year useful life: $400,000 ÷ 8 = $50,000. Polar's right to use the software ends after 5 years, and the asset is amortized over the shorter period.\n\n**$60,000.** This amortizes only the $300,000 subscription liability: $300,000 ÷ 5 = $60,000. The subscription asset also includes the $60,000 paid to the vendor at commencement and the $40,000 of configuration, coding, and testing, which are initial implementation costs.\n\n**$80,000.** The subscription asset is $300,000 + $60,000 + $40,000 = $400,000. Amortized over the 5-year term, that is $400,000 ÷ 5 = $80,000 a year.\n\n**$84,000.** This adds the $20,000 of training to the asset: $420,000 ÷ 5 = $84,000. Training is expensed whatever the stage in which it occurs.\n\n| Cost | Stage or type | Treatment |\n|---|---|---|\n| Present value of payments | Subscription liability | In the asset |\n| Payment at commencement | Payment to vendor | In the asset |\n| Evaluating vendors, $30,000 | Preliminary project | Expensed |\n| Configuration, coding, testing, $40,000 | Initial implementation | In the asset |\n| Training, $20,000 | Any stage | Expensed |\n\nThe $30,000 spent evaluating vendors is not in any choice, but it is also expensed, as a preliminary project stage cost.",
       "followups": [
         "Which implementation stage costs are capitalized under GASB 96?",
         "How would a vendor incentive affect the subscription asset?",
         "Is a 10-month subscription recognized at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01798.mcq-concept.v2",
+      "id": "MCQ-BAR-01798.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A software subscription under GASB 96 works like a lease: a subscription liability and an intangible subscription asset.\n\n**The asset** is the liability, plus payments to the vendor at or before commencement and capitalizable implementation costs, less vendor incentives.\n\n**Implementation costs** depend on the stage. Preliminary project costs, such as choosing a vendor, are expensed. Initial implementation costs, such as configuration, coding, testing, and installation, are capitalized. Operation and additional implementation costs are generally expensed. Training is always expensed.\n\n**Amortize** over the shorter of the subscription term or the useful life of the underlying IT assets.\n\nSee [Subscription-Based IT Arrangements](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements).",
+      "text": "The question tests how a subscription-based IT arrangement (SBITA) is measured and amortized under GASB 96.\n\nThe idea: a SBITA gives a government control of the right to use someone else's software for a period, so it works like a lease. The government records a subscription liability for what it owes and an intangible subscription asset for its right to use the software. What sets SBITAs apart is implementation cost, which is sorted by stage.\n\nThe rules:\n\n- **Subscription asset** = subscription liability + payments to the vendor at or before commencement + capitalizable implementation costs - vendor incentives.\n- **Implementation stages:** preliminary project costs (evaluating alternatives, choosing a vendor) are expensed; initial implementation costs (configuration, coding, testing, installation) are capitalized; operation and additional implementation costs are generally expensed. Training is expensed in any stage.\n- **Amortization** is over the shorter of the subscription term or the useful life of the underlying IT assets.\n\nApplied to Polar County: the asset is $300,000 + $60,000 + $40,000 = $400,000. The vendor evaluation and training are expensed. The term (5 years) is shorter than the software's useful life (8 years), so amortization is $400,000 ÷ 5 = $80,000.\n\nThe stages and a worked example are in [Subscription-Based IT Arrangements](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements).",
       "followups": [
         "Why is training expensed even during implementation?",
         "How is a SBITA recorded in a governmental fund?",
         "Are maintenance costs after go-live ever capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01798.mcq-steps.v1",
+      "id": "MCQ-BAR-01798.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the subscription liability.** $300,000.\n2. **Add payments to the vendor at commencement.** $300,000 + $60,000 = $360,000.\n3. **Add initial implementation costs.** Configuration, coding, and testing: $360,000 + $40,000 = $400,000.\n4. **Leave out expensed costs.** Vendor evaluation ($30,000) is preliminary project stage; training ($20,000) is always expensed.\n5. **Pick the amortization period.** The shorter of the 5-year term or the 8-year useful life: 5 years.\n6. **Compute amortization.** $400,000 ÷ 5 = $80,000.\n\nAmortization is $80,000. On the exam, sort each implementation cost by stage before you add anything to the asset.",
+      "text": "1. **Subscription liability.** The asset starts from the present value of the payments still to come: $300,000.\n2. **Payment at commencement.** The $60,000 was already paid, so it is not in the liability, but it is part of the cost: $300,000 + $60,000 = $360,000.\n3. **Implementation costs.** Configuration, coding, and testing get the software working for the county, so they are capitalized: $360,000 + $40,000 = $400,000.\n4. **Costs that stay out.** The $30,000 of vendor evaluation belongs to the preliminary project stage and is expensed. The $20,000 of training is expensed whatever the stage.\n5. **Amortization period.** Use the shorter of the subscription term or the software's useful life. Polar loses the right to use it after 5 years, so the 8 years do not matter.\n6. **Year 2 amortization.** $400,000 ÷ 5 = **$80,000**.\n\nThe most common slip is to amortize only the liability, which gives $60,000. Capitalizing the training gives $84,000, and using 8 years gives $50,000.",
       "followups": [
         "What is the subscription asset's carrying amount after Year 2?",
-        "How much total expense do the excluded costs create?",
+        "What if Polar had received an incentive from the vendor?",
         "What if the software's useful life were only 4 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01798.mcq-explain-choices": 2,
-    "MCQ-BAR-01798.mcq-concept": 2,
-    "MCQ-BAR-01798.mcq-steps": 1
+    "MCQ-BAR-01798.mcq-explain-choices": 3,
+    "MCQ-BAR-01798.mcq-concept": 3,
+    "MCQ-BAR-01798.mcq-steps": 2
   }
 }

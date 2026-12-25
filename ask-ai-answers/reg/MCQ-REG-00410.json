@@ -3,16 +3,16 @@
   "hash": "3047ddcc3129",
   "answers": [
     {
-      "id": "MCQ-REG-00410.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00410.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is giving her son shares before any dividend is declared. Income is taxed to whoever earns it or owns the property producing it. So Mona must give away the property itself.\n\n**Directing a client to pay her son a $10,000 fee.** Mona earned it with her services. This is assignment of income (*Lucas v. Earl*).\n\n**Directing her bank to pay her son the interest.** Mona still owns the account that earns the interest, so only the payment moves, not the income.\n\n**Giving her son the right to a dividend already declared.** Mona keeps the stock, so the dividend is still hers.\n\n**Giving her son shares before any dividend is declared.** This is the answer. Later dividends come from the son's own property. A large gift may require a gift tax return.",
+      "text": "The answer is giving her son shares of stock before any dividend on them is declared. Income is taxed to the person who earns it, or to the owner of the property that produces it, so Mona can shift future income from property only by giving away the property itself.\n\n**Directing a client to pay her son a $10,000 fee.** Mona earned the fee with her own services, so it is taxed to her wherever the client sends it. This is the classic assignment of income: in *Lucas v. Earl*, the fruit is taxed to the tree that grew it.\n\n**Directing her bank to pay her son the interest.** Mona still owns the savings account, the property that earns the interest. Redirecting the payments assigns the fruit but keeps the tree, so the interest is still hers.\n\n**Giving her son the right to a dividend already declared.** Mona keeps the stock, and the dividend was declared while she owned it. Handing over the right to collect it is another assignment of fruit already grown, taxed to her.\n\n**Giving her son shares before any dividend is declared.** This is the answer. Once the son owns the shares, the dividends later declared on them come from his own property and are his income. A large gift may require Mona to file a gift tax return, but the income shifts.\n\nThe son's age and lower bracket explain Mona's motive. They do not change the result, which turns on who earns the income or owns the property, not on who receives the payment.",
       "followups": [
         "What if Mona gave the shares after a dividend was declared?",
         "Would giving her son the savings account shift future interest?",
         "How does community property split income between spouses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00410.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00410.mcq-explain-choices": 2,
+    "MCQ-REG-00410.mcq-explain-choices": 3,
     "MCQ-REG-00410.mcq-concept": 1,
     "MCQ-REG-00410.mcq-remember": 1
   }

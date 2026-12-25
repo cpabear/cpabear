@@ -3,33 +3,33 @@
   "hash": "25fe6909a319",
   "answers": [
     {
-      "id": "MCQ-ISC-00041.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00041.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the portal finding. No control addresses the risk that a claim is never posted.\n\n**Portal claims posted with no comparison of counts received and posted.** This is the answer. A needed control is missing, so a lost claim would go unnoticed even if every other control worked perfectly. It is a design deficiency whether or not a claim was lost.\n\n**A supervisor released 3 of 40 sampled batches without reviewing batch totals.** The review is well designed but was skipped, so it is an operating deviation.\n\n**An input edit check was switched off for two days during an upgrade.** A suitable control did not operate, so this is an operating deviation.\n\n**A reviewer signed off on an exception report without investigating 4 items.** The control exists but was not performed as designed.",
+      "text": "The answer is the portal finding: claims received through the client portal are posted with no comparison of counts received and posted. No control addresses the risk that a claim received is never posted, so the gap is in the design itself.\n\n**Portal claims posted with no comparison of counts received and posted.** This is the answer. A design deficiency is a needed control that is missing, or one that would not meet the criterion even if performed perfectly. Here nothing would show that every claim received was posted, which the processing integrity criteria over complete inputs and processing (PI1.2 and PI1.3) require. Even if every existing control at Kingfisher ran flawlessly, a lost claim would go unnoticed. The service auditor treats this as a design deficiency whether or not any claim was actually lost.\n\n**A supervisor released 3 of 40 sampled batches without reviewing batch totals.** The batch total review is a suitably designed control. It simply was not performed for 3 batches. A designed control that is skipped is an operating deviation.\n\n**An input edit check was switched off for two days during an upgrade.** The edit check on claim amounts is suitably designed, and company policy required it to stay on. Switching it off is a failure to operate as designed, so it is an operating deviation.\n\n**A reviewer signed off on an exception report without investigating 4 items.** The weekly exception review is a suitably designed control, and it exists. Signing off without following up the listed items means it was not performed as designed, another operating deviation.\n\nThe pattern: three findings describe controls that exist and are suitable but were skipped, switched off, or done carelessly. Only one describes a risk with no control at all.",
       "followups": [
         "Which control would close the portal gap?",
         "What do PI1.2 and PI1.3 each cover?",
         "What does a batch total review compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00041.mcq-concept.v2",
+      "id": "MCQ-ISC-00041.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a SOC 2® engagement with processing integrity in scope, a finding is one of two kinds. A **design deficiency** is a needed control that is missing, or one that would not meet the criterion even if performed perfectly. An **operating deviation** is a suitably designed control that was not performed as designed.\n\nTo tell them apart, imagine every control performed perfectly. If the risk would still slip through, it is design. Kingfisher has no comparison of claims received and posted, which the criteria for complete inputs and processing call for. See [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
+      "text": "This question tests the line between a design deficiency and an operating deviation in a SOC 2® engagement with processing integrity in scope.\n\nIn such an engagement, the service auditor evaluates the service organization's controls against the common criteria plus PI1.1 through PI1.5, mapping its input, processing, and output controls to those five. Each finding falls into one of two groups:\n\n| Finding | Meaning |\n|---|---|\n| Design deficiency | A needed control is missing, or would not meet the criterion even if performed perfectly |\n| Operating deviation | A suitably designed control was not performed as designed |\n\nA useful habit is to imagine every control performed perfectly. If the risk would still slip through, the problem is design. If the risk would have been caught, the problem is operation.\n\nApply that to Kingfisher. The batch total review, the edit check on claim amounts, and the exception report review are all suitable controls; the trouble is that they were skipped for 3 batches, switched off for two days, or signed off without follow-up. Those are operating deviations. The portal finding is different. Nothing compares the count of claims received with the count posted, so even perfect performance of every existing control would not reveal a claim that never posted. The criteria over complete inputs and processing (PI1.2 and PI1.3) call for such a control, and none exists. That makes the portal finding the design deficiency. See [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
       "followups": [
         "Would the finding stand if no claim was ever lost?",
         "Which processing control compares totals between runs?",
         "What does PI1.4 require of a claims system's output?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00041.mcq-explain-choices": 2,
-    "MCQ-ISC-00041.mcq-concept": 2,
+    "MCQ-ISC-00041.mcq-explain-choices": 3,
+    "MCQ-ISC-00041.mcq-concept": 3,
     "MCQ-ISC-00041.mcq-remember": 1
   }
 }

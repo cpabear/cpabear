@@ -3,33 +3,33 @@
   "hash": "16f9821f2815",
   "answers": [
     {
-      "id": "MCQ-AUD-00282.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00282.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to communicate the matter to the audit committee as soon as practicable. The noncompliance is intentional and material, and the CFO appears involved.\n\n**Ask the CFO to look into the payments.** The CFO appears to have arranged them, so the CFO cannot be relied on to investigate.\n\n**Report the payments directly to the government agency.** Confidentiality ordinarily prevents outside reporting. No exception applies to this nonissuer.\n\n**Communicate the matter to the audit committee as soon as practicable.** This is the answer. It goes above the involved manager, and promptly.\n\n**Include the matter in the written communications after the audit.** Intentional and material noncompliance cannot wait until the audit ends.",
+      "text": "The answer is to communicate the matter to the audit committee as soon as practicable. Noncompliance the auditor believes is intentional and material is communicated to those charged with governance as soon as practicable, and because the CFO appears to be involved, the auditor goes to the next higher level of authority, Bear's independent audit committee.\n\n**Ask the CFO to look into the payments.** The CFO appears to have arranged them, so the CFO cannot be relied on to investigate or report on them. Suspected involvement of management sends the matter up, not back to the person involved.\n\n**Report the payments directly to the government agency.** The auditor's duty of confidentiality ordinarily prevents reporting to outside parties. Exceptions come from law, regulation, or the type of engagement, such as a government audit or Section 10A for an issuer. Bear is a nonissuer, and nothing in the stem creates an exception.\n\n**Communicate the matter to the audit committee as soon as practicable.** This is the answer. It meets both requirements: the right level, above the management that appears involved, and the right timing for intentional and material noncompliance.\n\n**Include the matter in the written communications after the audit.** Identified or suspected noncompliance, other than clearly inconsequential matters, does go to those charged with governance, but intentional and material noncompliance cannot wait for the routine end-of-audit communications.\n\nThe auditor also questions management's integrity and the reliability of its representations, and considers whether to withdraw from the engagement.",
       "followups": [
         "What if Bear had no audit committee?",
         "Would the answer change if Bear were an issuer?",
         "Can the auditor still rely on the CFO's representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00282.mcq-concept.v2",
+      "id": "MCQ-AUD-00282.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 250 sets rules for communicating noncompliance:\n\n- **What:** all identified or suspected matters, other than clearly inconsequential ones, go to those charged with governance.\n- **When:** if intentional and material, as soon as practicable.\n- **To whom:** if management or those charged with governance seem involved, go to the next higher level, such as the audit committee. If none exists, consider legal advice.\n\nConfidentiality ordinarily keeps it inside the entity. So Bear's audit committee hears now.\n\nSee [Inside the Entity](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#inside-the-entity).",
+      "text": "This question tests how and when the auditor communicates noncompliance inside the entity.\n\nIn plain English: the auditor tells the people who oversee the entity, tells them sooner when the matter is serious, and goes over the heads of anyone who may be involved. AU-C 250 sets three rules:\n\n- **What:** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential, go to those charged with governance.\n- **When:** noncompliance the auditor believes is intentional and material is communicated as soon as practicable.\n- **To whom:** if the auditor suspects that management or those charged with governance are involved, it goes to the next higher level of authority, such as the audit committee. If there is none, it considers obtaining legal advice.\n\nMeanwhile, the duty of confidentiality ordinarily keeps the matter inside the entity.\n\nAt Bear Co., the CFO intentionally arranged payments to a purchasing agent at a government customer, and the payments and possible penalties are material. Intentional and material sets the timing: as soon as practicable, not at the end of the audit. The CFO's involvement sets the level: above management, to the independent audit committee. And no law, regulation, or type of engagement here permits reporting to the government agency. So the auditor communicates the matter to the audit committee as soon as practicable. See [Inside the Entity](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#inside-the-entity).",
       "followups": [
         "When could the auditor report this outside Bear?",
         "Does every instance of noncompliance go to the audit committee?",
         "Should the auditor consider withdrawing from the engagement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00282.mcq-explain-choices": 2,
-    "MCQ-AUD-00282.mcq-concept": 2,
+    "MCQ-AUD-00282.mcq-explain-choices": 3,
+    "MCQ-AUD-00282.mcq-concept": 3,
     "MCQ-AUD-00282.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "1b2afe2a0f24",
   "answers": [
     {
-      "id": "TBS-AUD-00072.tbs-concept.v1",
+      "id": "TBS-AUD-00072.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An issuer's auditor must tell the audit committee what it needs to oversee financial reporting, and must do so before the auditor's report is issued.\n\n- **Control deficiencies.** Material weaknesses and significant deficiencies go to the committee in writing, and the letter tells one from the other. It never says that no significant deficiencies were found.\n- **Accounting matters.** The auditor reports alternative treatments within GAAP that it discussed with management for material items, and which one it prefers. It also reports significant disagreements with management, resolved or not, and uncorrected misstatements.\n- **Report and independence.** The committee receives a draft of the auditor's report. At least once a year, it receives a written communication about independence.\n\nNantmoor's letter covers all three groups, and management's wishes do not change what goes in it. See [Additional Communications for Issuers](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers).",
+      "text": "The audit committee oversees management's reporting, so it has to hear what the auditor knows, including what management would rather leave out. For an issuer, the PCAOB's standards decide what it hears, in what form, and by when.\n\n- **Timing.** The auditor communicates before the audit report is issued, while the committee can still act. A nonissuer's auditor has a different deadline for control deficiencies.\n- **Severity of a deficiency.** A material weakness means a reasonable possibility that a material misstatement will not be prevented or detected on a timely basis. A significant deficiency is less severe but still merits the committee's attention. The rating turns on what the control could let through.\n- **Limits on what the letter says.** A financial statement audit looks at controls only to plan its procedures. The letter describes what was found and gives no assurance about the rest.\n- **Choices within GAAP.** When the auditor and management have discussed alternative treatments for a material item, the committee hears about the alternatives, their effects, and the one the auditor prefers. This does not mean that anything is misstated.\n- **Disagreements and uncorrected misstatements.** Both show how management approaches its reporting. The amount below which nothing need be said is the clearly trivial one.\n- **Draft report.** The committee sees it, critical audit matters included, before it is final. Deciding what is critical is the auditor's job.\n- **Independence.** The firm describes in writing the relationships that may bear on it, and affirms that it is independent, at least annually.\n\nFor Nantmoor, test each passage against the facts first, then against these duties. See [Additional Communications for Issuers](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers).",
       "followups": [
-        "What makes a deficiency a material weakness?",
-        "How do the rules differ for a nonissuer?",
-        "What is a critical audit matter?"
+        "Which corrected misstatements does an issuer's auditor report?",
+        "Who approves the firm's non-audit services?",
+        "What other findings are indicators of a material weakness?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00072.tbs-steps.v1",
+      "id": "TBS-AUD-00072.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The objective of our audit\".** Keep it. The firm was not engaged to audit internal control, so the letter says that it gives no assurance on it.\n2. **\"We will describe the control deficiencies\".** Replace it with the version that describes them below, before the report is issued. The 60-day limit is for nonissuers.\n3. **\"Because management corrected the misstatement\".** Replace it with the material weakness version. The Audit Completion Summary finds a reasonable possibility that a material misstatement would not be prevented or detected on a timely basis. Correcting the $910,000 error does not fix the control.\n4. **\"We identified no significant deficiencies\".** Delete it. An auditor may not say this in writing, because readers could take it as assurance.\n5. **\"Management depreciates production tooling\".** Replace it with the version that says the firm discussed, and prefers, units-of-production. GAAP permits both methods, but the alternative must still be reported.\n6. **\"We have no disagreements\".** Replace it with the version that describes the $640,000 of rebates and says that management recorded them in Year 2. A significant disagreement is reported even after it is resolved.\n7. **\"We attach schedule UM-1, the two uncorrected misstatements\".** Keep it. The $85,000 is above the $35,000 clearly trivial amount, so the committee receives the schedule and the reasons for calling it immaterial.\n8. **\"We enclose a draft of our report\".** Keep it. The committee sees the draft, with the critical audit matter, before the report is issued.\n9. **\"We confirmed our independence\".** Replace it with the version that describes relationships in a letter dated today. The last letter is from March 15, Year 2, and a written one is due each year.\n10. **\"This letter is intended solely\".** Keep it. Use is limited to the board, the audit committee, management, and others within the organization.",
+      "text": "1. **\"The objective of our audit...\"** Keep **[Original text]**. The Audit Completion Summary says that the firm audited the statements but not internal control. The other versions claim an opinion or limited assurance that nobody is giving.\n2. **\"We will describe the control deficiencies...\"** Choose **We describe below, before our report is issued, the control deficiencies that we identified**. The CFO's friend is right about 60 days for a private company, but Nantmoor is an issuer. Telling the committee only orally is not enough.\n3. **\"Because management corrected the misstatement...\"** The partner found a reasonable possibility that a material misstatement would get through, and that is the definition. The $910,000 error was above materiality of $700,000, and the company's controls missed it. Correcting the error does not repair the control: **Because a material misstatement might not be prevented or detected on a timely basis, we consider this to be a material weakness**.\n4. **\"We identified no significant deficiencies...\"** Choose **[Delete Text]**. The auditor may not put this in writing, because readers would take it as assurance. The team tested no payroll controls, so it has no basis for the stronger versions. The lender's wish changes nothing.\n5. **\"Management depreciates production tooling...\"** GAAP permits both methods, so there is no departure. But the tooling is material, and the firm discussed an alternative with the CFO. Choose the version that ends **prefer, the units-of-production method, which would charge more depreciation in years of heavy use**.\n6. **\"We have no disagreements with management to report...\"** A significant disagreement is reported even when it is settled. This one was not a misunderstanding, because everyone had the facts from the start. Choose **We disagreed with management about when to record $640,000 of customer rebates. Management recorded them in Year 2**. The statements are right, so the opinion is not modified.\n7. **\"We attach schedule UM-1...\"** Keep **[Original text]**. The $85,000 is above the $35,000 that is clearly trivial, so the committee gets the schedule and the reasons. Judging materiality is the auditor's job, not something the committee approves.\n8. **\"We enclose a draft of our report...\"** Keep **[Original text]**. The committee should not first read the critical audit matter in the Form 10-K, and it has no veto over it.\n9. **\"We confirmed our independence...\"** The last letter is dated March 15, Year 2, and a new one is due at least annually, even if nothing has changed. The tax return work is a relationship to describe. Choose **In a separate letter dated today, we describe our relationships with the Company that may bear on independence and affirm that we are independent**.\n10. **\"This letter is intended solely...\"** Keep **[Original text]**. Lenders and shareholders could read a letter on deficiencies as assurance on internal control.",
       "followups": [
-        "Why is the resolved rebate disagreement still reported?",
-        "Would the $910,000 error affect the auditor's opinion?",
-        "Why must the letter restrict its use?"
+        "What if Nantmoor's internal control had been audited too?",
+        "What if the rebates had been left in Year 3?",
+        "What if management corrected the two misstatements after all?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00072.tbs-exhibits.v1",
+      "id": "TBS-AUD-00072.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Audit Completion Summary.** Check nearly every passage of the draft against this exhibit. The Engagement and Dates items bear on the passages about the purpose of the audit and the timing of the communication. The tooling, rebates, and misstatements items bear on the accounting passages. Ask what the committee must hear about each one, and compare the $85,000 with the amount that is clearly trivial. The independence item gives the date of the last letter. In the deficiency table, match the partner's evaluation with the definitions of a significant deficiency and a material weakness. The last line, on payroll, says what the team did and did not test.\n\n**Email from CFO.** The CFO makes three requests, on timing, on the rebate question, and on payroll. Test each one against the auditor's duties to an issuer's audit committee. Ask which kind of company the friend's advice is about. A request from management does not settle what the letter must say.",
+      "text": "**Audit Completion Summary.** Nearly every passage is tested here, one bullet at a time.\n\n- **Engagement.** Note what the firm was and was not engaged to audit, and that Nantmoor is an issuer. The first decides what the letter can say about internal control. The second decides whose deadlines and duties apply.\n- **Dates.** Compare the committee's meeting with the day the report will be issued.\n- **Materiality.** There are two amounts. Decide which one is the cutoff for telling the committee about misstatements, and which one helps you judge how severe a deficiency is.\n- **Tooling.** Whether GAAP permits a method is one question. Whether the committee should hear about the discussion is another.\n- **Customer rebates.** Look at whether both sides had the facts from the start, and at how it ended. Ask what each means for reporting it.\n- **Uncorrected misstatements.** Compare the total with the two amounts above, and note what management was given.\n- **Critical audit matter.** Ask when the committee should first see it.\n- **Independence.** Check the date of the last letter and the other service that the firm provides.\n- **Control deficiencies identified.** Match the partner's words with the definitions. The sentence under the table says what was and was not tested in payroll.\n\n**Email from CFO.** The CFO has three requests, on timing, on the rebates, and on payroll. Each one corresponds to a passage in the draft.\n\n- **First request.** Ask what kind of company the friend's rule is for.\n- **Second request.** Ask whether settling a question ends the duty to report it.\n- **Third request.** Ask what the lender would think the sentence means, and what work stands behind it.",
       "followups": [
-        "What does an auditor discuss about uncorrected misstatements?",
-        "When must an issuer's auditor write about control deficiencies?",
-        "Who may receive the letter on control deficiencies?"
+        "What relationships could bear on a firm's independence?",
+        "What happens when an acceptable practice is not the best one?",
+        "When does a matter go to the full board?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00072.tbs-concept": 1,
-    "TBS-AUD-00072.tbs-steps": 1,
-    "TBS-AUD-00072.tbs-exhibits": 1
+    "TBS-AUD-00072.tbs-concept": 2,
+    "TBS-AUD-00072.tbs-steps": 2,
+    "TBS-AUD-00072.tbs-exhibits": 2
   }
 }

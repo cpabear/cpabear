@@ -3,33 +3,33 @@
   "hash": "c3c1e7e1afdb",
   "answers": [
     {
-      "id": "MCQ-BAR-00375.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00375.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A money market fund.\" Cash needed in four months calls for safety and liquidity first, and yield second.\n\n**A money market fund.** This is the answer. It is safe and liquid, and earns a return.\n\n**Ten-year U.S. Treasury bonds.** No default risk, but if rates rise, their price falls, and Sun Bear may have to sell at a loss.\n\n**A high-yield corporate bond fund.** Higher yield comes with risk of defaults and falling prices.\n\n**Common stock of a large public company.** It offers more return, but its price can fall sharply in four months, however large the company.",
+      "text": "The answer is \"A money market fund.\" Cash that must be there in four months belongs in an instrument chosen for safety and liquidity first and yield second, and a money market fund is one of the instruments the chapter names for surplus cash.\n\n**A money market fund.** This is the answer. It is safe and liquid, so the $600,000 will be there when the seasonal inventory must be paid for, and it earns a return in the meantime.\n\n**Ten-year U.S. Treasury bonds.** These carry no default risk, but with a long maturity their prices move with interest rates. If rates rise over the next four months, Sun Bear could have to sell at a loss just when it needs the cash. Safety here means the money will be there on the day it is needed, not only that the issuer will pay.\n\n**A high-yield corporate bond fund.** This puts yield first. Lower-rated bonds pay more because they can lose value, through defaults or falling prices, and safety comes first for money that must be there when needed.\n\n**Common stock of a large public company.** Stock offers the highest expected return of the four, but its price can fall sharply in four months, which fails the safety test however large the company.\n\nThe chapter's list for cash beyond operating needs is Treasury bills, commercial paper, money market funds, and negotiable certificates of deposit, all short-term instruments chosen so the money is there when needed.",
       "followups": [
         "Would Treasury bills also work here?",
         "What does investing cash for only four months cost?",
         "How do I compare a taxable and a tax-exempt fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00375.mcq-concept.v2",
+      "id": "MCQ-BAR-00375.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Surplus cash should earn something, but this money has a job in four months. So protect the amount first, keep it easy to turn into cash, and then seek yield.\n\nSuitable choices are Treasury bills, commercial paper, money market funds, and negotiable certificates of deposit. Ten-year Treasury bonds look safe, but their long maturity makes their price sensitive to interest rates. See [Cash Versus Short-Term Investments](/bar/business-analysis-prospective/working-capital-management#cash-versus-short-term-investments).",
+      "text": "This question tests how to invest cash a company will need soon.\n\nThe idea: cash in the bank earns nothing, so cash beyond operating needs should earn something. But this money has a job to do: in four months it pays for seasonal inventory. If it shrinks before then, Sun Bear must find the difference elsewhere. So the investment must protect the amount first, be easy to turn into cash second, and earn a return third.\n\nThe rule: invest surplus cash in Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit, chosen for safety and liquidity first and yield second.\n\n| Choice | What could go wrong in four months | Fits? |\n|---|---|---|\n| Money market fund | Little: it is safe and liquid | Yes |\n| Ten-year Treasury bonds | Prices fall if interest rates rise | No |\n| High-yield corporate bond fund | Defaults and falling prices | No |\n| Common stock | Prices can fall sharply | No |\n\nThe Treasury bonds are the subtle one. They have no default risk, so they look safe, but their long maturity exposes them to interest rate changes, and Sun Bear would have to sell them long before they mature.\n\nShort-term investing still has costs, the fees for buying and selling and a small risk of having to sell at a loss, and the more often securities must be sold to pay bills, the smaller the gain. That is why the answer is \"A money market fund.\" See [Cash Versus Short-Term Investments](/bar/business-analysis-prospective/working-capital-management#cash-versus-short-term-investments).",
       "followups": [
         "Would commercial paper be a reasonable alternative?",
         "Why do companies hold cash if it earns nothing?",
         "How do taxes change which short-term investment is best?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00375.mcq-explain-choices": 2,
-    "MCQ-BAR-00375.mcq-concept": 2,
+    "MCQ-BAR-00375.mcq-explain-choices": 3,
+    "MCQ-BAR-00375.mcq-concept": 3,
     "MCQ-BAR-00375.mcq-remember": 1
   }
 }

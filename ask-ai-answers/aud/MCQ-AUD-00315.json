@@ -3,33 +3,33 @@
   "hash": "1848b4247d78",
   "answers": [
     {
-      "id": "MCQ-AUD-00315.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00315.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is collusion. Segregation of duties assumes the people act independently. The agent and clerk worked together to defeat it.\n\n**Human error.** Error is an unintentional mistake, such as misreading a report. These two employees planned the scheme on purpose.\n\n**Management override.** Override is management bypassing controls. Neither person is management, and no control was bypassed.\n\n**Collusion.** This is the answer. The agent ordered, the clerk recorded a false receipt, and the approver saw two documents that agreed.\n\n**Cost versus benefit.** This means skipping a control because it costs too much. Grizzly had the controls.",
+      "text": "The answer is collusion. Grizzly split ordering, receiving, and payment approval among three people so that no one person could both commit and conceal a fraud. The purchasing agent and the receiving clerk defeated that design by working together.\n\n**Human error.** Human error is an unintentional mistake, such as a reviewer misreading a report or an employee misunderstanding an instruction. This scheme was deliberate: the two employees agreed to record deliveries that never arrived and to split the payments.\n\n**Management override.** Override is management directing others to bypass controls that apply to everyone else. A purchasing agent and a receiving clerk are not management, and no one went around a control here. Every control operated as designed.\n\n**Collusion.** This is the answer. Segregation of duties assumes that the people in the separate roles act independently. Here the agent orders from a company the agent secretly owns, the clerk records a receipt that never happened, and the employee who approves payment sees an order and a receiving record that agree. Two or more people acting together can defeat controls that depend on separating their duties.\n\n**Cost versus benefit.** This limitation is a decision not to adopt a control because it would cost more than the risk is worth. Grizzly did adopt the relevant controls. They were defeated, not skipped.\n\nThe phrase \"every control operates exactly as designed\" is the key clue: the controls were sound, and the people beat them. That is why effective controls give only reasonable assurance, and why auditors do not treat them as a guarantee against fraud.",
       "followups": [
         "Would it be override if the CFO had directed the scheme?",
         "Why does internal control give only reasonable assurance?",
         "How does segregation of duties make fraud harder?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00315.mcq-concept.v2",
+      "id": "MCQ-AUD-00315.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Internal control gives only reasonable assurance because it has inherent limitations:\n\n| Limitation | What happens |\n|---|---|\n| Faulty judgment | People design controls or respond to findings badly, often under time pressure or with incomplete information |\n| Human error | Someone misreads, misunderstands, or is simply tired |\n| Collusion | Two or more people act together to defeat controls that depend on separating their duties |\n| Management override | Managers direct others to bypass controls that apply to everyone else |\n| Cost versus benefit | The entity does not adopt a control that would cost more than the risk is worth |\n\nSegregation of duties forces a would-be thief to recruit a partner. That makes fraud harder, not impossible. Grizzly's two cooperating employees each performed their steps as designed. See [Inherent Limitations of Internal Control](/aud/internal-control/limitations-of-controls-and-management-override#inherent-limitations-of-internal-control).",
+      "text": "This question tests the inherent limitations of internal control, the reasons even a well-designed system provides only reasonable assurance. The chapter lists five:\n\n| Limitation | What happens |\n|---|---|\n| Faulty judgment | People design controls or respond to findings badly, often under time pressure or with incomplete information |\n| Human error | Someone misreads, misunderstands, or is simply tired |\n| Collusion | Two or more people act together to defeat controls that depend on separating their duties |\n| Management override | Managers direct others to bypass controls that apply to everyone else |\n| Cost versus benefit | The entity does not adopt a control that would cost more than the risk is worth |\n\nSegregation of duties rests on a simple premise. To commit a fraud and hide it, a person would need to perform incompatible duties, so splitting those duties among different people forces a would-be thief to recruit a partner. That makes fraud harder, not impossible. Once the people in the separate roles agree to cooperate, each performs their own step as designed, and the controls see nothing wrong.\n\nAt Grizzly, the purchasing agent orders from a company the agent secretly owns, and the receiving clerk records goods that never arrive. The employee who approves payment sees an order and a receipt that agree. Every control works, and the scheme still succeeds. That is collusion. It is not human error, because the scheme was deliberate; not override, because neither employee is management and no one bypassed a control; and not cost versus benefit, because Grizzly has the controls. See [Inherent Limitations of Internal Control](/aud/internal-control/limitations-of-controls-and-management-override#inherent-limitations-of-internal-control).",
       "followups": [
         "How is collusion different from management override?",
         "What practical constraints make these limitations worse?",
         "Which limitation is a deliberate choice not to control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00315.mcq-explain-choices": 2,
-    "MCQ-AUD-00315.mcq-concept": 2,
+    "MCQ-AUD-00315.mcq-explain-choices": 3,
+    "MCQ-AUD-00315.mcq-concept": 3,
     "MCQ-AUD-00315.mcq-remember": 1
   }
 }

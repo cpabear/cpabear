@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00504.mcq-steps.v1",
+      "id": "MCQ-FAR-00504.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute total capital after admission.** $150,000 + $50,000 + $100,000 = $300,000.\n2. **Compute Panda's capital.** 25% × $300,000 = $75,000.\n3. **Compare it with the contribution.** $100,000 - $75,000 = $25,000. Panda paid more, so the bonus goes to Bear and Polar.\n4. **Share the bonus 60:40.** Bear $15,000. Polar $10,000.\n5. **Compute Polar's capital.** $50,000 + $10,000 = $60,000.\n\nCheck: Bear $165,000 + Polar $60,000 + Panda $75,000 = $300,000, and $75,000 is 25% of it.\n\nOn the exam, the bonus always follows the profit-and-loss ratio. Capital balances matter only for computing total capital.",
+      "text": "1. **Total capital after admission.** The bonus method records no goodwill, so capital grows only by the cash that comes in: $150,000 + $50,000 + $100,000 = $300,000.\n2. **Panda's capital.** Panda's 25% is a share of that total, which includes its own cash: 25% × $300,000 = $75,000.\n3. **Bonus.** Panda paid more than the capital it receives: $100,000 - $75,000 = $25,000. The extra belongs to the existing partners.\n4. **Polar's share.** A bonus is shared like a gain, in the profit-and-loss ratio: 40% × $25,000 = $10,000.\n5. **Polar's capital.** $50,000 + $10,000 = **$60,000**.\n6. **Check.** Bear has $150,000 + $15,000 = $165,000, and $165,000 + $60,000 + $75,000 = $300,000.\n\nThe most common slip is to share the bonus by capital balances, which gives Polar only 25% of it and $56,250. Using the goodwill method, which records $100,000 of goodwill, gives $90,000.",
       "followups": [
         "What journal entry records Panda's admission?",
         "What is Bear's capital under the goodwill method?",
         "What if Bear and Polar shared profits equally?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00504.mcq-explain-choices": 1,
     "MCQ-FAR-00504.mcq-concept": 1,
-    "MCQ-FAR-00504.mcq-steps": 1
+    "MCQ-FAR-00504.mcq-steps": 2
   }
 }

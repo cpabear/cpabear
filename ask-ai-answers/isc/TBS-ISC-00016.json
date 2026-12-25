@@ -3,45 +3,45 @@
   "hash": "f0ffe632eebd",
   "answers": [
     {
-      "id": "TBS-ISC-00016.tbs-concept.v2",
+      "id": "TBS-ISC-00016.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A nightly load needs controls that make it complete, accurate, and protected from direct edits.\n\n- **Extraction.** An incremental load must catch changes and deletions, not only new rows. Change data capture records them.\n- **Validation.** Rules must fit the source's conventions. Rejected rows are kept, corrected at the source, and reloaded.\n- **Reconciliation.** Compare counts and amounts with a total produced independently at the source, and hold reports until differences are cleared.\n- **Access.** Users do not edit warehouse data. Corrections are made in the source and flow through the next load.\n\nPemberton's pilot failures show where the draft falls short. See [ETL and ELT](/isc/data-management/#etl-and-elt).",
+      "text": "A nightly load is reliable when every change in the source reaches the warehouse once, in the right form, and someone can prove it before the data is used. Each control covers a different way for that to fail.\n\n- **Extraction.** An incremental extraction takes only what was added or changed since the last run, so it is only as good as its way of spotting a change. A creation date finds new records. Change data capture reads the database's own log of inserts, updates, and deletes. A full extraction misses nothing, but it has to fit the time available.\n- **Validation.** A rule must fit how the source records things. A value that looks wrong may be the source's normal way of showing a certain kind of transaction.\n- **Changed records.** The key that identifies a record tells the load whether an incoming row is new or a later version of one it already has.\n- **Rejected records.** A rejected record is still a real transaction. Keep it, find the cause, correct it at the source, and load it again.\n- **Reconciliation.** Compare counts and amounts with figures produced independently at the source. A comparison between two copies of the same extract proves only that the copying worked. A control also has to run every time and have a consequence, or it protects nothing.\n- **Access.** Users read a warehouse and do not edit it. An error is corrected where it began, so that every system agrees.\n\nFor Pemberton, read each sentence of the draft against the source notes, and ask whether it would have prevented what went wrong in the February pilot. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
       "followups": [
-        "What is change data capture?",
-        "What is the difference between ETL and ELT?",
-        "Why keep an error table?"
+        "How does ELT change where validation takes place?",
+        "When is a periodic full extraction still useful?",
+        "What is a hash total?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00016.tbs-steps.v2",
+      "id": "TBS-ISC-00016.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"Each night the job extracts\".** CreatedAt stays the same when a line is later changed or cancelled, so this extraction misses those changes. The Source System Notes say change data capture records them, and a full extraction is too slow. Choose the change data capture revision.\n2. **\"Web store dates\".** Dates must be in one format to be read and compared correctly, so converting DD/MM/YYYY is a sound transformation. Keep the original text.\n3. **\"Any line whose Quantity\".** Return lines are negative, so reject negatives unless TransType is R.\n4. **\"A line with the same OrderID\".** A line with the same OrderID and LineNo already in the warehouse is a changed line. It replaces that line rather than being added as a second one. Keep the original text.\n5. **\"Lines that fail validation\".** Deleting loses them. Choose the error table, with correction at the source and a later load.\n6. **\"After each load\".** The staging check compares the extract with itself. Compare counts and NetAmount, including the error table, with the ERP daily control report.\n7. **\"On nights when the job finishes\".** Late loads are the riskiest, so skipping reconciliation is unsafe. Delete the text.\n8. **\"If the reconciliation shows\".** Reports from a load not shown to be complete should not go out, so holding them for the data owner and engineering lead is right. Keep the original text.\n9. **\"Analysts who find an error\".** The next load can overwrite direct edits. Give analysts read-only access, with errors reported to the data steward and fixed in the source.",
+      "text": "1. **\"Each night the job extracts\".** The Source System Notes say that CreatedAt never moves when a line is edited or cancelled, so this rule misses every change. That is the $38,400 difference in the controller's email. Choose the version that extracts lines **added or changed since the previous run, as recorded by change data capture**. Extracting every line would be complete, but it takes about 7 hours and the load window is 4.\n2. **\"Web store dates\".** Converting DD/MM/YYYY to the warehouse's format is a normal transformation. Loaded as received, 03/04 could be read as March 4 instead of 3 April. **Keep the original text.**\n3. **\"Any line whose Quantity\".** Return lines are negative by design, so this rule rejects every return, and the Pilot Load Log says every rejected line was one. Choose the version that rejects negatives **unless its TransType is R**. Making them positive would turn returns into sales, and rejecting zeros would block cancelled lines.\n4. **\"A line with the same OrderID\".** OrderID and LineNo together identify a line, so a second arrival is a newer version. Adding it would count the sale twice, and rejecting it would keep the old amount. **Keep the original text.**\n5. **\"Lines that fail validation\".** Deleting rejected lines loses real transactions, which is why $12,900 of returns never arrived. Choose the version with **an error table**, a daily review by the data steward, correction in the source, and a later load.\n6. **\"After each load\".** The staging check agreed all three nights, yet on February 12 the job extracted 17,950 of 18,420 lines and missed 470. It compared the load with a copy of the same extract. Choose the version that compares **the number of lines and the total NetAmount loaded, plus those in the error table, with the ERP's daily control report**.\n7. **\"On nights when the job finishes\".** A late job is the one most likely to be incomplete. On February 13 it finished at 6:25 a.m., and the reports went out with part of the data. **Delete the text.** A weekend reconciliation would come after the reports had been used.\n8. **\"If the reconciliation shows a difference\".** Holding the reports until the engineering lead and the data owner clear the difference keeps doubtful data out of decisions. **Keep the original text.** Rerunning the load would not find lines the job never extracted.\n9. **\"Analysts who find an error\".** An analyst corrected 40 rows in the warehouse. The next load overwrote some, and the ERP is still wrong. Choose **read-only access**, with errors reported to the data steward and corrected in the source. A second reviewer or a log would still leave the two systems in disagreement.",
       "followups": [
-        "Why would adding a changed line as a second row be wrong?",
-        "Why not rerun the load automatically until the totals agree?",
-        "Who is the data owner?"
+        "What if the ERP had a reliable last-changed date?",
+        "What other control totals could the load compare?",
+        "Could Pemberton load raw data first and validate later?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00016.tbs-exhibits.v1",
+      "id": "TBS-ISC-00016.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Source System Notes.** Check the extraction passage against CreatedAt, the change tracking, and the load window. Check the date and validation passages against TransType and the web store format. The line key and the ERP daily control report matter for replacing lines and reconciling.\n\n**Email from Controller.** Trace each problem to the passage that should prevent it: the sales difference, the missing returns, the late job, and the corrected rows. You can skip the licence renewal.\n\n**Pilot Load Log.** Compare the ERP control report count with lines extracted and loaded, and note what the staging check compares. Look at which lines were rejected and when each job finished.",
+      "text": "**Source System Notes.** This tells you how the ERP behaves, which is the test for most of the draft.\n\n- **CreatedAt and changes to lines.** For the extraction passage, ask what happens to each when an order is edited, and what else on the database records a change.\n- **Load window.** Compare it with the time a full extraction takes before you accept that choice.\n- **TransType.** For the validation passage, note how each type of line shows its amounts. Read the note on cancelled lines too, since one choice deals with zeros.\n- **OrderID and LineNo.** Use the key to decide what a second arrival of the same line means.\n- **Web store orders.** Compare the format with the one the warehouse uses.\n- **ERP daily control report.** Note who produces it and what it contains, for the reconciliation passage.\n- **The row count.** It changes no answer by itself.\n\n**Email from Controller.** This lists what went wrong in the pilot. Match each problem to the passage that should have prevented it.\n\n- **The two dollar differences.** One is about lines that changed after loading, and the other is about lines that never arrived. Look for a different cause for each.\n- **The late job.** Ask what was known about the data when the reports went out.\n- **The corrected rows.** Follow what the next load did to them, and what the ERP still shows.\n- **The licence renewal.** It changes no answer.\n\n**Pilot Load Log.** This tests the draft's checks against real nights.\n\n- **First two count columns.** Compare the ERP's count with the lines extracted, night by night.\n- **Staging check.** Read the note on what it compares, then ask whether it could ever notice a gap between those two columns.\n- **Rejected lines.** Read the last note on what kind of lines they were.\n- **Job finished.** Compare the times with the load window.",
       "followups": [
-        "What makes a reconciliation independent?",
-        "How should rejected records be handled?",
-        "Why should a warehouse be read-only for analysts?"
+        "What does the transform step of ETL do?",
+        "What does a data steward do?",
+        "Which other controls protect data in storage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00016.tbs-concept": 2,
-    "TBS-ISC-00016.tbs-steps": 2,
-    "TBS-ISC-00016.tbs-exhibits": 1
+    "TBS-ISC-00016.tbs-concept": 3,
+    "TBS-ISC-00016.tbs-steps": 3,
+    "TBS-ISC-00016.tbs-exhibits": 2
   }
 }

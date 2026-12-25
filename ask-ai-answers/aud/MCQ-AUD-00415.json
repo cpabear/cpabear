@@ -3,33 +3,33 @@
   "hash": "fca1e0c1bfc8",
   "answers": [
     {
-      "id": "MCQ-AUD-00415.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00415.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a daily review of a report of shipments that have no matching invoice. The missed shipments never reached the ERP, so the control must start from shipments.\n\n**The monthly reconciliation of the receivables subledger to the general ledger.** Unbilled shipments are in neither record, so the two agree.\n\n**The controller's approval of manual journal entries to revenue before posting.** No entry was made for these shipments, so there is nothing to approve.\n\n**The ERP's automatic matching of customer payments to open invoices.** This matching works only on invoices that exist, and these shipments have none.\n\n**A daily review of a report of shipments that have no matching invoice.** This is the answer. Shipments from the failed nights appear as unmatched, provided the report is complete and accurate.",
+      "text": "The answer is a daily review of a report of shipments that have no matching invoice. The problem is shipments that never reached the ERP, a completeness risk, and only a control that starts from the shipments can find them.\n\n**The monthly reconciliation of the receivables subledger to the general ledger.** An unbilled shipment is in neither the subledger nor the ledger, so the two still agree. The reconciliation cannot find a sale that was never recorded.\n\n**The controller's approval of manual journal entries to revenue before posting.** This control addresses entries someone makes. The lost shipments are transactions that never reached the system, so there is no entry to approve.\n\n**The ERP's automatic matching of customer payments to open invoices.** Customers rarely pay invoices they never received, and payment matching works only on invoices that exist.\n\n**A daily review of a report of shipments that have no matching invoice.** This is the answer. The report compares every shipment in the warehouse system with the ERP's invoices, so the shipments from the two failed nights show up as unmatched. Reviewing it daily and clearing every item addresses the completeness of revenue and receivables. For the review to work, the report itself must be complete and accurate.\n\nIn the Bear Co. case, this is control C5, and while it went unperformed, 46 shipments totaling $212,450 went unbilled.",
       "followups": [
         "How does the auditor know the report itself is complete?",
         "What year-end procedure tests the completeness of billing?",
         "Who should review the shipments-not-invoiced report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00415.mcq-concept.v2",
+      "id": "MCQ-AUD-00415.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Completeness risk means something that should be recorded is not. To catch an omission, a control must start where the item does exist, such as the warehouse system, and trace to the records.\n\nA control that looks only at recorded data cannot see what never arrived. Reconciliations, approval of manual entries, and payment matching all work this way.\n\nAt Cub, the shipments-not-invoiced review starts from every warehouse shipment, so it can find the lost ones. It is a detective control over completeness of revenue and receivables, and it depends on a complete, accurate report.\n\nSee [Solution](/aud/internal-control/controls-in-business-processes#solution).",
+      "text": "This question tests the direction a completeness control must run.\n\nA completeness risk is the risk that something that should be recorded is not. A control can catch an omission only if it starts from a population where the item does exist, and then looks for it in the records. A control that works only on recorded data, such as a reconciliation or a review of recorded entries, cannot see a transaction that never arrived.\n\nAt Cub Entertainment, every shipment is in the warehouse system, but the nightly interface failed on two nights, so those shipments never reached the ERP, the subledger, or the ledger. Compare the four controls:\n\n| Control | Starts from | Can see lost shipments? |\n|---|---|---|\n| Subledger-to-ledger reconciliation | Recorded balances | No |\n| Approval of manual entries to revenue | Entries someone makes | No |\n| Payment matching | Invoices that exist | No |\n| Shipments-not-invoiced review | Every warehouse shipment | Yes |\n\nOnly the review starts from the shipments, so only it shows the failed nights' shipments as unmatched. It is a detective control over the completeness of revenue and receivables, and it depends on the report being complete and accurate. In the Bear Co. case, this is C5: while no one performed it, 46 shipments totaling $212,450 went unbilled, and the receivables reconciliation (C6) showed nothing wrong. See [Solution](/aud/internal-control/controls-in-business-processes#solution).",
       "followups": [
         "How did the auditor respond to C5's failure at Bear Co.?",
         "Why was C5 a deficiency in operation, not design?",
         "Could an interface error log serve the same purpose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00415.mcq-explain-choices": 2,
-    "MCQ-AUD-00415.mcq-concept": 2,
+    "MCQ-AUD-00415.mcq-explain-choices": 3,
+    "MCQ-AUD-00415.mcq-concept": 3,
     "MCQ-AUD-00415.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ab2c969ebd06",
   "answers": [
     {
-      "id": "MCQ-AUD-00013.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00013.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because the period of the engagement did not end in March. For a recurring client, that period runs for the whole relationship, including the gap between engagements.\n\n**No, because the shares were bought after Year 2, the period audited.** For financial interests, the test is the period of the professional engagement, not the year audited. It was still running on May 15.\n\n**No, because the shares were sold before the next engagement letter.** The period ends at the later of the report or notice that the relationship is over. There was no notice.\n\n**No, because the shares and the gain were immaterial to the couple.** Materiality matters only for indirect interests. The partner's husband is immediate family, and shares he owns outright are a direct interest.\n\n**Yes, because the period of the engagement did not end in March.** This is the answer. The husband held a direct interest during the period. Selling before September does not undo that.",
+      "text": "The answer is yes, because the period of the engagement did not end in March. For a recurring client, the period of the professional engagement runs for the whole relationship, including the gap between one year's report and the next year's engagement letter, and the financial interest rules apply throughout it.\n\n**No, because the shares were bought after Year 2, the period audited.** For financial interests, the test is the period of the professional engagement, not which year's statements the firm last reported on. That period was still running on May 15, Year 3, when the husband bought the shares.\n\n**No, because the shares were sold before the next engagement letter.** This treats the period as stopping when the Year 2 report was issued on March 10 and starting again with the September 1 letter. For a recurring client it does not stop. It ends only when the firm or the client gives notice that the relationship is over, or when a report is issued, whichever is later. Neither side ended the relationship, so the March report did not end the period, and May 15 through August 20 falls inside it.\n\n**No, because the shares and the gain were immaterial to the couple.** Materiality matters only for an indirect financial interest, such as one held through a diversified mutual fund. The engagement partner is a covered member, the partner's husband is immediate family, and shares he owns outright are a direct financial interest, which impairs independence however small.\n\n**Yes, because the period of the engagement did not end in March.** This is the answer. The firm has audited Panda every year since Year 1, and the period has run without a break since it began. The husband held a direct interest in Panda during that period, so the firm's independence is impaired. Selling the shares before the new engagement letter, and at a small gain, does not undo it.",
       "followups": [
         "What if Panda had ended the relationship in April, Year 3?",
         "When does the period begin for a brand-new client?",
         "Would a mutual fund holding Panda stock change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00013.mcq-concept.v3",
+      "id": "MCQ-AUD-00013.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Most independence rules, including those on financial interests and loans, apply during the **period of the professional engagement**:\n\n- It **begins** when the member signs an initial engagement letter or agreement for attest services, or begins the work, whichever comes first.\n- It **lasts** for the entire professional relationship.\n- It **ends** at notice from either party that the relationship is over, or when the report is issued, whichever is later.\n\nSo for a recurring client, the gap between one year's report and the next engagement letter is inside the period. The husband bought and sold the shares in that gap, and a direct interest impairs independence at any size. See [The Period of the Professional Engagement](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-period-of-the-professional-engagement).",
+      "text": "This question tests when independence is required. Most of the independence rules, including those on financial interests and loans, apply during the **period of the professional engagement**:\n\n- It **begins** when the member signs an initial engagement letter or other agreement to perform attest services, or begins the attest work, whichever comes first.\n- It **lasts** for the entire professional relationship, which can span many years.\n- It **ends** when the member or the client gives notice, formal or informal, that the relationship is over, or when the report is issued, whichever is later.\n\nSome interpretations, such as those on nonattest services and on immediate family members in key positions, also reach the period the financial statements cover. But a covered member's stock in the client impairs independence only if it is held during the period of the professional engagement.\n\nThe point candidates miss is what this means for a recurring client. The period does not end with one year's report and restart with the next year's engagement letter. As long as neither side has ended the relationship, the gap between engagements is part of the period.\n\nPanda's timeline shows it:\n\n| Date | Event | Period of the engagement |\n|---|---|---|\n| Year 1 onward | The firm audits Panda every year | Running |\n| March 10, Year 3 | Year 2 report issued | Still running: no one ended the relationship |\n| May 15 to August 20, Year 3 | The partner's husband holds Panda stock | Running |\n| September 1, Year 3 | Year 3 engagement letter signed | Still running |\n\nThe engagement partner is a covered member, and the partner's husband, as immediate family, is subject to the same rules. His shares were a direct financial interest held during the period, which impairs independence regardless of size. So the firm's independence is impaired. See [The Period of the Professional Engagement](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-period-of-the-professional-engagement).",
       "followups": [
         "Which interpretations reach the period the statements cover?",
         "What if the husband had inherited the shares instead?",
         "Are the partner's parents subject to the same rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00013.mcq-explain-choices": 3,
-    "MCQ-AUD-00013.mcq-concept": 3,
+    "MCQ-AUD-00013.mcq-explain-choices": 4,
+    "MCQ-AUD-00013.mcq-concept": 4,
     "MCQ-AUD-00013.mcq-remember": 2
   }
 }

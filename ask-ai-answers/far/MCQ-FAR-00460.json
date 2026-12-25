@@ -3,33 +3,33 @@
   "hash": "972eb1350101",
   "answers": [
     {
-      "id": "MCQ-FAR-00460.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00460.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Temporary equity; reduction of retained earnings.\" The holders can force redemption, but it is not certain, so the stock is not a liability. An SEC registrant still may not show it in permanent equity.\n\n**Temporary equity; reduction of retained earnings.** This is the answer. It is still equity, so dividends reduce retained earnings.\n\n**Temporary equity; interest expense.** Interest expense applies only to stock classified as a liability.\n\n**Liability; interest expense.** This is for stock that must be redeemed. Grizzly's shares become a liability only if a holder demands redemption.\n\n**Stockholders' equity; reduction of retained earnings.** This fits a company that is not an SEC registrant, or stock only Grizzly can call.\n\nThe 7% cumulative feature and the $40 price do not affect the presentation.",
+      "text": "The answer is \"Temporary equity; reduction of retained earnings.\" The stock is not a liability, because Grizzly has no unconditional obligation to redeem it, but an SEC registrant must present stock that holders can force it to redeem outside permanent equity.\n\n**Temporary equity; reduction of retained earnings.** This is the answer. Redemption depends on the holders, so it is possible but not certain, and ASC 480 does not make the stock a liability. Because Grizzly cannot prevent the redemption, SEC guidance puts the stock in a separate caption between liabilities and stockholders' equity. It is still equity, so its dividends are distributions charged to retained earnings.\n\n**Temporary equity; interest expense.** This places the stock correctly but treats its dividends like interest on debt. Only stock classified as a liability has its dividends reported as interest expense. Stock in temporary equity is not a liability.\n\n**Liability; interest expense.** This is the treatment for mandatorily redeemable preferred stock, which must be redeemed on a fixed date or on an event certain to occur. Grizzly's holders may never use their right, so there is no unconditional obligation. If a holder does demand redemption, those shares then become a liability.\n\n**Stockholders' equity; reduction of retained earnings.** This is the presentation for a company that is not an SEC registrant, or for stock that only Grizzly can call. Because the holders can force redemption and Grizzly is a registrant, the stock moves out of permanent equity.\n\nThe 7% cumulative feature and the $40 common stock price are there to distract. Neither affects where the stock is presented.",
       "followups": [
         "What if Grizzly were not an SEC registrant?",
         "When would these shares be reclassified as a liability?",
         "How is callable preferred stock presented by a registrant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00460.mcq-concept.v2",
+      "id": "MCQ-FAR-00460.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Classification depends on how certain redemption is and who controls it. If the holder can require cash, redemption is possible, not certain, and outside the issuer's control.\n\n| Redemption feature | Not an SEC registrant | SEC registrant |\n|---|---|---|\n| Required on a fixed date | Liability | Liability |\n| At the holder's option, or on an event outside the issuer's control | Stockholders' equity | Temporary equity |\n| At the issuer's option (callable) | Stockholders' equity | Stockholders' equity |\n\nTemporary (mezzanine) equity is a separate caption between liabilities and equity. Its dividends reduce retained earnings. Grizzly is a registrant, so its stock goes there. See [Preferred Stock Redeemable at the Holder's Option](/far/equity/stockholders-equity#preferred-stock-redeemable-at-the-holders-option).",
+      "text": "This question tests preferred stock that the holder, not the issuer, can require the company to redeem for cash, often called puttable preferred stock.\n\nThe idea is a sliding scale of certainty. If the issuer must redeem the stock, the payment cannot be avoided, so the stock is a liability. If only the issuer can choose to redeem it, the issuer controls the outcome, so the stock is ordinary equity. Puttable stock falls in between: redemption is possible but not certain, and it is outside the issuer's control.\n\nThe rules:\n\n| Redemption feature | Not an SEC registrant | SEC registrant |\n|---|---|---|\n| Required on a fixed date | Liability | Liability |\n| At the holder's option, or on an event outside the issuer's control | Stockholders' equity | Temporary equity |\n| At the issuer's option (callable) | Stockholders' equity | Stockholders' equity |\n\nTemporary equity, also called mezzanine equity, is a separate caption between liabilities and stockholders' equity. It is still equity, so dividends on the stock reduce retained earnings rather than being reported as interest expense. If redemption later becomes certain, for example because a holder exercises the right, those shares are reclassified as a liability.\n\nGrizzly is a registrant and its holders control redemption, so the stock goes in temporary equity and its dividends reduce retained earnings. See [Preferred Stock Redeemable at the Holder's Option](/far/equity/stockholders-equity#preferred-stock-redeemable-at-the-holders-option).",
       "followups": [
         "Why doesn't ASC 480 make puttable stock a liability?",
         "What is another name for temporary equity?",
         "What event outside the issuer's control could trigger redemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00460.mcq-explain-choices": 2,
-    "MCQ-FAR-00460.mcq-concept": 2,
+    "MCQ-FAR-00460.mcq-explain-choices": 3,
+    "MCQ-FAR-00460.mcq-concept": 3,
     "MCQ-FAR-00460.mcq-remember": 1
   }
 }

@@ -6,37 +6,37 @@
       "hash": "50d1c9c06aea",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A spreadsheet can say that there are 4,000 bicycles in the warehouse. Only a person standing in the warehouse can say whether that is so, and whether half of them are rusted.\n\nThat is why the auditor has to go. Records come from the same company whose figures are being checked, while the shelves cannot be edited. The visit alone is not enough, though. The numbers written down that day still have to reach the final list unchanged, so the auditor follows them there afterward, in case a \"400\" on the floor turns into \"4,000\" in the office.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Inventory records come from the company being audited, and they can agree with one another perfectly while the goods are missing or ruined. Seeing the goods is the most direct evidence that they exist, so for material inventory the standards do not leave attendance to preference. AU-C 501 requires it, and so does PCAOB AS 2510 for issuers.\n\n**What attendance supports:**\n\n- **Existence.** The goods are really there, in about the quantities claimed.\n- **Condition.** Damage, dust, and outdated models are visible on the floor and rarely mentioned in the records.\n\n**What it does not support by itself:**\n\n- **Ownership.** Goods in the building may belong to a consignor.\n- **Value.** Seeing a pump does not show what it cost or what it will sell for.\n\n**Attendance is half of the requirement.** The auditor must also test the **final inventory records** to see that they reflect the count. Quantities can change between the tags and the listing, by mistake or on purpose, so the auditor's own test counts are traced to the final list.\n\n**The only exception** is impracticability, such as a location that would be unsafe for the auditor. Cost and inconvenience do not qualify. Even then, the auditor performs alternative procedures and modifies the opinion if they do not provide enough evidence.\n\nOn the exam, choices that replace attendance with a letter from management or a review of perpetual records alone are wrong.",
           "followups": [
-            "What does the auditor do while the count is under way?",
-            "What makes attendance impracticable?",
-            "Does attending prove that the client owns the goods?"
+            "What does the auditor do before the count starts?",
+            "Which two directions do test counts run?",
+            "What alternatives exist when attendance is impracticable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. reports $3 million of inventory out of $8 million of total assets, plainly material. Its count is set for December 31, and the auditor attends.\n\nWalking the aisles, the auditor sees that the boxes are there, and also that a roof leak has soaked two rows of cartons. The first is evidence of **existence**, the second of **condition**. Bear's records mention no damage.\n\nIn February the auditor compares the final listing with notes from the day. The soaked cartons appear at full cost, $140,000. The auditor asks management what they can be sold for, and proposes a write-down.",
+          "text": "Bear Co. reports $3,000,000 of inventory out of $8,000,000 of total assets. That is 37.5%, clearly material. Its count is set for December 31, and the auditor attends.\n\n1. **Existence.** The auditor walks the aisles, watches the teams, and makes test counts. The goods are there in the recorded quantities.\n2. **Condition.** A roof leak has soaked two rows of cartons. Bear's records say nothing about it, so the auditor notes the tag numbers.\n3. **The final records.** In February, the auditor finds those tags on the listing at full cost, $140,000.\n4. **The result.** Bear can sell the soaked goods for about $35,000, so the auditor proposes a write-down of $140,000 - $35,000 = $105,000.\n\nThe quantity was right, and the value was not. Only someone who had been in the warehouse would have known to ask.\n\n**Change one fact.** Bear's inventory is only $40,000 out of $8,000,000, or 0.5% of total assets. It is not material, so the standards do not require the auditor to attend. A comparison with last year and a look at the records may be enough.",
           "followups": [
-            "How is the write-down amount worked out?",
-            "What would the auditor check before the count begins?",
-            "What if the client had counted on December 15?"
+            "How would the auditor support the $35,000 selling price?",
+            "What if Bear counted on December 15 instead?",
+            "What would the auditor do about goods held for others?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters.v2",
+          "id": "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters.v3",
           "preset": "card-matters",
-          "text": "Inflated inventory is one of the oldest frauds because it is so convenient. Raising the count raises assets and lowers cost of sales in one stroke, and it needs no customer or bank to go along.\n\nAn auditor who works from the office sees tags, listings, and totals that agree with each other. Empty boxes, invented pallets, and spoiled goods all look the same on paper. When companies built on imaginary stock collapse, lenders who took that inventory as collateral find nothing to sell. A few hours in the warehouse is the most direct protection they have.",
+          "text": "Adding inventory that does not exist raises assets and lowers cost of sales in one step. It needs no customer, no bank, and no outsider to go along with it. That makes it one of the most convenient ways to overstate profit.\n\nSuppose Sloth Bear Co. reports $5,000,000 of inventory. The auditor arranges to attend, then runs short of staff and accepts signed count sheets instead. They are neat, complete, and agree with the ledger. One of the three warehouses is empty. The $1,600,000 of goods listed there was never bought.\n\n- **Inventory** is overstated by $1,600,000.\n- **Cost of sales** is understated by $1,600,000, so profit before tax is overstated by that amount.\n- **A bank** lends 50% against inventory, or $800,000 more than it should.\n\nWhen Sloth Bear fails, the bank goes to collect its collateral and finds an empty building.\n\nEvery document in the file agreed with every other, because the same people produced them all. Goods on a shelf are different. They cannot be typed. An afternoon at the third warehouse would have ended the scheme, and the count sheets were the one thing the auditor should not have accepted in its place.",
           "followups": [
-            "What makes attendance at a count impracticable?",
-            "What if the inventory is in many locations?",
-            "How does the auditor test the final listing?"
+            "Who is responsible for the count sheets?",
+            "How would test counts have exposed the empty warehouse?",
+            "What if a company has too many locations to visit?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters": 2
+        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-matters": 3,
+        "aud-auditing-inventory-and-cost-of-sales.attending-the-count.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "03aa6205992a",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A teacher who writes the student's answers cannot then grade the test. In the same way, if the auditor counted the inventory and wrote up the records, the auditor would end up checking their own work.\n\nSo the company does the counting. It owns the goods and is answerable for the number. The auditor watches to see whether the counting is done sensibly, with nobody skipping a shelf or counting one twice, and then recounts some items to see whether the teams got them right. If those agree, the rest of the count earns trust.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Inventory on the balance sheet is management's assertion, so management has to support it by counting. The auditor's job is to judge that work from the outside. If the auditor did the counting, nobody independent would be left to check it, and the auditor would be auditing their own numbers.\n\n**Management** plans the count, writes the instructions, assigns the teams, counts, tags, and prepares the final listing.\n\n**The auditor** does three things:\n\n1. **Evaluates the procedures.** Do the instructions call for prenumbered tags, two-person teams, a halt to shipping and receiving, and a plan for damaged and obsolete goods?\n2. **Observes whether they are followed.** Good instructions mean little if teams copy last month's quantities.\n3. **Makes test counts.** The auditor recounts a selection of items to see whether the teams' figures hold up. This corroborates the count. It does not replace it.\n\nIf a test count disagrees, the auditor has the item recounted by the client and the tag corrected. Many disagreements suggest that the count is unreliable, and the auditor may ask management to count the area again.\n\nAn exam question may use precise verbs. The auditor **observes** the count and **makes test counts**. Choices in which the auditor \"takes the inventory,\" \"supervises the count teams,\" or \"is responsible for the count records\" are wrong, however thorough they sound.",
           "followups": [
-            "What should management's count instructions cover?",
-            "What if test counts keep disagreeing?",
-            "How many test counts are enough?"
+            "What does the auditor do with the test counts afterward?",
+            "Why should shipping and receiving stop during the count?",
+            "What if management refuses to recount an area?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-example.v2",
           "preset": "card-example",
-          "text": "At Polar Inc.'s count, 12 two-person teams employed by Polar count and tag 3,000 items. The auditor reads the instructions beforehand, watches the teams, and recounts 50 items.\n\nOne team is copying quantities from last month's printout instead of counting. The auditor's test counts in that aisle disagree on 6 of 10 items.\n\nThe auditor does not take over the counting. The auditor tells Polar's manager, who sends another team to **recount the aisle**, and then makes new test counts there. The final records remain Polar's, and the auditor now has a reason to trust them.",
+          "text": "At Polar Inc.'s count, 12 two-person teams of Polar employees count and tag 3,000 items.\n\n1. **Before.** The auditor reads Polar's instructions and finds them adequate.\n2. **During.** In aisle 9, the auditor sees a team copying quantities from last month's printout instead of counting.\n3. **Test counts.** The auditor recounts 10 items in that aisle. Six disagree with the tags, an error rate of 6 ÷ 10 = 60%.\n4. **Response.** The auditor tells Polar's manager, who sends a different team to count the aisle again. The auditor then makes new test counts there, and all agree.\n\nThe auditor never took over the counting. The new quantities are Polar's, and the auditor now has a reason to trust them.\n\n**Change one fact.** The auditor makes the 10 test counts and only one disagrees, because a carton was hidden behind another. The team recounts that item and corrects the tag. One error with a clear cause does not suggest that the whole aisle is unreliable, so no second count is needed. The auditor may still add a few test counts nearby to be sure.",
           "followups": [
-            "What would the auditor do if Polar refused?",
-            "Does the auditor sign the count sheets?",
-            "Which direction should the 10 test counts run?"
+            "What if aisle 9 had disagreed again after the recount?",
+            "Which direction should those 10 test counts run?",
+            "What should the auditor record before leaving?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-matters.v2",
           "preset": "card-matters",
-          "text": "Blurring the roles hurts in two ways. If the auditor does the counting, nobody independent has checked it, and management can later say that the inventory figure was never its own. If the auditor only strolls through without counting anything, a careless or dishonest team goes unnoticed.\n\nEither way, the inventory on the balance sheet has had only one set of eyes on it. A shortage found the next year turns into an argument about who was responsible, while the lender that relied on the figure waits. With the roles clear, management answers for the count and the auditor for judging it.",
+          "text": "The two roles protect each other. When they blur, the count has only one set of eyes on it, whichever way the mistake runs.\n\n**If the auditor takes over.** Koala Co. is short of staff, so the auditor's team counts half the warehouse and fills in the sheets. A shortage of $300,000 comes to light the next year. Management says that it never prepared those numbers. The auditor cannot defend them as independently tested, because nobody else looked at them.\n\n**If the auditor only watches from the door.** At Kodiak Co., the auditor attends, sees teams at work, and leaves without making a single test count. One team has been counting empty boxes as full ones.\n\n- **Inventory** is overstated by $450,000.\n- **Cost of sales** is understated by $450,000, so profit is too high.\n- **An investor** buys shares on the strength of that profit and pays for goods that were never there.\n\nIn both cases the file says that the auditor attended the count, and in both it misleads. Attendance has value only because the auditor stands apart from the count and still tests it. Management answers for the number. The auditor answers for having had good reason to believe it.",
           "followups": [
-            "Would counting for the client harm independence?",
-            "What does the auditor document about the count?",
-            "Can internal auditors help with the count?"
+            "What makes a set of count instructions adequate?",
+            "How do test counts show that the final listing is right?",
+            "Which assertions does observing the count support?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.who-takes-the-count.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "2e19570fe25b",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Where you start decides what you can find. Start at a shelf, pick up a box, and look for it in the records. If it is not there, the count missed something. You could never learn that by starting from the records, since the missing box is not in them.\n\nNow start from a line in the records and walk to the shelf. If the shelf is empty, the records claim something that is not there. You could never learn that by starting from the shelf, because there is nothing to pick up.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A test can find only what its starting point allows. That is why test counts run in two directions.\n\n**Floor to records.** The auditor picks an item on the shelf, counts it, and looks for it on the tags or count sheets. If it is missing, the records are **incomplete**, and inventory is understated. Starting from the records could never reveal this, because the missing item is not on them.\n\n**Records to floor.** The auditor picks a line from the count records and goes to the shelf. If the goods are not there, the records claim something that does not **exist**, and inventory is overstated. Starting from the shelf could never reveal this, because there is nothing to pick up.\n\nA way to keep them straight: the starting point is what you accept as given, and the ending point is what you are testing. Start with real goods and you test the records. Start with the records and you test whether the goods are real.\n\nThe same logic runs through the whole audit. Vouching recorded items back to support tests existence or occurrence. Tracing from source documents forward to the records tests completeness.\n\nFor inventory, overstatement is usually the bigger risk, so records to floor deserves special care. But both directions are needed, because an error in each can cancel in the total and leave a listing that looks right and is wrong in two places.",
           "followups": [
-            "Which direction matters more when fraud is suspected?",
-            "Does the same logic apply to sales and shipments?",
-            "What happens when a test count disagrees?"
+            "What does the auditor do when a test count disagrees?",
+            "Which direction would find goods added by fraud?",
+            "Why trace test counts to the final listing later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-example.v2",
           "preset": "card-example",
-          "text": "At Koala Co.'s count, the auditor makes 40 test counts, 20 each way.\n\n**Starting from the floor**, the auditor counts 60 drums of paint in a back corner and finds no tag or count sheet line for them. The records are incomplete, and inventory would be understated.\n\n**Starting from the count sheets**, the auditor picks a line for 25 motors in Bay 7 and finds 5. The other 20 do not exist, and inventory would be overstated by 20 motors.\n\nBoth errors are corrected before the teams leave. Forty counts in one direction would have caught only one of them.",
+          "text": "At Koala Co.'s count, the auditor makes 40 test counts, 20 in each direction.\n\n1. **Starting from the floor.** In a back corner, the auditor counts 60 drums of paint and looks for their tag. There is none, and no count sheet lists them. At $50 a drum, inventory would be understated by 60 × $50 = $3,000. This is a **completeness** error.\n2. **Starting from the records.** The auditor picks a count sheet line for 25 motors in Bay 7, walks there, and finds 5. The other 20 do not exist. At $400 each, inventory would be overstated by 20 × $400 = $8,000. This is an **existence** error.\n\nBoth are corrected before the teams leave. The auditor asks how each one happened, and looks harder at the motors.\n\n**Change one fact.** All 40 test counts start from the floor. The auditor finds the paint. The motors come to light only if the auditor happens to pick the 5 that are there. If the count sheet had claimed 25 motors in an empty bay, no test from the floor could ever find the error, because there would be nothing to pick up.",
           "followups": [
-            "How would the auditor follow up on the 20 motors?",
-            "Why trace the test counts to the final listing?",
-            "Can both errors cancel out in the total?"
+            "How would the auditor follow up on the 20 missing motors?",
+            "What if the paint belonged to a consignor?",
+            "Which of the two errors raises profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies that want to look bigger add inventory that is not there. Counting items from the shelves, however carefully, can never expose it, because every item the auditor picks up is real. The file fills with perfect matches while the invented lines sit unexamined in the listing.\n\nLenders and investors then rely on assets that do not exist, and on profit inflated by the same amount. The opposite mistake is quieter: goods nobody recorded lower income and may be a sign that someone is moving stock out of the back door. Testing both ways covers both kinds of harm.",
+          "text": "A company that wants to look bigger adds lines to its count sheets. Those lines have no goods behind them, so an auditor who works only from the shelves will never meet one.\n\nSuppose Panda Industries' count sheets list 4,000 items worth $6,000,000. A manager has added 90 lines for goods that do not exist, worth $750,000. The auditor makes 80 test counts, all by choosing goods from the shelves, and every one agrees with the sheets.\n\n- **Inventory** is overstated by $750,000.\n- **Cost of sales** is understated by $750,000, and profit before tax is overstated by the same amount.\n- **A lender** that relies on inventory as collateral has $750,000 less than it thinks.\n- **The file** shows 80 matches and no exceptions.\n\nThe auditor did careful work on the wrong question. Eighty goods picked from the shelves proved that real goods had been recorded. Nobody asked whether recorded goods were real.\n\nThe other direction matters too, for a quieter reason. Goods that nobody recorded understate income, and they may be on their way out of the back door. An auditor who never starts from the floor would miss stock that somebody hoped would not be counted.",
           "followups": [
-            "How does overstated inventory change cost of sales?",
-            "Who chooses the items to test?",
-            "Is the direction the same for liabilities?"
+            "How many of the 80 test counts should start from the sheets?",
+            "How does an inventory error carry into next year's profit?",
+            "What other procedures could expose the 90 false lines?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.floor-to-records.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "52750692418b",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Receiving reports and shipping documents are numbered in order, like tickets at a deli counter. If the last ticket before the count was 512, then everything up to 512 had already arrived and was on the floor to be counted, and 513 had not.\n\nWriting those two numbers down takes a few seconds and marks exactly where the count fell. Weeks later, when someone books report 515 as a December purchase, the auditor does not have to argue about dates. The number shows which side of the line it was on.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Goods keep moving after a count, and the accounting records are finished weeks later. The auditor needs to know exactly where the count fell in that stream of goods. Prenumbered documents give the answer.\n\nIf the last receiving report before the count is #512, then the goods on #512 and earlier had arrived and should be in the count. The goods on #513 and later had not. The last shipping document works the same way for goods that had left.\n\n**How the numbers are used later:**\n\n- **Purchases.** Receipts up to the last number should be in inventory with the payable recorded. Later ones should be in neither, unless the goods were in transit to the client under FOB shipping point.\n- **Sales.** Goods shipped up to the last number should be out of inventory, unless they were in transit to the customer under FOB destination. The sale should be recorded according to its shipping terms.\n\n**Why note them on the day.** Dates in the records can be entered late or changed. A number that the auditor wrote down while standing in the warehouse cannot. If it is not recorded then, there is no way to recover it.\n\nA halt in shipping and receiving during the count supports the same purpose, because goods that move while teams are counting can be counted twice or missed.\n\nThis is a **cutoff** test. On the exam, do not confuse it with accounting for prenumbered inventory **tags**, which checks that the final listing is complete and that nothing was added.",
           "followups": [
-            "What if goods move during the count?",
-            "How are the numbers used in the later test?",
-            "What if the documents are not prenumbered?"
+            "What happens to goods in transit at year-end?",
+            "What if the client's documents are not prenumbered?",
+            "How does a sales cutoff error affect receivables?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-example.v2",
           "preset": "card-example",
-          "text": "At Panda Industries' December 31 count, the auditor notes the last receiving report, #8140, and the last shipping document, #3377.\n\nIn February the auditor reads the records around those numbers. Receiving report #8143, for $65,000 of fabric, was added to year-end inventory. It came after #8140, so the fabric was not on the floor when the count was taken.\n\nIt turns out that the fabric arrived on January 3, shipped FOB destination, and no payable was recorded. Year-end inventory is overstated by **$65,000**. Had it been shipped FOB shipping point before year-end, it would have belonged in inventory, along with the payable.",
+          "text": "At Panda Industries' December 31 count, the auditor notes the last receiving report, #8140, and the last shipping document, #3377.\n\n1. **February.** The auditor reads the records around those numbers. Receiving report #8143, for $65,000 of fabric, was added to year-end inventory.\n2. **Compare.** #8143 comes after #8140, so the fabric was not in the building at the count.\n3. **Check the terms.** It arrived on January 3, shipped FOB destination. It belonged to the seller until it arrived.\n4. **Conclude.** The fabric is Year 2 inventory. Panda recorded no payable, so inventory is overstated by **$65,000**, and cost of sales is understated by $65,000.\n\nThe auditor needed no argument about dates. The number settled it.\n\n**Change one fact.** The fabric was shipped on December 29 FOB shipping point. It still arrived after the count, on report #8143. But Panda owned it from December 29, so it does belong in year-end inventory, and the $65,000 payable belongs with it. The error is now the missing payable. The document number tells the auditor when the goods arrived. The shipping terms tell the auditor who owned them.",
           "followups": [
-            "What would a problem with a shipping number look like?",
-            "Why would fabric in transit belong to Panda?",
-            "Which accounts does the correction touch?"
+            "What would a problem with shipping document #3376 look like?",
+            "What entry corrects the fabric in the first case?",
+            "Why did this error change cost of sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-matters.v2",
           "preset": "card-matters",
-          "text": "Counts and accounting records are finished by different people at different times, and goods keep moving. A delivery on January 2 can slip into the count, or a December shipment can stay in inventory while its sale is also booked, so the same goods are reported twice: once as stock, once as revenue.\n\nWithout the numbers noted on the day, the auditor has only the client's own dates to go on, and those can be changed. Profit can then be moved between years by a single truckload. The two numbers cannot be recovered later, so failing to write them down costs far more than writing them down.",
+          "text": "Moving a few shipments across December 31 is one of the simplest ways to shift profit between years. The goods are real, the documents are real, and only the date is wrong.\n\nSuppose Grizzly Inc. ships $400,000 of goods, at cost, on January 2. It books the $600,000 sale in December to reach its target. The goods were still in the warehouse on December 31, so they were also counted.\n\n- **Revenue and receivables** are overstated by $600,000 at year-end.\n- **Inventory** includes the $400,000 of goods. For Year 1 that is right, since they had not been shipped.\n- **Cost of sales** has no cost for this sale, so the full $600,000 falls into Year 1 profit.\n\nThe same goods appear twice: as stock on the shelf and as revenue already earned. Shareholders see profit that is $600,000 too high, and managers collect a bonus on it.\n\nIf the auditor had written down the last shipping number, #5120, the sale on #5124 would have stood out at once. Without it, the auditor has only Grizzly's dates, and Grizzly chose them.\n\nWriting down two numbers takes seconds. Nobody can go back to December 31 to get them, so this is one of the few audit steps that can be done only once.",
           "followups": [
-            "What if counted goods were also recorded as sold?",
-            "How are goods in transit handled?",
-            "Why should shipping stop during a count?"
+            "How would the auditor correct the January 2 sale?",
+            "What if the goods had shipped before the count?",
+            "Which other accounts does a cutoff error affect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-detail": 2
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "65affc95e52c",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The count ends with thousands of tags. Someone at the company turns them into one long list with prices, and that list becomes the balance sheet number. A lot can happen on the way.\n\nSo the auditor checks the trip. Do the items the auditor counted appear with the same quantities? Is every tag number accounted for, so that none was lost and none was added later? Does quantity times price come out right, and do the pages add up? A careful count is worth little if the list made from it says something else.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The count produces tags. The balance sheet comes from the final listing, which someone prepares later. A lot can change on the way, so the auditor checks that the listing still says what the count said.\n\n1. **Trace the test counts.** The auditor's own counts were written down on the day and never left the auditor's hands. If the listing shows a different quantity for one of them, something changed after the count.\n2. **Account for every tag.** The auditor noted which numbers were used, voided, and left blank. A used tag that is missing from the listing means that goods were dropped. A blank tag that now has goods on it means that inventory was **added** after the auditor left.\n3. **Recalculate.** Quantity times price for selected lines, and the footing of the total. A right count and a right price can still give a wrong amount.\n\nEach test catches something the others miss. A false tag can have perfect arithmetic. A misplaced decimal can sit on a real tag.\n\n**With perpetual records,** the auditor also compares them with the count. A significant difference has to be explained, and the adjustment examined. It may be shrinkage, theft, or a count error.\n\nThese tests do not show that the unit **prices** are right. That is a separate valuation test, in which the auditor vouches costs to vendor invoices.",
           "followups": [
-            "Why do blank tags matter?",
-            "How are differences from perpetual records handled?",
-            "When are unit prices tested?"
+            "What should the auditor note about tags on count day?",
+            "How is the unit cost on the listing tested?",
+            "What might a large difference from perpetual records mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. issued tags 1 to 900 at its count: 860 used, 10 voided, 30 blank and returned. The auditor noted this on the day.\n\nThe final listing includes tags 871, 872, and 873, worth $96,000, which the auditor had recorded as blank. Someone filled them in after the count.\n\nThe auditor also traces 45 test counts to the listing. One, for 120 pumps, appears as 1,200. At $80 each, that overstates inventory by 1,080 × $80 = $86,400.\n\nTogether the two problems come to $96,000 + $86,400 = **$182,400**, none of which was visible on the warehouse floor.",
+          "text": "Grizzly Inc. issued tags 1 to 900 at its count. The auditor noted that 1 to 860 were used, 861 to 870 were voided, and 871 to 900 were blank.\n\n1. **Tags.** The final listing includes tags 871, 872, and 873, worth $96,000 in all. They were blank on count day. Someone filled them in afterward.\n2. **Test counts.** The auditor traces 45 of them to the listing, and 44 agree. One, for 120 pumps, appears as 1,200. At $80 each, that overstates inventory by (1,200 - 120) × $80 = $86,400.\n3. **Arithmetic.** Quantity times price and the footing are correct throughout.\n\nThe two problems come to $96,000 + $86,400 = **$182,400**, and nothing on the warehouse floor would have shown either one. The auditor asks who completed the added tags and considers whether this is fraud.\n\n**Change one fact.** Tags 871 to 873 are absent from the listing, but tag 412, which the auditor recorded as used, is missing too. Now goods were left out, not added. Inventory is understated by whatever tag 412 covered, and the auditor finds the tag to see what it was.",
           "followups": [
-            "Could the 1,200 be an honest typing error?",
-            "How would the auditor respond to the added tags?",
-            "What does footing the totals catch?"
+            "Could the 1,200 pumps be an honest typing error?",
+            "What if Grizzly used count sheets instead of tags?",
+            "Why did correct arithmetic not reveal either problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters.v2",
+          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters.v3",
           "preset": "card-matters",
-          "text": "A good count proves little if the final listing is never compared with it. Someone can write up an unused tag after the auditor leaves and create inventory that does not exist. Lenders who count on that inventory are then misled. The follow-up ties the count to the balance sheet.",
+          "text": "A manager who wants more inventory would be foolish to add it while the auditor is watching. The easy time is afterward, when the auditor has gone home satisfied and the listing is still being typed.\n\nSuppose Bear Co.'s count goes smoothly. The auditor makes 60 test counts, all agree, and the file says that the count was reliable. In January, Bear's controller fills in 25 unused tags with goods worth $520,000. The final listing foots, and it agrees with the ledger. The auditor agrees the listing's total to the balance sheet and does no more.\n\n- **Inventory** is overstated by $520,000.\n- **Cost of sales** is understated by $520,000, and profit before tax is overstated by the same amount.\n- **A bank** renews a loan secured by inventory that includes those 25 tags.\n\nThe auditor's good work in the warehouse made things worse in one way, because it lent its credibility to a number that no longer matched it.\n\nChecking the tag numbers would have taken half an hour. The auditor had a list of the blank ones, or should have had one. The purpose of all three tests is the same: to tie the number that readers see to the goods the auditor saw.",
           "followups": [
-            "What should the auditor record about tags on count day?",
-            "Can data analytics test the listing?",
-            "What if the client uses count sheets instead?"
+            "What would tracing the 60 test counts have shown here?",
+            "How could software help test the final listing?",
+            "Would perpetual records have revealed the added tags?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters": 2
+        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters": 3,
+        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "f8ce1e07a795",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Impracticable\" is a strong word here. It means the auditor truly cannot be there, not that being there is a nuisance. A long flight, a cold warehouse, and a hotel bill are part of the job.\n\nA mine with a gas leak is different, since nobody should have to risk their life to count stock. So is a count that took place before the auditor was hired: no amount of effort can put the auditor in a room last December. In those cases other evidence has to do the job.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"Impracticable\" means that the auditor **cannot** attend, not that attending would be a nuisance. The bar is high because attendance is the best evidence of existence and condition, and nearly every count is inconvenient to someone.\n\n**What does not qualify:**\n\n- Distance, travel time, or cost.\n- A cold, dirty, or awkward site.\n- A busy season at the audit firm.\n\n**What can qualify:**\n\n- **Safety.** The location would put the auditor in danger.\n- **Timing.** The auditor was engaged after the count took place, so being there is no longer possible.\n\nA different case is an auditor who planned to attend and was prevented by something unforeseen, such as a storm. Attendance is not impracticable in general, only on that date. The auditor makes or observes some counts on another date and tests the transactions in between.\n\nWhen attendance is impracticable, the requirement to get evidence does not go away. The auditor turns to **alternative procedures**, such as observing a current count and reconciling it back, or examining later sales of items bought before the count. If they do not provide sufficient appropriate evidence, there is a scope limitation, and the opinion is modified.\n\nOn the exam, the facts may stress how remote or costly the site is. Those details are bait. Look for danger, or for an engagement date after the count.",
           "followups": [
-            "What alternative procedures are available then?",
-            "Could another audit firm attend a remote count?",
-            "What if bad weather stops the auditor on the day?"
+            "What if a storm closes the airport on count day?",
+            "What does reconciling a current count back involve?",
+            "How does a scope limitation affect the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. keeps $4 million of cable at two sites. One is on a remote island, two days away by boat, and the trip costs $15,000. The other lies in an area where fighting broke out in December, and the government has warned against travel.\n\nThe auditor has to attend the island count or arrange for someone suitable to do so. Distance and cost are no excuse.\n\nAt the second site, attendance is **impracticable**, because it would be unsafe. The auditor plans alternative procedures there, such as examining documents for later sales of cable bought before the count, and judges whether they provide enough evidence.",
+          "text": "Kodiak Co. keeps $4,000,000 of cable at two sites and counts both on December 31.\n\n1. **Site A, a remote island, $1,800,000.** Getting there takes two days by boat and costs $15,000. The auditor would rather not go. Distance and cost are not enough, so the auditor has to attend, or arrange for another qualified auditor to do so.\n2. **Site B, a border town, $2,200,000.** Fighting broke out there in December, and the government has warned against travel. Attendance would be unsafe, so it is **impracticable**.\n3. **What to do about Site B.** The auditor examines sales and shipping documents from January and February for cable that Kodiak had bought before the count. Cable that was shipped to customers in January must have existed on December 31.\n4. **Judge the result.** If the documents support most of the $2,200,000, that may be enough. If they do not, the opinion is modified.\n\n**Change one fact.** The fighting ends on January 10, and travel is safe again. The auditor can now visit Site B, observe a count, and work back to December 31 through the January records, if those are reliable.",
           "followups": [
-            "What if the alternatives are not enough?",
-            "How does the auditor document this decision?",
-            "Would the island site need test counts?"
+            "What would make the January records reliable enough?",
+            "What if Kodiak offered photographs of Site B instead?",
+            "Would confirming with a warehouse operator help at Site B?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-matters.v2",
           "preset": "card-matters",
-          "text": "The remote, awkward location is exactly where a company would keep inventory it does not have. If cost were a good enough reason to stay away, management could pick the place nobody wants to visit and report whatever it liked there.\n\nAn auditor who accepts the excuse may give a clean opinion on goods no one has seen. Investors have no way to know that the inventory they rely on was skipped for the price of a plane ticket. Keeping the bar high protects them, and it protects the auditor from a client that says the trip is not worth it.",
+          "text": "The remote, awkward location is exactly where a company would keep inventory it does not have. If cost were a good enough reason to stay away, management could choose the site nobody wants to visit and report whatever it liked.\n\nSuppose Panda Industries reports $9,000,000 of inventory, of which $2,500,000 is at a mountain depot, nine hours by road in winter. The auditor visits the main warehouse and accepts a signed count sheet for the depot, noting that the trip was \"not practicable.\"\n\nThe depot was closed in the summer. It holds almost nothing.\n\n- **Inventory** is overstated by about $2,500,000.\n- **Cost of sales** is understated by the same amount, so profit before tax is too high.\n- **Investors** rely on a clean opinion that says nothing about the depot.\n\nThe trip would have cost perhaps $3,000 and two days. The error it would have found was more than 800 times that.\n\nReaders have no way to know that a location was skipped, because an unmodified report tells them that the auditor obtained enough evidence. The strict meaning of the word protects them. It also gives the auditor a clear answer when a client says that the journey is not worth the expense.",
           "followups": [
-            "What if the client refuses to allow attendance?",
-            "How is a scope limitation reported?",
-            "Does the rule differ for public companies?"
+            "Could another audit firm attend the depot count?",
+            "What if the client refused to allow a visit?",
+            "Which other evidence could have shown the depot was closed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.impracticable-attendance.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "6d79c3f9094a",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Missing the count does not end the matter. The goods left tracks, and the auditor can follow them.\n\nOne way is to count now and work backward: take today's quantity, add what was sold since year-end, subtract what was bought, and see whether it leads to the December number. Another is to look at later sales. If 500 units bought in November were delivered to customers in February, they must have existed on December 31. If no such trail exists, the auditor simply does not know, and the report has to say so instead of guessing.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Missing the count does not end the matter. Goods leave traces in the records, and the auditor can often use them to work out what was there.\n\n**Observe a current count and reconcile it back.** The auditor counts now and reverses the movements since year-end: add back what was shipped, and subtract what was received. The result should match the year-end quantity. This needs reliable records for the period in between, and the auditor tests those records too.\n\n**Examine later sales.** If an item was bought before the count and shipped to a customer afterward, it existed on the count date. Documents for the purchase and the later sale support that. This works well for goods that sell quickly, and gives little help with slow ones.\n\nThe auditor then asks whether the evidence is **sufficient and appropriate**. If it is, the opinion can be unmodified. The report does not need to mention that the count was missed.\n\nIf it is not, the auditor has a **scope limitation**: the possible misstatement cannot be ruled out. The opinion is modified. If the possible effects are material but not pervasive, it is qualified. If they are both, the auditor disclaims an opinion.\n\nTwo wrong answers are tempting on the exam. One goes straight to a disclaimer without trying alternatives. The other relies on a written representation from management about the quantities.",
           "followups": [
-            "Which opinion follows a scope limitation?",
-            "Why does working backward need good records?",
-            "What if the auditor was hired in February?"
+            "What makes attendance impracticable in the first place?",
+            "Do these alternatives say anything about condition?",
+            "What makes the possible effects pervasive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. hires its auditor on January 25, after the December 31 count. Inventory is $2 million, and Cub keeps reliable perpetual records.\n\nThe auditor observes a count of one product line on February 1 and finds 700 units. January records, tested to receiving reports and shipping documents, show 300 units received and 450 shipped. Working back:\n\n700 + 450 - 300 = 850 units at December 31\n\nCub's year-end listing says 850. The auditor repeats this for other lines. Had Cub's January records been missing, nothing would connect the two dates, and the auditor would have to **modify the opinion**.",
+          "text": "Sloth Bear Co. hires its auditor on January 25, after its December 31 count. Inventory is $2,000,000, and the company keeps reliable perpetual records.\n\n1. **Count now.** On February 1, the auditor observes a count of one product line and finds 700 units.\n2. **Test the movements.** Since December 31, the records show 300 units received and 450 shipped. The auditor agrees these to receiving reports and shipping documents.\n3. **Work back.** 700 + 450 - 300 = **850 units** at December 31. Shipments are added because those units were still there at year-end. Receipts are subtracted because they were not.\n4. **Compare.** The year-end listing says 850. The auditor repeats this for other lines, with similar results.\n\nThe evidence is sufficient, and the opinion does not need to be modified for this.\n\n**Change one fact.** Sloth Bear's January receiving and shipping records were lost in a computer failure. The 700 units on February 1 are still a fact, but nothing connects them with December 31. If later sales do not help either, the auditor cannot tell whether the $2,000,000 is right, and has to **modify the opinion**.",
           "followups": [
-            "Why add shipments and subtract receipts here?",
-            "Would a qualified opinion or a disclaimer apply?",
-            "How would later sales support existence?"
+            "What if working back gave 760 units instead of 850?",
+            "Would the modified opinion be qualified or a disclaimer?",
+            "How would sales in January support existence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who missed the count can go wrong in either direction. One gives up too early and modifies an opinion that good alternative work would have supported, which can cost the client a loan for no reason. The other accepts the client's listing with a shrug and signs a clean report on inventory nobody checked.\n\nThe second is worse for readers, who have no hint that a large asset was taken on faith. Trying the alternatives, and then admitting it if they fall short, means that the report tells a lender how much was really verified.",
+          "text": "An auditor who missed the count can go wrong in two opposite ways, and both hurt somebody.\n\n**Giving up too early.** The auditor of Koala Co. was engaged in January and goes straight to a qualified opinion on $1,500,000 of inventory. Koala's records were good, and two days of work would have supported the balance. Koala's bank refuses to renew a loan because of the qualification. The company pays for a problem that did not exist.\n\n**Not doing enough.** The auditor of Kodiak Co. was engaged in January too. The auditor accepts the client's count sheets, performs no other work, and issues a clean opinion. The sheets include $700,000 of goods that had been sold in November.\n\n- **Inventory** is overstated by $700,000.\n- **Cost of sales** is understated by $700,000, so profit before tax is too high.\n- **An investor** reads an unmodified report and has no hint that a large asset was never tested.\n\nThe second mistake is worse, because the report itself misleads. In the first, readers are at least told something true about what the auditor knew.\n\nThe order in the standard avoids both. Try the alternatives first, honestly. Then say plainly in the opinion if they fell short. That way the report shows readers how much was really verified.",
           "followups": [
-            "How does the report describe the limitation?",
-            "What makes a possible misstatement pervasive?",
-            "Do alternatives also give evidence about condition?"
+            "How does the report describe a scope limitation?",
+            "What test would have found Kodiak's November sales?",
+            "When are both alternatives likely to fail?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.no-alternative-evidence.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "a1d63280709f",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Counting in November to describe December is like checking your fuel gauge in the morning to know how much is left at night. It works if you kept a good log of how far you drove, and if the day was short.\n\nThe log is the company's record of goods coming in and going out. If it is reliable, the November figure can be carried forward with confidence. The longer the wait, the more trips there are to get wrong. With a poor log or a long gap, the only safe answer is to count closer to the end.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An early count gives the quantity on the count date. The balance sheet needs the quantity on the last day of the year. Records of goods coming in and going out carry one to the other, so an early count can be no better than those records.\n\n**Effective controls** make the records trustworthy. If every receipt and shipment is recorded promptly and correctly, the auditor can start from the count, add what came in, subtract what went out, and rely on the answer. Where controls are weak, a perfect count tells the auditor little about year-end.\n\n**A short gap** limits what can go wrong. Fewer transactions means fewer chances for error or theft, and less for the auditor to test.\n\nThe two work together. The weaker the controls and the longer the gap, the more the auditor will want the count at or near year-end.\n\n**One requirement never drops out.** Whenever the count is early, AU-C 501 requires evidence that the changes between the two dates were properly recorded. The auditor vouches a sample of the purchases and shipments in the gap, tests cutoff at **both** ends, and investigates any difference between the rollforward and the year-end records.\n\nOn the exam, a choice that allows an early count simply because it is convenient, or that skips testing the gap because the count itself went well, is wrong.",
           "followups": [
-            "How does the auditor test the weeks in between?",
-            "What are cycle counts?",
-            "Why would a company want an early count?"
+            "How does a rollforward calculate year-end inventory?",
+            "How do cycle counts differ from one early count?",
+            "Which documents support shipments during the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-example.v2",
           "preset": "card-example",
-          "text": "Two clients ask to count on November 30 instead of December 31.\n\nBear Co.'s warehouse scans every box in and out, and the auditor has tested those controls and found them effective. The gap is one month. The auditor agrees, and plans to vouch December's receipts and shipments.\n\nKoala Co. updates its records when someone has time. Last year the count was off from the records by 11%. The auditor says no: even from a perfect November count, Koala's December records could not be trusted to carry the number to year-end. Koala's count takes place on **December 31**.",
+          "text": "Two clients ask to count on November 30 instead of December 31.\n\n1. **Bear Co.** scans every box in and out. The auditor has tested those controls and found them effective. The gap is one month. The auditor agrees to the date.\n2. **Work on Bear's gap.** The auditor vouches a sample of December's receipts and shipments and tests cutoff at November 30 and December 31. The rollforward gives $2,340,000, and the year-end records show $2,338,000. The $2,000 difference is trivial.\n3. **Koala Co.** updates its records when someone has time. Last year its count differed from the records by 11%. The auditor says no. Even from a perfect November count, Koala's December records could not be trusted to carry the number forward. Koala counts on **December 31**.\n\n**Change one fact.** Bear wants to count on August 31 instead. Its controls are just as good, but the gap is now four months, with four times as many transactions to go wrong and to test. The auditor will want a later date, or a good deal more work on the months in between.",
           "followups": [
-            "What if Koala offered to improve its controls?",
-            "What does the auditor vouch in Bear's December?",
-            "Is a September count ever acceptable?"
+            "What if Bear's difference had been $200,000?",
+            "What could Koala do to qualify next year?",
+            "Why test cutoff at November 30 as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "An early count is popular because it moves work out of the busiest weeks. The danger is that it leaves a stretch of time nobody observed, and a thief or a manager short of a target knows precisely how long it lasts.\n\nIf the auditor accepts it where records are weak, a perfect November count gives false comfort about a December number that was simply typed in. Stock stolen in between, or added on paper, goes straight into the balance sheet and profit. The two conditions limit how much can happen while no one is watching, and how well it was written down.",
+          "text": "Companies like an early count because it moves work out of the busiest weeks. It also leaves a stretch of time that nobody observed, and everyone at the company knows how long it lasts.\n\nSuppose Panda Industries counts on September 30 and finds $4,000,000 of inventory, correctly. Its receiving and shipping records are poor. The auditor attends the count, praises it, and accepts the year-end figure of $4,600,000 from the perpetual records.\n\nIn November, a warehouse manager stole goods costing $350,000. Nobody recorded the loss.\n\n- **Inventory** is overstated by $350,000, because the records still show the goods.\n- **Profit** before tax is overstated by $350,000, because the theft was never expensed.\n- **Panda's owners** learn of it at the next count, when the manager has left.\n\nThe September count was accurate. It was evidence about September, and the auditor used it as if it were evidence about December.\n\nThe two conditions are really two questions about the unwatched time: how well was it written down, and how much of it was there? If either answer is poor, moving the count closer to year-end costs far less than finding out afterward.",
           "followups": [
-            "What if the rollforward and the records disagree?",
-            "Does a fraud risk change the timing of the count?",
-            "How is cutoff tested at both dates?"
+            "How would a year-end count have exposed the theft?",
+            "Does a known fraud risk affect the timing of the count?",
+            "What control would have caught the missing goods sooner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.early-count-conditions.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "67c7c5f50017",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You know what was on the shelves on November 30. To know what was there on December 31, add what came in and take away what went out.\n\nThe one trap is the price tag. Inventory sits on the books at what the company paid. The sales figure is what customers paid, and that includes the company's profit. Taking $300,000 off the shelves would remove profit that was never there. With a 30% margin, only 70 cents of each sales dollar was the cost of goods that left.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A rollforward follows the goods from the count to year-end. Start with what was there, add what arrived, and subtract what left. The result, $490,000, is what the client's records **ought** to show at December 31.\n\n**Everything must be in the same unit: cost.** The count is priced at cost, and purchases are at cost. Sales are not. The $300,000 is what customers paid, and it includes the client's profit. A 30% gross margin means that 30 cents of each sales dollar is profit and 70 cents is the cost of the goods, so $210,000 left the shelves.\n\n**Margin is not markup.** Gross margin is a percentage of the **selling price**. If the question gave a 30% markup on cost, the cost would be $300,000 ÷ 1.30, a different number.\n\n**The figure is an expectation, not proof.** The auditor also vouches a sample of December's purchases and shipments to receiving reports, shipping documents, and invoices, and tests cutoff at both dates. If the client's records differ from $490,000 by a significant amount, the auditor investigates before accepting either number.\n\nThe margin itself needs support. It is usually an average, and if December's sales were mostly low-margin goods, the cost of what left would be higher than $210,000. That is a normal reason for a small difference.",
           "followups": [
-            "Where does the 30% gross margin come from?",
-            "How does the auditor test December's purchases?",
-            "What if the records show a different total?"
+            "What if the client's records show $560,000?",
+            "How does this differ from working back from a later count?",
+            "When is counting a month early acceptable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn sales into cost.** A 30% gross margin means cost is 70% of sales: 70% × $300,000 = $210,000.\n2. **Add December's purchases to the count.** These goods came in after November 30: $500,000 + $200,000 = $700,000.\n3. **Subtract the cost of the goods that left:** $700,000 - $210,000 = $490,000.\n\nYear-end inventory should be about **$490,000**. The usual slip is to subtract the sales themselves, which gives $400,000 and understates inventory by the $90,000 of gross profit (30% × $300,000). A quicker error to spot is using 30% as the cost, which gives $610,000.",
+          "text": "1. **Turn the sales into cost.** Inventory is carried at cost, so the goods that left must be too. With a 30% gross margin, cost is 100% - 30% = 70% of sales: $300,000 × 70% = $210,000.\n2. **Add December's purchases to the count.** These goods arrived after November 30: $500,000 + $200,000 = $700,000 available.\n3. **Subtract the cost of the goods shipped.** $700,000 - $210,000 = **$490,000**.\n4. **Check the direction.** Purchases of $200,000 were a little less than the $210,000 that left, so inventory should fall slightly from $500,000. It does.\n\nAn easy mistake is to subtract the sales themselves: $700,000 - $300,000 = $400,000. That is too low by $90,000, which is exactly the gross profit (30% × $300,000). Another slip is to use 30% as the cost: $300,000 × 30% = $90,000, and $700,000 - $90,000 = $610,000. Step 4 catches both, because neither answer is close to $500,000.",
           "followups": [
-            "What if 30% were the markup on cost?",
-            "What if perpetual records show $530,000?",
-            "How are goods in transit handled in this?"
+            "What if 30% were the markup on cost instead?",
+            "What if $20,000 of the purchases arrived on January 2?",
+            "How would I solve for sales if inventory were given?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters.v2",
+          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters.v3",
           "preset": "card-matters",
-          "text": "The $490,000 is what the client's own records ought to show. If they show $560,000, the auditor has a $70,000 question: goods invented, never received, or shipped but still listed, in a month nobody watched.\n\nSubtract sales instead of cost and the expected figure becomes $400,000. The auditor then either raises a false alarm of $90,000 against a correct balance, or explains the gap away and misses a real one hiding inside it. Owners and lenders lose the value of the check either way. The rollforward works only when each piece is measured at cost.",
+          "text": "The rollforward exists to catch what happened in the weeks when nobody was watching. It can do that only if the expected number is right.\n\nSuppose the client's records show $580,000 at year-end. The correct expectation is $490,000, so $90,000 needs an explanation. The cause is 300 cartons that were shipped in December and never taken off the books.\n\n**An auditor who does it correctly** sees the $90,000 difference, looks through December's shipping documents, and finds the cartons. Inventory and profit before tax were both overstated by $90,000.\n\n**An auditor who subtracts sales** expects $400,000. The difference looks like $180,000. The auditor realizes that half of it is the $90,000 of gross profit left in by mistake, and may then assume that the rest is \"margin too,\" and close the file.\n\n- **Inventory** stays overstated by $90,000.\n- **Cost of sales** stays understated by $90,000.\n- **A lender** advances money on goods that customers already have.\n\nAn error in the test hides an error in the books, because the auditor has one explanation ready and stops looking for a second. A careful expectation leaves nothing to explain away. If it is $490,000 and the books say $580,000, something is wrong with the books.",
           "followups": [
-            "What documents support December's shipments?",
-            "When is an early count a bad idea?",
-            "How reliable is one gross margin for all products?"
+            "Which documents would show the 300 cartons had left?",
+            "What size of difference would the auditor ignore?",
+            "Could the difference come from theft instead?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps": 1,
-        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters": 2
+        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps": 3,
+        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters": 3,
+        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "13a007658664",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When your things are in someone else's storage unit, there are two ways to check on them: ask the owner of the building, or go and look.\n\nThe auditor has the same choices. The warehouse can write back and say what it holds and in what state, which is useful because it is an outsider with no reason to shade the answer. Or the auditor can look for evidence directly, by watching the warehouse count, reading an outside report on how well it keeps track of goods, or examining the receipts it issued. The larger the amount, the more sense it makes to do both.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Goods in a public warehouse are still the client's inventory, so the auditor needs evidence of their **existence and condition**. The auditor cannot observe them at the client's own count, but the warehouse is an outsider, and that is useful.\n\n**Confirmation.** The auditor writes directly to the warehouse and asks for quantities and condition, and the reply comes straight back to the auditor. An independent custodian has no reason to shade the answer. The request should cover condition, not only quantity.\n\n**Inspection or other procedures.** These give evidence of a different kind:\n\n- **Attending the warehouse's count,** or arranging for another auditor to do so.\n- **Reviewing a SOC 1 report** on the warehouse's controls. It tells the auditor how reliable the warehouse's records are.\n- **Examining warehouse receipts,** which show what was delivered for storage.\n\n\"One or both\" is a judgment. The larger the balance, the less independent the custodian, or the weaker its controls, the more the auditor adds to the confirmation.\n\n**The trap.** The client's own printout of what is at the warehouse is not confirmation. Neither is a reply that comes through the client.\n\nA confirmation does not settle everything. It says little about value, and it may not mention that the goods are pledged to a lender. Those questions need their own evidence.",
           "followups": [
-            "What is a SOC 1 report?",
-            "When is a confirmation alone not enough?",
-            "What does a warehouse receipt show?"
+            "When is a confirmation not enough by itself?",
+            "What does a SOC 1 Type 2 report add?",
+            "How are pledged warehouse receipts tested?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. stores $2.5 million of freezers with Northern Storage, an independent public warehouse. The auditor writes directly to Northern, which replies: 5,000 units, of which 200 have crushed panels.\n\nThe quantity agrees with Polar's records, so existence is supported. The damage is news. Since $2.5 million is material, the auditor also reviews the SOC 1 report on Northern's inventory controls and finds no exceptions.\n\nAt $500 of cost each, the 200 damaged units are carried at 200 × $500 = **$100,000**. The auditor asks what they can be sold for and whether Polar needs a write-down.",
+          "text": "Polar Inc. stores 5,000 freezers that cost $500 each, 5,000 × $500 = $2,500,000, with Northern Storage, an independent public warehouse.\n\n1. **Confirm.** The auditor writes directly to Northern. The reply says 5,000 units, of which 200 have crushed panels.\n2. **Existence.** The quantity agrees with Polar's records.\n3. **Condition.** The damage is news. The 200 units are carried at 200 × $500 = $100,000. Polar can sell them for $180 each after costs, or $36,000. The auditor proposes a write-down of $100,000 - $36,000 = **$64,000**.\n4. **Add evidence.** Because $2,500,000 is material, the auditor also reads the SOC 1 report on Northern's inventory controls and finds no exceptions.\n\n**Change one fact.** Northern replies that it holds 4,600 units. Now 400 × $500 = $200,000 of inventory is unsupported. The auditor compares Northern's receiving and release records with Polar's. If 400 freezers were released to customers in December, Polar missed the shipments, and inventory is overstated by $200,000.",
           "followups": [
-            "Who should send the request to Northern?",
-            "What if Northern reports 4,600 units?",
-            "Would the auditor visit Northern as well?"
+            "What if the SOC 1 report had listed exceptions?",
+            "Who should mail the request to Northern?",
+            "What would Polar's sales records show about the 400 units?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-matters.v2",
           "preset": "card-matters",
-          "text": "Goods the company cannot show you are easy to exaggerate. \"It's at the warehouse\" ends many conversations, and a printout of warehouse stock prepared by the client is only the client's word.\n\nIf nobody asks the warehouse, inventory that was sold, spoiled, or never delivered can stay on the books at full cost. A bank that has lent against those goods holds a claim on an empty bay. Asking the right party, directly, is cheap. The confirmation also covers condition, which the client may have its own reasons for not mentioning.",
+          "text": "\"It is at the warehouse\" ends many conversations. Goods that nobody at the company can show you are easy to exaggerate, and the usual support is a printout from the client.\n\nSuppose Grizzly Inc. reports $3,200,000 of goods at an outside warehouse. The auditor asks for support and receives a neat schedule prepared by Grizzly's controller. It agrees with the ledger, and the auditor files it. The warehouse actually holds $2,300,000. The other goods were sold in October, and the shipments were never taken out of inventory.\n\n- **Inventory** is overstated by $3,200,000 - $2,300,000 = $900,000.\n- **Cost of sales** is understated by $900,000, and profit before tax is overstated by the same amount.\n- **A bank** that lends 60% against inventory has advanced $540,000 on goods that are gone.\n\nThe schedule was not evidence about the warehouse. It was a second copy of the ledger.\n\nOne letter to the warehouse would have brought back the true quantity in a week. It would also have reported damage, which the client might have had its own reasons for leaving out. The point of going to an outsider is that the outsider's answer can differ from the client's.",
           "followups": [
-            "What if the goods are pledged to a lender?",
-            "How do consigned goods differ from stored goods?",
-            "What if the warehouse does not reply?"
+            "What if the warehouse never replies?",
+            "What if the warehouse belongs to Grizzly's owner?",
+            "How would the auditor correct the October shipments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.inventory-in-a-warehouse.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "9469167ccfff",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A letter is only as good as the person who signs it. If the warehouse belongs to the client's brother-in-law, a note saying \"yes, it's all here\" is close to the client vouching for itself.\n\nSize matters for a different reason. If most of what the company owns is in one building, and one letter is all that supports it, a single wrong answer could sink the whole balance sheet. So when the custodian is not really independent, or the stakes are very high, the auditor goes beyond the letter and looks for other proof.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A confirmation is worth only as much as the independence and reliability of the party who signs it. In two situations one letter is not enough, for different reasons.\n\n**A related custodian.** If the client's owner controls the warehouse, the reply is close to the client vouching for itself. The paper says \"outside party,\" and the substance says otherwise. The weakness is in the **source**.\n\n**A large part of total assets.** The custodian may be perfectly independent, but if half of the balance sheet rests on one letter, a single wrong answer would misstate everything. The weakness is in **how much depends on it**.\n\n**What the auditor adds:**\n\n- Attending the custodian's count or inspecting the goods.\n- Reading a SOC 1 report or another auditor's report on its controls.\n- Examining the warehouse receipts.\n\n**The lender** comes in when the warehouse receipts are pledged. A lender that holds receipts as collateral has its own record of what is supposed to be there and what it has a claim on. Confirming with it tests the quantity from another side and supports the disclosure of the pledge.\n\nOn the exam, a fact such as \"the warehouse is owned by the client's president\" is there to rule out the choice that stops at confirmation.",
           "followups": [
-            "Which procedures would the auditor add?",
-            "How does the auditor learn that the parties are related?",
-            "Why would the auditor contact the lender?"
+            "How would the auditor discover that the parties are related?",
+            "What disclosure does the pledge require?",
+            "What makes a public warehouse a reliable source?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. keeps $6 million of grain, half of its total assets, in silos run by Prairie Storage. Prairie confirms the full quantity.\n\nThe auditor learns that Grizzly's president owns Prairie. Now both warning signs are present: a related custodian and a very large balance. The auditor visits, has the silos measured, and finds about $4.5 million of grain.\n\nGrizzly had also pledged the warehouse receipts for a loan. The bank, asked to confirm, holds receipts for $6 million. The letter from Prairie was worthless, and the **$1.5 million** shortfall came to light only because the auditor did more.",
+          "text": "Grizzly Inc. has total assets of $12,000,000. Half of it, $6,000,000, is grain in silos run by Prairie Storage.\n\n1. **The confirmation.** Prairie confirms the full $6,000,000.\n2. **The warning signs.** The auditor learns that Grizzly's president owns Prairie. The custodian is related, and the balance is 50% of total assets. Both conditions apply.\n3. **Do more.** The auditor visits and has a specialist measure the silos. They hold about $4,500,000 of grain.\n4. **Ask the lender.** Grizzly pledged the warehouse receipts for a loan. The bank confirms that it holds receipts for $6,000,000, so Prairie issued receipts for grain that is not there.\n5. **The shortfall.** $6,000,000 - $4,500,000 = **$1,500,000** overstated, with signs of fraud by the president.\n\n**Change one fact.** Prairie is an independent company with a good reputation, and the grain is worth $300,000, or 2.5% of total assets. Neither warning sign is present. Prairie's confirmation may be enough evidence of the quantity, and the auditor would not need to measure the silos.",
           "followups": [
-            "What would the auditor do about the shortfall?",
-            "Would a specialist be needed to measure grain?",
-            "What disclosures does a related custodian call for?"
+            "Who should be told about the president's involvement?",
+            "Why was a specialist needed to measure the grain?",
+            "What does the bank's collateral look like now?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-matters.v2",
           "preset": "card-matters",
-          "text": "Some of the largest inventory frauds were backed by signed confirmations, from storage companies that were in on it or careless. The letter was in the file, so the work looked done.\n\nWhen the goods turn out not to exist, lenders holding the warehouse receipts lose first, since their collateral was a piece of paper. The auditor then faces a hard question: why was a letter from the owner's own affiliate enough for half the balance sheet? Asking how independent the source is, before relying on it, is what makes a confirmation outside evidence at all.",
+          "text": "A signed confirmation makes a file look finished. That is its danger when the person who signed it is on the client's side.\n\nSuppose Kodiak Co. reports $8,000,000 of copper in a warehouse owned by its founder's cousin. The auditor sends a confirmation, receives a prompt reply for the full amount, and notes no exceptions. The relationship is mentioned in a file of board minutes that nobody connected with the warehouse. Only $3,000,000 of copper is there.\n\n- **Inventory** is overstated by $5,000,000.\n- **Profit** over the years in which the false goods were added is overstated by the same total.\n- **A bank** holding warehouse receipts for $8,000,000 lends $5,600,000 on them, against $3,000,000 of real copper.\n\nWhen Kodiak fails, the bank recovers $3,000,000 at most and loses $2,600,000 or more. It asks one question: why was a letter from the founder's cousin enough for the largest asset on the balance sheet?\n\nThe reply was signed, dated, and mailed directly to the auditor. Everything about its form was right. What counted was who sent it, and that was worth checking before the letter went out, not after the money was gone.",
           "followups": [
-            "What makes any confirmation reliable?",
-            "Can the same goods be pledged twice?",
-            "How does a SOC 1 report help here?"
+            "How could the auditor have connected the cousin to the warehouse?",
+            "Would a SOC 1 report on this warehouse have helped?",
+            "What other confirmations suffer from this weakness?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.confirmation-not-enough.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "175a16f77913",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Counting shows what is in the building. It does not show who owns it, and the two can differ in both directions.\n\nGoods the company sent to a shop to sell on its behalf are still the company's, even though they sit on someone else's shelves. Goods a supplier left with the company to sell are still the supplier's, even though they sit right here. So the first group must be added to what was counted, and the second kept apart so that no team tags it. Ownership decides, not location.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ownership decides what belongs in inventory, not location. In a consignment, the goods move to the seller's shop, but the owner stays the owner until a customer buys them.\n\n**Consigned out.** The client is the consignor. It sent its goods to a retailer to sell on its behalf. They are still the client's, even though nobody at its own count will see them. They are added at cost.\n\n**Consigned in.** The client is the consignee. It holds goods that belong to a supplier. They sit in the client's building, look like everything else, and must be **segregated and excluded**. The client owes nothing for them until they sell.\n\n**The risks run in opposite directions.** Forgetting goods consigned out understates inventory. Counting goods consigned in overstates it, and usually with no payable recorded to give the error away.\n\n**Evidence:**\n\n- For goods consigned out, the auditor confirms quantities with the retailer and reads the agreement.\n- For goods held for others, the auditor asks management, reads consignment agreements, and looks for goods set apart or labeled at the count.\n\nThe assertions are **rights** for goods held for others, and **completeness** for the client's own goods held elsewhere. An exam question may give a floor count and both kinds of consignment, and ask for the correct total.",
           "followups": [
-            "How would the auditor notice goods held for others?",
-            "How are goods out on consignment verified?",
-            "When does the consignor record the sale?"
+            "When does the consignor record revenue?",
+            "How does a count team keep consigned goods apart?",
+            "How do consigned goods differ from goods in transit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries counts $700,000 of goods in its own store on December 31. Two facts come up during the audit:\n\n- $60,000 of the goods counted are lamps held for Alder Design, a consignor.\n- Panda has $90,000 of its own rugs, at cost, on consignment with a hotel gift shop.\n\nThe lamps come out and the rugs go in: $700,000 - $60,000 + $90,000 = **$730,000**.\n\nThe auditor supports both changes. The agreement with Alder shows that Panda owes nothing until a lamp sells, and the gift shop confirms how many rugs it holds and on what terms.",
+          "text": "Panda Industries counts $700,000 of goods in its own store on December 31. Two facts come up in the audit.\n\n1. **Goods held for others.** $60,000 of the counted goods are lamps that belong to Koala Co. The agreement says that Panda owes nothing until a lamp sells. Take them out: $700,000 - $60,000 = $640,000.\n2. **Goods held by others.** Panda has rugs that cost $90,000 on consignment with a hotel gift shop. The shop confirms the quantity and the terms. Put them in: $640,000 + $90,000 = **$730,000**.\n3. **Effect.** Before the changes, inventory was understated by $730,000 - $700,000 = $30,000, although two errors much larger than that had been made.\n\n**Change one fact.** The gift shop confirms that it sold one third of the rugs in December. Panda no longer owns those, so only $60,000 of rugs goes in: $640,000 + $60,000 = $700,000. That equals the original count, by coincidence. Panda should also have recorded the sale, and the $30,000 cost of those rugs belongs in cost of sales.",
           "followups": [
-            "Should the lamps have been tagged at all?",
-            "What would happen to payables if the lamps were counted?",
-            "What if the gift shop had sold some rugs?"
+            "Should the lamps have been tagged at the count?",
+            "What if the gift shop did not reply to the auditor?",
+            "How would the $60,000 of lamps have affected profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-matters.v2",
           "preset": "card-matters",
-          "text": "A warehouse full of other people's goods can make a company look rich. Count them, and assets and profit both rise by the cost of things it never bought, with no bill to give the game away.\n\nThe other error is less exciting and just as real: goods out on consignment get forgotten, because nobody sees them on count day, and income is understated. The consignor who left its goods behind is also at risk, since the holder's lender may believe they are collateral. A team told only to \"count everything\" will get this wrong every time.",
+          "text": "A warehouse full of other people's goods makes a company look richer than it is. Nothing about the goods themselves gives it away.\n\nSuppose Bear Co. holds $480,000 of furniture for a supplier on consignment. The count team is told to \"count everything,\" and it does. The auditor's test counts agree with every tag, because the furniture is really there.\n\n- **Inventory** is overstated by $480,000.\n- **Cost of sales** is understated by $480,000, because no purchase was ever recorded for these goods.\n- **Profit** before tax is overstated by $480,000, and Bear pays a bonus on it.\n- **Bear's bank** believes that the furniture secures its loan. The supplier believes that the furniture is its own, and it is right.\n\nIf Bear fails, the bank and the supplier will argue over the same chairs.\n\nThe test counts could not have helped, since they prove existence, and existence was never in doubt. The question was whose furniture it was.\n\nThe opposite error is quieter. Goods sent out to a retailer are easy to forget because nobody sees them on count day, and leaving them out understates inventory and income. A question to management about consignments, asked before the count begins, addresses both.",
           "followups": [
-            "What should count instructions say about others' goods?",
-            "Which assertion is about ownership?",
-            "What clues show that goods belong to a consignor?"
+            "What clues suggest that goods belong to someone else?",
+            "What should count instructions say about consigned goods?",
+            "Which procedure tests ownership of inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.consignment-in-the-count.card-detail": 1
       }
     },
     {
@@ -570,37 +582,37 @@
       "hash": "1ea82901f28e",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A shelf of coats that cost $80 each is worth $80 each only if someone will pay at least that. Otherwise the company has already lost money, whether or not it admits it.\n\nBy the time of the audit, January's sales show what people actually paid. Subtract what it costs to finish and sell each coat, and you have what the company really gets. If that is less than cost, the value has to come down now. The other half of the test is making sure that the $80 is right, by looking at the supplier's bill.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Inventory should not be carried at more than the company will get for it. So the auditor needs two numbers, cost and net realizable value (NRV), and evidence for each.\n\n**Cost.** Vendor invoices support the unit cost of purchased goods, and the auditor checks that the costing method, such as FIFO or weighted average, was applied correctly. For manufactured goods, the auditor tests how material, labor, and overhead were built up.\n\n**Net realizable value.** NRV is the expected selling price less the costs to complete and sell. Sales after year-end are the best evidence, because real customers paid those prices. Costs to complete and sell include finishing work, commissions, and shipping.\n\nIf NRV is lower than cost, the difference is written off now. Waiting for the sale would put this year's loss in next year.\n\n**Watch these points:**\n\n- Use the price **net** of selling costs. An item sold for a little more than cost can still need a write-down.\n- Invoices show what was paid. They say nothing about what the goods will bring.\n- Companies on LIFO or the retail method use lower of cost or **market**, not NRV.\n\nOn the exam, vouching to vendor invoices goes with cost, and examining sales after year-end goes with NRV. Both serve the **valuation** assertion.",
           "followups": [
-            "What are costs to complete and sell?",
-            "What if there were no sales in January?",
-            "Which companies use lower of cost or market instead?"
+            "What if an item has no sales after year-end?",
+            "How do costs to complete apply to work in process?",
+            "How does the auditor find items worth testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. carries 1,000 patio heaters at $150 each. The auditor vouches the $150 to a vendor invoice, and it agrees.\n\nIn January Bear sold 80 heaters at $145, and paid a $15 commission on each. Net realizable value is $145 - $15 = $130, below the $150 cost.\n\nThe write-down is ($150 - $130) × 1,000 = **$20,000**, and the auditor proposes it for December 31. Management objects that the price cut came in January. But the heaters were already out of season and overstocked in December, so the later sales show what they were worth then.",
+          "text": "Bear Co. carries 1,000 patio heaters at $150 each, or $150,000.\n\n1. **Cost.** The auditor vouches the $150 to a vendor invoice. It agrees.\n2. **Selling price.** In January, Bear sold 80 heaters at $145.\n3. **Costs to sell.** Bear paid a $15 commission on each. NRV is $145 - $15 = $130.\n4. **Compare.** $130 is less than $150, so each heater is carried at $20 too much.\n5. **Write-down.** 1,000 × $20 = **$20,000** at December 31:\n\n```journal\nDr. Cost of goods sold[x] 20,000\nCr. Inventory[a] 20,000\n```\n\nManagement says that the price cut came in January. But the heaters were already out of season and overstocked in December, so the January price shows what they were worth then.\n\n**Change one fact.** January's price is $170. NRV is $170 - $15 = $155, which is above the $150 cost. No write-down is needed, and the heaters stay at $150. They are not raised to $155, because the rule takes the **lower** of the two.",
           "followups": [
-            "What entry records the $20,000?",
-            "What if the price fell because of a January event?",
-            "Can the write-down be reversed next year?"
+            "What if the price fell because of an event in January?",
+            "What if only 3 heaters sold in January?",
+            "Can Bear reverse the write-down if prices recover?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters.v2",
+          "id": "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters.v3",
           "preset": "card-matters",
-          "text": "Goods bought at a fair price can still be a bad asset, and invoices will never show it. An auditor who vouches costs and stops has confirmed what the company paid, not what it will get back.\n\nThe loss then stays hidden until the goods are sold, often next year, and lands on a different set of shareholders. Meanwhile a lender advances a percentage of a figure that no sale will reach. January's sales invoices are some of the cheapest evidence in the audit, and they show what customers paid, not what management hopes for.",
+          "text": "An invoice proves what the company paid. It cannot show that the money is already lost. An auditor who stops at the invoice has tested half of the valuation and may not notice which half.\n\nSuppose Koala Co. holds 4,000 tablets that cost $210 each, or $840,000. A new model came out in November. The auditor vouches the cost to invoices, finds no exceptions, and concludes that inventory is fairly valued. In January, Koala sells 1,500 tablets at $140, with $10 of selling costs each.\n\n- **NRV** is $140 - $10 = $130, so each tablet is overstated by $210 - $130 = $80.\n- **Inventory** is overstated by 4,000 × $80 = $320,000.\n- **Profit** before tax is overstated by $320,000 in the year when the loss happened.\n- **Next year's shareholders** absorb a loss that belonged to this year's.\n\nA lender that advances half of inventory has lent $160,000 against value that no sale will ever bring in.\n\nJanuary's sales invoices were sitting in Koala's files when the auditor was doing the work. They were free, they came from actual customers, and they would have raised the question in minutes. Later sales are among the few kinds of evidence that tell the auditor how a year-end estimate turned out.",
           "followups": [
-            "How does the auditor find goods that will not sell?",
-            "What is the risk with overhead in a slow year?",
-            "Who decides on the amount of the write-down?"
+            "Why did the auditor's invoice work find no exceptions?",
+            "How would the aging report have shown the tablet problem?",
+            "What journal entry would record the $320,000?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -608,8 +620,9 @@
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters": 2
+        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-matters": 3,
+        "aud-auditing-inventory-and-cost-of-sales.nrv-evidence.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "3ee7ff8f9941",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A phone case for a model nobody uses anymore looks brand new. Walk past it at the count and nothing seems wrong. The problem is in the market, not in the box.\n\nSo the auditor asks people who would know. The sales team knows what customers stopped ordering, and production knows which parts no longer fit anything. Then the auditor lets the data speak: what has not sold in a year, and which items would take three years to sell at the current pace? People may forget or soften the news. The reports do not.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Obsolescence is a problem in the market, and it often leaves no mark on the goods. A discontinued part in a sealed carton looks exactly like one that will sell tomorrow. The count can reveal dust and damage, but it cannot show that customers have moved on.\n\n**Inquiry** draws on what people know. Each group sees something different:\n\n- **Sales** knows what customers have stopped ordering and which prices are being cut.\n- **Production** knows which parts no longer fit anything.\n- **Management** knows which product lines will be dropped.\n\nAsking only the accounting department would miss most of this.\n\n**Aging and turnover reports** test what people say. Aging shows how long items have been held. Turnover shows how fast they sell. Data analytics can search the whole listing for items with no sales in the last year, or with several years of supply on hand.\n\nThe two support each other. People may forget, or soften the news, and data does not explain itself. An item with no recent sales might be obsolete, or might be a new product that has just arrived.\n\nFinding old stock is the first step. The auditor then evaluates whether the **reserve** or write-down brings it to net realizable value. The assertion is **valuation**. An auditor who relies on existence tests has shown that the goods are there, not that they are worth their cost.",
           "followups": [
-            "What does a falling inventory turnover suggest?",
-            "Why ask someone outside the accounting department?",
-            "How is the reserve for obsolete goods evaluated?"
+            "How does the auditor test a reserve for obsolete goods?",
+            "What does falling inventory turnover suggest?",
+            "How do later sales help value slow items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. makes baby monitors. At the count, 8,000 units of Model A sit in sealed cartons, clean and undamaged, at a cost of $240,000.\n\nThe auditor asks the production manager about them and hears that Model A was replaced in June. The turnover report shows only 90 sold since then. The sales director adds that stores want the new model only.\n\nObservation alone said that the units exist and are in good shape. The two extra procedures showed that they may be worth very little. The auditor asks management to estimate what 8,000 old monitors can bring in, and to **write them down** to that.",
+          "text": "Koala Co. holds 8,000 Model A baby monitors at $30 each, 8,000 × $30 = $240,000. At the count, they sit in sealed cartons, clean and undamaged.\n\n1. **Ask production.** Model A was replaced in June.\n2. **Ask sales.** Stores want only the new model. A discount chain might take the old ones at $9.\n3. **Read the turnover report.** Only 90 have sold since June. At 15 a month, 8,000 units would take more than 44 years to sell.\n4. **Estimate the value.** At $9 each less $1 for shipping, NRV is $8: 8,000 × $8 = $64,000.\n5. **Write down.** $240,000 - $64,000 = **$176,000**.\n\nObservation had shown that the monitors exist and are in good condition. Both were true, and neither was the point.\n\n**Change one fact.** The report shows that Model A sells 2,000 a month to hospitals, which prefer it to the new one, at $45. The stock would be gone in four months at a price above cost. It is an older model, not an obsolete one, and no write-down is needed.",
           "followups": [
-            "How would the auditor test management's estimate?",
-            "What if management says that sales will recover?",
-            "Which assertion does obsolescence affect?"
+            "How would the auditor check the $9 price?",
+            "What if management expects demand to recover?",
+            "Which other items should data analytics flag?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-matters.v2",
           "preset": "card-matters",
-          "text": "No one enjoys announcing that a warehouse of stock is worthless. The purchasing manager bought it, and the write-down hits this year's profit. So dead stock tends to stay on the books at full cost until someone from outside asks.\n\nIf the auditor relies on a walk-through, assets and income stay too high, year after year, and the eventual write-off arrives as a shock. Suppliers and lenders who judged the company by its large inventory find that it was large because nobody was buying. The aging report often shows this long before management says it.",
+          "text": "Nobody at a company enjoys saying that a warehouse of stock is worthless. Someone chose to buy it, and the write-down cuts this year's profit. So dead stock tends to stay at full cost until an outsider asks about it.\n\nSuppose Panda Industries carries $5,000,000 of inventory. The auditor observes the count and sees clean, well-stacked goods. The file says \"no obsolete items noted.\" Nobody asks the sales team or runs an aging report, which would have shown $1,100,000 of parts for machines that Panda stopped making two years ago. Their scrap value is $100,000.\n\n- **Inventory** is overstated by $1,100,000 - $100,000 = $1,000,000.\n- **Profit** has been too high for two years, and dividends were paid out of it.\n- **Suppliers** see a large inventory and take it as a sign of strength. It was large because nobody was buying.\n\nIn the third year, a new finance chief writes off the million dollars at once. The share price falls, and everyone asks why nobody saw it.\n\nThe sales manager had known since the day the machines were dropped, and would have said so if asked. Two questions and one report were enough. The count could not have shown it, however carefully it was done.",
           "followups": [
-            "How can data analytics flag slow items?",
-            "Do year-end sales prices help here as well?",
-            "What should the count team do with old goods?"
+            "Whom should the auditor ask besides the sales team?",
+            "How does the auditor treat a reserve that never changes?",
+            "Would the write-off correct earlier years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.finding-obsolete-inventory.card-detail": 1
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "a6be11798b9e",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Under FOB shipping point, the goods change hands when the truck pulls away from the seller. From that second they are yours, along with the bill, even though you cannot see them yet.\n\nA count finds only what is in the building, so goods on a truck are easily missed. If they are, two things are missing at once: something you own and something you owe. They match, so net assets come out right and nothing looks odd. That is why the auditor thinks in pairs. Find one side of a cutoff error, and the other side is never far away.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Shipping terms decide who owns goods on a truck. Under **FOB shipping point**, ownership passes when the seller hands the goods to the carrier. From then on, the buyer has an asset and owes for it, though nobody at the buyer's warehouse has seen the goods.\n\nA count covers only what is in the building, so goods in transit are easily missed. When they are, both sides of the purchase are missing: inventory and accounts payable are understated by the same amount.\n\n**Why the error is hard to notice.** Purchases and ending inventory are both too low by the same amount, so cost of sales and net income come out right. Net assets do too. Only the totals of assets and liabilities, and ratios built on them, are wrong.\n\n**Compare a one-sided error.** If the goods were counted but the bill was not recorded, inventory is right, payables are understated, and profit is **overstated**.\n\n**Under FOB destination,** the goods stay the seller's until they are delivered. A purchase in transit at year-end is then correctly left out of both accounts.\n\nTo test this, the auditor reads receiving reports and vendor invoices from the first days of January and looks at the shipping date and terms. On the exam, find the terms first, then the shipping date, then decide on both accounts together.",
           "followups": [
-            "What if the terms were FOB destination?",
-            "Does this error affect net income?",
-            "How does the auditor find goods in transit?"
+            "How does a sales cutoff error differ from this one?",
+            "Which documents show when the goods were shipped?",
+            "How does this error change the current ratio?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. counts its warehouse on December 31. On January 4 a delivery of tiles arrives with a $130,000 invoice, shipped by the supplier on December 28, FOB shipping point. Kodiak records it in January.\n\nThe tiles belonged to Kodiak from December 28. The auditor proposes, at year-end:\n\n```journal\nDr. Inventory[a] 130,000\nCr. Accounts payable[l] 130,000\n```\n\nIncome does not change. The current ratio does: with current assets of $800,000 and current liabilities of $400,000, it falls from 2.0 to $930,000 ÷ $530,000, or about **1.75**.",
+          "text": "Kodiak Co. counts its warehouse on December 31. On January 4, a delivery of tiles arrives with a $130,000 invoice. Kodiak records it in January.\n\n1. **Terms and date.** The bill of lading shows that the supplier shipped the tiles on December 28, FOB shipping point.\n2. **Ownership.** The tiles were Kodiak's from December 28, so they belong on the Year 1 balance sheet.\n3. **Correction at December 31.**\n\n```journal\nDr. Inventory[a] 130,000\nCr. Accounts payable[l] 130,000\n```\n\n4. **Effect.** Net income does not change. Current assets go from $800,000 to $930,000, and current liabilities from $400,000 to $530,000. The current ratio falls from 2.0 to $930,000 ÷ $530,000, or about 1.75.\n\n**Change one fact.** The terms are FOB destination. The supplier owned the tiles until January 4, so Kodiak was right to leave them out of both accounts, and no entry is needed. The December 28 shipping date no longer matters.",
           "followups": [
-            "What if the payable had been recorded but not the goods?",
-            "Which documents show the shipping date?",
-            "What if the tiles had been on a sale to a customer?"
+            "What if Kodiak had recorded the payable but not the tiles?",
+            "What if the tiles were still in transit on January 20?",
+            "How would freight on the tiles be treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters.v2",
+          "id": "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters.v3",
           "preset": "card-matters",
-          "text": "With both sides missing, profit is untouched, so this error raises no alarm and some would call it harmless. Lenders would not. Leaving out equal amounts of assets and debt makes a company look less indebted, and can lift a current ratio over a covenant's limit.\n\nA one-sided error is worse. If the goods get counted but the bill is not recorded, cost of sales is too low and profit too high by the full amount. An auditor who corrects one account and never asks about its partner can turn a harmless error into that one.",
+          "text": "Profit is untouched when both sides are missing, so nothing looks strange and some would call the error harmless. People who lend on the balance sheet would not agree.\n\nSuppose Polar Inc. has a loan that requires a current ratio of at least 1.5. Its books show current assets of $900,000 and current liabilities of $600,000, a ratio of exactly 1.5. A $300,000 purchase was shipped to it on December 30, FOB shipping point, and nobody recorded it.\n\n- **Correct ratio:** ($900,000 + $300,000) ÷ ($600,000 + $300,000) = 1.33. Polar has broken the covenant.\n- **Liabilities** are understated by $300,000, a third of what Polar really owes in the short term.\n- **The lender** does not know that it could act, and suppliers do not know that they should be careful.\n\nNow suppose the auditor finds the goods and corrects only one account, adding the inventory and forgetting the bill. The ratio becomes 2.0, and cost of sales falls by $300,000, so profit is overstated by $300,000. The correction has done more harm than the error.\n\nThat is why cutoff errors are treated in pairs. Whenever one side turns up, the auditor asks what the other side was and corrects both.",
           "followups": [
-            "Would FOB destination terms change the answer?",
-            "How do receiving report numbers help?",
-            "How does this error affect working capital?"
+            "What happens when a loan covenant is broken?",
+            "Which January documents would reveal this purchase?",
+            "What pair of accounts does a sales cutoff error affect?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters": 2
+        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-matters": 3,
+        "aud-auditing-inventory-and-cost-of-sales.transit-goods-cutoff.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "255ddc0c3758",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company spent money on goods. By year-end, each of those goods was either sold or is still on the shelf. Whatever is not on the shelf becomes cost of sales.\n\nSo if someone claims there is more on the shelf than there is, less is left over to count as sold. Cost falls and profit rises, with no change in what customers paid. When margins run steady for eleven months and leap in December, the month of the count, the shelf is the first place to look.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cost of sales is what is left over. The company starts with some goods, buys more, and whatever is not on the shelf at the end is treated as sold. If ending inventory is too high, less is left over, cost of sales is too low, and gross margin rises. Nothing about the actual sales has changed.\n\n**Why December points to inventory.** Most companies count and adjust inventory at year-end, so December is when a false count reaches the books. A real improvement, such as a price increase or a cheaper supplier, would usually appear when it happened and carry on afterward.\n\n**Other possibilities** need checking too:\n\n- Sales recorded early, with no cost recorded for them.\n- December purchases left out while the goods were counted.\n- A real change in prices or product mix.\n\nA margin jump is therefore a lead, not proof. The auditor compares margins by product line and by month with the prior year, budgets, and industry data to find where the jump comes from. Then the auditor goes back to the count, the listing, the prices, and the cutoff.\n\n**The direction to remember:** ending inventory up, cost of sales down, profit up. Beginning inventory works the other way. That is why this year's overstatement reverses next year, when the same goods become part of beginning inventory and raise cost of sales.",
           "followups": [
-            "What else could make margins jump?",
-            "What happens to next year's profit?",
-            "How would the auditor investigate the jump?"
+            "How does inventory turnover react to a false count?",
+            "What would a sudden drop in margin suggest?",
+            "What do unrecorded purchases do to gross margin?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s gross margin runs at 32% every month until December, when it hits 47%. Sales that month are $1,000,000.\n\nAt 32%, December's cost of sales should be 68% × $1,000,000 = $680,000. The books show $530,000. The gap is **$150,000**.\n\nPrices had not changed, and suppliers charged the same. The auditor goes back to the inventory listing and finds a line of $150,000 for goods \"at an outside warehouse\" that the count did not cover. The warehouse has never heard of Cub. Remove it, and ending inventory falls by $150,000, cost of sales rises by $150,000, and the margin returns to 32%.",
+          "text": "Sloth Bear Co.'s gross margin is 32% every month until December, when it is 47%. December sales are $1,000,000.\n\n1. **Expected cost.** At 32%, cost of sales should be 68% × $1,000,000 = $680,000.\n2. **Recorded cost.** At 47%, it is 53% × $1,000,000 = $530,000.\n3. **The gap.** $680,000 - $530,000 = **$150,000**.\n4. **Look for a real cause.** Prices did not change, and suppliers charged the same.\n5. **Look at inventory.** The final listing has a $150,000 line for goods \"at an outside warehouse\" that the count did not cover. The warehouse replies that it has never dealt with Sloth Bear.\n6. **Correct.** Ending inventory falls by $150,000, cost of sales rises by $150,000, and the margin returns to 32%.\n\n**Change one fact.** The warehouse confirms the goods. The auditor then finds that a $150,000 purchase received on December 20 was counted but never recorded. The gap has the same size and direction, but the missing piece is accounts payable. Inventory is right, and the entry debits cost of sales and credits the payable.",
           "followups": [
-            "Which assertion did the false line violate?",
-            "Would comparing by product line help more?",
-            "How does inventory turnover change here?"
+            "What if the jump came from only one product line?",
+            "What effect would the false line have on next year?",
+            "How material is $150,000 to Sloth Bear's profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-matters.v2",
           "preset": "card-matters",
-          "text": "A percentage that takes a minute to compute can expose what weeks of paperwork would not. Each false tag may look convincing alone, but together they have to show up somewhere, and the margin is where.\n\nIf nobody questions the jump, shareholders see a company that has suddenly become better at what it does, and managers are paid accordingly. The profit is only borrowed: this year's ending inventory is next year's beginning inventory, so the same amount turns into extra cost next year. The people holding shares by then are the ones who pay for it.",
+          "text": "False inventory can look convincing item by item. A made-up tag has a number, a description, and a price. But all the false tags together have to come out somewhere, and they come out in the margin.\n\nSuppose Grizzly Inc. has sales of $20,000,000 and a steady gross margin of 25%. This year it reports 29%, with the whole increase in December. The auditor notes \"improved product mix, per management\" and moves on.\n\n- **Gross profit** is reported at 29% × $20,000,000 = $5,800,000. At 25%, it would be $5,000,000.\n- **Ending inventory** is overstated by the difference, $800,000.\n- **Managers** receive bonuses, and an investor pays for a business that seems to have become better at what it does.\n- **Next year,** the false $800,000 is in beginning inventory and becomes extra cost. Grizzly must report a bad year, or add even more false goods to hide it.\n\nThat last step is how a small fraud becomes a large one.\n\nThe percentage took a minute to compute, and it was right. What failed was the follow-up. An explanation such as product mix can be tested by looking at the margin of each product line. If every line kept its old margin, the mix would have to have changed a great deal, and sales records would show it.",
           "followups": [
-            "Can overstated inventory also hide theft?",
-            "What does the auditor compare margins with?",
-            "Is an unexpected drop in margin worth checking?"
+            "How would the auditor test the product mix explanation?",
+            "Why must the fraud grow each year to stay hidden?",
+            "What should a comparison with industry data show?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.december-margin-jump.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "b2264c758179",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This year's profit depends on two counts, the one at the start and the one at the end. A new auditor was present for only one of them. If the starting count was wrong, this year's cost of sales is wrong as well, however good the ending count is.\n\nNobody can go back in time, so the auditor looks for traces. The last auditor may have watched that count and kept notes. The old count sheets may still exist. Or the auditor can count today and work backward through the year's purchases and sales to see whether the starting number holds up.",
+          "id": "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Cost of sales uses two inventory balances: the one at the start of the year and the one at the end. A new auditor observed only the second. If the first was wrong, this year's cost of sales and net income are wrong by the same amount, so AU-C 510 requires evidence about opening balances.\n\n**The three procedures** look at the opening number from different sides:\n\n1. **The predecessor's working papers.** If another auditor audited last year, the papers show how the count was observed and what problems came up.\n2. **The records behind the balance.** Old count sheets and cost records show how the number was built.\n3. **Working back from a current count.** The auditor counts now, then reverses the year's purchases and sales. This needs reliable perpetual records.\n\n**The direction of the error.** Overstated opening inventory **overstates** cost of sales and understates income. That is the opposite of ending inventory.\n\n**If the evidence falls short,** the problem is limited. The year-end balance sheet rests on the count that the auditor did observe. Opening inventory affects the results of operations and cash flows. So the auditor can express an unmodified opinion on financial position, and a qualified opinion on operations and cash flows if the possible effects are material but not pervasive. If they are pervasive, the auditor disclaims an opinion on those statements instead.",
           "followups": [
-            "What if none of these gives enough evidence?",
-            "Why isn't the balance sheet affected?",
-            "Does the client have to let the auditors talk?"
+            "What if last year's statements were never audited?",
+            "Why does opening inventory affect the cash flow statement?",
+            "Can one procedure be enough by itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-example.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "A new auditor takes on Bear Co. for Year 2. Opening inventory was $900,000, and Bear is private with good perpetual records.\n\nThe auditor reads the previous firm's working papers, which show test counts and one unresolved question about a $70,000 bin of valves. The auditor then observes a current count of the valves and works back through the year's purchases and sales. The records lead to an opening quantity worth only **$20,000**.\n\nOpening inventory was overstated by $50,000, so Year 2's cost of sales is too high by $50,000 and its income too low. The old working papers raised the question, and the current count answered it.",
+          "text": "A new auditor takes on Bear Co. for Year 2. Opening inventory was $900,000. Another firm audited Year 1, and Bear has good perpetual records.\n\n1. **Predecessor's papers.** They show satisfactory test counts and one unresolved question, about a bin of valves carried at $70,000.\n2. **Old records.** The Year 1 count sheet for the valves has a quantity written over in different ink.\n3. **Current count.** The auditor observes a count of the valves and works back through the year's purchases and sales. The opening quantity comes to only $20,000.\n4. **Conclusion.** Opening inventory was overstated by $70,000 - $20,000 = **$50,000**. Year 2's cost of sales is too high by $50,000, and its income before tax is too low by $50,000. The error belongs to Year 1.\n\n**Change one fact.** The predecessor's papers have no open questions, but Bear's count sheets for Year 1 are lost and its perpetual records are unreliable. The auditor has only the first procedure left. If the papers give enough evidence on the $900,000, that can still do. If not, the auditor modifies the opinion on operations and cash flows, not on the balance sheet.",
           "followups": [
-            "How would Bear correct the Year 1 error?",
-            "What if there had been no Year 1 auditor?",
-            "What if the predecessor's papers are not available?"
+            "How would Bear correct the $50,000 error?",
+            "What if there had been no auditor in Year 1?",
+            "Why is Year 2's ending inventory not in doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "A new auditor can do excellent work on December 31 and still sign off on a wrong profit. An overstated opening balance pushes last year's mistake into this year's cost, and a company that overstated inventory last year may be pleased to let the new firm sort it out in silence.\n\nOwners comparing the two years then see a decline that never happened, or a recovery that never happened. If the evidence cannot be found, the auditor has to limit the opinion on income and cash flows, which a lender will notice. Starting the work early, with the predecessor's files, avoids that surprise.",
+          "text": "A new auditor can do excellent work on December 31 and still sign off on a wrong profit, because last year's mistake arrives through the opening balance.\n\nSuppose Koala Co. overstated its Year 1 inventory by $600,000. It changes auditors. The new firm observes the Year 2 count, finds it accurate, and accepts the opening balance because \"it was in last year's statements.\"\n\n- **Year 1 profit,** already published, was too high by $600,000.\n- **Year 2 cost of sales** is too high by $600,000, so Year 2 profit is too low by that amount: $400,000 instead of $1,000,000.\n- **Shareholders** see profit collapse from Year 1 to Year 2, and one of them sells at a low price.\n- **The real story** is a steady business and a false first year.\n\nThe Year 2 balance sheet is right. A reader who checked only that page would find no fault, which is why the error can pass unnoticed.\n\nThe new auditor is not expected to repeat last year's audit. An afternoon with the predecessor's papers might have been enough to raise the question. If no evidence can be found, saying so in the opinion on operations and cash flows at least warns readers which numbers they should not lean on.",
           "followups": [
-            "Which opinions can be split between statements?",
-            "Who gives permission to see the predecessor's papers?",
-            "Do other opening balances need testing too?"
+            "Which opinion covers the balance sheet in that case?",
+            "What would make the possible effects pervasive?",
+            "Do other opening balances matter as much as inventory?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-example": 2,
+        "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-matters": 2,
+        "aud-auditing-inventory-and-cost-of-sales.opening-inventory-evidence.card-detail": 1
       }
     }
   ]

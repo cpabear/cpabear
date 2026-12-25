@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00482.mcq-steps.v1",
+      "id": "MCQ-REG-00482.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the itemized deductions back.** $740,000 + $80,000 = $820,000.\n2. **Find the excess over the bracket start.** $820,000 - $768,700 = $51,300.\n3. **Take the lesser.** Compare $51,300 with the $80,000 of itemized deductions: $51,300 is smaller.\n4. **Apply 2/37.** 2/37 × $51,300 = $2,772.97, or $2,773.\n\nThe answer is $2,773. Their itemized deductions after the limit are $80,000 - $2,773 = $77,227. On the exam, use the itemized deductions after the SALT cap and the charitable floor, and remember that the taxable income in the test is the figure before this limit.",
+      "text": "1. **Income before the deductions.** The limit is aimed at deductions that offset income in the 37% bracket. To see how much income that is, add the deductions back: $740,000 + $80,000 = $820,000.\n2. **Amount in the 37% bracket.** $820,000 - $768,700 = $51,300.\n3. **Base for the reduction.** Take the lesser of the $80,000 of deductions or the $51,300. Only $51,300 of the deductions saved tax at 37%, so that is the base.\n4. **Reduction.** 2/37 × $51,300 = **$2,773**. This leaves each of those dollars saving about 35 cents of tax instead of 37.\n5. **Order.** This limit comes last. The $80,000 is already after the SALT cap and the charitable floor, so it needs no further change.\n\nThe most common slip is to compare taxable income of $740,000 with the bracket start and answer $0. Another is to apply 2/37 to all $80,000 of deductions, which gives $4,324. Taking 2% instead of 2/37 gives $1,026.",
       "followups": [
         "What is their taxable income after the limit?",
         "What if their taxable income were $760,000?",
         "What if their itemized deductions were $40,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00482.mcq-explain-choices": 1,
     "MCQ-REG-00482.mcq-concept": 1,
-    "MCQ-REG-00482.mcq-steps": 1
+    "MCQ-REG-00482.mcq-steps": 2
   }
 }

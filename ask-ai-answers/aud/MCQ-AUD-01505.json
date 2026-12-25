@@ -3,32 +3,32 @@
   "hash": "97addda3dc75",
   "answers": [
     {
-      "id": "MCQ-AUD-01505.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01505.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Test three of the controls in each of the next three audits.\" Unchanged controls must be tested at least once every third audit, and some controls should be tested in each audit.\n\n**Test none of the nine controls again until one of them has changed.** Prior-audit evidence does not last forever, even for unchanged controls.\n\n**Test all nine controls in the Year 5 audit and none before then.** Years 2, 3, and 4 would be three audits in a row without testing.\n\n**Test all nine controls in the Year 4 audit and none before then.** This meets the every-third-audit rule, but leaves Years 2 and 3 with no testing.\n\n**Test three of the controls in each of the next three audits.** This is the answer. No control goes more than two audits untested, and every audit includes testing.",
+      "text": "The answer is to test three of the controls in each of the next three audits. AU-C 330 sets two limits on using prior-audit evidence about unchanged controls: each must be tested at least once in every third audit, and some controls should be tested in each audit.\n\n**Test none of the nine controls again until one of them has changed.** This stops at the first condition. Confirming that a control has not changed is what lets the auditor use prior-audit evidence at all, but that evidence does not last forever. An unchanged control must still be tested at least once in every third audit.\n\n**Test all nine controls in the Year 5 audit and none before then.** This relies on the Year 1 tests in the Year 2, Year 3, and Year 4 audits, three audits in a row without testing. After a test, an unchanged control may go untested only in the next two audits.\n\n**Test all nine controls in the Year 4 audit and none before then.** This meets the every-third-audit rule for each control, but it puts all the testing in one year, with no testing in the two audits before it. AU-C 330 says the auditor should test some controls in each audit to avoid exactly that pattern.\n\n**Test three of the controls in each of the next three audits.** This is the answer. Each control is tested in the Year 2, Year 3, or Year 4 audit, so none goes more than two audits without a test, and every audit includes some testing.\n\n| Plan | At least every third audit? | Some in each audit? |\n|---|---|---|\n| None until a change | No | No |\n| All nine in Year 5 | No | No |\n| All nine in Year 4 | Yes | No |\n| Three in each of Years 2 to 4 | Yes | Yes |",
       "followups": [
         "What if one control addressed a significant risk?",
         "How does the auditor confirm a control has not changed?",
         "How would this work in an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01505.mcq-concept.v3",
+      "id": "MCQ-AUD-01505.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A nonissuer's auditor may use prior-audit evidence about a control, within limits:\n\n- Confirm each audit, through inquiry combined with observation or inspection, that the control has not changed. Test a changed control now.\n- Test an unchanged control at least once every third audit.\n- Test some controls in each audit.\n- Test controls over significant risks every period.\n\nSpreading Bear's nine controls, three a year, meets these. PCAOB audits of issuers allow no rotation.\n\nSee [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
+      "text": "The question tests when the auditor of a nonissuer may use evidence about controls from earlier audits.\n\nIn plain English: if a control has not changed since the auditor last tested it, that test still says something about this year. AU-C 330 lets the auditor lean on the earlier evidence for a while, but not indefinitely, and not in a way that leaves whole audits with no control testing.\n\nThe rule under AU-C 330:\n\n- The auditor may use prior-audit evidence only after confirming, through inquiry combined with observation or inspection, that the control has not changed. A changed control is tested in the current audit.\n- An unchanged control must be tested at least once in every third audit.\n- The auditor should test some controls in each audit.\n- Controls that address a significant risk are tested in the current period.\n\nPCAOB standards have no such rotation: in an issuer audit, the auditor obtains evidence each year about the controls it relies on.\n\nApplied to Bear: all nine controls were tested in Year 1, none addresses a significant risk, and each is expected to be unchanged. Testing three controls in each of the Year 2, Year 3, and Year 4 audits means no control goes more than two audits without a test, and every audit includes some testing. Putting all nine in Year 4 satisfies the first limit but not the second.\n\nSee [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
       "followups": [
         "Why should some controls be tested in every audit?",
         "What happens if one of the controls changes in Year 3?",
         "Can inquiry alone show that a control has not changed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01505.mcq-explain-choices": 3,
-    "MCQ-AUD-01505.mcq-concept": 3
+    "MCQ-AUD-01505.mcq-explain-choices": 4,
+    "MCQ-AUD-01505.mcq-concept": 4
   }
 }

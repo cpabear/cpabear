@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01567.mcq-concept.v2",
+      "id": "MCQ-BAR-01567.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each subsidiary's statements must be expressed in dollars before consolidating. How depends on its functional currency.\n\n- **Local currency:** statements are **translated** at current rates, and the adjustment goes to other comprehensive income.\n- **Parent's currency, or a highly inflationary economy:** statements are **remeasured**, and the gain or loss goes to net income.\n\nKodiak is translated and Panda is remeasured, so only Panda's loss reaches net income. See [Foreign Subsidiaries](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#foreign-subsidiaries).",
+      "text": "The question tests how a foreign subsidiary's statements are brought into the parent's reporting currency, and where the resulting adjustment goes.\n\nThe idea: before consolidating, Bear must express each subsidiary's statements in dollars. A subsidiary that runs its own business in its own currency keeps its translation adjustment out of net income, because exchange rate changes do not change what it earns in that currency. A subsidiary in a highly inflationary economy is different: its local currency is too unstable to measure results, so its statements are remeasured, and the gains and losses go straight to net income.\n\nThe rule: when the functional currency is the local currency, the statements are **translated** at current rates, and the translation adjustment goes to other comprehensive income. When the functional currency is the parent's currency, or the economy is highly inflationary, they are **remeasured**, and the gain or loss goes to net income. Translation comes before the intercompany eliminations, and any noncontrolling interest shares in the translation adjustment.\n\nApplied here: Kodiak's functional currency is the euro, so its $60,000 gain goes to other comprehensive income. Panda is in a highly inflationary economy, so its $40,000 loss goes to net income. Consolidated net income is $1,000,000 + $300,000 + $200,000 - $40,000 = $1,460,000, and consolidated comprehensive income adds the $60,000, for $1,520,000.\n\nSee [Foreign Subsidiaries](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#foreign-subsidiaries).",
       "followups": [
         "How does remeasurement differ from translation in practice?",
         "When is the cumulative translation adjustment moved into net income?",
         "Does the noncontrolling interest share in translation adjustments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01567.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01567.mcq-explain-choices": 1,
-    "MCQ-BAR-01567.mcq-concept": 2,
+    "MCQ-BAR-01567.mcq-concept": 3,
     "MCQ-BAR-01567.mcq-steps": 1
   }
 }

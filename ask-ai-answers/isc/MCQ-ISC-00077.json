@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00077.mcq-concept.v2",
+      "id": "MCQ-ISC-00077.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A recovery plan is only as good as its fit with the organization today. To judge one, ask whether it:\n\n- covers all critical functions and systems\n- assigns specific people to recovery tasks\n- has a communication protocol\n- is updated when systems or staff change\n- has been tested\n\nPolar's plan names a team and a way to communicate, but it predates the cloud move. A test would likely have exposed that. The revised plan should also cover failure of the main cloud provider, since ignoring it is a design deficiency.\n\nSee [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery).",
+      "text": "This question tests how to evaluate a business continuity or disaster recovery plan.\n\nThe idea: a plan is only as good as its fit with the organization as it is today. The chapter gives a checklist for judging either plan, and Polar's plan can be run through it:\n\n| Question | Polar's plan |\n|---|---|\n| Does it cover all critical functions and systems? | Yes, the ERP system is in it |\n| Does it assign specific people to specific recovery tasks? | Yes, it names the recovery team |\n| Does it include a communication protocol? | Yes, for employees and customers |\n| Is it updated when systems or personnel change? | No, it predates the move to the cloud |\n| Has it been tested? | Not stated, but a test would have exposed the gap |\n\nPolar's plan passes the first three, yet it still lists steps for restoring old servers from tape. After the ERP system moved to a cloud provider, those steps restore nothing Polar actually runs. A plan that has not been kept current gives the same false comfort as an untested one: it looks complete on paper and fails when it is used.\n\nThe revision should also plan for the new risk. The chapter notes that a disaster recovery plan that ignores the failure of the primary cloud provider is a design deficiency. See [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery).",
       "followups": [
         "When should a recovery plan be revised?",
         "Which kind of test suits a newly revised plan?",
         "Does the continuity plan need revising too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00077.mcq-explain-choices": 1,
-    "MCQ-ISC-00077.mcq-concept": 2,
+    "MCQ-ISC-00077.mcq-concept": 3,
     "MCQ-ISC-00077.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "fc872180f24c",
   "answers": [
     {
-      "id": "TBS-FAR-00070.tbs-concept.v2",
+      "id": "TBS-FAR-00070.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A subsequent event adjusts the year-end statements only if it gives evidence about a condition that existed at the balance sheet date.\n\n- **Recognized.** A condition that existed at year-end changes the amounts.\n- **Nonrecognized.** A condition that arose afterward is disclosed, not recorded.\n- **Stock splits.** Shares and per-share amounts are restated, even though the split is later.\n- **Period.** An SEC filer evaluates through the date of issuance.\n- **Reissue.** Later events are not recognized unless GAAP or a regulator requires it.\n\nVossberg's events each need their dates and causes checked. See [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
+      "text": "What a company learns after year-end can correct its picture of year-end, or it can be about the new year. Only the first kind changes the year-end amounts. To tell them apart, find the cause behind the event and ask whether it was in place on the balance sheet date.\n\n- **Recognized.** Later evidence about an existing condition is used in the estimate. The price that goods fetch in January can show what they were worth in December, if the reason for the price was already there. Net realizable value is that price less the costs to sell.\n- **Nonrecognized.** If the cause arose later, the event is a fact of the new year. The amounts stay as they are, and the event is disclosed with an estimate of its effect.\n- **Stock splits.** A split adds shares and brings in no resources, so per-share amounts on the old count would no longer compare with later ones. For that reason, shares and earnings per share are restated for every period presented when the split comes before the statements are issued.\n- **Evaluation period.** It runs to the issue date for an SEC filer, and to the date the statements are available to be issued for most others. The kind of company also decides whether that date must be disclosed.\n- **Reissued statements.** Including old statements in a new filing does not reopen their estimates for what has happened since, unless GAAP or a regulator requires it.\n\nFor Vossberg, set each event's date against the filing date, then look for its cause. Also check what is already in the ledger for it. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
       "followups": [
-        "What must be disclosed about a nonrecognized event?",
-        "When are statements available to be issued?",
-        "Why is a stock split applied retroactively?"
+        "When are financial statements available to be issued?",
+        "How is a tax settlement after year-end reported?",
+        "When would a company present pro forma data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00070.tbs-steps.v2",
+      "id": "TBS-FAR-00070.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Evaluation date (B2).** As an SEC filer, Vossberg uses March 2, Year 3, when the statements are issued in the Form 10-K.\n2. **Date disclosure (B3).** SEC filers are exempt, so it need not disclose the date through which it evaluated subsequent events.\n3. **Court ruling in S-3 (B4).** It came after issuance, so it is Not recognized; disclosed if needed to keep the statements from being misleading.\n4. **VS-7 and rebate (second table, B2, B3).** The competitor's cheaper model came out in November, Year 2, and the rebate is on Year 2 purchases. Both reflect year-end conditions, so choose Recognized: adjust Year 2 amounts.\n5. **Notes and Brennock (second table, B4, B6).** Borrowing and the flood arose later: Nonrecognized: disclose without adjusting Year 2 amounts.\n6. **Split and Sedgefield (second table, B5, B7).** For the split, restate share and per-share amounts retroactively, and disclose. Sedgefield came after March 2, so it is Neither recognized nor disclosed in the Year 2 statements.\n7. **Write-down (third table, B2; entry 1).** Net realizable value is the price less the commission: $780 - $30 = $750. That is $900 - $750 = $150 below cost, so the write-down is 2,000 × $150 = $300,000. Debit Cost of goods sold and credit Inventory for $300,000.\n8. **Rebates (third table, B3; entry 2).** The report fixes $162,000, so add $22,000 to the $140,000. Debit Sales revenue and credit Accrued customer rebates for $22,000.\n9. **EPS (third table, B4).** After tax, the adjustments are ($300,000 + $22,000) × 75% = $241,500. Income is $8,641,500 - $241,500 = $8,400,000. The split doubles the 3,000,000 shares to 6,000,000, so EPS is $8,400,000 ÷ 6,000,000 = $1.40.\n10. **Brennock entry (entry 3).** The flood came after year-end, so the answer is No entry required.",
+      "text": "1. **Evaluation date (first table, B2).** Vossberg is an SEC filer, so it looks through **March 2, Year 3, when the statements are issued in the Form 10-K**. The February 24 approval date is the test for a company that is not an SEC filer.\n2. **Disclosing the date (B3).** SEC filers are exempt: **It need not disclose the date through which it evaluated subsequent events**.\n3. **Court ruling (B4).** It came on April 14, after the statements were first issued. Reissuing them in May does not reopen Year 2, and calling the loss reasonably possible was a fair judgment then, not an error: **Not recognized; disclosed if needed to keep the statements from being misleading**.\n4. **VS-7 and Northpass (second table, B2 and B3).** The competitor's model came out in November, Year 2, and the rebate is on Year 2 purchases. Both conditions existed at year-end: **Recognized: adjust Year 2 amounts**.\n5. **Senior notes and Brennock (B4 and B6).** The borrowing is new. Brennock paid on time all year and failed because of a flood in February. For both: **Nonrecognized: disclose without adjusting Year 2 amounts**.\n6. **Split and Sedgefield (B5 and B7).** The split came before March 2: **Restate share and per-share amounts retroactively, and disclose**. The March 9 agreement came after it: **Neither recognized nor disclosed in the Year 2 statements**.\n7. **Write-down (third table, B2, and entry 1).** Net realizable value is $780 - $30 = $750, below the $900 cost. All 2,000 units on hand lost value, not only the 1,200 sold: 2,000 × ($900 - $750) = **$300,000**.\n\n```journal\nDr. Cost of goods sold[x] 300,000\nCr. Inventory[a] 300,000\n```\n\n8. **Rebates (third table, B3, and entry 2).** The report fixes the liability at **$162,000**. Record only the increase, $162,000 - $140,000 = $22,000. A volume rebate lowers the price the customer pays, so it reduces revenue.\n\n```journal\nDr. Sales revenue[r] 22,000\nCr. Accrued customer rebates[l] 22,000\n```\n\n9. **Basic EPS (third table, B4).** The two entries lower pretax income by $300,000 + $22,000 = $322,000. After tax at 25%, that is $322,000 × 75% = $241,500. Net income is $8,641,500 - $241,500 = $8,400,000. The split makes the shares 3,000,000 × 2 = 6,000,000, and $8,400,000 ÷ 6,000,000 = **$1.40**. On the old count it would be $2.80.\n10. **Brennock's balance (entry 3).** **No entry required**. The receivable was sound on December 31, so the credit loss belongs to Year 3.",
       "followups": [
-        "How would the date disclosure differ for a private company?",
-        "Why does the rebate reduce revenue?",
-        "Why is the Brennock loss disclosed?"
+        "What if Vossberg were not an SEC filer?",
+        "What if a Year 2 fraud were discovered in February?",
+        "What if Vossberg had declared a cash dividend in February?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00070.tbs-exhibits.v2",
+      "id": "TBS-FAR-00070.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Reporting Calendar.** Use it to choose the evaluation date and what Vossberg discloses about that date. The May filing matters for how the court ruling is treated in the reissued statements.\n\n**Controller's Log of Events.** For each event, ask whether its cause existed on December 31, Year 2, and whether it came before the statements went out. The January sale and rebate items also supply numbers for the inventory and rebate amounts. The Brennock entry supplies the facts for entry 3. Decide whether the split changes the shares used for EPS.\n\n**Year 2 Ledger Data.** Use the units, FIFO cost, accrued rebate, net income, shares and tax rate for the amounts and entries. The year-end stock price is not needed.",
+      "text": "**Reporting Calendar.** This is for the first table, and for deciding which events come too late.\n\n- **February 24 and March 2.** One is the approval and the other is the filing. The task says what kind of company Vossberg is, which tells you which date ends the evaluation period.\n- **May 18.** This filing includes statements that were already issued. Keep it for the question about the court ruling.\n- **February 10.** A draft is neither approved nor issued.\n\n**Controller's Log of Events.** Each line but the last is a row of the second table. For each, compare its date with the end of the evaluation period, then look for the cause.\n\n- **January 18.** Find out why the price was cut and when that reason arose. Use both the price and the commission, and decide whether to count the units sold or the units on hand.\n- **January 25.** Ask which year's purchases the rebate is for.\n- **February 5 and March 9.** Check each date against the evaluation period before you think about the transaction itself.\n- **February 20.** Ask what a split does to the number of shares and to net income.\n- **February 27.** Look for how Brennock paid during Year 2 and what made it fail. Then decide what that means for its balance at December 31.\n- **April 14.** This one is in the first table. Compare its date with both filings.\n\n**Year 2 Ledger Data.** These are the amounts before any adjustment.\n\n- **VS-7 units and FIFO cost.** Compare the cost with what a unit brings in after selling costs.\n- **Accrued rebates.** Compare this with the final report, and remember that part is already on the books.\n- **Net income, tax rate, and shares.** Adjust income for your entries, after tax, before you divide. Ask whether the share count still holds.\n- **The closing stock price.** It changes no answer.",
       "followups": [
-        "How long must an SEC filer evaluate events?",
-        "What is net realizable value?",
-        "How is basic EPS computed after a split?"
+        "What are revised financial statements?",
+        "How is a major lease signed in January treated?",
+        "How is a January plan to sell a building treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00070.tbs-concept": 2,
-    "TBS-FAR-00070.tbs-steps": 2,
-    "TBS-FAR-00070.tbs-exhibits": 2
+    "TBS-FAR-00070.tbs-concept": 3,
+    "TBS-FAR-00070.tbs-steps": 3,
+    "TBS-FAR-00070.tbs-exhibits": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00491.mcq-concept.v2",
+      "id": "MCQ-REG-00491.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Self-employed people get adjustments that mirror employer benefits, and anyone with qualifying coverage may deduct HSA contributions. All reduce AGI whether or not Dana itemizes.\n\n- **Half of SE tax:** $14,130 ÷ 2 = $7,065.\n- **Health insurance premiums:** all $6,000, up to net SE income, for months with no employer plan available. People who are not self-employed generally can only itemize premiums they pay.\n- **HSA:** $4,400, the self-only limit.\n\nTotal: $17,465. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
+      "text": "Self-employed taxpayers get adjustments that mirror benefits an employer would otherwise provide, and an HSA deduction is open to anyone with qualifying coverage. All three of Dana's items are above the line, so they reduce AGI whether or not she itemizes.\n\n| Item | Rule | Dana's amount |\n|---|---|---:|\n| One-half of SE tax | 50% of the SE tax on Schedule SE | $14,130 ÷ 2 = $7,065 |\n| Self-employed health insurance | 100% of premiums, up to the business's net SE income; not for months eligible for an employer-subsidized plan | $6,000 |\n| HSA contribution | Up to the indexed limit, for someone covered by an HDHP and no other health coverage | $4,400 |\n| Total adjustments | | $17,465 |\n\nThe premiums are the item most often put in the wrong place. Premiums an individual pays with after-tax dollars are an itemized medical expense, subject to the 7.5%-of-AGI floor. A self-employed individual instead deducts them in full as an adjustment. Dana has no employer plan she is eligible for, and $6,000 is far below her net profit, so all of it counts. Her HSA contribution is exactly the $4,400 self-only limit for 2026, and at 40 she has no catch-up. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
       "followups": [
         "What is Dana's maximum SEP contribution?",
         "What if Dana were 56 years old?",
         "Why do adjustments help more than itemized deductions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00491.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00491.mcq-explain-choices": 1,
-    "MCQ-REG-00491.mcq-concept": 2,
+    "MCQ-REG-00491.mcq-concept": 3,
     "MCQ-REG-00491.mcq-steps": 1
   }
 }

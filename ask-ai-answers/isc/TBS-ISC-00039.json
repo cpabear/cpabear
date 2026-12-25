@@ -3,45 +3,45 @@
   "hash": "8fa9054da098",
   "answers": [
     {
-      "id": "TBS-ISC-00039.tbs-concept.v2",
+      "id": "TBS-ISC-00039.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Testing whether an entity followed its incident response plan means comparing each recorded action with the plan's own requirement, using the evidence and not the draft's opinion.\n\n- **Severity.** The plan's definitions set the level, and the level sets the containment deadline.\n- **Clocks.** Each deadline runs from a named event, such as classification, declaration, or closure.\n- **Out-of-band communication.** Any sign that an attacker can access email or chat moves the team to a separate channel that the attacker cannot read.\n- **Evidence.** Capture memory and disk images before disconnecting, with hashes and chain of custody.\n- **Scope.** A compliance section reports compliance, not unrelated decisions.\n\nCheck every passage against the timeline, the plan and the evidence log. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "text": "Testing a response against the plan means comparing what the records show with what the plan says, one requirement at a time. The question is not whether the team worked hard or the incident ended well. It is whether each step met the plan, and the evidence for that is timestamps and logs, not the report writer's opinion.\n\n- **Severity comes first.** The plan's definition sets the level, and the level sets the deadline for containment. So test the level before any deadline that depends on it.\n- **Each clock has its own start.** A deadline may run from the classification, the declaration, or the closing of the incident. The first alert is easy to see in a timeline, but it counts only where the plan says so.\n- **Communication may have to move.** An attacker who can reach email or chat may be reading the team's plans. The plan therefore names a separate channel that does not depend on the company's own systems, and says when to switch to it.\n- **Evidence comes before the plug is pulled.** Memory is lost at shutdown, so it is captured first, then the disks are copied. A hash shows later that the copy has not changed, and the chain of custody shows who held it.\n- **Outside notices have a purpose.** A cyber insurer that hears late may refuse to pay.\n- **The review closes the loop.** Lessons learned fix the weakness the attacker used.\n\nA section on compliance also has limits of its own: it reports whether requirements were met, and nothing else.\n\nFor Cobalt Ridge, find the requirement behind each passage, then the entry that proves or contradicts it. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
       "followups": [
-        "What does recording a hash prove about evidence?",
-        "Why does chain of custody matter?",
-        "Why does a plan set shorter deadlines for severe incidents?"
+        "What if no incident occurred during the period tested?",
+        "What gap in a chain of custody can hurt a case?",
+        "What are common findings when a response is tested?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00039.tbs-steps.v1",
+      "id": "TBS-ISC-00039.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The analyst correctly classified\".** Choose the Severity 1 revision. The analyst confirmed at 08:55 that Restricted design drawings left the company.\n2. **\"The response team lead notified\".** Keep the original text. The 30 minutes run from classification at 08:55, so 09:15 is on time.\n3. **\"Because the corporate email system\".** Choose the revision about the 09:40 finding. The attacker reached the email console, so the team should have gone out-of-band.\n4. **\"ENG-FS2 was disconnected\".** Choose the 4-hour Severity 1 revision. Disconnection came 4 hours 35 minutes after declaration, which missed that target.\n5. **\"Before ENG-FS2 was disconnected\".** Keep the original text. The Evidence Log shows capture and imaging finished first, with hashes and signed custody forms.\n6. **\"The cyber insurer was notified\".** Choose the 74-hour revision. The plan allows only 24 hours from declaration.\n7. **\"Because the response team handled\".** Delete the text. Dropping an exercise is not a compliance finding, and the response had several departures.\n8. **\"A lessons-learned review\".** Choose the April 28 revision. The plan allows 14 days after the April 14 closure and requires reporting to the audit committee.",
+      "text": "1. **\"The analyst correctly classified\": replace it with the Severity 1 version.** The plan calls customer design drawings Restricted, and at 08:55 the analyst confirmed that 38 GB of them had been sent outside. That is a confirmed compromise. The number of servers the attacker reached is not in the definition.\n2. **\"The response team lead notified\": keep the original text.** The plan counts 30 minutes from the classification at 08:55, so 09:15 is 20 minutes later and on time. Counting 63 minutes from the 08:12 alert uses the wrong start. The rule covers Severity 1 and 2 alike, so the wrong rating does not matter here.\n3. **\"Because the corporate email system\": replace it with the version about the 09:40 finding.** The timeline shows the attacker in the email administration console at 09:40 and the team on email and chat from 10:05 to 17:00. The plan moves the team to the outside messaging service on any sign of such access. That email stayed available is not the test.\n4. **\"ENG-FS2 was disconnected\": replace it with the 4-hour version.** From 08:55 to 13:30 is 4 hours 35 minutes. The 8-hour target belongs to Severity 2. At Severity 1 the target is 4 hours, so containment was 35 minutes late.\n5. **\"Before ENG-FS2 was disconnected\": keep the original text.** The Evidence Log shows the memory captured by 12:40 and the disks imaged by 13:20, both before 13:30. Hashes were recorded, and the custody form was signed at each transfer.\n6. **\"The cyber insurer was notified\": replace it with the 74-hour version.** The plan allows 24 hours from the declaration. From 08:55 on April 7 to 11:00 on April 10 is 3 days and about 2 hours: 3 × 24 + 2 = 74 hours. The plan has no 72-hour rule for the insurer.\n7. **\"Because the response team handled\": delete it.** Whether to hold a tabletop exercise is a decision, not a finding about compliance. Its premise is also wrong, since the response missed the plan on severity, communication, containment, and the insurer's notice. The other versions only change the decision.\n8. **\"A lessons-learned review\": replace it with the April 28 version.** The incident closed on April 14, and April 14 + 14 days is April 28. The plan also wants the results reported to the audit committee. July is far too late, and the clock does not wait for the committee to receive this report.",
       "followups": [
-        "Which requirements did the response miss?",
-        "Why measure containment from the declaration?",
-        "Why capture memory first?"
+        "Would the late containment be a deviation or a design deficiency?",
+        "What should a lessons-learned review produce?",
+        "What makes a personal data breach under the GDPR?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00039.tbs-exhibits.v1",
+      "id": "TBS-ISC-00039.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Incident Response Plan (Excerpt).** This is the standard for every passage. Note each severity definition, what starts each deadline, the communication and evidence rules, and the review requirement.\n\n**Incident Ticket Timeline.** Check the passages on severity, notices, communication, containment and the review against these dates and times. Note when the data loss was confirmed, when the incident was declared, what the attacker reached, how the team communicated and when it closed.\n\n**Evidence Log.** This is for the passage about evidence. Compare each collection time with the disconnection time in the timeline. Then check the hash and custody columns against what the plan's evidence rule requires.",
+      "text": "**Incident Response Plan (Excerpt).** This is the standard for the whole section. For each point, write down two things: the limit, and the moment from which it is counted.\n\n- **Severity.** Read the definitions word by word, and the sentence on design drawings with them. Settle this first, because the containment limit depends on it.\n- **Escalation.** There are two notices with two different limits and two different starting points. Check which severities they cover.\n- **Containment.** There are three limits, one for each level.\n- **Evidence and communication.** One lists steps in an order. The other says what triggers a change of channel, so find the trigger and then look for it in the timeline.\n- **Post-incident review.** Note the limit, its starting point, and who must receive the results.\n\n**Incident Ticket Timeline.** This is what happened, minute by minute. For each passage, find the entry that starts the clock and the one that stops it, and do the subtraction yourself.\n\n- The alert, the classification, and the declaration need not be the same moment. Check which one each limit refers to.\n- Note what the analyst found out at each point, since a duty can begin when something becomes known.\n- The restoration of the server on April 11 changes no answer.\n\n**Evidence Log.** This is for the passage on evidence. Compare the collection times with the time the server was disconnected, and check the hash and custody columns against each step the plan lists.\n\nIf you cannot find a requirement in the plan behind a passage, go back to the opening sentence of the draft and ask what the section is for.",
       "followups": [
-        "How do the severity levels differ?",
-        "What should a post-incident review cover?",
-        "How do responders preserve evidence?"
+        "What security controls do cyber insurers often require?",
+        "How should an out-of-band channel be tested?",
+        "Why should analysts work on copies of a disk image?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00039.tbs-concept": 2,
-    "TBS-ISC-00039.tbs-steps": 1,
-    "TBS-ISC-00039.tbs-exhibits": 1
+    "TBS-ISC-00039.tbs-concept": 3,
+    "TBS-ISC-00039.tbs-steps": 2,
+    "TBS-ISC-00039.tbs-exhibits": 2
   }
 }

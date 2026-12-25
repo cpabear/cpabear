@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00725.mcq-steps.v1",
+      "id": "MCQ-REG-00725.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the land's adjusted basis.** $30,000. The contribution is tax free, and the $70,000 fair market value plays no part. The land carries no debt, so nothing is subtracted.\n2. **Allocate the recourse loan.** Only the general partner is liable, so all $50,000 goes to the general partner. Jordan's share is $0.\n3. **Allocate the nonrecourse mortgage.** It is shared by profit shares: 20% × $100,000 = $20,000.\n4. **Add.** $30,000 + $20,000 = $50,000.\n\nJordan's outside basis is $50,000.\n\nOn the exam, in a limited partnership question, sort the liabilities into recourse and nonrecourse before multiplying by anyone's percentage.",
+      "text": "1. **Land.** The contribution is tax free, so the land's built-in gain is only postponed. Jordan's basis starts with the $30,000 adjusted basis, not the $70,000 value. The land carries no debt, so nothing comes off.\n2. **Why liabilities count.** A partner's basis includes a share of the partnership's debt, much as if he had borrowed the money and put it in. The kind of debt decides how it is shared.\n3. **Recourse loan.** It goes to the partners who would have to pay if the partnership could not. Only the general partner is liable, so Jordan's share of the $50,000 is $0.\n4. **Nonrecourse mortgage.** No partner is personally liable, so all partners share it by profits: $100,000 × 20% = $20,000.\n5. **Outside basis.** $30,000 + $20,000 = **$50,000**.\n\nThe most common slip is to take 20% of both debts, which gives $60,000. Leaving out liabilities altogether gives $30,000, and sharing the recourse loan instead of the mortgage gives $40,000.",
       "followups": [
         "What if Jordan's interest were 40%?",
         "What if Jordan had contributed $30,000 of cash instead?",
         "What is Sun Bear's basis in the contributed land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00725.mcq-explain-choices": 1,
     "MCQ-REG-00725.mcq-concept": 1,
-    "MCQ-REG-00725.mcq-steps": 1
+    "MCQ-REG-00725.mcq-steps": 2
   }
 }

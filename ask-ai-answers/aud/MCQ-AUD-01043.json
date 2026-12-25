@@ -3,33 +3,33 @@
   "hash": "dd4bda379469",
   "answers": [
     {
-      "id": "MCQ-AUD-01043.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01043.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the $40,000 overstatement of revenue that lets Kodiak meet a loan covenant. A small misstatement can be material because of its nature or circumstances, such as hiding a covenant violation.\n\n**A $40,000 overstatement of revenue that lets Kodiak meet a loan covenant.** This is the answer. It is only 8% of the $500,000 materiality, but without it Kodiak would violate its covenant, which matters to lenders.\n\n**A $90,000 misclassification between two operating expense lines.** Pretax income is unchanged, and nothing makes those lines sensitive.\n\n**A $120,000 understatement of prepaid insurance caused by a clerical error.** With no special circumstances, it is judged on size, and $120,000 is well below materiality.\n\n**A $70,000 overstatement of accrued wages caused by a cutoff timing error.** This is also well below materiality, and nothing about the timing makes it significant.",
+      "text": "The answer is the $40,000 overstatement of revenue that lets Kodiak meet a loan covenant. A misstatement below materiality can still be material because of its nature or circumstances, and masking a covenant violation is one of the factors most often tested.\n\n**A $40,000 overstatement of revenue that lets Kodiak meet a loan covenant.** This is the answer. At $40,000 it is the smallest item on the list, only 8% of the $500,000 materiality ($40,000 ÷ $500,000). But without it, Kodiak would violate its covenant, and that matters to its lenders and other users. It is material by its nature.\n\n**A $90,000 misclassification between two operating expense lines.** Moving an amount between two expense lines does not change pretax income. It is evaluated against the lines it affects, and nothing in the facts makes those lines sensitive, so it is not material.\n\n**A $120,000 understatement of prepaid insurance caused by a clerical error.** Understated prepaid insurance means too much was expensed, so pretax income is understated by $120,000, under a quarter of materiality. A clerical error with no special circumstances is judged on size alone, and $120,000 is well below $500,000.\n\n**A $70,000 overstatement of accrued wages caused by a cutoff timing error.** This overstates expense and reduces pretax income by $70,000, also well below materiality. It comes from timing, not from any circumstance that would make it significant to users.\n\nThe larger amounts are there to pull attention toward size. The question asks which item is material despite its size, so look for the one tied to a qualitative factor.",
       "followups": [
         "What if the $40,000 helped management hit a bonus target?",
         "Would a $40,000 fraud also be material?",
         "What opinion follows if Kodiak refuses to correct it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01043.mcq-concept.v2",
+      "id": "MCQ-AUD-01043.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Materiality asks whether a misstatement would change users' decisions. Size usually answers that, but a small error that changes a fact users care about, such as loan compliance, can matter more.\n\nThe factors most often tested:\n\n| Qualitative factor | What the misstatement does |\n|---|---|\n| Compliance with requirements | Lets the entity avoid violating a debt covenant or other requirement |\n| Management compensation | Lets management reach a bonus target |\n| Trends | Turns a loss into a profit, or hides a decline in earnings |\n| Segments | Is small for the entity but material to a reportable segment |\n| Fraud | Results from an intentional act, raising questions about integrity |\n\nOnly the $40,000 revenue overstatement carries one: it keeps Kodiak in compliance with its covenant. The other three are judged on size and are immaterial. See [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors).",
+      "text": "This question tests qualitative materiality: a misstatement can be material because of what it does, not only because of how big it is.\n\nMateriality asks whether a misstatement would change the decisions of users. Usually size answers that question, but not always. A small error that changes a fact users care about, such as whether the company complied with its loan agreement, can matter more to them than a much larger error that changes nothing they rely on.\n\nThe chapter lists the factors most often tested:\n\n| Qualitative factor | What the misstatement does |\n|---|---|\n| Compliance with requirements | Lets the entity avoid violating a debt covenant or other requirement |\n| Management compensation | Lets management reach a bonus target |\n| Trends | Turns a loss into a profit, or hides a decline in earnings |\n| Segments | Is small for the entity but material to a reportable segment |\n| Fraud | Results from an intentional act, raising questions about integrity |\n\nKodiak's four misstatements are all below the $500,000 materiality, so size alone makes none of them material. Only one carries a qualitative factor: the $40,000 revenue overstatement is what keeps Kodiak in compliance with its loan covenant. The others, a misclassification between expense lines, a clerical error in prepaid insurance, and a cutoff error in accrued wages, have no circumstance that makes them significant, so they are judged on size and are immaterial. The covenant item is material despite being the smallest. See [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors).",
       "followups": [
         "How can a misstatement matter to a reportable segment?",
         "Why does fraud make a small misstatement material?",
         "Does the auditor still compare the total with materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01043.mcq-explain-choices": 2,
-    "MCQ-AUD-01043.mcq-concept": 2,
+    "MCQ-AUD-01043.mcq-explain-choices": 3,
+    "MCQ-AUD-01043.mcq-concept": 3,
     "MCQ-AUD-01043.mcq-remember": 1
   }
 }

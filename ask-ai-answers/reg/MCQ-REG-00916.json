@@ -3,32 +3,32 @@
   "hash": "f35b6789646c",
   "answers": [
     {
-      "id": "MCQ-REG-00916.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00916.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The board may investigate and, after notice and a hearing, discipline her.\" Deceit in obtaining a license is a ground for discipline, and the board can start a case itself.\n\n**May not act, because no one has complained.** A case can begin with the board's own review, as this one did.\n\n**May not act, because her work has met standards.** The grounds are not only about the quality of work. Good work since then does not excuse overstating her experience.\n\n**May revoke her license at once, without notice or a hearing.** Revocation is possible, but only after notice and an opportunity for a hearing.\n\n**May investigate and, after notice and a hearing, discipline her.** This is the answer. The sanction could range from a reprimand to revocation.",
+      "text": "The answer is \"The board may investigate and, after notice and a hearing, discipline her.\" The board can start a case on its own, the misconduct is a ground for discipline, and Harper keeps her right to notice and a hearing.\n\n**May not act, because no one has complained.** A complaint can come from a client, another CPA, a government agency, or the board's own review. Here the board's review of its files is the source, which is enough to begin.\n\n**May not act, because her work has met standards.** This assumes the grounds for discipline are only about the quality of professional work. They also include fraud or deceit in obtaining a license. Overstating experience on the application is deceit in obtaining the license, however good her later work has been.\n\n**May revoke her license at once, without notice or a hearing.** Revocation is among the sanctions the board can impose, but this choice skips the process. If the board finds grounds, the licensee receives notice and an opportunity for a hearing before the board decides.\n\n**May investigate and, after notice and a hearing, discipline her.** This is the answer. It follows the process: an investigation, notice and an opportunity for a hearing if the board finds grounds, and then a sanction, which could range from a reprimand to revocation. If Harper disagrees with the final decision, she can generally ask a court to review it.\n\nThe tax focus of her practice is a detail the question does not use. The board's authority reaches every licensee, whatever kind of work the licensee does.",
       "followups": [
         "What sanctions could the board impose on Harper?",
         "Can Harper challenge the board's final decision in court?",
         "Could the AICPA revoke Harper's license instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00916.mcq-concept.v2",
+      "id": "MCQ-REG-00916.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A board protects the public by disciplining licensees, but it must follow a fair process:\n\n1. A complaint comes from a client, another CPA, a government agency, or the board's own review.\n2. The board investigates.\n3. If it finds grounds, the licensee gets notice and an opportunity for a hearing.\n4. The board decides and may impose a sanction. The licensee can generally ask a court to review the final decision.\n\nThe grounds include fraud or deceit in obtaining a license, so Harper's overstated experience is enough, even though her later work was sound. See [The Process](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#the-process) and [Grounds for Discipline](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline).",
+      "text": "The question tests how a board's disciplinary process works and what can set it in motion.\n\nThe idea: a board of accountancy protects the public by policing its licensees, but because a license is valuable, the licensee gets a fair process before losing it. Discipline is therefore a sequence: something brings the matter to the board, the board investigates, and the licensee gets a chance to respond before any sanction.\n\nThe rule: discipline usually begins with a complaint from a client, another CPA, a government agency, or the board's own review. The board investigates, and if it finds grounds, the licensee receives notice and an opportunity for a hearing. A licensee who disagrees with the board's final decision can generally ask a court to review it. The grounds include fraud or deceit in obtaining a license; dishonesty, fraud, or gross negligence in professional services; violating the accountancy law or the board's rules; failing to follow professional standards; certain criminal convictions; and discipline by another authority. Sanctions run from reprimand to revocation, often with a fine.\n\nApplied to Harper: the board's own file review starts the case, so no outside complaint is needed. Overstating experience on her application is fraud or deceit in obtaining a license, a ground on its own, so her good later work does not protect her. The board may investigate and, after notice and an opportunity for a hearing, impose a sanction.\n\nThe steps are in [The Process](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#the-process), and the grounds in [Grounds for Discipline](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline).",
       "followups": [
         "Is a felony conviction a ground for discipline?",
         "What is the difference between suspension and revocation?",
         "Can discipline by the IRS lead to board discipline?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00916.mcq-explain-choices": 2,
-    "MCQ-REG-00916.mcq-concept": 2
+    "MCQ-REG-00916.mcq-explain-choices": 3,
+    "MCQ-REG-00916.mcq-concept": 3
   }
 }

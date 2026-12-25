@@ -3,28 +3,28 @@
   "hash": "6ea037216d6d",
   "answers": [
     {
-      "id": "MCQ-BAR-01379.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01379.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,000,000. A break point is the cheap layer of a source divided by that source's weight. The bank loan runs out first: $1,200,000 ÷ 0.40.\n\n**$1,200,000.** This treats all new capital as debt. Only 40 cents of each new dollar is debt.\n\n**$2,000,000.** This divides the loan by the 60% equity weight. The loan funds debt, so use the 40% debt weight.\n\n**$3,000,000.** This is the answer. At that total, the $1,200,000 loan is used up, and the next debt costs 8%.\n\n**$4,500,000.** This is the retained earnings break point, $2,700,000 ÷ 0.60. It is real, but it comes second.",
+      "text": "The answer is $3,000,000. A break point is the total new capital at which a cheaper layer of one source runs out: the size of the layer divided by that source's weight in the target structure.\n\n**$1,200,000.** This is the size of the bank loan, as if all new capital came from debt. Polar raises capital in its target proportions, so only 40 cents of each new dollar is debt. The bank loan lasts until total new capital reaches $1,200,000 ÷ 0.40 = $3,000,000.\n\n**$2,000,000.** This divides the $1,200,000 loan by the 60% equity weight. The loan funds the debt part of each dollar, so divide by the debt weight, 40%. Dividing by the equity weight is the method for retained earnings.\n\n**$3,000,000.** This is the answer. At $3,000,000 of total new capital, Polar has used $1,200,000 of debt (40%) and $1,800,000 of retained earnings (60%). The next dollar of debt comes from bonds at 8%, so the after-tax cost of debt rises from 6% × 0.75 = 4.5% to 8% × 0.75 = 6%, and WACC steps up.\n\n**$4,500,000.** This is the break point for retained earnings, $2,700,000 ÷ 0.60. It is a real break point, but it comes second. The question asks where WACC first rises, and the cheaper debt runs out sooner.\n\nPolar's marginal cost of capital schedule therefore has three steps: the lowest WACC up to $3,000,000; a higher one from $3,000,000 to $4,500,000, with 8% debt and retained earnings; and the highest beyond $4,500,000, with 8% debt and new shares.",
       "followups": [
         "Which projects should be judged against the higher rate?",
         "What if Polar retained only $1,500,000 this year?",
         "Why do retained earnings cost less than new shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01379.mcq-concept.v2",
+      "id": "MCQ-BAR-01379.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The marginal cost of capital is the cost of the next dollar raised. It rises in steps as cheap layers run out.\n\nBreak point = size of the cheap layer ÷ that source's weight in the target structure.\n\nPolar has two layers: the $1,200,000 loan (debt weight 40%, so $3,000,000) and $2,700,000 of retained earnings (equity weight 60%, so $4,500,000). WACC first rises at the smaller one. See [The Marginal Cost of Capital](/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital).",
+      "text": "The question tests the marginal cost of capital: the cost of the next dollar of new capital, which rises in steps as cheaper sources run out.\n\nThe idea: Polar raises every new dollar in its target mix, 40 cents of debt and 60 cents of equity. Some of each source is cheap but limited: the bank will lend only $1,200,000 at 6%, and retained earnings are only $2,700,000. When one of those cheap layers is used up, the next dollar of that source costs more, and WACC steps up.\n\nThe rule: break point = the cheaper layer ÷ that source's weight in the target structure. The chapter shows it for retained earnings (retained earnings available ÷ equity weight) and notes that other break points arise the same way, for example when a cheaper layer of debt runs out.\n\nApplied to Polar:\n\n- **Debt.** $1,200,000 ÷ 0.40 = $3,000,000.\n- **Retained earnings.** $2,700,000 ÷ 0.60 = $4,500,000.\n\nThe first break point is the smaller one, $3,000,000. Beyond it, the after-tax cost of debt rises from 4.5% to 6%. Beyond $4,500,000, the equity part must come from new shares as well, and WACC rises again. Projects funded with the last dollars of a large budget must earn the higher marginal rate, not the average.\n\nSee [The Marginal Cost of Capital](/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital).",
       "followups": [
         "How are flotation costs built into the cost of new shares?",
         "How is the after-tax cost of debt computed?",
         "What if Polar targeted 50% debt instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01379.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01379.mcq-explain-choices": 2,
-    "MCQ-BAR-01379.mcq-concept": 2,
+    "MCQ-BAR-01379.mcq-explain-choices": 3,
+    "MCQ-BAR-01379.mcq-concept": 3,
     "MCQ-BAR-01379.mcq-steps": 1
   }
 }

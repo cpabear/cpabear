@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01356.mcq-steps.v1",
+      "id": "MCQ-FAR-01356.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the technique.** Market multiples: the market approach.\n2. **Match the multiple to its base.** A price-to-earnings ratio goes with net income, $1,500,000, not EBITDA.\n3. **Value all of Cub's equity.** $1,500,000 × 14 = $21,000,000.\n4. **Take Panda's share.** $21,000,000 × 15% = $3,150,000.\n5. **Drop the rest.** The $9,000,000 carrying amount of Cub's equity and the $2,700,000 Panda paid are not market prices.\n\nFair value is $3,150,000. On the exam, check that each multiple is applied to the measure it was built from, then apply the ownership share last.",
+      "text": "1. **Technique.** Cub is private, so its shares have no quoted price. The market approach borrows the pricing of comparable public companies.\n2. **Matching base.** A price-to-earnings ratio tells what the market pays for each dollar of net income. Apply it to the $1,500,000 of net income, not to EBITDA of $2,600,000.\n3. **Value of all of Cub's equity.** $1,500,000 × 14 = $21,000,000.\n4. **Panda's share.** Panda owns only part of that equity: $21,000,000 × 15% = **$3,150,000**.\n5. **Recorded amounts.** The $9,000,000 carrying amount and the $2,700,000 Panda paid stay out. They look back, while fair value is what market participants would pay today.\n\nThe most common slip is to apply the multiple to EBITDA, which gives $5,460,000. EBITDA is larger than net income, so a price-to-earnings multiple on it overstates the value. Another is to stop at the value of the whole company, $21,000,000.",
       "followups": [
         "What other techniques belong to the market approach?",
         "What if comparable companies traded at 12 times earnings?",
-        "Why isn't Panda's cost the fair value?"
+        "What level of the fair value hierarchy would this be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01356.mcq-explain-choices": 1,
     "MCQ-FAR-01356.mcq-concept": 1,
-    "MCQ-FAR-01356.mcq-steps": 1
+    "MCQ-FAR-01356.mcq-steps": 2
   }
 }

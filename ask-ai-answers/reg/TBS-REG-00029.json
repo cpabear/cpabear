@@ -3,45 +3,45 @@
   "hash": "dd08c8c1c36b",
   "answers": [
     {
-      "id": "TBS-REG-00029.tbs-concept.v2",
+      "id": "TBS-REG-00029.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A partner's loss must clear three limits here, in order: basis, at-risk, then passive activity. Each limit suspends what it blocks.\n\n- **Basis.** Contributions raise it and distributions lower it before the loss. It includes the partner's share of liabilities.\n- **At-risk.** Nonrecourse debt is left out, unless it is qualified nonrecourse financing for real estate.\n- **Passive.** Passive losses offset only passive income. Rentals are generally passive, and so is a business without material participation. Portfolio income does not count.\n- **Rental allowance.** An owner who actively participates in rental real estate may deduct up to $25,000 of its loss against other income. The allowance is gone once modified AGI reaches $150,000.\n\nNadia's Brightline loss goes through all three, then joins her other passive items. See [Pass-Through Losses: The Four Hurdles](/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles).",
+      "text": "A partner's loss has to clear a series of limits, in a fixed order, before it can reduce other income. Each limit guards against a different problem: losses greater than the investment, losses the partner could never actually bear, and losses from a business the partner does not run. Whatever a limit stops is suspended there and is not tested by the next one.\n\n- **Basis.** Contributions raise it, and distributions lower it, before the year's loss is tested. It includes the partner's share of all partnership debt, recourse and nonrecourse.\n- **At risk.** This starts from much the same amounts but counts only debt the partner could really have to bear. Nonrecourse debt is left out unless it is qualified nonrecourse financing, which is generally a commercial lender's loan secured by real estate.\n- **Passive activity.** Income and losses fall into three groups. Active covers wages and businesses in which the taxpayer materially participates. Passive covers other businesses and, generally, rentals. Portfolio covers interest, dividends, and similar returns, whoever earns them. Passive losses can offset only passive income, and what is left over is divided among the loss activities in proportion to their losses.\n- **Rental allowance.** An owner of at least 10% who actively participates, for example by approving tenants, may deduct up to $25,000 of rental real estate losses against other income. It shrinks by 50% of modified AGI over $100,000 and is gone at $150,000.\n\nBasis also has its own bookkeeping. It falls by the loss that clears the basis limit, whether or not a later limit then holds that loss back.\n\nFor Nadia, look at what secures Brightline's debt, what she does in each business, how each amount was earned, and how high her income is. See [Pass-Through Losses: The Four Hurdles](/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles).",
       "followups": [
-        "What is qualified nonrecourse financing?",
-        "When are suspended passive losses released?",
-        "Why does basis include nonrecourse debt?"
+        "What is the fourth hurdle, the excess business loss limit?",
+        "Which material participation tests can a limited partner meet?",
+        "When are suspended passive losses released?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00029.tbs-steps.v2",
+      "id": "TBS-REG-00029.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Categories (B2 to B4).** Interest on spare cash is portfolio income. Saltmarsh's business income is passive, since Nadia does not work there. The rental loss is passive too, because a rental is passive however much the owner does, unless the owner is a real estate professional.\n2. **Basis limit (B2, second table).** Basis before the loss is $45,000 + $5,000 - $3,000 = $47,000. The $60,000 loss exceeds it by $13,000, which is suspended.\n3. **At-risk limit (B3, second table).** The truck loan is nonrecourse and is not real estate financing, so it is not at risk. The amount at risk is $20,000 + $5,000 - $3,000 = $22,000. So $47,000 - $22,000 = $25,000 is suspended.\n4. **Passive amount (B4, second table).** The $22,000 that remains moves on to the passive rules.\n5. **Deductible (B2, third table).** Passive losses are $22,000 plus the condominium's $18,000 - $29,000 = -$11,000. Her income is too high for the rental allowance, so only Saltmarsh's $9,000 of passive income can absorb losses.\n6. **Suspended (B3, B4, third table).** Of $33,000 in losses, $24,000 is disallowed. Allocate it by size: Brightline gets $24,000 × $22,000 ÷ $33,000 = $16,000, and the condominium gets $8,000.\n7. **Year-end basis (B5, third table).** Basis drops by the whole $47,000 that cleared the basis limit, even though later limits deferred some. It ends at 0.",
+      "text": "1. **Categories (first table, B2 to B4).** The Client Notes say that Saltmarsh earned the interest on spare cash, so it is **Portfolio** income even though the business is passive to Nadia. Saltmarsh's business income is **Passive**, because she does not work there. The condominium's loss is **Passive** too. Approving tenants is active participation, which can open the rental allowance but does not take a rental out of the passive group. Only a real estate professional can do that, and Nadia is a full-time engineer.\n2. **Basis limit (second table, B2).** Start with the worksheet's $45,000, add her June contribution, and subtract the distribution on the K-1: $45,000 + $5,000 - $3,000 = $47,000. The loss is $60,000, so $60,000 - $47,000 = **$13,000** is suspended.\n3. **At-risk limit (B3).** The truck loan is nonrecourse, and it is secured by trucks rather than real estate, so none of her $25,000 share counts. Her amount at risk is $20,000 + $5,000 - $3,000 = $22,000. Of the $47,000 that cleared basis, $47,000 - $22,000 = **$25,000** is suspended here.\n4. **What moves on (B4).** The remaining **$22,000** goes to the passive rules, because she is a limited partner who does no work in the business. The three amounts add back to the loss: $13,000 + $25,000 + $22,000 = $60,000.\n5. **Deductible passive losses (third table, B2).** The condominium lost $29,000 - $18,000 = $11,000, so her passive losses are $22,000 + $11,000 = $33,000. Her modified AGI is over $150,000, so the rental allowance is gone. That leaves only Saltmarsh's $9,000 of passive income to absorb losses: **$9,000**. Her wages, dividends, and share of Saltmarsh's interest absorb nothing.\n6. **Suspended passive losses (B3 and B4).** The disallowed amount is $33,000 - $9,000 = $24,000. Divide it by the size of each loss. Brightline gets $24,000 × $22,000 ÷ $33,000 = **$16,000**, and the condominium gets $24,000 × $11,000 ÷ $33,000 = **$8,000**.\n7. **Year-end basis (B5).** Basis falls by the whole $47,000 that cleared the basis limit, although later limits deferred most of it: $47,000 - $47,000 = **$0**. Subtracting only the part she deducted this year would leave basis she could use a second time. The $13,000 suspended for lack of basis does not reduce it.",
       "followups": [
-        "Why can't wages absorb the passive losses?",
-        "What happens to the $13,000 basis suspension?",
-        "What if Nadia sold her whole Brightline interest?"
+        "What if Nadia sold her whole Brightline interest next year?",
+        "What would free the $25,000 suspended at risk?",
+        "What if the loan were a bank mortgage on a warehouse?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00029.tbs-exhibits.v1",
+      "id": "TBS-REG-00029.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Schedule K-1 from Brightline Freight LP.** Use the box 1 loss and the cash distribution in the basis and at-risk computations. Check what kind of debt Nadia's share is and what secures it, which matters separately for basis and at-risk.\n\n**Basis and At-Risk Worksheet.** Take the opening basis, opening at-risk amount, and her 2026 cash contribution for the second table. Check for any earlier suspended losses.\n\n**Client Notes.** Use Nadia's role in each business to classify income. Saltmarsh's two amounts need separate treatment. Use the condominium's rent and expenses for its result, and her income level for the rental allowance. Decide whether wages and dividends can absorb passive losses.",
+      "text": "**Schedule K-1 from Brightline Freight LP.** This supplies the loss to be tested and part of the basis and at-risk computations.\n\n- **Box 1.** This is the loss you carry through the second table, one limit at a time.\n- **Box 19A.** The cash distribution changes both basis and the amount at risk. Decide whether it counts before or after the loss.\n- **Item K and the note.** See which kind of debt Nadia shares and what secures it. Then ask separately whether that debt counts in basis and whether it counts as at risk.\n\n**Basis and At-Risk Worksheet.** These are the opening balances for the second table.\n\n- **The two January 1 amounts.** Compare them, and find what explains the difference between them. The opening basis already includes her share of the loan, so do not add it again.\n- **Suspended losses.** The last line tells you whether anything from earlier years joins this year's loss.\n- **June 1 contribution.** Bring it into both computations.\n\n**Client Notes.** This decides the first table and most of the third.\n\n- **Work in the businesses.** Compare what Nadia does for Brightline and Saltmarsh with material participation.\n- **Saltmarsh's two amounts.** Classify each by how it was earned, not by the entity that reports it. Her basis and amount at risk there are ample, so no earlier limit applies.\n- **Condominium.** Subtract the expenses from the rent for its result. Then consider two separate questions: which group a rental belongs to, and whether her part in running it opens the allowance.\n- **Modified AGI.** Compare it with the point at which the rental allowance disappears.\n- **Wages and dividends.** Decide whether either can absorb a passive loss. No cell asks for the amounts themselves.",
       "followups": [
-        "In what order do the loss limits apply?",
-        "What counts as material participation?",
-        "How does the rental real estate allowance work?"
+        "Who qualifies as a real estate professional?",
+        "Does an S corporation's bank loan add to a shareholder's basis?",
+        "How does the rental allowance work for married couples filing separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00029.tbs-concept": 2,
-    "TBS-REG-00029.tbs-steps": 2,
-    "TBS-REG-00029.tbs-exhibits": 1
+    "TBS-REG-00029.tbs-concept": 3,
+    "TBS-REG-00029.tbs-steps": 3,
+    "TBS-REG-00029.tbs-exhibits": 2
   }
 }

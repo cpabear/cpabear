@@ -3,33 +3,33 @@
   "hash": "f29cb89052a3",
   "answers": [
     {
-      "id": "MCQ-REG-00310.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00310.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the gain on rare stamps held for 2 years. Stamps are collectibles, and long-term collectible gain is taxed at up to 28%.\n\n**Gain on rare coins held for 10 months.** Coins are collectibles, but one year or less is short-term. It is taxed at ordinary rates, up to 37% for Rosa.\n\n**Gain on stock fund shares held for 3 years.** This is in the 0/15/20% group, with a top rate of 20%.\n\n**Unrecaptured §1250 gain on a rental house held for 6 years.** This straight-line depreciation gain on real estate has a 25% maximum.\n\n**Gain on rare stamps held for 2 years.** This is the answer. They are collectibles held more than one year.",
+      "text": "The answer is the gain on rare stamps held for 2 years. Stamps are collectibles, and a long-term gain on collectibles is taxed at a maximum rate of 28%.\n\n**Gain on rare coins held for 10 months.** Coins are collectibles too, but these were held one year or less, so the gain is short-term. The preferential maximum rates, 28% included, apply only to long-term gains, so this gain is taxed at Rosa's ordinary rate, up to 37% in her bracket.\n\n**Gain on stock fund shares held for 3 years.** Long-term gain on stock and mutual fund shares falls in the 0/15/20% group. In the highest bracket, Rosa's top rate on it is 20%.\n\n**Unrecaptured §1250 gain on a rental house held for 6 years.** This is the part of a gain on depreciable real estate that reflects straight-line depreciation. It has its own maximum rate, 25%, not 28%.\n\n**Gain on rare stamps held for 2 years.** This is the answer. Stamps are collectibles, and 2 years is more than one year, so the gain is long-term and falls in the 28% group.\n\nRosa's place in the highest bracket matters for the coins and the stock fund, where her rate depends on her income. It does not change the 28% and 25% maximums, which are ceilings on the rate for those kinds of gain.",
       "followups": [
         "What other assets count as collectibles?",
         "What other gain is taxed at up to 28%?",
         "How would a long-term stock loss affect the stamps' gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00310.mcq-concept.v3",
+      "id": "MCQ-REG-00310.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Short-term gains are taxed at ordinary rates. Long-term gains get maximum rates that depend on the kind of gain:\n\n| Maximum rate | Applies to |\n|---|---|\n| 0%, 15%, or 20% | Most long-term gains, such as stock and fund shares; the rate depends on taxable income |\n| 25% | Unrecaptured §1250 gain: the part of a gain on depreciable real estate that reflects straight-line depreciation |\n| 28% | Collectibles (art, antiques, coins, stamps, and collectible NFTs) and the taxable part of gain on qualified small business stock |\n\nSo ask two questions, in order. Was it held more than one year? If so, what kind of gain is it? Rosa's coins fail the first test at 10 months. Only the stamps, collectibles held 2 years, land in the 28% group.\n\nSee [Rates](/reg/property-transactions/gains-and-losses#rates).",
+      "text": "An individual's capital gains are taxed by group. Short-term gains are taxed at ordinary income rates. Long-term gains get preferential maximum rates, and the maximum depends on the kind of gain:\n\n| Maximum rate | Applies to |\n|---|---|\n| 0%, 15%, or 20% | Most long-term gains, such as stock and fund shares; the rate depends on taxable income |\n| 25% | Unrecaptured §1250 gain: the part of a gain on depreciable real estate that reflects straight-line depreciation |\n| 28% | Collectibles (art, antiques, coins, stamps, and collectible NFTs) and the taxable part of gain on qualified small business stock |\n\nTwo questions settle the rate on any gain, in this order:\n\n1. **How long was it held?** One year or less is short-term, taxed at ordinary rates, whatever the asset.\n2. **If long-term, what kind of gain is it?** That picks the group.\n\nRosa's four gains: the coins fail the first question at 10 months, so their gain is taxed at ordinary rates, up to 37% for her. The stock fund shares are long-term gains in the 0/15/20% group, topping out at 20%. The rental house's unrecaptured §1250 gain tops out at 25%. Only the stamps, collectibles held 2 years, land in the 28% group. See [Rates](/reg/property-transactions/gains-and-losses#rates).",
       "followups": [
         "How do losses offset gains in different rate groups?",
         "What if the coins had been held 13 months?",
         "Can a collectible NFT be taxed at 28%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00310.mcq-explain-choices": 3,
-    "MCQ-REG-00310.mcq-concept": 3,
+    "MCQ-REG-00310.mcq-explain-choices": 4,
+    "MCQ-REG-00310.mcq-concept": 4,
     "MCQ-REG-00310.mcq-remember": 1
   }
 }

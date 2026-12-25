@@ -4,22 +4,32 @@ import { useSyncExternalStore } from "react";
 // default, or the left, from the button in the panel's header. It goes on
 // <html> as data-ask-ai-side, which the stylesheets read, and into
 // localStorage, so it holds across pages and visits, on book pages and in
-// the exam view alike.
+// the exam view alike. The flashcards' study view keeps the panel on the
+// right, whatever the reader chose for the rest (fixAskSide).
 
 export type Side = "left" | "right";
 
 const KEY = "cpabear-ask-ai-side";
 const listeners = new Set<() => void>();
-let side: Side = "right";
+/** The side the reader chose. */
+let chosen: Side = "right";
+/** Whether this page keeps the panel on the right. */
+let fixed = false;
 
+/** The side the panel is on. */
 export function getAskSide(): Side {
-  return side;
+  return fixed ? "right" : chosen;
 }
 
-function apply(next: Side): void {
-  side = next;
+/** The side the reader chose, which is not where the panel is on a page that
+ *  keeps it on the right. */
+export function chosenAskSide(): Side {
+  return chosen;
+}
+
+function apply(): void {
   const root = document.documentElement;
-  if (next === "left") root.setAttribute("data-ask-ai-side", "left");
+  if (getAskSide() === "left") root.setAttribute("data-ask-ai-side", "left");
   else root.removeAttribute("data-ask-ai-side");
   for (const listener of [...listeners]) listener();
   // The spotlight's bar follows the panel's edge.
@@ -28,7 +38,8 @@ function apply(next: Side): void {
 
 /** Moves the panel to a side, and keeps the choice. */
 export function setAskSide(next: Side): void {
-  apply(next);
+  chosen = next;
+  apply();
   try {
     if (next === "left") window.localStorage.setItem(KEY, next);
     else window.localStorage.removeItem(KEY);
@@ -40,19 +51,32 @@ export function setAskSide(next: Side): void {
 /** Applies the side the reader chose before. Called once, when Ask AI mounts. */
 export function applySavedAskSide(): void {
   try {
-    if (window.localStorage.getItem(KEY) === "left") apply("left");
+    if (window.localStorage.getItem(KEY) !== "left") return;
   } catch {
-    // Storage blocked: the default.
+    return; // Storage blocked: the default.
   }
+  chosen = "left";
+  apply();
+}
+
+/** Keeps the panel on the right while the reader is on a page that has no
+ *  choice of side, or gives them back the side they chose. */
+export function fixAskSide(on: boolean): void {
+  if (fixed === on) return;
+  fixed = on;
+  apply();
+}
+
+function subscribe(listener: () => void): () => void {
+  listeners.add(listener);
+  return () => listeners.delete(listener);
 }
 
 export function useAskSide(): Side {
-  return useSyncExternalStore(
-    (listener) => {
-      listeners.add(listener);
-      return () => listeners.delete(listener);
-    },
-    getAskSide,
-    () => "right",
-  );
+  return useSyncExternalStore(subscribe, getAskSide, () => "right");
+}
+
+/** Whether the reader can move the panel on this page. */
+export function useAskSideFixed(): boolean {
+  return useSyncExternalStore(subscribe, () => fixed, () => false);
 }

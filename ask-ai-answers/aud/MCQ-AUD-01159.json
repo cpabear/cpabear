@@ -3,16 +3,16 @@
   "hash": "2b88bdc922fe",
   "answers": [
     {
-      "id": "MCQ-AUD-01159.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01159.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inquire of management about the reasons for the increase in receivables. A review rests mainly on inquiry and analytical procedures, and an unexpected difference is investigated, usually by asking management.\n\n**Inquire of management about the reasons for the increase in receivables.** This is the answer. Receivables rose 40% while sales rose 5%, with no change in terms or customers. That could mean overstated sales or uncollectible accounts. The accountant weighs the explanation and does more if needed.\n\n**Confirm the receivable balances directly with Grizzly's largest customers.** Confirmation is an audit procedure. A review does not verify balances with outside parties.\n\n**Test the operating effectiveness of Grizzly's controls over credit approval.** A review does not require understanding internal control, let alone testing it.\n\n**Assess the risk of fraud in revenue recognition and design responses to it.** Assessing fraud risks and responding to them is audit work, not review work.",
+      "text": "The answer is to inquire of management about the reasons for the increase in receivables. A review builds limited assurance mainly from inquiry and analytical procedures, and when an analytical procedure turns up an unexpected difference, the accountant investigates, usually by asking the members of management responsible for financial and accounting matters.\n\n**Inquire of management about the reasons for the increase in receivables.** This is the answer. Receivables grew 40% while sales grew 5%, eight times as fast, with no change in credit terms or customers. That could point to overstated sales or uncollectible accounts, so the accountant asks why, considers whether the answer fits the other evidence, and performs other procedures if needed.\n\n**Confirm the receivable balances directly with Grizzly's largest customers.** Confirmation is an audit procedure. A review does not involve obtaining evidence from outside parties to verify balances.\n\n**Test the operating effectiveness of Grizzly's controls over credit approval.** A review does not involve obtaining an understanding of internal control, let alone testing controls.\n\n**Assess the risk of fraud in revenue recognition and design responses to it.** Assessing fraud risks and designing responses is part of an audit. A review rests on inquiry and analytical procedures, with other procedures only when needed.\n\nThe unchanged credit terms and customer base are what make the increase unexpected. With nothing in the business to explain it, the fluctuation needs an explanation from management.",
       "followups": [
         "What topics do review inquiries usually cover?",
         "What if management's explanation doesn't fit the evidence?",
         "How is a review different from a compilation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01159.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01159.mcq-explain-choices": 2,
+    "MCQ-AUD-01159.mcq-explain-choices": 3,
     "MCQ-AUD-01159.mcq-concept": 1,
     "MCQ-AUD-01159.mcq-remember": 1
   }

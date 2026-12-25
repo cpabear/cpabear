@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00106.mcq-concept.v2",
+      "id": "MCQ-BAR-00106.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Weighted average equivalent units are units completed plus the work in ending work in process. Spoiled units also count, for the work done on them up to the inspection point. With inspection at the end, that is all of it.\n\nNormal or abnormal (360 and 140 units here) decides only where their **cost** goes. It does not change the equivalent units.\n\nSee [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
+      "text": "This question combines two rules: equivalent units under weighted average, and how spoiled units are counted.\n\nWeighted average equivalent units are the units completed plus the work in ending work in process. Spoilage adds a third group. A spoiled unit received work before it failed inspection, and that work cost money, so the unit counts in equivalent units for the work done on it up to the inspection point. With inspection at the end of the process, that is all of its conversion.\n\n| Units | Conversion done | Equivalent units |\n|---|---:|---:|\n| Good units, passed inspection | 100% | 9,000 |\n| Spoiled units, failed inspection at the end | 100% | 500 |\n| Ending work in process | 40% | 400 |\n| **Total** | | **9,900** |\n\nThe normal and abnormal split is a separate question. Normal spoilage, 4% × 9,000 = 360 units, has its cost added to the good units. Abnormal spoilage, 500 - 360 = 140 units, has its cost charged to a loss. Both groups were fully worked on, so both count in full. Leaving the spoiled units out would spread the department's conversion costs over too few units and overstate the cost per equivalent unit.\n\nEquivalent units of conversion are 9,900. See [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
       "followups": [
         "Why don't units in process share the spoilage cost?",
         "Why is normal spoilage based on good units?",
         "How is abnormal spoilage shown in the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00106.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00106.mcq-explain-choices": 1,
-    "MCQ-BAR-00106.mcq-concept": 2,
+    "MCQ-BAR-00106.mcq-concept": 3,
     "MCQ-BAR-00106.mcq-steps": 1
   }
 }

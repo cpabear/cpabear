@@ -3,33 +3,33 @@
   "hash": "fb3bb439e1c7",
   "answers": [
     {
-      "id": "MCQ-BAR-00177.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00177.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The cheaper blend needed more input and cost $1,500 more.\" Read the mix and yield variances together. Both use standard prices.\n\n**The cheaper blend needed more input and cost $1,500 more.** This is the answer. The mix saved $3,000, but the extra input cost $4,500, a net loss of $1,500.\n\n**The cheaper blend saved $3,000, the amount of the mix variance.** This stops halfway. It ignores the $4,500 the new blend lost on yield.\n\n**Oats and honey cost less per pound than their standard prices.** These variances say nothing about prices paid. That would show in the price variance.\n\n**The blend matched the recipe, but $4,500 of input was wasted.** A mix variance exists only because the blend differed from the recipe.",
+      "text": "The answer is \"The cheaper blend needed more input and cost $1,500 more.\" The mix and yield variances split the materials quantity variance, so the substitution has to be judged on both together.\n\n**The cheaper blend needed more input and cost $1,500 more.** This is the answer. The favorable mix variance shows that using proportionally more oats saved $3,000 at standard prices. The unfavorable yield variance shows that the new blend took more total input to make the same granola, which cost $4,500. Net, $4,500 - $3,000 = a $1,500 unfavorable materials quantity variance.\n\n**The cheaper blend saved $3,000, the amount of the mix variance.** The mix variance shows only the saving from the proportions. It leaves out the yield variance, which shows the blend took more total input, costing more than the blend saved.\n\n**Oats and honey cost less per pound than their standard prices.** Mix and yield variances are priced at standard prices, so they say nothing about what the ingredients cost. Paying more or less per pound shows up in the materials price variance.\n\n**The blend matched the recipe, but $4,500 of input was wasted.** A favorable mix variance means the blend differed from the recipe, here toward the cheaper oats. The yield variance measures the total input used for the output, which rose with the new blend.",
       "followups": [
         "Should Sun Bear go back to the original recipe?",
         "What besides cost should the manager consider?",
         "Where would a change in oat prices show up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00177.mcq-concept.v2",
+      "id": "MCQ-BAR-00177.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When inputs can substitute for each other, the materials quantity variance splits in two:\n\n- **Mix:** the effect of changing the proportions.\n- **Yield:** the effect of using more or less total input than the output allows.\n\nA cheaper blend often saves on mix but needs more input. Judge the change on the total. Here $3,000 F mix and $4,500 U yield give $1,500 U.\n\nSee [Materials Mix and Yield Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances).",
+      "text": "This question tests how to read mix and yield variances together, as the two halves of the materials quantity variance.\n\nWhen a product blends inputs that can substitute for each other, a manager can change the recipe. The **mix variance** measures what changing the proportions did, at standard prices, holding total input at its actual amount. The **yield variance** measures what using more or less total input did, at the weighted-average standard price, against the input the output allows. A substitution often moves them in opposite directions: a cheaper blend saves on mix but may need more input to make the same output.\n\n| Variance | Sun Bear's June | What it shows |\n|---|---:|---|\n| Mix | $3,000 F | More oats, the cheaper input, saved money at standard prices |\n| Yield | $4,500 U | The new blend took more total input for the same granola |\n| Materials quantity | $1,500 U | The net effect of the substitution |\n\nThe rule is to judge the decision on the total, not on either half. The plant manager's cheaper blend lost $1,500 on materials, before even asking whether customers notice the difference. That is why the conclusion best supported is that the cheaper blend needed more input and cost $1,500 more. See [Materials Mix and Yield Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#materials-mix-and-yield-variances).",
       "followups": [
         "How is the yield variance computed from pounds?",
         "What does a labor mix variance measure?",
         "Who should answer for the yield variance here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00177.mcq-explain-choices": 2,
-    "MCQ-BAR-00177.mcq-concept": 2,
+    "MCQ-BAR-00177.mcq-explain-choices": 3,
+    "MCQ-BAR-00177.mcq-concept": 3,
     "MCQ-BAR-00177.mcq-remember": 1
   }
 }

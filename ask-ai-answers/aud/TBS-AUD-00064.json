@@ -3,45 +3,45 @@
   "hash": "b098b3463b05",
   "answers": [
     {
-      "id": "TBS-AUD-00064.tbs-concept.v1",
+      "id": "TBS-AUD-00064.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor sizes an estimate's risk by how uncertain, complex, and subjective it is, then responds to that risk. This firm measures the range of reasonably possible outcomes against materiality.\n\n- **Inherent risk.** A wider range places the estimate higher on the spectrum. Above overall materiality, it is a significant risk.\n- **Response.** Use later events if the estimate settles before the report date. Otherwise, test management's process, or build your own range.\n- **Retrospective review.** Comparing last year's estimate with its outcome can reveal bias.\n\nApply these to each of Vickery's four estimates separately. See [Estimates That Are Significant Risks](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#estimates-that-are-significant-risks).",
+      "text": "Some estimates can be wrong by a little, and others by a lot. The auditor finds out which are which and spends the effort where the possible error is large.\n\n- **What makes an estimate risky.** Three factors matter: estimation uncertainty, complexity, and subjectivity. A new product with little history scores high on uncertainty. A fixed formula applied to known data scores low on all three. Even so, an amount that depends on a judgment about the future is an estimate, however routine it looks.\n- **Measuring the uncertainty.** This firm works out the lowest and highest outcomes that are reasonably possible and compares the distance between them with materiality. The wider the gap, the higher the estimate sits on the spectrum of inherent risk. At the top, it becomes a significant risk.\n- **Looking back.** A retrospective review compares last year's estimate with what happened. It is not meant to criticize an honest judgment. It shows how reliable the process is and whether the estimates lean one way.\n- **Choosing a response.** There are three. Later events are the best evidence when the outcome will be known before the report date. Testing how management made the estimate works when its method and data can be trusted. The auditor builds its own amount or range when management has not dealt with the uncertainty, or when the past suggests bias.\n\nManagement's promise that its assumptions are reasonable is required, but it never replaces this work.\n\nFor Vickery, compute each width from the reasonably possible rates, compare it with both levels of materiality, and then ask when each amount will be settled and how management behaved when it was challenged. See [Estimates That Are Significant Risks](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#estimates-that-are-significant-risks).",
       "followups": [
-        "What is estimation uncertainty?",
-        "What signals management bias in estimates?",
-        "When is an auditor's own range needed?"
+        "What extra work does a significant risk require?",
+        "When does the auditor need a specialist for an estimate?",
+        "Why do later events help little with fair values?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00064.tbs-steps.v1",
+      "id": "TBS-AUD-00064.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "In the first table:\n\n1. **Warranty shortfall (B2).** The Retrospective Review shows claims paid of $331,000 against a $268,000 reserve: $331,000 - $268,000 = $63,000.\n2. **Warranty width (B3).** Using each line's low and high claim rates, legacy claims are 7,500 × 2.2% × $1,200 = $198,000 at the low rate and $234,000 at 2.6%. Series 9 claims run from $62,400 at 1.0% to $249,600 at 4.0%. Totals are $260,400 and $483,600, so the width is $223,200.\n3. **Allowance width (B4).** At the low rates, the three aging categories total $16,000 + $27,000 + $96,000 = $139,000. At the high rates, they total $32,000 + $45,000 + $192,000 = $269,000. The width is $130,000.\n\nIn the second table:\n\n4. **E-1 (B2).** The $223,200 width exceeds overall materiality of $150,000: Significant risk, at the upper end.\n5. **E-2 (B3).** The $130,000 width lies between performance materiality of $112,500 and $150,000: Higher on the spectrum, but not a significant risk.\n6. **E-3 (B4) and E-4 (B5).** The rebate width, $450,000 - $410,000 = $40,000, and depreciation's $30,000 are both below $112,500. Both are estimates at the lower end of the spectrum.\n\nIn the third table:\n\n7. **E-1 (B2).** Management ignored contrary field claims, and last year's reserve fell short. Develop an auditor's point estimate or range.\n8. **E-2 (B3).** Data controls are tested, history is solid, and last year's $188,000 was close to $179,000. Test how management made the estimate: method, assumptions and data.\n9. **E-3 (B4).** Payment on February 15 precedes the March 12 report. Obtain evidence from events up to the report date.",
+      "text": "1. **Warranty shortfall (first table, B2).** The Retrospective Review shows claims paid of $331,000 against a reserve of $268,000: $331,000 - $268,000 = **$63,000**.\n2. **Warranty width (B3).** Use the reasonably possible rates, not management's, and include both product lines.\n   - Low end: 7,500 × 2.2% × $1,200 = $198,000, and 5,200 × 1.0% × $1,200 = $62,400. Together, $260,400.\n   - High end: 7,500 × 2.6% × $1,200 = $234,000, and 5,200 × 4.0% × $1,200 = $249,600. Together, $483,600.\n\n   The width is $483,600 - $260,400 = **$223,200**.\n3. **Allowance width (B4).** Apply the low and high loss rates to each category.\n   - Low end: $3,200,000 × 0.5% + $900,000 × 3% + $480,000 × 20% = $16,000 + $27,000 + $96,000 = $139,000.\n   - High end: $3,200,000 × 1.0% + $900,000 × 5% + $480,000 × 40% = $32,000 + $45,000 + $192,000 = $269,000.\n\n   The width is $269,000 - $139,000 = **$130,000**.\n4. **E-1 on the spectrum (second table, B2).** $223,200 is above overall materiality of $150,000, and no reason for an override is documented: **Significant risk, at the upper end of the spectrum of inherent risk**.\n5. **E-2 (B3).** $130,000 is above performance materiality of $112,500 but not above $150,000: **Higher on the spectrum, but not a significant risk**.\n6. **E-3 (B4).** The width is $450,000 - $410,000 = $40,000, below $112,500: **Lower end of the spectrum of inherent risk**. The amount is large, but its size does not decide the placement.\n7. **E-4 (B5).** A range of about $30,000 is also below $112,500: **Lower end of the spectrum of inherent risk**. Depreciation rests on estimated useful lives, so it is an accounting estimate, and the firm can place it without building its own.\n8. **Approach for E-1 (third table, B2).** The CFO would not consider the early field claims, and last year's reserve fell short by $63,000 ÷ $268,000 × 100 = 23.5%. Choose **Develop an auditor's point estimate or range and evaluate management's amount against it**.\n9. **Approach for E-2 (B3).** Five years of history, a tested billing system, and a Year 1 allowance of $188,000 against losses of $179,000 show a reliable process with no sign of bias. Choose **Test how management made the estimate: its method, significant assumptions and data**.\n10. **Approach for E-3 (B4).** Vickery pays the rebates on February 15, before the expected report date of March 12. Choose **Obtain evidence from events occurring up to the date of the auditor's report**. The payments show what was owed for Year 2 purchases.",
       "followups": [
-        "Why is depreciation still an accounting estimate?",
-        "What if Vickery revised the Series 9 rate?",
-        "Does a shortfall last year prove bias?"
+        "What controls work does E-1 now require?",
+        "What if Vickery had raised the Series 9 claim rate?",
+        "What if the report were dated before the rebates were paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00064.tbs-exhibits.v2",
+      "id": "TBS-AUD-00064.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Firm Methodology Excerpt.** This sets the rules for every part. Use step 1 for the widths, step 2 for where each estimate falls, and step 3 for the approach.\n\n**Significant Estimates.** For E-1 and E-2, use the amounts, units, rates, and claim cost, and use the reasonably possible rates, not management's, for the widths. Note the CFO's response to the Series 9 field claims. For E-3 and E-4, note the range, and for E-3 the payment date. Compare each width with both materiality levels, and the payment date with the report date.\n\n**Retrospective Review.** Use the warranty row for the shortfall, and both rows to judge whether management's past estimates leaned one way. The sales growth and single shift change no answer.",
+      "text": "**Firm Methodology Excerpt.** These three steps are the rules for the three tables, in the same order.\n\n- **Step 1.** It defines the width and says which assumptions to use at each end.\n- **Step 2.** It has two cutoffs. Read carefully what happens at or above each one, and note what an override would need.\n- **Step 3.** Take its questions in order: first whether the amount will be settled in time, and only then whether management's process can be trusted.\n\n**Significant Estimates.** This supplies the data for every width, both materiality levels, and the report date.\n\n- **E-1.** Use the units, the cost of a claim, and the last column of the table. The two product lines have ranges of very different widths, and you need both. The CFO's reply at the planning meeting bears on the approach, not on the width. Management's own rates are not used.\n- **E-2.** Again use the last column. The sentence about the billing system and the write-off history is for the approach.\n- **E-3.** The range is given, so only a subtraction is needed. Compare the payment date with the report date.\n- **E-4.** The width is given. The third table does not ask about this one.\n- **The recorded amounts.** None of the four is needed for a width or a placement.\n\n**Retrospective Review.** Use the warranty row for the first amount in the first table. Then use both rows for the approaches: compare what was recorded with what happened, and ask how large the gap was and in which direction. The sales growth and the single shift change no answer.",
       "followups": [
-        "What is performance materiality used for here?",
-        "How do later events help audit an estimate?",
-        "What does a retrospective review test?"
+        "How do complexity and subjectivity differ?",
+        "What does testing management's process involve?",
+        "What makes a specialist's work usable as evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00064.tbs-concept": 1,
-    "TBS-AUD-00064.tbs-steps": 1,
-    "TBS-AUD-00064.tbs-exhibits": 2
+    "TBS-AUD-00064.tbs-concept": 2,
+    "TBS-AUD-00064.tbs-steps": 2,
+    "TBS-AUD-00064.tbs-exhibits": 3
   }
 }

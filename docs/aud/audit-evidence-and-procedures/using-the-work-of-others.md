@@ -11,7 +11,7 @@ Few audits are performed by the engagement team alone. Internal auditors know th
 |---|---|---|
 | **Internal audit function** | AU-C 610 | AS 2605 (AS 2201 in an integrated audit) |
 | **Auditor's specialist** | AU-C 620 | AS 1210 (specialist engaged by the firm); AS 1201 (specialist employed by the firm) |
-| **Management's specialist** | AU-C 500 | AS 1105 |
+| **Management's specialist** | AU-C 501 | AS 1105 |
 | **Component auditors and referred-to auditors** | AU-C 600 (as revised by SAS 149) | AS 1201 (supervising other auditors); AS 1206 (dividing responsibility) |
 
 ---
@@ -81,14 +81,14 @@ When internal auditors provide **direct assistance**, the external auditor direc
 
 - The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
 
-- The entity must agree in writing that the internal auditors may follow the external auditor's instructions without interference, and the internal auditors must agree in writing to keep the audit matters confidential and to report any threat to their objectivity.
+- Before the work starts, the auditor obtains a **written acknowledgment** from management or those charged with governance that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor.
 - Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that the internal audit function has reported or will report to management or those charged with governance, or that relate to the external auditor's decisions about using the internal audit function.
 
 PCAOB standards also permit direct assistance. Under AS 2605, the auditor assesses the competence and objectivity of the internal auditors and supervises, reviews, evaluates, and tests their work.
 
 <MultipleChoice id="MCQ-AUD-00585">
 
-Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained the required written agreements. Which task may Honeycomb assign to them?
+Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained Bear's required written acknowledgment. Which task may Honeycomb assign to them?
 
 - [o] Vouching a sample of routine disbursements, selected by Honeycomb, to invoices
   > Vouching routine items that Honeycomb selected involves little judgment and no higher-risk area, so it is the kind of work direct assistance is for, under Honeycomb's direction, supervision, and review.
@@ -153,13 +153,13 @@ Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pe
 - Agree with the actuary on the nature, scope, and objectives of the work
   > Agreeing on the work to be performed is required for an auditor's specialist, whom the auditor engages. Polar's actuary works for management, so the auditor does not set its scope.
 - [o] Evaluate the actuary's competence, capabilities, and objectivity
-  > For a management's specialist, AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
+  > For a management's specialist, AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
 - Refer to the actuary's work in the auditor's report
   > The auditor does not refer to a specialist in an unmodified report, because readers might take it as a qualification or a division of responsibility.
 - Direct, supervise, and review the actuary as a member of the team
   > Direction, supervision, and review apply to engagement team members, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.
 
-The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it does not mention the specialist in an unmodified report.
+The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it does not mention the specialist in an unmodified report.
 
 </MultipleChoice>
 
@@ -417,18 +417,18 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00597">
 
-Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which written agreement must Honeycomb obtain from Polar?
+Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which written acknowledgment must Honeycomb obtain from Polar?
 
-- Its agreement to review the internal auditors' work before Honeycomb sees it
-  > The external auditor directs, supervises, and reviews work done under direct assistance. Polar's agreement must be that the internal auditors may follow Honeycomb's instructions without interference, not that Polar will review their work first.
-- [o] Its agreement that they may follow Honeycomb's instructions without interference
-  > AU-C 610 requires written agreement from the entity that the internal auditors may follow the external auditor's instructions and that the entity will not interfere with their work for the auditor.
-- Its agreement to share responsibility for the procedures the internal auditors perform
-  > Honeycomb keeps sole responsibility for the opinion, including the work done under direct assistance. No agreement transfers part of it to Polar.
-- Its agreement that the internal auditors will keep the audit matters confidential
-  > Confidentiality is part of the agreement the internal auditors themselves sign, along with reporting threats to their objectivity. Polar's agreement concerns noninterference.
+- That Polar will review the internal auditors' work before Honeycomb sees it
+  > The external auditor directs, supervises, and reviews work done under direct assistance. A review by Polar first would be the kind of intervention that the acknowledgment rules out.
+- [o] That they may follow Honeycomb's instructions without Polar's intervention
+  > AU-C 610 requires a written acknowledgment from management or those charged with governance that the internal auditors may follow the external auditor's instructions and that the entity will not intervene in that work.
+- That Polar shares responsibility for the procedures the internal auditors perform
+  > Honeycomb keeps sole responsibility for the opinion, including the work done under direct assistance. Nothing Polar signs transfers part of it.
+- That Polar has found the internal auditors to be objective and competent
+  > Evaluating the internal auditors' objectivity and competence is the external auditor's job, and Honeycomb has already done it. It cannot rest on the client's word.
 
-Before using internal auditors to provide direct assistance, AU-C 610 requires two written agreements. The entity agrees that the internal auditors may follow the external auditor's instructions without interference from the entity. The internal auditors agree to keep the audit matters confidential and to report any threat to their objectivity. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
+Before using internal auditors to provide direct assistance, AU-C 610 requires the external auditor to obtain a written acknowledgment from management or those charged with governance. It says that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
 
 </MultipleChoice>
 
@@ -439,13 +439,13 @@ Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer with significant oi
 - A Honeycomb partner who is an expert in revenue recognition for energy contracts
   > Revenue recognition is accounting. A specialist has expertise in a field other than accounting or auditing, so this partner is a member of the engagement team with specialized accounting expertise.
 - A petroleum engineer whom Grizzly hires to estimate its proved reserves
-  > An expert whose work the entity uses to prepare its statements is a management's specialist. The auditor evaluates that work under AU-C 500 but did not engage the engineer.
+  > An expert whose work the entity uses to prepare its statements is a management's specialist. The auditor evaluates that work under AU-C 501 but did not engage the engineer.
 - [o] A geologist whom Honeycomb engages to evaluate Grizzly's reserve estimates
   > The geologist has expertise in a field other than accounting or auditing and works for the auditor, helping it obtain evidence, so the geologist is an auditor's specialist under AU-C 620.
 - A Grizzly internal auditor who tests the controls over reserve reporting
   > Internal auditors are evaluated under AU-C 610 and may provide direct assistance, but auditing is their field, so they are not specialists.
 
-A specialist is an individual or organization with expertise in a field other than accounting or auditing, such as engineering or geology. Who engaged the specialist decides the type: one engaged or employed by the auditor to help it obtain evidence is an auditor's specialist under AU-C 620, and one whose work the entity uses to prepare its statements is a management's specialist under AU-C 500. Accounting experts on the team and internal auditors are not specialists at all.
+A specialist is an individual or organization with expertise in a field other than accounting or auditing, such as engineering or geology. Who engaged the specialist decides the type: one engaged or employed by the auditor to help it obtain evidence is an auditor's specialist under AU-C 620, and one whose work the entity uses to prepare its statements is a management's specialist under AU-C 501. Accounting experts on the team and internal auditors are not specialists at all.
 
 </MultipleChoice>
 

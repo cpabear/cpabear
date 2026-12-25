@@ -3,45 +3,45 @@
   "hash": "bfc679397393",
   "answers": [
     {
-      "id": "TBS-AUD-00058.tbs-concept.v2",
+      "id": "TBS-AUD-00058.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "When inventory is counted before year end, the auditor must connect the count to the year-end balance.\n\n- **Test counts.** Tracing goods on the floor to the tags tests completeness. Finding the goods behind a sample of tags tests existence.\n- **Cutoff.** The auditor records the last receiving and shipping documents used before the count.\n- **Ownership.** Consignors own consigned goods, wherever they sit. For goods that others hold, the auditor needs evidence that they exist, usually a confirmation.\n- **Valuation.** Counting does not show that old or discontinued goods are worth their cost.\n- **Rollforward.** Start with the count, add purchases, subtract cost of sales, and investigate differences beyond the planned threshold.\n\nAlder Creek counted two months early, so each link matters. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
+      "text": "A count shows what was on the shelves on one day. Year-end inventory needs more: the goods must belong to the company, they must be worth what the records say, and an early count has to be carried forward to the balance sheet date.\n\n- **Direction of a test count.** A test can find only the errors that its starting point allows. Starting from the goods finds items that nobody recorded, an error of completeness. Starting from the records finds items that are not there, an error of existence.\n- **Cutoff.** It follows the movement of goods. The auditor therefore notes which documents were the last to record goods coming in and going out before the count.\n- **Ownership.** Goods on consignment belong to the consignor, wherever they are stored. When someone else holds the company's goods, evidence about them should come from outside the company's own records.\n- **Condition and value.** Inventory is carried at the lower of cost and net realizable value. Goods that are old, damaged, or discontinued may bring in less than they cost, even though they exist and are owned.\n- **The rollforward.** After an early count, the auditor must have evidence that later changes were properly recorded. The count, plus purchases received, less the cost of goods sold, gives an expected year-end amount. The auditor compares it with the records, using the limit set in the audit plan.\n\nFor Alder Creek, ask what each sentence of the memo claims, then whether the work it describes could show that. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
       "followups": [
-        "When can inventory be counted before year end?",
-        "How is inventory held by others audited?",
-        "What is net realizable value?"
+        "When is attending a count impracticable?",
+        "What are cycle counts?",
+        "What if many test counts disagree with the tags?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00058.tbs-steps.v2",
+      "id": "TBS-AUD-00058.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Period after the count.** Replace the claim that no work is needed. Say you will obtain evidence that changes through December 31 were properly recorded.\n2. **Floor to tag.** Keep the original text, because tracing goods to tags tests completeness.\n3. **Tag to floor.** Change to existence, since finding the goods behind a tag shows that what was recorded is there. The tags show quantities, not prices, so this test says nothing about pricing.\n4. **Cutoff.** Record RR-8841 and BL-22917, the last receiving and shipping documents, because cutoff follows the movement of goods.\n5. **Verdant goods.** Say they were properly excluded, because Verdant owns them.\n6. **Pinecrest goods.** Include them, since Alder Creek owns them, and confirm their quantities and condition with Pinecrest.\n7. **Fertilizer.** The product is discontinued and past its best-by date, and counting it does not show that it is worth its cost. Inquire of management and evaluate a write-down to net realizable value.\n8. **Expected balance.** Keep the original figure. With a 30% margin, cost of sales is 70% of sales: $2,300,000 × 70% = $1,610,000. Count plus purchases less that cost is $3,860,000 + $1,420,000 - $1,610,000 = $3,670,000.\n9. **Difference.** Change the ending to say you will investigate. The records exceed the expected balance by $3,742,000 - $3,670,000 = $72,000, more than the $30,000 the audit plan allows.\n10. **Conclusion.** Delete the text, since observing an earlier count cannot show that year-end inventory is fairly stated.",
+      "text": "1. **\"no procedures are needed for the period...\"** The count was two months early, so AU-C 501 requires evidence about the changes since then. Choose **we will obtain evidence that changes in inventory between the count and December 31 were properly recorded, as described below**. Reliable perpetual records make an early count acceptable. They do not remove this work, and a second full count is not required.\n2. **\"to test the completeness of the count.\"** Keep it: **[Original text]**. Going from the floor to the tags shows whether everything there was recorded.\n3. **\"to test whether the quantities were priced correctly.\"** This test goes from the tags to the floor, and the tags carry no prices. Choose **to test the existence of the inventory recorded**.\n4. **\"We recorded the number of the last sales invoice...\"** An invoice can carry a different date from the shipment. From the Observation Notes, choose the version with **the last receiving report (RR-8841) and the last shipping document (BL-22917)**. Cutoff matters at the count date as well as at year-end.\n5. **\"The Verdant Pottery goods in Bay 12 were included...\"** The notes say they were set apart and not counted, and Verdant owns them. Choose the version that says they **were properly excluded from the count**.\n6. **\"Goods held on consignment by Pinecrest Nursery... are excluded...\"** Here Alder Creek is the consignor, so the $210,000 is its inventory. Choose the version that says they **belong to Alder Creek and are included in inventory**, with quantities and condition to be confirmed with Pinecrest. The team never saw these goods, and Alder Creek's own records are not enough.\n7. **\"Because the pallets were counted and tagged...\"** Counting shows only that the fertilizer exists. It is discontinued and past its date, so choose **We will inquire of management about these goods and evaluate whether they should be written down to net realizable value**. Writing it all off now would skip the evidence.\n8. **\"$3,670,000,\"** Keep it: **[Original text]**. With a 30% margin, cost is 70% of sales: $2,300,000 × 70% = $1,610,000. Then $3,860,000 + $1,420,000 - $1,610,000 = $3,670,000. Deducting sales at selling price gives $2,980,000.\n9. **\"which is $72,000 less than the perpetual records...\"** The amount is right: $3,742,000 - $3,670,000 = $72,000. The test is wrong, because the audit plan allows only $30,000 without investigation. Choose **We will investigate the difference before accepting the December 31 balance**. The rollforward uses an average margin, so an adjustment must wait until the cause is known.\n10. **\"Based on our observation, inventory is fairly stated...\"** Choose **[Delete Text]**. Watching an October count cannot support a conclusion about December 31, and valuation, consigned goods, and the $72,000 are still open. The other versions overstate the work too.",
       "followups": [
-        "Why not compare the difference with performance materiality?",
-        "How does gross margin give cost of sales?",
-        "What would confirming Pinecrest's goods cover?"
+        "What if the fertilizer sold in January below cost?",
+        "How would the team test purchases in the rollforward?",
+        "What if Pinecrest Nursery were related to Alder Creek?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00058.tbs-exhibits.v1",
+      "id": "TBS-AUD-00058.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Physical Inventory Instructions (Excerpt).** Check the consignment passages against items 3 and 5, which say whose goods are where and how each gets into the listing. Item 1, on stopping shipping and receiving, helps with the cutoff passage.\n\n**Observation Notes.** Check the test count, cutoff, and fertilizer passages against these. Note the direction of each test, the last document numbers, and the dates on the bags. The fire suppression inspection changes no passage.\n\n**Rollforward Data.** Use it for the period after the count and the rollforward passages. Note the gross margin, which turns sales into cost, the perpetual balance, and which threshold the audit plan sets for investigating differences.",
+      "text": "**Physical Inventory Instructions (Excerpt).** This shows how the count was meant to work, and which goods are in the final listing.\n\n- **Item 1.** The date tells you how long the gap is before year-end. Stopping shipping and receiving matters for cutoff.\n- **Items 3 and 5.** These are the two consignment arrangements, and they run in opposite directions. For each one, name the consignor and then compare the memo's treatment.\n- **Item 5 again.** Note who supplied the figure for the goods at Pinecrest, and ask what other evidence the auditor has.\n- **Items 2 and 4.** They describe good practice and change no answer.\n\n**Observation Notes.** This is what the auditor did and saw, so check the memo's claims against it.\n\n- **The document numbers.** There are three. Ask which of them record a physical movement of goods.\n- **The test counts.** Note where each group of 25 started and where it ended.\n- **Bay 12.** Compare it with what the memo says about Verdant's goods.\n- **Aisle 30.** Put together the product's status, the date on the bags, and what the tags leave out.\n- **The tag numbers and the fire suppression inspection.** They change no answer.\n\n**Rollforward Data.** Use this for the last part of the memo.\n\n- **The count, purchases, and sales.** Rebuild the expected balance. Sales are at selling price and inventory is at cost, so use the margin to convert before you subtract.\n- **The perpetual balance.** Compare it with your expected balance.\n- **The two limits below the table.** Read what each amount is for, then decide which one applies to any difference you find.",
       "followups": [
-        "What do test counts in each direction show?",
-        "Why record the last receiving report number?",
-        "What does a rollforward compare?"
+        "What should good count instructions provide for?",
+        "What does the auditor do after the count?",
+        "Which goods in transit belong to the buyer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00058.tbs-concept": 2,
-    "TBS-AUD-00058.tbs-steps": 2,
-    "TBS-AUD-00058.tbs-exhibits": 1
+    "TBS-AUD-00058.tbs-concept": 3,
+    "TBS-AUD-00058.tbs-steps": 3,
+    "TBS-AUD-00058.tbs-exhibits": 2
   }
 }

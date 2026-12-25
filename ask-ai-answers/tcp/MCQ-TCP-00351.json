@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00351.mcq-concept.v2",
+      "id": "MCQ-TCP-00351.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Debt basis that losses used up comes back when the S corporation earns money again. It can be restored only up to what the shareholder lent, and the rest of the income raises stock basis.\n\n- The restoration comes from the year's **net increase**: income items less distributions, losses, and nondeductible expenses.\n- The net increase restores **debt basis first**, up to the loan's original amount.\n- Income not needed for debt basis raises **stock basis**, and the distribution then reduces stock basis.\n\nDana's net increase is $30,000 - $10,000 = $20,000. Restoring her debt basis from $12,000 to the note's $20,000 takes $8,000. The other $22,000 of income raises stock basis, and the $10,000 distribution leaves $12,000. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "text": "This question tests how a year of income restores debt basis that earlier losses used, and how much is left for stock basis.\n\nIn plain English, losses that ate into Dana's basis in her loan come back first when Bear Co. earns money again. But the loan can be restored only to what she lent, so income beyond that goes to stock basis.\n\nThe rules, as the book applies them:\n\n- The restoration comes from the year's **net increase**: the year's income items less its distributions and any losses or nondeductible expenses.\n- The net increase restores reduced **debt basis first**, but only up to the loan's original amount, here the note's $20,000 face.\n- Income not needed for debt basis increases **stock basis**, and the year's distribution then reduces stock basis in the usual order.\n\n| Dana | Debt basis | Stock basis |\n|---|---:|---:|\n| Start of 2026 | $12,000 | $0 |\n| Restored by the net increase | 8,000 | |\n| Rest of the income ($30,000 - $8,000) | | 22,000 |\n| Distribution | | (10,000) |\n| End of 2026 | $20,000 | $12,000 |\n\nThe net increase is $30,000 - $10,000 = $20,000. Only $8,000 of it is needed to bring debt basis back to the $20,000 face, so stock basis ends at $12,000. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
       "followups": [
         "What if Bear Co. had distributed $25,000 instead?",
         "Can debt basis ever be restored past the note's face?",
         "How would an open account advance change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00351.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00351.mcq-explain-choices": 1,
-    "MCQ-TCP-00351.mcq-concept": 2,
+    "MCQ-TCP-00351.mcq-concept": 3,
     "MCQ-TCP-00351.mcq-steps": 1
   }
 }

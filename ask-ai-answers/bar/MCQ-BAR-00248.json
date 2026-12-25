@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00248.mcq-concept.v2",
+      "id": "MCQ-BAR-00248.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Base, best, and worst cases show only three possible futures. Monte Carlo simulation fills in the picture. Each uncertain input gets a probability distribution, and linked inputs are tied together. A computer then:\n\n1. draws a value for every input;\n2. computes the NPV;\n3. repeats thousands of times.\n\nThe result is a distribution of NPVs, so you can read the average, spread, and chance of a negative NPV. It is only as good as the estimated inputs, and management still decides.\n\nSee [Monte Carlo Simulation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#monte-carlo-simulation).",
+      "text": "This question tests what Monte Carlo simulation adds to scenario analysis.\n\nThe idea: base, best, and worst cases describe three possible futures, but the real future can land anywhere, and three points say nothing about the outcomes between them. Monte Carlo simulation fills in the picture. Instead of three sets of values, the analyst gives each uncertain input a probability distribution and specifies which inputs move together. Then a computer:\n\n1. Draws a value for every input from its distribution.\n2. Computes the NPV.\n3. Repeats the process thousands of times.\n\nThe output is a distribution of NPVs, from which the analyst reads the average, the spread, and the probability of any result. If 1,700 of Bear Co.'s 10,000 trials produce a negative NPV, the chance that automation fails to earn its 10% return is about 17%, a finer answer than the scenarios' rough \"one case in four.\"\n\nWhat simulation does not do matters as much. The distributions and the links between inputs are estimates, so the result is only as good as they are. And the result informs the decision; management still decides whether the risk is acceptable. That is why the answer is a distribution of NPVs drawn from thousands of trials, not an estimate-free NPV or a decision that makes itself. See [Monte Carlo Simulation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#monte-carlo-simulation).",
       "followups": [
         "How is a simulation different from an expected value?",
         "What distribution might Polar give unit volume?",
         "Why must the analyst say which inputs move together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00248.mcq-explain-choices": 1,
-    "MCQ-BAR-00248.mcq-concept": 2,
+    "MCQ-BAR-00248.mcq-concept": 3,
     "MCQ-BAR-00248.mcq-remember": 1
   }
 }

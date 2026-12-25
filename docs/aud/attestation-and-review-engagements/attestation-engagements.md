@@ -98,7 +98,7 @@ An **examination** gives the highest level of assurance available under the SSAE
 - In an **assertion-based examination** (AT-C 205), the responsible party measures the subject matter against the criteria and provides a written assertion. The practitioner requests that assertion and may report on either the subject matter or the assertion.
 - In a **direct examination** (AT-C 206, added by SSAE 21), the practitioner does the measuring or evaluating. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement or evaluation.
 
-The examination report includes a title with the word **"independent,"** identifies the subject matter, the criteria, and the responsible party, describes the responsibilities of the responsible party and the practitioner, states that the examination was conducted under AICPA attestation standards and that the practitioner is independent, and gives the opinion, signature, city and state, and date.
+The examination report includes a title with the word **"independent,"** identifies the subject matter, the criteria, and the responsible party, describes the responsibilities of the responsible party and the practitioner, states that the examination was conducted under AICPA attestation standards and that the practitioner is required to be independent, and gives the opinion, signature, city and state, and date.
 
 When the subject matter is **materially misstated**, the practitioner expresses a **qualified** or **adverse** opinion, and the opinion is stated directly on the subject matter rather than on the assertion. A scope limitation can lead to a qualified opinion or a disclaimer.
 
@@ -144,7 +144,7 @@ The SSAEs recognize two kinds of examination. In an assertion-based examination 
 
 A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance**. The practitioner performs mainly inquiry and analytical procedures and reports a conclusion in negative-assurance form. Reviews are useful when users want some comfort at a lower cost than an examination.
 
-The review report follows the examination report's structure, with two differences in wording. It states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is independent.
+The review report follows the examination report's structure, with two differences in wording. It states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
 
 :::caution
 
@@ -470,7 +470,7 @@ Polar Inc. engages a CPA who is independent of it to review its statement of gre
 - Our procedures and findings are listed below, with no conclusion
   > Procedures and findings with no conclusion make up an agreed-upon procedures report. A review report ends with a conclusion.
 
-A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
+A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is required to be independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
 
 </MultipleChoice>
 

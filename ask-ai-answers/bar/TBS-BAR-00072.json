@@ -3,45 +3,45 @@
   "hash": "4d078795a969",
   "answers": [
     {
-      "id": "TBS-BAR-00072.tbs-concept.v1",
+      "id": "TBS-BAR-00072.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "How a cost behaves tells you what it will be at a new level of activity, and only costs that change with a choice should affect that choice.\n\n- **Behavior.** A variable cost keeps the same amount per unit. A fixed cost keeps the same total. A step-fixed cost is level within a range and then jumps. A mixed cost has a fixed part and a variable part, which the high-low method separates.\n- **Joint costs.** These are spent before the products split. They are allocated by sales value, by quantity, or by another basis, only so that each product has a cost.\n- **Sell or process further.** Compare the added revenue with the added cost after split-off. Joint costs are the same either way.\n\nThurgarton needs both ideas, one for its July budget and one for the two processing questions. See [Fixed, Variable, and Mixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs).",
+      "text": "To budget a cost, you need to know how it moves with volume. To make a decision, you need to know whether it moves with the decision. Those are two different questions, and this task asks both.\n\n**How costs behave**\n\n- **Variable.** The total moves in proportion to activity, so the cost per unit is constant.\n- **Fixed.** The total stays level, so the cost per unit falls as volume rises.\n- **Step-fixed.** The total is level within a range, then jumps when activity passes a limit.\n- **Mixed.** Part is fixed and part is variable. The high-low method separates them, using the periods with the highest and lowest activity.\n\n**Joint costs**\n\n- They are spent before the products separate, so no one can say how much of them each product really caused. They are divided by a rule, such as sales value or weight. The rule changes each product's share and never the total.\n- When a by-product's value is deducted first, only what is left goes to the main products.\n\n**Processing further**\n\n- Compare the revenue it adds with the cost it adds after the split. Joint costs are already spent either way, so they play no part. The same goes for any cost that is only charged to the product and would be paid regardless.\n\nFor Thurgarton, the July budget turns on the first idea, and the two processing proposals turn on the last. When you judge the loss on the meal, ask which amounts would really go away if the mill stopped selling it. See [Fixed, Variable, and Mixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#fixed-variable-and-mixed-costs) and [Joint Products and By-Products](/bar/business-analysis-historical/costing-methods#joint-products-and-by-products).",
       "followups": [
         "What are the weaknesses of the high-low method?",
-        "How is a step-fixed cost different from a mixed cost?",
-        "What is the relevant range?"
+        "What is the relevant range?",
+        "How does a step-fixed cost affect breakeven?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00072.tbs-steps.v1",
+      "id": "TBS-BAR-00072.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Seed (B2).** In the Crushing Department Cost Records, seed is $420 a ton in every month. A constant cost per ton is variable.\n2. **Supervision (B3).** It stays at $18,000 up to 5,000 tons and jumps to $27,000 above that, so it is step-fixed.\n3. **Power and maintenance (B4).** The total rises with tons, but the cost per ton falls. It is mixed.\n4. **High-low (second table, B2, B3).** Use the months with the most and the fewest tons, May and February. The variable part is ($124,000 - $90,400) ÷ (6,000 - 3,600) = $14 a ton. The fixed part is $124,000 - $14 × 6,000 = $40,000.\n5. **Joint costs (second table, B4).** For 5,500 tons, seed is 5,500 × $420 = $2,310,000. Add $96,000 for the lease and depreciation and $27,000 for supervision, since July is above 5,000 tons. Power and maintenance is $40,000 + $14 × 5,500 = $117,000. The total is $2,550,000.\n6. **Allocation (third table, B2, B3).** The hulls are worth 1,100 × ($34 - $4) = $33,000, which comes off first. That leaves $2,517,000. Crude oil sells for $2,541,000 and meal for $635,250, so oil has 80% of the value: 80% × $2,517,000 = $2,013,600. By weight, meal is 1,815 of 4,125 tons, or 44%: 44% × $2,517,000 = $1,107,480.\n7. **Refining (fourth table, B2).** Revenue rises by ($1,290 - $1,100) × 2,310 = $438,900. Refining adds $130 × 2,310 = $300,300 and $95,000 of rent. The gain is $43,600. The $60,000 of administration is paid either way.\n8. **Pelletizing (fourth table, B3).** Each ton of pellets brings $42 more than plain meal but costs $48 to make, a loss of $6 a ton: 1,815 × -$6 = -$10,890.\n9. **Meal loss (fifth table, B2).** The loss comes from how the joint costs are divided. Without the meal, the mill would lose its revenue and still bear those costs.",
+      "text": "1. **Sunflower seed (B2).** Divide the cost by the tons in the cost records: $1,764,000 ÷ 4,200 = $420 in January, and $2,520,000 ÷ 6,000 = $420 in May. A constant amount per ton is **Variable**.\n2. **Shift supervision (B3).** It is $18,000 up to 5,000 tons and $27,000 above that. It is **Step-fixed**, not mixed, because it does not change within either range.\n3. **Power and maintenance (B4).** The total rises with volume, but the cost per ton falls from $25.11 in February to $20.67 in May. It is **Mixed**.\n4. **High-low method (second table, B2, B3).** The months are chosen by tons: May at 6,000 and February at 3,600. The variable part is ($124,000 - $90,400) ÷ 2,400 = **$14** a ton. The fixed part is $124,000 - $14 × 6,000 = **$40,000**. April and January have the highest and lowest costs, but choosing by cost would misstate both parts.\n5. **Joint costs (B4).** For July's 5,500 tons, seed is 5,500 × $420 = $2,310,000. The lease and depreciation are $96,000. Supervision is $27,000, because July is above 5,000 tons. Power and maintenance is $40,000 + $14 × 5,500 = $117,000. The total is **$2,550,000**.\n6. **Oil, by sales value (third table, B2).** The hulls bring 1,100 × ($34 - $4) = $33,000 after hauling, which leaves $2,517,000 to allocate. Oil would sell for 2,310 × $1,100 = $2,541,000 and meal for 1,815 × $350 = $635,250, so oil has 80% of the value: 80% × $2,517,000 = **$2,013,600**.\n7. **Meal, by tons (B3).** The main products weigh 2,310 + 1,815 = 4,125 tons, and meal is 44% of that: 44% × $2,517,000 = **$1,107,480**. Leave out the hulls and the moisture, which take no share.\n8. **Refining the oil (fourth table, B2).** Revenue rises by ($1,290 - $1,100) × 2,310 = $438,900. Refining adds $130 × 2,310 = $300,300 and the $95,000 rental. Income changes by $438,900 - $300,300 - $95,000 = **$43,600**. The $60,000 of administration is paid either way. Counting it would turn a good idea into a loss.\n9. **Pelletizing the meal (B3).** Each ton brings in $392 - $350 = $42 more and costs $48 more, a loss of $6: 1,815 × -$6 = **-$10,890**.\n10. **The loss on the meal (fifth table, B2).** By tons, the meal shows $635,250 - $1,107,480 = -$472,230. Choose the statement that begins **\"The loss comes from how the joint costs are divided\"**. Dropping the meal would give up $635,250 of revenue and save none of those costs. Pelletizing is no cure, since it loses another $10,890.",
       "followups": [
-        "Why use the highest volume month instead of the highest cost?",
-        "Why are the hulls deducted before the allocation?",
-        "What happens to fixed cost per ton as volume rises?"
+        "What if July's plan were 4,900 tons?",
+        "At what refined oil price would refining break even?",
+        "What would power and maintenance cost at 4,500 tons?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00072.tbs-exhibits.v1",
+      "id": "TBS-BAR-00072.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Crushing Department Cost Records.** For the first table, divide each cost by the tons crushed, and see whether the total or the amount per ton holds steady. For the high-low method, pick the two months by tons, not by cost. The note under the table explains when a supervisor is added, so check it against July's volume.\n\n**July Production Plan.** The tons and prices are for the third and fourth tables. Compare the main products' sales values for one method and their tons for the other. Read how the hulls are sold and what the mill pays to move them. The moisture is not a product and has no price.\n\n**Email from Plant Controller.** The first point tells you how to estimate each cost for July. The second tells you what to do with the hulls before you allocate. For the two ideas, list the added revenue and added costs of each, and decide whether each cost named would change if Thurgarton went ahead. You can skip the remark about subsidies.",
+      "text": "**Crushing Department Cost Records.** This is the evidence for how each cost behaves, and the base for July's budget.\n\n- **Tons crushed.** Divide each cost by the tons in a few months. See whether the total holds steady, the amount per ton holds steady, or neither does.\n- **Shift supervision.** Read it beside the last sentence under the table, then place July's volume in the pattern.\n- **Power and maintenance.** Choose two months for the high-low method. The highest and lowest costs do not fall in the same months as the highest and lowest tons, so be clear about which one the method uses.\n- **The opening words under the table.** They tell you that these four costs are all you need for the total.\n\n**July Production Plan.** This is for the allocation and the two ideas.\n\n- **Tons and price at split-off.** Multiply them for one allocation method. Use the tons alone for the other.\n- **Which rows count.** Decide which outputs are main products before you add anything up.\n- **The hulls.** Note the price and the cost of hauling, since you need the net amount.\n- **The yields.** The tons are already worked out from them, so they change no answer.\n\n**Email from Plant Controller.** This gives the methods and the proposals.\n\n- **Point 1.** It tells you how to estimate each cost.\n- **Point 2.** It gives the order of work: what comes off before the rest is allocated.\n- **Points 3 and 4.** For each cost named, ask whether Thurgarton would pay it only if it went ahead. Compare those costs with the added revenue, not with the full price.\n- **The last line.** No tons are lost, so the plan's quantities still hold.",
       "followups": [
         "How do I recognize a mixed cost from past data?",
-        "When is a cost relevant to a decision?",
-        "What does the high-low method assume about the cost line?"
+        "What makes a cost relevant to a decision?",
+        "Does the high-low method work with average costs per unit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00072.tbs-concept": 1,
-    "TBS-BAR-00072.tbs-steps": 1,
-    "TBS-BAR-00072.tbs-exhibits": 1
+    "TBS-BAR-00072.tbs-concept": 2,
+    "TBS-BAR-00072.tbs-steps": 2,
+    "TBS-BAR-00072.tbs-exhibits": 2
   }
 }

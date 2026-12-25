@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00336.mcq-concept.v2",
+      "id": "MCQ-FAR-00336.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A company that self-insures carries its own risk. Choosing to carry a risk is not an obligation.\n\n- **Before a loss event:** no liability, however likely future losses seem.\n- **After a loss event:** accrue when the loss is probable and reasonably estimable, including claims **incurred but not reported (IBNR)**, which the company must estimate.\n\nSo Sloth accrues only for Year 1 injuries.\n\nSee [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
+      "text": "This question tests what a self-insurer may and may not accrue.\n\nIn plain English: a company that self-insures has chosen to carry its own risk instead of buying insurance. Choosing to bear a risk is not an obligation. Until an injury, fire, or accident actually happens, no one has a claim against the company. Once it happens, the company owes for it, whether or not the claim has been filed yet.\n\nThe rules:\n\n- **Before a loss event:** no liability, however likely future losses seem. There is no past event.\n- **After a loss event:** the ordinary loss contingency rules apply. Claims for events before the balance sheet date are accrued when the loss is probable and reasonably estimable, including claims **incurred but not reported (IBNR)**.\n\nApplied to Sloth at December 31, Year 1:\n\n| Item | Loss event occurred? | Accrue? |\n|---|---|---|\n| Filed claims for Year 1 injuries | Yes | $60,000 |\n| Estimated unfiled claims for Year 1 injuries | Yes | 25,000 |\n| Expected Year 2 injuries | No | 0 |\n| Cost of commercial insurance | Not a loss | 0 |\n| Liability | | $85,000 |\n\n```journal\nDec 31, Year 1\nDr. Workers' compensation expense[x] 85,000\nCr. Self-insurance liability[l] 85,000\n```\n\nSee [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
       "followups": [
         "Would a self-insured warehouse fire be handled the same way?",
         "What if the unreported claims couldn't be estimated?",
         "How are self-insured medical claims handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00336.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00336.mcq-explain-choices": 1,
-    "MCQ-FAR-00336.mcq-concept": 2,
+    "MCQ-FAR-00336.mcq-concept": 3,
     "MCQ-FAR-00336.mcq-steps": 1
   }
 }

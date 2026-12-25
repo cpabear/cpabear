@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01149.mcq-steps.v2",
+      "id": "MCQ-BAR-01149.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **General Fund.** Report only the matured $40,000.\n2. **Water utility.** Report the full $200,000, which already includes the $15,000.\n3. **Add.** $40,000 + $200,000 = $240,000.\n\nThe answer is $240,000. The government-wide total would be $1,100,000.",
+      "text": "1. **Identify each fund's type.** The General Fund is a governmental fund, which measures current financial resources. The water utility is an enterprise fund, a proprietary fund, which reports on the accrual basis.\n2. **General Fund.** Report only what has matured: the $40,000 owed to employees who left before year-end. The other $860,000 is a general long-term liability.\n3. **Water utility.** Report the full liability: $200,000. The $15,000 owed to former employees is part of it, not an addition.\n4. **Add.** $40,000 + $200,000 = $240,000.\n5. **Compare with the government-wide total.** Both activity columns together report $900,000 + $200,000 = $1,100,000; the funds report less only because of the General Fund's matured-only rule.\n\nThe answer is $240,000.\n\nOn the exam, apply the matured-only rule fund by fund. It belongs to governmental funds alone; enterprise funds and internal service funds report the whole liability.",
       "followups": [
         "What would the General Fund report if no one had left?",
         "How much is reported in governmental activities?",
         "When does unpaid leave become matured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01149.mcq-explain-choices": 1,
     "MCQ-BAR-01149.mcq-concept": 1,
-    "MCQ-BAR-01149.mcq-steps": 2
+    "MCQ-BAR-01149.mcq-steps": 3
   }
 }

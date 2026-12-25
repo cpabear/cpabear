@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00485.mcq-steps.v1",
+      "id": "MCQ-FAR-00485.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the land at fair value.** $250,000. Grizzly's $140,000 cost is not used.\n2. **Subtract the liability the partnership assumes.** The $90,000 mortgage becomes Kodiak's debt.\n3. **Compute Grizzly's net contribution.** $250,000 - $90,000 = $160,000.\n4. **Record it.**\n\n```journal\nDr. Land[a] 250,000\nCr. Mortgage Payable[l] 90,000\nCr. Grizzly, Capital[e] 160,000\n```\n\n5. **Set Panda's facts aside.** Panda's cash and inventory, $60,000 + $45,000 = $105,000, go to Panda's capital account, not Grizzly's.\n\nGrizzly's capital account is credited with $160,000.\n\nOn the exam, ask two questions about every noncash contribution: what is it worth today, and what debt comes with it? The capital credit is the difference.",
+      "text": "1. **Value of the land.** A partnership records contributed assets at fair value on the contribution date, so that each partner gets credit for what the asset is worth now: $250,000. Grizzly's $140,000 cost stays out, because the rise in value took place while Grizzly owned the land.\n2. **Mortgage assumed.** Kodiak takes on the $90,000 debt along with the land. That relieves Grizzly of a debt, so it reduces what Grizzly has put in.\n3. **Grizzly's capital.** $250,000 - $90,000 = **$160,000**.\n4. **Panda's contribution.** The $60,000 of cash and $45,000 of inventory go to Panda's own capital account, so they do not affect Grizzly's.\n5. **Entry.** The land goes on the books at its full fair value, with the mortgage as a separate liability:\n\n```journal\nDr. Land[a] 250,000\nCr. Mortgage Payable[l] 90,000\nCr. Grizzly, Capital[e] 160,000\n```\n\nThe most common slip is to forget the mortgage, which gives $250,000. Subtracting the mortgage from Grizzly's cost instead of from fair value gives $50,000.",
       "followups": [
         "What is Kodiak's total capital after formation?",
         "What if the land's fair value were $200,000?",
         "Would the bonus method change Grizzly's credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00485.mcq-explain-choices": 1,
     "MCQ-FAR-00485.mcq-concept": 1,
-    "MCQ-FAR-00485.mcq-steps": 1
+    "MCQ-FAR-00485.mcq-steps": 2
   }
 }

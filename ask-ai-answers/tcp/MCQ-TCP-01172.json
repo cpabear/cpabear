@@ -3,16 +3,16 @@
   "hash": "f3399dfb9c5f",
   "answers": [
     {
-      "id": "MCQ-TCP-01172.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01172.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $200,000. Under §1045, gain on qualified small business stock held over 6 months is taxed only to the extent the proceeds exceed the replacement stock's cost. The deferred gain reduces the new stock's basis.\n\n**$50,000.** This subtracts the whole $600,000 gain from $650,000. The $150,000 taxed now should not reduce basis.\n\n**$200,000.** This is the answer. Recognized gain is $800,000 - $650,000 = $150,000. Deferred gain is $600,000 - $150,000 = $450,000. Basis is $650,000 - $450,000 = $200,000.\n\n**$500,000.** This subtracts the recognized $150,000 instead of the deferred $450,000.\n\n**$650,000.** This uses cost, so the deferred gain would never be taxed.",
+      "text": "The answer is $200,000. Under §1045, gain on QSBS held more than 6 months is recognized only to the extent the amount realized exceeds the cost of replacement QSBS bought within 60 days. The gain not recognized reduces the basis of the replacement stock, so it is deferred rather than forgiven.\n\n**$50,000.** This subtracts the whole $600,000 gain from the $650,000 cost of the Polar stock. But Skyler recognizes $150,000 of the gain now, because $150,000 of the proceeds was not reinvested. Only the $450,000 that is deferred reduces basis; subtracting the taxed gain too would tax it a second time later.\n\n**$200,000.** This is the answer. Recognized gain is $800,000 - $650,000 = $150,000, deferred gain is $600,000 - $150,000 = $450,000, and basis is $650,000 - $450,000 = $200,000.\n\n**$500,000.** This subtracts the $150,000 of recognized gain from the cost: $650,000 - $150,000. That reverses the rule. The recognized gain is taxed now and needs no basis adjustment; the deferred $450,000 is what must be carried into the new stock's basis so that it is taxed later.\n\n**$650,000.** This uses the Polar stock's cost, as if no gain had been deferred. If the basis stayed at cost, the $450,000 of deferred gain would escape tax when Skyler later sold the Polar stock.\n\nThe answer equals Skyler's $200,000 basis in the Grizzly stock. That is no coincidence: whenever some gain is recognized because less than the full proceeds was reinvested, the replacement stock ends up with the old stock's basis.",
       "followups": [
         "What is the holding period of the Polar stock?",
         "What if Skyler had reinvested all $800,000?",
         "Could Skyler use §1045 after holding only 4 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01172.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01172.mcq-steps.v2",
+      "id": "MCQ-TCP-01172.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the realized gain.** $800,000 - $200,000 = $600,000.\n2. **Confirm §1045 applies.** Held from September 2025 to March 2027, about 18 months, more than 6 months; replacement QSBS bought within 60 days; election made.\n3. **Compute the recognized gain.** Amount realized less the cost of the replacement stock: $800,000 - $650,000 = $150,000.\n4. **Compute the deferred gain.** $600,000 - $150,000 = $450,000.\n5. **Compute the basis of the Polar stock.** Cost less deferred gain: $650,000 - $450,000 = $200,000.\n\nThe answer is $200,000. On the exam, find the recognized gain first; the deferred gain is what is left, and only it reduces basis.",
+      "text": "1. **Does §1045 apply?** Skyler held the Grizzly stock about 18 months, and more than 6 is enough. The replacement is also qualified small business stock, it was bought within 60 days, and Skyler made the election.\n2. **Realized gain.** $800,000 - $200,000 = $600,000.\n3. **Recognized gain.** Gain is taxed only to the extent Skyler kept the money instead of reinvesting it: $800,000 - $650,000 = $150,000.\n4. **Deferred gain.** $600,000 - $150,000 = $450,000.\n5. **Basis in the Polar stock.** The deferred gain comes off the cost, so it will be taxed when the Polar stock is sold: $650,000 - $450,000 = **$200,000**.\n6. **Check.** Selling the Polar stock at once for $650,000 would produce $450,000 of gain, exactly what was deferred.\n\nThe most common slip is to subtract the whole $600,000 gain, which gives $50,000 and taxes $150,000 twice. Subtracting the recognized gain instead gives $500,000. Using the full $650,000 cost would forgive the deferred gain.",
       "followups": [
         "What if Skyler paid $900,000 for the Polar stock?",
         "What if Skyler had held the Grizzly stock only 5 months?",
-        "How is the $150,000 recognized gain taxed?"
+        "Does §1202 exclude any of the $150,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01172.mcq-explain-choices": 3,
+    "MCQ-TCP-01172.mcq-explain-choices": 4,
     "MCQ-TCP-01172.mcq-concept": 2,
-    "MCQ-TCP-01172.mcq-steps": 2
+    "MCQ-TCP-01172.mcq-steps": 3
   }
 }

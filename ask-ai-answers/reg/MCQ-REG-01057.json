@@ -3,16 +3,16 @@
   "hash": "b8ca2c3a7d08",
   "answers": [
     {
-      "id": "MCQ-REG-01057.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01057.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $220,000. Bonus depreciation covers MACRS property of 20 years or less, qualified improvement property, off-the-shelf software, and some used property. It has no taxable income limit.\n\n**$90,000.** This caps the deduction at taxable income, as Section 179's business income limit would. Bonus depreciation has no dollar or taxable income limit, so it can create or increase a net operating loss.\n\n**$200,000.** This leaves out the software. Off-the-shelf computer software is eligible.\n\n**$220,000.** This is the answer: $200,000 of new equipment plus $20,000 of software.\n\n**$280,000.** This adds the used truck. Used property qualifies only if the taxpayer did not use it before and did not buy it from a related party. Grizzly never used it, but bought it from its 100% parent. The truck gets only regular MACRS.",
+      "text": "The answer is $220,000. Bonus depreciation covers MACRS property with a recovery period of 20 years or less, qualified improvement property, off-the-shelf software, and used property the taxpayer did not use before and did not buy from a related party, and it has no taxable income limit.\n\n**$90,000.** This caps the deduction at Grizzly's $90,000 of taxable income, as Section 179's business income limit would. Bonus depreciation has no dollar limit and no taxable income limit, so it can create or increase a net operating loss.\n\n**$200,000.** This counts only the new equipment and leaves out the software. Off-the-shelf computer software is on the list of property eligible for bonus depreciation.\n\n**$220,000.** This is the answer: the new equipment, $200,000, plus the off-the-shelf software, $20,000. The truck is left out.\n\n**$280,000.** This adds the used truck. Used property qualifies only if the taxpayer did not use it before and did not buy it from a related party. Grizzly had never used the truck, but it bought the truck from its parent corporation, which owns all of Grizzly, so the truck fails the second test.\n\n| Asset | Eligible? | Why |\n|---|---|---|\n| New equipment, $200,000 | Yes | MACRS property of 20 years or less |\n| Used truck from the parent, $60,000 | No | Bought from a related party |\n| Off-the-shelf software, $20,000 | Yes | Named as eligible property |\n\nThe truck is still depreciated, just under regular MACRS rather than with bonus depreciation.",
       "followups": [
         "What if the truck came from an unrelated dealer?",
         "Is a new office building eligible for bonus depreciation?",
         "How does Section 179 treat the $90,000 of income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01057.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01057.mcq-explain-choices": 2,
+    "MCQ-REG-01057.mcq-explain-choices": 3,
     "MCQ-REG-01057.mcq-concept": 1,
     "MCQ-REG-01057.mcq-steps": 1
   }

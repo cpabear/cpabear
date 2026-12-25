@@ -3,33 +3,33 @@
   "hash": "a1ad32156d03",
   "answers": [
     {
-      "id": "MCQ-ISC-00185.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00185.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID)`. It covers the type, \"required,\" and the foreign key, and adds nothing else.\n\n**`CustomerID INTEGER REFERENCES Customers (CustomerID)`.** Without `NOT NULL`, an invoice could be saved with no customer, though the field is required.\n\n**`CustomerID INTEGER NOT NULL CHECK (CustomerID > 0)`.** A `CHECK` cannot look in the Customers table, so any positive number would pass, even one that matches no customer.\n\n**`CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID)`.** This is the answer. Each part of the dictionary entry has its clause.\n\n**`CustomerID INTEGER NOT NULL UNIQUE REFERENCES Customers (CustomerID)`.** The added `UNIQUE` would let each customer have only one invoice.",
+      "text": "The answer is `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID)`. The entry has four parts, and this declaration covers each of them and adds nothing else.\n\n**`CustomerID INTEGER REFERENCES Customers (CustomerID)`.** This links each invoice to an existing customer, but without `NOT NULL` the field may be NULL, and a foreign key accepts a NULL as a missing link. An invoice could be saved with no customer, and the entry says the field is required.\n\n**`CustomerID INTEGER NOT NULL CHECK (CustomerID > 0)`.** `NOT NULL` covers \"required,\" but a `CHECK` tests a value against a condition within the row; it cannot look in the Customers table. Customer 199, on invoice 5007, is greater than 0 and does not exist.\n\n**`CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID)`.** This is the answer. `INTEGER` is the type, `NOT NULL` makes the field required, and `REFERENCES Customers` makes it a foreign key whose every value must match an existing customer.\n\n**`CustomerID INTEGER NOT NULL UNIQUE REFERENCES Customers (CustomerID)`.** This implements the entry and then adds `UNIQUE`, which the entry does not call for. Customers to invoices is one-to-many, so CustomerID repeats in Invoices by design, and `UNIQUE` would let each customer have only one invoice.\n\nBecause a declared foreign key can be switched off, the examiner would still run the orphan check on the data.",
       "followups": [
         "Why does a foreign key accept NULL without NOT NULL?",
         "What does the orphan check return for Bear Co.?",
         "What would UNIQUE do to Polar Inc.'s two invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00185.mcq-concept.v2",
+      "id": "MCQ-ISC-00185.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each rule in a dictionary entry should appear in the schema as a constraint, and nothing more.\n\n\"Integer\" becomes `INTEGER`, \"required\" becomes `NOT NULL`, and \"foreign key, must exist in Customers\" becomes `REFERENCES Customers (CustomerID)`. A missing clause means a rule nobody enforces. An extra one, such as `UNIQUE`, would block a second invoice for the same customer. The auditor would still check the data, because a declared foreign key can be switched off. See [How an Examiner Uses the Dictionary](/isc/data-management/relational-databases#how-an-examiner-uses-the-dictionary).",
+      "text": "This question tests the first of the examiner's comparisons, dictionary against schema: each rule in the dictionary should appear as a constraint, and nothing more.\n\nA dictionary entry is written in business words, and each phrase translates into a clause of the declaration:\n\n| Dictionary entry says | Declaration needs |\n|---|---|\n| Integer | `INTEGER` |\n| Required | `NOT NULL` |\n| Foreign key to Customers; must exist in Customers | `REFERENCES Customers (CustomerID)` |\n\nPut together: `CustomerID INTEGER NOT NULL REFERENCES Customers (CustomerID)`.\n\nA missing clause is a finding: a dictionary rule with no constraint behind it is a rule nobody enforces. Without `NOT NULL`, the foreign key still accepts a NULL, and a `CHECK` on the number's range cannot tell whether a customer exists. \"Nothing more\" matters too, because extra constraints are not harmless. `UNIQUE` would turn the one-to-many relationship between customers and invoices into one-to-one, refusing a second invoice for any customer.\n\nSo that declaration implements the whole entry. Because a declared foreign key can be switched off, the examiner then compares the dictionary with the data as well: the orphan check should return nothing, and against Bear's data it returns invoice 5007. See [How an Examiner Uses the Dictionary](/isc/data-management/relational-databases#how-an-examiner-uses-the-dictionary).",
       "followups": [
         "How would the Status entry translate into the schema?",
         "Why can't a CHECK test that a customer exists?",
         "Which data test goes with this dictionary entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00185.mcq-explain-choices": 2,
-    "MCQ-ISC-00185.mcq-concept": 2,
+    "MCQ-ISC-00185.mcq-explain-choices": 3,
+    "MCQ-ISC-00185.mcq-concept": 3,
     "MCQ-ISC-00185.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "3f10963af16f",
   "answers": [
     {
-      "id": "MCQ-ISC-00139.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00139.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is secure deletion that overwrites the files' data. An ordinary delete usually removes only the pointer to a file, leaving the data on disk until overwritten.\n\n**A documented retention schedule for each class of file.** Bear has a schedule and followed it. The problem is how files were deleted.\n\n**Secure deletion that overwrites the files' data.** This is the answer. Overwriting the data, or destroying the media, leaves nothing for a utility to recover.\n\n**Regular backups of the file server to another location.** Backups add copies and do nothing to make deleted files unrecoverable.\n\n**Access controls that limit who may delete files.** An administrator was authorized to delete. Who deleted was not the problem.",
+      "text": "The answer is secure deletion that overwrites the files' data. An ordinary delete usually removes only the pointer to a file, leaving the data on the disk until something overwrites it, which is why a free utility could recover the files six months later.\n\n**A documented retention schedule for each class of file.** Bear has a schedule, and the files were deleted when it said, at seven years. The failure is not when the files were deleted but how.\n\n**Secure deletion that overwrites the files' data.** This is the answer. Disposition, the last stage of the data life cycle, needs secure deletion or destruction, documentation of the destruction, and adherence to the retention schedule. Bear had the schedule, and its deletion log is the documentation. What it lacked was a method that leaves nothing to recover: overwriting the data, or destroying the storage media.\n\n**Regular backups of the file server to another location.** Backups add copies of the data. They do nothing to make deleted files unrecoverable, and any backup that still holds the files would also have to be dealt with once the retention period ends.\n\n**Access controls that limit who may delete files.** The deletion was authorized and performed by an administrator, as it should have been. Who may delete files is not the problem; how they were deleted is.\n\nThe deletion log is there to show that documentation, one of disposition's controls, was in place, so the missing control has to be the method itself.",
       "followups": [
         "Why does an ordinary delete leave the data recoverable?",
         "Should Bear's backups of these files be destroyed too?",
         "Which life-cycle stage is most often neglected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00139.mcq-concept.v2",
+      "id": "MCQ-ISC-00139.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Disposition** is the last stage of the data life cycle and often the most neglected. Deleting a file is not destroying its data: a delete usually removes only the pointer, so a recovery tool can often bring the file back.\n\n| Control | Did Bear have it? |\n|---|---|\n| Adherence to retention schedules | Yes: destroyed after seven years |\n| Documentation of destruction | Yes: a log of each deletion and date |\n| Secure deletion or destruction | No: an ordinary delete |\n\nSecure deletion overwrites the data, or the media is destroyed. See [The Data Life Cycle](/isc/data-management/#the-data-life-cycle).",
+      "text": "This question tests the controls of **disposition**, the last stage of the data life cycle and the one the chapter calls the most often neglected.\n\nThe idea: deleting a file is not the same as destroying its data. A delete usually removes only the pointer that tells the system where the file is. The data itself stays on the disk until something else overwrites it, and until then a recovery tool can often bring it back.\n\nThe chapter lists disposition's key controls:\n\n| Control | Did Bear have it? |\n|---|---|\n| Adherence to retention schedules | Yes: files destroyed after seven years, as scheduled |\n| Documentation of destruction | Yes: a log of each deletion and its date |\n| Secure deletion or destruction | No: an ordinary delete |\n\nSecure deletion overwrites the data, or the storage media is destroyed, so that nothing can be recovered.\n\nBear's administrator deleted the files on schedule and logged each deletion, but used an ordinary delete. Six months later a consultant recovered several files with a free utility, which shows the data was still on the disk. So the missing control is secure deletion that overwrites the files' data. Backups and access controls do not address the problem, and backups would only add more copies to dispose of. See [The Data Life Cycle](/isc/data-management/#the-data-life-cycle).",
       "followups": [
         "What does secure deletion actually do to the data?",
         "How does a legal hold affect scheduled disposition?",
         "Why isn't the deletion log enough evidence of destruction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00139.mcq-explain-choices": 2,
-    "MCQ-ISC-00139.mcq-concept": 2,
+    "MCQ-ISC-00139.mcq-explain-choices": 3,
+    "MCQ-ISC-00139.mcq-concept": 3,
     "MCQ-ISC-00139.mcq-remember": 1
   }
 }

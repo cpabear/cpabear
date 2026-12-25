@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01182.mcq-steps.v1",
+      "id": "MCQ-REG-01182.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the threshold.** Joint return: $250,000.\n2. **List the earned income.** Lou's wages are $320,000. Ana's self-employment result is a $50,000 loss, which counts as zero.\n3. **Leave out investment income.** The $12,000 of interest is not wages or self-employment income.\n4. **Find the excess.** $320,000 - $250,000 = $70,000.\n5. **Compute the tax.** $70,000 × 0.9% = $630.\n6. **Compare with withholding.** Grizzly withheld 0.9% × ($320,000 - $200,000) = $1,080, which the couple claims as a payment.\n\nThe tax is $630. On the exam, set any self-employment loss to zero before measuring earnings against the threshold.",
+      "text": "1. **Wages.** On a joint return the couple's earnings are combined. Lou has $320,000 of wages, and Ana has none.\n2. **Ana's business loss.** Self-employment income is added only when it is above zero. A loss counts as zero, so it cannot shelter Lou's wages from this tax.\n3. **Interest.** The $12,000 is neither wages nor self-employment income, so it stays out.\n4. **Excess.** The joint threshold is $250,000: $320,000 - $250,000 = $70,000.\n5. **Tax.** $70,000 × 0.9% = **$630**.\n6. **Withholding.** Grizzly had to withhold on wages above $200,000, whatever the filing status: $120,000 × 0.9% = $1,080. That is a payment the couple claims on the return.\n\nThe most common slip is to subtract Ana's loss from Lou's wages, which gives $180. The loss does lower their income tax, just not this one. Taking the amount withheld as the tax gives $1,080, and adding the interest gives $738.",
       "followups": [
         "How much of the $1,080 is excess withholding?",
         "What if Ana's business showed a $40,000 profit?",
         "Does the interest bring any net investment income tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01182.mcq-explain-choices": 1,
     "MCQ-REG-01182.mcq-concept": 1,
-    "MCQ-REG-01182.mcq-steps": 1
+    "MCQ-REG-01182.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "0a216e484a6a",
   "answers": [
     {
-      "id": "MCQ-TCP-00610.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00610.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $74,000. Pat reports the whole guaranteed payment, less a share of the loss that the payment creates.\n\n**$74,000.** This is the answer. Sun Bear deducts the payment: $50,000 - $90,000 = a $40,000 loss. Pat's 40% is $16,000, so the net is $90,000 - $16,000 = $74,000.\n\n**$90,000.** This stops at the payment. The deduction creates a loss, and Pat shares it.\n\n**$106,000.** This adds the $16,000 share of loss instead of subtracting it.\n\n**$110,000.** This is $90,000 + 40% × $50,000. It ignores that the partnership deducts the payment before dividing income.",
+      "text": "The answer is $74,000. Pat reports the whole guaranteed payment, and her share of the loss that the payment creates at the partnership level pulls her net figure down.\n\n**$74,000.** This is the answer. A guaranteed payment is fixed without regard to the partnership's income, so Pat reports all $90,000 even though Sun Bear earned only $50,000 before it. Sun Bear deducts the payment: $50,000 - $90,000 = a $40,000 ordinary loss. Pat's 40% share is $16,000, so her net ordinary income is $90,000 - $16,000 = $74,000. The other partners take the remaining $24,000 of loss.\n\n**$90,000.** This counts the guaranteed payment and stops. The payment is a deduction to Sun Bear, and that deduction turns its income into a loss. Pat is a 40% partner in that loss, so her net is lower than the payment.\n\n**$106,000.** This adds Pat's $16,000 share of the loss to the guaranteed payment instead of subtracting it: $90,000 + $16,000 = $106,000. A share of a loss reduces ordinary income.\n\n**$110,000.** This divides the $50,000 of income before the guaranteed payment: $90,000 + 40% × $50,000 = $110,000. That counts the same $90,000 twice, once as Pat's payment and once inside the income being divided. The partnership deducts the guaranteed payment first and divides what is left.\n\nThe statement that Pat's outside basis can absorb any loss is there so the basis limit does not cut off her $16,000 share of the loss.",
       "followups": [
         "How much does each other partner report from Sun Bear?",
         "Is Pat's guaranteed payment subject to self-employment tax?",
         "What if Sun Bear had $200,000 of income instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00610.mcq-concept.v2",
+      "id": "MCQ-TCP-00610.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A guaranteed payment is fixed without regard to partnership income, like a salary to a partner. The partner gets it in good years and bad.\n\nIt is ordinary income to the partner and deductible by the partnership (unless it must be capitalized). The partnership then allocates what remains under the agreement.\n\nSo a payment larger than income creates a loss that every partner shares. Sun Bear's $40,000 loss puts $16,000 on Pat and the rest on the others. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "text": "This question tests how a **guaranteed payment** works: like a salary paid to a partner.\n\nIn plain English, a guaranteed payment is a promise the partnership keeps whether or not it makes money. Pat gets her $90,000 in a good year or a bad one. Because it is paid regardless of results, the Code treats it like wages: ordinary income to Pat and a deduction for Sun Bear. The deduction comes before the partnership divides its income, so a guaranteed payment larger than the income creates a loss that every partner shares.\n\nThe rule: a payment to a partner for services or the use of capital, fixed without regard to partnership income, is ordinary income to the partner and deductible by the partnership (unless it must be capitalized). The partnership's remaining income or loss is then allocated under the agreement.\n\n| Item | Pat (40%) | Other partners (60%) |\n|---|---:|---:|\n| Guaranteed payment | $90,000 | $0 |\n| Share of the $40,000 loss ($50,000 - $90,000) | (16,000) | (24,000) |\n| Net ordinary income or loss | $74,000 | ($24,000) |\n\nThe table shows the planning effect the chapter describes: the guaranteed payment gives Pat a priority claim, and in a weak year it shifts part of the partnership's shortfall to the other partners. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
       "followups": [
         "How is a guaranteed payment different from a §707(a) payment?",
         "Does Pat's guaranteed payment change her outside basis?",
         "Is the guaranteed payment qualified business income to Pat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00610.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00610.mcq-explain-choices": 2,
-    "MCQ-TCP-00610.mcq-concept": 2,
+    "MCQ-TCP-00610.mcq-explain-choices": 3,
+    "MCQ-TCP-00610.mcq-concept": 3,
     "MCQ-TCP-00610.mcq-steps": 1
   }
 }

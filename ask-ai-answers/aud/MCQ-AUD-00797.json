@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00797.mcq-concept.v2",
+      "id": "MCQ-AUD-00797.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Executives' pay and perks shape their incentives, and incentives affect the risk of misstatement. So under PCAOB standards (AS 2410), an issuer's auditor must obtain an understanding of the company's financial relationships and transactions with its executive officers. These include employment and bonus arrangements, loans, and perquisites. Employment contracts and the proxy statement are the usual sources.\n\nThis applies even though ASC 850 requires no related party disclosure for ordinary compensation.\n\nThe goal is to assess risk, not fairness. The auditor does not judge whether pay is reasonable, recalculate the CEO's personal taxes, or treat the CEO's own word as independent evidence. Here, a bonus based on reported earnings gives the CEO a reason to manage earnings.\n\nSee [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "text": "This question tests a PCAOB requirement for issuer audits: understanding the company's arrangements with its executive officers.\n\nThe idea: executives' pay and perks shape their incentives, and incentives drive the risk that the statements are misstated. So under PCAOB standards (AS 2410), the auditor must obtain an understanding of the company's financial relationships and transactions with its executive officers, such as employment and bonus arrangements, loans, and special perquisites. The usual sources are employment contracts and the proxy statement.\n\nTwo points keep the requirement in focus:\n\n- **It sits alongside ASC 850's exception.** Compensation arrangements in the ordinary course of business need no related party disclosure, but the issuer's auditor still has to understand them.\n- **It is about risk, not fairness.** The auditor does not judge whether the pay is reasonable, recalculate the executive's personal taxes, or treat the executive's own word as independent evidence.\n\nPolar's CEO receives a salary, an annual bonus based on reported earnings, and personal use of the company aircraft: exactly these arrangements. The earnings-based bonus in particular gives the CEO an incentive to manage earnings, a risk the auditor wants to know about. So the auditor obtains an understanding of Polar's financial relationships with the CEO. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
       "followups": [
         "Which executive arrangements must the auditor understand?",
         "Does a loan to an executive need disclosure?",
         "Why isn't the CEO's reply independent evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00797.mcq-explain-choices": 1,
-    "MCQ-AUD-00797.mcq-concept": 2,
+    "MCQ-AUD-00797.mcq-concept": 3,
     "MCQ-AUD-00797.mcq-remember": 1
   }
 }

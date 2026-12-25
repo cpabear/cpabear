@@ -1,34 +1,34 @@
 {
   "question": "MCQ-AUD-01266",
-  "hash": "b2dbaad6fff4",
+  "hash": "f62e460433b3",
   "answers": [
     {
-      "id": "MCQ-AUD-01266.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01266.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The fee for consulting work in February, Year 2, not yet billed.\" Fees for services provided more than one year before the report date must be paid before the report is issued, billed or not. The cutoff is March 20, Year 2.\n\n**Interim audit work in November, Year 2.** This work is only a few months old at the report date, so its fee may stay unpaid.\n\n**The Year 1 tax return, prepared in April, Year 2.** The return is for Year 1, but the service date is what counts, and April is after the cutoff.\n\n**Bookkeeping done in June, Year 2, long past due.** Being overdue is not the test. June is after the cutoff.\n\n**Consulting work in February, Year 2, not yet billed.** This is the answer. February is before the cutoff, and not billing does not help.",
+      "text": "The answer is \"The fee for consulting work in February, Year 2, not yet billed.\" Under the AICPA's interpretation on unpaid fees, the threat is not at an acceptable level if, when the current-year report is issued, unpaid fees are both significant to the firm and for services provided more than one year before the report date.\n\nEvery fee here is significant, so the dates decide. One year before the March 20, Year 3, report date is March 20, Year 2.\n\n**Interim audit work in November, Year 2.** This is current-year audit work, performed about four months before the report date. The one-year test does not reach its fee, and the firm judges for itself whether it creates a threat.\n\n**The Year 1 tax return, prepared in April, Year 2.** The return relates to Year 1, which makes the fee feel old. But the test looks at when the service was performed, and April, Year 2, is after March 20, Year 2.\n\n**Bookkeeping done in June, Year 2, long past due.** How long a bill has been overdue is one of the factors that the firm weighs, but the one-year test does not run from the due date. It runs from when the work was done, and June is after the line.\n\n**Consulting work in February, Year 2, not yet billed.** This is the answer. February, Year 2, is more than one year before the report date. Not having billed it does not help: unbilled fees count as unpaid fees too, because either one can start to look like a loan to the client.\n\n| Service | Performed | Before March 20, Year 2? |\n|---|---|---|\n| Consulting | February, Year 2 | Yes |\n| Tax return | April, Year 2 | No |\n| Bookkeeping | June, Year 2 | No |\n| Interim audit | November, Year 2 | No |\n\nIndependence is impaired unless the firm collects the consulting fee or applies other safeguards that bring the threat down to an acceptable level.",
       "followups": [
         "Does the rule apply to nonattest fees too?",
         "What if the report slipped to April 30, Year 3?",
-        "When does fee dependency require safeguards?"
+        "Which safeguards could the firm use for the consulting fee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01266.mcq-concept.v2",
+      "id": "MCQ-AUD-01266.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "If a client owes its auditor for old work, the debt starts to look like a loan, and the auditor has a stake in the client's ability to pay.\n\nIndependence is impaired if, when the current-year report is issued, fees remain unpaid for professional services provided more than one year before the date of that report. This covers attest and nonattest services, billed or not. The clock runs from when the work was done, not when it was billed or due.\n\nKodiak's cutoff is March 20, Year 2, so only the February consulting fee is too old. See [Fees](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees).",
+      "text": "The question tests the rule on unpaid fees, one of the Code's rules on fees and the self-interest threats they create.\n\nThe idea: if a client owes its auditor money for old work, the auditor has a stake in the client's ability to pay, and the debt starts to look like a loan. An auditor that wants its money may go easier on the client.\n\nThe firm weighs how significant the unpaid fees are to it and how old they are. The Code settles the two ends:\n\n- **Always acceptable:** fees that are clearly insignificant and for services less than one year old.\n- **Not acceptable without safeguards:** fees that are significant and for services provided more than one year before the date of the current-year report.\n\nAnything in between is left to the firm's judgment. The rule covers all professional services, attest and nonattest alike, billed or not. The one-year test runs back from the report date, not the balance sheet date, and it looks at when the service was performed, not when it was billed or became past due.\n\nApplied to Kodiak: each fee is significant, and the report date is March 20, Year 3, so the line is March 20, Year 2. The consulting work in February, Year 2, falls before it, so its fee creates a threat that is not at an acceptable level, even though the firm never billed it. The tax return (April, Year 2), the bookkeeping (June, Year 2), and the interim audit work (November, Year 2) all come after the line.\n\nThe firm still has choices. It can collect the consulting fee, collect enough that the rest is insignificant, or agree on a payment schedule. If no safeguard is enough, independence is impaired.\n\nSee [Fees](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees).",
       "followups": [
         "When does fee dependency require safeguards?",
         "How should the attest fee be set?",
         "Would billing the consulting fee change anything?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01266.mcq-explain-choices": 2,
-    "MCQ-AUD-01266.mcq-concept": 2
+    "MCQ-AUD-01266.mcq-explain-choices": 4,
+    "MCQ-AUD-01266.mcq-concept": 4
   }
 }

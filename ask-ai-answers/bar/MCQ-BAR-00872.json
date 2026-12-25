@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00872.mcq-concept.v2",
+      "id": "MCQ-BAR-00872.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Only a **transfer** is an other financing source or use. Other interfund activity is reported by its substance.\n\n| Kind of activity | Grizzly County item | General fund treatment | Effect on expenditures |\n|---|---|---|--:|\n| Interfund services provided and used | Electricity at the utility's normal rates, $150,000 | Expenditure, as if bought from an outsider | +$150,000 |\n| Reimbursement | Road fund repays the road salt, $40,000 | Reduces the general fund's expenditure | -40,000 |\n| Transfer | Payment to the debt service fund, $600,000 | Other financing use (transfer out) | 0 |\n| Interfund loan | Loan to the internal service fund, $200,000 | Receivable (due from other funds) | 0 |\n\nThe salt's cost belongs to the road fund, which it was bought for. See [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
+      "text": "This question tests how the four kinds of interfund activity reach a governmental fund's operating statement. Only one of them, a transfer, is an other financing source or use. The other three are reported by their substance.\n\n| Kind of activity | Grizzly County item | General fund treatment | Effect on expenditures |\n|---|---|---|--:|\n| Interfund services provided and used | Electricity at the utility's normal rates, $150,000 | Expenditure, as if bought from an outsider | +$150,000 |\n| Reimbursement | Road fund repays the road salt, $40,000 | Reduces the general fund's expenditure | -40,000 |\n| Transfer | Payment to the debt service fund, $600,000 | Other financing use (transfer out) | 0 |\n| Interfund loan | Loan to the internal service fund, $200,000 | Receivable (due from other funds) | 0 |\n\nThe reasoning behind each: a service at normal rates is a real exchange, so each fund reports it as it would with an outside party. A reimbursement puts a cost in the fund responsible for it; the general fund bought the salt for the road fund, so the cost belongs there. A loan changes only the balance sheet. A transfer has no repayment and no exchange, so it is a financing flow, not an expenditure.\n\nTotal expenditures: $9,000,000 + $150,000 - $40,000 = $9,110,000. See [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
       "followups": [
         "When does an interfund loan become a transfer?",
         "How is a subsidy to a discretely presented component unit reported?",
         "How would the road fund record the salt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00872.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00872.mcq-explain-choices": 1,
-    "MCQ-BAR-00872.mcq-concept": 2,
+    "MCQ-BAR-00872.mcq-concept": 3,
     "MCQ-BAR-00872.mcq-steps": 1
   }
 }

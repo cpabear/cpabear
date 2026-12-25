@@ -3,33 +3,33 @@
   "hash": "987ef0afd845",
   "answers": [
     {
-      "id": "MCQ-ISC-00427.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00427.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is internal; not nation-state sponsored. The administrator works through access Bear authorized for its contractor, and he is stealing for his own profit.\n\n**External; nation-state sponsored.** Both halves are wrong. His VPN access came from Bear's relationship with the contractor, and nothing points to a government.\n\n**External; not nation-state sponsored.** \"Not our employee\" does not mean outsider. Contractors and business partners with system access are internal threats.\n\n**Internal; nation-state sponsored.** The first half is right. But selling data to a criminal group is a money motive, and a criminal buyer is not a government.\n\n**Internal; not nation-state sponsored.** This is the answer. His authorized access makes him an insider, and he is acting on his own, not for a state.",
+      "text": "The answer is internal; not nation-state sponsored. The administrator works through access Bear authorized for its contractor, which makes him an insider, and he is stealing for his own profit, not for a government.\n\n**External; nation-state sponsored.** Both halves are wrong. The administrator is not a Bear employee, but his VPN access came from Bear's authorized relationship with the contractor. And nothing in the facts points to a government: he plans to sell the list to a criminal group for money.\n\n**External; not nation-state sponsored.** The second half is right, but the first half treats \"not our employee\" as \"outsider.\" The chapter's internal threats include employees, contractors, temporary workers, and business partners with system access. The test is whether the person has or had authorized access, not whose payroll he is on.\n\n**Internal; nation-state sponsored.** The first half is right. But selling data to a criminal group is a money motive. State sponsorship means the actor works for or with the backing of a government, and a criminal buyer is not one.\n\n**Internal; not nation-state sponsored.** This is the answer. The VPN access Bear gave the contractor makes the administrator an insider, and an individual stealing a customer list to sell is acting on his own, not for a state.\n\nThe criminal buyer is a distraction. The buyer is an outside party, but the question classifies the administrator, the person who copies the list. The case also shows why vendor access should be limited to what the work requires and monitored.",
       "followups": [
         "Would a former contractor with leftover access still be internal?",
         "What controls limit the risk from vendor VPN access?",
         "How would the answer change if a government paid him?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00427.mcq-concept.v2",
+      "id": "MCQ-ISC-00427.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A threat agent is classified in two ways:\n\n| Question | Test | The administrator |\n|---|---|---|\n| Internal or external? | Does he have, or did he have, authorized access? | Yes, through the VPN access Bear gave its contractor |\n| Nation-state sponsored? | Is he acting for or with the backing of a government? | No, he plans to sell the list for money |\n\n**Internal** threats include employees, contractors, temporary workers, and business partners with system access. They already hold credentials, so their activity looks normal. **Nation-state** actors usually pursue espionage, sabotage, or political advantage.\n\nThe administrator is not on Bear's payroll, but his access was authorized, so the threat is internal.\n\nSee [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "text": "This question tests the two ways the blueprint classifies a threat agent: by relationship to the organization and by backing.\n\nThe first question is whether the person has, or had, authorized access. Internal threats come from people the organization let in: employees, contractors, temporary workers, and business partners with system access. They are dangerous because they already hold credentials and their activity looks normal. External threats come from people with no authorized access who must get past the defenses.\n\nThe second question is who stands behind the actor. Nation-state sponsored actors work for, or with the backing of, a government, usually for espionage, sabotage, or political advantage. Everyone else, from a script kiddie to an organized crime group to a greedy insider, is not state-sponsored.\n\n| Question | Test | The administrator |\n|---|---|---|\n| Internal or external? | Does he have, or did he have, authorized access? | Yes, through the VPN access Bear gave its contractor |\n| Nation-state sponsored? | Is he acting for or with the backing of a government? | No, he plans to sell the list for money |\n\nThe contractor relationship is the part that trips people up. The administrator is not on Bear's payroll, but his access came from an authorized relationship with Bear, and that is what makes a threat internal. So the classification is internal; not nation-state sponsored. The case also points to the controls: give vendors only the access their work requires, and monitor how they use it. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
       "followups": [
         "Is a careless employee who emails the wrong file an internal threat?",
         "Why are insiders harder to detect than outsiders?",
         "Which threat actors are usually nation-state sponsored?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00427.mcq-explain-choices": 2,
-    "MCQ-ISC-00427.mcq-concept": 2,
+    "MCQ-ISC-00427.mcq-explain-choices": 3,
+    "MCQ-ISC-00427.mcq-concept": 3,
     "MCQ-ISC-00427.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00888.mcq-concept.v2",
+      "id": "MCQ-BAR-00888.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The funds treat buying an asset as spending and borrowing as an inflow. The government-wide statements treat the first as trading cash for an asset and the second as taking on a liability. The reconciliation switches to the full accrual view:\n\n- **Add** capital outlay that is capitalized, and **subtract** depreciation.\n- **Subtract** bond proceeds, and **add** principal repaid.\n- **Subtract** an increase in accrued interest, an expense the funds do not record until due.\n\nSee [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
+      "text": "This question tests the reconciliation of the net change in fund balances to the change in net position of governmental activities.\n\nThe idea: the funds and the government-wide statements see capital assets and long-term debt in opposite ways. The funds treat buying an asset as spending and borrowing as an inflow. The government-wide statements treat buying an asset as trading cash for another asset, and borrowing as taking on a liability. The reconciliation undoes the fund treatment and applies the full accrual one.\n\n| Item | Funds | Government-wide | Reconciling effect |\n|---|---|---|--:|\n| Net change in fund balances | | | $2,000,000 |\n| Capital outlay | Expenditure | Capital asset | 5,000,000 |\n| Depreciation | Not recorded | Expense | (2,200,000) |\n| Bond proceeds | Other financing source | Liability | (4,000,000) |\n| Principal repaid | Expenditure | Reduces the liability | 1,500,000 |\n| Increase in accrued interest | Not recorded until due | Expense | (100,000) |\n| Change in net position | | | $2,200,000 |\n\nA quick check on the logic: capital assets net of depreciation rose by $5,000,000 - $2,200,000 = $2,800,000, and bonds payable rose by $4,000,000 - $1,500,000 = $2,500,000. Those two net to $300,000, and the $100,000 of accrued interest brings the total adjustment to $200,000 on top of the $2,000,000. See [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
       "followups": [
         "How does a decrease in unavailable revenue affect this?",
         "Where does pension expense above contributions go?",
         "Would a transfer between governmental funds be reconciled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00888.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00888.mcq-explain-choices": 1,
-    "MCQ-BAR-00888.mcq-concept": 2,
+    "MCQ-BAR-00888.mcq-concept": 3,
     "MCQ-BAR-00888.mcq-steps": 1
   }
 }

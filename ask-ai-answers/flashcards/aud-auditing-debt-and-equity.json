@@ -6,46 +6,47 @@
       "hash": "cc7535e58b04",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.confirming-with-every-lender.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company that hides a loan will not put the lender on its list of lenders. So a zero, or a name that has quietly dropped off, is where the auditor has the most to learn.\n\nThe lender has no reason to stay silent. It wants its money back, and it keeps excellent records of who owes it. All it takes is someone asking. The auditor writes to every lender the company dealt with during the year, whatever the books say is owed today, and lets each one answer: nothing, or something the company did not mention.",
+          "id": "aud-auditing-debt-and-equity.confirming-with-every-lender.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Confirming the debt on the client's list tests whether that debt is real and correctly stated. It says nothing about debt that is missing from the list. For liabilities, missing is the bigger worry, because companies are tempted to show less debt, not more.\n\nThe lender is the best source for what is missing. It keeps careful records of who owes it money, and it has no reason to hide them. It only has to be asked. So requests go to **every lender the client did business with during the year**, including those whose balance is now zero.\n\nA reply can reveal several things:\n\n- A new loan that nobody recorded.\n- Collateral that was pledged and not disclosed.\n- An unused line of credit whose terms belong in the notes.\n\nThe request asks for the principal, interest rate, maturity dates, collateral, and unused lines of credit. The bank confirmation used for cash also reports direct loans, so the two procedures support each other.\n\nThe method has a limit. It reaches only lenders the auditor knows about. For a lender the client never mentioned, other evidence has to point the way: unexplained interest payments, board minutes that approve a borrowing, or a deposit with no source.\n\nOn the exam, the assertion is **completeness**. A choice that vouches recorded loans to their agreements tests existence and obligations, and would not find the forgotten one.",
           "followups": [
-            "What does the auditor ask each lender?",
-            "How is the list of lenders put together?",
-            "What if the lender was never used before?"
+            "How does interest expense point to an unknown lender?",
+            "What does the auditor read in the loan agreements?",
+            "Which documents show that a borrowing was approved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.confirming-with-every-lender.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.confirming-with-every-lender.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. paid off a loan from First Bank in April, and its books show no balance there. The auditor sends First Bank a request anyway.\n\nThe bank replies that the April loan is closed, but that a new one of $450,000 was made on October 15 at 8%, secured by Koala's receivables. The owner had deposited the money in a personal account and \"meant to tell\" the bookkeeper.\n\nKoala's debt is understated by **$450,000**, and its receivables are pledged without disclosure. The auditor would not have seen either by testing the loans on the list, all of which were correct.",
+          "text": "Koala Co. repaid a loan from First Bank in April, and its books show no balance there. The auditor sends First Bank a request anyway.\n\n1. **The reply.** The April loan is closed. A new loan of $450,000 was made on October 15 at 8%, secured by Koala's receivables.\n2. **The missing debt.** Nothing in the books shows it. Notes payable are understated by $450,000.\n3. **The missing interest.** From October 15 to December 31 is about 2.5 months: $450,000 × 8% × 2.5/12 = $7,500 of interest not accrued.\n4. **The missing disclosure.** The receivables are pledged, and the notes do not say so.\n5. **The cash.** The owner had deposited the money in a personal account. The auditor treats this as a possible fraud and asks who else knew.\n\nTesting the loans on the list would have found none of this, because all of them were correct.\n\n**Change one fact.** First Bank replies that nothing is owed and nothing is pledged. The auditor now has direct evidence that the zero is right. That is a useful result, not a wasted letter, and the request had to be sent before anyone could know which reply would come back.",
           "followups": [
-            "What would interest expense have shown here?",
-            "Is the owner's use of the money possible fraud?",
-            "What has to be disclosed about the receivables?"
+            "What if Koala had borrowed from a bank it never used before?",
+            "What entry would record the loan and the interest?",
+            "Would the cash confirmation have shown this loan as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.confirming-with-every-lender.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.confirming-with-every-lender.card-matters.v2",
           "preset": "card-matters",
-          "text": "An unrecorded loan leaves almost no trace in the books: no payable, sometimes no interest. The company looks lightly borrowed, and the next lender prices its loan on that basis, or takes collateral that was already promised to somebody else.\n\nThe one record that always exists is the lender's own. Skipping lenders with zero balances saves a few letters and gives up the best chance of seeing it. If the debt surfaces later, the auditor's file will show that the bank which held the answer was on the client's list of contacts and was never asked.",
+          "text": "An unrecorded loan leaves almost nothing in the books. There is no payable, and sometimes the interest is hidden in another expense. The company looks lightly borrowed, and everyone who deals with it acts on that.\n\nSuppose Bear Co. shows debt of $1,000,000. It also owes $800,000 to a finance company that it used in the spring and that now shows a zero balance in its books. The auditor confirms only the lenders with recorded balances. All agree.\n\n- **Liabilities** are understated by $800,000, and interest expense is too low.\n- **Collateral** is misdescribed. The finance company has a claim on Bear's inventory, and the notes do not mention it.\n- **A new bank** lends Bear $1,500,000 and takes the same inventory as security.\n\nWhen Bear fails, the finance company is paid first from the inventory. The new bank finds that its security was already promised to someone else, and it recovers little.\n\nThe zero in the books was the warning sign, not the reassurance. If the matter goes to court, the file will show that the finance company was on Bear's list of lenders for the year and was never asked. One request would have produced the answer from the party most eager to be repaid.",
           "followups": [
-            "What else can point to an unrecorded loan?",
-            "Does the bank confirmation for cash cover loans?",
-            "Which assertion does this procedure address?"
+            "What other records might mention the finance company?",
+            "Which assertion is wrong when a loan is left out?",
+            "How do lenders use the debt note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.confirming-with-every-lender.card-plain": 1,
-        "aud-auditing-debt-and-equity.confirming-with-every-lender.card-example": 1,
-        "aud-auditing-debt-and-equity.confirming-with-every-lender.card-matters": 1
+        "aud-auditing-debt-and-equity.confirming-with-every-lender.card-example": 2,
+        "aud-auditing-debt-and-equity.confirming-with-every-lender.card-matters": 2,
+        "aud-auditing-debt-and-equity.confirming-with-every-lender.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "8bdcb67145be",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.debt-authorization.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two questions about any large loan: was the company allowed to take it, and what did it promise in return? Different papers answer them.\n\nThe board decides on big borrowings for the company, so its minutes are where the yes is written down. The loan agreement holds the promises: the rate, when to repay, what was pledged, and the rules the company must live by, such as keeping a certain ratio. The auditor reads both, then checks that the statements and notes tell the same story as the contract.",
+          "id": "aud-auditing-debt-and-equity.debt-authorization.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two sets of documents answer two different questions about a loan.\n\n**Was the company allowed to borrow? Board minutes.** Large borrowings commit the whole company, so the board approves them. The minutes should show approval of new loans, refinancings, and early repayments. A borrowing with no approval may still be a real debt. The lack of approval points to a weakness in control, and possibly to someone acting for their own purposes.\n\n**What did the company promise? The loan agreement or bond indenture.** The auditor reads it and traces the key terms to the statements and notes:\n\n- The **interest rate**, which drives the interest expense.\n- The **maturity schedule**, which decides how much is current.\n- The **collateral**, which has to be disclosed.\n- The **restrictive covenants**, which are conditions the borrower must keep, such as a minimum current ratio or a limit on dividends. Breaking one can let the lender demand repayment.\n\nThe minutes would not give all of these terms, and the agreement would not show who approved it. The auditor needs both.\n\nThere is a completeness benefit too. Minutes may approve a loan that is not in the books, so the auditor also traces from the minutes to the records.\n\nOn the exam, \"evidence of authorization\" points to the board minutes. The lender's confirmation shows that the debt exists and on what terms. It does not show that anyone at the company had the right to sign.",
           "followups": [
-            "What is a restrictive covenant?",
-            "What if a loan was never approved?",
-            "Which terms go into the notes?"
+            "What happens if the company breaks a covenant?",
+            "What does the lender's confirmation add to these documents?",
+            "Which equity transactions also need board approval?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.debt-authorization.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.debt-authorization.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. records a new $2,000,000 loan. The auditor finds in the minutes of May 8 that the board approved borrowing \"up to $1,500,000 for the new plant\".\n\nThe loan agreement shows $2,000,000 at 7%, due in five years, with the plant as collateral and a rule that Bear pay no dividends while the current ratio is below 1.5.\n\nSo $500,000 was borrowed **without approval**, and the auditor takes this to the board. The agreement also shows that Bear's draft note is incomplete: it gives the rate and due date, but leaves out the collateral and the limit on dividends.",
+          "text": "Bear Co. records a new $2,000,000 loan. The auditor goes to two sources.\n\n1. **Minutes of May 8.** The board approved borrowing \"up to $1,500,000 for the new plant.\"\n2. **Compare.** $2,000,000 - $1,500,000 = $500,000 was borrowed **without approval**. The auditor takes this to the board and asks where the extra money went.\n3. **Loan agreement.** $2,000,000 at 7%, due in five years, secured by the plant. Bear may pay no dividends while its current ratio is below 1.5.\n4. **Trace to the notes.** The draft note gives the rate and the due date. It leaves out the collateral and the limit on dividends, so it has to be completed.\n\nThe full $2,000,000 is still a liability. The bank lent it, and Bear owes it. Approval is a separate question from whether the debt exists.\n\n**Change one fact.** The minutes of May 8 approve borrowing \"up to $2,500,000 for the new plant and working capital.\" The loan is within the limit, and the authorization is in order. The note is still incomplete, because the missing collateral and dividend limit come from the agreement, not from the minutes.",
           "followups": [
-            "What if the board approves the extra amount later?",
-            "Does the unapproved $500,000 still count as debt?",
-            "How is the current ratio limit tested?"
+            "What if the board approves the extra $500,000 afterward?",
+            "How would the auditor test the 1.5 current ratio?",
+            "Which part of the loan would be classified as current?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.debt-authorization.card-matters.v2",
+          "id": "aud-auditing-debt-and-equity.debt-authorization.card-matters.v3",
           "preset": "card-matters",
-          "text": "Officers can sign for loans the owners never agreed to, sometimes for purposes the owners would not have approved. The debt may bind the company. Reading the minutes is how the auditor finds out that nobody said yes, and the board may learn it from the auditor.\n\nLeaving the agreement unread hurts too. A clause that lets the bank call the whole loan if a ratio slips can turn a safe company into one that owes everything at once. Shareholders and suppliers see only what the notes tell them, and the notes are only as complete as the auditor's reading.",
+          "text": "Officers sign loan papers, but the debt falls on the company. Reading the minutes shows whether the owners' representatives agreed. Reading the agreement shows what the company gave up.\n\nSuppose the president of Grizzly Inc. borrows $3,000,000 in the company's name and lends most of it to a business that the president's family owns. The auditor confirms the loan with the bank. The balance, rate, and due date agree, and the file is closed. Nobody opened the minutes or the agreement.\n\n- **The board** never approved the loan and does not know about it.\n- **The agreement** says that the bank may demand full repayment if Grizzly lends money to related parties. It has.\n- **The balance sheet** shows the $3,000,000 as noncurrent, when the bank could ask for it at once. Current liabilities are understated by up to $3,000,000.\n- **Shareholders and suppliers** see a company with years to repay.\n\nThe confirmation was accurate on every point it covered. It could not say that the loan was unauthorized, and nobody had asked it about the covenant.\n\nWhen the family business fails, Grizzly's shareholders are left with the debt. The two documents that would have warned them were in the company's own files the whole time.",
           "followups": [
-            "What happens to classification if a covenant is broken?",
-            "Which other approvals appear in board minutes?",
-            "Should early repayments be authorized too?"
+            "Why would a covenant breach make the debt current?",
+            "What should the auditor do on finding an unapproved loan?",
+            "Which other approvals should the auditor look for in the minutes?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "aud-auditing-debt-and-equity.debt-authorization.card-plain": 1,
-        "aud-auditing-debt-and-equity.debt-authorization.card-example": 1,
-        "aud-auditing-debt-and-equity.debt-authorization.card-matters": 2
+        "aud-auditing-debt-and-equity.debt-authorization.card-example": 2,
+        "aud-auditing-debt-and-equity.debt-authorization.card-matters": 3,
+        "aud-auditing-debt-and-equity.debt-authorization.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "9503438aed8b",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.covenant-violation-classification.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A loan due in eight years feels far away. But the lender attached conditions, and once one is broken, it can usually ask for all of the money now. Debt that could be demanded tomorrow is not long-term, whatever the contract's last page says.\n\nTwo things can put the distance back. The lender may promise not to use that right for more than a year. Or the contract may give the borrower time to fix the problem, and fixing it in that time looks likely. Hoping that the lender will be patient is neither of those.",
+          "id": "aud-auditing-debt-and-equity.covenant-violation-classification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Debt is classified by when the lender can demand its money, not only by the due date in the contract. A covenant is a condition of the loan. Once it is broken, the lender can usually demand the whole balance. Debt that can be called at any time is a current liability, even if the contract runs for eight more years.\n\nTwo situations take away that threat:\n\n1. **A waiver for more than a year.** The lender gives up its right to demand repayment because of this violation. The period runs from the **balance sheet date**, and it must be longer than one year. A six-month waiver only postpones the problem within the next year.\n2. **A grace period with a probable cure.** The agreement itself gives the borrower time to fix the violation. It must be **probable**, not merely possible, that the borrower will do so in that time.\n\nA waiver must come from the lender in a form the auditor can check. A manager's report of a friendly phone call is not enough.\n\nThe auditor **recalculates each covenant** from the audited figures. Management has a strong reason to compute a passing ratio, and an audit adjustment can turn a pass into a failure.\n\nA violation raises a second question. A company that may have to repay everything at once could have trouble staying in business, so the auditor considers it in the going concern evaluation.",
           "followups": [
-            "What if the waiver lasts only six months?",
-            "When must the waiver be obtained?",
-            "How does this affect the going concern evaluation?"
+            "How does refinancing keep a short-term note noncurrent?",
+            "What would the notes disclose about a violation?",
+            "Who should confirm the terms of a waiver?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.covenant-violation-classification.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.covenant-violation-classification.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. owes $3,000,000, due in Year 8. Its loan requires a current ratio of 1.5. The auditor recalculates it at December 31, Year 1, as 1.3, so the covenant is broken and the bank may demand repayment.\n\nBefore the statements are issued, the bank sends a letter waiving its right until **June 30, Year 2**. That is six months, not more than a year. The agreement has no grace period, so the full $3,000,000 is reported as **current**.\n\nHad the letter waived the right until January 31, Year 3, the debt could have stayed noncurrent.",
+          "text": "Polar Inc. owes $3,000,000, due in Year 8. The loan requires a current ratio of 1.5. The balance sheet date is December 31, Year 1.\n\n1. **Test the covenant.** From the audited figures, current assets are $2,600,000 and current liabilities are $2,000,000: $2,600,000 ÷ $2,000,000 = 1.3. The covenant is broken, and the bank may demand repayment.\n2. **Look for a waiver.** Before the statements are issued, the bank waives its right until June 30, Year 2. That is six months from the balance sheet date, not more than a year.\n3. **Look for a grace period.** The agreement has none.\n4. **Classify.** Neither condition is met, so all $3,000,000 is **current**. Current liabilities become $2,000,000 + $3,000,000 = $5,000,000, and the current ratio falls to $2,600,000 ÷ $5,000,000 = 0.52.\n\n**Change one fact.** The bank's letter waives its right until January 31, Year 3. That is 13 months after the balance sheet date, so the debt may stay **noncurrent**. Polar still broke the covenant, but the bank cannot act on it within the year that \"current\" covers.",
           "followups": [
-            "What does the reclassification do to the current ratio?",
-            "How does the auditor verify the bank's letter?",
-            "What would the notes have to say?"
+            "What if the agreement had allowed 60 days to cure?",
+            "Why did the auditor use the audited figures for the ratio?",
+            "What does a ratio of 0.52 mean for going concern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.covenant-violation-classification.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.covenant-violation-classification.card-matters.v2",
           "preset": "card-matters",
-          "text": "Moving a large loan from noncurrent to current can turn a comfortable balance sheet into an alarming one, and management will look for a reason not to. A friendly phone call from the banker is a common one, and it does not count.\n\nIf the auditor accepts it, suppliers ship goods on credit to a company whose bank could empty its accounts next week. They find out after the bank has been paid and they have not. The strict test exists because the readers who most need the warning are not in the room when the borrower and the bank talk.",
+          "text": "Moving one large loan into current liabilities can turn a healthy balance sheet into an alarming one. Management will look for reasons not to, and \"the bank is fine with it\" is the usual one.\n\nSuppose Kodiak Co. breaks a covenant on a $4,000,000 loan. The controller tells the auditor that the banker said on the phone not to worry. The auditor writes this down and leaves the loan as noncurrent.\n\n- **As reported:** current assets of $1,800,000 against current liabilities of $1,000,000, a ratio of 1.8.\n- **As it should be:** current liabilities of $1,000,000 + $4,000,000 = $5,000,000, a ratio of 0.36.\n\nSuppliers ship $700,000 of goods on 60-day credit, because 1.8 looks safe. In February, a new manager at the bank demands repayment. The bank takes the cash and the pledged assets, and the suppliers get nothing.\n\nThey relied on a classification that rested on a phone call. The statements never told them that the bank already had the right to call the loan.\n\nThe test is strict because the people who most need the warning are not part of the conversation between the borrower and its bank. A written waiver for more than a year is something they could rely on. A banker's mood is not.",
           "followups": [
-            "Why must the auditor recalculate the ratio itself?",
-            "What makes a cure within the grace period probable?",
-            "Do other loans become callable as well?"
+            "How would the auditor verify a waiver letter?",
+            "Does paying every installment on time change the answer?",
+            "What else might Kodiak have to disclose?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.covenant-violation-classification.card-plain": 1,
-        "aud-auditing-debt-and-equity.covenant-violation-classification.card-example": 1,
-        "aud-auditing-debt-and-equity.covenant-violation-classification.card-matters": 1
+        "aud-auditing-debt-and-equity.covenant-violation-classification.card-example": 2,
+        "aud-auditing-debt-and-equity.covenant-violation-classification.card-matters": 2,
+        "aud-auditing-debt-and-equity.covenant-violation-classification.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "53c34b91c49a",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.refinancing-exception.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A note due in March is current, because the company will need cash in March. But if a bank has already committed to replace it with a five-year loan, no cash will really go out in March, so calling it current would mislead.\n\nAnyone can say, \"We plan to refinance.\" The rule wants proof that it can be done, and wants it before the statements go out: either the new long-term financing is already in place, or a bank has signed something it cannot walk away from. A plan is an intention. A signed agreement is an ability.",
+          "id": "aud-auditing-debt-and-equity.refinancing-exception.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A current liability is one that will use up current assets within the year. If a short-term note will be replaced by long-term financing, it will not use them, so GAAP allows it to be shown as noncurrent. Because the exception improves the balance sheet, it has two conditions.\n\n**Intent.** Management plans to refinance on a long-term basis. The auditor can hear this in a sentence, so it carries little weight alone.\n\n**Ability,** shown before the statements are issued (or available to be issued), in one of two ways:\n\n- **It has been done.** After the balance sheet date, the company issued long-term debt or stock for the purpose.\n- **It is secured by a financing agreement.** The agreement must clearly permit long-term refinancing, not expire within a year of the balance sheet date, not be cancelable by the lender in that time, and not be in violation. The lender must also be financially able to honor it.\n\n**The limit.** The amount moved out of current cannot exceed the proceeds or the amount available. If only part is covered, the rest stays current.\n\n**The trap.** If the company pays the note with its own cash first and borrows long term later, the exception does not apply. The note did use current assets.\n\nThe auditor reads the agreement, confirms its terms with the lender, considers the lender's finances, and checks the dates against the issuance date.",
           "followups": [
-            "What must a qualifying agreement contain?",
-            "What if the new loan covers only part of the note?",
-            "What if the note is repaid from cash first?"
+            "How does a covenant waiver differ from this exception?",
+            "Can issuing stock satisfy the ability condition?",
+            "What if the statements are issued before the agreement is signed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.refinancing-exception.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.refinancing-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. owes $600,000, due April 30, Year 2. Management says that it will refinance, and its statements are to be issued on March 15.\n\nOn February 20 it shows the auditor a bank letter: \"We look forward to discussing a long-term facility.\" That shows intent on both sides and commits nobody. The $600,000 is current.\n\nOn March 5 Grizzly signs a noncancelable four-year agreement for up to $600,000, for the purpose of refinancing the note, with a bank able to honor it. The auditor confirms the terms with the bank. Now ability has been shown before issuance, and the note is reported as **noncurrent**.",
+          "text": "Grizzly Inc. owes $600,000, due April 30, Year 2. It says that it will refinance. Its Year 1 statements will be issued on March 15.\n\n1. **February 20.** Grizzly shows the auditor a bank letter: \"We look forward to discussing a long-term facility.\" That supports intent and commits nobody. The $600,000 is still **current**.\n2. **March 5.** Grizzly signs a four-year agreement, not cancelable by the bank, to borrow up to $600,000 to refinance the note. The bank is financially sound.\n3. **Audit work.** The auditor reads the agreement, confirms the terms with the bank, and checks that March 5 is before March 15.\n4. **Conclusion.** Both conditions are met, and the agreement covers the full amount. The $600,000 is **noncurrent**.\n\n**Change one fact.** The agreement signed on March 5 allows only $400,000. Grizzly can exclude no more than the amount available, so $400,000 is noncurrent and $600,000 - $400,000 = $200,000 stays current. Its intent to refinance the whole note changes nothing, because it has shown the ability to refinance only part of it.",
           "followups": [
-            "What if the agreement were signed on March 20?",
-            "What if the agreement were for only $400,000?",
-            "How does the auditor test the bank's ability?"
+            "What if the agreement were signed on March 20 instead?",
+            "What if Grizzly repaid the note from cash on March 1?",
+            "How would the auditor judge whether the bank can honor it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.refinancing-exception.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.refinancing-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "Whether a $600,000 note sits above or below the line can decide whether the company seems able to pay its bills next year. Management always intends to refinance, especially when the alternative is reporting that it has more due than it can cover.\n\nIf the auditor lets intent pass for ability, trade creditors extend credit believing that the note is years away. Banks do change their minds, and a company that cannot refinance in April may not be there in May. By insisting on a signed commitment, the auditor makes the classification rest on the lender's promise and not on the borrower's hope.",
+          "text": "A company short of cash always intends to refinance. If intent were enough, the companies in the most trouble could show the least short-term debt.\n\nSuppose Sloth Bear Co. has current assets of $900,000 and other current liabilities of $500,000. It also owes $1,000,000 on a note due in May. Management says that the bank \"will definitely renew,\" and the auditor accepts the note as noncurrent.\n\n- **As reported:** $900,000 ÷ $500,000 = 1.8. The company looks comfortable.\n- **As it should be:** $900,000 ÷ $1,500,000 = 0.6. It cannot cover what is due within the year.\n\nSuppliers extend credit on the first picture. In April, the bank reviews its loans and decides not to renew. The note falls due in May, Sloth Bear cannot pay it, and the suppliers join the creditors.\n\nThe bank had promised nothing, and nobody had asked to see the promise. The auditor's file would hold a representation from the borrower about what the lender would do.\n\nA signed agreement that the bank cannot cancel moves the risk from the reader to the lender, which is why it can support the classification. The date matters for the same reason. An agreement signed after the statements are issued did not exist when readers were told that the note was years away.",
           "followups": [
-            "How does this differ from a covenant waiver?",
-            "Can issuing stock satisfy the exception?",
-            "What does the auditor check about the dates?"
+            "What evidence of ability would have satisfied the auditor?",
+            "How might this note bear on going concern?",
+            "Does the exception need the lender's confirmation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.refinancing-exception.card-plain": 1,
-        "aud-auditing-debt-and-equity.refinancing-exception.card-example": 1,
-        "aud-auditing-debt-and-equity.refinancing-exception.card-matters": 1
+        "aud-auditing-debt-and-equity.refinancing-exception.card-example": 2,
+        "aud-auditing-debt-and-equity.refinancing-exception.card-matters": 2,
+        "aud-auditing-debt-and-equity.refinancing-exception.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "e544bcdc06bd",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-analytic.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Interest is debt's shadow. If you know how much was borrowed, at what rate, and for how long, you know about how long the shadow should be.\n\nA shadow that is too long suggests that something is standing there that you have not seen: a loan nobody listed is still charging interest. One that is too short suggests that part of the interest was never written down, often the last weeks of the year, which are owed but not yet paid. The interest account gives information about the debt account, without anyone having to admit to anything.",
+          "id": "aud-auditing-debt-and-equity.interest-expense-analytic.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Interest follows debt. If the auditor knows what was borrowed, at what rate, and for how many months, the expense for the year can be predicted closely. A gap between the prediction and the books says that something in that chain is wrong.\n\n**Well above the expectation.** The company is paying for more borrowing than its schedule shows. An unrecorded loan is the serious possibility: a lender has to be paid, and the payments must go somewhere in the books. A wrong rate or a missing balance on the schedule can cause the same gap, so the auditor investigates and does not assume.\n\n**Well below the expectation.** Interest has been left out. The usual cause is the last weeks of the year: interest that has built up but is not yet due, so nobody has paid or recorded it.\n\nThe two directions point to two misstatements. The first suggests understated **debt**. The second suggests understated **interest expense and accrued interest**.\n\nThe procedure works because interest expense gives evidence about a different account. Recalculating the interest on the listed loans would only confirm the listed loans.\n\nThe expectation has to be good. It weights each borrowing for the months it was outstanding and uses the actual rates.\n\nTo follow up, the auditor looks through cash payments for lenders that are not on the schedule, and reads bank confirmations and board minutes.",
           "followups": [
-            "How does the auditor build the expectation?",
-            "What does the auditor do after finding a gap?",
-            "Could a wrong interest rate explain it?"
+            "How do I compute the expectation for a midyear loan?",
+            "How large a difference should be investigated?",
+            "Which confirmations would help find the missing lender?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-analytic.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.interest-expense-analytic.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries lists one loan: $1,500,000 at 8%, outstanding all year, with interest paid quarterly. The auditor expects 8% × $1,500,000 = $120,000.\n\n**If the books show $152,000**, the extra $32,000 is about what $400,000 more of 8% debt would cost. The auditor goes through the cash payments and finds four to a lender nobody had mentioned.\n\n**If the books show $90,000**, a quarter is missing: $120,000 ÷ 4 = $30,000. The fourth-quarter interest, due on January 5, was not accrued, so interest expense and accrued interest are both understated by $30,000.",
+          "text": "Panda Industries lists one loan: $1,500,000 at 8%, outstanding all year, with interest paid quarterly. The auditor expects $1,500,000 × 8% = $120,000.\n\n**Case 1: the books show $152,000.** The excess is $152,000 - $120,000 = $32,000. At 8%, that is a year's interest on $32,000 ÷ 8% = $400,000. The auditor goes through the cash payments and finds four to a lender nobody had mentioned. Notes payable are understated by $400,000.\n\n**Case 2: the books show $90,000.** The shortfall is $120,000 - $90,000 = $30,000, exactly one quarter: $120,000 ÷ 4 = $30,000. The fourth-quarter interest, due on January 5, was never accrued:\n\n```journal\nDr. Interest expense[x] 30,000\nCr. Accrued interest payable[l] 30,000\n```\n\n**Change one fact.** In case 1, the auditor finds that Panda's rate rose from 8% to a higher rate on July 1, and that the lender's notice supports the full $152,000. The gap is explained without a missing loan. The schedule was wrong about the rate, and no debt is unrecorded.",
           "followups": [
-            "What entry records the missing $30,000?",
-            "What if the gap were only $2,000?",
-            "Where else would the auditor look for the lender?"
+            "What if the hidden loan were outstanding for only six months?",
+            "What if the recorded amount were $121,000?",
+            "Where in the disbursements would the auditor look first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-analytic.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.interest-expense-analytic.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone hiding a loan has to keep paying it, or the lender will make noise. The payments must be recorded somewhere, and interest expense is the natural place. That makes this simple comparison one of the few tests in which a hidden loan gives itself away.\n\nSkip it, and an auditor who has confirmed every listed loan will report that debt is complete. Investors then value a company with $400,000 more debt than they can see. The low side matters too: interest left out makes profit look better and understates a bill due within days of year-end.",
+          "text": "Someone who hides a loan still has to pay the lender, or the lender will complain. Those payments have to be recorded as something, and interest expense is the natural place. That makes this short test one of the few in which a hidden debt gives itself away.\n\nSuppose Polar Inc. lists $2,000,000 of 6% notes, so interest should be about $120,000. It records $210,000. The auditor confirms every listed note, recalculates its interest, and finds each one correct. Nobody compares the totals.\n\n- **The gap** is $210,000 - $120,000 = $90,000, which is a year's interest at 6% on $90,000 ÷ 6% = $1,500,000.\n- **Notes payable** are understated by about $1,500,000, and any collateral is undisclosed.\n- **Interest expense** is right, which is why nothing in the income statement looks odd.\n\nA buyer pays for Polar as a company with $2,000,000 of debt and takes over $3,500,000.\n\nEvery procedure the auditor performed started from the list of known loans, so each one could only confirm that list. The comparison starts somewhere else. It takes an hour, uses numbers already in the file, and is able to disagree with the client.\n\nThe low side matters as well. Interest left out makes profit look better and hides a bill due within days of year-end.",
           "followups": [
-            "What if the hidden loan's interest is charged elsewhere?",
-            "How do monthly balances sharpen the expectation?",
-            "Which confirmations would help follow this up?"
+            "What if the hidden loan's interest was charged to another expense?",
+            "Why did confirming the listed notes not help?",
+            "What should the auditor ask management about the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.interest-expense-analytic.card-plain": 1,
-        "aud-auditing-debt-and-equity.interest-expense-analytic.card-example": 1,
-        "aud-auditing-debt-and-equity.interest-expense-analytic.card-matters": 1
+        "aud-auditing-debt-and-equity.interest-expense-analytic.card-example": 2,
+        "aud-auditing-debt-and-equity.interest-expense-analytic.card-matters": 2,
+        "aud-auditing-debt-and-equity.interest-expense-analytic.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "b6b851092737",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company told the auditor about two loans. From those alone, interest should be about $60,000. The books show $90,000. So either the company overpaid its lenders, which nobody does, or there is another lender.\n\nThe size of the gap even hints at the size of the missing loan. At 5%, how much borrowing costs $30,000 a year? About $600,000. That is not proof, but it tells the auditor how large a thing to look for, and that is far more useful than a feeling that something is off.",
+          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The expectation is built from the debt the auditor knows about. Each borrowing is weighted for the time it was outstanding, because interest is earned by the lender month by month. The $800,000 borrowed on October 1 cost only three months of interest in this year.\n\nThe recorded $90,000 is $30,000, or half, more than the $60,000 expected. Companies do not pay lenders more than they owe, so a gap this large needs a cause:\n\n- **An unrecorded borrowing,** which is the most serious possibility.\n- **A wrong schedule:** a rate that is higher than listed, or notes that were outstanding longer.\n- **A wrong entry:** another cost charged to interest expense.\n\nTurning the gap into a loan amount helps the search. At 5%, it takes about $600,000 of borrowing for a full year to cost $30,000. If the missing loan ran for only half the year, it would be about $1,200,000. The figure is a guide to what to look for, not a finding.\n\nThe auditor does not propose an adjustment from this test alone. The next steps are to ask management, look through cash payments for an unknown lender, and read bank confirmations and board minutes.\n\nAn analytical procedure is only as good as its expectation. If the auditor makes an error in building it, a real problem can disappear.",
           "followups": [
-            "Why is the second loan counted for only three months?",
-            "What if the hidden loan had a higher rate?",
-            "What documents would show the missing lender?"
+            "What would a recorded amount well below $60,000 suggest?",
+            "What if the missing loan carried an 8% rate?",
+            "Which assertion about debt does this procedure address?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps.v1",
+          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest on the notes outstanding all year:** $1,000,000 × 5% = $50,000.\n2. **Interest on the new notes.** Borrowed October 1, they were outstanding for three months: $800,000 × 5% × 3/12 = $10,000.\n3. **Add them:** $50,000 + $10,000 = $60,000.\n4. **Compare with the books:** $90,000 - $60,000 = $30,000 more than expected.\n5. **Size the possible loan.** Divide by the rate: $30,000 ÷ 5% = $600,000.\n\nThe expectation is **$60,000**, and the gap points to about **$600,000** of borrowing not on the schedule. The usual slip is to charge a full year on the October notes. That gives $90,000, which happens to match the books and hides the problem.",
+          "text": "1. **Interest on the notes outstanding all year.** $1,000,000 × 5% = $50,000. A full year applies, so no adjustment for time is needed.\n2. **Interest on the October notes.** They were outstanding for October, November, and December: $800,000 × 5% × 3/12 = $10,000.\n3. **Add them.** $50,000 + $10,000 = **$60,000** expected.\n4. **Compare with the books.** $90,000 - $60,000 = $30,000 more than the known debt explains.\n5. **Turn the gap into a loan size.** $30,000 ÷ 5% = **$600,000** of 5% debt for a year. This tells the auditor roughly how large a borrowing to look for.\n\nAn easy mistake is to charge the October notes for a full year: $800,000 × 5% = $40,000. The expectation then becomes $50,000 + $40,000 = $90,000. That matches the recorded amount exactly, so the test shows no difference and the auditor stops looking. Check the borrowing date before you multiply.",
           "followups": [
-            "What if the hidden loan ran for only six months?",
+            "What if the second notes were issued on July 1?",
             "What if recorded interest were $52,000?",
-            "What does the auditor ask management first?"
+            "How could the missing loan have been outstanding for six months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Look at how easily this one goes wrong. An auditor who forgets to prorate the October notes expects $90,000, sees $90,000, and closes the file, satisfied. The arithmetic mistake and the hidden loan cancel each other out.\n\nThe statements then leave out perhaps $600,000 of debt, a third as much again as the $1,800,000 the company admits to. A bank computing how much more the company can borrow would use the wrong number, and shareholders would not know who is ahead of them if the company fails. A careful expectation is what lets the test disagree.",
+          "text": "Here one careless step hides the whole problem. An auditor who forgets to prorate the October notes expects $90,000, sees $90,000 in the books, and closes the file. The error in the test and the missing loan cancel each other.\n\nFollow the result at Bear Co. Its balance sheet shows $1,000,000 + $800,000 = $1,800,000 of notes. It really owes about $600,000 more.\n\n- **Liabilities** are understated by about $600,000, a third of what Bear admits to owing.\n- **The debt note** leaves out a lender, a due date, and perhaps collateral.\n- **A bank** that limits Bear to $2,000,000 of total debt believes that there is $200,000 of room. Bear is already about $400,000 over.\n\nThe bank lends the $200,000. When Bear cannot pay, the bank discovers another creditor, possibly with a better claim on the assets.\n\nThe audit file would show a documented analytical procedure with no unexplained difference, which looks better than no test at all. A test that agrees gives comfort only if it could have disagreed. That depends on building the expectation carefully, from borrowing dates and rates in the agreements, before looking at what the client recorded.",
           "followups": [
-            "How precise must this expectation be?",
-            "What evidence confirms an unrecorded borrowing?",
-            "How would the correction affect interest expense?"
+            "What evidence would confirm the unrecorded borrowing?",
+            "Why not start from the recorded interest expense?",
+            "What if Bear's interest rate were a floating one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.interest-expense-expectation.card-plain": 1,
-        "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps": 1,
-        "aud-auditing-debt-and-equity.interest-expense-expectation.card-matters": 1
+        "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps": 3,
+        "aud-auditing-debt-and-equity.interest-expense-expectation.card-matters": 2,
+        "aud-auditing-debt-and-equity.interest-expense-expectation.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "8a7deb424716",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.equity-authorization.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company's stock has a rulebook and a diary. The articles of incorporation are the rulebook, filed when the company was formed: what kinds of shares there can be, how many at most, and what each kind is entitled to. The board minutes are the diary: on this day we issued shares, on that day we declared a dividend.\n\nThe auditor needs both. The diary shows that a decision was made, and the rulebook shows whether the company was able to make it. A board can vote to issue a million shares that the articles do not allow.",
+          "id": "aud-auditing-debt-and-equity.equity-authorization.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two documents answer different questions, and an equity transaction needs a good answer to both.\n\n**Articles of incorporation: what is the company allowed to do?** They are filed when the company is formed and set its limits:\n\n- The classes of stock, such as common and preferred.\n- The number of shares **authorized**, which is the most that may be issued.\n- The par or stated value, which decides how the proceeds are split between common stock and additional paid-in capital.\n- The rights of each class, such as a preferred dividend that must be paid first.\n\n**Board minutes: what did the company decide to do?** They record specific decisions: issue shares at this price, buy back that many, declare this dividend, split the stock.\n\nA decision within the limits is properly authorized. A board can vote for more shares than the articles allow, and the vote alone does not make that right.\n\nThe auditor then connects the decision to the money. Issuances and treasury stock purchases are vouched to the authorization and to the cash received or paid.\n\nThe word \"authorized\" causes most of the confusion. **Authorization** of a transaction comes from the board. The number of **authorized shares** comes from the articles. On the exam, ask whether the question is about a decision or a limit.\n\nIf the company uses a transfer agent, the auditor also confirms the shares authorized, issued, and outstanding with that agent.",
           "followups": [
-            "What if the company issues more shares than authorized?",
-            "Who can change the articles?",
-            "What else does the auditor vouch for a stock issue?"
+            "What does a transfer agent's confirmation replace?",
+            "How are dividends traced to the board minutes?",
+            "Do borrowings also need board approval?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.equity-authorization.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.equity-authorization.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. issues 300,000 common shares in June. The auditor takes two documents.\n\nThe minutes of June 2 show that the board approved the issue at $12 a share. That covers **authorization**.\n\nThe articles allow 1,000,000 common shares. Before June, 800,000 had been issued. With 300,000 more, Cub has issued 1,100,000, which is **100,000 more than it is allowed**.\n\nThe board's approval was real and also not enough. The auditor raises it with management and its lawyers, since the shareholders may have to approve a change to the articles, and the extra shares may not be valid.",
+          "text": "Panda Industries issues 300,000 shares of $1 par common stock in June at $12 a share.\n\n1. **The decision.** The minutes of June 2 show that the board approved issuing 300,000 shares at $12.\n2. **The limit.** The articles authorize 1,000,000 common shares. Before June, 800,000 had been issued. After it, 800,000 + 300,000 = 1,100,000 have been, which is 100,000 too many.\n3. **The cash.** 300,000 × $12 = $3,600,000, which the auditor traces to the bank statement.\n4. **The split.** Par is $1, from the articles, so $300,000 goes to common stock and $3,300,000 to additional paid-in capital.\n\nThe approval is real and the cash arrived. But 100,000 of the shares go beyond what the articles allow. The auditor raises it with management and the company's lawyers, since the shareholders may have to change the articles.\n\n**Change one fact.** The articles authorize 1,500,000 shares, but the minutes show approval to issue only 200,000. Now the limit is fine and the decision is not: 300,000 - 200,000 = 100,000 shares were issued without approval. The number is the same, and the document that reveals the problem is the other one.",
           "followups": [
-            "How would the transfer agent's records help?",
-            "Where does par value come from?",
-            "How is the $12 a share recorded?"
+            "How would the transfer agent's records help here?",
+            "What entry records the issuance?",
+            "What would the auditor check for a stock split?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.equity-authorization.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.equity-authorization.card-matters.v2",
           "preset": "card-matters",
-          "text": "Equity has few transactions, and each one changes who owns what. An issue nobody approved dilutes every other shareholder. A dividend paid without a vote hands out money the board never agreed to part with, perhaps in breach of a loan.\n\nAn auditor who checks only that cash arrived for the new shares has audited the cash, not the shares. Mixing up the documents causes trouble as well: the minutes will not say how many shares are allowed, and the articles will not say what the board did last year. Owners who find their stake reduced will ask who checked.",
+          "text": "Equity has few transactions, and each one changes who owns the company. An error here takes something from one group of owners and gives it to another.\n\nSuppose Koala Co. has 1,000,000 shares outstanding. In November, the chief executive has the company issue 250,000 new shares to a friend at $2, when they are worth $10. The auditor traces $500,000 of cash to the bank statement, sees that it agrees with the entry, and moves on.\n\n- **The cash** is right: 250,000 × $2 = $500,000.\n- **The board** never approved the sale, and the minutes would have shown that.\n- **The existing owners** held 100% and now hold 1,000,000 ÷ 1,250,000 = 80%.\n- **The value given away** is 250,000 × ($10 - $2) = $2,000,000, and nothing in the notes explains it.\n\nThe auditor audited the cash, not the shares. A shareholder who planned to sell a 10% stake finds that it is now 8% of the company, and asks who checked.\n\nReading the minutes takes a short time, because there are only a few equity decisions in a year. Each one is large enough that a missing approval deserves an answer before the statements are issued. The articles matter in the same way, since shares beyond the limit may turn out not to be valid.",
           "followups": [
-            "How are dividends tested against the minutes?",
-            "What do preferred shareholders' rights affect?",
-            "Which minutes should the auditor read?"
+            "Would confirming with the transfer agent have revealed the approval problem?",
+            "Which rights of preferred stock affect common shareholders?",
+            "What other evidence supports a treasury stock purchase?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.equity-authorization.card-plain": 1,
-        "aud-auditing-debt-and-equity.equity-authorization.card-example": 1,
-        "aud-auditing-debt-and-equity.equity-authorization.card-matters": 1
+        "aud-auditing-debt-and-equity.equity-authorization.card-example": 2,
+        "aud-auditing-debt-and-equity.equity-authorization.card-matters": 2,
+        "aud-auditing-debt-and-equity.equity-authorization.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "0324e22975cf",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A company with thousands of shareholders often hires an outside firm to keep the list of who owns what. That firm, the transfer agent, records each share issued, moved, or bought back, and may send out the dividends.\n\nFor the auditor, that is a gift. Instead of going through the company's own stock book line by line, the auditor asks the independent keeper of the list for the totals. The answer comes from someone who has no stake in how the company looks, and it arrives without passing through the company's hands.",
+          "id": "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company with many shareholders often hires a transfer agent to keep the record of who owns its stock. The agent records each issue, transfer, and buyback, and may pay the dividends. A registrar makes sure that no more shares are issued than are authorized. One firm often does both jobs.\n\nThe auditor asks the agent for four things:\n\n- **Authorized:** the most the company may issue.\n- **Issued:** every share sold so far, including any bought back.\n- **Outstanding:** issued shares less treasury shares. These are the ones that earn dividends and count in earnings per share.\n- **Dividends paid,** if the agent pays them.\n\nThe evidence is strong for two reasons. The agent is independent of the company, and the reply comes straight to the auditor. That is why it largely replaces detailed testing of the company's own stock records.\n\nIt has limits. The agent knows **shares**, not the dollars the company recorded. The auditor still traces the proceeds of an issue, or the cost of a buyback, to the bank statement. The agent also does not show that the **board** approved the transaction. That comes from the minutes.\n\nIf the company keeps its own stock records, there is nobody independent to ask, and the auditor examines those records directly.\n\nOn the exam, \"confirm shares outstanding\" goes with the transfer agent and registrar, not with the shareholders or the company's secretary.",
           "followups": [
-            "What is the difference between issued and outstanding shares?",
-            "What if the company keeps its own stock records?",
-            "Does the agent's reply support the dollar amounts?"
+            "How are recorded dividends checked against the agent's report?",
+            "What document shows par value and the rights of each class?",
+            "Why is evidence from an outside party more reliable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s balance sheet shows 2,000,000 shares issued and 1,900,000 outstanding. The auditor writes to its transfer agent, which replies:\n\n- Authorized: 5,000,000\n- Issued: 2,000,000\n- Outstanding: 1,850,000\n\nThe outstanding shares differ by 50,000. The agent explains that Kodiak bought back 50,000 shares on December 29. Kodiak had not recorded the purchase.\n\nAt a price of $30, treasury stock is understated by 50,000 × $30 = **$1,500,000**. Either cash is overstated or a payable is missing, depending on when the shares were paid for.",
+          "text": "Kodiak Co.'s balance sheet shows 5,000,000 shares authorized, 2,000,000 issued, and 1,900,000 outstanding, so its books have 100,000 treasury shares.\n\n1. **The reply.** The transfer agent confirms 5,000,000 authorized, 2,000,000 issued, and **1,850,000** outstanding.\n2. **The difference.** 1,900,000 - 1,850,000 = 50,000 shares. The agent's records show a buyback of 50,000 shares on December 29.\n3. **The amount.** The bank statement shows that Kodiak paid $30 a share on December 29: 50,000 × $30 = $1,500,000. Kodiak had not recorded it.\n4. **The correction.**\n\n```journal\nDr. Treasury stock[ce] 1,500,000\nCr. Cash[a] 1,500,000\n```\n\nCash and equity were both overstated by $1,500,000. The auditor also looks for the board's approval of the buyback.\n\n**Change one fact.** Kodiak bought the shares on December 29 but pays for them on January 4. Equity is still overstated by $1,500,000, but cash is right. The credit goes to a payable, so liabilities were understated. The agent's reply is the same in both cases. The bank statement shows which one it is.",
           "followups": [
-            "What entry records the buyback?",
-            "How does this affect earnings per share?",
-            "Which board approval would the auditor look for?"
+            "Would these 50,000 shares receive a dividend declared in January?",
+            "What if the agent's count of issued shares differed?",
+            "Why does the agent's reply not give the $30 price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Share counts feed figures that people trade on. Earnings per share, the value of each holding, and the total of any dividend all depend on how many shares are out there. An error of 50,000 shares nobody noticed runs through every one of them.\n\nWithout the agent's reply, the auditor relies on the company's own records, which the company can change. An issue of shares to an insider could go unmentioned while the other holders are diluted. One letter to an independent party settles it, and spares the auditor from testing the stock book in detail.",
+          "text": "Share counts feed figures that people act on: earnings per share, the value of each holding, and the total of every dividend. A wrong count spoils all of them.\n\nSuppose Bear Co. reports net income of $4,000,000 and 1,000,000 shares outstanding, or $4.00 a share. In January, it had issued 250,000 shares to an officer to settle a debt and never recorded them. The auditor tests Bear's own stock records, which leave out the issue, and finds that they agree with the balance sheet.\n\n- **Earnings per share** should be $4,000,000 ÷ 1,250,000 = $3.20. Reported EPS is overstated by $0.80.\n- **An investor** who pays 10 times earnings pays $40 a share instead of $32.\n- **Equity** leaves out the issue, and liabilities still show a debt that no longer exists.\n- **Other shareholders** own a smaller part of Bear than they think.\n\nThe company's records agreed with the company's statements, because the same people prepared both. Bear can leave something out of its own records. It cannot take it out of the transfer agent's.\n\nOne request would have produced 1,250,000 and raised the right question. It also takes less time than testing the stock book, which is unusual: the stronger evidence is the cheaper evidence too.",
           "followups": [
-            "How are dividends paid checked against the agent?",
-            "Are treasury shares paid dividends?",
-            "How reliable is evidence from an outside party?"
+            "How would the auditor find who approved the shares?",
+            "What if Bear had no transfer agent?",
+            "How are treasury shares treated in the count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-plain": 1,
-        "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-example": 1,
-        "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-matters": 1
+        "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-example": 2,
+        "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-matters": 2,
+        "aud-auditing-debt-and-equity.transfer-agent-confirmation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "5ca17330452c",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Retained earnings should be the simplest account to audit. Profit goes in, dividends come out, and little else has any business there.\n\nSo any other entry stands out. If a company takes a loss straight to retained earnings, shareholders looking at net income never see it, since the bad news went in through the side door. Sometimes there is a proper reason, such as correcting a prior year's error or adopting a new accounting rule. The auditor asks which it is, and wants to see the support before accepting that the entry belongs there.",
+          "id": "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Retained earnings normally changes for two reasons: net income goes in, and dividends come out. Each is audited somewhere else, net income through the income statement accounts and dividends through the board minutes. An entry that is neither has skipped both checks, so nobody has looked at it yet.\n\nA few direct entries are proper:\n\n- **A prior period adjustment,** which corrects an error in statements already issued.\n- **The cumulative effect of adopting a new accounting standard,** when the standard calls for it.\n\nThe auditor asks for support and decides whether the entry fits one of these. A loss or cost of the **current** year does not. Charging it to retained earnings keeps it out of net income, while total equity still comes out right, so the balance sheet gives no clue.\n\n**Restrictions** are the other half of this work. A loan covenant may forbid dividends if retained earnings fall below a set amount. The balance looks available to shareholders when part of it is not. The auditor finds these limits by reading loan agreements and makes sure that the notes disclose them. A restriction does not change the balance. It changes what the company may do with it.\n\nThe simplest test is a rollforward: beginning balance, plus net income, less dividends, should equal the ending balance. If it does not, the difference is the entry to look for.",
           "followups": [
-            "What is a prior period adjustment?",
-            "Which other direct entries are legitimate?",
-            "How are restrictions on dividends found?"
+            "How are dividends themselves tested?",
+            "What makes an error a prior period adjustment?",
+            "Where would the auditor find a limit on dividends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s retained earnings go from $900,000 to $1,050,000. Net income was $280,000 and dividends were $50,000, so the ending balance should be $900,000 + $280,000 - $50,000 = $1,130,000.\n\nThe account is $80,000 lower. The auditor finds a debit of **$80,000** described as \"inventory adjustment\". Obsolete goods were written off this year, directly against retained earnings.\n\nThat is this year's expense. The auditor proposes moving it to the income statement, which cuts pretax income by $80,000. Retained earnings ends in the same place (taxes aside), but readers now see the loss.",
+          "text": "Bear Co.'s retained earnings start the year at $900,000 and end at $1,050,000. Net income was $280,000, and the board declared $50,000 of dividends.\n\n1. **Expected ending balance.** $900,000 + $280,000 - $50,000 = $1,130,000.\n2. **The gap.** $1,130,000 - $1,050,000 = $80,000. Something else reduced the account.\n3. **The entry.** The auditor finds a debit of $80,000 described as \"inventory adjustment.\" Goods that became obsolete this year were written off directly against retained earnings.\n4. **Is it proper?** No. It is this year's loss, not an error in a past year.\n5. **The correction** (ignoring tax):\n\n```journal\nDr. Cost of goods sold[x] 80,000\nCr. Retained earnings[e] 80,000\n```\n\nNet income falls to $280,000 - $80,000 = $200,000. Ending retained earnings is still $1,050,000.\n\n**Change one fact.** The goods were already obsolete last year, and last year's statements overlooked it. Now the $80,000 corrects an error in a prior period. It belongs in beginning retained earnings, this year's net income stays at $280,000, and the notes explain the correction.",
           "followups": [
-            "When would the write-off belong to a prior year?",
-            "What entry corrects this?",
-            "Why might management prefer the direct entry?"
+            "Why does ending retained earnings not change?",
+            "What support would the auditor want for a prior year's error?",
+            "How would the board minutes confirm the $50,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-matters.v2",
           "preset": "card-matters",
-          "text": "Total equity comes out the same whether a loss goes through income or around it, so the balance sheet offers no clue. That makes this an easy way to keep a bad year looking good: bonuses, share prices, and covenants often depend on net income, and it has been spared.\n\nShareholders pay for a loss nobody told them about. The restriction matters for a related reason. An investor who sees $1 million of retained earnings may expect dividends, when the loan agreement forbids them. Reading each entry, and each covenant, takes little time in an account this quiet.",
+          "text": "Whether a loss passes through net income or around it, total equity ends in the same place. The balance sheet balances, and only someone who reads the account sees what happened. That makes this an easy way to protect a bad year.\n\nSuppose Grizzly Inc. earns $1,000,000 before a $700,000 legal settlement paid in November. It charges the settlement straight to retained earnings and calls it \"nonrecurring.\" The auditor agrees the ending balance to the ledger and moves on.\n\n- **Net income** is reported as $1,000,000 instead of $300,000 (ignoring tax).\n- **Bonuses** based on net income are paid in full.\n- **A loan covenant** that requires $500,000 of income appears to be met, and is not.\n- **An investor** pays a price based on $1,000,000 a year.\n\nNothing was hidden in the usual sense. The settlement is in the ledger, and the cash is gone from the bank balance. It was kept out of the one number that most people read.\n\nThe account has only a handful of entries in a year, so reading every one takes minutes. Few audit steps cover so much with so little work. The same reading would show a dividend that broke a loan restriction, which could give the lender the right to demand repayment.",
           "followups": [
-            "What does the auditor compare dividends with?",
-            "Where are restrictions on dividends disclosed?",
-            "How does a new accounting standard affect this account?"
+            "Does the word \"nonrecurring\" allow a direct entry?",
+            "What disclosure does a dividend restriction need?",
+            "Could such an entry be a sign of management bias?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-plain": 1,
-        "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-example": 1,
-        "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-matters": 1
+        "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-example": 2,
+        "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-matters": 2,
+        "aud-auditing-debt-and-equity.direct-entries-to-retained-earnings.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "c4375d2d93ff",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A ghost employee gets paid but does not exist. Where can you catch one? Only among the people who are getting paid.\n\nSo start with the payroll, pick names, and ask HR for each one's file: who hired this person, at what rate? The ghost has no file. Start from the HR files instead and you will only meet real people, because nobody made a file for the ghost. Someone who left last year is the variation, a real file with an end date and paychecks that kept coming.",
+          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A ghost employee is someone who is paid and should not be: a name that belongs to nobody, or a former employee who was never taken off the payroll. Ghosts exist in one place only, among the people being paid. So the sample has to start there.\n\n**From the payroll register to HR files** asks, \"Is everyone who was paid a real, authorized employee?\" A made-up name has no hiring record. The auditor also compares the pay rate with the approved one and looks for a termination date.\n\n**From HR files to the payroll register** asks, \"Is every employee on the payroll?\" That is a completeness test. It cannot find a made-up ghost, because that name has no HR file to start from.\n\n**Analytics** cover the whole file instead of a sample, and look for the marks ghosts leave:\n\n- Two employees sharing a bank account or an address.\n- No tax withholdings, since nobody will file a return for a fake person.\n- Payments after a termination date.\n\nA match is a reason to look, not proof. Two employees who are married may share an account.\n\n**Prevention** is separation of duties. Human resources authorizes who is hired and at what rate. Payroll computes the pay. The treasurer releases it. A person who can both add a name and collect the money needs no help.",
           "followups": [
-            "What does testing the other direction find?",
-            "Who could add a ghost to the payroll?",
-            "Does direct deposit make ghosts harder to find?"
+            "What does observing a surprise payroll distribution add?",
+            "Why would analytical procedures often miss one ghost?",
+            "Who should be told if the auditor finds a ghost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-example.v1",
+          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. pays 400 people. The auditor picks 30 names from the payroll register and asks HR for their files. Twenty-nine are in order. For R. Lane, paid $4,200 a month, HR has nothing.\n\nThe auditor then runs the whole year's file through software. R. Lane's pay goes to the same bank account as the payroll supervisor's, and has no tax withheld.\n\nR. Lane was paid for eight months: 8 × $4,200 = **$33,600**. The auditor reports it to a level of management above the supervisor, and considers what else that person could have changed.",
+          "text": "Grizzly Inc. pays 400 people. The auditor looks for ghosts in two ways.\n\n1. **A sample.** The auditor picks 30 names from the payroll register and asks HR for each file. Twenty-nine are in order. For R. Lane, paid $4,200 a month, HR has nothing.\n2. **Analytics.** Software reads the full year's payroll file. R. Lane's pay goes to the same bank account as the payroll supervisor's, and no tax was withheld.\n3. **The amount.** R. Lane was paid for eight months: 8 × $4,200 = **$33,600**.\n4. **The response.** The auditor reports it to a level of management above the supervisor, treats it as possible fraud, and considers what else the supervisor could have changed.\n\n**Change one fact.** HR does have a file for R. Lane, with a proper hiring form and an approved rate, and a termination date eight months before year-end. The person was real, and the payments should have stopped. Asking only \"is there a file?\" would have passed this one. The auditor has to read the file and compare its dates with the pay periods.",
           "followups": [
-            "Which control would have stopped R. Lane?",
-            "How are HR and payroll duties separated?",
-            "Is sharing a bank account always fraud?"
+            "Which control at Grizzly failed?",
+            "What if R. Lane shared an account with a spouse at Grizzly?",
+            "How would the auditor decide whether to test more names?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-matters.v2",
           "preset": "card-matters",
-          "text": "Payroll is large, regular, and dull, which suits a thief. One extra name among hundreds moves the total by a fraction of a percent, too little for a comparison with last year to notice. The money can leave every two weeks for years.\n\nAn auditor who samples from HR files and finds each person correctly paid may conclude that payroll is sound, having looked in the one place no ghost can be. The company loses the wages, pays employer taxes on them, and keeps trusting the person who set it up. The starting point of the sample decides whether that can come to light.",
+          "text": "Payroll is large, regular, and made of many small payments, which suits a thief. One extra name moves the total by a fraction of a percent, too little for a comparison with last year to show.\n\nSuppose Panda Industries has 900 employees and annual payroll of $54,000,000. The payroll manager has added three ghosts at $5,000 a month each. That is 3 × $5,000 × 12 = $180,000 a year, or about 0.3% of the total.\n\nThe auditor selects 60 files from human resources, checks that each person was paid the right amount, and finds no errors.\n\n- **Wages expense** includes $180,000 for work nobody did. It is a theft, reported as an ordinary cost.\n- **Employer payroll taxes** may be paid on top of it.\n- **Panda's owners** lose the money again next year, and trust the manager more after a clean audit.\n\nThe sample size was reasonable and the work was careful. It started in the one place where no ghost could be. Sixty names from the register would at least have had a chance, and a search for shared bank accounts across all 900 would very likely have found them.\n\nThis is why auditors settle the direction of a payroll test before the size.",
           "followups": [
-            "When is a surprise payroll distribution useful?",
-            "How do analytical procedures help with payroll?",
-            "Whom should the auditor tell about a ghost?"
+            "What does a test from HR files to payroll find?",
+            "How would separating duties have stopped the manager?",
+            "Would direct deposit make this scheme harder?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.testing-for-ghosts.card-plain": 1,
-        "aud-auditing-debt-and-equity.testing-for-ghosts.card-example": 1,
-        "aud-auditing-debt-and-equity.testing-for-ghosts.card-matters": 1
+        "aud-auditing-debt-and-equity.testing-for-ghosts.card-example": 2,
+        "aud-auditing-debt-and-equity.testing-for-ghosts.card-matters": 2,
+        "aud-auditing-debt-and-equity.testing-for-ghosts.card-detail": 2
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "5c0727349d44",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company pays its people after they work, not before. When the year ends in the middle of a pay period, some days have been worked and not yet paid for, and the company owes for them that night.\n\nThe first paycheck in January covers a stretch of ten working days. Three of them were in December. So three tenths of that check pays for December's work, and it belongs to December's costs, even though the cash leaves in January. The other seven tenths are the new year's business.",
+          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Employees are paid after they work. When the year ends in the middle of a pay period, the company has received some days of work and has not paid for them. That is a liability on the balance sheet date, and the cost belongs to the year in which the work was done.\n\nThe first payroll of Year 2 covers both years. Three of its ten working days fell in Year 1, so three tenths of the gross pay is a Year 1 cost. The other seven tenths belong to Year 2.\n\nThree choices in the calculation matter:\n\n- **Working days, not calendar days.** Pay is earned on the days people work. Counting a weekend or holiday would shift cost into the wrong year. The auditor checks the days against a calendar.\n- **Gross pay, not net pay.** The company owes the full amount. Part goes to the employees, and part goes to the tax authorities as withholdings.\n- **The first payroll after year-end.** It is the actual record of those days, not an estimate.\n\nThe employer's own payroll taxes on these wages are owed as well, and so are any withholdings not yet sent in. The auditor tests them the same way.\n\nOmitting the accrual understates wages expense and liabilities by $45,000, so profit before tax is overstated. The assertion at risk is **completeness**, along with cutoff.",
           "followups": [
-            "Why count working days and not calendar days?",
-            "Which payroll taxes are owed as well?",
-            "What happens to this accrual in January?"
+            "What evidence supports the $150,000 of gross pay?",
+            "What happens to this accrual when January's payroll is paid?",
+            "Why compare the accrual with the prior year's?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps.v1",
+          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of the pay period that falls in Year 1.** Three of the ten working days: 3/10.\n2. **Apply it to the gross pay:** $150,000 × 3/10 = $45,000.\n\nA daily rate gives the same answer: $150,000 ÷ 10 = $15,000 a day, and 3 × $15,000 = $45,000.\n\nThe accrued payroll at the end of Year 1 is **$45,000**. The common slip is to use the 7 days worked in Year 2, which gives $105,000. Another is to count calendar days, though nobody earns wages on days they do not work. Use gross pay, not take-home pay, because the company owes the withheld taxes too.",
+          "text": "1. **Split the pay period between the years.** Ten working days in all, 3 of them in Year 1. The Year 1 share is 3/10.\n2. **Apply the share to the gross pay.** $150,000 × 3/10 = $45,000. These wages were earned in Year 1 and are unpaid at year-end.\n3. **Check with a daily rate.** $150,000 ÷ 10 = $15,000 a day, and 3 × $15,000 = $45,000.\n4. **Record it at the end of Year 1:**\n\n```journal\nDr. Wages expense[x] 45,000\nCr. Accrued wages payable[l] 45,000\n```\n\nAn easy mistake is to use the days that fell in Year 2: $150,000 × 7/10 = $105,000. That is the part Year 2 should bear. Read the question again to see which days it gives you, since some versions state the Year 2 days. A second slip is to accrue the whole $150,000 because it is unpaid at year-end, which charges Year 1 for work that had not been done yet.",
           "followups": [
-            "What entry records the accrual?",
-            "What if December 31 were a holiday?",
-            "What if some employees were paid overtime?"
+            "What if one of the ten days were an unpaid holiday?",
+            "What would the accrual be with 6 of 10 days in Year 1?",
+            "How would employer payroll taxes be added?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-matters.v1",
+          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "No invoice arrives for wages, and nobody complains, since the employees are paid on time in January. An accrual that is forgotten makes no noise. It leaves $45,000 out of expense and out of liabilities, so profit looks better and debt looks smaller than they were.\n\nIn a small company, that can be the difference between meeting a loan covenant and missing it. The error also moves the cost into Year 2, so an owner comparing two years sees one too good and one too bad. Because it recurs each December, it is worth recalculating each time.",
+          "text": "Nobody sends a bill for wages, and nobody complains when the accrual is left out, because the employees are paid on time in January. The error makes no noise. It has to be looked for.\n\nSuppose Sloth Bear Co. pays $600,000 every two weeks, and 8 of the 10 working days in the first January payroll fell in December. The bookkeeper records payroll when it is paid. The auditor vouches the recorded payrolls, finds all of them correct, and stops.\n\n- **Accrued wages** are missing: $600,000 × 8/10 = $480,000.\n- **Wages expense** is too low by up to that amount. If last year's accrual was left out too, part of the error cancels, but the liability is still wrong by the full $480,000.\n- **Current liabilities** look smaller, so the company seems better able to pay its bills.\n- **A lender** decides on a loan limit from working capital that is $480,000 too high.\n\nEvery recorded payroll was right. The missing one was not on the list, so no amount of testing recorded payrolls could reveal it.\n\nThe accrual recurs every year, and it changes with the calendar: 3 days one December, 8 the next. That is why comparing it with last year is useful but not enough, and why the auditor recalculates it from the January payroll.",
           "followups": [
-            "How does the auditor verify the gross pay?",
-            "What if last year's accrual was left out too?",
-            "Which assertion does this test address?"
+            "What if last year's accrual had been recorded correctly?",
+            "Which other liabilities are easy to leave out this way?",
+            "How would the auditor verify the 8 working days?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-debt-and-equity.accrued-payroll-computation.card-plain": 1,
-        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps": 1,
-        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-matters": 1
+        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps": 3,
+        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-matters": 2,
+        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-detail": 1
       }
     }
   ]

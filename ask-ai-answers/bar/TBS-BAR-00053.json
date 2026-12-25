@@ -3,45 +3,45 @@
   "hash": "f4fb034961c8",
   "answers": [
     {
-      "id": "TBS-BAR-00053.tbs-concept.v2",
+      "id": "TBS-BAR-00053.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "COSO's ERM framework links risk to strategy and performance, and gives names to the parts of that job and to the ways of answering a risk.\n\n- **Components.** Governance and Culture covers oversight and people. Strategy and Objective-Setting covers risk appetite and the choice of strategy. Performance covers rating, ranking, and responding to risks. Review and Revision covers the effect of major changes. Information, Communication, and Reporting covers risk data and technology.\n- **Responses.** To accept is to take no action, and to avoid is to leave the activity. To pursue is to take on more risk for better performance. To reduce is to lower the likelihood or impact, and to share is to pass part of the risk to others.\n- **Appetite and limits.** Appetite is the broad amount of risk accepted. Tolerance is the allowed variation around an objective. Capacity is the most the entity can absorb.\n- **Inherent and residual.** Risk before and after management's response.\n\nHere, you match the company's activities, risks, and statements to these terms. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
+      "text": "COSO's ERM framework treats risk as part of choosing a strategy and carrying it out, not as a separate checklist. It divides that work into five components, and it gives exact names to the ways of answering a risk and to the levels at which limits are set.\n\n- **Governance and Culture.** Who is responsible for risk, what values guide people, and how the entity finds and keeps capable staff.\n- **Strategy and Objective-Setting.** How much risk the entity will take, which strategies it weighs, and what objectives it sets.\n- **Performance.** Finding risks, judging how severe they are, ranking them, and responding to them.\n- **Review and Revision.** Whether the approach still works, above all after a substantial change.\n- **Information, Communication, and Reporting.** Getting the right risk data to the right people.\n\nThe five responses differ in what happens to the activity. **Accept** means doing nothing because the risk is within appetite. **Avoid** means leaving the activity. **Pursue** means taking more risk to perform better. **Reduce** means acting on the likelihood or the impact while keeping the risk. **Share** means having another party bear part of it for a price.\n\nThe terms for limits differ in who sets them and how specific they are. **Appetite** is the board's broad statement for the whole entity. **Tolerance** is a measurable range around one objective. **Capacity** is the most the entity could absorb. **Inherent** risk is measured before management acts, and **residual** risk after.\n\nOne trap runs through the choices: COSO's internal control framework has components of its own, with similar names. For Ashby, match what was done or said to the definition, not the subject it concerns. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
       "followups": [
-        "How does the ERM framework differ from internal control?",
-        "How do risk appetite and tolerance relate?",
-        "When is accepting a risk appropriate?"
+        "What criteria does COSO suggest for ranking risks?",
+        "What is a portfolio view of risk?",
+        "How does the framework apply to ESG risks?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00053.tbs-steps.v1",
+      "id": "TBS-BAR-00053.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Board oversight and staffing (B2, B7).** Both the charter amendment and the food safety hiring belong to Governance and Culture. That component covers board risk oversight and developing capable people.\n2. **Strategy comparison (B3).** The meal-kit launch was weighed against other strategies and the board's appetite, so it is Strategy and Objective-Setting.\n3. **Heat map (B4).** Identifying risks, rating their severity, and ranking them are all part of the Performance component.\n4. **Acquisition (B5).** Checking whether a major change altered the risk profile and limits belongs to Review and Revision.\n5. **Dashboard (B6).** The system uses technology to deliver risk data, which is Information, Communication, and Reporting.\n6. **Diesel (second table, B2).** The Risk Register shows futures contracts. They pass the price risk to another party, so choose Share.\n7. **Canadian dollar (B3).** Ashby takes no action on a 3% exposure, within management's 10% limit, so choose Accept.\n8. **Tobacco (B4).** Ashby stopped distributing tobacco, so it left the activity behind the risk. Choose Avoid.\n9. **Meal kits (B5).** Ashby takes on more risk to gain revenue growth, within its appetite, so choose Pursue.\n10. **Terms (third table, B2 to B5).** The board's broad growth statement is risk appetite. The 8% fuel limit around one objective is tolerance. The $45,000,000 Ashby could absorb is risk capacity. The ransomware rating after action is residual risk.",
+      "text": "1. **Audit committee charter (first table, B2).** Board oversight of risk is the framework's first principle. Choose **Governance and Culture**. Control Environment sounds close, but it belongs to COSO's internal control framework.\n2. **Meal-kit comparison (B3).** Management weighed other strategies against the board's appetite before choosing. Choose **Strategy and Objective-Setting**.\n3. **Heat map (B4).** Rating likelihood and impact and then ranking the risks is assessing and prioritizing. Choose **Performance**.\n4. **Dairy acquisition (B5).** Buying a company is a substantial change, and management asked whether its limits still fit. Choose **Review and Revision**. Monitoring Activities is again an internal control component.\n5. **Risk system (B6).** It brings data together and shows it to the people who need it. It does not itself rate or answer a risk. Choose **Information, Communication, and Reporting**.\n6. **Hiring and certification (B7).** Attracting, developing, and keeping capable people is a principle of **Governance and Culture**. It builds the workforce, so it is not a response to one risk in the register.\n7. **Diesel (second table, B2).** The Risk Register shows futures on 70% of the fuel. Hedging passes part of the price risk to the other side of the contract, so choose **Share**. Reduce would mean acting on the likelihood or impact inside Ashby, as the backups in R-2 do.\n8. **Canadian dollar (B3).** Ashby does nothing, and 3% of purchases is well inside the 10% limit. Choose **Accept**.\n9. **Tobacco (B4).** Ashby stopped distributing the products, so the activity is gone. Choose **Avoid**.\n10. **Meal kits (B5).** Ashby takes on more risk for more growth and doubles the marketing budget. Choose **Pursue**. Accepting would mean living with a risk it already had.\n11. **Growth statement (third table, B2).** It is broad, covers the whole company, and comes from the board: **Risk appetite**.\n12. **Fuel limit (B3).** The 8% range is measurable and tied to one objective: **Tolerance**.\n13. **The $45,000,000 (B4).** This is what Ashby could absorb, not what it wants to risk: **Risk capacity**.\n14. **Ransomware (B5).** The rating is taken after the backups, authentication, and training: **Residual risk**. The earlier high ratings show the inherent risk.",
       "followups": [
-        "Why is hedging sharing rather than reducing?",
-        "How does pursuing differ from accepting?",
-        "What rating describes the inherent ransomware risk?"
+        "How would insurance against the ransomware attack be classified?",
+        "Which response is the second distribution center?",
+        "What if Canadian purchases rose above the 10% limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00053.tbs-exhibits.v1",
+      "id": "TBS-BAR-00053.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Risk Appetite Statement and Limits.** Use it for the last table, comparing how broad or specific each statement is and whom it comes from. The limits and the loss figure also matter, and the 10% limit helps judge the Canadian dollar response.\n\n**Risk Register.** For each risk in the second table, look at what Ashby actually did, and whether it keeps, leaves, or takes on more of the activity. R-2 also gives ratings before and after action for the last table.\n\n**Notes on ERM Activities.** Match each numbered activity to the principle it describes: who oversees, how strategy is chosen, how risks are assessed, what changed, how data moves, or how people are developed.",
+      "text": "**Risk Appetite Statement and Limits.** This is mainly for the third table, and it has three layers.\n\n- **The board's statement.** Note who wrote it and how much of the company it covers.\n- **Management's limits.** Note that each one is a number tied to one kind of activity. The limit on foreign currency purchases also gives you something to compare R-3 with.\n- **The chief financial officer's estimate.** Read what the $45,000,000 describes: what Ashby wants, or what Ashby could survive.\n\n**Risk Register.** This is for the second table and for the last row of the third. The answer lies in the \"Action taken\" column, not in the nature of the risk.\n\n- **R-1.** Ask what the contracts change: how much fuel Ashby uses, how likely a price rise is, or who bears it.\n- **R-2.** It is not in the second table. It gives two ratings, so check which one the third table quotes.\n- **R-3.** Compare the 3% of purchases with management's limit, then read what Ashby did.\n- **R-4.** Ask whether Ashby is still in the business that created the risk.\n- **R-5.** Compare the amount of risk before and after the decision, and note what the board concluded about it.\n- **R-6.** No row asks about it, so it changes no answer.\n\n**Notes on ERM Activities.** Each numbered note is one row of the first table. For each one, look for the verb that says what was done.\n\n- **Note 1.** Ask what the amended charter gives the committee to do.\n- **Notes 2 and 4.** Both involve a big business decision. Look at whether the work came before the decision or after it.\n- **Notes 3 and 5.** Both handle information about risks. Ask what is done with it in each case.\n- **Note 6.** Ask what the program is meant to improve, and compare it with the actions in the Risk Register.\n- **Dates and names.** These change no answer.",
       "followups": [
-        "What are the five ERM components?",
-        "What are the types of risk response?",
-        "What is risk capacity?"
+        "What are the five possible risk responses?",
+        "How does the ERM framework differ from COSO's internal control framework?",
+        "Who sets risk appetite, and who sets tolerances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00053.tbs-concept": 2,
-    "TBS-BAR-00053.tbs-steps": 1,
-    "TBS-BAR-00053.tbs-exhibits": 1
+    "TBS-BAR-00053.tbs-concept": 3,
+    "TBS-BAR-00053.tbs-steps": 2,
+    "TBS-BAR-00053.tbs-exhibits": 2
   }
 }

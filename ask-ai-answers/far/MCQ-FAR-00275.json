@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00275.mcq-concept.v2",
+      "id": "MCQ-FAR-00275.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An investor often pays more than its share of book value. The excess stays inside the investment account, but it affects income as the assets are used up:\n\n| Item | Treatment of the excess |\n|---|---|\n| Depreciable assets | Amortized over the remaining useful life |\n| Inventory | Expensed as the investee sells it |\n| Land | Not amortized |\n| Goodwill | Not amortized |\n\nGrizzly's share of the equipment excess is $100,000, amortized at $20,000 a year. Fair value of the investment is not used. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
+      "text": "This question tests how the equity method treats an excess of cost over the investor's share of the investee's book value.\n\nAn investor usually pays more than its share of book value, because some of the investee's assets are worth more than their carrying amounts, and because of goodwill. The investor does not record these pieces separately; they sit inside the single investment account. But they affect income, because the investee's income statement is based on its own carrying amounts. Kodiak's equipment is worth more than its carrying amount, so from Grizzly's point of view Kodiak's depreciation is too low, and Grizzly records the extra depreciation on its share of the excess.\n\n| Item | Treatment of the excess |\n|---|---|\n| Depreciable assets | Amortized over the remaining useful life |\n| Inventory | Expensed as the investee sells it |\n| Land | Not amortized |\n| Goodwill | Not amortized |\n\nFor Grizzly:\n\n| Component | Amount |\n|---|---:|\n| Cost | $900,000 |\n| Share of book value (25% × $3,000,000) | (750,000) |\n| Total excess | $150,000 |\n| Allocated to equipment (25% × $400,000) | (100,000) |\n| Goodwill | $50,000 |\n\nThe equipment excess is amortized over five years, $20,000 a year:\n\n```journal\nDec 31, Year 2\nDr. Equity in earnings of investee[r] 20,000\nCr. Investment in Kodiak[a] 20,000\n```\n\nEquity in earnings is $125,000 - $20,000 = $105,000, and the year-end carrying amount is $900,000 + $105,000 - $50,000 = $955,000. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
       "followups": [
         "What if the excess related to land instead?",
         "How is goodwill in an equity method investment evaluated?",
         "What if the equipment had a ten-year life?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00275.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00275.mcq-explain-choices": 1,
-    "MCQ-FAR-00275.mcq-concept": 2,
+    "MCQ-FAR-00275.mcq-concept": 3,
     "MCQ-FAR-00275.mcq-steps": 1
   }
 }

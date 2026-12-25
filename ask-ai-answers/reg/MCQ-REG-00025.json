@@ -3,33 +3,33 @@
   "hash": "f83f00012102",
   "answers": [
     {
-      "id": "MCQ-REG-00025.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00025.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a copy of the return, or a list of the returns she prepared, for 3 years. The Code penalizes a preparer who does not keep one.\n\n**A copy of the return, or a list of the returns she prepared, for 3 years.** This is the answer. Returning Kodiak's records does not end this duty.\n\n**Nothing, because she returned Kodiak's records on request.** Returning them satisfies Circular 230. The Code's retention rule is separate.\n\n**Copies of every document Kodiak gave her, for 3 years.** She may keep copies of client records but does not have to. The Code covers only the returns she prepared.\n\n**A copy of the return and Kodiak's records, for 36 months after the engagement ends.** That is how long a practitioner keeps written conflict-of-interest consents.",
+      "text": "The answer is a copy of the return, or a list of the returns she prepared, for 3 years. Two rules are at work. Circular 230 requires a practitioner to return a client's records on request, which the CPA did. The Code separately penalizes a preparer under §6695(d) for failing to keep a copy of each return prepared, or a list of the returns, for 3 years.\n\n**A copy of the return, or a list of the returns she prepared, for 3 years.** This is the answer. Returning Kodiak's records satisfies Circular 230, but it does not end the CPA's duty under the Code to keep a copy or list of the returns she prepared.\n\n**Nothing, because she returned Kodiak's records on request.** This treats Circular 230's records rule as the only rule. It is not; the Code's retention requirement is a separate duty, enforced by a §6695 penalty.\n\n**Copies of every document Kodiak gave her, for 3 years.** The CPA may keep copies of the client's records when she returns them, but nothing requires her to. The Code's requirement covers a copy or list of the returns she prepared, not the client's source documents.\n\n**A copy of the return and Kodiak's records, for 36 months after the engagement ends.** This mixes in a different rule. Thirty-six months after the engagement ends is how long a practitioner keeps written conflict-of-interest consents. The return rule is a copy or list of returns, kept for 3 years, and it does not cover the client's records.",
       "followups": [
         "What does a list of returns have to include?",
         "Could the CPA have kept Kodiak's records during a fee dispute?",
         "What other §6695 penalties could a preparer face?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00025.mcq-concept.v3",
+      "id": "MCQ-REG-00025.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Two separate rules apply when a client leaves. One makes the CPA give documents back, and the other makes her keep something.\n\n- **Circular 230, client records.** On request, a practitioner must promptly return the client's records needed to comply with federal tax obligations. She may keep copies but does not have to.\n- **The Code, §6695(d).** A preparer must keep a copy of each return prepared, or a list of the returns with each taxpayer's name and identifying number, for 3 years. Not doing so is penalized.\n\nFollowing the first rule does not satisfy the second. See [Compliance Failures: §6695](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695).",
+      "text": "This question combines two rules that point in opposite directions: one makes the practitioner give documents back, and the other makes the preparer keep something.\n\n- **Circular 230, client records.** At the client's request, a practitioner must promptly return the client's records needed to comply with federal tax obligations, even during a fee dispute. She may keep copies, but nothing requires it.\n- **The Code, §6695(d).** A tax return preparer is penalized for not keeping a copy of each return prepared, or a list of the returns with each taxpayer's name and identifying number, for 3 years. The penalty is per failure, with an annual cap.\n\n| Document | Return to the client? | Keep? |\n|---|---|---|\n| Kodiak's bank statements, invoices, prior-year returns | Yes, on request | Copies optional |\n| The current-year return the CPA prepared | Already filed | A copy, or a listing, for 3 years |\n\nThe two rules do not conflict. Returning Kodiak's records satisfied Circular 230; keeping a copy or list of the returns she prepared is a separate duty under the Code. To avoid a §6695(d) penalty, she must keep a copy of the return, or a list of the returns she prepared, for 3 years. See [Compliance Failures: §6695](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695).",
       "followups": [
         "Is not giving Kodiak a copy of its return penalized?",
         "Can a CPA hold back a return until the fee is paid?",
         "How long are due diligence records kept?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00025.mcq-explain-choices": 3,
-    "MCQ-REG-00025.mcq-concept": 3,
+    "MCQ-REG-00025.mcq-explain-choices": 4,
+    "MCQ-REG-00025.mcq-concept": 4,
     "MCQ-REG-00025.mcq-remember": 1
   }
 }

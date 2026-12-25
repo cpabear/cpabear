@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01368.mcq-steps.v1",
+      "id": "MCQ-FAR-01368.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item.**\n   - Adoption fees: operating.\n   - Unrestricted contributions: operating.\n   - Vaccination-program contributions: operating (restricted to current operations).\n   - Endowment gift: financing.\n   - Interest received: operating.\n   - Payments to employees and suppliers: operating.\n   - Van: investing.\n2. **Add operating receipts.** $40,000 + $300,000 + $50,000 + $5,000 = $395,000.\n3. **Subtract operating payments.** $395,000 - $280,000 = $115,000.\n4. **Place the rest.** The $100,000 endowment gift is a financing inflow, and the $60,000 van is an investing outflow.\n\nNet cash provided by operating activities is $115,000. On the exam, ask of every restricted gift whether the donor restricted it to a long-term purpose; only then is it financing.",
+      "text": "1. **The sorting rule.** A not-for-profit uses the same three cash flow categories as a business, with one difference. Gifts restricted to a long-term purpose, such as an endowment, are financing. All other gifts are operating.\n2. **Operating receipts.** Fees, unrestricted gifts, and interest support daily work. The vaccination gifts do too: they are restricted, but to a program, not to a long-term purpose. $40,000 + $300,000 + $50,000 + $5,000 = $395,000.\n3. **Net operating cash.** Subtract the payments to employees and suppliers: $395,000 - $280,000 = **$115,000**.\n4. **Endowment gift.** The $100,000 is a financing inflow, because the donor wants it kept permanently.\n5. **Van.** The $60,000 is an investing outflow, because it buys an asset Bear Haven will use for years.\n\nThe most common slip is to leave the endowment gift in operating activities, which gives $215,000. The opposite slip moves the vaccination gifts to financing because they carry a restriction, which gives $65,000.",
       "followups": [
-        "What is net cash from financing activities here?",
         "How does the indirect method treat the endowment gift?",
-        "Would a gift restricted to a building be operating?"
+        "Would a gift restricted to a building be operating?",
+        "How much did Bear Haven's cash increase in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01368.mcq-explain-choices": 1,
     "MCQ-FAR-01368.mcq-concept": 1,
-    "MCQ-FAR-01368.mcq-steps": 1
+    "MCQ-FAR-01368.mcq-steps": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00261.mcq-concept.v2",
+      "id": "MCQ-FAR-00261.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **gross cost rollforward** is beginning balance + additions - disposals = ending balance.\n\n- Add what it cost to acquire and ready an asset, including freight.\n- Add later costs that extend useful life.\n- Expense routine maintenance. A service contract is a prepaid expense.\n- Remove a disposed asset's **full cost**. Its accumulated depreciation leaves the other account.\n\nSale proceeds and the gain never appear here. That gives $975,000. See [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
+      "text": "This question tests the **gross cost column of a PP&E rollforward**, and with it two earlier rules: what goes into an asset's cost, and which later costs are capitalized.\n\nThe rollforward pattern is beginning balance + additions - disposals = ending balance. Each item in Kodiak's list answers one question: is it an addition, a disposal, or not in the account at all?\n\n| Item | Treatment | Effect on gross cost |\n|---|---|---:|\n| Beginning balance | | $900,000 |\n| New machine: price and freight | Cost to acquire and ready for use | $105,000 |\n| Service contract | Prepaid expense | None |\n| Overhaul extending life, debited to the asset | Extraordinary repair, capitalized | $40,000 |\n| Routine maintenance | Expense | None |\n| Equipment sold | Disposal at full cost | ($70,000) |\n| Ending balance | | $975,000 |\n\nA disposal removes the asset's full **cost** from the gross cost column and its **accumulated depreciation** from the other column. The net effect is its book value, $20,000 here, but in the gross cost column the whole $70,000 comes out. The $25,000 of proceeds and the $5,000 gain go to cash and the income statement, not the rollforward.\n\nSo gross cost at December 31, Year 2, is $975,000. See [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
       "followups": [
         "How does the accumulated depreciation column roll forward?",
         "What journal entry records the equipment sale?",
         "Why is freight part of the new machine's cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00261.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00261.mcq-explain-choices": 1,
-    "MCQ-FAR-00261.mcq-concept": 2,
+    "MCQ-FAR-00261.mcq-concept": 3,
     "MCQ-FAR-00261.mcq-steps": 1
   }
 }

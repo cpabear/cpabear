@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00493.mcq-concept.v3",
+      "id": "MCQ-TCP-00493.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Two excise taxes can hit the same paycheck, on different taxpayers and bases.\n\n| | §4958 excess benefit | §4960 excess compensation |\n|---|---|---|\n| Who pays | The disqualified person (and a knowing manager) | The organization |\n| What it targets | Pay above what comparable organizations pay | Pay over $1,000,000 to a covered employee |\n| Depends on whether pay is reasonable? | Yes | No |\n| Rate | 25% initial (200% if not corrected) | 21% |\n| Grizzly's base | $1,300,000 - $900,000 = $400,000 | $1,300,000 - $1,000,000 = $300,000 |\n| Tax | $100,000 | $63,000 |\n\nSection 4958 targets insiders paid more than their services are worth. Section 4960 targets pay over $1,000,000, reasonable or not. Under OBBBA, a covered employee is any current employee, or a former one employed in a tax year beginning after 2016.\n\nThe taxes total $163,000. No manager tax applies, since the board did not know. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
+      "text": "This question tests two excise taxes that can hit the same paycheck for different reasons, on different taxpayers, and with different bases.\n\n| | §4958 excess benefit | §4960 excess compensation |\n|---|---|---|\n| Who pays | The disqualified person (and a knowing manager) | The organization |\n| What it targets | Pay above what comparable organizations pay | Pay over $1,000,000 to a covered employee |\n| Depends on whether pay is reasonable? | Yes | No |\n| Rate | 25% initial (200% if not corrected) | 21% |\n| Grizzly's base | $1,300,000 - $900,000 = $400,000 | $1,300,000 - $1,000,000 = $300,000 |\n| Tax | $100,000 | $63,000 |\n\nSection 4958 polices insiders who receive more than their services are worth, so its base is the excess over comparable pay. Section 4960 taxes very high pay as such, so its base is everything above $1,000,000, reasonable or not. After OBBBA, a covered employee is any current employee, and any former employee who was an employee in a tax year beginning after 2016, not only the five highest paid, so the executive director is covered.\n\nThe initial taxes total $100,000 + $63,000 = $163,000. No organization manager tax applies, because the board did not know the pay was excessive, and Grizzly keeps its exemption. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
       "followups": [
         "What if Grizzly paid the director $950,000 instead?",
         "What if the director repaid the $400,000 excess?",
         "Who counts as a disqualified person under §4958?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00493.mcq-steps.v2",
+      "id": "MCQ-TCP-00493.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Measure the §4958 excess benefit.** $1,300,000 - $900,000 = $400,000.\n2. **Compute the director's initial tax.** 25% × $400,000 = $100,000.\n3. **Check for a manager tax.** The board did not know the pay was excessive, so no manager is taxed.\n4. **Measure the §4960 base.** $1,300,000 - $1,000,000 = $300,000. Every current employee is a covered employee, so the director is covered.\n5. **Compute Grizzly's §4960 tax.** 21% × $300,000 = $63,000.\n6. **Add.** $100,000 + $63,000 = $163,000.\n\nAnswer: $163,000.\n\nOn the exam, give each tax its own floor: subtract comparable pay for §4958 and $1,000,000 for §4960, and never swap the two bases.",
+      "text": "1. **Excess benefit.** Section 4958 targets insiders who receive more than their services are worth, so measure the pay against what comparable organizations pay: $1,300,000 - $900,000 = $400,000.\n2. **Tax on the director.** The initial tax falls on the person who got the benefit: 25% × $400,000 = $100,000.\n3. **Pay above $1,000,000.** Section 4960 ignores whether the pay is reasonable and looks only at its size: $1,300,000 - $1,000,000 = $300,000.\n4. **Tax on Grizzly.** This one falls on the organization: 21% × $300,000 = $63,000.\n5. **Total.** The taxes have different payers and purposes, so both apply: $100,000 + $63,000 = **$163,000**.\n6. **What stays out.** The managers owe nothing, because they did not know that the pay was excessive.\n\nThe most common slip is to use the $400,000 excess benefit for both taxes, which gives $184,000. Adding the 200% tax on the director gives $963,000, but that tax applies only if the benefit is not corrected in time.",
       "followups": [
         "What if comparable organizations paid $1,100,000?",
         "Does paying the §4960 tax affect Grizzly's exemption?",
-        "When would the 200% tax on the director apply?"
+        "How would the director correct the excess benefit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00493.mcq-explain-choices": 2,
-    "MCQ-TCP-00493.mcq-concept": 3,
-    "MCQ-TCP-00493.mcq-steps": 2
+    "MCQ-TCP-00493.mcq-concept": 4,
+    "MCQ-TCP-00493.mcq-steps": 3
   }
 }

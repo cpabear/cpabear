@@ -3,28 +3,28 @@
   "hash": "78892d3318b7",
   "answers": [
     {
-      "id": "MCQ-FAR-00822.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00822.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $130,000. Apply the latest annual rate estimate to year-to-date income, then subtract the tax already reported. Year-to-date income for two quarters is $1,000,000.\n\n**$130,000.** This is the answer. Year-to-date tax is $1,000,000 × 25% = $250,000. The first quarter already reported $400,000 × 30% = $120,000, leaving $130,000.\n\n**$150,000.** This applies 25% to the second quarter alone. It misses the $20,000 catch-up for the first quarter's higher rate.\n\n**$180,000.** This uses the old 30% rate on the second quarter. Use the latest estimate, 25%.\n\n**$250,000.** This is tax for the whole six months. $120,000 was already reported.",
+      "text": "The answer is $130,000. Each quarter applies the latest estimate of the annual effective tax rate to year-to-date pretax income, then subtracts the tax already reported in earlier quarters.\n\n**$130,000.** This is the answer. Year-to-date pretax income is $400,000 + $600,000 = $1,000,000, and tax on it at the revised 25% rate is $250,000. The first quarter already reported $400,000 × 30% = $120,000, so the second quarter reports $250,000 - $120,000 = $130,000.\n\n**$150,000.** This applies the new 25% rate to the second quarter's $600,000 alone, treating the quarter as a stand-alone period. It leaves the first quarter's income taxed at 30% when the best estimate for the year is now 25%. Applying the rate to year-to-date income makes the second quarter absorb that change: $400,000 × (30% - 25%) = $20,000 less tax, so $150,000 - $20,000 = $130,000.\n\n**$180,000.** This applies the first quarter's 30% estimate to the second quarter's income: $600,000 × 30%. Each quarter uses the latest estimate of the annual rate, which was 25% at the end of the second quarter.\n\n**$250,000.** This is the tax on year-to-date income, the six-month total. The first quarter's $120,000 was already reported in the first quarter's 10-Q, so the second quarter reports only the difference.\n\nThe first quarter is not restated. The change in estimate is absorbed in the quarter in which it is made.",
       "followups": [
         "What if the rate estimate had risen to 35% instead?",
         "Why isn't the first quarter's tax expense restated?",
         "Does the second-quarter 10-Q also show six-month tax expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00822.mcq-concept.v2",
+      "id": "MCQ-FAR-00822.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "ASC 270 treats each quarter as an **integral part of the year**, not a stand-alone period. So each quarter uses the best estimate of the full year's tax rate:\n\n1. Estimate the annual effective tax rate.\n2. Apply it to year-to-date pretax income.\n3. Subtract tax reported in earlier quarters.\n\nWhen the estimate changes, earlier quarters are not restated. The current quarter absorbs the difference. That is why Polar's second-quarter tax is less than 25% of its own income. See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
+      "text": "This question tests how ASC 270 handles income tax in interim reports. ASC 270 treats each quarter as an **integral part of the year**, not a stand-alone period. Income tax is a good example: a company's tax rate really depends on the whole year's results, so each quarter uses the company's best estimate of the rate for the full year.\n\n**The rule.** At the end of each quarter:\n\n1. Estimate the annual effective tax rate for the year.\n2. Apply it to year-to-date pretax income.\n3. Subtract the tax reported in earlier quarters of the year.\n\nWhen the estimate changes, earlier quarters are not restated. The quarter of the change absorbs the catch-up through the year-to-date computation.\n\n**Applied to Polar:**\n\n| | First quarter | Second quarter |\n|---|---:|---:|\n| Year-to-date pretax income | $400,000 | $1,000,000 |\n| Estimated annual rate | 30% | 25% |\n| Year-to-date tax | $120,000 | $250,000 |\n| Less tax reported earlier | 0 | (120,000) |\n| Tax expense for the quarter | $120,000 | $130,000 |\n\nThe second quarter's expense, $130,000, is less than 25% of its own $600,000 of income because it also corrects the first quarter's tax down to the new rate. That is why the answer is $130,000. See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
       "followups": [
         "Which balance sheets does the second-quarter 10-Q present?",
         "What does \"integral part of the year\" mean in practice?",
         "Are 10-Q financial statements audited?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00822.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00822.mcq-explain-choices": 2,
-    "MCQ-FAR-00822.mcq-concept": 2,
+    "MCQ-FAR-00822.mcq-explain-choices": 3,
+    "MCQ-FAR-00822.mcq-concept": 3,
     "MCQ-FAR-00822.mcq-steps": 1
   }
 }

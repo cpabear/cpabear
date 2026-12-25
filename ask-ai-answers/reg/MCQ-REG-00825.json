@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00825.mcq-concept.v3",
+      "id": "MCQ-REG-00825.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Self-employment tax falls on earnings from work, not on investment income or sales of business property.\n\nA general partner's net earnings from self-employment are the share of ordinary business income plus guaranteed payments for services. But Form 4797, Part II, gain included in that income, such as §1245 recapture, is subtracted first. A limited partner reports only guaranteed payments for services.\n\nSo Sarah takes 50% of $240,000 - $40,000 = $200,000, or $100,000, plus her $30,000. Interest and §1231 gain are left out. See [Partners' pay and self-employment earnings](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-pay-and-self-employment-earnings).",
+      "text": "This question tests what goes into a general partner's net earnings from self-employment on Schedule K, line 14a.\n\nIn plain English, self-employment tax is a tax on earnings from work. A general partner's share of the business's operating income counts, and so does pay for her services. Income from investments or from selling business property does not, even when part of it lands in ordinary business income.\n\nThe rule, as the chapter states it: a general partner's net earnings from self-employment are her share of ordinary business income plus guaranteed payments for services. Any gain from Form 4797, Part II, that is included in ordinary business income, such as §1245 recapture, is subtracted first, because gain on the sale of business property other than inventory is not self-employment income. (A limited partner reports only guaranteed payments for services.)\n\n| Item | In self-employment earnings? | Sarah |\n|---|---|---:|\n| Ordinary business income, less the $40,000 of recapture | Yes, her 50% share | $100,000 |\n| Guaranteed payment for services | Yes, all to Sarah | 30,000 |\n| §1245 recapture in ordinary business income | No | 0 |\n| Interest income | No | 0 |\n| Net §1231 gain | No | 0 |\n| Total | | $130,000 |\n\nThe recapture is the item that catches candidates, because it sits inside ordinary business income rather than on Schedule K. See [Partners' pay and self-employment earnings](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#partners-pay-and-self-employment-earnings).",
       "followups": [
         "Where does a partnership report §1245 recapture on Form 1065?",
         "Is the guaranteed payment part of qualified business income?",
         "Which page 1 line carries the recapture into income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00825.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00825.mcq-explain-choices": 2,
-    "MCQ-REG-00825.mcq-concept": 3,
+    "MCQ-REG-00825.mcq-concept": 4,
     "MCQ-REG-00825.mcq-steps": 2
   }
 }

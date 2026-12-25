@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01332.mcq-steps.v1",
+      "id": "MCQ-FAR-01332.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the share of the issue bought.** $150,000 ÷ $500,000 = 30%.\n2. **Find the carrying amount retired.** 30% × $520,000 = $156,000 ($150,000 face + $6,000 premium).\n3. **Remove it from bonds payable.** $520,000 - $156,000 = $364,000.\n4. **Compute the constructive gain as a check.** $156,000 - $147,000 = $9,000.\n\nConsolidated bonds payable is $364,000. The elimination:\n\n```journal\nDr. Bonds payable (Bear)[l] 150,000\nDr. Premium on bonds payable (Bear)[l] 6,000\n    Cr. Investment in bonds (Polar)[a] 147,000\n    Cr. Gain on constructive retirement[g] 9,000\n```\n\nOn the exam, retire the carrying amount, not the face amount or the price paid.",
+      "text": "1. **What happened.** Bear owes on the bonds, and Polar now owns some of them, so the group owes that money to itself. In the consolidated statements, those bonds are treated as retired.\n2. **Share of the issue.** $150,000 ÷ $500,000 = 30%.\n3. **Carrying amount retired.** Each bond carries its part of the premium, so take 30% of the carrying amount: 30% × $520,000 = $156,000, which is $150,000 of face and $6,000 of premium.\n4. **Consolidated bonds payable.** $520,000 - $156,000 = **$364,000**, the debt still owed to outsiders.\n5. **Price paid.** The $147,000 is Polar's investment, which is eliminated against the debt. The difference, $156,000 - $147,000 = $9,000, is a constructive gain in consolidated income, not part of bonds payable. The elimination:\n\n```journal\nDr. Bonds payable (Bear)[l] 150,000\nDr. Premium on bonds payable (Bear)[l] 6,000\n    Cr. Investment in bonds (Polar)[a] 147,000\n    Cr. Gain on constructive retirement[g] 9,000\n```\n\nThe most common slip is to subtract only the $150,000 face amount. That keeps the premium on bonds the group has retired and gives $370,000. Subtracting the $147,000 price gives $373,000.",
       "followups": [
         "What if Polar had paid $160,000 instead?",
         "How would a discount change the computation?",
         "Which company's books record the constructive gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01332.mcq-explain-choices": 1,
     "MCQ-FAR-01332.mcq-concept": 1,
-    "MCQ-FAR-01332.mcq-steps": 1
+    "MCQ-FAR-01332.mcq-steps": 2
   }
 }

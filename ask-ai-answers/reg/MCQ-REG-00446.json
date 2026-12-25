@@ -3,16 +3,16 @@
   "hash": "e97f369cb5c6",
   "answers": [
     {
-      "id": "MCQ-REG-00446.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00446.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Max, because his AGI is higher. When both parents claim a child, the one the child lived with longer wins. The son lived with both all year, so AGI breaks the tie.\n\n**Max, because his AGI is higher.** This is the answer. His $48,000 beats Nia's $39,000.\n\n**Nia, because her AGI is lower.** This reverses the tiebreaker. With equal time, the parent with the higher AGI wins, not the lower.\n\n**Nia, because the son lives in her home.** Ownership does not matter. The test is how long the child lived with each parent, and here the time is equal.\n\n**Whichever parent provides more of the son's support.** Support is not a tiebreaker. A qualifying child only must not provide over half of their own support. If Max does not claim the son, Nia may.",
+      "text": "The answer is Max, because his AGI is higher. When both parents claim a qualifying child, the child goes to the parent he lived with longer, and if that time is equal, to the parent with the higher AGI. The son lived with both parents all year, so Max's $48,000 beats Nia's $39,000.\n\n**Max, because his AGI is higher.** This is the answer. Both parents claim the son, the time test is a tie, and the next tiebreaker is AGI. Max's is higher.\n\n**Nia, because her AGI is lower.** This reverses the tiebreaker. Between two parents with equal time, the parent with the higher AGI wins.\n\n**Nia, because the son lives in her home.** Who owns the home does not matter. The tiebreaker asks how long the child lived with each parent, and the son lived with both of them for the whole year, so the time test is a tie.\n\n**Whichever parent provides more of the son's support.** Providing support is part of the qualifying relative test. Between two parents claiming a qualifying child, the tiebreakers look at residence and then AGI, never at who paid more. The qualifying child support test asks only whether the child provided more than half of his own support.\n\nThat each parent pays part of the household costs is there to distract: payments play no part in the tiebreaker. If Max does not claim the son, Nia may.",
       "followups": [
         "What if the son lived with Nia two months longer?",
         "What if a grandparent with a higher AGI also claimed him?",
         "How do the rules work for divorced parents?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00446.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00446.mcq-explain-choices": 2,
+    "MCQ-REG-00446.mcq-explain-choices": 3,
     "MCQ-REG-00446.mcq-concept": 1,
     "MCQ-REG-00446.mcq-remember": 1
   }

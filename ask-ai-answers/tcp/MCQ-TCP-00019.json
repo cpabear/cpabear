@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00019.mcq-concept.v2",
+      "id": "MCQ-TCP-00019.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A parent can report a child's investment income on the parent's own return (Form 8814), so the child need not file. The income splits into the same layers as under the kiddie tax.\n\nThe election requires a child under 19 (under 24 if a full-time student) with only interest and dividends. Gross income must be more than $1,350 and less than $13,500 for 2026. There can be no withholding, estimated payments, or joint return.\n\nFor 2026, the first $1,350 is tax free, the next $1,350 bears 10%, and the rest joins the parent's income. The hidden cost is the parent's higher AGI, which can shrink deductions and credits.\n\nSee [The Parent's Election](/tcp/individual-compliance-and-tax-planning/#the-parents-election).",
+      "text": "This question tests the parent's election to report a child's investment income on the parent's own return (Form 8814).\n\nThe idea: a child who owes the kiddie tax normally files a return of her own with Form 8615. For a child with modest interest and dividend income, a parent can skip that return by reporting the income on the parent's return instead. The layers are the same as the kiddie tax's; they are just taxed on the parent's return.\n\nThe election is available only if the child is under 19 (under 24 if a full-time student), has only interest and dividends, has gross income more than $1,350 but less than $13,500 for 2026, had no estimated tax paid or tax withheld, and does not file a joint return.\n\n| Layer, 2026 | Child's interest | Treatment on Dana's return | Tax |\n|---|---:|---|---:|\n| First $1,350 | $1,350 | Tax free | $0 |\n| Next $1,350 | 1,350 | Separate 10% tax | 135 |\n| Above $2,700 | 6,300 | Added to Dana's income, taxed at 32% | 2,016 |\n| Total | $9,000 | | $2,151 |\n\nThat is why the answer is $2,151. For interest income, the tax usually comes out the same as on the child's own return. The real cost is Dana's higher AGI, which can shrink AGI-based deductions and credits and add to the net investment income tax. See [The Parent's Election](/tcp/individual-compliance-and-tax-planning/#the-parents-election).",
       "followups": [
         "Would qualified dividends change the comparison?",
         "What if tax had been withheld from the child's interest?",
         "Can a 20-year-old full-time student qualify for the election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00019.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00019.mcq-explain-choices": 1,
-    "MCQ-TCP-00019.mcq-concept": 2,
+    "MCQ-TCP-00019.mcq-concept": 3,
     "MCQ-TCP-00019.mcq-steps": 1
   }
 }

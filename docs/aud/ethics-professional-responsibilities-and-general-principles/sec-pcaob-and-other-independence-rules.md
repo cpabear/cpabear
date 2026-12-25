@@ -283,7 +283,7 @@ To limit the familiarity threat, the SEC requires the lead engagement partner an
 
 ### Employment Cooling-Off {/* #employment-cooling-off */}
 
-When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
+When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. For this rule, procedures are treated as beginning the day after the company files its annual report for the previous fiscal period. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
 
 A second condition reaches anyone who leaves the firm for an **accounting role** or a financial reporting oversight role at an audit client, whether or not he or she ever worked on the audit. The firm is not independent unless the former partner, principal, shareholder, or professional employee has no influence over the firm's operations or financial policies, no capital balance in the firm, and no financial arrangement with it other than regular payments of a fixed dollar amount, not dependent on the firm's revenues or profits, from a fully funded retirement plan or a rabbi trust. (A former professional employee who was never a partner, principal, or shareholder and left the firm more than five years ago may instead receive fixed payments that are immaterial to him or her.)
 
@@ -386,7 +386,7 @@ Rule 3523 bars tax services to a person in a financial reporting oversight role 
 
 ## PCAOB Ethics: EI 1000 {/* #pcaob-ethics-ei-1000 */}
 
-The PCAOB's ethics requirements for integrity and objectivity are being updated alongside its new quality control standard. **EI 1000**, *Integrity and Objectivity*, replaces the PCAOB's interim ethics standard (ET 102) on December 15, 2026, the same day QC 1000 takes effect. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither knowingly misrepresent facts nor subordinate their judgment to others. EI 1000 is expected to be eligible for testing from January 1, 2027.
+The PCAOB's ethics requirements for integrity and objectivity are being updated alongside its new quality control standard. **EI 1000**, *Integrity and Objectivity*, replaces the PCAOB's interim ethics standard (ET 102) on December 15, 2026, the same day QC 1000 takes effect. It requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others. EI 1000 is expected to be eligible for testing from January 1, 2027.
 
 ---
 
@@ -447,7 +447,7 @@ GAGAS sorts threats into seven categories: self-interest, self-review, bias, fam
 
 ## Department of Labor (ERISA Plan Audits) {/* #department-of-labor-erisa-plan-audits */}
 
-Audits of employee benefit plans subject to ERISA are filed with the Department of Labor, and the DOL has its own independence rules. They are stricter than the AICPA Code in three notable ways. First, they apply not only during the engagement and at the date of the opinion but also **during the period covered by the financial statements**. Second, they reach the **plan sponsor** as well as the plan. Third, they prohibit **bookkeeping** outright.
+Audits of employee benefit plans subject to ERISA are filed with the Department of Labor, and the DOL has its own independence rules. They are stricter than the AICPA Code in three notable ways. First, they apply not only during the engagement and at the date of the opinion but also **during the period covered by the financial statements**. Second, they reach **every partner in the firm**, wherever the partner works, for ties to the plan or the **plan sponsor**. Third, they prohibit **bookkeeping** outright.
 
 Under the DOL rules, an accountant is not independent of a plan if, during any of those periods, the accountant, the firm, or a member of the firm:
 
@@ -472,7 +472,7 @@ In January, Year 3, Honeycomb & Hollow LLP is engaged to audit the Year 2 financ
 - [o] The engagement partner owned Ursa Security stock until June, Year 2
   > The DOL rules reach the plan sponsor and apply during the period covered by the financial statements. A direct financial interest in Ursa Security during Year 2 impairs independence even though the partner sold before the engagement began.
 
-The DOL's independence rules for ERISA plan audits are stricter than the AICPA Code: they apply during the engagement, at the date of the opinion, and during the period covered by the financial statements; they reach the plan sponsor as well as the plan; and they prohibit maintaining the plan's financial records. A member of the firm with a direct financial interest in the plan or the sponsor during any of those periods impairs independence. Other professional services to the sponsor, actuarial services, and a fully disassociated former employee are expressly allowed. The exception for a new auditor's prompt sale of sponsor stock does not help, because it covers only publicly traded securities, and a nonissuer's stock is not publicly traded.
+The DOL's independence rules for ERISA plan audits are stricter than the AICPA Code: they apply during the engagement, at the date of the opinion, and during the period covered by the financial statements; they reach every partner in the firm, wherever the partner works, for ties to the plan or its sponsor; and they prohibit maintaining the plan's financial records. A member of the firm with a direct financial interest in the plan or the sponsor during any of those periods impairs independence. Other professional services to the sponsor, actuarial services, and a fully disassociated former employee are expressly allowed. The exception for a new auditor's prompt sale of sponsor stock does not help, because it covers only publicly traded securities, and a nonissuer's stock is not publicly traded.
 
 </MultipleChoice>
 
@@ -574,7 +574,7 @@ State boards license CPAs and may impose independence rules beyond those of the 
 | PCAOB tax rules | No confidential or aggressive tax position transactions; no tax services for people in financial reporting oversight roles (directors excepted) |
 | EI 1000 | Replaces ET 102 on December 15, 2026; expected to be testable January 1, 2027 |
 | GAO | Conceptual framework plus strict documentation and limits on nonaudit services |
-| DOL | Applies during the period covered by the financial statements, reaches the plan sponsor, and prohibits maintaining the plan's records |
+| DOL | Applies during the period covered by the financial statements, reaches every partner in the firm, and prohibits maintaining the plan's records |
 
 :::tip[Exam Tip]
 

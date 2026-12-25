@@ -3,32 +3,32 @@
   "hash": "da5551475ed6",
   "answers": [
     {
-      "id": "MCQ-ISC-01019.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-01019.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Control 8, Audit Log Management. Grizzly could recover from the attack but not explain it, because its logs were not kept long enough or reviewed.\n\n**Control 3, Data Protection.** Control 3 covers the life cycle of business data, including the seven-year schedule for customer files. The lost records were server event logs, which belong to Control 8.\n\n**Control 8, Audit Log Management.** This is the answer. It calls for collecting, reviewing, and retaining logs. Logs overwritten after 24 hours were gone before the investigation, and unreviewed logs could not raise an alarm.\n\n**Control 11, Data Recovery.** This Control restores assets to a trusted state from backups. It worked here, but restoring a server does not show how attackers got in.\n\n**Control 17, Incident Response Management.** This Control builds the capability to respond to attacks, and the team followed its written plan. What the team lacked was evidence.",
+      "text": "The answer is Control 8, Audit Log Management. Grizzly could recover from the attack but not explain it, and explaining an attack depends on logs that are kept long enough and reviewed.\n\n**Control 3, Data Protection.** Control 3 covers the life cycle of business data: identifying, classifying, securely handling, retaining, and disposing of it. Grizzly's seven-year schedule for customer files is Control 3 at work. The word \"retain\" is the trap: the records that were lost were the servers' logs of events, and keeping logs is part of Control 8.\n\n**Control 8, Audit Log Management.** This is the answer. Control 8 calls for collecting, reviewing, and retaining logs that help an enterprise detect an attack and recover from it. Logs overwritten after 24 hours were gone before the investigation began, and logs no one reviewed could not have raised an alarm while the attack was under way.\n\n**Control 11, Data Recovery.** Control 11 maintains backup and recovery practices that restore assets to a trusted state. Grizzly restored its servers within a day, so this Control worked. A restored server says nothing about how the attackers got in.\n\n**Control 17, Incident Response Management.** Control 17 builds the capability to prepare for, detect, and respond to attacks, and Grizzly's team followed a written plan. The team's problem was not the plan but the missing evidence to investigate with.\n\n| Need after the attack | CIS Control | In place at Grizzly? |\n|---|---|---|\n| Restore systems | 11, Data Recovery | Yes |\n| Run the response | 17, Incident Response Management | Yes |\n| Reconstruct what happened | 8, Audit Log Management | No |",
       "followups": [
         "How does Control 8 differ from Control 13?",
         "What does Control 3 require besides retaining data?",
         "How do backups under Control 11 support recovery?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-01019.mcq-concept.v2",
+      "id": "MCQ-ISC-01019.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "After an attack, an enterprise must restore its systems, run its response, and work out what happened. The last depends on logs: records of events such as sign-ins, file access, and setting changes.\n\nCIS Control 8 calls for **collecting, reviewing, and retaining** logs that help detect and recover from attacks. Collecting creates the record, retaining keeps it long enough to investigate, and reviewing gives early warning.\n\nGrizzly's logs vanished after 24 hours and were never reviewed. Its backups (Control 11) and response plan (Control 17) worked.\n\nSee [CIS Controls v8.1](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81).",
+      "text": "The question tests the overview of CIS Control 8, Audit Log Management, and how it differs from the Controls around it.\n\nThe idea: after an attack, an enterprise needs to do three things: get its systems back, run its response, and work out what happened. Each is a different CIS Control, and the third depends on logs, the records systems keep of events such as sign-ins, file access, and changes to settings. If logs are not collected, kept, and read, the trail of an attack disappears.\n\nThe rule: Control 8 calls for collecting, reviewing, and retaining logs that help detect and recover from attacks. Collecting creates the record, retaining keeps it long enough to investigate, and reviewing turns it into an early warning.\n\nApplied to Grizzly: the servers did record events, but they overwrote the records after 24 hours, and no one looked at them. When the team investigated, the evidence was gone, so it could not tell how the attackers entered or which files they opened. Grizzly's backups (Control 11) and response plan (Control 17) worked, and its retention schedule for customer files belongs to Control 3, Data Protection, which governs business data rather than logs.\n\nSee [CIS Controls v8.1](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81).",
       "followups": [
         "Which Control covers testing defenses like an attacker would?",
         "What does Control 17 ask an enterprise to build?",
         "Which Implementation Group is essential cyber hygiene?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-01019.mcq-explain-choices": 2,
-    "MCQ-ISC-01019.mcq-concept": 2
+    "MCQ-ISC-01019.mcq-explain-choices": 3,
+    "MCQ-ISC-01019.mcq-concept": 3
   }
 }

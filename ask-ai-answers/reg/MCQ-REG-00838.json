@@ -3,45 +3,45 @@
   "hash": "dd18a49efee3",
   "answers": [
     {
-      "id": "MCQ-REG-00838.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00838.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $284,000. Three items are misclassified: remove $30,000 of net rental income, add back the $8,000 truck loss and $6,000 of investment interest.\n\n**$264,000.** This also removes the $20,000 of §1245 recapture. Recapture is ordinary income and belongs on page 1.\n\n**$269,000.** This removes the $45,000 rent but leaves the rental's $15,000 expenses. Both move, so only the $30,000 net comes out.\n\n**$276,000.** This leaves the truck loss on page 1. A loss on business property held over a year, with no recapture, is a §1231 loss on line 10.\n\n**$284,000.** This is the answer: $300,000 - $30,000 + $8,000 + $6,000.",
+      "text": "The answer is $284,000. Three of the items are misclassified and one is right where it is: $300,000 - $30,000 of net rental income + $8,000 truck loss + $6,000 investment interest = $284,000. The recapture stays on page 1.\n\n**$264,000.** This also removes the $20,000 of §1245 recapture: $284,000 - $20,000. Recapture is ordinary income that flows from Form 4797, Part II, to page 1, where it belongs.\n\n**$269,000.** This removes the $45,000 of rent but leaves the rental's $15,000 of expenses on page 1: $300,000 - $45,000 + $8,000 + $6,000 = $269,000. The rent and its expenses both move to Form 8825, so ordinary business income falls only by the rental's net income, $45,000 - $15,000 = $30,000.\n\n**$276,000.** This leaves the $8,000 truck loss on page 1: $284,000 - $8,000. A loss on business property held more than a year with no recapture is a §1231 loss, separately stated on Schedule K, line 10.\n\n**$284,000.** This is the answer. The rental's $30,000 of net income goes to Schedule K, line 2; the $8,000 truck loss to line 10; and the $6,000 of interest, which traces to bonds held for investment, to line 13c as investment interest expense.\n\nNone of these corrections changes the Analysis of Net Income (Loss), because each item stays within the lines that total adds up. The recapture is the item that is already right, the kind of entry a reviewer leaves alone.",
       "followups": [
         "Why doesn't the Analysis of Net Income (Loss) change?",
         "What if the truck had been sold at a gain?",
         "How does each partner use the investment interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00838.mcq-concept.v3",
+      "id": "MCQ-REG-00838.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Page 1 is only for the trade or business, and only for items every partner treats the same way.\n\n| Item | Where it goes |\n|---|---|\n| Rent and rental expenses | Form 8825; net to line 2 |\n| Truck loss (§1231) | Line 10 |\n| Interest on a loan used to buy bonds | Line 13c |\n| §1245 recapture | Stays on page 1 |\n\nTwo traps: the rental's expenses leave with its rent, and interest follows the use of the money, not the collateral. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
+      "text": "This question combines four classification rules from the chapter, each about what belongs on page 1 of Form 1065.\n\nIn plain English, page 1 is for the trade or business only, and only for items every partner treats the same way. A rental activity, a §1231 loss, and investment interest all fail that test. Recapture passes it.\n\n| Item | Rule | Where it goes | Effect on ordinary business income |\n|---|---|---|---:|\n| Rent $45,000 and its expenses $15,000 | Rental real estate is a separate activity | Form 8825; net $30,000 to Schedule K, line 2 | -$30,000 |\n| $8,000 loss on a truck held three years | §1231 loss, no recapture | Schedule K, line 10 | +8,000 |\n| $6,000 interest on a loan that bought bonds | Tracing rules: investment interest | Schedule K, line 13c | +6,000 |\n| $20,000 §1245 recapture | Ordinary income from Form 4797, Part II | Stays on page 1 | 0 |\n| Net change | | | -$16,000 |\n\nSo corrected ordinary business income is $300,000 - $16,000 = $284,000.\n\nTwo details carry the question. The rental's expenses leave page 1 with its rent, so the change is the net income, not the gross rent. And interest follows the use of the money, not the collateral. Each partner then applies his or her own passive activity rules, §1231 netting, and investment interest limit. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
       "followups": [
         "What if the truck had been held only ten months?",
         "Where would rent from leasing equipment go?",
         "Why is §1245 recapture included in ordinary business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00838.mcq-steps.v3",
+      "id": "MCQ-REG-00838.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Remove the net rental.** $45,000 - $15,000 = $30,000. $300,000 - $30,000 = $270,000.\n2. **Remove the truck loss.** $270,000 + $8,000 = $278,000.\n3. **Remove investment interest.** $278,000 + $6,000 = **$284,000**.\n4. **Keep the recapture.** It already belongs on page 1.",
+      "text": "1. **Start with the draft.** $300,000.\n2. **Move the rental out, net.** Rent $45,000 less its expenses $15,000 = $30,000 of net rental income to Form 8825 and Schedule K, line 2: $300,000 - $30,000 = $270,000.\n3. **Remove the truck loss.** Held three years, no recapture, so it is a §1231 loss on Schedule K, line 10. Taking a deduction off page 1 raises income: $270,000 + $8,000 = $278,000.\n4. **Remove the investment interest.** The loan bought bonds held for investment, so the $6,000 goes to Schedule K, line 13c: $278,000 + $6,000 = $284,000.\n5. **Leave the recapture.** §1245 recapture belongs on page 1. No change.\n\nThe answer is $284,000. On the exam, a list of \"errors found\" often includes one item that is correct as reported. Check each item against its rule before adjusting.",
       "followups": [
         "What if the rental's expenses were $50,000 instead?",
         "What if the loan had bought equipment for the gyms?",
         "What if the bond loan were secured by the building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00838.mcq-explain-choices": 3,
-    "MCQ-REG-00838.mcq-concept": 3,
-    "MCQ-REG-00838.mcq-steps": 3
+    "MCQ-REG-00838.mcq-explain-choices": 4,
+    "MCQ-REG-00838.mcq-concept": 4,
+    "MCQ-REG-00838.mcq-steps": 4
   }
 }

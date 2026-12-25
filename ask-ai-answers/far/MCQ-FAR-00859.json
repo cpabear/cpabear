@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00859.mcq-steps.v1",
+      "id": "MCQ-FAR-00859.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Average the total assets.** ($560,000 + $640,000) ÷ 2 = $600,000.\n2. **Take net income as reported.** $108,000. The $20,000 of interest is already deducted, so nothing is added back.\n3. **Divide.** $108,000 ÷ $600,000 = 18.0%.\n4. **Set aside the equity.** The $360,000 of average equity is for ROE, $108,000 ÷ $360,000 = 30.0%, not for ROA.\n\nOn the exam, when a question gives beginning and ending balances for a ratio that compares income with a balance sheet figure, average them. The two single-date choices, 16.9% and 19.3%, are there for candidates who do not.",
+      "text": "1. **Average total assets.** Polar earned its income over the whole year, while its assets grew. The average represents what it had to work with: ($560,000 + $640,000) ÷ 2 = $600,000.\n2. **Income.** Use net income as reported, $108,000. The $20,000 of interest has already been deducted, and this ratio does not add it back.\n3. **Return on assets.** $108,000 ÷ $600,000 = **18.0%**. Each dollar of assets produced 18 cents of net income.\n4. **Equity.** The $360,000 stays out. Return on assets compares income with all the assets, whether creditors or owners paid for them.\n\nThe most common slip is to use a balance at one date. Ending assets give 16.9%, and beginning assets give 19.3%. Another is to divide by average equity, which gives 30.0%. That is return on equity, which is higher because equity financed only part of the assets.",
       "followups": [
-        "What would Polar's return on equity be?",
         "What if total assets had been $640,000 all year?",
-        "How would buying more assets affect ROA?"
+        "How would buying more assets affect ROA?",
+        "How do profit margin and asset turnover combine into ROA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00859.mcq-explain-choices": 1,
     "MCQ-FAR-00859.mcq-concept": 1,
-    "MCQ-FAR-00859.mcq-steps": 1
+    "MCQ-FAR-00859.mcq-steps": 2
   }
 }

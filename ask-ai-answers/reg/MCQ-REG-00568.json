@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00568.mcq-concept.v2",
+      "id": "MCQ-REG-00568.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "OBBBA ended the individual energy credits early, each with its own date and timing test:\n\n| Credit | What it covered | Not available for |\n|---|---|---|\n| §25C energy efficient home improvement | Improvements such as a heat pump | Property placed in service after December 31, 2025 |\n| §25D residential clean energy | Solar panels and similar systems | Expenditures made after December 31, 2025, an expenditure being made when installation is complete |\n| §§30D and 25E clean vehicles | New and previously owned clean vehicles | Vehicles acquired after September 30, 2025 |\n| §30C refueling property | Home electric vehicle chargers | Property placed in service after June 30, 2026 |\n\nOnly the charger credit is still open in 2026, through June 30. The solar panels miss because installation, not payment, is what counts. See [Energy Credits That Have Ended](/reg/taxation-of-individuals/tax-computation-and-credits#energy-credits-that-have-ended).",
+      "text": "This question tests the end dates OBBBA set for the individual energy credits. The law cut them off early, each on its own date and each with its own test of timing.\n\n| Credit | What it covered | Not available for |\n|---|---|---|\n| §25C energy efficient home improvement | Improvements such as a heat pump | Property placed in service after December 31, 2025 |\n| §25D residential clean energy | Solar panels and similar systems | Expenditures made after December 31, 2025, an expenditure being made when installation is complete |\n| §§30D and 25E clean vehicles | New and previously owned clean vehicles | Vehicles acquired after September 30, 2025 |\n| §30C refueling property | Home electric vehicle chargers | Property placed in service after June 30, 2026 |\n\nTwo details decide the question. The §25D test looks at when installation is complete, not when the payment was made, so the December 2025 payment for panels installed in February 2026 gets nothing. And §30C is the only one of the four still open in 2026, until June 30. A charger placed in service in April 2026 therefore produces a credit on the 2026 return, and nothing else in the question does. See [Energy Credits That Have Ended](/reg/taxation-of-individuals/tax-computation-and-credits#energy-credits-that-have-ended).",
       "followups": [
         "What if the heat pump went in during December 2025?",
         "Which new individual credit starts in 2027?",
         "Would a charger placed in service June 30, 2026, qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00568.mcq-explain-choices": 1,
-    "MCQ-REG-00568.mcq-concept": 2,
+    "MCQ-REG-00568.mcq-concept": 3,
     "MCQ-REG-00568.mcq-remember": 1
   }
 }

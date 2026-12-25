@@ -3,45 +3,45 @@
   "hash": "8fda0ce25c5f",
   "answers": [
     {
-      "id": "TBS-BAR-00046.tbs-concept.v1",
+      "id": "TBS-BAR-00046.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Fiduciary funds report resources a government holds for others, using full accrual accounting and showing additions and deductions.\n\n- **Pension trust.** Employer contributions are additions when legally due. Benefits are deductions when due and payable. Investment fees reduce investment income.\n- **Custodial fund.** A liability arises once an event compels the county to pay, such as a district's demand. Amounts not yet compelled remain net position.\n- **Pass-through grants.** They are fiduciary only if the county is a mere cash conduit, with no administrative or direct financial involvement.\n- **Investment pools.** Outside participants' shares held in a qualifying trust go in an investment trust fund.\n\nOakmont must sort each resource before measuring its activity. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
+      "text": "Fiduciary funds hold money that a government looks after for someone else: retired employees, school districts, or other governments. The government cannot spend it on its own programs, so these funds stay out of the government-wide statements. They have two statements of their own, on the accrual basis, with additions and deductions in place of revenues and expenses.\n\n- **Pension trust fund.** Employer contributions are additions when they are legally due, and benefits are deductions when they are due and payable, whenever the cash moves. The fees for managing investments reduce investment income, within additions. The cost of running the plan is a deduction. The actuary's total pension liability is disclosed in the notes and does not reduce the fund's net position.\n- **Custodial fund.** Money collected for others is an addition, and money paid to them is a deduction. An amount still held is a liability only if an event compels the government to pay it, such as a demand for payment, or if the beneficiary has nothing more to do. Until then, it is net position.\n- **Pass-through grants.** A grant is fiduciary only if the government is a cash conduit. Choosing recipients or monitoring them is administrative involvement. Matching the money or being liable for disallowed costs is direct financial involvement. Either one makes the grant the government's own.\n- **Investment pools.** The outside participants' share of a pool goes in an investment trust fund if a qualifying trust holds it, and in a custodial fund if not.\n\nFor Oakmont, match each payment to its year, ask whether any event compels payment of what is still held, and look at what the county decides or guarantees for each grant. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
       "followups": [
-        "What makes an activity fiduciary?",
-        "What is a private-purpose trust fund?",
-        "Why aren't pension liabilities in the fund's net position?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00046.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Employer contributions (first table, B2).** From Retirement System Activity, remove last year's receivable and add the amount now legally due: $6,200,000 - $500,000 + $540,000 = $6,240,000.\n2. **Investment income (B3).** Combine the fair value increase with interest and dividends, then subtract fees: $3,900,000 + $1,680,000 - $410,000 = $5,170,000.\n3. **Benefits (B4).** Remove last year's payable and add this year's: $7,350,000 - $600,000 + $620,000 = $7,370,000.\n4. **Ending net position (B5).** Add $2,750,000 of member contributions to the other additions, for $14,160,000. Deductions are benefits, $280,000 of refunds and $360,000 of administration, or $8,010,000. So $118,400,000 + $14,160,000 - $8,010,000 = $124,550,000.\n5. **Custodial additions (second table, B2).** The Memo from County Treasurer shows the districts' taxes and the fire district's aid: $41,800,000 + $1,200,000 = $43,000,000.\n6. **Custodial deductions and balance (B3, B4).** Count remittances, Fernvale's requested share and the forwarded aid: $40,900,000 + $650,000 + $1,200,000 = $42,750,000. The remaining $250,000 is net position, since no request compels payment.\n7. **Fire district aid (third table, B2).** The county did not choose the district, does not monitor it, adds no matching money, and bears no disallowed costs. It is only a cash conduit, so choose Custodial fund.\n8. **Food bank grant (B3).** The county chooses and monitors recipients, so choose Governmental fund, such as a special revenue fund.\n9. **Investment pool (B4).** The districts' shares are held in a qualifying trust, so choose Investment trust fund.",
-      "followups": [
-        "Why is Fernvale's unpaid share already a deduction?",
-        "How would the pool be reported without a trust?",
-        "Why is the county's own tax levy left out?"
+        "What makes a trust a qualifying trust?",
+        "How did custodial funds change what agency funds reported?",
+        "When is special assessment debt handled in a custodial fund?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00046.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Retirement System Activity.** For the first table, check which year each cash contribution and benefit payment belongs to, and decide how to count the June amounts that were still unpaid at each June 30. Decide which investment-related items belong within additions. The actuary's total pension liability and the county's net pension liability are not needed for any row.\n\n**Memo from County Treasurer.** For the second table, decide which collections are custodial, and whether each unpaid amount is owed yet. The request dates matter. For the third table, look at who selects and monitors recipients, any matching or cost liability, and the pool's trust terms.",
+      "id": "TBS-BAR-00046.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Employer contributions (first table, B2).** In Retirement System Activity, the $6,200,000 of cash includes $500,000 that was already a receivable last year. The $540,000 for June payroll was legally due by June 30, though it came in July: $6,200,000 - $500,000 + $540,000 = **$6,240,000**.\n2. **Net investment income (B3).** Add the gain in fair value and the interest and dividends, then take off the investment fees: $3,900,000 + $1,680,000 - $410,000 = **$5,170,000**. Listing the fees as a deduction would leave net position right but overstate both additions and deductions.\n3. **Benefit payments (B4).** Remove last year's payable and add this year's: $7,350,000 - $600,000 + $620,000 = **$7,370,000**.\n4. **Ending net position (B5).** Additions: $6,240,000 + $2,750,000 + $5,170,000 = $14,160,000. Deductions: $7,370,000 + $280,000 + $360,000 = $8,010,000. Then $118,400,000 + $14,160,000 - $8,010,000 = **$124,550,000**. The $163,000,000 total pension liability belongs in the notes, and the $38,450,000 net liability in the county's own statements.\n5. **Custodial additions (second table, B2).** The treasurer's memo shows two amounts collected purely for others, the districts' taxes and the fire district's aid: $41,800,000 + $1,200,000 = **$43,000,000**. The $18,600,000 levy is the county's own revenue, and the food bank grant is not custodial (step 9).\n6. **Custodial deductions (B3).** Count what was remitted, the aid forwarded, and Fernvale's $650,000. Fernvale asked for its share on June 26, and that demand compels the county to pay, so it is a deduction and a liability at June 30: $40,900,000 + $650,000 + $1,200,000 = **$42,750,000**.\n7. **Custodial net position (B4).** The fund started the year empty: $43,000,000 - $42,750,000 = **$250,000**. This is the other two districts' share. They have not yet filed requests, so nothing compels payment.\n8. **Fire district aid (third table, B2).** The state chose the district, and the county has no monitoring, matching, or liability. It is only a cash conduit: **Custodial fund**.\n9. **Food bank grant (B3).** The county chooses the food banks and monitors their spending. That is administrative involvement, so the grant is its own: **Governmental fund, such as a special revenue fund**.\n10. **Investment pool (B4).** The districts are outside participants, and the trust agreement dedicates their shares and protects them from the county's creditors: **Investment trust fund**.",
       "followups": [
-        "When are employer contributions recognized in a pension trust?",
-        "What counts as administrative involvement in a grant?",
-        "When does a custodial fund record a liability?"
+        "What if the county were liable for disallowed fire district costs?",
+        "What if all three districts had requested taxes by June 30?",
+        "How is the net pension liability shown in the plan's notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00046.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Retirement System Activity.** This is for the whole first table.\n\n- **Contributions and benefits.** Each has a line for cash and a line for June amounts. For each, ask when the amount became legally due or payable. The words \"including\" in the cash lines point to last year's amounts.\n- **Interest, the change in fair value, and the fees.** Decide which of the three belong in net investment income.\n- **Member contributions, refunds, and administrative costs.** No row asks for them alone, but you need them to reach the ending balance.\n- **The opening net position.** It is the starting point of the last row.\n- **The paragraph under the table.** Decide whether an actuary's liability belongs in a statement of what the plan holds.\n\n**Memo from County Treasurer.** This is for the second and third tables.\n\n- **Item 1.** Separate what was collected for the districts from what was collected for the county itself. The amount remitted is one part of the deductions.\n- **Item 2.** The $900,000 still held has two parts. For each, ask whether anything had happened by June 30 that compels the county to pay. The July 2 payment came after year-end, so go by what had happened before it.\n- **Items 3 and 4.** Read the two grants side by side. Who chose the recipient, who monitors the spending, is there a match, and who bears disallowed costs? The answers decide the fund, and also whether the grant belongs in the second table.\n- **Item 5.** Look at whose money is in the pool and what the trust agreement does for it. No amount is given, because only the fund is asked for.\n- **The last sentence.** It gives the custodial fund's opening balance.",
+      "followups": [
+        "What does a private-purpose trust fund hold?",
+        "Why are fiduciary funds left out of the government-wide statements?",
+        "When may a custodial fund report totals on one line each?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00046.tbs-concept": 1,
-    "TBS-BAR-00046.tbs-steps": 2,
-    "TBS-BAR-00046.tbs-exhibits": 2
+    "TBS-BAR-00046.tbs-concept": 2,
+    "TBS-BAR-00046.tbs-steps": 3,
+    "TBS-BAR-00046.tbs-exhibits": 3
   }
 }

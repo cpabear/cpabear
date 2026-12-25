@@ -3,45 +3,45 @@
   "hash": "844881d10bdf",
   "answers": [
     {
-      "id": "TBS-AUD-00025.tbs-concept.v2",
+      "id": "TBS-AUD-00025.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Monetary unit sampling selects dollars, so larger balances are more likely to be picked, and it estimates the most the population could be overstated.\n\n- **Sizing.** Expected misstatement, times an expansion factor, reduces the room left under tolerable misstatement, so the sample must be larger.\n- **Projection.** A balance at or above the interval is taken at its actual misstatement. A smaller one is projected using its tainting, the misstated share of the balance.\n- **Upper limit.** Add the projected misstatement and two allowances for sampling risk. Basic precision is needed even when no misstatement is found. The incremental allowance grows with the misstatements found in the smaller balances.\n- **Decision.** Compare the upper limit, not the projection, with tolerable misstatement.\n\nWrenfield's three overstatements feed those last steps. See [Evaluating a PPS Sample](/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample).",
+      "text": "Monetary unit sampling treats every dollar in the population as a sampling unit, so a large balance is more likely to be selected than a small one. When a dollar is selected, the auditor tests the whole account that contains it. The aim is to estimate the most by which the balance could be overstated, at a chosen level of confidence.\n\n- **Sample size.** The recorded amount, times the reliability factor for zero misstatements, is divided by tolerable misstatement. If the auditor expects some misstatement, part of tolerable misstatement is set aside first: the expected amount times an expansion factor. A smaller divisor means a larger sample.\n- **Sampling interval.** This is the recorded amount divided by the sample size. Each selected dollar stands for one interval.\n- **Projected misstatement.** A balance at or above the interval was certain to be selected, so its misstatement is used as found. A smaller balance represents a whole interval. Its tainting, the misstated share of the balance, is applied to the interval.\n- **Basic precision.** This is the allowance for sampling risk that is needed even when no misstatement is found.\n- **Incremental allowance.** Each misstatement in a balance below the interval adds uncertainty. These are ranked from largest to smallest projection, because the multipliers fall.\n- **Upper misstatement limit.** It is the total of the projection and both allowances. The auditor compares this limit with tolerable misstatement. The errors found and the projection leave out sampling risk, so neither can support a conclusion alone.\n\nFor Wrenfield, the results turn on the risk level that picks the factors, on how each customer's balance compares with the interval, and on the order of the projections. See [Evaluating a PPS Sample](/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample).",
       "followups": [
-        "Why are larger balances more likely to be selected?",
-        "What is tainting?",
-        "Why test credit balances separately?"
+        "Why is this method weak at finding understatements?",
+        "When is classical variables sampling a better choice?",
+        "How does the auditor pick accounts from a cumulative listing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00025.tbs-steps.v2",
+      "id": "TBS-AUD-00025.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Sample size (first table, B2).** Multiply the population by the 3.00 reliability factor. Divide by tolerable misstatement less expected misstatement times the 1.6 expansion factor: $4,200,000 × 3.00 ÷ ($150,000 - $15,000 × 1.6) = 100.\n2. **Interval (B3).** To get the interval, spread the population evenly over the selections: $4,200,000 ÷ 100 = $42,000.\n3. **Pellham (second table, B2).** Its $60,000 balance exceeds the interval, so use the actual $6,000 misstatement.\n4. **Oakridge (B3).** The balance is under the interval, so find the share misstated: $3,000 ÷ $12,000 = 25%. Apply it to the interval: 25% × $42,000 = $10,500.\n5. **Marsh Valley (B4).** Find the share of this small balance that is misstated, $840 ÷ $8,400 = 10%, and apply it: 10% × $42,000 = $4,200.\n6. **Basic precision (B5).** Even with no misstatements, the team needs an allowance for sampling risk: 3.00 × $42,000 = $126,000.\n7. **Incremental allowance (B6).** Only the smaller balances count, largest projection first. Multiply each by the increase in the reliability factor, less 1. Oakridge: 4.75 - 3.00 - 1 = 0.75, and $10,500 × 0.75 = $7,875. Marsh Valley: 6.30 - 4.75 - 1 = 0.55, and $4,200 × 0.55 = $2,310. The total is $10,185.\n8. **Upper limit (B7).** First total the three projected misstatements: $6,000 + $10,500 + $4,200 = $20,700. Then add both allowances: $20,700 + $126,000 + $10,185 = $156,885.\n9. **Conclusion (third table, B2).** $156,885 exceeds $150,000 tolerable misstatement: The upper misstatement limit exceeds tolerable misstatement, so the balance may be materially misstated.",
+      "text": "1. **Sample size (the first table, B2).** The Sampling Plan sets a 5% risk, so use a reliability factor of 3.00 and an expansion factor of 1.6 from the guide. Set aside $15,000 × 1.6 = $24,000 for expected misstatement, which leaves $150,000 - $24,000 = $126,000. Then $4,200,000 × 3.00 ÷ $126,000 = **100**. Leaving out expected misstatement gives 84, which is too few.\n2. **Sampling interval (B3).** $4,200,000 ÷ 100 = **$42,000**. The $38,000 of credit balances is tested separately and is not in the population.\n3. **Pellham (the second table, B2).** The $60,000 balance is above the interval, so it was certain to be selected and every dollar was tested in effect. Use the misstatement as found: $60,000 - $54,000 = **$6,000**.\n4. **Oakridge (B3).** The balance is below the interval, so find the tainting: ($12,000 - $9,000) ÷ $12,000 = 25%. It stands for a full interval: 25% × $42,000 = **$10,500**.\n5. **Marsh Valley (B4).** The tainting is ($8,400 - $7,560) ÷ $8,400 = 10%, and 10% × $42,000 = **$4,200**. Entering the $840 found would ignore the rest of the interval.\n6. **Basic precision (B5).** The factor for zero overstatements times the interval: 3.00 × $42,000 = **$126,000**.\n7. **Incremental allowance (B6).** Only the two balances below the interval count, with the larger projection first. Multiply each by the increase in the reliability factor, less 1.\n   - Oakridge: 4.75 - 3.00 - 1 = 0.75, and $10,500 × 0.75 = $7,875.\n   - Marsh Valley: 6.30 - 4.75 - 1 = 0.55, and $4,200 × 0.55 = $2,310.\n   - Total: $7,875 + $2,310 = **$10,185**. Pellham adds nothing, because no part of it was left untested.\n8. **Upper misstatement limit (B7).** The projections total $6,000 + $10,500 + $4,200 = $20,700. Add both allowances: $20,700 + $126,000 + $10,185 = **$156,885**.\n9. **Conclusion (the third table, B2).** $156,885 is more than the $150,000 tolerable misstatement. Choose **The upper misstatement limit exceeds tolerable misstatement, so the balance may be materially misstated**. The $9,840 found and the $20,700 projected are both far below $150,000, which makes the last two choices tempting, but neither allows for sampling risk. The plan left $24,000 of room for misstatements, and the sample used $20,700 + $10,185 = $30,885.",
       "followups": [
-        "Why does Pellham get no incremental allowance?",
-        "What can the team do after this result?",
-        "How does expected misstatement change sample size?"
+        "What can the auditor do after this result?",
+        "What if the sample had turned up no misstatements?",
+        "What would a 10% risk do to the sample size?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00025.tbs-exhibits.v1",
+      "id": "TBS-AUD-00025.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Sampling Plan.** Use the $4,200,000 population, tolerable and expected misstatement, and the 5% risk for sizing and evaluation. Credit balances are tested separately, so leave them out.\n\n**Sampling Guide Excerpt.** Take the 5% column of reliability factors and the 5% expansion factor. The bullets give each formula, from sample size through the upper limit. Read the rule that separates balances by the interval.\n\n**Sample Results.** For each of the three customers, compare the recorded and audited amounts, and compare the recorded amount with your interval. The causes of the errors and the random start change no figure in your evaluation. Note that no misstatement was treated as an anomaly.",
+      "text": "**Sampling Plan.** This gives the inputs for the sample size and the amount to judge the result against.\n\n- **Population.** Use the recorded amount of the debit balances. The number of accounts changes no answer, and neither do the credit balances, which are tested separately.\n- **Tolerable misstatement.** It is used twice: in the divisor of the sample size formula, and at the end, to compare with the upper misstatement limit.\n- **Expected misstatement.** It is for the sample size only. Look for the factor it has to be multiplied by.\n- **Risk of incorrect acceptance.** This tells you which column of factors to use throughout.\n- **Selection.** The interval that you compute is the spacing between selected dollars.\n\n**Sampling Guide Excerpt.** This holds the factors and every formula.\n\n- **The table.** Stay in the column for the plan's risk level. You need the factor for zero overstatements for the sample size and for basic precision. For the incremental allowance, you need the increase from one row to the next.\n- **Projected misstatement.** There are two rules, one for balances at or above the interval and one for those below it. Sort the customers before you compute anything.\n- **Incremental allowance.** Note which balances are included, the order they are ranked in, and the \"less 1\" in the multiplier.\n\n**Sample Results.** This is for the second table. For each customer, find the difference between the recorded and audited amounts, and compare the recorded amount with your interval. Then work out the tainting where the rule calls for it. The random start and the causes of the errors change no answer. All three misstatements are evaluated, since none was treated as an anomaly.",
       "followups": [
-        "How is the sampling interval used to select items?",
-        "What is basic precision?",
-        "What does the incremental allowance cover?"
+        "Why do credit balances need separate treatment?",
+        "How does tolerable misstatement relate to performance materiality?",
+        "Does this method need the population's standard deviation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00025.tbs-concept": 2,
-    "TBS-AUD-00025.tbs-steps": 2,
-    "TBS-AUD-00025.tbs-exhibits": 1
+    "TBS-AUD-00025.tbs-concept": 3,
+    "TBS-AUD-00025.tbs-steps": 3,
+    "TBS-AUD-00025.tbs-exhibits": 2
   }
 }

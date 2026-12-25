@@ -3,33 +3,33 @@
   "hash": "9056563298ea",
   "answers": [
     {
-      "id": "MCQ-AUD-00562.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00562.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear's customers are known not to answer confirmation requests. A nonissuer's auditor is presumed to confirm receivables unless the balance is immaterial, confirmation would be ineffective, or assessed risk is low and other procedures address it.\n\n**Management asks that customers not be contacted.** This is not an exception. The auditor asks why, checks the reason, weighs fraud risk, and performs alternative procedures.\n\n**Moderate risk, with analytical procedures planned.** The low-risk exception requires a low assessed risk, so moderate does not qualify.\n\n**Customers known not to answer.** This is the answer. Requests would produce nothing, so confirmation would be ineffective. The auditor documents this.\n\n**Small, numerous, and similar balances.** These features help justify negative confirmations. They affect the form of the request, not whether to confirm at all.",
+      "text": "The answer is that Bear's customers are known not to answer confirmation requests. AU-C 330 presumes that the auditor of a nonissuer will confirm accounts receivable, and the auditor may skip confirmation in only three situations: the balance is immaterial, confirmation would be ineffective, or the assessed risk is low and other planned substantive procedures address it.\n\n**Management asks that customers not be contacted.** A management request is not one of the exceptions. It sets off the separate procedures for a refusal: the auditor asks why, seeks evidence that the reason is valid and reasonable, considers what the request means for the risk of material misstatement, including fraud, and performs alternative procedures. The presumption to confirm still applies.\n\n**Moderate risk, with analytical procedures planned.** This borrows the low-risk exception but misses its first condition. The exception requires an assessed risk of material misstatement that is low, together with other planned substantive procedures that address it. A moderate risk does not qualify, however much analytical work is planned.\n\n**Customers known not to answer.** This is the answer. If the customers are known not to respond, sending requests would produce nothing, so confirmation procedures would be ineffective. The auditor may omit them, documents which exception it relied on and why, and obtains evidence about the receivables in other ways.\n\n**Small, numerous, and similar balances.** A large number of small, homogeneous balances is one of the four conditions for using negative confirmations as the only substantive procedure. It bears on the form of the request, not on whether to confirm at all.\n\nThe stem's statement that the receivables are material rules out the first exception, an immaterial balance, so only the ineffective-procedures exception fits.",
       "followups": [
         "What evidence replaces confirmation when the auditor omits it?",
         "How would the answer differ if Bear were an issuer?",
         "What must the auditor document when relying on an exception?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00562.mcq-concept.v2",
+      "id": "MCQ-AUD-00562.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Confirmations are persuasive because they come from outside the entity directly to the auditor. So AU-C 330 presumes a nonissuer's auditor will confirm accounts receivable unless:\n\n1. The overall receivables balance is immaterial.\n2. Confirmation procedures would be ineffective, for example because customers are known not to respond.\n3. The assessed risk of material misstatement is low, and other planned substantive procedures address that risk.\n\nThe auditor documents the reason. Nothing else lifts the presumption. A management request follows the refusal procedures, and many small similar balances affect the form of request, not whether to confirm.\n\nSAS 150, issued in July 2026, amends these rules for periods ending on or after December 15, 2028, and is not tested before 2029.\n\nSee [Nonissuers: AICPA Standards](/aud/audit-evidence-and-procedures/external-confirmations#nonissuers-aicpa-standards).",
+      "text": "This question tests the AICPA's presumption that accounts receivable will be confirmed, and the narrow ways out of it.\n\nConfirmations are persuasive because the evidence comes from outside the entity and travels directly to the auditor. For receivables, AU-C 330 turns that into a presumption: the auditor of a nonissuer should confirm accounts receivable unless one of three exceptions applies.\n\n1. The overall receivables balance is immaterial.\n2. Confirmation procedures would be ineffective, for example because customers are known not to respond.\n3. The assessed risk of material misstatement is low, and other planned substantive procedures address that risk.\n\nWhen the auditor relies on an exception, it documents the reason. Nothing outside these three lifts the presumption. A management request not to contact customers is handled under the procedures for a refusal, and the features of the population, such as many small, similar balances, affect which form of request to send, not whether to confirm.\n\nApplied to Bear: the receivables are material, so the first exception is out. A moderate assessed risk fails the third, even with analytical procedures planned. That leaves the second: if Bear's customers are known not to answer confirmation requests, confirmation would be ineffective, and the auditor may omit it and document why.\n\nThe question says \"current\" AICPA standards because SAS 150, issued in July 2026, amends these rules, but it is effective for periods ending on or after December 15, 2028, and is not tested before 2029. See [Nonissuers: AICPA Standards](/aud/audit-evidence-and-procedures/external-confirmations#nonissuers-aicpa-standards).",
       "followups": [
         "Does the presumption to confirm cover a nonissuer's cash?",
         "What will SAS 150 change about these rules?",
         "What happens when management refuses to allow a confirmation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00562.mcq-explain-choices": 2,
-    "MCQ-AUD-00562.mcq-concept": 2,
+    "MCQ-AUD-00562.mcq-explain-choices": 3,
+    "MCQ-AUD-00562.mcq-concept": 3,
     "MCQ-AUD-00562.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "b4ed8cf5c327",
   "answers": [
     {
-      "id": "TBS-FAR-00047.tbs-concept.v2",
+      "id": "TBS-FAR-00047.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Fair value is a market-based exit price, so it does not depend on the holder's plans.\n\n- **Approaches.** The market approach uses prices of comparable items. The income approach discounts future amounts. The cost approach uses adjusted replacement cost.\n- **Hierarchy.** Level 1 is quoted prices for identical items in active markets. Level 2 is other observable inputs. Level 3 is unobservable inputs. The lowest-level significant input sets the level.\n- **Highest and best use.** A nonfinancial asset is valued at the use that brings market participants the most value, among uses that are possible, legal, and financially feasible.\n- **Principal market.** This is the market with the most activity in the item. Use its price, without deducting transaction fees.\n\nKingsbridge's items each turn on one of these rules. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
+      "text": "Fair value is the price that market participants would pay for an asset in an orderly sale at the measurement date. It is an exit price set by the market, so what the holder paid, plans, or hopes for does not enter it. The rules answer four questions.\n\n- **Which technique was used?** The market approach relies on prices of identical or comparable items. The income approach turns future cash flows into one present value. The cost approach starts from what it would cost today to replace the asset's service capacity, less deterioration and obsolescence. The method decides the approach, not the kind of asset.\n- **Can outsiders see the inputs?** Level 1 is an unadjusted quoted price for the identical item in an active market. Level 2 is any other observable input, such as prices of similar items or market yields. Level 3 is an unobservable input, such as a company's own forecast. When a measurement mixes inputs, the lowest level input that is significant sets the level of the whole.\n- **What would buyers do with it?** A nonfinancial asset is valued at its highest and best use: physically possible, legally permissible, financially feasible, and worth the most. The current use is presumed to be that use unless market or other factors suggest a better one. If the asset must be made ready first, the cost of doing so lowers what a buyer would pay.\n- **Which market's price?** Use the principal market, the one with the greatest volume and level of activity, even if another market pays more. Only without one do you use the most advantageous market. Transaction fees belong to the sale, not to the asset, so they are not deducted.\n\nFor Kingsbridge, the first table turns on the method and the source of its main inputs, the property on zoning and site costs, and the tokens on trading volume. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
       "followups": [
-        "What makes an input observable?",
-        "When is the most advantageous market used?",
+        "How are transport costs treated in fair value?",
+        "When does the price paid differ from fair value?",
         "Does highest and best use apply to financial assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00047.tbs-steps.v1",
+      "id": "TBS-FAR-00047.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Tarrant bonds (B2, C2).** Matrix pricing uses comparable securities, so it is the market approach. Similar bonds' quoted prices are observable, so it is Level 2.\n2. **Galloway note (B3, C3).** Discounting cash flows is the income approach. The payments and Galloway's traded bond yield are observable, so it is Level 2.\n3. **Verity shares (B4, C4).** Discounted cash flows are the income approach. Management's projections are unobservable and significant, so it is Level 3.\n4. **Bottling line (B5, C5).** Replacement cost less wear and obsolescence is the cost approach. The engineers' 45% deduction is unobservable and significant, so it is Level 3.\n5. **Route 9 property (second table, B2).** The Appraisal of Route 9 Property shows residential use is not legally allowed. Retail brings $3,600,000 - $300,000 demolition = $3,300,000. That beats $2,400,000 as a warehouse, despite management's plans.\n6. **Keystone tokens (second table, B3).** Exchange X has the most volume, so it is the principal market. Fees are not deducted, so fair value is 400 × $2,050 = $820,000.",
+      "text": "1. **Tarrant bonds (first table, B2 and C2).** The Valuation Summary says the pricing service uses matrix pricing, which values a bond from the quoted prices of similar bonds. Prices of comparable items make it the **Market approach**. Those prices are observable, but they belong to other bonds, and Tarrant's own bonds trade only a few times a month. That rules out Level 1 and leaves **Level 2**.\n2. **Galloway note (B3 and C3).** Discounting contractual cash flows to one present amount is the **Income approach**. The payments are fixed by contract, and the yield comes from Galloway's own bonds, which trade actively on an exchange. Both inputs are observable, so the note is **Level 2**. It is tempting to call every model Level 3, but the level depends on the inputs, not the technique.\n3. **Verity shares (B4 and C4).** This is discounted cash flow again, so it is the **Income approach**, even though the asset is stock. Here the cash flows are projections from Verity's management, which the market cannot observe, and they drive most of the value. The discount rate comes from industry data, but the lowest level input that is significant decides: **Level 3**.\n4. **Bottling line (B5 and C5).** The valuation starts from the current price of a new line and deducts deterioration and obsolescence, which is the **Cost approach**. The $1,200,000 price can be observed. The 45% deduction is the engineers' own estimate, and it is significant to the result, so the measurement is **Level 3**.\n5. **Route 9 property (second table, B2).** Test each use in the appraisal. Residential land would bring the most, $4,500,000, but zoning prohibits it and the town has twice refused to rezone, so that use is not legally permissible. Retail is allowed, and developers are buying similar sites. A buyer would subtract the cost of clearing the land: $3,600,000 - $300,000 = $3,300,000. That is more than $2,400,000 as a warehouse, so fair value is **$3,300,000**. Management's plan to keep the warehouse does not count, because market participants would not be bound by it.\n6. **Keystone tokens (B3).** In the market data, Exchange X handles 72% of the volume, so it is the principal market and its price is used, although Exchange Y pays more. Fair value is 400 × $2,050 = **$820,000**. Deducting the $30 fee would give 400 × $2,020 = $808,000, which treats a cost of selling as part of the asset's value. The $1,800 paid in Year 1 plays no part, because the tokens are measured at fair value.",
       "followups": [
-        "Why is the Galloway note not Level 3?",
-        "Why does management's intended use not matter?",
-        "Why are transaction fees ignored in fair value?"
+        "What if neither exchange were the principal market?",
+        "What would make the Galloway note a Level 3 measurement?",
+        "What must be disclosed about the Level 3 measurements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00047.tbs-exhibits.v1",
+      "id": "TBS-FAR-00047.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Valuation Summary.** It covers the first table. For each item, note the technique to pick the approach. Then judge whether the main inputs are observable or the company's own. Look at how much each input drives the result, since that decides the level.\n\n**Appraisal of Route 9 Property.** This is for the property row. Check whether each use is allowed by zoning, what a buyer would pay, and what it would cost, including any demolition. Decide what role management's intention plays.\n\n**Crypto Asset Market Data.** This is for the token row. Find the principal market from the trading volume. Decide how transaction fees are treated. The purchase price of $1,800 a token changes nothing.",
+      "text": "**Valuation Summary.** This settles every cell of the first table. Read each description twice: once for the technique, which gives the approach, and once for the inputs, which give the level.\n\n- **Item A.** Check which bonds the quoted prices belong to, and how often Tarrant's own bonds trade.\n- **Item B.** Ask where the cash flows come from and where the yield comes from. The fair value option explains why the note is at fair value at all, but it decides neither cell.\n- **Item C.** Compare the source of the projections with the source of the discount rate. Then use the sentence that says which one drives the value.\n- **Item D.** Separate the price of a new line from the deduction for wear and obsolescence. Ask who supplied each figure and how much it affects the result. You do not need to compute a value, because the task asks only for the approach and the level.\n\n**Appraisal of Route 9 Property.** This is for the first amount in the second table.\n\n- **The three uses.** For each one, ask whether zoning allows it, what a buyer would pay, and what the buyer would have to spend first. The town's record on rezoning requests helps with the first question.\n- **Management's intention.** Before you give the last sentence any weight, decide whose plans fair value reflects.\n- **The acreage and the age of the warehouse.** These change no answer.\n\n**Crypto Asset Market Data.** This is for the token amount.\n\n- **Share of trading volume.** Use this to settle which exchange's price counts before you compare the prices themselves.\n- **Closing price and transaction fee.** Decide whether the fee is part of what a token is worth or part of the cost of selling it.\n- **The 400 tokens.** Multiply only once you have chosen the exchange and settled the fee.\n- **The $1,800 purchase price.** It changes no answer, because the tokens are measured at fair value, not cost.",
       "followups": [
-        "How is the principal market identified?",
-        "What are the three valuation approaches?",
-        "How is the level of a measurement decided?"
+        "What makes an input observable?",
+        "How do transaction costs differ from transport costs?",
+        "When is the current use presumed to be the best use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00047.tbs-concept": 2,
-    "TBS-FAR-00047.tbs-steps": 1,
-    "TBS-FAR-00047.tbs-exhibits": 1
+    "TBS-FAR-00047.tbs-concept": 3,
+    "TBS-FAR-00047.tbs-steps": 2,
+    "TBS-FAR-00047.tbs-exhibits": 2
   }
 }

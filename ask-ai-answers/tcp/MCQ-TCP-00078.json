@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00078.mcq-concept.v2",
+      "id": "MCQ-TCP-00078.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Put income in the year with the lower marginal rate and deductions in the year with the higher one. Under the alternative minimum tax (AMT), this year's rate, 26% or 28%, may be below next year's regular rate.\n\nSome deductions also do not count for the AMT at all, above all state and local taxes and the standard deduction.\n\nSo Bellamy's usual moves reverse: speed up income into 2026 and defer deductions to 2027. A large incentive stock option exercise is now the usual AMT trigger.\n\nSee [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "text": "This question tests how the AMT changes year-end timing. The basic principle does not change: put income in the year with the lower marginal rate and deductions in the year with the higher one. What changes is which year that is, and which deductions count at all.\n\nIn an AMT year, the next dollar of income is taxed at the AMT rate, 26% or 28%, which can be below the regular rate the taxpayer will face the next year. And some deductions disappear entirely under the AMT, above all state and local taxes and the standard deduction.\n\n| Move | 2026 (AMT, 28%) | 2027 (regular tax, 32%) | Better year |\n|---|---|---|---|\n| Bonus or other income | Taxed at 28% | Taxed at 32% | 2026 |\n| State tax payment | Saves nothing | Saves 32% | 2027 |\n| Charitable gifts | Save 28% | Save 32% | 2027 |\n\nSo for Bellamy the usual moves reverse: accelerate income into 2026 and defer deductions into 2027. Only the December bonus moves something in the right direction. Since OBBBA sped up the exemption phase-out starting in 2026, the usual AMT trigger is a large incentive stock option exercise, so this pattern tends to come up in the year of an exercise. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
       "followups": [
         "How does the AMT exemption phase-out raise the rate?",
         "Is the standard deduction allowed for the AMT?",
         "Which other situations make next year's rate higher?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00078.mcq-explain-choices": 1,
-    "MCQ-TCP-00078.mcq-concept": 2,
+    "MCQ-TCP-00078.mcq-concept": 3,
     "MCQ-TCP-00078.mcq-remember": 1
   }
 }

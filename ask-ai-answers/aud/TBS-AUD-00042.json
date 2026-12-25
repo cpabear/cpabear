@@ -3,45 +3,45 @@
   "hash": "351e7118144c",
   "answers": [
     {
-      "id": "TBS-AUD-00042.tbs-concept.v1",
+      "id": "TBS-AUD-00042.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An issuer's auditor's report follows the PCAOB's required wording. It goes to the shareholders and the board, and it describes the audit and any critical audit matters.\n\n- **Critical audit matter (CAM).** It was communicated or required to be communicated to the audit committee, relates to a material account or disclosure, and involved especially challenging, subjective, or complex judgment.\n- **Describing a CAM.** Say why it is one, how the audit addressed it, and which accounts or notes it relates to. Never imply a separate opinion.\n- **Tenure.** State the year the firm began its current unbroken run as auditor.\n\nCindervale's firm also audited internal control, which affects what this report says about it. See [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
+      "text": "The report on an issuer gives one opinion, on the financial statements as a whole, and every other section exists to explain that opinion without weakening it or adding a second one. The PCAOB sets most of the wording, so each sentence has to match both the rules for issuers and the facts of the engagement.\n\n- **Whose standards.** The audit of an issuer follows the PCAOB's standards, and the firm's independence is judged under the securities laws and the rules of the SEC and the PCAOB. Wording from the AICPA's standards belongs in reports on nonissuers.\n- **Addressees.** The report speaks to the owners and to those who represent them. Others may be added, but not in their place.\n- **Internal control.** The report says whether the firm also audited internal control over financial reporting. If it did, readers are pointed to that report and its opinion.\n- **Critical audit matters (CAMs).** A CAM passes three tests: it was, or had to be, communicated to the audit committee, it relates to an account or disclosure that is material, and it involved especially challenging, subjective, or complex judgment by the auditor. Difficulty without materiality is not enough, and neither is size without difficulty.\n- **Describing a CAM.** The section says why the matter was a CAM, how the audit addressed it, and which accounts or disclosures it relates to. It stops there. A conclusion about the account would be an opinion inside the opinion.\n- **Tenure.** The report gives the year the firm began to serve consecutively, so a break in service starts the count again.\n\nFor Cindervale, check the listing, the scope of the audit, the firm's history, and the three tests for each matter on the audit committee's list. See [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
       "followups": [
-        "What makes a matter a critical audit matter?",
-        "What must the auditor document about CAMs?",
-        "How does a nonissuer's report differ?"
+        "Which issuers are exempt from CAM reporting?",
+        "How do key audit matters differ from CAMs?",
+        "What must the auditor document about possible CAMs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00042.tbs-steps.v1",
+      "id": "TBS-AUD-00042.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"To the Audit Committee.\"** Address the report to the Shareholders and the Board of Directors, as AS 3101 requires. Other addressees may be added.\n2. **\"not required to have.\"** The firm did an integrated audit. Choose the wording that refers to the February 24, Year 9, unqualified report on internal control.\n3. **\"registered with the PCAOB.\"** Keep it. An issuer's auditor must be independent under the securities laws and the SEC and PCAOB rules.\n4. **\"auditing standards generally accepted.\"** Say the audits followed the standards of the PCAOB, which govern issuers.\n5. **\"separate opinions.\"** Choose the statement that CAMs do not alter the opinion and give no separate opinions on the matters or accounts.\n6. **\"largest asset.\"** Size alone does not make a matter critical. Cite management's significant judgment on growth and discount rates, and the auditor effort, including valuation specialists.\n7. **\"fairly stated.\"** Delete this sentence, because it implies a separate opinion on goodwill.\n8. **\"described in Note 9.\"** Keep it, because a CAM must point readers to the related note.\n9. **Tamsin Robotics.** Delete this CAM. The $1.2 million investment is far below $14 million materiality and has no material disclosure.\n10. **\"auditor since Year 1.\"** Change it to Year 5, because another firm audited Year 4 and broke the run.",
+      "text": "1. **\"To the Audit Committee...\"** AS 3101 requires the report to be addressed to the owners and the board: **To the Shareholders and the Board of Directors of Cindervale Logistics Corp.** The audit committee may be added but cannot stand alone.\n2. **\"The Company is not required to have...\"** The Engagement Facts say the firm performed an integrated audit. Choose the version that begins **We also have audited** and refers to the separate report dated February 24, Year 9, with its unqualified opinion. The draft's sentence is for a company whose internal control was not audited.\n3. **\"We are a public accounting firm registered with the PCAOB...\"** Keep it: **[Original text]**. Preapproval of the tax work satisfies one independence rule. It does not remove the requirement to be independent.\n4. **\"We conducted our audits in accordance with auditing standards generally accepted...\"** Cindervale is listed on a national exchange, so choose **We conducted our audits in accordance with the standards of the PCAOB.** The draft names the AICPA's standards, which are for nonissuers.\n5. **\"The communication of critical audit matters provides separate opinions...\"** This says the opposite of the required statement. Choose the version that says communicating them **does not alter in any way our opinion on the financial statements, taken as a whole**, and gives no separate opinions. Nor does a CAM qualify the opinion.\n6. **\"The principal consideration... is that goodwill is the largest asset...\"** Size makes an account material, but it does not explain why the audit work was hard. The team's assessment does: growth rates, the discount rate, and the need for valuation specialists. Choose the version that cites **the significant judgment management used** and the **high degree of auditor judgment and effort**. No exhibit mentions a third-party valuation firm hired by management.\n7. **\"Based on these procedures, we concluded...\"** Choose **[Delete Text]**. Calling goodwill \"fairly stated\" is a separate opinion on one account. So are the other two versions.\n8. **\"As described in Note 9...\"** Keep it: **[Original text]**. A CAM must refer to the related account or disclosure, and readers can see the note. They cannot see the committee's minutes.\n9. **\"Valuation of investment in Tamsin Robotics, Inc....\"** Choose **[Delete Text]**. The judgment was complex, but the $1.2 million is far below materiality of $14 million, and no related disclosure is material, so it fails that test. The other two versions are untrue: the opinion covers the statements as a whole, this investment included.\n10. **\"We have served as the Company's auditor since Year 1.\"** Another firm audited Year 4, which ended the first run. The firm was appointed again in Year 5: **We have served as the Company's auditor since Year 5.**",
       "followups": [
-        "Why can't a CAM state a conclusion on goodwill?",
-        "How is auditor tenure determined after a gap?",
-        "Does a CAM change the auditor's opinion?"
+        "What if the auditor had found no critical audit matters?",
+        "Would an adverse opinion still include critical audit matters?",
+        "How would a nonissuer's report describe management's responsibilities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00042.tbs-exhibits.v1",
+      "id": "TBS-AUD-00042.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Facts.** Cindervale's public listing shows which standards and report wording apply. The integrated audit and the internal control report bear on the sentence about internal control. The auditor history is for the tenure sentence, and the materiality figure helps judge the critical audit matters. The preapproved tax services bear on the independence sentence.\n\n**Matters Communicated to the Audit Committee.** Use this to test each critical audit matter in the draft. For each, compare the amount with materiality and check for a material disclosure and difficult judgment. The assessments also give the reasons for the goodwill matter. The cash row is not in the draft, so you can skip it.",
+      "text": "**Engagement Facts.** Each bullet supports a different part of the report.\n\n- **The stock listing and filer status.** They tell you which standards, which independence rules, and which form of report apply. The remark about an emerging growth company matters because those companies are treated differently for critical audit matters.\n- **The integrated audit.** Use this for the sentence about internal control. Note what was audited, the date of the separate report, and the opinion it gave, and compare each choice with those facts.\n- **The auditor history.** This is for the tenure sentence. Lay the years out in order and look for a break.\n- **Overall materiality.** You need the $14 million to test the matters in the second exhibit.\n- **The tax services.** Ask what a preapproval by the audit committee does and does not do for the firm's independence.\n\n**Matters Communicated to the Audit Committee.** Everything in the table has passed the first test for a critical audit matter, because it was communicated. Use the other columns for the remaining two.\n\n- **The amounts.** Compare each one with materiality, and check whether the team mentions a material disclosure.\n- **The assessments.** Look for signs that the auditor's own judgment was especially hard: sensitive assumptions, or the use of specialists. For the goodwill matter, this column also shows what a good explanation should contain.\n- **The note numbers.** Check them against the references in the draft.\n- **Cash.** It is large, but the draft does not include it, so it changes no answer. It is still a useful comparison when you ask what else a matter needs besides size.",
       "followups": [
-        "Who receives an issuer's auditor's report?",
-        "When does a matter qualify as critical?",
-        "What does an integrated audit cover?"
+        "When is an issuer's auditor's report dated?",
+        "What does \"unqualified\" mean in a PCAOB report?",
+        "What factors help the auditor decide on a CAM?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00042.tbs-concept": 1,
-    "TBS-AUD-00042.tbs-steps": 1,
-    "TBS-AUD-00042.tbs-exhibits": 1
+    "TBS-AUD-00042.tbs-concept": 2,
+    "TBS-AUD-00042.tbs-steps": 2,
+    "TBS-AUD-00042.tbs-exhibits": 2
   }
 }

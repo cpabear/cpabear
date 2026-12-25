@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01391.mcq-concept.v2",
+      "id": "MCQ-BAR-01391.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **perpetuity** pays forever, yet has a finite value because distant payments are worth very little today.\n\n- Level perpetuity: payment ÷ r.\n- Growing perpetuity: PMT1 ÷ (r - g), where r is greater than g.\n\nPMT1 is the payment one period from now, and the result is the value one period before it. Here PMT1 is $54,000, due in one year, so the result is today's value. Use the required return, not the cost of debt. See [Perpetuities](/bar/business-analysis-prospective/investment-alternatives#perpetuities).",
+      "text": "The question tests the growing perpetuity. A perpetuity is a payment that continues forever. Payments far in the future are worth almost nothing today, so even an endless stream has a finite value. When each payment grows at a constant rate, the stream is worth more than a level one, but its value is still finite as long as the discount rate exceeds the growth rate.\n\nThe rules:\n\n- Level perpetuity: present value = payment ÷ r.\n- Growing perpetuity: present value = PMT1 ÷ (r - g), where PMT1 is the payment one period from now and r is greater than g. The result is a value one period before that first payment.\n\nApplied to Polar: the first royalty, $54,000, arrives one year from today, so it is PMT1. Polar's required return is 9%, and the payments grow 3% a year. The value is $54,000 ÷ (0.09 - 0.03) = $900,000. Because PMT1 is one year away, the formula's result is a value as of today, which is exactly what Polar needs to decide what to pay. Had the stream been level, it would be worth only $54,000 ÷ 0.09 = $600,000; the growth adds $300,000 of value.\n\nThe chapter's section on [Perpetuities](/bar/business-analysis-prospective/investment-alternatives#perpetuities) covers both formulas and their use for terminal values.",
       "followups": [
         "How would 4% growth change the value?",
         "How do I value a fixed preferred dividend?",
         "How do I discount a terminal value back to today?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01391.mcq-steps.v2",
+      "id": "MCQ-BAR-01391.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the growing perpetuity's next payment.** $54,000, due in one year. Do not grow it again.\n2. **Subtract growth from the return.** 9% - 3% = 6%.\n3. **Divide.** $54,000 ÷ 0.06 = **$900,000**.\n\nThis is already today's value. The 5% cost of debt is not used.",
+      "text": "1. **Identify the pattern.** Payments forever, growing 3% a year: a growing perpetuity.\n2. **Find PMT1.** The first payment, one year from today, is $54,000. It is already next year's amount, so do not grow it.\n3. **Compute r - g.** 9% - 3% = 6%.\n4. **Apply the formula.** $54,000 ÷ 0.06 = $900,000.\n5. **Check the date of the value.** The formula gives a value one period before PMT1. PMT1 is one year away, so $900,000 is today's value, with no more discounting.\n6. **Set aside the unused fact.** The 5% cost of debt is not the rate for this investment.\n\nThe answer is $900,000. On the exam, always ask when the first payment arrives: it tells you which payment goes on top and what date the value is at.",
       "followups": [
         "What if the first payment came two years from today?",
         "How would the value change with no growth?",
         "Why is the cost of debt not the discount rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01391.mcq-explain-choices": 1,
-    "MCQ-BAR-01391.mcq-concept": 2,
-    "MCQ-BAR-01391.mcq-steps": 2
+    "MCQ-BAR-01391.mcq-concept": 3,
+    "MCQ-BAR-01391.mcq-steps": 3
   }
 }

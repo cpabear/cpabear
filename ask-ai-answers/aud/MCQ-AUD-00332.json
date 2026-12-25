@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00332.mcq-concept.v2",
+      "id": "MCQ-AUD-00332.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When override risk is higher than usual, the auditor adjusts the nature, timing, and extent of its procedures:\n\n| Dimension | What it means | Examples from the chapter |\n|---|---|---|\n| Nature | The type of procedure and the source of evidence | More evidence from independent outside sources, such as confirmations; tests management would not expect |\n| Timing | When the work is done | More work at or near year-end; some procedures without advance notice |\n| Extent | How much is done | Larger samples; journal entry testing widened to more accounts, locations, or periods |\n\nIt may also rely less on controls and test more substantively. Confirming sale terms with customers gets outside evidence, so it changes nature. See [Effect on the Overall Audit Strategy](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-overall-audit-strategy).",
+      "text": "This question tests how the auditor adjusts its strategy when the risk of override is elevated. The three required procedures are a floor, not a ceiling. When the risk is higher than usual, for example because of new management, intense pressure to meet targets, or weak oversight by the board, the auditor adjusts the nature, timing, and extent of its procedures.\n\n| Dimension | What it means | Examples from the chapter |\n|---|---|---|\n| Nature | The type of procedure and the source of evidence | More evidence from independent outside sources, such as confirmations; tests management would not expect |\n| Timing | When the work is done | More work at or near year-end; some procedures without advance notice |\n| Extent | How much is done | Larger samples; journal entry testing widened to more accounts, locations, or periods |\n\nIf controls are vulnerable to override, the auditor may also rely less on them and take a more substantive approach.\n\nBear has a new CEO and CFO and aggressive growth targets, so its auditor makes all three kinds of change. Moving receivables work to year-end is timing. Testing 60 entries instead of 25 and confirming with more customers are extent, since each does more of something already planned. Confirming the terms of large year-end sales directly with customers gets evidence about those terms from outside Bear rather than from its records, so it is the change in nature. See [Effect on the Overall Audit Strategy](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-overall-audit-strategy).",
       "followups": [
         "What conditions make override risk higher than usual?",
         "Are the three required procedures still performed here?",
         "Why does outside evidence make procedures more persuasive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00332.mcq-explain-choices": 1,
-    "MCQ-AUD-00332.mcq-concept": 2,
+    "MCQ-AUD-00332.mcq-concept": 3,
     "MCQ-AUD-00332.mcq-remember": 1
   }
 }

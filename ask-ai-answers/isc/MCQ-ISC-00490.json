@@ -3,33 +3,33 @@
   "hash": "2050623768c7",
   "answers": [
     {
-      "id": "MCQ-ISC-00490.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00490.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Reader Z. The most accurate biometric reader has the lowest crossover error rate (CER), and Z's 1.3% is the lowest.\n\n**Reader W.** At its factory setting it has the lowest false acceptance rate (FAR), 0.5%, but turns away 6.0% of authorized users. That reflects the setting. Its CER is 2.4%, not the lowest.\n\n**Reader X.** It has the highest CER, 3.2%, so it is the least accurate.\n\n**Reader Y.** At its factory setting it has the lowest false rejection rate (FRR), 0.4%, but lets in 3.0% of unauthorized users. Its CER of 1.8% is higher than Z's.\n\n**Reader Z.** This is the answer. Its CER of 1.3% beats the others' 1.8%, 2.4%, and 3.2%. Factory settings do not matter, because sensitivity can be adjusted after installation.",
+      "text": "The answer is Reader Z. The most accurate biometric system is the one with the lowest crossover error rate (CER), and Reader Z's CER of 1.3% is the lowest of the four.\n\n**Reader W.** At its factory setting, Reader W lets in the fewest unauthorized users, a false acceptance rate (FAR) of 0.5%. But it does that by turning away 6.0% of authorized users. That is a choice of setting, not accuracy: its CER, 2.4%, is not the lowest.\n\n**Reader X.** Reader X has the highest CER, 3.2%, so it is the least accurate of the four. A lower CER, not a higher one, means a more accurate system.\n\n**Reader Y.** At its factory setting, Reader Y turns away the fewest authorized users, a false rejection rate (FRR) of 0.4%, but it lets in 3.0% of unauthorized users. Its CER, 1.8%, is higher than Reader Z's.\n\n**Reader Z.** This is the answer. Its CER of 1.3% is the point at which its false acceptance and false rejection rates are equal, and it is lower than the other readers' 1.8%, 2.4%, and 3.2%.\n\nThe factory-setting columns are there to distract. Each vendor set its reader at a different point on the trade-off between the two errors, and since sensitivity can be adjusted after installation, those settings say nothing about which reader is best. Bear can then make Reader Z stricter for its server room if it would rather turn away an authorized user than let in an intruder.",
       "followups": [
         "Which error matters more for a server room?",
         "What happens to the FRR when a reader gets stricter?",
         "Is a fingerprint something you have or something you are?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00490.mcq-concept.v2",
+      "id": "MCQ-ISC-00490.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A biometric reader can make two kinds of mistakes:\n\n| Measure | What it means |\n|---|---|\n| False acceptance rate (FAR) | The share of unauthorized users wrongly let in |\n| False rejection rate (FRR) | The share of authorized users wrongly kept out |\n| Crossover error rate (CER) | The point where FAR and FRR are equal |\n\nThe two errors trade off. A stricter setting lets in fewer impostors but turns away more real users. So FAR or FRR at one setting partly reflects the setting. The CER compares every reader at the same point, and **a lower CER means a more accurate system.**\n\nReader Z's CER is lowest, so it is the most accurate, whatever its factory setting. See [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).",
+      "text": "This question tests how biometric systems are judged by their error rates.\n\nA biometric reader can make two kinds of mistakes:\n\n| Measure | What it means |\n|---|---|\n| False acceptance rate (FAR) | The share of unauthorized users wrongly let in |\n| False rejection rate (FRR) | The share of authorized users wrongly kept out |\n| Crossover error rate (CER) | The point where FAR and FRR are equal |\n\nThe two errors trade off against each other. Make a reader stricter and it lets in fewer impostors (lower FAR) but turns away more legitimate users (higher FRR); make it looser and the reverse happens. So a reader's FAR or FRR at any one setting reflects where its sensitivity was set as much as how good the reader is. The CER fixes that by comparing every reader at the same point, where the two errors are equal. **A lower CER means a more accurate system.**\n\nBear's table shows why that matters. At their factory settings, Reader W has the lowest FAR (0.5%) and Reader Y the lowest FRR (0.4%), so each looks best on one measure. But each vendor chose a different point on the trade-off, and Bear can adjust the sensitivity after installation anyway. Ranking by CER: Reader Z at 1.3%, Y at 1.8%, W at 2.4%, X at 3.2%. Reader Z is the most accurate, and Bear can tighten its setting for the server room if it prefers to reject an authorized user rather than admit an intruder. See [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).",
       "followups": [
         "Why would Bear tolerate a higher FRR in the server room?",
         "What other biometrics does the chapter list?",
         "Should the fingerprint reader be paired with another factor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00490.mcq-explain-choices": 2,
-    "MCQ-ISC-00490.mcq-concept": 2,
+    "MCQ-ISC-00490.mcq-explain-choices": 3,
+    "MCQ-ISC-00490.mcq-concept": 3,
     "MCQ-ISC-00490.mcq-remember": 1
   }
 }

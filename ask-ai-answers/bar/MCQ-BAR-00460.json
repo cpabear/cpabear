@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00460.mcq-concept.v2",
+      "id": "MCQ-BAR-00460.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A quoted share price is the price of one share, a noncontrolling interest. A buyer of the whole unit gets control and its benefits, such as synergies, and often pays more per share. That extra is the control premium.\n\nSo a unit's fair value can exceed its market capitalization. Panda may use a valuation with the premium if it reflects what market participants would pay for the whole unit.\n\nHere that is $44,000,000, not $40,000,000. A large gap between market capitalization and carrying amount still needs a reasonable explanation. See [Market Capitalization and the Control Premium](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#market-capitalization-and-the-control-premium).",
+      "text": "This question tests how to measure a reporting unit's fair value when the unit is a whole public company.\n\nA quoted share price looks like the obvious evidence of value, and quoted prices in active markets are the best evidence of fair value. But the share price is the price of one share, a noncontrolling interest. A buyer of the whole unit would gain control, with the synergies and other benefits that come with it, and is often willing to pay more per share. That control premium can make the unit's fair value higher than its market capitalization.\n\nSo market capitalization need not be the only basis for fair value in the goodwill test. Panda may use a valuation that includes the premium a buyer would pay, as long as the result reflects what market participants would pay for the unit as a whole.\n\n| | Market capitalization | Fair value with control premium |\n|---|---:|---:|\n| Value of the unit | $40,000,000 | $44,000,000 |\n| Carrying amount, including goodwill | 46,000,000 | 46,000,000 |\n| Shortfall | 6,000,000 | 2,000,000 |\n| Goodwill after the test | 2,000,000 | 6,000,000 |\n\nThe $44,000,000 is $40,000,000 plus the 10% premium, and it is the measure that reflects the unit as a whole, so the loss is $2,000,000 and goodwill is $6,000,000. A market capitalization well below the carrying amount still deserves attention: a sustained decrease in share price is an impairment indicator, and a large gap needs a reasonable explanation. See [Market Capitalization and the Control Premium](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#market-capitalization-and-the-control-premium).",
       "followups": [
         "Could Panda use an income approach instead?",
         "What does a buyer gain by paying a control premium?",
         "Does a brief dip in share price require a test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00460.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00460.mcq-explain-choices": 1,
-    "MCQ-BAR-00460.mcq-concept": 2,
+    "MCQ-BAR-00460.mcq-concept": 3,
     "MCQ-BAR-00460.mcq-steps": 1
   }
 }

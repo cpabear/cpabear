@@ -3,45 +3,45 @@
   "hash": "d47b6e940e7b",
   "answers": [
     {
-      "id": "MCQ-BAR-01260.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01260.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $280,000. First find cash flow from operations, $500,000. Then subtract the $220,000 spent on property and equipment.\n\n**$280,000.** This is the answer. Net income of $400,000, plus $120,000 depreciation, less $50,000 more receivables, plus $30,000 more payables, less $220,000, is $280,000.\n\n**$300,000.** This ignores the changes in working capital. It subtracts $220,000 from net income plus depreciation, $520,000.\n\n**$320,000.** This gets the working capital signs backward. Higher receivables are cash not yet collected, so subtract them. Higher payables are cash not yet paid, so add them.\n\n**$380,000.** This adds the $100,000 from issuing stock. That is financing cash, not operating cash.",
+      "text": "The answer is $280,000. Free cash flow is cash flow from operations less capital expenditures, so the first job is to turn net income into operating cash flow.\n\n**$280,000.** This is the answer. Operating cash flow is $400,000 + $120,000 - $50,000 + $30,000 = $500,000, and $500,000 - $220,000 of capital expenditures = $280,000.\n\n**$300,000.** This treats net income plus depreciation, $520,000, as if it were operating cash flow and subtracts capital expenditures: $520,000 - $220,000 = $300,000. It skips the working capital changes. The $50,000 increase in receivables is revenue not yet collected, and the $30,000 increase in payables is expense not yet paid; together they reduce operating cash flow by $20,000.\n\n**$320,000.** This makes the working capital adjustments with the signs reversed: $400,000 + $120,000 + $50,000 - $30,000 - $220,000 = $320,000. A rise in an asset such as receivables uses cash and is subtracted; a rise in a liability such as payables saves cash and is added.\n\n**$380,000.** This gets $280,000 and then adds the $100,000 from issuing common stock. Stock proceeds are a financing inflow, so they are part of neither operating cash flow nor free cash flow.\n\nThe $80,000 of dividends does not enter either. Dividends are paid out of free cash flow, and comparing the two, $280,000 against $80,000, is how an analyst judges whether the dividend can be sustained.",
       "followups": [
         "Can Panda's dividend be sustained from free cash flow?",
         "Why is depreciation added back to net income?",
         "Would interest paid reduce Panda's free cash flow?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01260.mcq-concept.v2",
+      "id": "MCQ-BAR-01260.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Free cash flow = Cash flow from operations - Capital expenditures**\n\nIf a question starts from net income, convert it first (the indirect method):\n\n- Add back noncash expenses, such as depreciation.\n- Subtract increases in operating assets, such as receivables.\n- Add increases in operating liabilities, such as payables.\n\nStock issued and dividends paid are financing flows, so neither enters.\n\nSee [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
+      "text": "The question tests how free cash flow is built. Free cash flow is the cash left for lenders and owners after the company has paid for the capital spending it needs to maintain or expand its asset base. It is a common input to valuation and to judging whether a dividend can be sustained.\n\nThe rule: free cash flow = cash flow from operations - capital expenditures. When a question gives net income instead of operating cash flow, convert it with the indirect method: add back noncash expenses such as depreciation, subtract increases in operating assets such as receivables, and add increases in operating liabilities such as payables.\n\nFor Panda:\n\n| Step | Amount |\n|---|--:|\n| Net income | $400,000 |\n| Add: depreciation | 120,000 |\n| Less: increase in accounts receivable | (50,000) |\n| Add: increase in accounts payable | 30,000 |\n| Cash flow from operations | 500,000 |\n| Less: capital expenditures | (220,000) |\n| Free cash flow | $280,000 |\n\nThe stock proceeds are a financing inflow and the dividends a financing outflow. Neither enters the calculation: free cash flow measures what operations generate after capital spending, and dividends are one of its uses. The chapter defines the measure in [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
       "followups": [
         "How does free cash flow differ from EBITDA?",
         "Why are dividends not subtracted in free cash flow?",
         "Can free cash flow be presented per share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01260.mcq-steps.v1",
+      "id": "MCQ-BAR-01260.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income.** $400,000.\n2. **Add back noncash expenses.** $400,000 + $120,000 of depreciation = $520,000.\n3. **Adjust for working capital.** Subtract the $50,000 increase in receivables and add the $30,000 increase in payables: $520,000 - $50,000 + $30,000 = $500,000 of operating cash flow.\n4. **Subtract capital expenditures.** $500,000 - $220,000 = $280,000.\n5. **Leave out financing items.** The $100,000 of stock proceeds and the $80,000 of dividends are financing flows, not part of free cash flow.\n\nFree cash flow is $280,000. On the exam, get to operating cash flow first, then subtract only capital spending.",
+      "text": "1. **Where to start.** Panda's definition begins with cash flow from operations, which is not given, so build it from net income.\n2. **Depreciation.** It lowered net income but used no cash, so add it back: $400,000 + $120,000 = $520,000.\n3. **Working capital.** Receivables rose because customers have not yet paid for some sales, so subtract $50,000. Payables rose because Panda has not yet paid some costs, so add $30,000: $520,000 - $50,000 + $30,000 = $500,000.\n4. **Capital expenditures.** $500,000 - $220,000 = **$280,000**.\n5. **Financing items.** The $100,000 from stock and the $80,000 of dividends stay out. They show how Panda raises money and what it does with free cash flow.\n\nThe most common slip is to reverse the working capital signs, which gives $320,000. Another is to skip the working capital changes, which gives $300,000. Adding the stock proceeds gives $380,000.",
       "followups": [
-        "How much free cash flow is left after dividends?",
+        "Can Panda cover its dividends from free cash flow?",
         "What if accounts payable had decreased instead?",
-        "How would a larger receivables increase affect free cash flow?"
+        "How does free cash flow differ from EBITDA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01260.mcq-explain-choices": 2,
-    "MCQ-BAR-01260.mcq-concept": 2,
-    "MCQ-BAR-01260.mcq-steps": 1
+    "MCQ-BAR-01260.mcq-explain-choices": 3,
+    "MCQ-BAR-01260.mcq-concept": 3,
+    "MCQ-BAR-01260.mcq-steps": 2
   }
 }

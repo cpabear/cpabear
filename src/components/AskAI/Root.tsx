@@ -7,7 +7,7 @@ import { noteAskOpened } from "@site/src/components/SiteData/collect";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
 import { watchQuestions } from "./page";
-import { applySavedAskSide } from "./side";
+import { applySavedAskSide, fixAskSide } from "./side";
 import { applySavedAskWidth } from "./width";
 import {
   closeAskAI,
@@ -36,6 +36,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
   const { open } = useAskAI();
   const { pathname } = useLocation();
   const onBookPage = useIsBookPage();
+  const onFlashcards = isAt(pathname, STUDY_PATH);
   const [mounted, setMounted] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const lastPath = useRef(pathname);
@@ -61,6 +62,10 @@ export default function AskAIRoot(): React.JSX.Element | null {
     window.addEventListener(ASK_AI_FLAG.event, onChange);
     return () => window.removeEventListener(ASK_AI_FLAG.event, onChange);
   }, []);
+
+  // The flashcards have their Ask AI button at the right, and the panel opens
+  // there.
+  useEffect(() => fixAskSide(onFlashcards), [onFlashcards]);
 
   // Moving from chapter to chapter keeps the panel open and the chat going,
   // since the chat is often about where the reader goes next (an answer's
@@ -93,7 +98,7 @@ export default function AskAIRoot(): React.JSX.Element | null {
       {/* Outside the book, such as on the home page, there is nothing for
           Ask AI to read, so it has no buttons there. The flashcards have
           one of their own, in the dock where the launcher would sit. */}
-      {open || !onBookPage || isAt(pathname, STUDY_PATH) ? null : (
+      {open || !onBookPage || onFlashcards ? null : (
         <>
           <CornerToggle />
           <Launcher />

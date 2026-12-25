@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00031.mcq-steps.v2",
+      "id": "MCQ-TCP-00031.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count eligible months.** January through June, 6 months. Medicare starts July 1, which ends eligibility.\n2. **Find the annual limit.** $4,400 + $1,000 catch-up = $5,400.\n3. **Prorate the whole limit.** 6/12 × $5,400 = $2,700.\n\nThe answer is **$2,700**.",
+      "text": "1. **Find when eligibility ended.** Medicare coverage began July 1, 2026, which ends HSA eligibility even though Robin keeps the HDHP.\n2. **Count the eligible months.** Eligibility is tested on the first day of each month: January 1 through June 1, 6 months. Robin is not eligible on July 1.\n3. **Find the annual limit.** Robin turns 65 in 2026, so the catch-up applies: $4,400 + $1,000 = $5,400.\n4. **Prorate the whole limit.** 6/12 × $5,400 = $2,700. The catch-up is prorated with the rest: 6/12 × $4,400 = $2,200 plus 6/12 × $1,000 = $500.\n5. **Check the last-month rule.** It needs eligibility on December 1. Robin is not eligible then, so the monthly limit stands.\n\nAnswer: $2,700.\n\nOn the exam, treat a Medicare start date as an eligibility cutoff. Count the months by their first day, and prorate the catch-up along with the base limit.",
       "followups": [
         "What if Robin's Medicare had begun on June 15?",
         "What if Robin were 50, with the same dates?",
         "Can Robin still make the 2026 contribution in March 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00031.mcq-explain-choices": 1,
     "MCQ-TCP-00031.mcq-concept": 1,
-    "MCQ-TCP-00031.mcq-steps": 2
+    "MCQ-TCP-00031.mcq-steps": 3
   }
 }

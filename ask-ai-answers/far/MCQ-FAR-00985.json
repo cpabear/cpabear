@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00985.mcq-concept.v2",
+      "id": "MCQ-FAR-00985.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A rollforward finds a cash flow no statement shows: beginning balance, plus activity, minus payments, equals ending balance.\n\nOnly current tax expense enters income taxes payable. Deferred tax goes to the deferred tax liability and is not paid this year.\n\nSo Bear's payments are the missing line. The indirect method does not show taxes paid, so they are disclosed separately. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
+      "text": "This question tests the roll-forward, the basic tool for finding a cash flow that no statement shows directly. Every balance sheet account moves from its beginning balance to its ending balance through the year's activity, so if you know the balances and all but one of the changes, the missing change is the plug.\n\nIncome taxes payable works like this:\n\n| Income taxes payable | Amount |\n|---|---:|\n| Beginning balance | $65,000 |\n| Plus current tax expense, owed for Year 2 | 177,000 |\n| Less taxes paid | (172,000) |\n| Ending balance | $70,000 |\n\nOnly current tax expense enters the payable. Deferred tax expense is the change in the deferred tax liability, tax that will be owed in later years, so it never reaches taxes payable or cash this year. That is why total income tax expense of $197,000 is the wrong starting point.\n\nThe indirect method does not show taxes paid, so it is a supplemental disclosure. Bear reports income taxes paid of $172,000 at the bottom of its statement of cash flows, and the $5,000 increase in taxes payable appears in operating activities as an addition to net income. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
       "followups": [
         "How would Bear find the interest it paid?",
         "What other accounts can be rolled forward this way?",
         "Why is the payable increase added in operating activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00985.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00985.mcq-explain-choices": 1,
-    "MCQ-FAR-00985.mcq-concept": 2,
+    "MCQ-FAR-00985.mcq-concept": 3,
     "MCQ-FAR-00985.mcq-steps": 1
   }
 }

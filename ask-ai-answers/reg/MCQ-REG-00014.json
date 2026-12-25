@@ -3,33 +3,33 @@
   "hash": "3385fbb05752",
   "answers": [
     {
-      "id": "MCQ-REG-00014.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00014.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a nonsigning tax return preparer. The consultant was paid to prepare a substantial portion of the return, but the CPA has primary responsibility for the whole return and signs it.\n\n**Not a tax return preparer, because the consultant did not sign.** Signing is not the test. Anyone paid to prepare all or a substantial portion of a return is a preparer.\n\n**A nonsigning tax return preparer.** This is the answer. The consultant did a substantial portion of the work for pay, without primary responsibility for the return. The preparer penalties still apply.\n\n**A signing tax return preparer, along with the CPA.** A return has one signing preparer: the individual with primary responsibility for its overall accuracy. That is the CPA.\n\n**Not a tax return preparer, because the work was mechanical.** Mechanical help means typing or data entry. Computing depreciation and passive activity loss limits takes tax judgment.",
+      "text": "The answer is a nonsigning tax return preparer. The consultant prepared a substantial portion of the return for pay, which makes the consultant a preparer, but the CPA has primary responsibility for the return's overall accuracy and signs it.\n\n**Not a tax return preparer, because the consultant did not sign.** Signing is not what makes someone a preparer. Anyone who prepares all or a substantial portion of a return for compensation is a preparer, and only one of them, the person with primary responsibility, signs.\n\n**A nonsigning tax return preparer.** This is the answer. Kodiak paid the consultant, and the depreciation and passive activity loss computations are a substantial portion of the return. Because the CPA, not the consultant, has primary responsibility for the return as a whole, the consultant is a nonsigning preparer, still subject to the preparer penalties.\n\n**A signing tax return preparer, along with the CPA.** A return has one signing preparer: the individual with primary responsibility for its overall substantive accuracy. Here that is the CPA, who reviewed the computations and signed. Doing an important part of the work does not make the consultant a second signer.\n\n**Not a tax return preparer, because the work was mechanical.** Mechanical help means typing, data entry, and similar clerical work, like the intern entering W-2s in the chapter's example. Computing depreciation and applying the passive activity loss limits takes tax judgment.",
       "followups": [
         "Which §6694 penalties apply to a nonsigning preparer?",
         "What if the consultant had worked for free?",
         "Could the consultant's portion be too small to count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00014.mcq-concept.v2",
+      "id": "MCQ-REG-00014.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When several people work on one return for pay, the regulations sort them by responsibility:\n\n- **Signing preparer:** the individual with primary responsibility for the overall substantive accuracy of the return, whoever spent the most hours or holds the highest rank.\n- **Nonsigning preparer:** anyone else paid to prepare, or advise on, all or a substantial portion of the return. The preparer penalties apply to this person too.\n- **Not a preparer:** someone who provides only typing, data entry, or other mechanical help.\n\nKodiak's consultant was paid for a substantial portion of the return, but the CPA has primary responsibility for the whole. See [Signing and Nonsigning Preparers](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#signing-and-nonsigning-preparers).",
+      "text": "This question tests how the preparer rules treat several people who work on one return.\n\nA tax return preparer is anyone who prepares for compensation all or a substantial portion of a return, or gives advice on it. When several people work on one return, the regulations sort the preparers into two groups:\n\n- **Signing preparer:** the individual with primary responsibility for the overall substantive accuracy of the return. That person signs, regardless of who spent the most hours or holds the highest rank.\n- **Nonsigning preparer:** anyone else who prepares all or a substantial portion of the return, or gives advice on it, for compensation. A nonsigning preparer is still a preparer and is still subject to the penalties.\n\nPeople who provide only typing, data entry, or other mechanical help are not preparers at all. The chapter's example at CPA Bear Tax Services shows all three:\n\n| Person | Work | Status |\n|---|---|---|\n| Alex, intern | Enters W-2s, 1099s, personal data | Not a preparer |\n| Taylor, senior associate | Prepares Schedule C and MACRS depreciation | Nonsigning preparer |\n| Morgan, tax manager | Reviews, resolves issues, finalizes | Signing preparer |\n\nKodiak's outside consultant is in Taylor's position: paid to prepare a substantial portion, but without primary responsibility for the whole return. The owner's CPA is in Morgan's. So the consultant is a nonsigning preparer. See [Signing and Nonsigning Preparers](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#signing-and-nonsigning-preparers).",
       "followups": [
         "Does the most senior person always sign the return?",
         "Is an employee preparing the employer's return a preparer?",
         "Must a nonsigning preparer have a PTIN?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00014.mcq-explain-choices": 2,
-    "MCQ-REG-00014.mcq-concept": 2,
+    "MCQ-REG-00014.mcq-explain-choices": 3,
+    "MCQ-REG-00014.mcq-concept": 3,
     "MCQ-REG-00014.mcq-remember": 1
   }
 }

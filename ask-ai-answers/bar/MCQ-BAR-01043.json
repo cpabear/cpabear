@@ -3,33 +3,33 @@
   "hash": "ffe40f2becb4",
   "answers": [
     {
-      "id": "MCQ-BAR-01043.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01043.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is principal repaid on general obligation bonds. The funds record it as an expenditure, but government-wide it only settles a liability.\n\n**Principal repaid on general obligation bonds.** This is the answer. Cash and bonds payable fall by the same amount, so net position does not change.\n\n**Proceeds of general obligation bonds issued in the year.** Proceeds are an other financing source, so they raise fund balance instead of reducing it.\n\n**Salaries paid to police officers during the year.** Salaries are an expenditure and an expense, so they reduce both fund balance and net position.\n\n**Depreciation of the city's fire trucks for the year.** This is the reverse: it reduces net position but is not recorded in the funds.",
+      "text": "The answer is principal repaid on general obligation bonds. It uses current financial resources, so the funds charge it as an expenditure, but government-wide it only settles a liability.\n\n**Principal repaid on general obligation bonds.** This is the answer. The debt service fund reports the repayment as an expenditure, which lowers fund balance. The government-wide statements already carry the bonds as a liability, so the payment reduces cash and bonds payable by the same amount. Assets and liabilities fall together, and net position does not change. That is why the reconciliation adds principal repayments back to the net change in fund balances.\n\n**Proceeds of general obligation bonds issued in the year.** This gets the direction wrong in the funds. Bond proceeds are an other financing source, so they increase fund balance rather than reduce it. Government-wide, cash and bonds payable rise by the same amount, so net position is unchanged. The proceeds are the mirror image of the repayment: they raise fund balance without changing net position.\n\n**Salaries paid to police officers during the year.** Salaries reduce both measures. They are an expenditure in the funds and an expense in the statement of activities, so fund balance and net position fall alike. An item that affects both the same way is not a difference between the two views.\n\n**Depreciation of the city's fire trucks for the year.** This works the other way around. Government-wide, depreciation is an expense that reduces net position. The funds record no capital assets, so they record no depreciation, and fund balance is unaffected. It reduces net position but not fund balance, the reverse of what the question asks.",
       "followups": [
         "How is interest on the bonds treated in each view?",
         "Why are bond proceeds subtracted in the reconciliation?",
         "Does buying a fire truck affect the two measures differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01043.mcq-concept.v2",
+      "id": "MCQ-BAR-01043.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Governmental funds report **current financial resources**: what is available to spend soon. Anything that uses them lowers fund balance, including paying off debt. The government-wide statements report all **economic resources** on the accrual basis, so net position falls only for an expense or loss.\n\n| Item | Governmental funds | Government-wide |\n|---|---|---|\n| Bond proceeds | Fund balance rises | No change |\n| Principal repaid | Fund balance falls | No change |\n| Depreciation | Not recorded | Net position falls |\n| Salaries | Fund balance falls | Net position falls |\n\nThe reconciliation therefore adds principal repayments back.\n\nSee [Why Conversion Is Needed](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed).",
+      "text": "This question tests why governmental fund balance and government-wide net position can move differently for the same transaction.\n\nThe two sets of statements measure different things. Governmental funds report **current financial resources** on the modified accrual basis: what the government has available to spend in the near term. Anything that uses those resources lowers fund balance, whether it pays for services or pays off a debt. The government-wide statements report all **economic resources** and obligations on the accrual basis, including capital assets and long-term debt. There, net position falls only for an expense or a loss.\n\n| Item | Governmental funds | Government-wide |\n|---|---|---|\n| Bond proceeds | Other financing source: fund balance rises | Cash and liability rise: no change |\n| Principal repaid | Expenditure: fund balance falls | Cash and liability fall: no change |\n| Depreciation | Not recorded | Expense: net position falls |\n| Salaries | Expenditure | Expense |\n\nBear City's principal repayment drains current financial resources, so the funds report it as a debt service expenditure, and fund balance falls. Government-wide, the bonds were already a liability, so paying them is a swap: cash goes down and bonds payable go down by the same amount, leaving net position where it was. That is why principal repaid on general obligation bonds is the item that reduces fund balance with no effect on net position, and why the reconciliation adds it back. See [Why Conversion Is Needed](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed).",
       "followups": [
         "What worksheet entry converts the principal expenditure?",
         "Is capital outlay treated like a principal repayment?",
         "How do the two views treat accrued interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01043.mcq-explain-choices": 2,
-    "MCQ-BAR-01043.mcq-concept": 2,
+    "MCQ-BAR-01043.mcq-explain-choices": 3,
+    "MCQ-BAR-01043.mcq-concept": 3,
     "MCQ-BAR-01043.mcq-remember": 1
   }
 }

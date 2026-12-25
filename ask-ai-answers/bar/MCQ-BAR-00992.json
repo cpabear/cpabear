@@ -3,33 +3,33 @@
   "hash": "453ee62f6101",
   "answers": [
     {
-      "id": "MCQ-BAR-00992.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00992.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As an other financing use.\" GAAP fund statements report a transfer between governmental funds as an other financing use, after the excess of revenues over expenditures, whatever the budget calls it.\n\n**As a debt service expenditure.** This copies the budget's label. The general fund only moves money to another fund. The debt service fund records the expenditure when it pays bondholders.\n\n**As a reduction of revenues.** A transfer is not a refund or offset of revenue.\n\n**As an unusual or infrequent item.** A routine transfer for debt service is neither unusual nor infrequent.\n\n**As an other financing use.** This is the answer. The general fund reports a $600,000 transfer out, and the debt service fund a transfer in.",
+      "text": "The answer is \"As an other financing use.\" The budget may classify a transfer however the council adopts it, but the GAAP-basis fund statements report a transfer between governmental funds as an other financing source (use), after the excess of revenues over expenditures.\n\n**As a debt service expenditure.** This carries the budget's classification into the GAAP statement. The general fund is not paying principal or interest itself. It is moving $600,000 to another fund of the same government, and GAAP reports that movement as a transfer. The debt service expenditures belong to the debt service fund, when it pays the bondholders.\n\n**As a reduction of revenues.** A transfer out is not a refund of revenue or an offset to it. The general fund reports its revenues in full, and the $600,000 appears lower in the statement, below the excess of revenues over expenditures.\n\n**As an unusual or infrequent item.** Under GASB 103, unusual or infrequent items replaced both extraordinary and special items. They are transactions or events that are unusual in nature or infrequent in occurrence. A routine transfer to cover debt service is neither.\n\n**As an other financing use.** This is the answer. The general fund reports a $600,000 transfer out among its other financing uses, and the debt service fund reports a $600,000 transfer in among its other financing sources.\n\nThe two reports differ on purpose. The budgetary comparison schedule keeps the budget's classification, so the transfer stays among the general fund's actual expenditures there and can be compared with what the budget authorized. The GAAP statement follows GAAP, so its expenditures are $600,000 lower, a difference the reconciliation of budgetary amounts to GAAP amounts explains.",
       "followups": [
         "How would the debt service fund report the $600,000?",
         "Does the transfer change the net change in fund balance?",
         "What other items commonly differ between budget and GAAP?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00992.mcq-concept.v3",
+      "id": "MCQ-BAR-00992.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A council may organize its budget as it likes, and the budgetary comparison schedule follows that choice. GAAP fund statements follow GAAP instead.\n\nGAAP treats a transfer as resources moving between funds, not spending on goods or services. The paying fund reports a transfer out and the receiving fund a transfer in, as other financing sources (uses). The general fund's entry is:\n\n```journal\nDr. Transfer out to debt service fund[ofu] 600,000\nCr. Cash[a] 600,000\n```\n\nThe reconciliation of budgetary amounts to GAAP amounts explains the difference. See [Budgetary Basis and GAAP Basis](/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis).",
+      "text": "This question tests the gap between the budgetary basis and the GAAP basis, and how each report treats a transfer.\n\nThe idea: a budget is law, and the legislative body may organize it however it wants. If the council chooses to appropriate a transfer to the debt service fund as a general fund expenditure, the budgetary comparison schedule follows that choice, because the schedule exists to show whether actual amounts stayed within what the budget authorized. The GAAP fund statements do not follow the budget's labels. They follow GAAP, and GAAP sees a transfer as resources moving between funds of the same government, not as spending on goods or services.\n\nThe rule: in governmental fund statements, transfers are reported as other financing sources (uses), after the excess of revenues over expenditures. The paying fund reports a transfer out, and the receiving fund reports a transfer in.\n\n| Report | How the $600,000 appears in the general fund |\n|---|---|\n| Budgetary comparison schedule | As an expenditure, as the budget classifies it |\n| GAAP statement of revenues, expenditures, and changes in fund balances | As an other financing use (transfer out) |\n\nIn the general fund, the entry is:\n\n```journal\nDr. Transfer out to debt service fund[ofu] 600,000\nCr. Cash[a] 600,000\n```\n\nBecause the two bases differ, the budgetary schedule comes with a reconciliation of the budgetary amounts to the GAAP amounts, and the transfer is one of the reconciling items. That is why the transfer is reported as an other financing use. See [Budgetary Basis and GAAP Basis](/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis).",
       "followups": [
         "Why does the budgetary schedule keep the budget's classification?",
         "How are encumbrances treated differently under the two bases?",
         "Where can the budget-to-GAAP reconciliation be presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00992.mcq-explain-choices": 3,
-    "MCQ-BAR-00992.mcq-concept": 3,
+    "MCQ-BAR-00992.mcq-explain-choices": 4,
+    "MCQ-BAR-00992.mcq-concept": 4,
     "MCQ-BAR-00992.mcq-remember": 2
   }
 }

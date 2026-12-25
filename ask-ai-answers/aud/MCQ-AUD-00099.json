@@ -3,33 +3,33 @@
   "hash": "9a4cadcc2b1a",
   "answers": [
     {
-      "id": "MCQ-AUD-00099.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00099.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline the engagement, because a precondition for an audit is missing. Management must acknowledge its responsibility for internal control over preparing the statements. The owner-manager refuses, and no law requires the audit.\n\n**Accept, and plan a fully substantive approach that does not rely on controls.** This changes how accounts are tested. It does not supply the missing acknowledgment of who is responsible for controls.\n\n**Accept, and describe the refusal in an emphasis-of-matter paragraph.** That paragraph points to a matter properly presented in the statements. It cannot fix a missing precondition.\n\n**Decline the engagement, because a precondition for an audit is missing.** This is the answer. U.S. GAAP is acceptable, but management refuses to acknowledge one of its three responsibilities.\n\n**Accept, and plan to qualify the opinion because of a scope limitation.** A qualified opinion answers problems found during an audit. This one is known before acceptance.",
+      "text": "The answer is to decline the engagement, because a precondition for an audit is missing. Management must acknowledge and understand its responsibility for internal control relevant to preparing the financial statements, and Kodiak's owner-manager refuses. With no law or regulation requiring the audit, the firm should not accept.\n\n**Accept, and plan a fully substantive approach that does not rely on controls.** A substantive approach changes how the auditor tests the accounts, but it does not supply a missing precondition. The acknowledgment is about whose responsibility internal control is, not about whether the auditor relies on it.\n\n**Accept, and describe the refusal in an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter properly presented in the financial statements. It cannot make up for a precondition that is missing before the audit even starts.\n\n**Decline the engagement, because a precondition for an audit is missing.** This is the answer. The framework, U.S. GAAP, is acceptable, but management's acknowledgment of its responsibilities is the second precondition, and one of its three parts is refused. The auditor should not accept unless law or regulation requires the audit, and none does.\n\n**Accept, and plan to qualify the opinion because of a scope limitation.** A qualified opinion responds to problems found during an audit. Here the firm knows before accepting that a precondition is absent, so the response belongs at the acceptance stage: decline.\n\nThe bank's wish to see audited statements does not change the answer. A user's need is not a legal requirement.",
       "followups": [
         "What are management's three acknowledged responsibilities?",
         "What if a law required Kodiak to be audited?",
         "Does management confirm these responsibilities again at the end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00099.mcq-concept.v2",
+      "id": "MCQ-AUD-00099.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Before accepting, the auditor must confirm two preconditions.\n\n1. **An acceptable financial reporting framework,** such as U.S. GAAP, IFRS, or an acceptable special purpose framework.\n2. **Management's acknowledgment and understanding of its responsibility** for:\n   - preparing and fairly presenting the statements under the framework;\n   - internal control relevant to preparing statements free of material misstatement; and\n   - giving the auditor all relevant information, any extra information requested, and unrestricted access to people.\n\nIf one is missing, the auditor should not accept unless law or regulation requires the audit.\n\nInternal control is management's job, not the auditor's. The owner-manager rejects that, and no law requires the audit.\n\nSee [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
+      "text": "This question tests the preconditions for an audit. Before accepting, the auditor must establish that two conditions are present, because without them the audit has no proper basis.\n\n1. **An acceptable financial reporting framework,** such as U.S. GAAP, IFRS, or an acceptable special purpose framework. It gives the auditor criteria to measure the statements against.\n2. **Management's acknowledgment and understanding of its responsibilities:**\n   - for preparing and fairly presenting the financial statements in accordance with the framework;\n   - for designing, implementing, and maintaining internal control relevant to preparing statements free from material misstatement; and\n   - for giving the auditor access to all relevant information, any additional information requested, and unrestricted access to people within the entity.\n\nManagement also agrees to confirm these responsibilities in written representations at the end of the audit. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it.\n\nThe owner-manager's comment that controls are \"what we pay the auditors for\" is exactly the misunderstanding the precondition guards against. Internal control is management's responsibility; the auditor reports on statements that management prepares and controls. Kodiak's framework is fine, but the second precondition fails, and no law requires the audit. So the firm declines. See [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
       "followups": [
         "How does the auditor decide whether a framework is acceptable?",
         "What if management limits the scope of the work instead?",
         "Which standard governs acceptance for issuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00099.mcq-explain-choices": 2,
-    "MCQ-AUD-00099.mcq-concept": 2,
+    "MCQ-AUD-00099.mcq-explain-choices": 3,
+    "MCQ-AUD-00099.mcq-concept": 3,
     "MCQ-AUD-00099.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "7a5515695148",
   "answers": [
     {
-      "id": "MCQ-AUD-00563.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00563.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is retrieving the balances from each institution's system through access the auditor controls. PCAOB standards require an issuer's auditor to confirm cash held by third parties, or to access a knowledgeable external source directly.\n\n**Inspecting statements the treasurer downloads and sends.** The statements pass through Polar, so they could be altered.\n\n**Omitting confirmation because the risk is low.** The low-risk exception applies to nonissuer receivables, not to cash under AS 2310.\n\n**Retrieving the balances through access the auditor controls.** This is the answer. The evidence comes straight from the source.\n\n**Agreeing to the reconciliations and the general ledger.** Both are Polar's own records, so there is no outside evidence.",
+      "text": "The answer is retrieving the balances from each institution's system through access the auditor controls. For an issuer, AS 2310 requires the auditor to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing the information a knowledgeable external source holds. Polar's two bank accounts and its money market account with the broker are all held by third parties.\n\n**Inspecting statements the treasurer downloads and sends.** The statements may well be genuine, but they pass through Polar's hands on the way to the auditor, so management has a chance to alter them. Confirmation and direct access exist to prevent exactly that: the information has to travel from the external source to the auditor.\n\n**Omitting confirmation because the risk is low.** A low-risk exception exists only in the AICPA's presumption to confirm receivables in a nonissuer audit. AS 2310 has no such exception for cash held by third parties, so the low assessed risk does not let the auditor skip the requirement.\n\n**Retrieving the balances through access the auditor controls.** This is the answer. When the auditor, not Polar, retrieves the records from each bank's and the broker's system, the evidence comes straight from a knowledgeable external source. AS 2310 accepts that direct access as an alternative to sending confirmations.\n\n**Agreeing to the reconciliations and the general ledger.** Bank reconciliations and the ledger are Polar's own records. Agreeing them to each other shows only that Polar's records are consistent with each other, and provides no evidence from outside Polar.\n\nThe low assessed risk is in the stem to tempt the AICPA exception. It does not change the PCAOB requirement.",
       "followups": [
         "Must an issuer's auditor also confirm accounts receivable?",
         "Do current AICPA standards require confirming cash?",
         "When must the auditor tell the audit committee about confirmations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00563.mcq-concept.v2",
+      "id": "MCQ-AUD-00563.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Evidence is most persuasive when it comes from a knowledgeable outside source without passing through management.\n\nFor audits of fiscal years ending on or after June 15, 2025, the new AS 2310 requires an issuer's auditor to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing what an external source holds. It has no low-risk exception.\n\nSo all Polar's accounts, including the broker's money market account, are covered. A confirmation or access the auditor controls works. Forwarded statements and agreeing internal records do not.\n\nSee [Issuers: PCAOB AS 2310](/aud/audit-evidence-and-procedures/external-confirmations#issuers-pcaob-as-2310).",
+      "text": "This question tests the PCAOB's confirmation requirement for cash, and the alternative to confirming that it accepts.\n\nThe idea: evidence is most persuasive when it comes from a knowledgeable source outside the company and reaches the auditor without passing through management's hands. A confirmation does that. So does direct access, where the auditor itself retrieves the institution's records through an arrangement the company does not control.\n\nThe rule: the PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending on or after June 15, 2025. It requires the auditor of an issuer to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing the information a knowledgeable external source holds. Unlike the AICPA's presumption for receivables, it has no exception for low risk.\n\n| Procedure for Polar's cash | Where the evidence comes from | Meets AS 2310? |\n|---|---|---|\n| Confirmation the auditor sends and receives | The bank or broker, directly to the auditor | Yes |\n| Balances the auditor retrieves through access it controls | The bank or broker, directly to the auditor | Yes |\n| Statements the treasurer downloads and forwards | The bank, but routed through Polar | No |\n| Agreeing reconciliations to the ledger | Polar's own records | No |\n\nApplied to Polar: the two bank accounts and the broker's money market account are cash and cash equivalents held by third parties, so the requirement covers all of them, and the low assessed risk does not lift it. Retrieving the balances from each institution's system through access the auditor controls is direct access, so it meets the requirement. See [Issuers: PCAOB AS 2310](/aud/audit-evidence-and-procedures/external-confirmations#issuers-pcaob-as-2310).",
       "followups": [
         "What counts as directly accessing an external source?",
         "Can negative confirmations be used for an issuer's balances?",
         "How will SAS 150 change the AICPA rule for cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00563.mcq-explain-choices": 2,
-    "MCQ-AUD-00563.mcq-concept": 2,
+    "MCQ-AUD-00563.mcq-explain-choices": 3,
+    "MCQ-AUD-00563.mcq-concept": 3,
     "MCQ-AUD-00563.mcq-remember": 1
   }
 }

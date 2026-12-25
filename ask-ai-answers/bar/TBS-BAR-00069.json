@@ -3,45 +3,45 @@
   "hash": "da01dd9090b5",
   "answers": [
     {
-      "id": "TBS-BAR-00069.tbs-concept.v1",
+      "id": "TBS-BAR-00069.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The acquisition method measures what was given and what was received at fair value on the date control is obtained.\n\n- **Goodwill.** Consideration, noncontrolling interest, and any previously held interest, less identifiable net assets.\n- **Step acquisition.** Remeasure the old holding to fair value, with the gain or loss in earnings.\n- **Costs.** Acquisition fees are expensed. Share issue costs reduce additional paid-in capital.\n- **Later changes.** New information about facts at the acquisition date, within a year, adjusts goodwill. Later events affect earnings.\n\nHere Wexmoor already held some Ambrell shares and agreed to an earn-out. See [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
+      "text": "Getting control of a company is treated as a fresh start. On that date the buyer measures everything at fair value: what it paid, what outsiders still own, what it already held, and the net assets it now controls. Goodwill is whatever is left over.\n\n- **Goodwill.** Consideration transferred, plus the noncontrolling interest, plus the fair value of any shares held before, less the identifiable net assets. The buyer controls all of the net assets, so all of them are recorded, and every owner's stake has to be counted.\n- **Consideration transferred.** Cash, shares issued at fair value, and an earn-out at its fair value that day.\n- **Noncontrolling interest.** U.S. GAAP measures it at fair value, usually from the market price of the shares the buyer did not buy. That price can be lower than what the buyer paid, which may include a premium for control.\n- **Shares held before.** The old investment is remeasured to fair value, as if it had been sold and bought back, and the difference from its carrying amount is a gain or loss in earnings.\n- **Costs.** Ask what each payment bought. Advice on the deal is a service used up by the buyer. Registering shares is a cost of raising capital. Neither goes to the sellers.\n- **Later information.** New facts about conditions on the acquisition date, found within a year, revise the acquisition amounts and goodwill. Changes caused by later events do not.\n\nFor Wexmoor, count three groups of Ambrell shares and decide which price applies to each. Then take the controller's three notes one by one. What matters is not when Wexmoor learned something, but whether it was already true on March 1. See [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
       "followups": [
-        "How is contingent consideration classified?",
-        "What is the measurement period?",
-        "When is a bargain purchase gain recorded?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00069.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Consideration (first table, B2).** Add cash $13,300,000, shares 140,000 × $70 = $9,800,000, and the earn-out's $1,100,000 fair value: $24,200,000.\n2. **Noncontrolling interest (B3).** Others still hold 1,000,000 - 250,000 - 550,000 = 200,000 shares. Price them at the $36 market price, because the $42 paid to the family includes a premium for control: $7,200,000.\n3. **Old holding (B4, entry 1).** The 250,000 shares are worth 250,000 × $36 = $9,000,000 against $7,400,000 carried. Debit Investment in Ambrell and credit Gain on remeasurement of investment for $1,600,000.\n4. **Provisional goodwill (B5).** Add the consideration, the noncontrolling interest, and the old holding's fair value, then subtract net assets: $24,200,000 + $7,200,000 + $9,000,000 - $30,000,000 = $10,400,000.\n5. **Year-end goodwill (B6).** The technology adds $600,000 to net assets and the lawsuit takes $350,000, so goodwill drops by $250,000 to $10,150,000.\n6. **Fees and share costs (second table, B2, B3).** Neither is part of the price paid for Ambrell. Charge the legal and advisory fees to earnings of the period. The registration costs are a cost of issuing shares, so they reduce additional paid-in capital.\n7. **Appraisal (B4).** It is a measurement period adjustment, because it reveals facts from March 1. Revise the acquisition-date amounts and goodwill.\n8. **Earn-out rise (B5).** Charge it to earnings of the period, since it reflects later results and the earn-out is a cash liability.\n9. **Adjustments (entry 2).** Record both, since the lawsuit also rests on facts that existed on March 1. Goodwill takes the net effect.\n\n```journal\nDr. Developed technology[a] 600,000\nCr. Litigation liability[l] 350,000\nCr. Goodwill[a] 250,000\n```",
-      "followups": [
-        "What is a control premium?",
-        "Why doesn't the earn-out increase change goodwill?",
-        "What happens to adjustments found after one year?"
+        "How does goodwill split between the parent and noncontrolling interest?",
+        "What happens to OCI recorded on the old holding?",
+        "When can an acquiree elect pushdown accounting?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00069.tbs-exhibits.v2",
-      "preset": "tbs-exhibits",
-      "text": "**Acquisition Terms.** The share counts, old carrying amount, cash, shares issued, earn-out, and market price feed consideration, the noncontrolling interest, and the gain. The $42 and $36 prices serve different purposes, so decide which applies to which shares. The fees and registration costs need their own treatment.\n\n**Provisional Purchase Price Allocation.** The identifiable net assets total is used for goodwill. The developed technology is marked provisional, so compare it with the later appraisal. Ambrell's own book amount for its net assets changes no answer.\n\n**Controller's Notes.** For each matter, ask whether it reflects facts that existed on March 1, Year 2, or later events. That decides entry 2, the goodwill at year-end, and the last two items in the second table.",
+      "id": "TBS-BAR-00069.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Consideration transferred (first table, B2).** The Acquisition Terms list three things given to the family: cash of $13,300,000, shares of 140,000 × $70 = $9,800,000, and the earn-out at its March 1 fair value of $1,100,000. The total is **$24,200,000**. Neither the $3,000,000 maximum nor the costs belong here.\n2. **Noncontrolling interest (B3).** Outsiders still hold 1,000,000 - 250,000 - 550,000 = 200,000 shares. At the $36 market price they are worth **$7,200,000**. The $42 price includes a control premium that these shares do not carry.\n3. **The old holding (B4 and entry 1).** The first 250,000 shares are worth 250,000 × $36 = $9,000,000, against a carrying amount of $7,400,000. The gain is **$1,600,000**, in earnings and not in other comprehensive income.\n\n```journal\nDr. Investment in Ambrell[a] 1,600,000\nCr. Gain on remeasurement of investment[g] 1,600,000\n```\n\n4. **Provisional goodwill (B5).** Add the three stakes: $24,200,000 + $7,200,000 + $9,000,000 = $40,400,000. Subtract the identifiable net assets of $30,000,000: **$10,400,000**. Using the old carrying amount of $7,400,000 would understate goodwill by $1,600,000.\n5. **Measurement period adjustments (entry 2).** Both notes describe March 1, and both came within a year. The appraisal raises the technology by $4,100,000 - $3,500,000 = $600,000. The lawsuit rests on parts delivered in Year 1, so its $350,000 is a liability at the acquisition date. Net assets rise by $250,000, and goodwill falls by the same amount.\n\n```journal\nDr. Developed technology[a] 600,000\nCr. Litigation liability[l] 350,000\nCr. Goodwill[a] 250,000\n```\n\n6. **Goodwill at December 31 (B6).** $10,400,000 - $250,000 = **$10,150,000**.\n7. **Legal and advisory fees (second table, B2).** They pay for services to Wexmoor, not for Ambrell: **Charge or credit to earnings of the period**.\n8. **Registration costs (B3).** They reduce what Wexmoor received for its shares: **Reduce additional paid-in capital**.\n9. **The appraisal (B4).** It is new information about a fact that existed on March 1: **Measurement period adjustment: revise the acquisition-date amounts and goodwill**.\n10. **The earn-out (B5).** Its value rose because orders since the acquisition beat forecasts, which is a later event. It is payable in cash, so it is a liability remeasured at each reporting date: **Charge or credit to earnings of the period**. \"Not remeasured\" fits only an earn-out classified in equity. Adding the $300,000 to goodwill would give $10,450,000, a common mistake.",
       "followups": [
-        "How is goodwill computed in a step acquisition?",
-        "Which costs of an acquisition are expensed?",
-        "How are identifiable assets measured at acquisition?"
+        "What if the old holding had lost value since Year 1?",
+        "How would IFRS let Wexmoor measure the noncontrolling interest?",
+        "Does the technology's higher value change Year 2 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00069.tbs-exhibits.v3",
+      "preset": "tbs-exhibits",
+      "text": "**Acquisition Terms.** Most of the first table comes from here.\n\n- **Item 1.** The share count and the 250,000 shares help you find how many shares outsiders still hold. The carrying amount is what the old holding is compared with on March 1.\n- **Item 2.** List what the family received. Wexmoor's own shares have a par value and a fair value, so decide which one measures the price.\n- **Item 3.** There is a maximum payment and a fair value. Decide which one belongs in the consideration.\n- **Item 4.** Two prices for the same kind of share. Read what the $42 includes, then match a price to each group of shares.\n- **Item 5.** Two costs with different purposes. For each, ask whether the money went to the sellers, to advisers, or toward issuing stock.\n\n**Provisional Purchase Price Allocation.** This is for goodwill and the starting point for entry 2.\n\n- **Identifiable net assets.** Use the total at fair value.\n- **Developed technology.** The word \"provisional\" marks the line that a later appraisal may change.\n- **What is missing.** Compare the list of liabilities with the controller's second note.\n- **The carrying amount under the table.** Ambrell's own records do not measure what Wexmoor acquired, so this changes no answer.\n\n**Controller's Notes.** This is for the last goodwill figure, the last two rows of the second table, and entry 2. Ask of each note whether it describes March 1 or something that happened since.\n\n- **Note 1.** Look at the \"as of\" date of the value, and at why the first figure was off.\n- **Note 2.** Look at when the parts were delivered and when the suit was filed, not only at when counsel reached a view.\n- **Note 3.** Look at the reason for the change, and at how the earn-out will be paid.\n- **The last sentence.** The allocation is final at December 31, so year-end goodwill includes every adjustment that qualifies.",
+      "followups": [
+        "Why is noncontrolling interest shown in equity?",
+        "How would the acquisition itself be recorded in consolidation?",
+        "Which contingencies are recognized at the acquisition date?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00069.tbs-concept": 1,
-    "TBS-BAR-00069.tbs-steps": 2,
-    "TBS-BAR-00069.tbs-exhibits": 2
+    "TBS-BAR-00069.tbs-concept": 2,
+    "TBS-BAR-00069.tbs-steps": 3,
+    "TBS-BAR-00069.tbs-exhibits": 3
   }
 }

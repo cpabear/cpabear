@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00119.mcq-steps.v1",
+      "id": "MCQ-FAR-00119.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with revenue.** $800,000.\n2. **Adjust for accounts receivable.** Receivables increased, so $30,000 of sales were not collected: $800,000 - $30,000 = $770,000.\n3. **Adjust for unearned revenue.** It decreased, so $12,000 of revenue was earned from cash collected in an earlier year: $770,000 - $12,000 = $758,000.\n4. **Ignore inventory.** The $20,000 increase belongs in cash paid to suppliers.\n\nCash received from customers is $758,000.\n\nOn the exam, ask of each change, \"Did this bring in more cash than revenue, or less?\" A growing receivable and a shrinking unearned revenue both mean less, so both are subtracted.",
+      "text": "1. **The route.** Revenue shows what Kodiak earned, and the question asks what it collected. The two accounts that hold the timing difference with customers are accounts receivable and unearned revenue.\n2. **Accounts receivable.** The balance grew, so $30,000 of this year's sales has not been collected yet. Subtract it: $800,000 - $30,000 = $770,000.\n3. **Unearned revenue.** This is cash received before it is earned. The balance fell, so $12,000 of this year's revenue was paid for in an earlier year and brought in no cash now. Subtract it too: $770,000 - $12,000 = **$758,000**.\n4. **Inventory.** The $20,000 stays out. Inventory comes from suppliers, so its change goes into cash paid to suppliers.\n\nThe most common slip is to add the $12,000, which gives $782,000. A decrease in a liability to customers means less cash than revenue, not more. Stopping after receivables gives $770,000, and adding the increase in receivables gives $818,000.",
       "followups": [
         "What if accounts receivable had decreased by $30,000?",
         "How is cash paid to suppliers computed?",
-        "Where does cash received from customers go in the statement?"
+        "How does the indirect method show these same changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00119.mcq-explain-choices": 1,
     "MCQ-FAR-00119.mcq-concept": 1,
-    "MCQ-FAR-00119.mcq-steps": 1
+    "MCQ-FAR-00119.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "7eaf6c31c077",
   "answers": [
     {
-      "id": "MCQ-AUD-00471.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00471.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Investigate the difference in record counts before relying on the extract.\" The auditor reconciles both the dollar total and the record count. Here 19,000 - 18,996 = 4 records are missing.\n\n**Rely on the extract, because its dollar total agrees with the general ledger.** Missing records can net to zero, such as a payment and its reversal, so the total can still agree.\n\n**Rely on the extract, because four records are too few to matter.** Any count difference is investigated. Those four could be the duplicates being sought.\n\n**Rely on the extract after obtaining management's representation that it is complete.** A representation does not explain why the counts differ, which the auditor must find out.\n\n**Investigate the difference in record counts before relying on the extract.** This is the answer. Until the auditor knows why records differ, it cannot call the extract complete.",
+      "text": "The answer is \"Investigate the difference in record counts before relying on the extract.\" The auditor reconciles an extract to control totals in the source system, both the dollar total and the record count, and investigates any difference, however small. The extract has 18,996 records against the system's 19,000, so 19,000 - 18,996 = 4 records are unaccounted for.\n\n**Rely on the extract, because its dollar total agrees with the general ledger.** Agreement in total does not show that every record was extracted. Missing records can net to zero, such as a payment and its reversal, or be offset by others. That is why the record count is compared too.\n\n**Rely on the extract, because four records are too few to matter.** A record count difference is investigated however small it is. The test is a search for duplicate payments, and four missing disbursements could be the very duplicates or unusual payments it is meant to find.\n\n**Rely on the extract after obtaining management's representation that it is complete.** A representation does not explain the difference. The auditor needs to find out why the counts disagree, not to be told that they should not.\n\n**Investigate the difference in record counts before relying on the extract.** This is the answer. A count that does not agree with the source system means the extraction dropped or added records. Until the auditor knows why, it cannot conclude that the extract is complete.\n\nPerformance materiality of $300,000 is there to distract. It helps the auditor plan the extent of testing; it is not a threshold below which an unexplained gap in the data can be ignored.",
       "followups": [
         "How could four missing records leave the total unchanged?",
         "What would a hash total add to this reconciliation?",
         "What if the extract had four extra records instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00471.mcq-concept.v2",
+      "id": "MCQ-AUD-00471.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the auditor pulls data from a system, the first question is whether everything came across. It reconciles the extract's **dollar total** to the general ledger and its **record count** to the source system, and investigates any difference, however small.\n\nThe two catch different problems, since missing records can net to zero without changing the total. Kodiak's totals agree at $41,250,000, but the count is 4 short. Performance materiality does not excuse it, because the question is whether the data are complete. See [Reconciling to Control Totals](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciling-to-control-totals).",
+      "text": "This question tests **reconciling an extract to control totals**, the check that the extraction neither dropped nor added records.\n\nThe idea in plain English: when the auditor pulls data out of a system to analyze it, the first question is whether everything came across. Two control totals answer it together:\n\n- The extract's **dollar total** compared with the general ledger or trial balance.\n- The extract's **record count** compared with the source system's count.\n\nThe auditor investigates any difference, however small. The two totals catch different problems. A dollar total can agree even when records are missing, if the missing records net to zero or are offset by others. A record count catches that.\n\n| Control total | Kodiak's extract | Source | Agrees? |\n|---|---|---|---|\n| Dollar total | $41,250,000 | $41,250,000 in the general ledger | Yes |\n| Record count | 18,996 | 19,000 in the accounting system | No, 4 records missing |\n\nSo the dollar total gives some evidence the extract is complete, and the record count takes it away. Four missing records with no change in total could mean records that net to zero, such as payments and their reversals, dropped out of the extraction. Whatever they are, they belong to the population the duplicate payment search needs. Performance materiality does not change the rule, because the question is whether the data are complete, not whether a known misstatement is large.\n\nSo the auditor investigates the difference before relying on the extract. See [Reconciling to Control Totals](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciling-to-control-totals).",
       "followups": [
         "Do agreeing control totals prove each record is accurate?",
         "What finer completeness tests go beyond record counts?",
         "Why validate the extract before running the duplicate test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00471.mcq-explain-choices": 2,
-    "MCQ-AUD-00471.mcq-concept": 2,
+    "MCQ-AUD-00471.mcq-explain-choices": 3,
+    "MCQ-AUD-00471.mcq-concept": 3,
     "MCQ-AUD-00471.mcq-remember": 1
   }
 }

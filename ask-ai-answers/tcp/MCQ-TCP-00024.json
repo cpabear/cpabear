@@ -3,45 +3,45 @@
   "hash": "f5005a71c247",
   "answers": [
     {
-      "id": "MCQ-TCP-00024.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00024.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $151,506. Drew excludes $132,900 of foreign earned income plus a housing amount of $18,606.\n\n**$151,506.** This is the answer. Housing costs count only up to 30% × $132,900 = $39,870. The base amount is 16% × $132,900 = $21,264, so the housing exclusion is $39,870 - $21,264 = $18,606. Adding $132,900 gives $151,506.\n\n**$156,636.** This subtracts the base amount from all $45,000 of rent and utilities. The 30% limit applies first.\n\n**$172,770.** This adds the whole $39,870 limit to $132,900 without subtracting the base amount.\n\n**$177,900.** This excludes all $45,000. Only costs above the base amount and within the limit qualify.",
+      "text": "The answer is $151,506. Drew excludes the full $132,900 of foreign earned income plus a housing amount of $18,606, the most a city without a higher limit allows for 2026.\n\n**$151,506.** This is the answer. The base amount is 16% × $132,900 = $21,264, and housing expenses count only up to 30% × $132,900 = $39,870. Drew's $45,000 is capped at $39,870, so the housing exclusion is $39,870 - $21,264 = $18,606. The FEIE is the lesser of $132,900 or $200,000 - $18,606 = $181,394, so the full $132,900 applies. Total: $132,900 + $18,606 = $151,506.\n\n**$156,636.** This subtracts the base amount from all $45,000 of expenses: $45,000 - $21,264 = $23,736, plus $132,900. The 30% limit caps the expenses taken into account before the base amount comes off.\n\n**$172,770.** This excludes expenses up to the $39,870 limit without subtracting the base amount: $132,900 + $39,870. Only housing expenses above the base amount, 16% of the maximum exclusion, can be excluded.\n\n**$177,900.** This excludes all $45,000 of housing costs: $132,900 + $45,000. Only expenses above the base amount, and only up to the limit, qualify.\n\nDrew's $200,000 salary matters only to confirm that foreign earned income minus the housing exclusion still exceeds $132,900. The other $200,000 - $151,506 = $48,494 is taxed at the rates that would apply if the excluded amounts were still included.",
       "followups": [
         "What if Drew's city had a higher IRS limit?",
         "What if Drew were self-employed instead?",
         "Which housing costs count toward the housing amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00024.mcq-concept.v2",
+      "id": "MCQ-TCP-00024.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A taxpayer who qualifies for the foreign earned income exclusion can also exclude reasonable housing costs, but only between a floor and a cap. Both are percentages of the maximum exclusion:\n\n- **Base amount:** 16%. Only costs above it count.\n- **Limit:** 30%, unless the IRS raises it for the city.\n\nCap the costs first, then subtract the base. The housing exclusion is figured before the earned income exclusion. That second exclusion cannot exceed earned income minus the housing amount. Drew's $200,000 salary leaves room for the full $132,900.\n\nSee [The Foreign Housing Exclusion](/tcp/individual-compliance-and-tax-planning/#the-foreign-housing-exclusion).",
+      "text": "This question tests the foreign housing exclusion and how it fits with the foreign earned income exclusion.\n\nThe idea: housing abroad often costs more than at home, so §911 lets a taxpayer who qualifies for the FEIE also exclude reasonable housing costs, but only the part above a normal amount, and only up to a cap. Both figures are percentages of the maximum foreign earned income exclusion.\n\nThe rules for a full qualifying year:\n\n1. **Base amount:** 16% of the maximum exclusion. Only expenses above it count.\n2. **Limit:** expenses count only up to 30% of the maximum exclusion, unless the IRS has raised the limit for the city.\n3. **Order:** cap the expenses at the limit first, then subtract the base amount. The housing exclusion is figured before the FEIE, and the FEIE is then limited to foreign earned income minus the housing exclusion.\n\n| Drew, 2026 | Amount |\n|---|---:|\n| Housing expenses | $45,000 |\n| Capped at 30% × $132,900 | $39,870 |\n| Less base amount, 16% × $132,900 | (21,264) |\n| Housing exclusion | $18,606 |\n| FEIE, lesser of $132,900 or $200,000 - $18,606 | 132,900 |\n| Total excluded | $151,506 |\n\nThat is why the answer is $151,506. In a city without a higher limit, $18,606 is the most anyone can exclude for housing for 2026. See [The Foreign Housing Exclusion](/tcp/individual-compliance-and-tax-planning/#the-foreign-housing-exclusion).",
       "followups": [
         "How are the base amount and limit prorated?",
         "Does the stacking rule cover the housing exclusion?",
         "Why is the housing exclusion figured before the FEIE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00024.mcq-steps.v1",
+      "id": "MCQ-TCP-00024.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Base amount.** 16% × $132,900 = $21,264.\n2. **Limit on expenses.** 30% × $132,900 = $39,870.\n3. **Cap Drew's expenses.** $45,000 is over $39,870, so use $39,870.\n4. **Housing exclusion.** $39,870 - $21,264 = $18,606.\n5. **FEIE.** The lesser of $132,900 or $200,000 - $18,606 = $181,394, so $132,900.\n6. **Total.** $132,900 + $18,606 = $151,506.\n\nAnswer: $151,506.\n\nCap the expenses first, then subtract the base amount. Reversing the order gives $156,636, one of the wrong choices.",
+      "text": "1. **Base amount.** Everyone has some housing cost, so only expenses above 16% of the maximum exclusion can be excluded: $132,900 × 16% = $21,264.\n2. **Limit on expenses.** Expenses count only up to 30% of the maximum: $132,900 × 30% = $39,870. The IRS has not raised the limit for this city, so Drew's $45,000 is cut to $39,870.\n3. **Housing exclusion.** The limit comes before the base amount: $39,870 - $21,264 = $18,606.\n4. **Earned income exclusion.** It cannot exceed the salary left after the housing exclusion: $200,000 - $18,606 = $181,394. That is more than the maximum, so Drew gets the full $132,900.\n5. **Total.** $132,900 + $18,606 = **$151,506**.\n\nThe most common slip is to subtract the base amount from all $45,000 of expenses, which gives $156,636. Forgetting the base amount gives $172,770, and forgetting the limit as well gives $177,900.",
       "followups": [
         "What if Drew's housing costs were only $20,000?",
         "What if Drew's salary were only $140,000?",
         "Can Drew credit foreign tax on the excluded salary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00024.mcq-explain-choices": 2,
-    "MCQ-TCP-00024.mcq-concept": 2,
-    "MCQ-TCP-00024.mcq-steps": 1
+    "MCQ-TCP-00024.mcq-explain-choices": 3,
+    "MCQ-TCP-00024.mcq-concept": 3,
+    "MCQ-TCP-00024.mcq-steps": 2
   }
 }

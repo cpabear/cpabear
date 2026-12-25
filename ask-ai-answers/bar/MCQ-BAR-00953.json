@@ -3,33 +3,33 @@
   "hash": "5c0ab1ef40c1",
   "answers": [
     {
-      "id": "MCQ-BAR-00953.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00953.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the shopping mall that yields 45% of sales tax revenue, whose owner has announced it will close in six months.\n\n**One shopping mall yields 45% of sales tax revenue, and its owner has announced it will close in six months.** This is the answer. The county depends heavily on the mall, and the closing is due within 12 months.\n\n**A state cap limits property tax rates, but the county's rates are far below the cap and are expected to stay there.** The cap is a limit, but no likely event would trigger harm.\n\n**The county buys all of its electricity from one utility, which has signed a ten-year contract at fixed prices.** This is a concentration, but nothing is expected to disrupt it.\n\n**An employer that provides 2% of the county's property tax base has announced it will close its plant next year.** An event is coming, but 2% is no significant concentration.",
+      "text": "The answer is the shopping mall that yields 45% of sales tax revenue, whose owner has announced it will close in six months. GASB 102 requires disclosure only when three conditions are met: the government knows of the concentration or constraint before the statements are issued, it makes the government vulnerable to the risk of a substantial impact, and an associated event that could cause that impact has occurred, has begun, or is more likely than not to begin within 12 months of the date the statements are issued.\n\n**One shopping mall yields 45% of sales tax revenue, and its owner has announced it will close in six months.** This is the answer. Sales taxes provide half of the county's general revenues, and one mall provides 45% of those, a concentration in a significant revenue source. Losing it would have a substantial impact, and the closing is expected within 12 months.\n\n**A state cap limits property tax rates, but the county's rates are far below the cap and are expected to stay there.** The cap is a constraint imposed by an outside party, but no event that could cause a substantial impact has occurred or is likely to begin within 12 months, so no disclosure is required.\n\n**The county buys all of its electricity from one utility, which has signed a ten-year contract at fixed prices.** Reliance on one supplier is a concentration in an outflow, but nothing has happened, and nothing is expected within 12 months, that could cause a substantial impact.\n\n**An employer that provides 2% of the county's property tax base has announced it will close its plant next year.** The closing is an event, but an employer that provides 2% of the tax base is not a concentration, and losing it would not have a substantial impact on the county.\n\nEach wrong choice fails at least one condition. Only the mall meets all three.",
       "followups": [
         "What must the notes say about the mall's closing?",
         "What if the employer provided 30% of the tax base?",
         "Who can impose a constraint under GASB 102?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00953.mcq-concept.v2",
+      "id": "MCQ-BAR-00953.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **concentration** is a lack of diversity in a significant inflow or outflow, such as one major revenue source. A **constraint** is a limit set by an outside party or the government's highest decision-making authority.\n\nGASB 102 requires disclosure only if all hold:\n\n1. The government knows of it before the statements are issued.\n2. It makes the government vulnerable to a substantial impact.\n3. An event that could cause that impact has occurred, begun, or is more likely than not to begin within 12 months of the issue date.\n\nThe note describes the risk, the event, and actions taken to reduce it.\n\nSee [Other Required Disclosures](/bar/governmental-financial-statements/notes-to-financial-statements#other-required-disclosures).",
+      "text": "This question tests the **GASB 102** disclosure of concentrations and constraints.\n\nThe idea: some risks are invisible in the statements until they strike. A county that depends on one mall for much of its sales tax looks healthy right up until the mall closes. GASB 102 asks a government to warn readers about such a risk, but only when the risk is significant and something that could set it off is already in motion.\n\nThe rule: a **concentration** is a lack of diversity in a significant inflow or outflow of resources, such as reliance on one employer or one revenue source. A **constraint** is a limit imposed by an outside party or by the government's highest decision-making authority, such as a tax cap. Disclosure is required when the government knows of it before the statements are issued, it makes the government vulnerable to the risk of a substantial impact, and an event that could cause that impact has occurred, has begun, or is more likely than not to begin within 12 months of the date the statements are issued.\n\n| Situation | Concentration or constraint? | Event within 12 months that could cause a substantial impact? |\n|---|---|---|\n| Mall, 45% of sales tax | Concentration | Yes: the closing in six months |\n| Property tax cap | Constraint | No: rates far below the cap |\n| One utility, ten-year contract | Concentration | No: nothing has happened or is expected |\n| Employer, 2% of the tax base | No: not significant | A closing, but no substantial impact |\n\nThe notes then describe the concentration or constraint, the event, and the actions the government has taken to reduce the risk: here, the mall, its closing, and the county's response. See [Other Required Disclosures](/bar/governmental-financial-statements/notes-to-financial-statements#other-required-disclosures).",
       "followups": [
         "Can reliance on one supplier ever require disclosure?",
         "Can a concentration be in an outflow of resources?",
         "From when is the 12-month window measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00953.mcq-explain-choices": 2,
-    "MCQ-BAR-00953.mcq-concept": 2,
+    "MCQ-BAR-00953.mcq-explain-choices": 3,
+    "MCQ-BAR-00953.mcq-concept": 3,
     "MCQ-BAR-00953.mcq-remember": 1
   }
 }

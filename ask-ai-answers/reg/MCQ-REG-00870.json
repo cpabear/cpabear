@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00870.mcq-steps.v1",
+      "id": "MCQ-REG-00870.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the right value for owned property.** Original cost, not net book value: $2,000,000 in State X and $6,000,000 everywhere.\n2. **Value the rented property.** 8 × annual rent: 8 × $100,000 = $800,000 in State X, and 8 × $250,000 = $2,000,000 everywhere.\n3. **Add to get the numerator.** $2,000,000 + $800,000 = $2,800,000.\n4. **Add to get the denominator.** $6,000,000 + $2,000,000 = $8,000,000.\n5. **Divide.** $2,800,000 ÷ $8,000,000 = 35.0%.\n\nThe answer is 35.0%.\n\nOn the exam, remember the two adjustments together: owned property at original cost, rented property at 8 times rent. Each wrong choice here skips one of them.",
+      "text": "1. **Owned property.** UDITPA values it at original cost, so depreciation does not change the factor: $2,000,000 in State X and $6,000,000 everywhere. The net book values stay out.\n2. **Rented property.** One year's rent is far less than what the property is worth. UDITPA turns rent into a value by multiplying it by 8: 8 × $100,000 = $800,000 in State X, and 8 × $250,000 = $2,000,000 everywhere.\n3. **State X property.** This is the numerator: $2,000,000 + $800,000 = $2,800,000.\n4. **Property everywhere.** This is the denominator, and it includes State X: $6,000,000 + $2,000,000 = $8,000,000.\n5. **Property factor.** $2,800,000 ÷ $8,000,000 = **35.0%**.\n\nThe most common slip is to add the rent itself instead of 8 times the rent: $2,100,000 ÷ $6,250,000 = 33.6%. Using net book value for the owned property gives 40.0%.",
       "followups": [
         "What if State X rent were $150,000?",
-        "What if State X owned property cost $3,000,000?",
-        "What if Polar's rent everywhere were $500,000?"
+        "How does this factor enter the apportionment formula?",
+        "Would property matter under a single sales factor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00870.mcq-explain-choices": 1,
     "MCQ-REG-00870.mcq-concept": 1,
-    "MCQ-REG-00870.mcq-steps": 1
+    "MCQ-REG-00870.mcq-steps": 2
   }
 }

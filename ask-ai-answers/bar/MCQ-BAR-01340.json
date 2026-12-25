@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01340.mcq-steps.v1",
+      "id": "MCQ-BAR-01340.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the missing index.** The four indexes sum to 4.00: 4.00 - (0.90 + 1.20 + 1.30) = 4.00 - 3.40 = 0.60.\n2. **Project Year 2 sales.** $5,000,000 × 1.20 = $6,000,000.\n3. **Find the average quarter.** $6,000,000 ÷ 4 = $1,500,000.\n4. **Seasonalize.** $1,500,000 × 0.60 = $900,000.\n5. **Check.** $1,350,000 + $1,800,000 + $1,950,000 + $900,000 = $6,000,000.\n\nPolar should forecast $900,000 for the fourth quarter. On the exam, multiply to put a season into a forecast and divide to take it out of actual results.",
+      "text": "1. **Missing index.** Each index compares a quarter with the average quarter, so the four average 1.00 and add up to 4.00: 4.00 - (0.90 + 1.20 + 1.30) = 0.60.\n2. **Year 2 sales.** $5,000,000 × 1.20 = $6,000,000.\n3. **Average quarter.** $6,000,000 ÷ 4 = $1,500,000.\n4. **Fourth quarter.** An index of 0.60 means the quarter runs 40% below average, so multiply: $1,500,000 × 0.60 = **$900,000**.\n5. **Check.** All four quarters should add back to the year: $1,350,000 + $1,800,000 + $1,950,000 + $900,000 = $6,000,000.\n\nThe most common slip is to apply the index to Year 1's average quarter, $1,250,000, which leaves out the growth and gives $750,000. Dividing by the index gives $2,500,000, far too much for the slowest quarter of the year.",
       "followups": [
-        "What is Polar's second-quarter forecast for Year 2?",
+        "What if the first-quarter index were 1.00?",
         "How would the answer change with 10% growth?",
-        "What annual rate would $1,950,000 of third-quarter sales imply?"
+        "What annual rate would $2,080,000 of third-quarter sales imply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01340.mcq-explain-choices": 1,
     "MCQ-BAR-01340.mcq-concept": 1,
-    "MCQ-BAR-01340.mcq-steps": 1
+    "MCQ-BAR-01340.mcq-steps": 2
   }
 }

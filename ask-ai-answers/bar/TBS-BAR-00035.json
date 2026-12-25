@@ -3,45 +3,45 @@
   "hash": "df03da5a0a19",
   "answers": [
     {
-      "id": "TBS-BAR-00035.tbs-concept.v1",
+      "id": "TBS-BAR-00035.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A defined benefit plan reports its own assets and their changes on the accrual basis. The benefits it owes are reported separately, not as a liability.\n\n- **Trade date.** Record investment purchases and sales when they are made, with a receivable or payable until settlement.\n- **Contributions receivable.** Include only amounts due by legal or contractual requirement or a formal commitment at year-end.\n- **Accruals.** Income and expenses count when earned or incurred, not when cash moves.\n- **Accumulated benefits.** Show them in a separate statement, combined statements, or the notes.\n\nThornbury's documents mix cash, settlement-date, and after-year-end facts that need sorting. See [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
+      "text": "A pension plan is an entity of its own, separate from the company that sponsors it. Its statements answer one question for the people who depend on it: are there enough assets to pay the benefits? So the plan reports what it holds and is owed, on the accrual basis, and shows how that amount changed during the year.\n\n- **Investments.** They are at fair value, and trades count on the trade date, when the plan takes on or gives up the risk. Until a trade settles, the plan has a receivable for what it sold or a payable for what it bought. Settlement-date accounting is allowed only if fair value has not changed significantly since the trade and the trades do not significantly affect the mix of assets.\n- **Contributions receivable.** The employer must owe the money at the reporting date, under a legal or contractual requirement or a formal commitment such as a board resolution. The sponsor's pension cost is an expense, not a promise to pay the plan.\n- **Income and expenses.** These belong to the year they are earned or incurred. Cash has to be adjusted for the accruals at both ends of the year.\n- **Net appreciation.** One line combines the change in value of investments sold during the year with that of investments still held.\n- **Accumulated plan benefits.** This is an actuarial estimate of future benefits earned to date. A defined benefit plan must report it. The net asset statement covers what the plan holds and owes today, so ask where an estimate of the future fits.\n\nFor Thornbury, check the date behind every amount: when a trade was made, when a commitment was given, and which year a cash payment was for. See [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
       "followups": [
-        "What counts as a formal commitment to contribute?",
-        "Why do plans use trade-date accounting?",
-        "How does a defined contribution plan differ?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00035.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Investments (first table, B2).** A plan records trades on the trade date, but the custodian uses the settlement date. Take out the $400,000 of bonds sold and add the $250,000 of stocks bought: $25,100,000 - $400,000 + $250,000 = $24,950,000.\n2. **Contribution receivable (B3).** The board formally approved $750,000 for Year 2 in December, so it is receivable. The Year 3 schedule and pension cost are not.\n3. **Pending trades (B4, B8).** The bond sale creates a $400,000 receivable, and the stock purchase a $250,000 payable.\n4. **Net assets (B9).** Assets, including accrued income and cash, total $24,950,000 + $750,000 + $400,000 + $110,000 + $85,000 = $26,295,000. Liabilities are the accrued expenses and the amount due to the broker: $110,000 + $250,000 = $360,000. Net assets are $26,295,000 - $360,000 = $25,935,000.\n5. **Interest and dividends (second table, B2).** Start with the cash received, add the year-end accrual, and remove last year's: $960,000 + $110,000 - $90,000 = $980,000.\n6. **Appreciation (B3).** Combine the changes on investments sold and still held: $310,000 + $1,180,000 - $245,000 = $1,245,000.\n7. **Employer contributions (B4).** Count Year 2 amounts only: $1,050,000 + $750,000 = $1,800,000. The February receipt was for Year 1.\n8. **Administrative expenses (B7).** Take the fees paid, add what is still owed, and remove last year's balance: $200,000 + $110,000 - $100,000 = $210,000.\n9. **Actuarial figure (third table, B2).** Report the $23,600,000 as a separate statement, combined with the net asset statements, or in the notes. It does not reduce net assets.",
-      "followups": [
-        "How do I check that the two statements agree?",
-        "Why don't the pending trades change net appreciation?",
-        "Is the plan overfunded or underfunded?"
+        "Must a pension plan present a statement of cash flows?",
+        "What else can show a formal commitment to contribute?",
+        "Who bears the investment risk in a defined benefit plan?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00035.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Custodian's Year-End Statement.** Holdings are on a settlement-date basis, so decide how each pending trade affects investments, receivables, and payables. The investment results feed net appreciation in the second table.\n\n**Trustee Cash Activity.** These are cash amounts. For interest, expenses, and employer contributions, check which year each amount belongs to and adjust for accruals. The participant contributions and benefits paid are already entered.\n\n**Memo from Benefits Administrator.** Use the year-end and prior-year accruals to convert cash to accrual. For contributions, decide which board actions create a receivable at December 31. The actuary's figure is for the third table. Thornbury's pension cost is the sponsor's figure, so decide whether it belongs anywhere.",
+      "id": "TBS-BAR-00035.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Investments (first table, B2).** The custodian's list is on the settlement date, and both pending trades significantly changed the plan's mix, so convert to the trade date. Take out the bonds sold on December 30 and add the stocks bought on December 29: $25,100,000 - $400,000 + $250,000 = **$24,950,000**.\n2. **Employer contributions receivable (B3).** The administrator's memo says the board approved $750,000 for Year 2 on December 12. That is a formal commitment before year-end: **$750,000**. The $1,100,000 schedule was approved in January for Year 3, and the $1,950,000 pension cost is the sponsor's expense.\n3. **Pending trades (B4 and B8).** The bonds sold become a receivable from the broker, **$400,000**. The stocks bought come with a payable for their price, **$250,000**.\n4. **Net assets (B9).** Assets: $24,950,000 + $750,000 + $400,000 + $110,000 + $85,000 = $26,295,000. Liabilities: $110,000 + $250,000 = $360,000. Net assets: $26,295,000 - $360,000 = **$25,935,000**.\n5. **Interest and dividends (second table, B2).** Start with the $960,000 the trustee received, add what was accrued at the end of Year 2, and remove last year's accrual, which was income of Year 1: $960,000 + $110,000 - $90,000 = **$980,000**.\n6. **Net appreciation (B3).** From the custodian's investment results, combine sold and held: $310,000 + $1,180,000 - $245,000 = **$1,245,000**. Leaving out the $310,000 because those investments are gone would miss part of the year's return.\n7. **Employer contributions (B4).** Count what was for Year 2: $1,050,000 + $750,000 = **$1,800,000**. The $600,000 received in February was the Year 1 contribution, already a receivable in last year's net assets.\n8. **Administrative expenses (B7).** Add the fees still owed and remove last year's: $200,000 + $110,000 - $100,000 = **$210,000**.\n9. **Check.** Additions are $980,000 + $1,245,000 + $1,800,000 + $420,000 = $4,445,000, and deductions are $2,300,000 + $210,000 = $2,510,000. Then $24,000,000 + $4,445,000 - $2,510,000 = $25,935,000, which agrees with step 4.\n10. **The actuary's figure (third table, B2).** Choose **As a separate statement, combined with the net asset statements, or in the notes, without reducing net assets**. The $23,600,000 is an estimate of future benefits, which a reader compares with net assets. Deducting it would hide what the plan has.",
       "followups": [
-        "How is interest income measured on the accrual basis?",
-        "What is net appreciation in fair value?",
-        "Which amounts belong in contributions receivable?"
+        "What if the board had approved the $750,000 after year-end?",
+        "What if the pending trades had been insignificant?",
+        "What if the benefit figure were dated January 1, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00035.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Custodian's Year-End Statement.** This is for the investments, the two broker balances, and net appreciation.\n\n- **The holdings.** Read the words \"settlement-date basis\" in the heading before you use the total. Fair value is the right measure for every line, including the real estate fund.\n- **Trades pending.** For each trade, ask whether the securities are in the list now, whether they should be, and what the plan owes or is owed until settlement. The last sentence of the paragraph tells you whether the plan may leave its custodian's basis as it is.\n- **Investment results.** There are three amounts, one with a minus sign. Decide which of them belong in the single line for net appreciation.\n\n**Trustee Cash Activity.** This is for the second table. It shows cash only, so ask of each line which year it was earned or incurred in.\n\n- **Employer contributions.** Two lines appear, for different years. Compare the earlier one with what last year's net assets already included.\n- **Interest and dividends, and administrative expenses.** Each needs the accruals from the memo.\n- **Participant contributions and benefits paid.** These are already filled in.\n\n**Memo from Benefits Administrator.** This supplies the accruals and settles which contributions count.\n\n- **The balances at the end of Year 1.** You need them to take last year's amounts out of this year's cash.\n- **The balances at the end of Year 2.** Three are already in the first table. Two of them also serve the second table.\n- **The two board approvals.** Compare the date of each, and the year it was for, with December 31, Year 2.\n- **Net periodic pension cost.** Ask whose expense it is before you use it.\n- **The actuary's figure.** It is for the last question. The split between vested and nonvested changes no answer.",
+      "followups": [
+        "How are investments at net asset value shown in the hierarchy?",
+        "What changes accumulated plan benefits from year to year?",
+        "Which statements must a defined benefit plan present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00035.tbs-concept": 1,
-    "TBS-BAR-00035.tbs-steps": 2,
-    "TBS-BAR-00035.tbs-exhibits": 1
+    "TBS-BAR-00035.tbs-concept": 2,
+    "TBS-BAR-00035.tbs-steps": 3,
+    "TBS-BAR-00035.tbs-exhibits": 2
   }
 }

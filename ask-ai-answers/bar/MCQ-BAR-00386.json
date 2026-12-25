@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00386.mcq-concept.v2",
+      "id": "MCQ-BAR-00386.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An early-payment discount pays only when the savings from faster collection exceed the discounts taken. Customers who pay early take the discount, and the company gets its cash sooner.\n\n- **Carrying cost saved:** drop in receivables × variable cost ratio × required return.\n- **Bad debts saved:** old bad debts less new.\n- **Discount cost:** discount % × share of sales taking it × sales.\n\nWeight DSO by the share paying each way. Here the savings fall short of the discounts. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "text": "This question tests how to judge an early-payment discount: it pays only when what the company saves from faster collection exceeds the discounts customers take.\n\nA discount speeds up collections from the customers who take it. That shrinks receivables, freeing money that would otherwise cost the required return, and quicker payers tend to default less. Against those savings, the company gives up the discount on every sale paid within the discount period.\n\nBecause sales do not change, the analysis has three lines:\n\n- **Carrying cost saved:** the drop in receivables × the variable cost ratio × the required return.\n- **Bad debts saved:** current bad debts less new bad debts.\n- **Cost of discounts:** discount % × the share of sales that takes it × sales.\n\nDSO falls from 50 days to a weighted 0.5 × 10 + 0.5 × 50 = 30 days, and at $40,000 of sales a day, receivables drop by 20 × $40,000 = $800,000.\n\n| Item | Amount |\n|---|---:|\n| Carrying cost saved ($800,000 × 70% × 12%) | $67,200 |\n| Bad debts saved ($175,200 - $131,400) | 43,800 |\n| Cost of discounts (2% × 50% × $14,600,000) | (146,000) |\n| Change in pretax income | ($35,000) |\n\nThe new terms would free $800,000 of cash, but the savings fall $35,000 short of the discounts, so pretax income would fall. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
       "followups": [
         "What if 70% of sales took the discount?",
         "What does skipping 2/10, net 45 cost a customer?",
         "Why would the discount lower bad debts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00386.mcq-steps.v2",
+      "id": "MCQ-BAR-00386.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Sales per day:** $14,600,000 ÷ 365 = $40,000.\n2. **New days sales outstanding:** half on day 10, half on day 50, is 0.5 × 10 + 0.5 × 50 = 30 days.\n3. **Fall in receivables:** (50 - 30) days × $40,000 = $800,000.\n4. **Carrying cost saved:** $800,000 × 70% × 12% = $67,200.\n5. **Bad debts saved:** (1.2% - 0.9%) × $14,600,000 = $43,800.\n6. **Discounts given:** 2% × 50% × $14,600,000 = $146,000.\n7. **Net:** $67,200 + $43,800 - $146,000 = **-$35,000**.",
+      "text": "1. **Daily sales.** $14,600,000 ÷ 365 = $40,000.\n2. **New DSO.** Half pay on day 10 and half on day 50: 0.5 × 10 + 0.5 × 50 = 30 days.\n3. **Change in receivables.** Now: 50 × $40,000 = $2,000,000. After: 30 × $40,000 = $1,200,000. Decrease: $800,000.\n4. **Carrying cost saved.** $800,000 × 70% = $560,000 of investment, and $560,000 × 12% = $67,200.\n5. **Bad debts saved.** 1.2% × $14,600,000 = $175,200, and 0.9% × $14,600,000 = $131,400. Saving: $43,800.\n6. **Cost of discounts.** 2% × 50% × $14,600,000 = $146,000.\n7. **Net.** $67,200 + $43,800 - $146,000 = -$35,000.\n\nThe answer is ($35,000), a decrease in pretax income.\n\nOn the exam, apply the discount only to the share of sales that takes it, and weight DSO by the share of sales in each payment pattern.",
       "followups": [
         "What if customers took the discount but paid late?",
         "How would a 1% discount change the result?",
         "Why use 70% of the drop in receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00386.mcq-explain-choices": 1,
-    "MCQ-BAR-00386.mcq-concept": 2,
-    "MCQ-BAR-00386.mcq-steps": 2
+    "MCQ-BAR-00386.mcq-concept": 3,
+    "MCQ-BAR-00386.mcq-steps": 3
   }
 }

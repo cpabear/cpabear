@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00103.mcq-concept.v2",
+      "id": "MCQ-FAR-00103.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Investments and funds** hold long-term investments and money set aside for long-term purposes: equity method investments, held-to-maturity securities, AFS securities not expected to be sold within a year, sinking funds, and life insurance cash surrender value.\n\nAFS securities are classified by when management expects to sell them. Deferred tax assets are always noncurrent but go in other noncurrent assets. See [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
+      "text": "This question tests the makeup of investments and funds, one of the groups within noncurrent assets.\n\nNoncurrent assets are divided into investments and funds; property, plant, and equipment; intangible assets; and other noncurrent assets. Investments and funds hold long-term investments and money set aside for long-term purposes: equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance.\n\nTwo rules decide the harder items. An AFS debt security is current or noncurrent depending on when management expects to turn it into cash, not on its original term. And deferred tax assets are always noncurrent, but they go in other noncurrent assets, alongside long-term prepayments and operating lease right-of-use assets.\n\n| Item | Amount | Classification |\n|---|---:|---|\n| Equity method investment in Polar | $300,000 | Investments and funds |\n| Held-to-maturity bonds, Year 6 | 200,000 | Investments and funds |\n| Bond sinking fund | 80,000 | Investments and funds |\n| Cash surrender value of life insurance | 15,000 | Investments and funds |\n| AFS securities to be sold February, Year 3 | 50,000 | Current assets |\n| Trading securities | 40,000 | Current assets |\n| Deferred tax asset | 25,000 | Other noncurrent assets |\n\nInvestments and funds total $300,000 + $200,000 + $80,000 + $15,000 = $595,000. See [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
       "followups": [
         "Why is a sinking fund not a current asset?",
         "How is property, plant, and equipment presented?",
         "Are trading securities ever noncurrent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00103.mcq-steps.v2",
+      "id": "MCQ-FAR-00103.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Add the equity method investment and HTM bonds.** $300,000 + $200,000 = $500,000.\n2. **Add the sinking fund.** $500,000 + $80,000 = $580,000.\n3. **Add the cash surrender value.** $580,000 + $15,000 = **$595,000**.\n\nLeave out the AFS securities, current only because Bear will sell them in February, the trading securities (current), and the deferred tax asset (other noncurrent assets).",
+      "text": "1. **Recall what the group holds.** Investments and funds: equity method investments, held-to-maturity securities, AFS securities not expected to be sold within a year, sinking funds, and cash surrender value.\n2. **Include the equity method investment.** $300,000.\n3. **Include the held-to-maturity bonds.** They mature in Year 6: $300,000 + $200,000 = $500,000.\n4. **Include the sinking fund.** $500,000 + $80,000 = $580,000.\n5. **Include the cash surrender value.** $580,000 + $15,000 = $595,000.\n6. **Exclude the current items.** The AFS securities, $50,000, will be sold in February, Year 3, and the trading securities, $40,000, are held for short-term profit. Both are current assets.\n7. **Exclude the deferred tax asset.** It is noncurrent, but its $25,000 goes in other noncurrent assets.\n8. **Investments and funds: $595,000.**\n\nOn the exam, a question about one group of noncurrent assets tests two things: what is current, and which noncurrent group each remaining item belongs in.",
       "followups": [
         "What would Bear's current assets include from this list?",
         "Where would a patent or goodwill be reported?",
         "What is the cash surrender value of life insurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00103.mcq-explain-choices": 1,
-    "MCQ-FAR-00103.mcq-concept": 2,
-    "MCQ-FAR-00103.mcq-steps": 2
+    "MCQ-FAR-00103.mcq-concept": 3,
+    "MCQ-FAR-00103.mcq-steps": 3
   }
 }

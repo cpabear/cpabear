@@ -15,21 +15,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00444.mcq-concept.v3",
+      "id": "MCQ-TCP-00444.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A trust is **simple** for a year only if:\n\n1. Its instrument **requires** all accounting income to be distributed currently.\n2. It makes no charitable contributions.\n3. It distributes no corpus.\n\nOtherwise it is **complex**. The instrument controls: a trustee who may accumulate makes the trust complex even in a year everything is paid out. Gains or fees allocated to corpus break none of the tests.\n\nSo Bear and Kodiak are simple, Panda is a grantor trust, and Polar is complex. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
+      "text": "This question tests how a trust is classified for a year. The label matters because it decides which distribution rules apply. It usually goes with the exemption too: $300 for a trust that must distribute all of its income currently, and $100 for any other trust.\n\nA **simple trust** meets three conditions for the year:\n\n1. Its instrument **requires** all accounting income to be distributed currently.\n2. It makes **no charitable contributions**.\n3. It **distributes no corpus**.\n\nAny other trust is **complex**. Two points decide this question. First, the first condition reads the instrument, not the trustee's actions: a trustee who may accumulate makes the trust complex even in a year it pays out every dollar. Second, keeping capital gains in corpus or charging fees to corpus breaks none of the conditions, because gains allocated to corpus are not accounting income, and an expense charged to corpus is not a distribution of corpus.\n\n| Trust | Key fact | Result |\n|---|---|---|\n| Bear | Must pay out all income; fees partly charged to corpus | Simple |\n| Kodiak | Must pay out all income; gain kept in corpus | Simple |\n| Panda | Grantor may revoke | Grantor trust, taxed to the grantor |\n| Polar | Trustee may accumulate | Complex |\n\nPolar Trust is the only complex trust. See [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts).",
       "followups": [
         "Can Polar Trust ever be a simple trust?",
         "What happens to Panda Trust when its grantor dies?",
         "Do Bear Trust's fees charged to corpus still reduce DNI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00444.mcq-explain-choices": 2,
-    "MCQ-TCP-00444.mcq-concept": 3,
+    "MCQ-TCP-00444.mcq-concept": 4,
     "MCQ-TCP-00444.mcq-remember": 1
   }
 }

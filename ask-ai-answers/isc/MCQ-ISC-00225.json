@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00225.mcq-concept.v2",
+      "id": "MCQ-ISC-00225.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A query is processed in a different order from how it is written. `WHERE` filters rows first, and `ORDER BY` sorts what is left, near the very end.\n\n- `>=` includes the boundary value.\n- A comparison with NULL is unknown, so the row is dropped.\n- `ORDER BY` is ascending unless you write `DESC`.\n\nSo filter first, then sort the survivors: Panda, Polar, Grizzly. Panda is first.",
+      "text": "This question tests two things about reading a query: the filter runs before the sort, and a sort with no direction is ascending.\n\nA query is written in one order but processed in another. `WHERE` decides which rows are kept at step 2, and `ORDER BY` sorts what is left at the very end, step 7. So to find the first row, work out which rows survive the filter, then sort only those.\n\nThe rules that apply here:\n\n- `>=` includes the boundary, so a limit of exactly $30,000 passes.\n- A comparison with NULL is unknown, and `WHERE` keeps only rows whose condition is true, so a NULL limit is dropped.\n- `ORDER BY` sorts ascending (`ASC`) unless `DESC` is stated.\n- Sorting never adds or removes rows.\n\nApplied to Bear Co.'s Customers table:\n\n| Customer | CreditLimit | Passes `>= 30000`? |\n|---|---:|---|\n| Polar Inc. | $50,000 | Yes |\n| Grizzly Inc. | $60,000 | Yes |\n| Panda Industries | $30,000 | Yes, the boundary is included |\n| Kodiak Partners | $20,000 | No |\n| Sun Bear Sporting | NULL | No, the comparison is unknown |\n\nThe three survivors, sorted ascending, are Panda Industries ($30,000), Polar Inc. ($50,000), and Grizzly Inc. ($60,000). That is why Panda Industries is listed first. Notice too what the filter silently left out: Sun Bear Sporting, the one customer with no limit on file.",
       "followups": [
         "Where do NULLs land when a column is sorted?",
         "Why does WHERE drop a row with a NULL limit?",
         "What would change if the filter were > 30000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00225.mcq-explain-choices": 1,
-    "MCQ-ISC-00225.mcq-concept": 2,
+    "MCQ-ISC-00225.mcq-concept": 3,
     "MCQ-ISC-00225.mcq-remember": 1
   }
 }

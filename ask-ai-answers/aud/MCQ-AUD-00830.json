@@ -3,33 +3,33 @@
   "hash": "268cb8391236",
   "answers": [
     {
-      "id": "MCQ-AUD-00830.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00830.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to read the entire prospectus and pertinent parts of the filing. A registration statement speaks as of its effective date, so the auditor extends procedures to June 1.\n\n**Audit the first-quarter interim statements in the prospectus.** Reading interim statements is a subsequent events procedure, but the auditor is not required to audit them.\n\n**Send new confirmations of year-end receivable balances.** Confirmations test year-end balances, not events after the report date.\n\n**Audit Polar's transactions from March 5 through the effective date.** The extended work searches for events affecting the Year 1 statements. It is not an audit of the later period.\n\n**Read the entire prospectus and pertinent parts of the filing.** This is the answer. The auditor also inquires of and obtains written representations from responsible officers.",
+      "text": "The answer is to read the entire prospectus and pertinent parts of the filing. Because a registration statement speaks as of its effective date, the auditor extends its subsequent events procedures from March 5 to June 1, and for a Securities Act filing those procedures include reading the entire prospectus and other pertinent portions of the registration statement.\n\n**Audit the first-quarter interim statements in the prospectus.** Reading the latest interim statements is a subsequent events procedure, and the auditor does read them. But reading is not auditing. The auditor's report covers the Year 1 statements, and it is not required to audit the first quarter of Year 2.\n\n**Send new confirmations of year-end receivable balances.** Confirmations test year-end balances, which the audit already covered. They are not designed to find events after the report date, so they add nothing to the search the registration statement requires.\n\n**Audit Polar's transactions from March 5 through the effective date.** The auditor extends its subsequent events procedures to the effective date. That is a search for events that affect the audited statements or should be disclosed: inquiries, reading minutes and interim statements, and the like. It is not an audit of the later period.\n\n**Read the entire prospectus and pertinent parts of the filing.** This is the answer. At or near the effective date, the auditor performs the usual subsequent events procedures and also reads the entire prospectus and other pertinent portions of the registration statement, and it inquires of, and obtains written representations from, officers responsible for financial and accounting matters.",
       "followups": [
         "Why does the auditor read the whole prospectus?",
         "What do the officers' representations cover?",
         "What if the effective date is delayed past June 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00830.mcq-concept.v2",
+      "id": "MCQ-AUD-00830.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Securities Act registration statement speaks as of its effective date, and the auditor can be liable for statements misleading as of then unless it made a \"reasonable investigation.\" So it extends subsequent events procedures to that date, or as close as practicable. At or near the date, it:\n\n- performs the usual procedures, such as inquiry and reading minutes and interim statements;\n- reads the entire prospectus and pertinent parts of the filing; and\n- obtains written representations from responsible officers.\n\nThis is a search for events affecting the audited Year 1 statements, not a new audit. So reading the prospectus belongs, while auditing later periods or reconfirming balances does not.\n\nSee [Registration Statements Under the Securities Act of 1933](/aud/completing-the-audit-and-reporting/subsequent-events#registration-statements-under-the-securities-act-of-1933).",
+      "text": "This question tests what the auditor does when its report appears in a Securities Act registration statement.\n\nIn an ordinary audit, the report date ends the search for subsequent events. A registration statement under the Securities Act of 1933 speaks as of its effective date instead, and the auditor can be liable for misleading statements as of that date unless it made a \"reasonable investigation.\" So the auditor extends its subsequent events procedures to the effective date, or as close to it as is reasonable and practicable. The work is sometimes called an S-1 review.\n\nAt or near the effective date, the auditor:\n\n- performs the usual subsequent events procedures: inquiring of management, reading minutes, and reading the latest interim statements;\n- reads the entire prospectus and other pertinent portions of the registration statement; and\n- inquires of, and obtains written representations from, officers responsible for financial and accounting matters about events that have a material effect on the audited statements or should be disclosed.\n\nThe key word is \"subsequent events.\" The extended work is a search for events that would require adjustment of, or disclosure in, the audited Year 1 statements. It is not a new audit: the auditor does not audit the first-quarter statements, audit the transactions after March 5, or retest year-end balances with new confirmations.\n\nFor Polar, the auditor's work runs from March 5 to June 1, and the procedure among the four that belongs to it is reading the entire prospectus and pertinent parts of the filing. See [Registration Statements Under the Securities Act of 1933](/aud/completing-the-audit-and-reporting/subsequent-events#registration-statements-under-the-securities-act-of-1933).",
       "followups": [
         "Which standard covers this for an issuer?",
         "What does a predecessor auditor do in the filing?",
         "What if the reading reveals an event needing adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00830.mcq-explain-choices": 2,
-    "MCQ-AUD-00830.mcq-concept": 2,
+    "MCQ-AUD-00830.mcq-explain-choices": 3,
+    "MCQ-AUD-00830.mcq-concept": 3,
     "MCQ-AUD-00830.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0609926df44e",
   "answers": [
     {
-      "id": "MCQ-AUD-01163.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01163.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified conclusion, because the disclosure is inadequate. Even when plans alleviate substantial doubt, GAAP requires the notes to describe the conditions, management's evaluation, and the plans. A material, not pervasive, departure gets a qualified conclusion.\n\n**A qualified conclusion, because the disclosure is inadequate.** This is the answer. The basis for conclusion section states that management's plans alleviated the doubt but the statements do not adequately disclose the matter.\n\n**An unmodified conclusion, because the doubt has been alleviated.** Alleviation removes the going concern section, but not the required disclosure.\n\n**An unmodified conclusion, with a going concern section.** That section is for doubt that remains and is adequately disclosed. Here neither is true.\n\n**An adverse conclusion, because the disclosure is inadequate.** Adverse requires a departure that is material and pervasive. This one is not pervasive.",
+      "text": "The answer is a qualified conclusion, because the disclosure is inadequate. Under GAAP, even when management's plans alleviate substantial doubt, the notes must describe the principal conditions or events, management's evaluation of them, and the plans that alleviated the doubt. Leaving them out is a departure from GAAP, and a material departure that is not pervasive leads to a qualified conclusion.\n\n**A qualified conclusion, because the disclosure is inadequate.** This is the answer. The customer's bankruptcy and the covenant violation raised substantial doubt, and the owner's binding commitment of $1,500,000 alleviated it. But management refuses to describe any of this in the notes, and the accountant judges the omission material but not pervasive. The basis for conclusion section states that substantial doubt has been alleviated by management's plans but the statements do not adequately disclose the matter.\n\n**An unmodified conclusion, because the doubt has been alleviated.** Alleviating the doubt removes the need for a going concern section, but GAAP still requires the notes to describe the conditions and management's plan. Leaving them out is a departure.\n\n**An unmodified conclusion, with a going concern section.** The going concern section is for substantial doubt that remains and is adequately disclosed. Here the doubt is alleviated and the disclosure is missing, the opposite on both counts.\n\n**An adverse conclusion, because the disclosure is inadequate.** An adverse conclusion is for a departure that is both material and pervasive. The accountant judged this omission material but not pervasive.",
       "followups": [
         "What if the omission were material and pervasive?",
         "How does the accountant evaluate management's plans in a review?",
         "What would the report say if the note were adequate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01163.mcq-concept.v2",
+      "id": "MCQ-AUD-01163.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The doubt is gone, but disclosure is still required. GAAP says that when management's plans alleviate substantial doubt, the notes still describe the conditions, management's evaluation, and the plans.\n\n| Doubt | Disclosure | Review conclusion |\n|---|---|---|\n| Alleviated | Adequate | Unmodified; an emphasis-of-matter paragraph is optional |\n| Alleviated | Inadequate | Qualified, or adverse if pervasive |\n| Remains | Adequate | Unmodified, plus a going concern section |\n| Remains | Inadequate | Qualified, or adverse if pervasive |\n\nGrizzly's $1,500,000 commitment alleviates the doubt, but management refuses to disclose, and the omission is material, not pervasive. So the conclusion is qualified. See [Going Concern in a Review](/aud/attestation-and-review-engagements/accounting-and-review-services#going-concern-in-a-review).",
+      "text": "This question tests a going concern situation that is easy to get backward: the doubt is gone, but the disclosure is still required.\n\nUnder GAAP, management evaluates whether conditions raise substantial doubt about the entity's ability to continue as a going concern. When management's plans alleviate the doubt, the notes still describe the principal conditions or events, management's evaluation of them, and the plans that alleviated the doubt, so readers learn what threatened the entity and how management means to deal with it.\n\nIn a review, AR-C 90 ties the report to that disclosure:\n\n| Doubt | Disclosure | Review conclusion |\n|---|---|---|\n| Alleviated | Adequate | Unmodified; an emphasis-of-matter paragraph is optional |\n| Alleviated | Inadequate | Qualified, or adverse if pervasive |\n| Remains | Adequate | Unmodified, plus a going concern section |\n| Remains | Inadequate | Qualified, or adverse if pervasive |\n\nWhen disclosure is inadequate, the basis for conclusion section explains the problem. If the doubt was alleviated, it says so and states that the statements do not adequately disclose the matter.\n\nGrizzly's owner signed a binding commitment for $1,500,000 of new equity that alleviates the doubt, but management refuses to describe the conditions or the plan in the notes. That is inadequate disclosure, which the accountant judges material but not pervasive, so the review report gives a qualified conclusion. See [Going Concern in a Review](/aud/attestation-and-review-engagements/accounting-and-review-services#going-concern-in-a-review).",
       "followups": [
         "What if management added the required note?",
         "What does GAAP require management to evaluate?",
         "How would a compilation handle the same omission?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01163.mcq-explain-choices": 2,
-    "MCQ-AUD-01163.mcq-concept": 2,
+    "MCQ-AUD-01163.mcq-explain-choices": 3,
+    "MCQ-AUD-01163.mcq-concept": 3,
     "MCQ-AUD-01163.mcq-remember": 1
   }
 }

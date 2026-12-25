@@ -3,45 +3,45 @@
   "hash": "25a3f1c31404",
   "answers": [
     {
-      "id": "TBS-ISC-00051.tbs-concept.v2",
+      "id": "TBS-ISC-00051.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A query returns exactly what its joins and conditions say, so test it against how the tables are keyed and where values are missing.\n\n- **Keys.** A primary key identifies each row. A foreign key points to another table's primary key.\n- **Relationships.** One record linking to several is one-to-many. Many on both sides needs a junction table.\n- **Joins.** An inner join keeps only matching rows. A left join also keeps unmatched rows from the first table, with NULLs for the other.\n- **NULL.** A missing value matches nothing, so test for it with IS NULL.\n- **Groups.** WHERE filters rows before grouping. HAVING filters the groups.\n\nHere, run each query row by row against the small extract. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
+      "text": "A query does only what its joins and conditions say. To judge its result, you need to know what identifies each record, how the tables are linked, and where values are missing.\n\n- **Primary key.** A field, or a combination of fields, that identifies each row. It is always filled in and never repeats. A combination is called a composite key, and another field that could do the same job is an alternate key.\n- **Foreign key.** A field that holds another table's primary key and so links the two tables. It may repeat, since many rows can point to one record.\n- **Relationships.** If one record can link to several, but each of those links back to only one, the relationship is one-to-many. If both sides can link to several, it is many-to-many, and a third table has to hold the pairs.\n- **Joins.** An inner join returns only the rows that match. A left join returns every row of the first table and fills the other table's columns with NULL where nothing matches.\n- **NULL.** A missing value equals nothing, and a comparison with it is unknown rather than true, so `WHERE` drops the row. `IS NULL` is the test that finds it.\n- **Groups.** `WHERE` tests single rows before they are grouped. `HAVING` tests each group's total or count.\n\nFor Tamsworth, look at what the ERP enforces as well as what the extract happens to show. A query that returns the right rows today can still be wrong, because the audit manager wants one that works whatever rows the tables hold. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
       "followups": [
-        "How does a candidate key differ from a primary key?",
-        "What does a junction table do?",
-        "Why can a join return more rows than either table?"
+        "When does a left join behave like an inner join?",
+        "What happens if a join has no join condition?",
+        "How does NOT EXISTS find unmatched records?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00051.tbs-steps.v2",
+      "id": "TBS-ISC-00051.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **PurchaseOrders.PONumber and VendorID (first table, B2, B3).** The analyst's email says every order has its own PONumber, so it is the primary key (B2). VendorID must exist in Vendors, so it is a foreign key (B3).\n2. **VendorInvoiceNo and VendorCommodities.VendorID (B4, B5).** Vendors number their own invoices, and 3307 appears twice, so B4 is not a key. The VendorID and CommodityCode pair identifies each row, and VendorID must be in Vendors. B5 is part of a composite primary key, and a foreign key.\n3. **Relationships (second table, B2, B3).** One order can have several invoices, but an invoice bills one order at most: one-to-many. Vendors and commodities can each have several of the other: many-to-many.\n4. **Inner join count (third table, C2).** Invoice 5106 has no PO number, and 5107 cites missing order 81050. The other 8 invoices match.\n5. **Open and Approved total (C3).** Keep only Open or Approved invoices of at least $10,000, then add their amounts: $14,000 + $12,500 + $11,600 + $10,000 = $48,100.\n6. **Vendors over $20,000 (C4).** Add each vendor's invoices. Vendor 2010 totals $10,000 + $8,000 + $10,000 = $28,000, and vendor 2030 totals $14,000 + $12,500 = $26,500. No other vendor passes $20,000, so 2 rows return.\n7. **Distinct PO numbers (C5).** Count 81001 through 81006 and 81050 once each, ignoring the NULL: 7.\n8. **No order on file (fourth table, B2).** Query C's left join keeps unmatched invoices, including the one with a NULL PONumber.\n9. **Shared bank accounts (B3).** Query B groups vendors by account and keeps accounts with more than one.\n10. **Overbilled orders (B4).** Query G adds each order's invoices before comparing the total with POAmount.",
+      "text": "1. **PurchaseOrders.PONumber (first table, B2).** The analyst's email says every order has a number and no two share one, so it identifies each order: **Primary key**.\n2. **PurchaseOrders.VendorID (B3).** The ERP accepts only a VendorID that is in Vendors, so the field points to that table: **Foreign key**. It cannot identify an order, because vendor 2010 has two.\n3. **Invoices.VendorInvoiceNo (B4).** Each vendor numbers its own invoices, so a number can repeat, as 3307 does on invoices 5103 and 5104. It points to no other table either: **Not a key**.\n4. **VendorCommodities.VendorID (B5).** The email says the pair of VendorID and CommodityCode identifies each row, and VendorID must also be in Vendors: **Part of a composite primary key, and a foreign key**.\n5. **Orders and invoices (second table, B2).** An order shipped in parts has several invoices, but an invoice bills one order at most: **One-to-many**.\n6. **Vendors and commodities (B3).** A vendor can supply several commodities, and a commodity can have several vendors: **Many-to-many**. VendorCommodities is the table that holds the pairs.\n7. **Inner join count (third table, C2).** Of the 10 invoices, 5106 has a NULL PONumber and 5107 cites 81050, which is not an order on file. Both drop out: 10 - 2 = **8**.\n8. **Open and Approved total (C3).** `>=` keeps an amount of exactly $10,000, so 5109 counts. Invoice 5101 is also $10,000 but is Paid. The total is 14,000 + 12,500 + 11,600 + 10,000 = **48,100**.\n9. **Vendors over $20,000 (C4).** `HAVING` tests each vendor's total. Vendor 2010 has 10,000 + 8,000 + 10,000 = 28,000, and vendor 2030 has 14,000 + 12,500 = 26,500. The next is vendor 2040, at 7,400 + 11,600 = 19,000. So **2** rows return.\n10. **Distinct PO numbers (C5).** Count 81001 to 81006 and 81050 once each, and leave out the NULL: **7**. The query reads only Invoices, so it does not matter that 81050 matches no order.\n11. **No order on file (fourth table, B2).** **Query C** keeps every invoice through its left join, then picks those with no match: 5106 and 5107. Query A finds only the missing number. Query E finds only the unmatched one, because `NOT IN` is unknown for a NULL. Query H's inner join has already dropped both.\n12. **Shared bank accounts (B3).** **Query B** groups vendors by account and finds 5521-0934, held by vendors 2020 and 2040. Query F groups by vendor, and each vendor has only one account field, so it can never return a row.\n13. **Overbilled orders (B4).** **Query G** adds up each order's invoices before it compares them with the order. Order 81003 was billed 14,000 + 12,500 = 26,500 against 24,000. Query D tests one invoice at a time, and neither exceeds 24,000 alone.",
       "followups": [
-        "Why does NOT IN miss a NULL PONumber?",
-        "Why does Query D miss an order billed in parts?",
-        "Why can Query F never return a row?"
+        "How could I rewrite Query E so it handles NULLs?",
+        "What would the inner join count be as a left join?",
+        "What should the auditor do about the shared bank account?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00051.tbs-exhibits.v1",
+      "id": "TBS-ISC-00051.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**ERP Extract.** Use these rows for the queries in the third table. Watch for NULLs, repeated values, and PO numbers on invoices that you cannot find in PurchaseOrders. Status and Amount matter for the total. BankAccount matters for the shared-account exception. You can skip OrderDate.\n\n**Email from ERP Application Analyst.** This decides the field roles and the relationships. For each field, check whether it can repeat, whether it must exist in another table, and what identifies a row. Note which numbers the ERP does not check, and how partial shipments are billed.\n\n**Query Library.** These are the choices for the fourth table. Read each join type, WHERE, and HAVING clause. Ask whether it would return exactly the described records for any rows, not only these.",
+      "text": "**ERP Extract.** These are the rows to run the queries in the third table against. They also give examples to test each role and relationship against.\n\n- **Vendors.** BankAccount matters for the exception about shared accounts. Look for a value that repeats and for one that is missing.\n- **PurchaseOrders.** Use PONumber and POAmount. OrderDate changes no answer.\n- **Invoices.** This table feeds every number you enter. Check each PONumber against the orders on file, and watch for NULL. For the queries with a filter, read Status and Amount row by row. An amount that sits right on a limit needs a close look.\n- **VendorCommodities.** Count how often each vendor and each commodity appears.\n\n**Email from ERP Application Analyst.** This decides the roles and relationships, because it says what the ERP allows and not only what the extract shows.\n\n- **For each field in the first table,** ask three things. Is it always filled in? Can it repeat? Must its value exist in another table?\n- **For each relationship,** read the sentence in both directions: how many of the second record can go with one of the first, and how many of the first with one of the second.\n- **What the ERP does not check.** This tells you which kinds of bad data a query has to cope with.\n- **The approval rule for bank changes and the nightly refresh.** Neither changes an answer.\n\n**Query Library.** These are the choices for the fourth table. Read each query in the order it runs.\n\n- **The join.** Ask which rows survive it and which are already gone before `WHERE` is applied.\n- **The condition.** Ask what it does with a NULL.\n- **The grouping.** Ask what one group stands for, and whether the test applies to a single row or to a total.\n- **The exception's wording.** Compare it with the rows returned. A query that finds only some of the records does not qualify.",
       "followups": [
-        "How do inner and left joins differ?",
-        "How does SQL treat NULL in a comparison?",
-        "What does COUNT(DISTINCT) count?"
+        "In what order does SQL run a query's clauses?",
+        "How does a self-join find near duplicates?",
+        "What does UNION do with duplicate rows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00051.tbs-concept": 2,
-    "TBS-ISC-00051.tbs-steps": 2,
-    "TBS-ISC-00051.tbs-exhibits": 1
+    "TBS-ISC-00051.tbs-concept": 3,
+    "TBS-ISC-00051.tbs-steps": 3,
+    "TBS-ISC-00051.tbs-exhibits": 2
   }
 }

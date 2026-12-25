@@ -6,46 +6,47 @@
       "hash": "be46185cac7b",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A water utility runs like a business, so its own statements and the government-wide statements both show its long-term debt. Governmental funds track money for now, so a bond due in fifteen years is not on them until an installment matures. The government-wide statements show it.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The category depends on which activity will repay the debt. An obligation that governmental activities will cover, mostly from taxes, is a general long-term liability. One that a business-type activity will cover from its charges is a proprietary long-term liability.\n\nThey land in different statements because the funds measure different things.\n\n- **Governmental funds** use the current financial resources measurement focus. They show money that can be spent now and the claims on that money now. A bond due in 15 years makes no claim on this year's money, so it stays off the fund's balance sheet. Once an installment **matures**, meaning it becomes due and payable, the fund reports it.\n- **Proprietary funds** use the economic resources focus, as a business does. Their own statement of net position carries all of their debt, long-term debt included.\n- **The government-wide statements** use the economic resources focus for everyone. General liabilities go in the governmental activities column, and an enterprise fund's liabilities in the business-type activities column.\n\nAlmost any type of obligation can fall on either side. A lease for police cars is general, while a lease for the bus system's enterprise fund is proprietary. The same goes for unused leave, pensions, and claims.\n\nThe exam trap is the security. General obligation bonds are backed by the taxing power, and revenue bonds usually by an enterprise's revenues. That backing hints at the category but does not decide it.",
           "followups": [
-            "What does \"matured\" mean for a bond?",
             "Where do an internal service fund's liabilities go?",
-            "Can general obligation bonds be a proprietary liability?"
+            "Which claims and judgments does a governmental fund report?",
+            "What are examples of proprietary long-term liabilities?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-example.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City issues two sets of general obligation bonds.\n\n- **$5,000,000 for a police headquarters,** to be repaid from property taxes. This is a general long-term liability: it appears under governmental activities in the government-wide statements and in no fund.\n- **$3,000,000 for a water plant,** to be repaid from water charges. This is a liability of the Water Fund, and it also appears under business-type activities government-wide.\n\nBoth are backed by the city's taxing power, yet that does not decide the matter. Which activity will repay the debt does. When $250,000 of the police bonds comes due, the debt service fund reports only that payment, as an expenditure.",
+          "text": "Bear City issues two sets of general obligation bonds, both backed by its taxing power.\n\n1. **$5,000,000 for a police headquarters,** to be repaid from property taxes. Governmental activities will repay them, so they are a general long-term liability. They appear in the governmental activities column of the government-wide statements and in no fund.\n2. **$3,000,000 for a water plant,** to be repaid from water charges. The Water Fund will repay them, so they are a liability on the Water Fund's own statement of net position. They also appear under business-type activities government-wide.\n\nWhen $250,000 of the police bonds comes due, the debt service fund reports an expenditure of $250,000. The $4,750,000 still outstanding stays out of the funds.\n\n**Change one fact.** The city decides to repay the water plant bonds from property taxes instead. Now governmental activities bear the debt. The $3,000,000 leaves the Water Fund and becomes a general long-term liability, for a total of $5,000,000 + $3,000,000 = $8,000,000. The bonds and their backing are the same, and only the source of repayment moved them.",
           "followups": [
-            "What if taxes had to cover part of the water bonds?",
             "How does the debt service fund record interest?",
-            "Where would a lease for police cars go?"
+            "Where would unused vacation pay for police officers go?",
+            "What does the capital projects fund record when bonds are issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-matters.v2",
           "preset": "card-matters",
-          "text": "A resident who opens the governmental funds balance sheet to find out what the city owes will not find its bonds, its pension shortfall, or its unpaid leave. A city can report healthy fund balances and still owe hundreds of millions. Someone who does not know where to look will think the city is nearly free of debt.\n\nPutting debt in the wrong category moves the burden to the wrong people. Water bonds listed under governmental activities make taxpayers look responsible for them, and make the utility look cheaper to run than it is, so water rates may be set too low to repay them.",
+          "text": "The rule keeps each statement honest about its own question. A fund balance sheet tells the council what can be spent now, and mixing in debt due over 20 years would blur that. Someone still has to report the whole debt, and for general liabilities the government-wide statements are the only place that does.\n\nSo a reader has to know where to look. Suppose Grizzly County's General Fund shows a fund balance of $6,000,000 and no bonds. Government-wide, the county owes $90,000,000 of bonds and pensions. A resident who stops at the funds concludes that the county is nearly free of debt and could easily afford a tax cut.\n\nChoosing the wrong category does a different kind of harm. Say $10,000,000 of water bonds are listed under governmental activities:\n\n- Governmental activities' liabilities are overstated by $10,000,000, so taxpayers appear to carry the utility's debt.\n- The Water Fund's liabilities are understated by the same amount, and so is its interest expense.\n\nThe utility now looks cheaper to run than it is. Water rates may be set too low to repay the bonds, and taxpayers end up covering the gap for customers who never paid the full cost.",
           "followups": [
             "Which statement splits debt by when it is due?",
-            "What are examples of general long-term liabilities?",
-            "How does the reconciliation handle the bonds?"
+            "How is total indebtedness calculated?",
+            "Why does a governmental fund wait until debt matures?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-plain": 2,
-        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-detail": 1
       }
     },
     {
@@ -53,37 +54,37 @@
       "hash": "ce40b6008f5e",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain.v2",
-          "preset": "card-plain",
-          "text": "These short notes get a project started until bonds are sold. If all legal steps are done and the government has shown it can refinance, the note is really the first stage of long-term debt and is reported that way. If not, it is a near-term bill of the fund that borrowed.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Bond anticipation notes are short-term borrowings that get a project started before the long-term bonds are sold. They fall due soon, so the starting point is that they are a liability of the fund that received the cash.\n\nThe exception looks at what will really happen. If long-term bonds are sure to replace the notes, the fund will not have to repay them from its current resources. They are then the first stage of long-term debt. Both conditions guard against wishful thinking:\n\n1. **All legal steps have been taken.** Whatever the law requires before the bonds can be sold, such as voter approval, is done. A council that intends to sell bonds has not met this.\n2. **The ability to complete the refinancing has been demonstrated.** There must be evidence that the refinancing can be finished, such as bonds actually sold after year-end or a firm financing agreement. Permission alone does not show that a lender is there.\n\nWhen both are met, the notes are a general long-term liability. The fund reports the proceeds as an other financing source and shows no debt. When either is missing, the fund reports the notes payable and no financing source. Government-wide, the notes are a liability in both cases.\n\n**Tax anticipation notes** get no such exception. They are borrowed against taxes about to be collected, and those taxes, not new bonds, will repay them. They are always a fund liability.\n\nA trap to watch for meets one condition and leaves out the other.",
           "followups": [
-            "What if the bonds are approved but not yet sold?",
-            "How does the fund record notes that meet both conditions?",
-            "Why are tax anticipation notes different?"
+            "How does each treatment affect fund balance?",
+            "What other general long-term liabilities stay out of the funds?",
+            "How does the fund record the long-term bonds later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-example.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-example.v2",
           "preset": "card-example",
-          "text": "Panda City's capital projects fund borrows $2,000,000 on bond anticipation notes for a new school.\n\n**Case 1.** Before the statements come out, the city has completed every legal step for the bonds and has signed an agreement with a bank that guarantees the refinancing. Both conditions are met, so the $2,000,000 is a general long-term liability, reported only government-wide.\n\n**Case 2.** The council has discussed the bonds, but voters must approve them next spring. The legal steps are not complete, so the notes stay a **liability of the capital projects fund**:\n\n```journal\nDr. Cash[a] 2,000,000\nCr. Bond Anticipation Notes Payable[l] 2,000,000\n```",
+          "text": "Panda City's capital projects fund borrows $2,000,000 on bond anticipation notes to start building a school. At year-end, voters have approved the bonds and every other legal step is done. Before the statements are issued, the city signs an agreement with a bank that guarantees the refinancing.\n\n1. **Legal steps:** complete.\n2. **Ability to refinance:** shown by the bank agreement.\n\nBoth conditions are met, so the notes are a general long-term liability, reported only government-wide. The fund records a financing source:\n\n```journal\nDr. Cash[a] 2,000,000\nCr. Other Financing Sources (Bond Anticipation Notes)[ofs] 2,000,000\n```\n\n**Change one fact.** The bond vote is not until next spring. The legal steps are not complete, so the bank's willingness to lend does not matter. The notes stay a liability of the capital projects fund:\n\n```journal\nDr. Cash[a] 2,000,000\nCr. Bond Anticipation Notes Payable[l] 2,000,000\n```\n\nIn the first case the fund's balance rises by $2,000,000. In the second it does not change, because the cash and the liability offset. Government-wide, the city reports a $2,000,000 liability either way.",
           "followups": [
-            "What is the fund's entry in Case 1?",
-            "What happens to the notes once the bonds are sold?",
-            "Does fund balance differ between the two cases?"
+            "What if the city had borrowed against property taxes instead?",
+            "When does the fund record interest on its debt?",
+            "Would the fund report a premium on the later bonds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters.v3",
           "preset": "card-matters",
-          "text": "The choice changes fund balance by the full amount of the notes. Treated as long-term, the borrowed cash comes in as an other financing source and fund balance rises. Treated as a fund liability, the cash and the debt offset, and fund balance does not move.\n\nA city that calls its notes long-term with no bonds in sight looks as if it has $2,000,000 to spend, when a lender will want that money back within months. If the bond vote then fails, the General Fund may have to pay, and residents learn that the project was never really financed.",
+          "text": "Notes due within months and bonds due over 20 years put very different pressure on a city. The two conditions make the city prove which one it has before it leaves the notes out of the fund.\n\nThe choice changes fund balance by the full amount of the notes. Suppose Grizzly County's capital projects fund has a fund balance of $400,000 and borrows $3,000,000 on bond anticipation notes. The bonds have been discussed but not approved.\n\n- **Reported correctly,** the cash and the note liability offset, and fund balance stays at $400,000.\n- **Reported as long-term,** the fund shows an other financing source and no debt. Fund balance is overstated by $3,000,000, at $3,400,000, and the fund's liabilities are understated by $3,000,000.\n\nThe board reads the second version as money in hand for the project and signs the building contracts. Then the bond vote fails. The notes still fall due, no bonds will replace them, and the cash has gone into a half-built school. The General Fund may have to find $3,000,000 by cutting services or raising taxes, and residents learn that the project was never really financed.",
           "followups": [
-            "How does the fund report interest on the notes?",
-            "Where do long-term notes appear in the statements?",
-            "What shows an ability to complete the refinancing?"
+            "Which obligations are always liabilities of a governmental fund?",
+            "How would the government-wide statements report these notes?",
+            "What makes a bond installment mature?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -91,8 +92,9 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain": 2,
-        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters": 2
+        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters": 3,
+        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "6fce6708bad7",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Investors wanted 4%, and these bonds pay 5%. To get that extra interest, they paid $50,000 more than face value up front.\n\nSo the 5% checks are not all interest. Part of each one hands back a little of the extra $50,000. The city's real borrowing cost is 4% of what it currently owes: $42,000. The other $8,000 of the $50,000 check is a repayment, so the amount owed drops by $8,000.\n\nYear by year the balance slides down toward $1,000,000, which is what the city must pay at the end.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Investors were willing to accept 4%, and these bonds pay 5%. To get the richer payments, they paid more than face, and the city holds that extra money as a premium of $50,000. Over the life of the bonds, the city hands it back through interest checks that are larger than the market rate calls for.\n\nThe effective interest method separates the two parts of each check. It keeps two pairs together:\n\n- **Market rate × carrying amount = expense.** This is what the borrowing costs, because the carrying amount is what the city owes investors now.\n- **Stated rate × face amount = cash paid.** The bond contract fixes this amount, and it never changes.\n\nWith a premium, the cash is larger than the expense. The difference repays part of the premium, so the carrying amount falls toward face value. In the second year, expense is $1,042,000 × 4% = $41,680 and the amortization is $50,000 - $41,680 = $8,320. It grows a little each year, because the same rate is applied to a smaller balance while the cash stays level.\n\nA discount works the other way. Expense is more than the cash paid, and the carrying amount rises toward face.\n\nGASB requires this method, though straight-line amortization is allowed when the results are not materially different. All of it is government-wide accounting. The debt service fund records the $50,000 payment as an expenditure when it is due and has no premium to amortize.",
           "followups": [
-            "What is the second year's interest expense?",
-            "How does a discount change the pattern?",
-            "Can straight-line amortization be used instead?"
+            "What is the government-wide journal entry for the first year?",
+            "How is the premium recorded when the bonds are issued?",
+            "What would straight-line amortization show each year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interest expense.** Apply the market rate at issuance to what the city owes at the start of the year: $1,050,000 × 4% = **$42,000**.\n2. **Find the cash paid.** Use the stated rate and the face amount: $1,000,000 × 5% = $50,000.\n3. **The difference amortizes the premium:** $50,000 - $42,000 = $8,000.\n4. **Reduce the carrying amount:** $1,050,000 - $8,000 = **$1,042,000**.\n\nIt is easy to cross the pairs, for example $1,050,000 × 5% = $52,500. Keep the market rate with the carrying amount and the stated rate with the face. A check on direction: with a premium, expense must be less than the cash paid.",
+          "text": "1. **Interest expense.** The cost of borrowing is the market rate at issuance times the carrying amount at the start of the year: $1,050,000 × 4% = **$42,000**.\n2. **Cash paid.** The bond contract sets it at the stated rate times the face amount: $1,000,000 × 5% = $50,000.\n3. **Premium amortization.** The city paid more than the interest cost, and the excess repays part of the premium: $50,000 - $42,000 = $8,000.\n4. **Ending carrying amount.** The amortization lowers what the city owes: $1,050,000 - $8,000 = **$1,042,000**.\n\nCheck the direction before you move on. With a premium, expense must be less than the cash paid, and the carrying amount must fall without going below the $1,000,000 face amount.\n\nAn easy mistake is to cross the pairs. Applying the 4% market rate to the face amount gives $1,000,000 × 4% = $40,000 of expense, which makes the amortization $10,000 and the ending balance $1,040,000. The market rate always goes with the carrying amount, and the stated rate with the face.",
           "followups": [
-            "What is the government-wide journal entry?",
-            "What does the debt service fund record?",
-            "Why does the amortization grow each year?"
+            "Why does the amortization grow each year?",
+            "What does the debt service fund record for this payment?",
+            "How do the steps change for a discount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters.v3",
           "preset": "card-matters",
-          "text": "Recording the full $50,000 as interest overstates the cost by $8,000 and leaves the debt at $1,050,000. The city's real rate is 4%, yet judged by its payments it would look wasteful next to a city that sold 4% bonds at face. The debt service fund shows only the $50,000, so it cannot correct that impression.",
+          "text": "A bond's stated rate is a term of the contract, and the market rate is what the money costs. Amortizing the premium at the market rate puts the real cost in each year's expense, so residents can compare one city's borrowing with another's.\n\nSuppose the city ignored the premium and recorded the whole $50,000 as interest:\n\n- **Expense** is overstated by $8,000, and the change in net position is understated by the same amount.\n- **Bonds, with the premium,** stay at $1,050,000 when they should be $1,042,000, so liabilities are overstated by $8,000.\n\nThe error builds every year. When the bonds mature, the city repays $1,000,000, yet the books still show a debt of $1,050,000. The leftover $50,000 would have to be written off as if the city had suddenly gained something, when it was only the interest savings that belonged to all the earlier years.\n\nMeanwhile, the city has looked like an expensive borrower. A council comparing it with a neighbor that sold 4% bonds at face would see $50,000 a year against $40,000 and might criticize a finance director who had in fact borrowed at the same 4%.",
           "followups": [
             "When does GASB allow straight-line amortization?",
             "How does premium amortization appear in the reconciliation?",
-            "What is the carrying amount at maturity?"
+            "What happens to expense when bonds sell at a discount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters": 2
+        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps": 3,
+        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters": 3,
+        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "e2c4fdc41970",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The city sold $1,000,000 of bonds, and investors liked them enough to pay $1,030,000. Both sets of books agree on the cash. They disagree about what the other side of the entry means.\n\nThe capital projects fund sees money it can now spend on the project. It does not track long-term debts, so it calls all of the money a financing source, premium included.\n\nThe government-wide statements remember that it is borrowed. They record what must be repaid, plus the extra $30,000, which will be worked off over the life of the bonds as a reduction of interest.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both sets of books agree on the $1,030,000 of cash. They differ on what the other side of the entry means, because each measures something different.\n\n**The capital projects fund** follows current financial resources. It received money that it can spend, and no part of the debt is due now. So it records no liability. The credits are **other financing sources**, one for the face amount and one for the premium. They raise fund balance, but they are kept apart from revenues because the money has to be repaid.\n\n**The government-wide statements** follow all economic resources and obligations. The cash is matched by a debt, so nothing has been gained. Bonds payable takes the face amount. The premium is reported with the bonds, and it is amortized over their life as a reduction of interest expense.\n\nVariations an exam question may use:\n\n- **A discount.** At less than face, the fund still credits bond proceeds for the full face amount and reports the discount as an other financing **use**. Government-wide, the discount reduces the carrying amount of the bonds.\n- **Issuance costs.** Government-wide, they are expensed when incurred, other than prepaid insurance. They are not subtracted from the premium.\n- **An enterprise fund.** If a water utility had issued the bonds, its own fund would record the liability, just as the government-wide statements do.\n\nThe trap is to record bonds payable in the capital projects fund, or to call the premium revenue at either level. Investors paid it for a higher stated rate, so it is part of the borrowing.",
           "followups": [
-            "What if the bonds sold at 98?",
-            "How are bond issuance costs treated at each level?",
-            "Why is the premium not revenue?"
+            "How does the debt service fund record the repayment of principal?",
+            "How is the premium amortized with the effective interest method?",
+            "What reconciles the fund entry with the government-wide entry?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash.** 103 means 103% of face: $1,000,000 × 1.03 = $1,030,000.\n2. **Find the premium:** $1,030,000 - $1,000,000 = $30,000.\n3. **Capital projects fund.** All of it raises spendable resources, so credit other financing sources twice: $1,000,000 for the face and $30,000 for the premium. Fund balance rises by $1,030,000.\n4. **Government-wide.** All of it is debt, so credit bonds payable for $1,000,000 and the premium for $30,000. Net position does not change.\n\nTwo mistakes to avoid: recording a bond liability in the fund, and reporting the premium as revenue. The two debits are the same. Only the credits differ.",
+          "text": "1. **Find the cash.** A price of 103 means 103% of face: $1,000,000 × 1.03 = $1,030,000. Both entries debit cash for this amount.\n2. **Find the premium.** It is the cash above face value: $1,030,000 - $1,000,000 = $30,000. Both entries show it on its own line.\n3. **Write the capital projects fund's credits.** The fund has new money to spend and no debt due now, so it credits other financing sources for $1,000,000 of proceeds and $30,000 of premium. Fund balance rises by $1,030,000.\n4. **Write the government-wide credits.** The money is owed to investors, so credit bonds payable for $1,000,000 and the premium for $30,000. The new liability equals the new cash, so net position does not change.\n5. **Check.** Debits equal credits in each entry: $1,000,000 + $30,000 = $1,030,000.\n\nAn easy mistake is to treat the premium as revenue. Government-wide, that overstates net position by $30,000 and puts the debt at $1,000,000, when its carrying amount is $1,030,000.",
           "followups": [
             "What are the entries for the first interest payment?",
-            "How is the premium amortized?",
-            "What appears in the year's reconciliation?"
+            "What would the entries be if the bonds sold at 98?",
+            "What is the debt's carrying amount after the first year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-matters.v2",
           "preset": "card-matters",
-          "text": "Borrowing should never look like income, and these two entries are where that is decided. The fund's credit is labeled a financing source and not revenue, so a reader can see that the year's $1,030,000 did not come from taxes. The government-wide entry shows the matching debt.\n\nIf the premium were booked as revenue, a city could sell bonds with a high stated rate, collect a large premium, and report it as if it had been earned. It would be spending money today that its taxpayers must give back through higher interest payments for the next twenty years.",
+          "text": "Borrowed money should never look like money earned, and these two entries are where that is settled. The fund's label, other financing source, tells a reader that the year's $1,030,000 did not come from taxes or fees. The government-wide entry shows the matching debt, which the fund leaves out.\n\nThe premium is the part most easily misused, because it looks like a bonus. Suppose Bear City sells $20,000,000 of bonds with a stated rate well above the market rate and collects a $2,000,000 premium. If it reports the premium as revenue:\n\n- Government-wide revenues and net position are overstated by $2,000,000.\n- Liabilities are understated by $2,000,000.\n- Interest expense in each later year is overstated, because there is no premium left to amortize against it.\n\nThe council sees a surplus that does not exist and may cut taxes or approve new spending. Residents pay for it over the life of the bonds, through interest checks that are higher than the market rate required. In effect, the city borrowed an extra $2,000,000 and told its taxpayers that it had earned the money.",
           "followups": [
-            "Can the city spend the premium on the project?",
             "How is a discount shown in the fund?",
-            "What if the Water Fund had issued the bonds?"
+            "What if the Water Fund had issued the bonds?",
+            "Where does the government-wide statement show the premium?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps": 3,
+        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "e7b2246a653e",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The question is what these bonds stand at on the books after two years. Two things have been shrinking.\n\nThe bonds themselves are smaller, because the city repaid $800,000. And the premium, the extra $80,000 that investors paid at the start, is worked off a little every six months, so four slices of it are gone.\n\nAdd what is left of each. The premium counts because it is part of the debt's recorded amount: the city received that extra money and gives it back through interest payments that are higher than the market rate.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net general long-term debt is the carrying amount of the bonds that governmental activities still owe. Each word tells you something.\n\n- **General:** the bonds belong to governmental activities. An enterprise fund's bonds are left out.\n- **Long-term debt:** count only what is outstanding now. The $800,000 already repaid is gone.\n- **Net:** adjust the face amount for what is left of the premium or discount. Add an unamortized premium and subtract an unamortized discount.\n\nThe premium belongs in the total because it is part of what the city borrowed. Investors paid $80,000 above face at issuance, and the city gives it back a little at a time through interest payments that are higher than the market rate. Straight-line amortization works that balance down by the same amount every six months.\n\nA discount uses the same steps with the opposite sign. Had these bonds sold at 98, the unamortized discount would also be $64,000 after two years. The net debt would be $3,200,000 - $64,000 = $3,136,000.\n\nRepaying principal and amortizing the premium are separate. The repayment lowers the bonds, and the passage of time lowers the premium.\n\nWatch the word \"net.\" Older questions, and the debt ratios in the statistical section, sometimes use it for general bonded debt less the resources already set aside in debt service funds to repay it. Read the question for the meaning it intends.\n\nNo governmental fund reports this figure. It appears government-wide, under governmental activities.",
           "followups": [
-            "What if the bonds had been sold at a discount?",
-            "Does this figure appear in any governmental fund?",
-            "What else can \"net\" debt mean?"
+            "What was each period's interest expense on these bonds?",
+            "How does the debt service fund record the $800,000 repayment?",
+            "What would the effective interest method change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bonds still outstanding:** $4,000,000 - $800,000 = $3,200,000.\n2. **Original premium.** 102 means 2% over face: $4,000,000 × 2% = $80,000.\n3. **Amortization each period:** $80,000 ÷ 20 = $4,000.\n4. **Periods so far.** Two years hold four semiannual periods: 4 × $4,000 = $16,000.\n5. **Premium left:** $80,000 - $16,000 = $64,000.\n6. **Add them:** $3,200,000 + $64,000 = **$3,264,000**.\n\nMany people count two periods instead of four, which leaves $72,000 of premium and a total of $3,272,000. The periods are half-years.",
+          "text": "1. **Bonds still outstanding.** Repaid principal is no longer owed: $4,000,000 - $800,000 = $3,200,000.\n2. **Original premium.** A price of 102 is 2% above face: $4,000,000 × 2% = $80,000.\n3. **Amortization each period.** Straight-line spreads the premium evenly over the 20 semiannual periods: $80,000 ÷ 20 = $4,000.\n4. **Amortization so far.** Two years hold four semiannual periods: 4 × $4,000 = $16,000.\n5. **Premium left.** Only the unamortized part is still in the carrying amount: $80,000 - $16,000 = $64,000.\n6. **Net general long-term debt.** Add what is left of each: $3,200,000 + $64,000 = **$3,264,000**.\n\nAn easy mistake is to count two periods, one for each year. That amortizes only $8,000, leaves $72,000 of premium, and gives $3,200,000 + $72,000 = $3,272,000. The question states the life in half-years, so count the elapsed time in half-years too. Another slip is to subtract the premium, which gives $3,136,000, the answer for a discount.",
           "followups": [
-            "What would the effective interest method change?",
-            "How much of the bonds is due within one year?",
-            "What was each period's interest expense?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Voters weighing a new bond issue need the amount still owed, not the original $4,000,000. Governmental funds show no liability at all. Watch the word \"net\": here it includes premium or discount, but some debt reports subtract money set aside to repay. Comparing the two measures misleads.",
-          "followups": [
-            "Where are debt ratios reported?",
             "How do I treat a discount in this computation?",
+            "What would the balance be six months later, with no repayment?",
             "Which statement reports this debt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters.v3",
+          "preset": "card-matters",
+          "text": "People deciding whether a city can borrow again need to know what it still owes. The original issue amount is out of date after the first repayment, and the governmental funds show no liability at all. The net figure answers the question.\n\nSuppose the city asks voters to approve another $5,000,000 of bonds. Its flyer says that it owes $4,000,000 on the last issue, the amount first sold. That overstates the debt by $736,000 against the correct $3,264,000, and a needed project may fail at the polls. A flyer that says \"no debt,\" taken from the governmental funds balance sheet, would mislead far more in the other direction.\n\nThe two meanings of \"net\" can do harm as well. Say the debt service fund holds $500,000 saved to repay these bonds. Under the other meaning, the city could report $3,264,000 - $500,000 = $2,764,000. Each figure is right for its own definition. But if one city's $2,764,000 is ranked against a neighbor's carrying amount, the first looks thriftier only because it was measured differently. Investors who price bonds from that ranking would charge the neighbor too much.",
+          "followups": [
+            "Why do governmental funds leave these bonds out?",
+            "How is this debt split by when it is due?",
+            "What else goes into a government's total indebtedness?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters": 2
+        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps": 3,
+        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters": 3,
+        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "1eb731527ae3",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"What does the government owe over the long run?\" The honest answer has to include everything: bonds paid by taxpayers, bonds paid by water customers, and promises to employees that nobody has ever sold as a bond.\n\nEach bond goes in at the amount on the books, not the amount printed on it. A discount makes that amount smaller, because the city received less than face value. A premium makes it larger.\n\nThe pension shortfall sits right beside the bonds. The city owes it to its workers just as surely as it owes its lenders.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Total indebtedness answers a broad question: what does the whole government owe over the long run? Three choices follow from that.\n\n**Both kinds of activity count.** The total covers governmental activities, repaid mostly from taxes, and business-type activities, repaid from charges. Revenue bonds of a utility go in even though water customers will repay them. Count each debt once. Enterprise debt appears in both the fund statements and the government-wide statements, but it is one debt.\n\n**Bonds go in at carrying amount.** That is face value plus an unamortized premium, or less an unamortized discount. The carrying amount is what the statement of net position reports. It starts at what the government actually received and moves toward face as the premium or discount is amortized.\n\n**Every long-term liability counts, not only borrowings.** The list also includes:\n\n- lease and subscription liabilities\n- compensated absences\n- claims and judgments\n- net pension and OPEB liabilities\n- landfill closure and postclosure care\n\nThe net pension liability is already net of the plan's assets, so nothing more is subtracted from it.\n\nOn the exam, check the signs on the premium and discount first. Then look for a liability that seems not to belong, such as a pension or an enterprise fund's bonds. It usually does belong. Interest that has accrued at year-end is reported separately as accrued interest payable, so it is not added to the bonds.",
           "followups": [
-            "Which other liabilities belong in this total?",
-            "Is accrued interest payable included?",
-            "How much of this is due within one year?"
+            "How is each liability split by when it is due?",
+            "How is a landfill closure liability built up over time?",
+            "When does a pension plan produce an asset instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **General obligation bonds at carrying amount.** A discount is subtracted: $10,000,000 - $100,000 = $9,900,000.\n2. **Revenue bonds at carrying amount.** A premium is added: $4,000,000 + $50,000 = $4,050,000.\n3. **Net pension liability:** $3,000,000, a long-term liability like the others.\n4. **Add them:** $9,900,000 + $4,050,000 + $3,000,000 = **$16,950,000**.\n\nTwo slips are common. One is using face amounts, which gives $17,000,000 here. The other is leaving out the revenue bonds because a utility will repay them, or the pension because it is not a borrowing. The government-wide total covers both kinds of activity and every long-term liability.",
+          "text": "1. **General obligation bonds.** Use the carrying amount. The city received less than face, so subtract the unamortized discount: $10,000,000 - $100,000 = $9,900,000.\n2. **Revenue bonds.** They belong to business-type activities, which the government-wide total includes. Add the unamortized premium: $4,000,000 + $50,000 = $4,050,000.\n3. **Net pension liability.** It is a long-term liability like the bonds, and it is already net of plan assets: $3,000,000.\n4. **Total.** $9,900,000 + $4,050,000 + $3,000,000 = **$16,950,000**.\n\nAn easy mistake is to use face amounts. That gives $10,000,000 + $4,000,000 + $3,000,000 = $17,000,000, which is $50,000 too high here because the discount is larger than the premium. Reversing the signs is worse: $10,100,000 + $3,950,000 + $3,000,000 = $17,050,000. Leaving out the pension because nobody lent the money gives $13,950,000.",
           "followups": [
-            "What would total governmental activities debt be?",
+            "What would the total for governmental activities alone include?",
             "How would leases and unused leave enter the total?",
-            "What if the bonds had no premium or discount?"
+            "Is accrued interest payable included?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone moving to a city, or lending to it, wants to know how much of its future income is already spoken for. In many cities the pension and retiree health promises are larger than the bonds, so a list of bonds alone could leave out most of the answer.\n\nIn this case, stopping at bonds would hide $3,000,000. Taxpayers would meet it later as larger required contributions, which crowd out street repairs or push up the levy. Leaving out the revenue bonds hides a claim on water customers instead, who will see it in their rates.",
+          "text": "A government's future income is already partly spoken for, and this total says how much. Lenders, residents, and credit analysts use it to judge whether the government can take on more. A list of bonds alone would miss promises to employees, which in some governments are larger than the bonds.\n\nSuppose the city's debt report in this case stops at its bonds and shows $13,950,000. Long-term liabilities are understated by $3,000,000, and net position looks $3,000,000 better than it is. A council reading that report agrees to a new stadium bond. Then the required pension contributions rise to cover the shortfall. The money has to come from street repairs or a higher tax levy, and the stadium payments are already fixed.\n\nLeaving out the revenue bonds hides a different claim. Business-type debt would be understated by $4,050,000. Water customers would not see that part of every future bill is already promised to bondholders, and a utility that asks for a rate increase would seem to have no reason for it. In both cases the debt was real all along. Only the report was incomplete.",
           "followups": [
             "Why use carrying amount instead of face value?",
-            "Are an enterprise fund's landfill costs included?",
-            "Which of these liabilities do governmental funds report?"
+            "Which of these liabilities do governmental funds report?",
+            "Does an enterprise fund's lease liability count?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps": 3,
+        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "3f4f3bd5f1b2",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A city has promised pensions to its workers. It has also been putting money into a pension fund to pay them. The net pension liability is the gap between the promise and the pot.\n\nThe promise is measured in today's dollars and counts only what employees have earned by working so far. The pot is mostly investments, valued at what they would sell for now.\n\nIf the pot is short, the city owes the difference, and it goes on the balance sheet like any other debt. If the pot is larger than the promise, the city reports an asset.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The net pension liability is the part of the pension promise that the plan's assets do not cover yet.\n\n**Total pension liability.** This is the promise. An actuary projects the benefits that will be paid, keeps the part that employees have earned through past service, and discounts it to today's value. The projection includes expected raises and automatic cost-of-living increases, since those will affect the checks. Benefits to be earned through future work are left out.\n\n**Plan fiduciary net position.** This is the money set aside: the plan's assets less its own liabilities, with investments mostly at fair value. A rise or fall in the markets therefore changes the employer's liability in the same year.\n\nThe subtraction is allowed only because the assets sit in a qualifying trust, where they can be used for nothing but pensions. A few plans have no such trust. Their employers report the whole total pension liability.\n\n**Where it is reported.** The liability appears in the government-wide statements and in any proprietary fund whose employees are in the plan. Governmental funds do not show it. They report only pension amounts that have matured, such as contributions due but unpaid at year-end.\n\nAn employer in a **cost-sharing** plan reports its proportionate share of the collective liability, usually based on its share of contributions.\n\nAn exam question may offer the total pension liability, or the year's unpaid contributions, as the answer. Neither is the net pension liability.",
           "followups": [
             "What makes the liability grow during the year?",
-            "How does an employer in a cost-sharing plan measure it?",
-            "Do governmental funds report this liability?"
+            "What discount rate measures the total pension liability?",
+            "How does a change in the liability reach pension expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-example.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-example.v2",
           "preset": "card-example",
-          "text": "Koala City's pension plan owes benefits with a present value of $60,000,000 for work already done. The plan holds $48,000,000 of net assets.\n\nNet pension liability: $60,000,000 - $48,000,000 = **$12,000,000**, reported in the government-wide statements. If the Water Fund's employees are in the plan, the Water Fund reports its share as well.\n\nThe next year brings strong markets, the promise grows to $62,000,000, and the plan's net assets reach $63,000,000. The city then reports a net pension **asset** of $1,000,000. Throughout, the General Fund shows none of this. It reports only its contributions, plus any that are due and unpaid.",
+          "text": "Koala City's pension plan owes benefits with a present value of $60,000,000 for work already done. The plan's trust holds $48,000,000 of net assets.\n\n1. **The promise:** a total pension liability of $60,000,000.\n2. **The money set aside:** a fiduciary net position of $48,000,000.\n3. **The gap:** $60,000,000 - $48,000,000 = **$12,000,000** of net pension liability.\n\nThe government-wide statements report the $12,000,000. If the Water Fund's employees are in the plan, the Water Fund's own statements carry its share. Suppose the city also owes the plan $300,000 of contributions that were due before year-end. The General Fund reports that $300,000 as a liability, and nothing more.\n\n**Change one fact.** Strong markets lift the trust's net assets to $63,000,000, while the promise stays at $60,000,000. The plan now holds more than it owes, and the city reports a net pension **asset** of $63,000,000 - $60,000,000 = $3,000,000. Nothing about the promise changed. The General Fund still reports only the unpaid $300,000.",
           "followups": [
-            "Where do unusual investment gains go?",
-            "What discount rate measures the $60,000,000?",
-            "What if the plan had no qualifying trust?"
+            "Where do unusual investment gains go in the statements?",
+            "What if the plan had no qualifying trust?",
+            "How is the promise measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-matters.v2",
           "preset": "card-matters",
-          "text": "For years, a government could promise richer pensions instead of raises and show almost nothing for it, because the bill came decades later. Today's teachers and officers were paid partly with tomorrow's taxes, and no balance sheet said so.\n\nReporting the gap changes the conversation. A council that wants to skip a contribution can see the liability rise, and voters can see it too. If it is left out, the people hurt most are the ones with the least warning: younger taxpayers who inherit the shortfall, and employees whose pensions depend on a city that did not know how far behind it was.",
+          "text": "Employees earn their pensions while they work, so the cost belongs to the people who receive their services now. If a government skips contributions, it pushes that cost onto later taxpayers. Reporting the gap shows it happening.\n\nSuppose Kodiak County has a total pension liability of $200,000,000 and a plan with $130,000,000 of net assets. The gap is $70,000,000. If the county reports only its unpaid contributions of $1,000,000:\n\n- Liabilities are understated by $70,000,000 - $1,000,000 = $69,000,000.\n- Net position is overstated by the same amount.\n\nThe commissioners see a sound balance sheet and offer richer pensions in place of raises, because pensions appear to cost nothing. The gap grows, and nobody outside the actuary's office notices.\n\nYears later, the required contributions climb. Those hurt most had the least warning: younger taxpayers, who pay for work done before they arrived, and employees, whose retirement depends on a county that did not know how far behind it was. With the $70,000,000 on the balance sheet, a commissioner who wants to skip a contribution has to explain why the number went up.",
           "followups": [
             "Do benefit payments change the net pension liability?",
             "How is pension expense different from contributions?",
-            "Why does this make unrestricted net position negative?"
+            "How often must the liability be measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.net-pension-liability.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "891bd0e25b63",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-plain.v1",
-          "preset": "card-plain",
-          "text": "To say what a pension due in 30 years is worth today, you have to assume a rate of return. A higher rate makes the promise look smaller, so the choice matters a great deal.\n\nThe rule ties the rate to where the money will come from. As long as the plan's own investments are expected to cover the benefits, use what those investments should earn. After the pot runs dry, the city will have to find the money itself, much as if it borrowed, so use a municipal bond rate.\n\nThe two are then boiled down to one rate that gives the same result.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rate follows the money that will pay the benefits. A pension due in 30 years has to be discounted to today's value, and the right rate depends on who will cover it.\n\n- **While plan assets last.** The plan's investments will pay these benefits, and they earn a return until then. So the rate is the long-term expected return on those investments.\n- **After plan assets run out.** The employer will have to find the money itself, much as if it were borrowing. So the rate is what a highly rated municipal borrower pays: a 20-year, tax-exempt bond rate, AA/Aa or higher.\n\nAn actuary projects the plan's contributions, earnings, and benefits year by year to find the crossover point. The two sets of present values are then expressed as **one rate** that gives the same total. That single rate is used to measure the liability.\n\nTwo results follow. If assets are projected to cover every benefit payment, the expected return applies to all periods. If the plan holds little, most benefits are discounted at the bond rate.\n\nThe direction matters on the exam. The bond rate is usually lower than the expected return, and a lower rate gives a **larger** present value. So a poorly funded plan has a lower blended rate and a larger liability.\n\nA common trap uses the expected return for every year no matter how well the plan is funded. Another uses the bond rate for every year, which is the rule for a plan with no qualifying trust.",
           "followups": [
-            "What happens to the liability if the rate falls?",
-            "What if the plan never runs out of assets?",
-            "What rate applies to a plan without a trust?"
+            "What do projected benefit payments include?",
+            "Which actuarial cost method goes with this rate?",
+            "Is a change in the rate recognized in expense at once?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-example.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly County's pension trust expects its investments to earn 7% over the long run. The 20-year, tax-exempt municipal bond rate is 4%. The actuary projects that plan assets will cover benefits for the next 25 years and then run out.\n\n- Benefits paid in years 1 through 25 are discounted at 7%.\n- Benefits paid after that are discounted at 4%.\n- The actuary then finds the **single rate** that gives the same total present value. It falls somewhere between 4% and 7%.\n\nIf the county raised its contributions enough for the assets never to run out, the rate would be 7% throughout, and the total pension liability would be smaller.",
+          "text": "Grizzly County's pension trust expects to earn 7% on its investments, and the municipal bond rate is 4%. To keep the arithmetic short, suppose only two benefit payments of $1,000,000 remain, one in 10 years and one in 30. Plan assets are projected to cover the first but not the second.\n\n1. **First payment,** covered by plan assets, at 7%: about $508,000 today.\n2. **Second payment,** not covered, at 4%: about $308,000 today.\n3. **Total:** $508,000 + $308,000 = $816,000.\n4. **Single rate.** Discounting both payments at about 5.2% gives the same total. That is the blended rate, and it falls between 4% and 7%.\n\n**Change one fact.** The county raises its contributions enough for plan assets to cover both payments. Now 7% applies throughout, and the second payment is worth only about $131,000 today. The liability falls to $508,000 + $131,000 = $639,000. The county will pay retirees the same $2,000,000. Funding the plan changed the rate, and the rate changed the liability.",
           "followups": [
-            "How is a change in this rate recognized in expense?",
-            "Which cost method goes with this rate?",
-            "What do projected benefit payments include?"
+            "How is this liability turned into a net pension liability?",
+            "What if the county had no qualifying trust?",
+            "How would the drop in the liability reach expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-matters.v2",
           "preset": "card-matters",
-          "text": "A government that sets aside too little should not get to measure its promise as if the investments existed. If it could use 7% for every year, a badly funded plan would look nearly as healthy as a well-funded one, and the liability would come out too low exactly where the danger is greatest.\n\nThe blended rate builds in a consequence. Pay less into the plan, and the date when assets run out moves closer, more years are discounted at the low rate, and the reported liability grows. Employees, bondholders, and voters can see the effect of skipped contributions long before a pension check is at risk.",
+          "text": "A government that saves too little should not measure its promise as if the investments were there. The blended rate stops that, and it makes underfunding visible.\n\nSuppose Polar City's plan is projected to run out of assets in 15 years, but the city discounts every benefit at its 7% expected return. The bond rate is 4%. Benefits paid after year 15 are discounted at too high a rate, so:\n\n- The total pension liability is understated, and the net pension liability with it.\n- Net position is overstated.\n- The badly funded plan looks nearly as healthy as a neighbor's plan that really does have the assets.\n\nA council reading that report sees no reason to raise contributions and may even cut them. The assets run out sooner, and the taxpayers of that later year have to cover the full benefits from their own taxes.\n\nUnder the blended rate, the same cut has a price that shows at once. The run-out date moves closer, more years are discounted at 4%, and the reported liability rises. Employees, bondholders, and voters see the effect of skipped contributions long before a pension check is at risk.",
           "followups": [
-            "How often is the liability measured?",
-            "Does a rate change hit pension expense at once?",
-            "Does OPEB use the same kind of blended rate?"
+            "Does OPEB use the same kind of blended rate?",
+            "How is the plan's fiduciary net position measured?",
+            "What date is the liability measured as of?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.pension-discount-rate.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "d5a84e3beda2",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Pension numbers are full of guesses about how long people will live, what raises they will get, and what the markets will do. Each year brings some difference between the guess and what happened.\n\nIf every difference went into that year's expense, pension cost would jump around with the stock market. So these three are spread out: the first two over the average remaining working lives of the plan's members, and the investment difference over five years.\n\nChanging the benefits is not a wrong guess. It is a decision to promise more or less for work already done, so its full cost counts now.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Pension accounting rests on estimates of how long people will live, what raises they will get, and what the markets will return. These three items are the places where an estimate changed or turned out wrong.\n\n1. **Experience differences.** What happened to the plan's members differed from the forecast. For example, retirees lived longer than expected.\n2. **Changes of assumptions.** The forecast itself was revised, such as a new discount rate or mortality table.\n3. **Projected vs. actual investment earnings.** The plan earned more or less than it was projected to earn.\n\nThe first two concern the members, so they are spread over the average remaining service lives of everyone in the plan. Inactive members count too, and because they have no service left, they shorten the average. Investment results have nothing to do with careers, so they get a fixed five years. \"Closed\" means that each year's difference has its own five-year clock, which never restarts.\n\nThis year's expense takes the first slice. The rest is a **deferred outflow** when the change is unfavorable and a **deferred inflow** when it is favorable.\n\nChanges of benefit terms are different. They are decisions about work already done, not estimates that missed, so their full cost goes into expense at once.\n\nThe trap is the liability. Deferral affects only pension **expense**. The net pension liability takes the full amount of every item in the year it happens.",
           "followups": [
-            "When is a deferral an outflow and when an inflow?",
-            "What counts as a change of assumptions?",
-            "Do the deferrals affect the net pension liability?"
+            "Which other items go into pension expense immediately?",
+            "How are contributions made after the measurement date reported?",
+            "Does an OPEB plan defer the same items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-example.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-example.v2",
           "preset": "card-example",
-          "text": "Polar City's pension plan was projected to earn $2,000,000 this year but earned $1,500,000. The average remaining service life of all its members is six years. The same year, retirees lived longer than expected, which added $600,000 to the liability.\n\n- **Investment shortfall:** $500,000 ÷ 5 = $100,000 goes into this year's pension expense, and $400,000 stays as a deferred outflow.\n- **Experience loss:** $600,000 ÷ 6 = $100,000 goes into expense, and $500,000 stays as a deferred outflow.\n\nIf the city had also granted retirees an increase that added $300,000 to the liability, all $300,000 would be expense this year.",
+          "text": "Polar City's pension plan was projected to earn $2,000,000 this year but earned $1,500,000. In the same year, retirees lived longer than expected, which added $600,000 to the total pension liability. The average remaining service life of all members is six years.\n\n1. **Investment shortfall:** $2,000,000 - $1,500,000 = $500,000. Over five years, $500,000 ÷ 5 = $100,000 goes into this year's expense, and $400,000 stays as a deferred outflow.\n2. **Experience loss:** $600,000 ÷ 6 = $100,000 goes into this year's expense, and $500,000 stays as a deferred outflow.\n\nTogether, the two items add $200,000 to expense this year and leave $900,000 of deferred outflows. The net pension liability is already higher by the full $500,000 + $600,000 = $1,100,000.\n\n**Change one fact.** The $600,000 comes from a benefit increase that the council granted to retirees. Now nothing is spread. All $600,000 is expense this year, and the only deferral left is the $400,000 from the investments. The liability is the same as before, but this year's expense from the two items is $700,000.",
           "followups": [
             "What if the plan had earned more than projected?",
-            "By how much does the net pension liability change?",
-            "What happens to the $400,000 next year?"
+            "What happens to the $400,000 next year?",
+            "Where do deferred outflows appear in the statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-matters.v2",
           "preset": "card-matters",
-          "text": "One bad year in the markets could add millions to a city's reported costs, though no service became more expensive. A council reacting to that spike might lay off staff or raise taxes, and then face the opposite spike a year later. Spreading the differences keeps the yearly cost readable.\n\nBut the smoothing is only in expense. The whole difference reaches the net pension liability at once, so the shortfall is not hidden. Benefit increases are kept out of the deferral on purpose. If their cost could be spread, officials could grant them before an election and leave most of the expense for their successors.",
+          "text": "Pension plans hold large investments, so one bad year in the markets can move millions. Spreading the differences keeps a government's yearly cost close to what its pensions cost over time.\n\nSuppose Bear City's plan falls $10,000,000 short of its projected earnings. If the whole amount went into expense, pension cost would jump by $10,000,000 in a year when no service became more expensive. The council might lay off staff, and then see the opposite swing the next year. With the deferral, expense rises by $2,000,000 a year for five years.\n\nThe smoothing hides nothing, because the net pension liability goes up by the full $10,000,000 at once. A reader who watches only expense could miss that, so the deferred outflow of $8,000,000 on the statement of net position shows how much is still to come.\n\nBenefit increases are kept out on purpose. Imagine that the council grants retirees a raise costing $6,000,000 just before an election. If it were deferred over six years, expense would be understated by $5,000,000 that year, and officials who had moved on would leave the cost to their successors' budgets.",
           "followups": [
-            "Where do deferred outflows appear in the statements?",
-            "What goes into pension expense immediately?",
-            "Are contributions after the measurement date deferred too?"
+            "When is a deferral an inflow instead of an outflow?",
+            "How do these items affect the net pension liability?",
+            "Why is the investment period five years and not service lives?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.deferred-pension-items.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "115fde29be42",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Picture the gap between what has been promised and what has been saved. Anything that raises the promise, or drains the savings for something else, widens the gap. Anything that adds to the savings narrows it.\n\nAnother year of work and another year of interest raise the promise. Running the plan costs a little. Contributions and investment earnings build up the savings.\n\nPaying retirees does neither. The plan has $1,000,000 less, but it also owes $1,000,000 less, so the gap is the same as before.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The net pension liability is the gap between two balances: the promise (total pension liability) and the savings (plan fiduciary net position). To find the effect of any item, ask which balance it touches.\n\n| Item | Promise | Savings | Gap |\n|---|---|---|---|\n| Service cost, interest | Up | None | Up |\n| Administrative expense | None | Down | Up |\n| Contributions | None | Up | Down |\n| Investment earnings | None | Up | Down |\n| Benefits paid | Down | Down | None |\n\nService cost is the benefit employees earned by working this year. Interest arises because the promised payments are one year closer, so their present value has grown.\n\nBenefits paid are the item that catches people. The plan has $1,000,000 less, but it also owes $1,000,000 less. The promise was kept, and the distance between the two balances did not move.\n\nThree points for harder questions:\n\n- Use **actual** investment earnings, not projected. Projected earnings belong in pension expense.\n- **Employee** contributions count the same way as the employer's. Both add to the savings.\n- Assumption changes and experience differences change the gap by their **full** amount at once, even though expense takes them over several years.\n\nThe change in the liability is therefore not the same as pension expense. Employer contributions, for instance, lower the liability but are no part of expense in a single-employer plan.",
           "followups": [
-            "What does an assumption change do to the gap?",
-            "Do employee contributions count the same way?",
-            "What if earnings had been projected at $900,000?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Add what raises the total pension liability:** service cost and interest, $400,000 + $900,000 = $1,300,000.\n2. **Add what drains the plan's net position with no benefit paid:** administrative expense, $1,300,000 + $20,000 = $1,320,000 of increases.\n3. **Total what builds the plan's net position:** $800,000 of contributions + $700,000 of earnings = $1,500,000 of decreases.\n4. **Combine:** $5,000,000 + $1,320,000 - $1,500,000 = **$4,820,000**.\n\nThe slip is to subtract the $1,000,000 of benefits, which gives $3,820,000. Benefits lower the liability and the plan's net position by the same amount, so the difference between them stays put.",
-          "followups": [
+            "How would a change of benefit terms affect the gap?",
             "Which of these items go into pension expense?",
-            "What if the city had contributed nothing?",
-            "What if investments had lost money?"
+            "What discount rate determines the interest amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-matters.v1",
-          "preset": "card-matters",
-          "text": "This roll-forward shows who or what moved the gap. Here it fell by $180,000, and contributions and earnings did that together. Had the markets returned nothing, the liability would have grown to $5,520,000 even though the city paid the same amount in.\n\nA council that sees only the ending figure may credit itself for a good market, cut its contribution, and be surprised the next year. Treating benefit payments as progress is a worse mistake. A plan with many retirees would seem to be shrinking its liability just by paying them, while its savings ran down.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **What raised the promise.** Another year of work and another year of interest increase the total pension liability: $400,000 + $900,000 = $1,300,000.\n2. **What drained the plan's savings without paying a benefit.** Administrative expense lowers net position and leaves the promise alone, so it widens the gap: $1,300,000 + $20,000 = $1,320,000 of increases.\n3. **What built the savings.** Contributions and actual earnings narrow the gap: $800,000 + $700,000 = $1,500,000 of decreases.\n4. **Benefits paid.** The $1,000,000 lowers both balances, so its effect on the gap is zero.\n5. **Ending liability.** $5,000,000 + $1,320,000 - $1,500,000 = **$4,820,000**.\n\nAn easy mistake is to subtract the benefits as well, which gives $3,820,000. That counts the drop in the promise and forgets the equal drop in the plan's assets. Another slip is to treat administrative expense as a decrease because it is a payment, which gives $4,780,000.",
           "followups": [
-            "Can the liability fall while the plan gets weaker?",
+            "What if investments had lost money?",
             "What contribution would have kept the liability level?",
-            "Which changes are deferred in expense?"
+            "How would a $300,000 assumption change alter the answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The roll-forward shows why the gap moved, and the ending balance alone cannot. That matters because some causes are under the government's control and others are not.\n\nHere the liability fell by $180,000. Contributions of $800,000 did not do that alone, since the year added $1,320,000 of new cost. Investment earnings of $700,000 made up the rest. Had the markets returned nothing, the liability would have **risen** to $5,520,000 with the same contribution.\n\nNow suppose the council sees only that the balance went down. It credits its own thrift and trims next year's contribution to $500,000. If earnings are zero and the other amounts repeat, the gap grows by $1,320,000 - $500,000 = $820,000, to $5,640,000. The council is surprised, and later budgets have to catch up.\n\nTreating benefit payments as progress does more damage. A plan with many retirees would seem to shrink its liability by $1,000,000 a year just by sending checks. The reported liability would be understated by that much while the assets behind it ran down, and the employees still working would be the ones left with an empty plan.",
+          "followups": [
+            "Which changes in the liability are deferred in expense?",
+            "Why are earnings compared with a projected amount?",
+            "Can a government report a net pension asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps": 3,
+        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "2c5a72ebc7dd",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Many governments promise retirees health insurance. Some save for it in a locked trust. Others pay the premiums as the bills arrive.\n\nWith a trust there is a pot of money, so you report the promise less the pot. The pot also earns a return, so that return helps set the discount rate for as long as the pot lasts.\n\nWith no trust there is nothing to subtract and nothing earning a return. The whole promise is the liability, measured at a municipal bond rate. That rate is usually lower, and a lower rate makes a far-off promise look bigger.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Everything turns on whether money has really been locked away for retirees. OPEB is mostly retiree health care, and many governments pay for it as the bills arrive.\n\n**With a qualifying trust,** there are plan assets. So the government subtracts them and reports the **net** OPEB liability. Those assets also earn a return, so the expected return is the discount rate for as long as the assets are projected to cover benefits. After that, the municipal bond rate applies, and the two are blended into one rate.\n\n**With no qualifying trust,** there is nothing to subtract and nothing invested. The government reports the **total** OPEB liability and uses the municipal bond rate for every period. That rate is usually lower than an expected investment return, which makes the present value larger. It also changes every year, so the liability swings with bond yields.\n\nA trust qualifies only when all three of these hold:\n\n1. Contributions are irrevocable.\n2. Its assets are dedicated to providing OPEB.\n3. Its assets are protected from creditors, including the employer's.\n\nThe trap is money that has only been set aside. A reserve account for retiree health care, or a trust that fails one test, does not reduce the liability. The plan is treated as having no trust.\n\nThe rest of the measurement is the same for both: projected benefits, attributed to past service by the entry age method.",
           "followups": [
-            "What makes a trust qualify?",
-            "What if a city saves money outside a trust?",
-            "How are benefit payments recorded without a trust?"
+            "How are benefit payments recorded without a trust?",
+            "What is an implicit rate subsidy?",
+            "What can a very small plan use instead of a valuation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-example.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-example.v2",
           "preset": "card-example",
-          "text": "Two counties promise the same retiree health care.\n\n**Kodiak County** pays into a qualifying trust. Its total OPEB liability, at a blended rate, is $20,000,000, and the trust holds $6,000,000. It reports a **net OPEB liability** of $20,000,000 - $6,000,000 = $14,000,000.\n\n**Koala County** has also saved $6,000,000, but in its own reserve account, which the county board could spend on something else. That is not a trust. It must use the municipal bond rate, which raises the measured promise to, say, $25,000,000, and it reports the full **total OPEB liability** of $25,000,000. The $6,000,000 stays among the county's own assets.",
+          "text": "Kodiak County pays into a qualifying trust for its retirees' health care. At its blended rate, the total OPEB liability is $20,000,000, and the trust holds $6,000,000.\n\n1. **Is there a qualifying trust?** Yes, so plan assets count.\n2. **Liability:** $20,000,000 - $6,000,000 = a **net OPEB liability** of $14,000,000.\n\n**Change one fact.** The county keeps the $6,000,000 in its own reserve account, which the county board may spend on anything.\n\n1. **Is there a qualifying trust?** No. The board can take the money back, so it is not dedicated to retirees.\n2. **Discount rate.** The municipal bond rate now applies to every period. Suppose the lower rate raises the measured promise to $25,000,000.\n3. **Liability:** the full **total OPEB liability** of $25,000,000.\n\nThe liability is $11,000,000 higher for the same benefits and the same savings. Of that, $6,000,000 comes from losing the subtraction and $5,000,000 from the lower rate. The reserve has not vanished. It is still reported among the county's own assets.",
           "followups": [
-            "What would Koala County need to do to qualify?",
-            "What is each county's General Fund expenditure?",
-            "Does a change in bond rates affect both counties?"
+            "What would the county need to do to qualify?",
+            "What does the General Fund report for benefits paid?",
+            "How is a drop in the bond rate recognized in expense?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-matters.v2",
           "preset": "card-matters",
-          "text": "Money that a council can take back is not really set aside for retirees. If a reserve account could reduce the liability, a county could show a small debt for health care, then use the account to close a budget gap, and the retirees would find that the backing was never there.\n\nThe low bond rate has a point as well. A county with no invested assets has no business assuming that investments will pay part of the bill. The larger liability tells taxpayers what pay-as-you-go means: they will cover the cost in full, year after year, for people who have already retired.",
+          "text": "Money that a council can take back is not really saved for retirees. The rule gives credit only for assets that can be used for nothing else.\n\nSuppose Panda City promises retiree health care with a total OPEB liability of $40,000,000, and it keeps $15,000,000 in a reserve labeled for retirees. If it reports $25,000,000:\n\n- Liabilities are understated by $15,000,000, before any correction for the discount rate.\n- Net position is overstated if the reserve is also left among the city's assets, because the same $15,000,000 has been counted twice.\n\nResidents believe that more than a third of the promise is funded. Then a recession cuts tax revenue, and the council spends the reserve to balance its budget. Nothing stops it. The liability jumps back to its true size, and the backing that retirees were counting on is gone.\n\nThe bond rate carries a message too. A city with no invested assets has no basis for assuming that investment returns will pay part of the bill. The larger liability tells taxpayers what pay-as-you-go means: they will cover the full cost each year for people who have already retired.",
           "followups": [
-            "What are the three trust criteria?",
             "Does the same split apply to pension plans?",
-            "What is an implicit rate subsidy?"
+            "Which OPEB changes are deferred?",
+            "Can a government owe OPEB without paying any premiums?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.opeb-trust-vs-no-trust.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "92e8b334407e",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When an employee earns a day off and has not taken it yet, the city owes something. The three conditions ask whether that debt is real.\n\nHas the person already done the work that earned it? Does the day carry over, or vanish at year-end? And will it probably be taken or paid for? If all three are yes, the city records it now.\n\nThe surprising part is sick leave. Even if the city never pays anyone for unused sick days, it still pays people while they are out sick. A sick day that will probably be used is a cost the city already owes.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Together, the three conditions ask whether the government already owes something for leave that nobody has taken yet.\n\n1. **Attributable to services already rendered.** The employee has done the work that earned the leave. Days to be earned next year are next year's cost.\n2. **Accumulates.** Unused days carry forward. If they vanish at year-end, there is nothing left to owe.\n3. **More likely than not to be used or paid.** This means a better than even chance, judged from the leave policy and the history of how leave is actually used. Any form of settlement counts: time off, a cash payout, or another settlement.\n\nThe third condition is where sick leave changed. Under the older rules, sick leave was accrued only if it would be paid out at termination. GASB 101 also counts days that will be **used** as time off, because the government pays employees while they are out sick. So a city that never cashes out sick leave can still have a large sick leave liability.\n\nSome leave has its own rule:\n\n- Leave expected to convert into pension or OPEB benefits is excluded, since it is measured there.\n- Parental, military, and jury duty leave are recognized only when the leave begins.\n- Unlimited leave, and holidays on a fixed date, are recognized when used.\n\nLeave already taken but not yet paid is a liability without these tests.\n\nOn the exam, apply all three to each type of leave, and count only the hours likely to be used.",
           "followups": [
-            "How does the city judge \"more likely than not\"?",
-            "When is parental leave recognized?",
-            "What about leave that converts into pension credit?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-example.v1",
-          "preset": "card-example",
-          "text": "Cub City looks at three kinds of leave at year-end:\n\n- **Vacation:** 5,000 hours earned and unused, all of which carry forward. History shows that nearly all will be taken or paid. It meets the three conditions, so it is accrued.\n- **Sick leave:** 8,000 hours carry forward and are never paid at termination. History suggests that 3,000 will be used. Those **3,000 hours** are accrued. The other 5,000 are not, because they probably will not be used.\n- **Personal days:** any not used by December 31 are lost. They do not accumulate, so nothing is accrued.",
-          "followups": [
-            "What pay rate is applied to these hours?",
-            "How much would the General Fund report?",
-            "What if sick leave could be cashed out at retirement?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Under the older rules, many governments showed no liability for sick leave because they did not pay it out at termination. A city with a long-serving workforce could have thousands of banked days that it would certainly pay for, one absence at a time, and readers saw nothing.\n\nThe third condition keeps the figure from ballooning the other way. Accrue every banked hour, including those that experience says will never be used, and the city reports a debt it will not pay. That could make a union's leave benefits look more costly than they are when a contract is on the table.",
-          "followups": [
-            "Which leave is recognized only when it is used?",
+            "What pay rate is used to measure the liability?",
             "Do payroll taxes belong in the liability?",
-            "How did GASB 101 change the note disclosure?"
+            "What does a governmental fund report for unused leave?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear City reviews three kinds of unused leave at year-end. All of it was earned by work already done, so the first condition is met throughout.\n\n1. **Vacation, 5,000 hours.** Unused hours carry forward, and history shows that nearly all are taken or paid. Suppose the city expects 4,800 hours to be used or paid. It accrues **4,800 hours**.\n2. **Sick leave, 8,000 hours.** Hours carry forward but are never paid at termination. History suggests that 3,000 will be used. The city accrues **3,000 hours**. The other 5,000 are not likely to be used, so they fail the third condition.\n3. **Personal days, 600 hours.** Any not used by December 31 are lost. They do not accumulate, so the city accrues **nothing**.\n\nThe liability covers 4,800 + 3,000 = 7,800 hours.\n\n**Change one fact.** The city starts letting personal days carry forward, and it expects 500 of the 600 hours to be taken next year. All three conditions are now met for those 500 hours, and the liability covers 8,300 hours.",
+          "followups": [
+            "How are these hours turned into a dollar amount?",
+            "What about sick leave that converts into pension credit?",
+            "When would parental leave be recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Leave is a cost of the year in which people do the work, even if they take the time off much later. The conditions put it in that year and keep out leave that will never cost anything.\n\nSuppose Grizzly County employees hold 40,000 hours of sick leave, never paid out at termination. Experience says that 25,000 will be used, and pay averages $40 an hour.\n\n- **Accrue nothing,** as many governments did under the older rules, and liabilities are understated by 25,000 × $40 = $1,000,000. The county will certainly pay for those hours, one absence at a time, and readers see no sign of it.\n- **Accrue every banked hour,** and liabilities are $1,600,000. That is overstated by 15,000 × $40 = $600,000, a debt that experience says will never be paid.\n\nEither error reaches real decisions. With nothing accrued, a county that lets leave pile up looks thrifty, and a later council meets the cost with no warning. With too much accrued, the leave benefit looks more expensive than it is, just as the union's contract is being negotiated. Employees could lose a benefit because of hours they were never going to use.",
+          "followups": [
+            "How did GASB 101 change the note disclosure?",
+            "Which leave is recognized only when it is used?",
+            "Where is the full liability reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-example": 1,
-        "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-example": 2,
+        "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.unused-leave-criteria.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "7f3c90a8590f",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Employees have 14,000 sick hours in the bank, but experience says that only about 10,000 will ever be used or paid. So the city owes for 10,000.\n\nWhat does an hour cost? The city pays $30, and it must also pay its share of payroll taxes on that $30, another 8%. Those taxes exist only because the leave is paid, so they are part of the bill: $32.40 an hour in all.\n\nToday's pay rate is used. Nobody has to guess what people will earn when they finally take the time off.",
+          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The liability is a count of hours times what each hour will cost. Each part has its own rule.\n\n**Hours.** Count only leave that is more likely than not to be used for time off or otherwise paid. Here that is 10,000 of the 14,000 hours. The other 4,000 are in the records, but experience says that they will probably never be used, so the city does not expect to pay for them.\n\n**Pay rate.** Use each employee's rate at the statement date, $30. The city does not forecast raises. If pay goes up next year, the remaining hours are measured again at next year's rate, and the increase is part of next year's expense.\n\n**Salary-related payments.** Add amounts the employer must pay because it pays the leave, such as its share of Social Security and Medicare taxes. They must be tied to the leave payment **directly and incrementally**, which means that the payment itself causes them. At 8%, they bring the cost to $30 × 1.08 = $32.40 an hour.\n\nLeave that has been used but not yet paid is measured at the amount to be paid.\n\n**Where it goes.** The full amount is reported in the government-wide statements and in any proprietary fund. A governmental fund reports only leave that has matured, such as payouts owed to employees who left before year-end. If a question asks for the General Fund's liability, the $324,000 is not the answer.",
+          "followups": [
+            "How does the city judge which hours are likely to be used?",
+            "What can the notes disclose about changes in the liability?",
+            "How much of this liability is due within one year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Choose the hours.** Only leave that is more likely than not to be used or paid is a liability: 10,000 hours. The other 4,000 are left out.\n2. **Price them.** Use the pay rate at the statement date: 10,000 × $30 = $300,000.\n3. **Add the payroll taxes.** The city will owe them because it pays the leave, so they are part of the cost: $300,000 × 8% = $24,000.\n4. **Total.** $300,000 + $24,000 = **$324,000**. In one step, that is 10,000 × $30 × 1.08.\n\nAn easy mistake is to use every hour in the bank: 14,000 × $30 × 1.08 = $453,600. That records a liability for leave the city does not expect to pay. Stopping after step 2 is another slip. It gives $300,000 and leaves out the $24,000 of taxes that come with the pay.",
           "followups": [
             "What if pay rates rise next year?",
             "How would vacation hours be added in?",
-            "What happens to the other 4,000 hours?"
+            "What if $20,000 were owed to employees who had retired?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Choose the hours.** Only leave that is more likely than not to be used or paid counts: 10,000, not 14,000.\n2. **Price them at the year-end pay rate:** 10,000 × $30 = $300,000.\n3. **Add the payroll taxes** that the city will owe because it pays the leave: 8% × $300,000 = $24,000.\n4. **Total:** $300,000 + $24,000 = **$324,000**.\n\nThe usual slip is to use all 14,000 hours, which gives 14,000 × $30 × 1.08 = $453,600. Stopping at $300,000 is the other one. The full $324,000 is government-wide. A governmental fund reports only the part that has matured, such as payouts due to people who have left.",
-          "followups": [
-            "What if $20,000 were owed to retired employees?",
-            "Which other payments count as salary-related?",
-            "How is the year's expense found from this balance?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave is a cost of the year in which people worked, even if they take the time off much later. Measure it wrong, and the cost of services this year is wrong as well.\n\nCount all 14,000 hours, and the city reports about $130,000 of debt that experience says it will not pay. Forget the payroll taxes, and it is short by $24,000, a small gap for one department but a large one across a whole workforce. When many long-time employees retire in the same few years, a city that measured the liability honestly has had time to plan for the payouts.",
+          "text": "The people who receive this year's services should bear this year's costs, and leave is one of them. If the liability is measured wrong, the cost of services is wrong too.\n\nThe three inputs can fail in different directions in this case:\n\n- **All 14,000 hours.** Liabilities are overstated by 4,000 × $32.40 = $129,600, and the city reports a debt that experience says it will never pay.\n- **No payroll taxes.** Liabilities and expense are understated by $24,000. That is small for one department, but for a workforce holding 1,000,000 hours, it would be $2,400,000.\n- **A guessed future pay rate.** Costs of later raises land in this year's expense, and two cities with the same workforce report different amounts because they guessed differently.\n\nThe harm shows when many long-time employees retire within a few years. A city that left out the taxes and priced its hours carelessly has set aside too little. It has to pay departing workers from the budget for people still on the job, so positions stay empty and residents wait longer for services. A city that measured the liability well has had time to plan.",
           "followups": [
-            "Where is this liability reported?",
-            "How does the change in the liability affect the reconciliation?",
-            "How much of it is due within one year?"
+            "Which leave is excluded because it becomes a pension benefit?",
+            "Where do governmental funds show matured leave?",
+            "Why is sick leave that is only used counted at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps": 3,
+        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-matters": 2,
+        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-detail": 1
       }
     }
   ]

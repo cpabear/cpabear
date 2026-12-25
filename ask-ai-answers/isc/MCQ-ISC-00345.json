@@ -3,33 +3,33 @@
   "hash": "e709eeb1e162",
   "answers": [
     {
-      "id": "MCQ-ISC-00345.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00345.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the file is a limited data set, so Bear needs a data use agreement. Bear removed direct identifiers but kept dates and ZIP codes.\n\n**The file is a limited data set, so Bear needs a data use agreement.** This is the answer. It is still PHI, but may go to researchers without authorization under an agreement not to identify or contact members.\n\n**The file is de-identified, so Bear may release it without restriction.** Safe harbor would require removing date elements except the year and geography smaller than a state (first three ZIP digits at most, if populous). The other route, an expert's determination, was not used: no expert reviewed the file.\n\n**The file is PHI, so each member must sign an authorization first.** A limited data set needs no authorization; the data use agreement takes its place.\n\n**The file is PHI, so Bear may not disclose it for research at all.** Research is one permitted purpose for a limited data set.",
+      "text": "The answer is that the file is a limited data set, so Bear needs a data use agreement. Bear removed the direct identifiers but kept dates and five-digit ZIP codes, which is exactly what a limited data set looks like.\n\n**The file is a limited data set, so Bear needs a data use agreement.** This is the answer. A limited data set removes direct identifiers, such as names, street addresses, telephone numbers, and account numbers, but may keep dates, towns or cities, states, and ZIP codes. It is still PHI. Bear may disclose it without authorization for research, public health, or health care operations, under a data use agreement in which Polar University's researchers promise, among other things, not to identify or contact the members.\n\n**The file is de-identified, so Bear may release it without restriction.** Removing names and Social Security numbers is not enough. Under the safe harbor method, Bear would also have to remove every element of a date except the year (dates of birth and service included) and geographic units smaller than a state, keeping at most the first three digits of a ZIP code for a populous area. The other route, an expert's determination that the risk of identification is very small, was not used: no expert reviewed the file.\n\n**The file is PHI, so each member must sign an authorization first.** The file is PHI, but a limited data set is one of the permitted disclosures that need no authorization. The data use agreement takes the authorization's place.\n\n**The file is PHI, so Bear may not disclose it for research at all.** Research is one of the three purposes, with public health and health care operations, for which a covered entity may disclose a limited data set.",
       "followups": [
         "What would Bear have to remove to de-identify the file?",
         "What must the researchers promise in the data use agreement?",
         "Could an expert determination make this file de-identified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00345.mcq-concept.v2",
+      "id": "MCQ-ISC-00345.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "More removed identifiers mean freer sharing.\n\n| Level | What is removed | Still PHI? | How it may be shared |\n|---|---|---|---|\n| PHI | Nothing | Yes | Only as the rule permits or requires, or with authorization |\n| Limited data set | Direct identifiers, such as names, street addresses, telephone numbers, and account numbers; dates, towns or cities, states, and ZIP codes may stay | Yes | Without authorization, for research, public health, or health care operations, under a data use agreement |\n| De-identified | Enough that there is no reasonable basis to identify anyone: by expert determination, or under the safe harbor method (including all date elements but the year and geography smaller than a state) | No | Free of the rule's limits |\n\nBear's file drops names and numbers but keeps birth dates, service dates, and five-digit ZIP codes. With no expert review, it is not de-identified but is a limited data set, which research may use under a data use agreement.\n\nSee [De-identified Information](/isc/regulations-standards-and-frameworks/#de-identified-information).",
+      "text": "This question tests the line between PHI, a limited data set, and de-identified information.\n\nThe idea: the Privacy Rule protects health information that identifies someone. Strip out enough identifiers and the information can be shared more freely, but how freely depends on how much was stripped.\n\n| Level | What is removed | Still PHI? | How it may be shared |\n|---|---|---|---|\n| PHI | Nothing | Yes | Only as the rule permits or requires, or with authorization |\n| Limited data set | Direct identifiers, such as names, street addresses, telephone numbers, and account numbers; dates, towns or cities, states, and ZIP codes may stay | Yes | Without authorization, for research, public health, or health care operations, under a data use agreement |\n| De-identified | Enough that there is no reasonable basis to identify anyone: by expert determination, or under the safe harbor method (including all date elements but the year and geography smaller than a state) | No | Free of the rule's limits |\n\nBear's file drops names, addresses, phone numbers, Social Security numbers, and member numbers, but keeps dates of birth, dates of service, and five-digit ZIP codes. Those dates and ZIP codes keep it from meeting the safe harbor method, and no expert has reviewed it, so it is not de-identified. It does fit the limited data set row, and the purpose, a cost study by university researchers, is research. So Bear may disclose it without the members' authorization once the researchers sign a data use agreement. See [De-identified Information](/isc/regulations-standards-and-frameworks/#de-identified-information).",
       "followups": [
         "Does a limited data set appear in an accounting of disclosures?",
         "Can a limited data set be used for marketing?",
         "What counts as a direct identifier?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00345.mcq-explain-choices": 2,
-    "MCQ-ISC-00345.mcq-concept": 2,
+    "MCQ-ISC-00345.mcq-explain-choices": 3,
+    "MCQ-ISC-00345.mcq-concept": 3,
     "MCQ-ISC-00345.mcq-remember": 1
   }
 }

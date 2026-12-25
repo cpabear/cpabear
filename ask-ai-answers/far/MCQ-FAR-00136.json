@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00136.mcq-concept.v2",
+      "id": "MCQ-FAR-00136.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The Total column shows each row's effect on equity as a whole. A row that only moves amounts between columns totals zero.\n\n- Net income and stock issued increase equity.\n- Other comprehensive loss, treasury stock purchases, and **declared** cash dividends decrease it. The unpaid part is a liability.\n- A stock dividend moves retained earnings into contributed capital, so its total is zero.\n\nSee [A Complete Statement](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#a-complete-statement).",
+      "text": "This question tests the Total column of the statement of changes in stockholders' equity. Each row is a transaction, and the Total column shows its effect on equity as a whole. A row that only moves amounts between columns adds nothing to the total.\n\n| Kodiak's row | Columns affected | Effect on total |\n|---|---|---:|\n| Net income | Retained earnings | $250,000 |\n| Other comprehensive loss | AOCI | (15,000) |\n| Common stock issued | Common stock and APIC | 90,000 |\n| Cash dividends declared | Retained earnings | (70,000) |\n| 10% stock dividend | Retained earnings down; common stock and APIC up | 0 |\n| Treasury stock purchased | Treasury stock | (35,000) |\n\nTwo points decide this one. A dividend reduces retained earnings when it is declared; the unpaid part is a liability, dividends payable, and paying it later does not touch equity. And a stock dividend relabels retained earnings as contributed capital, so its row nets to zero.\n\nEnding equity is $1,200,000 + $250,000 - $15,000 + $90,000 - $70,000 - $35,000 = $1,420,000. In practice, foot each column to the balance sheet and check that the bottom row adds across to the Total column; doing both catches posting errors. See [A Complete Statement](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#a-complete-statement).",
       "followups": [
         "What does it mean to cross-foot the statement?",
         "How would a stock split appear in the statement?",
         "Does paying the dividend in Year 3 change equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00136.mcq-steps.v1",
+      "id": "MCQ-FAR-00136.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning equity.** $1,200,000.\n2. **Add net income.** $1,200,000 + $250,000 = $1,450,000.\n3. **Subtract the other comprehensive loss.** $1,450,000 - $15,000 = $1,435,000.\n4. **Add the stock issued.** $1,435,000 + $90,000 = $1,525,000.\n5. **Subtract the dividends declared, paid or not.** $1,525,000 - $70,000 = $1,455,000.\n6. **Subtract the treasury stock purchased.** $1,455,000 - $35,000 = $1,420,000.\n7. **Skip the stock dividend.** It moves $60,000 within equity, so the total does not change.\n\nTotal stockholders' equity at December 31, Year 2, is $1,420,000.\n\nOn the exam, ask of each row whether it changes total equity or only moves amounts between columns.",
+      "text": "1. **Earnings.** Net income adds to retained earnings. The other comprehensive loss skips net income but still reduces equity, through AOCI: $1,200,000 + $250,000 - $15,000 = $1,435,000.\n2. **Stock issued.** Cash from owners adds to equity: $1,435,000 + $90,000 = $1,525,000.\n3. **Cash dividends.** Equity falls on the day the board declares them, because the company then owes the money. Subtract all $70,000, paid or not: $1,525,000 - $70,000 = $1,455,000.\n4. **Treasury stock.** Buying back shares returns money to owners: $1,455,000 - $35,000 = **$1,420,000**.\n5. **Stock dividend.** The $60,000 stays out of the total. It moves from retained earnings to common stock and additional paid-in capital, so nothing leaves the company.\n\nThe most common slip is to subtract the stock dividend like a cash dividend, which gives $1,360,000. Another is to subtract only the $50,000 of dividends already paid, which gives $1,440,000. The unpaid $20,000 is a liability at year-end, no longer part of equity.",
       "followups": [
-        "How much did the stock dividend take from retained earnings?",
         "What if the treasury shares were reissued later?",
-        "How did the AOCI column change for Year 2?"
+        "How did total contributed capital change for Year 2?",
+        "What if the 10% stock dividend had been 40%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00136.mcq-explain-choices": 1,
-    "MCQ-FAR-00136.mcq-concept": 2,
-    "MCQ-FAR-00136.mcq-steps": 1
+    "MCQ-FAR-00136.mcq-concept": 3,
+    "MCQ-FAR-00136.mcq-steps": 2
   }
 }

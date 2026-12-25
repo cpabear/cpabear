@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00329.mcq-concept.v3",
+      "id": "MCQ-ISC-00329.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Once a reviewer knows a control is skipped, the next question is how much escapes it, by count and by value. A monthly figure is carried to a year when management says the month is typical.\n\nThe clerks skip a well-designed match under an unapproved practice, so this is a deviation. In June, 1,000 of 1,400 invoices (about 71%) worth $900,000 of $6,000,000 (15%) went unmatched.\n\nOver a year, $900,000 × 12 = $10,800,000 is paid with no check against a receipt. Grizzly could pay for goods never received, and a fake invoice need only stay at $3,000 or less. The fix is an automatic ERP match for every invoice.\n\nSee [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "text": "This question tests how to measure the extent of a deviation found in a walkthrough.\n\nIn plain English, once the reviewer knows a control is being skipped, the next question is how much of the population escapes it. The chapter measures that two ways: by count (how many transactions skip the control) and by value (how many dollars do). A monthly figure is then carried to a year when management says the month is typical.\n\nGrizzly's three-way match is a well-designed control. The clerks skip it for small invoices under an informal practice no one approved, so this is a deviation, not a control gap. Measured both ways:\n\n| Measure | Skipped | Total | Share |\n|---|---:|---:|---:|\n| Count (June) | 1,000 | 1,400 | about 71% |\n| Value (June) | $900,000 | $6,000,000 | 15% |\n| Value (year) | $10,800,000 | $72,000,000 | 15% |\n\nThe yearly amount matters because it shows what is at risk. Over a year, $10,800,000 is paid with no comparison to a receipt, so Grizzly could pay for goods it never received, and anyone submitting a fictitious invoice need only keep it at $3,000 or less. The chapter's Polar Inc. case reaches the same kind of finding for invoices of $5,000 or less: 80% by count, 23.1% by value, about $21.6 million a year. See [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).\n\nThe recommended fix is the ERP's automatic match for every invoice, with a tolerance and an exception queue, so clerks no longer choose which invoices to match.",
       "followups": [
         "What makes the informal practice a deviation and not a gap?",
         "How would an exception queue handle mismatched invoices?",
         "Why does the count share differ so much from the value share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00329.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00329.mcq-explain-choices": 2,
-    "MCQ-ISC-00329.mcq-concept": 3,
+    "MCQ-ISC-00329.mcq-concept": 4,
     "MCQ-ISC-00329.mcq-steps": 2
   }
 }

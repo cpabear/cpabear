@@ -3,33 +3,33 @@
   "hash": "adafac94e935",
   "answers": [
     {
-      "id": "MCQ-ISC-00246.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00246.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is High 2, Low 2, and None 1. Both comparisons with Sun Bear Sporting's NULL limit are unknown, so it gets the `ELSE` label, None.\n\n**High 2 and Low 3.** This treats NULL as zero. NULL is unknown, so `< 40000` is not true for it.\n\n**High 2, Low 2, and None 1.** This is the answer. Polar and Grizzly are High, Panda and Kodiak are Low, and Sun Bear Sporting reaches the `ELSE`.\n\n**High 2 and Low 2.** This drops the NULL row, as `WHERE` would. `CASE` never removes rows.\n\n**High 2, Low 2, and NULL 1.** That would happen without an `ELSE`. Here there is one.",
+      "text": "The answer is High 2, Low 2, and None 1. Both comparisons with Sun Bear Sporting's NULL limit are unknown, not true, so `CASE` falls through to the `ELSE` and labels the row None.\n\n**High 2 and Low 3.** This treats Sun Bear Sporting's NULL limit as zero, which would be less than $40,000. But a NULL is unknown, not zero, so `CreditLimit < 40000` is unknown for that row, and the Low test does not catch it.\n\n**High 2, Low 2, and None 1.** This is the answer. Polar Inc. ($50,000) and Grizzly Inc. ($60,000) pass `>= 40000` and are High. Panda Industries ($30,000) and Kodiak Partners ($20,000) fail it but pass `< 40000` and are Low. Sun Bear Sporting passes neither, so it reaches the `ELSE`: None.\n\n**High 2 and Low 2.** This drops Sun Bear Sporting, the way `WHERE` drops a row whose condition is unknown. `CASE` never removes rows; it gives every row a value, and this one gets its `ELSE` value.\n\n**High 2, Low 2, and NULL 1.** This is what the query would show without an `ELSE`, since `CASE` returns NULL for a row that meets no condition. Here the `ELSE` is written, so the row is labeled None.\n\nThe two tests, `>= 40000` and `< 40000`, look as if they cover every possible limit, yet a third band appears. The bands total 2 + 2 + 1 = 5 customers, which reconciles to the table.",
       "followups": [
         "How would a WHERE on CreditLimit treat Sun Bear Sporting?",
         "How would COALESCE(CreditLimit, 0) change the bands?",
         "What if the High test were > 40000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00246.mcq-concept.v2",
+      "id": "MCQ-ISC-00246.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A comparison with NULL is **unknown**, which counts as not true. In `CASE`, that means the `WHEN` does not fire, and the row moves on. If no `WHEN` is true, it gets `ELSE`, or NULL if there is none. `CASE` keeps every row.\n\nSo two tests that look complementary, `>= 40000` and `< 40000`, still miss a NULL.\n\nSun Bear Sporting therefore lands in None. The bands total 2 + 2 + 1 = 5, matching the table. See [Grouping into Categories with CASE](/isc/data-management/sql-queries#grouping-into-categories-with-case).",
+      "text": "This question tests how `CASE` handles a NULL, and how that differs from `WHERE`.\n\nThe idea: a comparison with NULL is unknown, and SQL treats unknown as not true wherever it needs a yes or no. In `WHERE`, that means the row is dropped. In `CASE`, it means the `WHEN` does not fire and the row moves on to the next test. A row that fails every `WHEN` gets the `ELSE` value, or NULL if there is no `ELSE`. Either way, `CASE` keeps the row.\n\nSo two tests that look complementary, `>= 40000` and `< 40000`, do not cover every row. A NULL limit is neither.\n\n| Customer | CreditLimit | `>= 40000` | `< 40000` | Band |\n|---|---:|---|---|---|\n| Polar Inc. | $50,000 | True | Not reached | High |\n| Grizzly Inc. | $60,000 | True | Not reached | High |\n| Panda Industries | $30,000 | False | True | Low |\n| Kodiak Partners | $20,000 | False | True | Low |\n| Sun Bear Sporting | NULL | Unknown | Unknown | None, from the `ELSE` |\n\nGrouping by the band gives High 2, Low 2, and None 1, which is why that is the answer. The bands total 5, the number of customers in the table, so the summary reconciles.\n\nThe `ELSE` does useful work here: it gives the customer with no limit on file a band that a reviewer can see and name. Without it, the row would still appear, but in a group labeled NULL. The chapter's two checks for any `CASE` apply: look for gaps the objective does not intend (NULL is the gap here), and reconcile the band totals to the table. See [Grouping into Categories with CASE](/isc/data-management/sql-queries#grouping-into-categories-with-case).",
       "followups": [
         "Why does CASE stop at the first true WHEN?",
         "What does IS NULL do that a comparison cannot?",
         "How would SUM(CreditLimit) by band look here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00246.mcq-explain-choices": 2,
-    "MCQ-ISC-00246.mcq-concept": 2,
+    "MCQ-ISC-00246.mcq-explain-choices": 3,
+    "MCQ-ISC-00246.mcq-concept": 3,
     "MCQ-ISC-00246.mcq-remember": 1
   }
 }

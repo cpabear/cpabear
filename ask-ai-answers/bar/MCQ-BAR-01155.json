@@ -3,33 +3,33 @@
   "hash": "412fd2c2dd4a",
   "answers": [
     {
-      "id": "MCQ-BAR-01155.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01155.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is entry age, with service cost level as a percentage of pay. GASB 68 and GASB 75 both require this one method.\n\n**Entry age, with service cost level as a percentage of pay.** This is the answer. It spreads each employee's projected benefits from entry into the plan to expected exit.\n\n**Projected unit credit, with benefits attributed by service.** This was one of the choices under older standards. GASB 68 and 75 replaced the choice.\n\n**Any accepted method, if applied consistently each year.** This was the old approach. Now all employers must use the same method.\n\n**Aggregate, with costs spread over the group's future service.** This does not attribute benefits to past service, so it cannot produce a total liability.",
+      "text": "The answer is entry age, with service cost level as a percentage of pay. GASB 68 for pensions and GASB 75 for OPEB use the same measurement framework, and both require the entry age actuarial cost method for every employer.\n\n**Entry age, with service cost level as a percentage of pay.** This is the answer. The method spreads the cost of each employee's projected benefits over the employee's career, from entry into the plan to expected exit, as a level percentage of the employee's projected pay. The part attributed to service already rendered is the total pension liability or the total OPEB liability. Requiring one method for everyone makes the liabilities comparable across governments.\n\n**Projected unit credit, with benefits attributed by service.** Projected unit credit was one of the methods the older standards allowed employers to choose. GASB 68 and GASB 75 replaced that choice with the entry age method.\n\n**Any accepted method, if applied consistently each year.** This describes the older approach, which let employers pick among several methods as long as they applied one consistently. GASB 68 and GASB 75 removed the choice so that liabilities are measured the same way by every employer.\n\n**Aggregate, with costs spread over the group's future service.** The aggregate method spreads costs over the group's future service without attributing benefits to past service separately, so it cannot produce a total pension or OPEB liability at all.",
       "followups": [
         "What do projected benefit payments include?",
         "How often must an actuarial valuation be done?",
         "Which discount rate goes with the entry age method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01155.mcq-concept.v2",
+      "id": "MCQ-BAR-01155.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A benefit is earned over a career, and the statements need the portion earned so far. An actuarial cost method does that spreading.\n\nGASB 68 (pensions) and GASB 75 (OPEB) require **entry age**, with service cost as a **level percentage of each employee's pay**. The cost is spread from entry into the plan to expected exit. The part for past service is the total liability.\n\nOne method for all employers makes liabilities comparable.\n\nSee [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement).",
+      "text": "This question tests the attribution method GASB 68 and GASB 75 require to measure the total pension liability and the total OPEB liability.\n\nThe idea: a retiree's benefit is earned over a whole career, but the statements need to know how much of it has been earned so far. An actuarial cost method answers that by spreading the cost of each employee's projected benefits over the years of service. Different methods spread it differently and produce different liabilities, so the choice of method matters for comparability.\n\nThe rule: both standards require the **entry age** actuarial cost method, with service cost determined as a **level percentage of each employee's pay**. The cost is spread from the employee's entry into the plan to expected exit, and the part attributed to past service is the total liability.\n\n| Element | GASB 68 and GASB 75 |\n|---|---|\n| Attribution method | Entry age, level percentage of pay |\n| Projected benefit payments | Include projected salary increases, additional service, and automatic cost-of-living adjustments |\n| Discount rate | Expected return while plan assets cover benefits, then the 20-year municipal bond rate |\n| Timing | Measured as of a date no earlier than the end of the prior fiscal year; valuations at least every two years |\n\nBear City's pension plan and retiree health plan are measured the same way, so the answer for both liabilities is entry age, with service cost level as a percentage of pay. See [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement).",
       "followups": [
         "How does service cost fit into pension expense?",
         "Do small OPEB plans have a simpler option?",
         "Is the method different for a plan without a trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01155.mcq-explain-choices": 2,
-    "MCQ-BAR-01155.mcq-concept": 2,
+    "MCQ-BAR-01155.mcq-explain-choices": 3,
+    "MCQ-BAR-01155.mcq-concept": 3,
     "MCQ-BAR-01155.mcq-remember": 1
   }
 }

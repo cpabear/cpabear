@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00335.mcq-concept.v2",
+      "id": "MCQ-TCP-00335.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When an S corporation earns income again, it rebuilds the shareholder's loan basis before stock basis grows.\n\nNet income restores debt basis first, up to its original amount. In a year the loan is repaid, the restoration counts immediately before the repayment. Gain equals the repayment less the reduced basis. It is capital if there is a note and ordinary for an open account advance.\n\nHere $5,000 rises to $17,000, so repaying $25,000 gives $8,000 of capital gain.\n\nSee [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "text": "This question tests how net income restores debt basis, and the timing rule for a year in which the loan is repaid.\n\nIn plain English, when the corporation earns income again, the shareholder's basis in the loan is rebuilt before stock basis grows. If the loan is repaid in the same year, the rebuilding counts immediately before the repayment, so the year's income shrinks the gain on the repayment.\n\nThe rules:\n\n1. Net income restores **debt basis first**, up to its original amount, before increasing stock basis.\n2. In a year the loan is repaid, the restoration is effective **immediately before the repayment**.\n3. Repaying a loan whose debt basis is still reduced produces gain equal to the repayment minus the reduced basis: **capital** if the loan is evidenced by a note, **ordinary** if it is an open account advance.\n\n| Dana's note | Amount |\n|---|---:|\n| Debt basis after the 2025 losses | $5,000 |\n| Restored by 2026 income | 12,000 |\n| Debt basis immediately before the repayment | $17,000 |\n| Principal repaid | 25,000 |\n| Gain on the repayment | $8,000 |\n\nThe $12,000 does not bring debt basis back to the $25,000 face, so all of it goes to debt basis and none to stock basis, which stays at zero. Dana holds a note, so the $8,000 is capital gain. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
       "followups": [
         "What if the loan had been an open account advance?",
         "What if Bear Co. had repaid only half the note?",
         "Does income ever go to stock basis before debt basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00335.mcq-steps.v2",
+      "id": "MCQ-TCP-00335.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with debt basis.** $5,000, with stock basis at zero.\n2. **Restore it with 2026 income.** $5,000 + $12,000 = $17,000, below the $25,000 face.\n3. **Find the gain.** $25,000 - $17,000 = $8,000.\n4. **Set the character.** A note backs the loan, so it is capital gain. The interest is taxed separately.\n\nThe answer is **$8,000**.",
+      "text": "1. **Start with debt basis after the 2025 losses.** $5,000; stock basis is zero.\n2. **Apply the year's net income to debt basis first.** Bear Co.'s $12,000 restores debt basis, effective immediately before the repayment: $5,000 + $12,000 = $17,000.\n3. **Check the ceiling.** Debt basis is restored only up to the note's $25,000 face. $17,000 is below it, so no income is left for stock basis.\n4. **Compute the gain.** Principal repaid $25,000 - debt basis $17,000 = $8,000.\n5. **Decide the character.** The loan is evidenced by a note, so the gain is capital gain.\n6. **Set aside the interest.** The 6% interest is ordinary income reported separately and does not enter this computation.\n\nAnswer: $8,000.\n\nWhen a loan is repaid in a year with income, restore debt basis before you measure the gain. The order inside the year decides the answer.",
       "followups": [
         "How much gain if 2026 income were $20,000?",
         "Must Dana attach Form 7203 for 2026?",
         "Where does Dana report the interest on the note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00335.mcq-explain-choices": 1,
-    "MCQ-TCP-00335.mcq-concept": 2,
-    "MCQ-TCP-00335.mcq-steps": 2
+    "MCQ-TCP-00335.mcq-concept": 3,
+    "MCQ-TCP-00335.mcq-steps": 3
   }
 }

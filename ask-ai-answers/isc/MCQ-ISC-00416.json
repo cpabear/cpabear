@@ -3,33 +3,33 @@
   "hash": "4f233d169725",
   "answers": [
     {
-      "id": "MCQ-ISC-00416.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00416.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the Functions work concurrently, with Govern informing the rest. CSF 2.0's six Functions operate continuously, not one after another.\n\n**The plan fits the CSF, which treats the Functions as a sequence.** The list order is not a schedule. Grizzly would lack Respond until the fifth year and Recover until the sixth.\n\n**The plan should begin with Identify, since Govern was added last.** Being newest does not make Govern last. It informs the others, and starting with any one Function is still sequencing.\n\n**The Functions work concurrently, with Govern informing the rest.** This is the answer. All six run together, with Govern at the center.\n\n**The plan needs only five years, because Govern replaced Identify.** Govern was added as a sixth Function. Identify remains.",
+      "text": "The answer is that the Functions work concurrently, with Govern informing the rest. CSF 2.0's six Functions are meant to operate at the same time and continuously, not in sequence, so a plan that adopts one a year misreads the framework.\n\n**The plan fits the CSF, which treats the Functions as a sequence.** The CSF does not order the Functions. Listing them as Govern, Identify, Protect, Detect, Respond, and Recover is a convenient way to remember them, not a schedule. Under this plan, Grizzly would have no Respond or Recover capability until the fifth and sixth years, so it could not handle an incident in the meantime.\n\n**The plan should begin with Identify, since Govern was added last.** Govern is the newest Function, added in CSF 2.0, but \"newest\" does not mean \"last.\" It sits at the center and informs how the organization carries out the other five. And starting with any single Function repeats the same sequencing error.\n\n**The Functions work concurrently, with Govern informing the rest.** This is the answer. All six Functions operate at the same time and continuously, and Govern, at the center, shapes how the organization carries out the other five.\n\n**The plan needs only five years, because Govern replaced Identify.** CSF 2.0 added Govern as a sixth Function; it did not replace one. Govern took over some activities that CSF 1.1 had placed under Identify, such as risk management strategy and supply chain risk management, but Identify remains, with asset management, risk assessment, and improvement.\n\nGrizzly's Tier 2 practices are there to distract. The Tier describes how rigorous its practices are and does not change how the Functions relate.",
       "followups": [
         "What activities moved from Identify to Govern?",
         "What does each of the six Functions cover?",
         "How should Grizzly phase in the CSF instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00416.mcq-concept.v2",
+      "id": "MCQ-ISC-00416.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The CSF 2.0 Core has six Functions: Govern, Identify, Protect, Detect, Respond, and Recover. They are not project stages. They operate at the same time and continuously, because an attack can come at any moment.\n\n**Govern**, new in 2.0, sits at the center and informs how the other five are carried out. It took over some CSF 1.1 Identify activities, but Identify remains.\n\nA one-Function-per-year plan would leave Grizzly unable to respond or recover for years. See [The Core: Six Functions](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-core-six-functions).",
+      "text": "This question tests how the six Functions of the CSF 2.0 Core relate to one another.\n\nThe idea: the Functions are not stages of a project. They are areas of activity that every cybersecurity program needs all the time. An organization has to be protecting, detecting, responding, and recovering continuously, because an attack can come at any moment.\n\nThe rule: the CSF 2.0 Core has six Functions: Govern, Identify, Protect, Detect, Respond, and Recover. They are meant to operate at the same time and continuously, not in sequence. Govern sits at the center, informing how the organization carries out the other five. Govern is new in CSF 2.0; earlier versions had five Functions, and Govern took over some activities CSF 1.1 had placed under Identify, which still exists.\n\nGrizzly's CISO reads the list as a sequence and plans one Function a year, from Govern now to Recover in the sixth year. That misreads the framework in a way that matters: until year five, Grizzly would have no planned way to respond to an incident, and until year six, no planned way to recover from one.\n\n| Plan's assumption | What the CSF says |\n|---|---|\n| Functions are steps in order | Functions operate concurrently and continuously |\n| Govern is one step among six | Govern sits at the center and informs the other five |\n\nSo the best evaluation is that the Functions work concurrently, with Govern informing the rest. Grizzly's Tier 2 practices do not change that. See [The Core: Six Functions](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-core-six-functions).",
       "followups": [
         "What did CSF 2.0 add besides the Govern Function?",
         "How do Tiers relate to the Functions?",
         "Where does the Improvement Category sit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00416.mcq-explain-choices": 2,
-    "MCQ-ISC-00416.mcq-concept": 2,
+    "MCQ-ISC-00416.mcq-explain-choices": 3,
+    "MCQ-ISC-00416.mcq-concept": 3,
     "MCQ-ISC-00416.mcq-remember": 1
   }
 }

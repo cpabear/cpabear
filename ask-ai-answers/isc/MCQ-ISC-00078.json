@@ -3,33 +3,33 @@
   "hash": "d676c5f49465",
   "answers": [
     {
-      "id": "MCQ-ISC-00078.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00078.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is synchronous replication to the second data center. A recovery point objective (RPO) of zero allows no lost transaction, and synchronous replication confirms each change at the second site before it completes.\n\n**Asynchronous replication to the second data center.** It can take over quickly, but changes not yet copied at the failure are lost. That misses an RPO of zero.\n\n**Nightly full backups stored at the second data center.** They could lose a day of payments, and restoring takes far longer than 15 minutes.\n\n**Synchronous replication to the second data center.** This is the answer. The second site holds every completed payment and can take over within minutes. Over 20 miles, the wait for confirmation is small.\n\n**A warm site loaded from the latest backups.** Loading takes hours to days, and data since the last backup is lost.",
+      "text": "The answer is synchronous replication to the second data center. A recovery point objective (RPO) of zero means no completed transaction may be lost, and only synchronous replication confirms every change at the second site before the transaction completes.\n\n**Asynchronous replication to the second data center.** It allows fast failover, which fits the 15-minute recovery time objective (RTO). But it copies changes shortly after they occur, so changes not yet copied when the primary fails are lost. That fails an RPO of zero.\n\n**Nightly full backups stored at the second data center.** Backups taken once a night could lose up to a day of payments, and restoring them would take far longer than 15 minutes. This fails both objectives.\n\n**Synchronous replication to the second data center.** This is the answer. Each change is confirmed at the second site before the transaction completes, so the second data center always holds every completed payment, which meets the zero RPO. The copy can take over within minutes, which meets the 15-minute RTO. Its drawback, the wait for confirmation, is small over 20 miles.\n\n**A warm site loaded from the latest backups.** A warm site needs hours to days to load systems and data, which misses 15 minutes, and its data is only as current as the last backup, which misses zero.\n\nThe 20-mile distance matters: synchronous replication suits shorter distances, because every transaction waits for the secondary. Grizzly would still need backups, since replication copies mistakes too.",
       "followups": [
         "Would mirroring also meet an RPO of zero?",
         "Why does synchronous replication suit shorter distances?",
         "How would Grizzly recover from a mistaken deletion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00078.mcq-concept.v2",
+      "id": "MCQ-ISC-00078.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The two objectives set the technique. The **RPO** is the largest acceptable data loss, measured in time, so it decides how current the copy must be. The **recovery time objective (RTO)** is the longest acceptable time to restore, so it decides how fast the copy must take over.\n\nAn RPO of zero rules out any copy made after the fact, such as backups or asynchronous replication. A 15-minute RTO calls for a live copy.\n\nSynchronous replication does both, but each transaction waits, so it suits short distances. Keep backups too, because replication copies mistakes.\n\nSee [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
+      "text": "This question tests how recovery objectives choose the technique: the RPO decides how current the copy must be, and the RTO decides how fast it must take over.\n\n**An RPO of zero.** The recovery point objective is the largest acceptable data loss, measured in time. Zero means no completed transaction may be lost, which rules out any copy made after the fact: backups, asynchronous replication, and any site loaded from backups.\n\n**An RTO of 15 minutes.** The recovery time objective is the longest acceptable time to restore the function. Fifteen minutes rules out restoring from backups or loading a warm site; it calls for a live copy that is ready to take over.\n\n| Technique | Data that can be lost | Time to take over | Meets both? |\n|---|---|---|---|\n| Synchronous replication | None: each change is confirmed before the transaction completes | Within minutes | Yes |\n| Asynchronous replication | The latest changes | Within minutes | No |\n| Nightly full backups | Up to a day | Far longer than 15 minutes | No |\n| Warm site loaded from backups | Everything since the last backup | Hours to days | No |\n\nSynchronous replication's cost is that every transaction waits for the secondary to confirm, which is why it suits shorter distances. At 20 miles that wait is small. So the answer is synchronous replication to the second data center, with backups kept as well, because replication copies mistakes as faithfully as good payments. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
       "followups": [
         "What RPO could asynchronous replication meet?",
         "Why does every transaction wait under synchronous replication?",
         "How do backups fit alongside replication here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00078.mcq-explain-choices": 2,
-    "MCQ-ISC-00078.mcq-concept": 2,
+    "MCQ-ISC-00078.mcq-explain-choices": 3,
+    "MCQ-ISC-00078.mcq-concept": 3,
     "MCQ-ISC-00078.mcq-remember": 1
   }
 }

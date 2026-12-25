@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01097.mcq-steps.v1",
+      "id": "MCQ-REG-01097.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Include the winnings.** All $15,000 goes into gross income.\n2. **Apply the 90% rule to the losses.** 90% × $15,000 = $13,500.\n3. **Apply the winnings limit.** $13,500 does not exceed the $15,000 of winnings, so all $13,500 is deductible.\n4. **Check where it goes.** Kip itemizes, so he deducts the $13,500 as an itemized deduction.\n5. **See the effect.** $15,000 - $13,500 = $1,500 of net taxable gambling income.\n\nThe answer is $15,000; $13,500. On the exam, never net gambling losses against winnings in gross income; handle them as a separate itemized deduction.",
+      "text": "1. **Winnings.** All $15,000 goes into gross income. Kip broke even at the casino, but losses are never netted against winnings there.\n2. **Where the losses go.** They are an itemized deduction only. Kip itemizes and can substantiate them, so he may claim one.\n3. **The 90% rule.** Starting in 2026, only 90% of gambling losses count: $15,000 × 90% = $13,500.\n4. **Winnings limit.** The deduction also cannot exceed the year's winnings. $13,500 is below $15,000, so all of it is allowed. The answer is **$15,000; $13,500**.\n5. **Effect.** Kip has $15,000 - $13,500 = $1,500 of taxable income from gambling, although he came out even.\n6. **Other income.** The $70,000 of AGI stays out, because neither limit depends on it.\n\nThe most common slip is to deduct all $15,000 of losses, the rule before 2026. Netting the losses against the winnings gives $0; $0, which understates AGI.",
       "followups": [
         "What if Kip's losses were $8,000?",
-        "Are gambling winnings ever excluded?",
-        "Where does the deduction appear on the return?"
+        "What if Kip took the standard deduction?",
+        "How does a professional gambler report winnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01097.mcq-explain-choices": 1,
     "MCQ-REG-01097.mcq-concept": 1,
-    "MCQ-REG-01097.mcq-steps": 1
+    "MCQ-REG-01097.mcq-steps": 2
   }
 }

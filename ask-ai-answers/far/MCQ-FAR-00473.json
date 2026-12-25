@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00473.mcq-concept.v2",
+      "id": "MCQ-FAR-00473.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A change in **principle** is a different way of measuring, so earlier periods are restated for comparability. A change in **estimate** reflects new information, so earlier years stay as they were.\n\n| Kind of change | Examples | Applied | Adjusts beginning retained earnings? |\n|---|---|---|---|\n| Accounting principle | FIFO to weighted-average | Retrospectively | Yes, by the cumulative effect, net of tax |\n| Accounting estimate | Useful life, warranty rate | Prospectively | No |\n| Estimate effected by a change in principle | Depreciation method | Prospectively | No |\n\nWatch the depreciation method: it is handled like an estimate. Only Bear's inventory switch adjusts beginning retained earnings. See [Changes in Accounting Principle](/far/equity/stockholders-equity#changes-in-accounting-principle).",
+      "text": "This question tests which accounting changes reach back into earlier years and which affect only the present and future.\n\nIn plain English, a change in principle means the company now measures something a different way. To keep the periods comparable, it restates them as if it had always used the new method. A change in estimate means the company has new information, such as how long trucks really last or how many products come back. The old estimate was reasonable when made, so the earlier years stay as they were.\n\n| Kind of change | Examples | Applied | Adjusts beginning retained earnings? |\n|---|---|---|---|\n| Accounting principle | FIFO to weighted-average | Retrospectively | Yes, by the cumulative effect, net of tax |\n| Accounting estimate | Useful life, warranty rate | Prospectively | No |\n| Estimate effected by a change in principle | Depreciation method | Prospectively | No |\n\nThe depreciation method row is the one to watch. Switching from double-declining-balance to straight-line is a change in method, but it reflects a new view of how the asset's benefits are used up, so it is handled like an estimate.\n\nOf Bear's four changes, only the switch to weighted-average inventory adjusts beginning retained earnings. See [Changes in Accounting Principle](/far/equity/stockholders-equity#changes-in-accounting-principle).",
       "followups": [
         "What is the earliest period presented for single-year statements?",
         "How does an error correction compare with a principle change?",
         "Does the cumulative effect ever go through net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00473.mcq-explain-choices": 1,
-    "MCQ-FAR-00473.mcq-concept": 2,
+    "MCQ-FAR-00473.mcq-concept": 3,
     "MCQ-FAR-00473.mcq-remember": 1
   }
 }

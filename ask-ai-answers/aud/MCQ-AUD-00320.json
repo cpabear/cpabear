@@ -3,33 +3,33 @@
   "hash": "31dcc86a3bae",
   "answers": [
     {
-      "id": "MCQ-AUD-00320.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00320.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the CFO approving an urgent payment outside the usual cycle and documenting why for the board. Intervention has a legitimate purpose; override does not.\n\n**The CFO has December repair invoices held until January so the year meets its profit target.** This delays expense to improve results. It is override.\n\n**The CEO approves an unusual payment to a company owned by the CEO's spouse and tells no one.** This is override. The payment benefits the CEO's family, and hiding it shows the purpose is not legitimate.\n\n**The CFO approves an urgent payment outside the usual cycle and documents why for the board.** This is the answer. It is legitimate, open, and documented.\n\n**The controller lengthens useful lives at year-end at the CEO's request, giving no reason.** An unexplained year-end change that raises income has the marks of override.",
+      "text": "The answer is the CFO approving an urgent payment outside the usual cycle and documenting why for the board. COSO separates the two by purpose: intervention is a departure for a legitimate purpose, override is one for an illegitimate purpose, and the way the departure is handled usually reveals which it is.\n\n**The CFO has December repair invoices held until January so the year meets its profit target.** Delaying expenses so the year meets a target aims at a better-looking presentation of results, an illegitimate purpose. That is override. Holding December invoices until January is also one of the timing techniques the chapter describes.\n\n**The CEO approves an unusual payment to a company owned by the CEO's spouse and tells no one.** A concealed payment that benefits the CEO's own family is override for personal gain.\n\n**The CFO approves an urgent payment outside the usual cycle and documents why for the board.** This is the answer. The CFO departs from the prescribed procedure for a legitimate reason, does it openly, documents the reason, and reports it to the people who should know. That is management intervention, like the chapter's court-ordered settlement paid by manual wire transfer.\n\n**The controller lengthens useful lives at year-end at the CEO's request, giving no reason.** An unexplained change in an estimate at year-end, made at the CEO's request, has the marks of override: little or no explanation, timing near the end of the period, and a result that lowers depreciation and raises income.",
       "followups": [
         "Why is management intervention sometimes necessary?",
         "Would the urgent payment be override if kept secret?",
         "What signs reveal that a departure is override?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00320.mcq-concept.v2",
+      "id": "MCQ-AUD-00320.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both are departures from policy. **Override** is for an illegitimate purpose, such as personal gain or better-looking results. **Intervention** is for a legitimate purpose, often a nonroutine transaction that standard controls would handle badly.\n\nThe handling usually shows which it is:\n\n| Mark | Intervention | Override |\n|---|---|---|\n| Reason | Documented | Little or no explanation |\n| Openness | Approved by someone with authority, and the people who should know are told | Usually concealed |\n| Aim | Handling an unusual transaction properly | A reported result or a personal benefit, often near the end of a period |\n\nSee [Override Versus Management Intervention](/aud/internal-control/limitations-of-controls-and-management-override#override-versus-management-intervention).",
+      "text": "This question tests COSO's distinction between management override and management intervention. Both are departures from prescribed policies or procedures. What separates them is purpose.\n\n- **Management override** is the overruling of prescribed policies or procedures for an illegitimate purpose: personal gain, or making the entity's financial condition or compliance status look better than it is.\n- **Management intervention** is a departure for a legitimate purpose. It is often necessary, because routine controls are built for routine transactions, and a nonrecurring or nonstandard transaction might be handled badly if the system processed it alone.\n\nPurpose is hard to see directly, so the handling is the tell:\n\n| Mark | Intervention | Override |\n|---|---|---|\n| Reason | Documented | Little or no explanation |\n| Openness | Approved by someone with authority, and the people who should know are told | Usually concealed |\n| Aim | Handling an unusual transaction properly | A reported result or a personal benefit, often near the end of a period |\n\nKodiak's four actions sort cleanly. Holding December repair invoices serves a profit target. The payment to the spouse's company is personal gain, concealed. Lengthening useful lives at year-end with no reason aims at reported results. Only the CFO's urgent payment, made outside the usual cycle with the reason documented for the board, is open and serves a legitimate need. That is management intervention. See [Override Versus Management Intervention](/aud/internal-control/limitations-of-controls-and-management-override#override-versus-management-intervention).",
       "followups": [
         "What kinds of transactions often need intervention?",
         "How would the auditor treat the held repair invoices?",
         "Does intervention need approval from the board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00320.mcq-explain-choices": 2,
-    "MCQ-AUD-00320.mcq-concept": 2,
+    "MCQ-AUD-00320.mcq-explain-choices": 3,
+    "MCQ-AUD-00320.mcq-concept": 3,
     "MCQ-AUD-00320.mcq-remember": 1
   }
 }

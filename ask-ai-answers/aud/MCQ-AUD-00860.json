@@ -3,33 +3,33 @@
   "hash": "67ae90a73d0f",
   "answers": [
     {
-      "id": "MCQ-AUD-00860.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00860.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is management's representation plus evidence that Bear can refinance. Long-term classification needs both intent and ability, each with its own evidence.\n\n**Management's representation plus evidence it can refinance.** This is the answer. Only management knows its intent, so the auditor gets a written representation, normally from the CEO and CFO, and checks it against past actions. Ability can be tested, with evidence such as a financing agreement.\n\n**Management's representation, sufficient on its own.** Representations are never sufficient on their own. The auditor can test Bear's ability to refinance, so it must.\n\n**Evidence it can refinance, without any representation of intent.** A financing agreement shows Bear could refinance, not that it plans to.\n\n**A representation from the board in place of management's.** Those charged with governance may add representations, but they cannot replace management's.",
+      "text": "The answer is management's representation plus evidence that Bear can refinance. Classifying the note as long-term depends on two things, intent and ability, and each calls for its own evidence.\n\n**Management's representation plus evidence it can refinance.** This is the answer. Intent is known only to management, so the auditor obtains a written representation about it from management with appropriate responsibilities, normally the CEO and CFO, and considers whether management's past actions are consistent with that intent. Ability can be tested, so the auditor obtains evidence of it, such as a financing agreement.\n\n**Management's representation, sufficient on its own.** Written representations are necessary but never sufficient. The representation covers intent, but the classification also depends on Bear's ability to refinance, which the auditor can test and so must.\n\n**Evidence it can refinance, without any representation of intent.** A financing agreement shows that Bear could refinance, not that it plans to. Intent is part of the rule, and the auditor supports it with a written representation.\n\n**A representation from the board in place of management's.** The auditor may also ask those charged with governance for representations, but they do not replace the representations of the management responsible for the statements.\n\nBear's $9,000,000 of total liabilities is there to distract. The size of the balance sheet does not change the evidence the classification requires.",
       "followups": [
         "How does the auditor judge management's past actions?",
         "What if management refused to represent its intent?",
         "Does the same logic apply to held-to-maturity securities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00860.mcq-concept.v2",
+      "id": "MCQ-AUD-00860.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Bear may report the note as long-term only if it intends to refinance it on a long-term basis and has the ability to do so. The two conditions need different evidence:\n\n| Condition | Evidence |\n|---|---|\n| Intent | Management's written representation, checked against its past actions |\n| Ability | Evidence the auditor obtains, such as a financing agreement |\n\nIntent is in management's mind, so a representation is an important part of the support. But it never replaces a procedure the auditor can perform. See [What Written Representations Are For](/aud/completing-the-audit-and-reporting/written-representations#what-written-representations-are-for).",
+      "text": "This question combines two ideas from the chapter: written representations matter most for matters of intent, and they are never sufficient on their own.\n\nThe classification behind the question has two conditions. Bear may report the short-term note as long-term only if management intends to refinance it on a long-term basis and Bear has the ability to do so. The two conditions need different evidence:\n\n| Condition | Evidence |\n|---|---|\n| Intent to refinance | A written representation from management, plus whether management's past actions are consistent with it |\n| Ability to refinance | Evidence the auditor obtains, such as a financing agreement |\n\nIntent exists only in management's mind, so a written representation from the CEO and CFO is an important part of the support. But a representation is necessary, not sufficient, and it never replaces a procedure the auditor can perform. Ability is something the auditor can verify, so it does.\n\nFor Bear's $2,000,000 note due in March, Year 2, the auditor therefore needs both: management's written representation of its intent and evidence that Bear can refinance. Either one alone leaves half the classification unsupported, and a representation from the board cannot stand in for management's. See [What Written Representations Are For](/aud/completing-the-audit-and-reporting/written-representations#what-written-representations-are-for).",
       "followups": [
         "Why can't the board's representation replace management's?",
         "Is this an additional representation beyond the required ones?",
         "What if management's past actions contradict its stated intent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00860.mcq-explain-choices": 2,
-    "MCQ-AUD-00860.mcq-concept": 2,
+    "MCQ-AUD-00860.mcq-explain-choices": 3,
+    "MCQ-AUD-00860.mcq-concept": 3,
     "MCQ-AUD-00860.mcq-remember": 1
   }
 }

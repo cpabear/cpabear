@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00176.mcq-concept.v2",
+      "id": "MCQ-ISC-00176.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A database enforces only what the table definition says, so read it field by field.\n\nHere, PaymentID's primary key gives entity integrity. VendorID's `NOT NULL` foreign key gives required referential integrity. Amount's `NOT NULL` and `CHECK` give domain integrity. PaymentDate has only a type, so it may be missing.\n\nA payment with no date cannot be assigned to a period, so it slips past cutoff and unrecorded-liability tests. The fix is `PaymentDate DATE NOT NULL`, once any payments already missing a date are corrected. See [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema).",
+      "text": "This question tests how to read a schema the way an examiner does: field by field, asking which integrity rule each constraint applies, and which field has none.\n\nA database enforces only what is written into the table definition. Panda's Payments table maps to the chapter's rules like this:\n\n| Field | Declaration | Rule applied |\n|---|---|---|\n| PaymentID | `PRIMARY KEY` | Entity integrity: unique, never NULL |\n| VendorID | `NOT NULL REFERENCES Vendors` | Referential integrity, and required |\n| PaymentDate | `DATE` only | Data type only: may be NULL |\n| Amount | `NOT NULL CHECK (Amount > 0)` | Domain integrity: required and positive |\n\nRead down the last column and the gap stands out. PaymentDate has a data type, which governs what kind of value it holds, but nothing requires a value at all. In the chapter's table of constraints, `NOT NULL` is the rule that prevents \"an invoice with no date, which escapes period cutoff,\" and the same holds for a payment.\n\nSo the error the design still lets through is a payment saved with no payment date. A payment like that cannot be assigned to a period, so it slips past a disbursements cutoff test and the search for unrecorded liabilities. The fix is `PaymentDate DATE NOT NULL`, after any payments already missing a date are corrected. See [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema).",
       "followups": [
         "Would a CHECK on PaymentDate stop a NULL?",
         "What does foreign key enforcement add to REFERENCES?",
         "What would the chapter's full Invoices definition refuse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00176.mcq-explain-choices": 1,
-    "MCQ-ISC-00176.mcq-concept": 2,
+    "MCQ-ISC-00176.mcq-concept": 3,
     "MCQ-ISC-00176.mcq-remember": 1
   }
 }

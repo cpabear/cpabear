@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00992",
-  "hash": "11242f1b4832",
+  "hash": "a4f5d6672eb4",
   "answers": [
     {
-      "id": "MCQ-AUD-00992.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00992.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is modify the opinion on the schedule and describe the misstatement. The $400,000 error exceeds the $250,000 materiality, and management will not revise it.\n\n**Qualify the opinion on the consolidated financial statements.** The consolidated totals are right. Only the split between subsidiaries is wrong.\n\n**Modify the opinion on the schedule and describe the misstatement.** This is the answer. The modification goes in the other-matter paragraph of the same report.\n\n**Report no exception, because the consolidated totals are correct.** Correct totals do not make the schedule right, and $400,000 is material.\n\n**Withhold the report on the statements until the schedule is revised.** Withholding applies only to a planned separate report on the schedule. The report on the statements is still issued.",
+      "text": "The answer is modify the opinion on the schedule and describe the misstatement. The schedule is misstated by $400,000, more than the $250,000 materiality the auditor uses for it, and management will not revise it.\n\n**Qualify the opinion on the consolidated financial statements.** The consolidated statements are fairly presented, because the error is only in how the schedule splits revenue between subsidiaries; the consolidated totals are right. A misstated schedule does not change the opinion on the statements.\n\n**Modify the opinion on the schedule and describe the misstatement.** This is the answer. When supplementary information is materially misstated and management will not revise it, the auditor modifies the \"in relation to\" opinion and describes the misstatement, here in the Supplementary Information section of the report on the consolidated statements.\n\n**Report no exception, because the consolidated totals are correct.** Correct totals do not make the schedule right. The \"in relation to\" opinion uses the materiality for the financial statements as a whole, $250,000, and $400,000 of revenue in the wrong subsidiary's column exceeds it, so the schedule is not fairly stated in relation to the statements as a whole.\n\n**Withhold the report on the statements until the schedule is revised.** Withholding applies only to a planned separate report on the supplementary information. Here the opinion on the schedule is in the report on the statements, which the auditor still issues.",
       "followups": [
         "What if the firm had planned a separate report on the schedule?",
         "What if the misplaced revenue were only $200,000?",
         "Would a wrong consolidated total change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00992.mcq-concept.v2",
+      "id": "MCQ-AUD-00992.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The \"in relation to\" opinion is a separate opinion on the schedule, so a schedule problem is reported there, even when the statements are fine.\n\nUnder AU-C 725, the auditor uses the audit's materiality. If the information is materially misstated and management will not revise it, the auditor modifies the opinion and describes the misstatement, when the opinion is in the auditor's report. If a separate report was planned, the auditor withholds it.\n\nHere $400,000 exceeds $250,000. The consolidated totals are unaffected, so the statement opinion stays unmodified.\n\nSee [Reporting](/aud/completing-the-audit-and-reporting/supplementary-information#reporting).",
+      "text": "This question tests what happens when supplementary information itself is misstated. The idea: the \"in relation to\" opinion is a separate opinion on the schedule, so a problem in the schedule is reported there, even when the financial statements are fine.\n\nUnder AU-C 725, the auditor uses the same materiality as in the audit of the financial statements. If it concludes that the supplementary information is materially misstated and management will not revise it, the auditor:\n\n- modifies the \"in relation to\" opinion and describes the misstatement, when the opinion is in the auditor's report; or\n- withholds its report on the supplementary information, if a separate report was planned.\n\nThe opinion on the financial statements is unaffected when the statements themselves are fairly presented.\n\nApplied to Bear Co.:\n\n| Step | Result |\n|---|---|\n| Materiality for the schedule | $250,000, the same as for the consolidated statements |\n| Misstatement in the schedule | $400,000 of revenue in the wrong subsidiary's column |\n| Material? | Yes: $400,000 is more than $250,000 |\n| Effect on the consolidated totals | None, so the opinion on the statements stays unmodified |\n\nThe opinion on the schedule is in a separate section of the same report, and management refuses to revise the schedule, so the auditor modifies that opinion and describes the misstatement. See [Reporting](/aud/completing-the-audit-and-reporting/supplementary-information#reporting).",
       "followups": [
         "Why use the consolidated materiality for one column?",
         "What procedures would catch revenue in the wrong column?",
         "How does a qualified opinion on the statements affect the schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00992.mcq-explain-choices": 2,
-    "MCQ-AUD-00992.mcq-concept": 2,
+    "MCQ-AUD-00992.mcq-explain-choices": 4,
+    "MCQ-AUD-00992.mcq-concept": 4,
     "MCQ-AUD-00992.mcq-remember": 1
   }
 }

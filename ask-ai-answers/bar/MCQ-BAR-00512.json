@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00512.mcq-concept.v2",
+      "id": "MCQ-BAR-00512.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cash or other value a seller pays its customer usually hands back part of the price. So it reduces the transaction price unless it buys a distinct good or service from the customer. Even then, only the fair value is a purchase. Any excess reduces revenue, and if fair value cannot be estimated, the whole payment does.\n\nThe slotting fee buys nothing distinct, so all $30,000 reduces revenue. The advertising is distinct and worth $40,000, so only the $20,000 excess does.\n\nSee [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
+      "text": "This question tests consideration payable to a customer: cash, credits, coupons, or other value a seller pays to its customer.\n\nThe idea: when a seller pays its customer, it is usually handing back part of the price. Only when the seller buys something real from the customer, a distinct good or service like one it could buy from others, is the payment a purchase instead.\n\nThe rule: consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller. Even then, only the fair value of that good or service is a purchase. Any payment above fair value reduces the transaction price, and if the seller cannot estimate the fair value, the whole payment does.\n\n| Payment | Distinct service? | Purchase (expense) | Reduces revenue |\n|---|---|--:|--:|\n| Slotting fee, $30,000 | No | $0 | $30,000 |\n| Advertising, $60,000 | Yes, fair value $40,000 | 40,000 | 20,000 |\n| Total | | $40,000 | $50,000 |\n\nRevenue is $1,000,000 - $50,000 = $950,000, and the $40,000 of advertising is a selling expense.\n\nThe answer turns on two judgments: shelf space bought with a slotting fee is not a distinct service separate from the sale, and a payment above fair value is a price cut in disguise. That is why Bear's revenue is $950,000. See [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
       "followups": [
         "Why isn't shelf space a distinct service?",
         "When is the reduction for a payment recognized?",
         "How are shares granted to a customer treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00512.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00512.mcq-explain-choices": 1,
-    "MCQ-BAR-00512.mcq-concept": 2,
+    "MCQ-BAR-00512.mcq-concept": 3,
     "MCQ-BAR-00512.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00763.mcq-concept.v3",
+      "id": "MCQ-TCP-00763.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An individual's **unrecaptured §1250 gain** starts as the lesser of the building's gain or depreciation. It is then limited to the year's net §1231 gain, and then reduced by any lookback recapture.\n\nHere the limit matters. The layer starts at $90,000, but the machine's $50,000 §1231 loss shrinks the net §1231 gain to $40,000. The 25% layer cannot exceed it, so it is $40,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "This question tests the limit on unrecaptured §1250 gain when a §1231 loss falls in the same year.\n\nFor an individual, the part of a building's gain that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at up to 25%. It is built in steps:\n\n1. Start with the lesser of the building's gain or its depreciation.\n2. Limit it to the net §1231 gain for the year.\n3. Reduce it first by any lookback recapture.\n\nThis question tests the second step. The 25% layer is part of the net §1231 gain, so it cannot be bigger than that gain. A §1231 loss in the same year shrinks the net gain, and once the net gain falls below the potential 25% gain, the 25% layer shrinks with it.\n\n| Reese | Amount |\n|---|---:|\n| Building gain (no §1250 recapture) | $90,000 |\n| Potential unrecaptured §1250 gain: lesser of $90,000 or $120,000 | 90,000 |\n| Machine loss, a §1231 loss | (50,000) |\n| Net §1231 gain, all long-term capital gain | 40,000 |\n| Unrecaptured §1250 gain, limited to $40,000 | 40,000 |\n\nThe Schedule D worksheet follows the same order: the lesser of the depreciation or the gain for each building, limited to the net §1231 gain, then less the lookback. The answer is $40,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
         "Where is unrecaptured §1250 gain entered on Schedule D?",
         "How would a C corporation treat this building gain?",
         "What if the machine had been held only six months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00763.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00763.mcq-explain-choices": 2,
-    "MCQ-TCP-00763.mcq-concept": 3,
+    "MCQ-TCP-00763.mcq-concept": 4,
     "MCQ-TCP-00763.mcq-steps": 2
   }
 }

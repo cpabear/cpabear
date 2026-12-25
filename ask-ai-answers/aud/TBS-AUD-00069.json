@@ -3,45 +3,45 @@
   "hash": "7cb1149574ef",
   "answers": [
     {
-      "id": "TBS-AUD-00069.tbs-concept.v1",
+      "id": "TBS-AUD-00069.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor adds up uncorrected misstatements and judges them against materiality, and separately rates control deficiencies by what could go wrong.\n\n- **Types.** Factual ones are known, judgmental ones come from estimates, and projected ones come from samples.\n- **Prior periods.** A Year 1 error still counts if it affects Year 2 income or year-end net assets.\n- **Trivial items.** Amounts below the clearly trivial threshold are not accumulated.\n- **Severity.** It depends on whether a material misstatement is reasonably possible, not on what was actually found.\n\nWeybridge's policy tests both income and net assets. See [Evaluating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements).",
+      "text": "The auditor finishes with two lists, one of errors in the statements and one of weak controls, and they are judged by different tests.\n\n**Misstatements** are judged by their effect on the statements.\n\n- **Types.** A factual misstatement is certain. A judgmental one is the gap between management's estimate and the nearest end of the auditor's reasonable range. A projected one is estimated for a population from a sample.\n- **Classification.** An amount on the wrong line changes neither income nor net assets, so it stays out of those totals. It is weighed by the lines, ratios, and agreements it affects.\n- **Prior periods.** A Year 1 error that was never corrected can still count. If it reversed in Year 2, it distorts Year 2 income. If it has not reversed, it is still in the year-end balance sheet.\n- **Two measures.** This firm tests the total effect on Year 2 income and the total effect on net assets. Failing either one is enough.\n\n**Control deficiencies** are judged by what could happen.\n\n- A material weakness is a reasonable possibility that a material misstatement gets through.\n- A significant deficiency is less severe but merits the attention of those charged with governance.\n- An effective compensating control lowers the severity. A small error this year does not.\n\nIf material misstatements stay uncorrected, the opinion depends on whether their effects are pervasive.\n\nFor Weybridge, decide for each finding how the amount is known, and whether it reaches income, net assets, both, or neither. For each deficiency, compare the possible misstatement with materiality. See [Evaluating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-uncorrected-misstatements).",
       "followups": [
-        "When does a misstatement become pervasive?",
-        "What makes a deficiency significant?",
-        "Why can classification errors be judged qualitatively?"
+        "How might many small misstatements be reported to governance?",
+        "Why does a projected misstatement carry extra risk?",
+        "When does a corrected misstatement still matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00069.tbs-steps.v2",
+      "id": "TBS-AUD-00069.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "In the first table:\n\n1. **M1 (B2).** The December invoices show the exact amount owed, so this is a factual misstatement.\n2. **M2 (B3).** What is left uncorrected is estimated from a sample, so it is a projected misstatement.\n3. **M3 (B4).** Management's estimate is outside the team's reasonable range, so this is a judgmental misstatement.\n4. **M4 (B5).** The wrong expense line is a known classification error: factual misstatement.\n5. **M5 (B6).** The $3,000 subscription is below the $10,000 threshold, so it is clearly trivial and not accumulated.\n6. **P1 and P2 (B7, B8).** The bonus error hit Year 2 expense, and the low reserve is still there. Both are uncorrected prior-period misstatements that still affect Year 2.\n\nFor the amounts:\n\n7. **M2 projection (B2).** The sample error rate is $12,000 ÷ $480,000 = 2.5%. Applied to $3,840,000, it gives $96,000, and taking out the $12,000 already corrected leaves $84,000.\n8. **M3 (B3).** Measure to the nearest end of the range: $360,000 - $310,000 = $50,000.\n9. **Income (B4).** The first three findings overstate Year 2 income, while the bonus error from Year 1 understates it: $38,000 + $84,000 + $50,000 - $70,000 = $102,000.\n10. **Net assets (B5).** P1 has reversed, but P2 remains: $38,000 + $84,000 + $50,000 + $45,000 = $217,000.\n\nIn the third table:\n\n11. **Materiality (B2).** The $217,000 effect on net assets exceeds materiality of $200,000, so the total is material, although the income effect is not.\n12. **Management (B3).** A projection is an estimate, not a known amount to record. Ask management to examine the pricing of the population and correct what it finds.\n13. **Governance (B4).** AU-C 260 requires communicating the uncorrected misstatements, including Year 1 effects, their effect on the opinion, and a request to correct them.\n14. **Opinion (B5).** The misstatements are material but confined to a few accounts, so they are not pervasive: qualified opinion.\n\nIn the fourth table:\n\n15. **Freight (B2).** No control would catch unbilled freight, which could reach $420,000, more than materiality of $200,000. This is a material weakness.\n16. **Standard costs (B3).** Not reasonably possible to be material, yet worth board attention: significant deficiency.\n17. **Deposit log (B4).** The bank reconciliation compensates: a deficiency only, neither significant nor material.",
+      "text": "In the first table:\n\n1. **M1, freight (B2).** The invoices show exactly what was owed for December deliveries: Factual misstatement.\n2. **M2, inventory pricing (B3).** The $12,000 found was corrected. What remains is an estimate for the rest of the population: Projected misstatement.\n3. **M3, allowance (B4).** Management's $310,000 is below the range of $360,000 to $430,000: Judgmental misstatement.\n4. **M4, wages (B5).** The wages are certainly on the wrong line: Factual misstatement. Income is unchanged, but a wrong classification is still a misstatement.\n5. **M5, subscription (B6).** $3,000 is below the $10,000 threshold: Clearly trivial; not accumulated.\n6. **P1 and P2 (B7, B8).** The Year 1 bonuses were charged to Year 2 expense, so Year 2 income is wrong. The Year 1 reserve is still $45,000 too low, so year-end inventory is wrong. Both are uncorrected prior-period misstatements that still affect Year 2.\n\nIn the second table:\n\n7. **M2 (B2).** The error rate is $12,000 ÷ $480,000 = 2.5%. For the whole population, $3,840,000 × 2.5% = $96,000. Subtract what was corrected: $96,000 - $12,000 = **$84,000**.\n8. **M3 (B3).** To the nearest end of the range: $360,000 - $310,000 = **$50,000**.\n9. **Year 2 income (B4).** M1, M2, and M3 overstate income, and P1 understates it: $38,000 + $84,000 + $50,000 - $70,000 = **$102,000**. P2 changed nothing in Year 2.\n10. **Net assets (B5).** P1 reversed when the bonuses were paid, but P2 remains: $38,000 + $84,000 + $50,000 + $45,000 = **$217,000**.\n\nIn the third table:\n\n11. **Material or not (B2).** The $102,000 is below $200,000, but the $217,000 is above it, and the policy needs only one. Choose Material, because of the cumulative effect on net assets. The $260,000 of wages is not judged by size alone.\n12. **Inventory pricing (B3).** A projection does not say which items are wrong. Ask management to examine the population's pricing and correct what it finds.\n13. **Governance (B4).** Communicate the uncorrected misstatements, including the Year 1 effects, their effect on the opinion, and a request to correct them. A management representation is needed too, but it does not replace this.\n14. **Opinion (B5).** The errors are confined to payables, inventory, and receivables and are modestly above materiality, so they are not pervasive: Qualified opinion. A refusal to correct is not a scope limitation, because the auditor has the evidence.\n\nIn the fourth table:\n\n15. **Freight accrual (B2).** Nothing would catch unbilled freight, which could reach $420,000, more than twice materiality: Material weakness. This year's $38,000 does not lower that.\n16. **Standard costs (B3).** The monthly review makes a material misstatement not reasonably possible, but the gap merits the board's attention: Significant deficiency.\n17. **Deposit log (B4).** The tested bank reconciliation would catch a difference within the month, and it would be small. Choose the deficiency that is neither a significant deficiency nor a material weakness.",
       "followups": [
-        "Why is P1 included in income but not net assets?",
-        "Would projecting only to the untested items give the same answer?",
-        "Why doesn't the small freight error make the deficiency less severe?"
+        "What if Weybridge were an issuer with these control deficiencies?",
+        "What does the auditor do after management examines the inventory?",
+        "Could the freight weakness affect the rest of the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00069.tbs-exhibits.v1",
+      "id": "TBS-AUD-00069.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Materiality and Firm Policy.** Use the materiality, trivial threshold, and policy to judge the totals in both measures. The projection rule matters for the inventory finding.\n\n**Audit Findings.** Each finding is a row in the first table. For each, ask how the amount is known, whether it affects Year 2 income, net assets, or only classification, and whether it is above the trivial threshold. For P1 and P2, note what happened to each in Year 2. Gross margin and agreements help you judge the wage classification.\n\n**Control Deficiencies.** For the fourth table, weigh each control's potential misstatement, any compensating control, and whether the matter merits board attention.",
+      "text": "**Materiality and Firm Policy.** This sets the tests for the first three tables.\n\n- **The three amounts.** Decide which one screens single findings and which one judges the total. Performance materiality appears in one of the choices, so be clear about its job.\n- **The two measures.** Copy the words \"either measure\". You need a separate total for each.\n- **The projection rule.** It tells you what to multiply by the error rate and what to subtract at the end.\n\n**Audit Findings.** Set up two columns, Year 2 income and year-end net assets, and take each finding through both.\n\n- **M1.** Ask how certain the amount is and which way it moves expense.\n- **M2.** Pick out the population, the book value of the items tested, the error found, and what has already been corrected.\n- **M3.** Compare management's amount with the range, and decide where to measure from.\n- **M4.** Work out what it does to each column. The gross margin figures and the sentence on agreements are for judging its nature.\n- **M5.** Compare its size with the thresholds.\n- **P1 and P2.** Both began in Year 1. The last sentence of each tells you what happened in Year 2. Ask which year's expense is wrong because of it, and whether the year-end balance is still wrong.\n\n**Control Deficiencies.** This is for the fourth table. Take each one through the same questions.\n\n- **Could something get through?** Look for another control that would catch it, and whether that control was tested.\n- **How much could it be?** Use the team's estimates of what is possible, not the amount found this year, and compare them with materiality.\n- **Does it deserve the board's attention?** One item states the team's judgment on this directly.",
       "followups": [
-        "How is a sample misstatement projected?",
-        "What is the difference between factual and judgmental misstatements?",
-        "What makes a control compensating?"
+        "How does the auditor treat an estimate inside the range?",
+        "Why ask management to correct even immaterial misstatements?",
+        "When must control deficiencies be communicated in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00069.tbs-concept": 1,
-    "TBS-AUD-00069.tbs-steps": 2,
-    "TBS-AUD-00069.tbs-exhibits": 1
+    "TBS-AUD-00069.tbs-concept": 2,
+    "TBS-AUD-00069.tbs-steps": 3,
+    "TBS-AUD-00069.tbs-exhibits": 2
   }
 }

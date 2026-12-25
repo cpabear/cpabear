@@ -3,33 +3,33 @@
   "hash": "a515439287de",
   "answers": [
     {
-      "id": "MCQ-AUD-00757.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00757.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is having human resources alone add employees and set pay rates. A ghost employee scheme needs someone who prepares payroll and can also add people to it.\n\n**Having the treasurer review each period's payroll total.** A ghost's pay is a small part of the total, and the review happens after the fact. Kodiak already does this.\n\n**Having a second clerk recalculate gross pay for each employee.** This checks the math, not whether the person is real. A ghost's pay can be computed perfectly.\n\n**Paying all employees by check instead of by direct deposit.** This does not stop the clerk from adding a name. At most it allows a surprise payroll distribution, which only detects.\n\n**Having human resources alone add employees and set pay rates.** This is the answer. Without HR authorization, the clerk cannot create or pay a ghost.",
+      "text": "The answer is having human resources alone add employees and set pay rates. The ghost employee scheme depends on someone who prepares payroll also being able to add people to it, and Kodiak's clerk can do both. Moving authorization to HR removes that ability.\n\n**Having the treasurer review each period's payroll total.** A ghost employee's pay is a small part of the total, so a review of the total is unlikely to reveal it. And a review after the fact would not stop the clerk from adding the employee in the first place. Kodiak already has this review, and the risk remains.\n\n**Having a second clerk recalculate gross pay for each employee.** Recalculation tests whether pay was computed correctly. A ghost employee's pay can be computed perfectly, so a second clerk would confirm the math and pay the ghost anyway.\n\n**Paying all employees by check instead of by direct deposit.** Changing how employees are paid does not stop the clerk from adding a name to the payroll. Checks would allow a surprise distribution as a detective procedure, but the question asks what would prevent the scheme.\n\n**Having human resources alone add employees and set pay rates.** This is the answer. When HR authorizes hiring, terminations, and pay rates, and payroll only computes pay for authorized employees, the clerk cannot create a ghost. Without an HR record, no ghost can be added or paid.\n\nReviewing totals and recalculating pay are useful controls over accuracy, but neither tests whether each employee is real and authorized.",
       "followups": [
         "How would the auditor test for ghosts already on payroll?",
         "Who should release the direct deposit file?",
         "What data analytics help detect payroll fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00757.mcq-concept.v2",
+      "id": "MCQ-AUD-00757.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Payroll depends on segregation of duties: HR authorizes hiring and pay rates, payroll records time and computes pay, and the treasurer handles the money.\n\nA ghost employee is a fictitious or former employee left on the payroll so someone can collect the pay. Kodiak's clerk authorizes, records, and sends the bank file, while the treasurer approves only the total. That combination of duties is what the scheme needs. The fix is to move authorization to HR, so payroll pays only employees HR has approved. See [The Payroll Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#the-payroll-cycle).",
+      "text": "This question tests segregation of duties in the payroll cycle.\n\nPayroll is a recurring, high-volume cash disbursement, so it depends on segregation of duties more than on transaction-by-transaction review. The design splits three functions:\n\n| Function | Responsibility |\n|---|---|\n| Human resources (authorization) | Approves hiring, terminations, pay rates, and deductions |\n| Timekeeping and payroll (recording) | Collects approved time records, computes pay, and maintains the payroll register |\n| Treasurer (custody) | Funds the payroll account and releases direct deposits or distributes checks |\n\nThe classic payroll fraud is the ghost employee: a fictitious name, or a former employee, left on the payroll so that someone can collect the pay. Keeping authorization in human resources, separate from the people who prepare and distribute payroll, is the main defense, because no ghost can be paid without an HR record.\n\nAt Kodiak, the payroll clerk enters new hires and pay rates (authorization), computes the payroll (recording), and sends the direct deposit file to the bank (part of custody). The treasurer approves only the total. One person holding authorization and recording is exactly the combination a ghost employee scheme needs.\n\nThe fix is to move authorization out of payroll: human resources alone adds employees and sets pay rates, and payroll computes pay only for employees HR has authorized. Reviewing the total, recalculating pay, or switching to checks leaves the clerk's power to add a name untouched. See [The Payroll Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#the-payroll-cycle).",
       "followups": [
         "Why does payroll rely on segregation more than review?",
         "How does HR handle terminations in this design?",
         "Is a former employee left on payroll a ghost too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00757.mcq-explain-choices": 2,
-    "MCQ-AUD-00757.mcq-concept": 2,
+    "MCQ-AUD-00757.mcq-explain-choices": 3,
+    "MCQ-AUD-00757.mcq-concept": 3,
     "MCQ-AUD-00757.mcq-remember": 1
   }
 }

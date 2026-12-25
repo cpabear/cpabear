@@ -3,33 +3,33 @@
   "hash": "00aa00018abe",
   "answers": [
     {
-      "id": "MCQ-AUD-01235.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01235.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in the report on internal control over compliance and as a federal award finding. Both are required for a material weakness over a major program's compliance.\n\n**In an adverse opinion on internal control over compliance.** That report expresses no opinion. It describes the testing and reports significant deficiencies and material weaknesses.\n\n**Only in the GAGAS report.** That report covers matters from the financial statement audit, not controls over a major program's compliance.\n\n**Only in the corrective action plan.** The plan is Kodiak's response to the findings, not the auditor's report.\n\n**In the report on internal control over compliance and as a federal award finding.** This is the answer. Skipping the control tests does not change where the weakness is reported.",
+      "text": "The answer is in the report on internal control over compliance and as a federal award finding. Both are required: the report describes material weaknesses in internal control over compliance, and the schedule of findings and questioned costs lists them among the federal award findings.\n\n**In an adverse opinion on internal control over compliance.** The report on internal control over compliance expresses no opinion. It describes the scope of the testing and reports significant deficiencies and material weaknesses. A material weakness is reported, not turned into an adverse opinion.\n\n**Only in the GAGAS report.** The GAGAS report on internal control over financial reporting and on compliance covers matters from the financial statement audit. A deficiency in internal control over a major program's compliance belongs in the report on internal control over compliance and in the federal award findings.\n\n**Only in the corrective action plan.** The auditee prepares the corrective action plan in response to the auditor's findings. It is Kodiak's document, not the auditor's report, and the auditor must report the finding itself.\n\n**In the report on internal control over compliance and as a federal award finding.** This is the answer. The federal award findings include significant deficiencies and material weaknesses in internal control over major programs, each presented with the criteria, condition, cause, effect, a recommendation, and the views of responsible officials.\n\nThat the auditor did not test the controls does not change where the weakness is reported. Skipping the tests is allowed only because the auditor reports the problem instead.",
       "followups": [
         "Would the material weakness modify the program's compliance opinion?",
         "Could this affect Kodiak's low-risk auditee status?",
         "What must Kodiak's corrective action plan cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01235.mcq-concept.v2",
+      "id": "MCQ-AUD-01235.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When controls over a compliance requirement are likely to be ineffective, the auditor need not test them. Instead, the auditor reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers more compliance testing.\n\nA material weakness over compliance then appears in two places:\n\n- The **report on internal control over compliance**, which gives no opinion\n- The **schedule of findings and questioned costs**, among the federal award findings\n\nThe GAGAS report is for matters from the financial statement audit, and the corrective action plan is the auditee's. See [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
+      "text": "This question combines two rules: what the auditor does when controls over compliance are likely to be ineffective, and where a single audit reports a material weakness in internal control over compliance.\n\n**The testing rule.** For each major program, the auditor normally plans and performs tests of internal control over compliance to support a low assessed level of control risk. When controls over a requirement are likely to be ineffective, it need not test them. Instead it reports the matter as a significant deficiency or material weakness, assesses control risk at the maximum, and considers more compliance testing. Kodiak's auditor has followed that path and concluded the deficiency is a material weakness.\n\n**The reporting rule.** The material weakness then appears in two places:\n\n- The **report on internal control over compliance**, which describes the scope of testing and any significant deficiencies or material weaknesses, with no opinion.\n- The **schedule of findings and questioned costs**, whose federal award findings include significant deficiencies and material weaknesses in internal control over major programs. Its summary of the auditor's results also notes whether material weaknesses were found for compliance.\n\nThe GAGAS report is for matters from the financial statement audit, and the corrective action plan is Kodiak's response, not the auditor's report. So the auditor reports the material weakness in the report on internal control over compliance and as a federal award finding. See [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
       "followups": [
         "Where would a significant deficiency be reported instead?",
         "What does each federal award finding present?",
         "Which single audit reports do carry opinions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01235.mcq-explain-choices": 2,
-    "MCQ-AUD-01235.mcq-concept": 2,
+    "MCQ-AUD-01235.mcq-explain-choices": 3,
+    "MCQ-AUD-01235.mcq-concept": 3,
     "MCQ-AUD-01235.mcq-remember": 1
   }
 }

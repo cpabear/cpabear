@@ -3,45 +3,45 @@
   "hash": "3b31700b7b5d",
   "answers": [
     {
-      "id": "TBS-REG-00021.tbs-concept.v1",
+      "id": "TBS-REG-00021.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A wash sale postpones a loss when you replace the stock you sold at a loss. You cannot deduct that loss now.\n\n- **Trigger.** You buy substantially identical stock within 30 days before or after the loss sale. A purchase by your own IRA counts too.\n- **Partial replacement.** Only the loss on the shares replaced is disallowed.\n- **Basis.** The disallowed loss is added to the cost of the replacement shares. It is lost for good if your IRA bought them.\n- **Holding period.** The old shares' holding period is added to the replacement shares'.\n- **Gains.** The rule never applies to a gain.\n\nMarisol sold four stocks and bought some of them again, so test each sale separately. See [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
+      "text": "A wash sale is a sale of stock at a loss when the seller buys the same stock back at about the same time. The seller's position has hardly changed, so the tax law does not let the loss be deducted yet. It postpones the loss instead of taking it away.\n\n- **The test.** There is a loss, and the taxpayer buys substantially identical stock within 30 days before or after the sale. Counting both sides closes the door on buying first and selling second. Stock of a different company is not substantially identical, even in the same industry.\n- **Fewer shares bought back.** Only the loss on that number of shares is disallowed. The loss on the rest is recognized.\n- **What happens to the disallowed loss.** It is added to the basis of the replacement shares, so it lowers the gain or raises the loss when they are sold. The old shares' holding period is added to theirs as well.\n- **Purchases by the taxpayer's own IRA.** These trigger the rule too, but the loss is not added to any basis, so it is gone for good.\n- **Gains.** The rule never applies to a gain. The gain is taxed, and shares bought afterward start fresh, with their own cost and a new holding period.\n\nFor Marisol, first find the gain or loss on each sale from the lot she actually sold. Then search 30 days each way for purchases of the same company, in every account she controls. See [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
       "followups": [
-        "What counts as substantially identical stock?",
-        "Why does an IRA purchase lose the deduction permanently?",
-        "How does a wash sale differ from a related party loss?"
+        "Can a wash sale cross from December into January?",
+        "How does a stock split change basis per share?",
+        "When does a holding period begin for purchased stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00021.tbs-steps.v1",
+      "id": "TBS-REG-00021.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Arbor sale (B2).** The lots exhibit shows a $24,000 cost, and the shares sold for $14,000, a loss of $24,000 - $14,000 = $10,000, or $25 a share. She bought 300 shares 18 days later, so 300 × $25 = $7,500 is disallowed. Only the loss on the other 100 shares, $2,500, is recognized. Enter -2,500.\n2. **Cinder Rail sale (B3).** Her email shows she identified the June 2025 lot. Its loss is $20,000 - $12,500 = $7,500. She bought 250 identical shares 17 days before the sale, so the whole loss is disallowed. Enter 0.\n3. **Dunmore sale (B4).** The loss is $9,000 - $6,600 = $2,400. Her IRA bought 150 identical shares 14 days later, so all of it is disallowed. Enter 0.\n4. **Eastlake sale (B5).** The sale made a gain of $8,200 - $5,000 = $3,200. Buying the stock again does not defer a gain. Enter 3,200.\n5. **New Arbor shares (B2 and C2, second table).** Add the disallowed loss to their cost: $11,100 + $7,500 = $18,600. Choose \"Includes the holding period of the shares sold.\"\n6. **New Cinder shares (B3, C3, second table).** Their basis is $13,250 + $7,500 = $20,750, even though she bought them before the sale. Their holding period also includes that of the shares sold.\n7. **New Eastlake shares (B4, C4, second table).** No loss was disallowed, so the basis is the $8,000 cost. Choose \"Begins the day after the shares were bought.\"",
+      "text": "1. **Arbor sale (first table, B2).** The lot cost $24,000 and sold for $14,000, a loss of $10,000, or $10,000 ÷ 400 = $25 a share. Marisol bought 300 Arbor shares on October 2, 18 days later, so the loss on 300 shares is disallowed: 300 × $25 = $7,500. The other $10,000 - $7,500 = $2,500 is recognized. Enter **-2,500**. Granary Hill is a competitor, a different company, so buying its stock changes nothing.\n2. **Cinder Rail sale (B3).** Her email shows that she identified the June 2025 lot in writing, so its cost applies: $20,000 - $12,500 = $7,500 of loss. She had bought 250 shares on November 3, 17 days before the sale. The window runs backward too, and she replaced every share. Enter **0**.\n3. **Dunmore sale (B4).** The loss is $9,000 - $6,600 = $2,400. The brokerage record shows no repurchase, but the email says that her IRA bought 150 shares on August 19, 14 days after the sale. That counts as her own purchase, so the whole loss is disallowed. Enter **0**. It is not added to any basis, so she never deducts it.\n4. **Eastlake sale (B5).** Cost was $5,000, so there is a gain of $8,200 - $5,000 = $3,200. Buying the stock back 12 days later does not defer a gain. Enter **3,200**.\n5. **Arbor shares held (second table, B2 and C2).** Add the disallowed loss to their cost: $11,100 + $7,500 = **$18,600**. Adding all $10,000 would count the $2,500 twice. For the holding period, choose **Includes the holding period of the shares sold**.\n6. **Cinder Rail shares held (B3 and C3).** The November 3 shares are the replacements, although they came before the sale: $13,250 + $7,500 = **$20,750**. Again choose **Includes the holding period of the shares sold**, so time since June 2025 counts.\n7. **Eastlake shares held (B4 and C4).** No loss was disallowed, so there is nothing to add to the **$8,000** cost and no old period to carry over. Choose **Begins the day after the shares were bought**, which is July 22, 2026.",
       "followups": [
-        "Would the Granary Hill purchase matter if it were Arbor stock?",
-        "Why is Arbor's recognized loss long-term?",
-        "Would a February 2027 Eastlake sale be long-term?"
+        "What if Marisol had bought back all 400 Arbor shares?",
+        "What if she had bought the Dunmore shares at Northgate?",
+        "What if Eastlake had been sold at a loss instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00021.tbs-exhibits.v2",
+      "id": "TBS-REG-00021.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Brokerage Account Activity.** Use each sale's date and proceeds for the first table. Look for purchases of the same company within 30 days before or after each loss sale, and count the shares bought. Those purchases' costs start the second table. You can skip the Juniper dividend.\n\n**Lots Held at January 1, 2026.** This gives the cost and acquisition date of the lots sold, for gain or loss and for holding periods. Juniper was not sold.\n\n**Email from Marisol Vance.** Item 1 says which Cinder lot was sold. Item 2 reports an IRA purchase that is not in the brokerage activity; decide its effect on the Dunmore sale. Item 3 helps you decide whether Granary Hill matters to Arbor. Item 5's planned sale date shows why the holding periods matter.",
+      "text": "**Brokerage Account Activity.** This gives the dates, share counts, and amounts for both tables.\n\n- **The four sales.** Take the proceeds of each and set them against the cost of the lot sold.\n- **The purchases.** For each sale at a loss, look for purchases of the same company from 30 days before to 30 days after. Compare the number of shares bought with the number sold.\n- **Dunmore Foods.** Its cost is here, not in the lots exhibit, because it was bought during the year.\n- **The amounts paid for shares still held.** Each is the starting point for a basis in the second table. Decide whether anything is added.\n- **The Juniper dividend.** It is income, but no row asks for it.\n\n**Lots Held at January 1, 2026.** This gives the cost and purchase date of the shares held when the year opened.\n\n- **Cost.** Use it for the gain or loss on three of the sales. Where the loss covers more shares than were bought back, work out the loss per share.\n- **Date acquired.** These dates matter only if an old holding period carries over to new shares.\n- **Juniper.** It was not sold, so it changes no answer.\n\n**Email from Marisol Vance.** This fills in what the brokerage record cannot show.\n\n- **Item 1.** It tells you which of two Cinder Rail lots was sold. The other lot is the one she still holds.\n- **Item 2.** It reports a purchase in another account. Decide whether that account counts for the wash sale rule and, if so, what becomes of the loss.\n- **Item 3.** Ask whether stock of a competitor can be substantially identical.\n- **Item 4.** It confirms that there are no other trades to look for.\n- **Item 5.** The planned sale date shows why the holding periods matter. No row asks for the results of those sales.",
       "followups": [
-        "What happens to a loss the wash sale rule disallows?",
-        "Does an IRA purchase count as a repurchase?",
-        "How is the holding period of stock counted?"
+        "How are wash sales different from sales to related parties?",
+        "Which shares are sold first without specific identification?",
+        "Does the wash sale rule cover securities other than stock?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00021.tbs-concept": 1,
-    "TBS-REG-00021.tbs-steps": 1,
-    "TBS-REG-00021.tbs-exhibits": 2
+    "TBS-REG-00021.tbs-concept": 2,
+    "TBS-REG-00021.tbs-steps": 2,
+    "TBS-REG-00021.tbs-exhibits": 3
   }
 }

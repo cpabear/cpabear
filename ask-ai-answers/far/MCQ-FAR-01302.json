@@ -3,16 +3,16 @@
   "hash": "8b382b623723",
   "answers": [
     {
-      "id": "MCQ-FAR-01302.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01302.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $40,000; $45,000. Taxes payable are current. Deferred taxes are netted within a tax-paying component and jurisdiction and are all noncurrent.\n\n**$15,000; $70,000.** This nets the deferred asset against taxes payable. A deferred asset offsets only deferred liabilities.\n\n**$40,000; $45,000.** This is the answer. The $40,000 owed is current. The deferred balances net to $70,000 - $25,000 = $45,000, which is noncurrent.\n\n**$40,000; $70,000.** This shows the deferred liability gross. Panda files one federal return, so the asset is netted against it.\n\n**$45,000; $40,000.** This classifies deferred taxes by when they reverse. All deferred taxes are noncurrent, whatever their timing.",
+      "text": "The answer is $40,000 current and $45,000 noncurrent. Income taxes payable for the year are a current liability. All deferred tax balances are noncurrent, and within one tax-paying component and jurisdiction they are netted into a single amount.\n\n**$15,000; $70,000.** This nets the $25,000 deferred tax asset against the $40,000 of income taxes payable and leaves the deferred tax liability gross. A deferred tax asset is netted only against deferred tax liabilities of the same component and jurisdiction, never against taxes currently owed.\n\n**$40,000; $45,000.** This is the answer. The $40,000 owed for Year 2 is current. The federal deferred tax liability and asset net to $70,000 - $25,000 = $45,000, reported as one noncurrent liability.\n\n**$40,000; $70,000.** This gets the current liability right but reports the deferred tax liability gross. Because Panda files one federal return, the deferred tax asset and liability are offset.\n\n**$45,000; $40,000.** This classifies the deferred taxes by when they reverse: the net $5,000 reversing in Year 3 ($20,000 - $15,000) goes into current liabilities, and the net $40,000 reversing later stays noncurrent. All deferred tax assets and liabilities are noncurrent, whatever their timing.\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Income taxes payable | Current liability | $40,000 |\n| Deferred tax liability, net ($70,000 - $25,000) | Noncurrent liability | $45,000 |",
       "followups": [
         "What if the deferred tax asset were for state taxes?",
         "How would a valuation allowance change the net amount?",
         "What if the deferred tax asset exceeded the liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01302.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01302.mcq-steps.v1",
+      "id": "MCQ-FAR-01302.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the current liability.** Income taxes payable for Year 2, after estimated payments: $40,000.\n2. **Check the jurisdiction.** Both deferred balances are federal, and Panda files one federal return, so they are netted.\n3. **Net the deferred balances.** $70,000 - $25,000 = $45,000 deferred tax liability.\n4. **Classify it.** All deferred taxes are noncurrent, so the $45,000 is a noncurrent liability. The amounts reversing in Year 3 do not matter.\n\nThe answer is $40,000 current and $45,000 noncurrent. On the exam, net deferred taxes by component and jurisdiction first, then put the net amount in noncurrent, whatever its timing.",
+      "text": "1. **Current liability.** The $40,000 still owed for Year 2 is payable within a year, so income taxes payable is current.\n2. **Netting test.** Deferred tax assets and liabilities are netted only within the same tax-paying component and tax jurisdiction. Both balances here are federal, and Panda files one federal return, so they are netted.\n3. **Noncurrent liability.** $70,000 - $25,000 = $45,000, a single net deferred tax liability.\n4. **Reversal dates.** The $20,000 and $15,000 that reverse in Year 3 change nothing. All deferred taxes are noncurrent, whatever their timing.\n5. **Answer in the order asked.** Current, then noncurrent: **$40,000; $45,000**.\n\nThe most tempting slip is to split the deferred taxes by when they reverse. That moves $20,000 - $15,000 = $5,000 into current liabilities and gives $45,000; $40,000. Netting the deferred tax asset against the taxes payable gives $15,000; $70,000.",
       "followups": [
         "What if Panda also had a state deferred tax asset?",
-        "Why are the Year 3 reversal amounts ignored?",
+        "What if Panda needed a valuation allowance?",
         "How would Panda present a net deferred tax asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01302.mcq-explain-choices": 2,
+    "MCQ-FAR-01302.mcq-explain-choices": 3,
     "MCQ-FAR-01302.mcq-concept": 1,
-    "MCQ-FAR-01302.mcq-steps": 1
+    "MCQ-FAR-01302.mcq-steps": 2
   }
 }

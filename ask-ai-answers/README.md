@@ -10,7 +10,7 @@ Each question gets two or three suggested questions (`src/components/AskAI/prese
 
 A simulation gets the same three, whatever the reader has entered in it: "Explain the underlying concept", "Walk me through the solution step by step", and "Show me what matters in each exhibit". The first and the last give no response's answer away, and none mentions the reader's responses. The third takes the exhibits in order, each under its exact title in bold: which facts to use, which part of the task each is for, and what changes no answer. They cover all 480 simulations, 1,440 answers, written in Claude Code sessions. `npm run write-ask-ai-answers -- --only simulations` writes those a new or changed simulation is missing.
 
-A flashcard gets three suggested questions once it is turned over: "Explain this in plain English", "Show me a short example" (or "Walk me through the calculation" on a card worked with numbers), and "Why does this matter?". A chapter's cards share a file, in `flashcards/`: `flashcards/far-inventory.json` holds `{ "chapter": "far-inventory", "cards": [...] }`, where each card is an object like the one below whose `question` is the card's key, `far-inventory.lifo-liquidation`. They cover every card in all six sections, 16,323 answers for 5,441 cards, written in Claude Code sessions too. `npm run write-ask-ai-answers -- --only flashcards` writes those a new or changed card is missing.
+A flashcard gets three suggested questions once it is turned over: "Explain this in more detail", "Show me an example" (or "Walk me through the calculation" on a card worked with numbers), and "Why does this matter?". A chapter's cards share a file, in `flashcards/`: `flashcards/far-inventory.json` holds `{ "chapter": "far-inventory", "cards": [...] }`, where each card is an object like the one below whose `question` is the card's key, `far-inventory.lifo-liquidation`. They cover every card in all six sections, 16,323 answers for 5,441 cards, written in Claude Code sessions too. `npm run write-ask-ai-answers -- --only flashcards` writes those a new or changed card is missing.
 
 ```json
 {
@@ -30,25 +30,24 @@ A flashcard gets three suggested questions once it is turned over: "Explain this
 }
 ```
 
-- **Short and plain.** A reader should understand an answer on the first reading. Its first sentence answers what they asked; sentences are short, in plain words, with one idea to each. It says each thing once: no table or closing paragraph that repeats the text, no restating the question or the card, and no "This question tests ...". It keeps every condition, exception, and computation that the answer rests on. In words of text:
+- **Detailed and plain.** An answer explains the point, not only states it: the reason behind the rule, each condition or part, the exception that matters, what it is confused with, and what would change the result. A reader should still understand it on the first reading. Its first sentence answers what they asked; sentences are short, in plain words, with one idea to each. It says each thing once: no table or closing paragraph that repeats the text, and no restating the question or the card. Detail means more reasoning, never padding. In words of text:
 
-  | Suggested question | Aim for | At most | Wordy above |
-  |---|---:|---:|---:|
-  | Explain why each answer choice is right or wrong | 100-140 | 160 | 220 |
-  | Explain the underlying concept | 80-120 | 130 | 200 |
-  | Walk me through the solution step by step | 60-100 | 115 | 130 |
-  | Help me remember this rule | 50-80 | 90 | 115 |
-  | A simulation's "Explain the underlying concept" | 90-130 | 150 | |
-  | A simulation's "Walk me through the solution step by step" | 60, and 15 a response | 340 | |
-  | A simulation's "Show me what matters in each exhibit" | 40-60 an exhibit | 180, or 215 with four | |
-  | A card's "Explain this in plain English" | 40-60 | 70 | 105 |
-  | A card's "Show me a short example" | 50-75 | 90 | 112 |
-  | A card's "Walk me through the calculation" | 50-80 | 95 | 115 |
-  | A card's "Why does this matter?" | 40-60 | 70 | 107 |
+  | Suggested question | Aim for | At most |
+  |---|---:|---:|
+  | Explain why each answer choice is right or wrong | 200-260 | 300 |
+  | Explain the underlying concept | 180-230 | 260 |
+  | Walk me through the solution step by step | 110-150 | 200 |
+  | Help me remember this rule | 90-130 | 150 |
+  | A simulation's "Explain the underlying concept" | 210-280 | 340 |
+  | A simulation's "Walk me through the solution step by step" | 330-450 | 620 |
+  | A simulation's "Show me what matters in each exhibit" | 90-120 an exhibit | 440, or 520 with four |
+  | A card's "Explain this in more detail" | 180-240 | 280 |
+  | A card's "Show me an example" | 130-175 | 210 |
+  | A card's "Walk me through the calculation" | 120-175 | 210 |
+  | A card's "Why does this matter?" | 145-195 | 225 |
 
-  The first two columns are for an answer that is being written or rewritten. The last is where the December 2026 review drew the line: it rewrote the answers longer than that and left the others as they were, so some run a little past "At most". Of the 22,423 left, a random 320 were read on December 25, 2026, and then every flashcard's "Why does this matter?" among them, 5,111 more, since that kind had the most faults: 436 had one in the text (a figure from nowhere, a line hard to follow, or a wrong statement) and 539 only a follow-up question that the card or the answer had already answered. All of those are fixed. The other 16,992 have not been read one by one. Do not rewrite an answer that reads well only to make it shorter.
-
-  A long computation, a journal entry, or a rule with many conditions may take about a third more. The prompts in `src/components/AskAI/presets.ts` and `worker/prompts.ts` ask for the same, so live answers follow it too.
+  A long computation, a journal entry, or a rule with many conditions may take about a third more, and a narrow point less. The prompts in `src/components/AskAI/presets.ts` and `worker/prompts.ts` ask for the same, so live answers follow it too. In December 2026 the answers were cut to about half these lengths and proved too short, so do not shorten one that reads well. The three answers about one card do not repeat one another: the first explains, the example applies the rule to new facts and then changes one of them, and the last follows one mistake to the harm it does.
+- **No claims about how often the exam asks something.** The exam's questions are confidential, so nobody can say what it "often" or "usually" asks, or which wrong answer it "likes". Say what a question may do, or which mistake is easy to make: "An exam question may give both rates", "Watch for two wrong choices".
 - **A simulation's answers.** Read each against the simulation's exhibits and solution. The steps show where every figure comes from, with its arithmetic or the exhibit it is in, and give each choice its reason. The concept answer explains every rule and term the responses turn on, with the conditions that limit it. The concept and exhibit answers leave each response for the reader to decide, follow-up questions included. No follow-up asks what the answer has just explained.
 - **IDs.** Each answer's ID names its question, its suggested question, and a version: `MCQ-FAR-00012.mcq-explain-choices.v1`. Ratings of saved answers are kept in D1 by this ID (`ai_saved_feedback`), so an ID is never reused: when an answer is written again, it gets the next version, which `versions` keeps even after the answer is gone.
 - **When a question changes.** The build serves a file only while its `hash` matches the question's current hash, so a reader never gets an answer to an older version of a question. Until the script writes new answers, a changed question's suggested questions get live answers, and the build lists it. When a question stops getting a suggested question, as when its choices become amounts and it gets "Walk me through the solution step by step" in place of "Help me remember this rule", the script drops that answer the next time it writes the question's file.

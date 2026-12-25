@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00994.mcq-steps.v1",
+      "id": "MCQ-FAR-00994.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning equity.** $2,636,000.\n2. **Add comprehensive income.** Net income $591,000 + OCI $1,500 = $592,500. Running total: $2,636,000 + $592,500 = $3,228,500.\n3. **Add the stock issued.** $3,228,500 + $400,000 = $3,628,500.\n4. **Subtract the treasury stock bought.** $3,628,500 - $225,000 = $3,403,500.\n5. **Subtract the dividends.** $3,403,500 - $246,000 = $3,157,500.\n6. **Answer.** Total stockholders' equity at December 31, Year 2, is $3,157,500.\n\nOn the exam, list every change in equity with its sign before you add. Each wrong choice here drops exactly one item.",
+      "text": "1. **Comprehensive income.** Equity grows by what the company earns. OCI is not in net income, but it is part of equity, through accumulated other comprehensive income, so both count: $591,000 + $1,500 = $592,500.\n2. **Stock issued.** Owners put in $400,000, which adds to equity.\n3. **Treasury stock.** Bear paid $225,000 to buy back shares. Its own stock is not an asset, so the cost comes straight out of equity.\n4. **Dividends.** The $246,000 went from the company to its owners, so it reduces equity. It is not an expense, so it is not already in net income.\n5. **Ending equity.** $2,636,000 + $592,500 + $400,000 - $225,000 - $246,000 = **$3,157,500**.\n\nEach wrong choice leaves out one item. The easiest to miss is OCI, because it is small and sits outside net income, which gives $3,156,000. Leaving out the treasury stock gives $3,382,500, and leaving out the dividends gives $3,403,500.",
       "followups": [
         "What if the dividend were declared but unpaid at year-end?",
         "Which of these changes go through retained earnings?",
         "How does this total tie to the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00994.mcq-explain-choices": 2,
     "MCQ-FAR-00994.mcq-concept": 1,
-    "MCQ-FAR-00994.mcq-steps": 1
+    "MCQ-FAR-00994.mcq-steps": 2
   }
 }

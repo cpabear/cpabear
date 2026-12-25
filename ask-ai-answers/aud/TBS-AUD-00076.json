@@ -3,45 +3,45 @@
   "hash": "154322a3ea8a",
   "answers": [
     {
-      "id": "TBS-AUD-00076.tbs-concept.v1",
+      "id": "TBS-AUD-00076.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Revenue belongs in the period when control of the goods passes to the customer, and only if there was a real sale. For goods that are shipped, the shipping terms usually decide the date.\n\n- **FOB shipping point.** Control passes when the goods leave the seller.\n- **FOB destination.** Control passes when the goods reach the customer.\n- **Consignment.** The goods stay the seller's until the dealer sells them, whatever the shipping terms say.\n- **Bill-and-hold.** The seller may record revenue before shipping only if strict conditions are met. One is that it cannot use the goods or send them to another customer.\n\nAn early sale overstates revenue, and a late one understates it. The cost of the goods moves with the sale. See [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
+      "text": "A sale belongs in the year when control of the goods passes to the customer, and only if there was a real sale to begin with. The date on the invoice settles nothing. The auditor finds the date control passed and compares it with the date the sale was recorded.\n\n- **FOB shipping point.** Control usually passes when the goods leave the seller, however long they are on the road.\n- **FOB destination.** Control usually passes when the goods reach the customer, however early they left.\n- **Consignment.** The dealer holds goods that it can return and need not pay for until it sells them. Control stays with the seller until the dealer makes a sale, whatever the shipping terms say. Until then the goods are the seller's inventory.\n- **Bill-and-hold.** The seller bills but keeps the goods. Revenue counts only if all four conditions are met: the reason is substantive, such as the customer's own request; the goods are identified as the customer's; they are ready to be handed over; and the seller cannot use them or send them to someone else.\n- **The cost follows the sale.** When a sale moves from one year to another, its cost moves between inventory and cost of goods sold. The effect on income is therefore smaller than the effect on revenue.\n\nAuditing standards presume a risk of fraud in revenue, because it is the number management is most tempted to inflate. So for each misstatement, ask how it came about as well as how large it is.\n\nFor Skarne, find the terms or agreement that governs each invoice, then the date or event that matters under it. See [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
       "followups": [
-        "What are all the conditions for a bill-and-hold sale?",
-        "Which assertion does a cutoff error affect?",
-        "Why is revenue a presumed fraud risk?"
+        "How do January returns help test December sales?",
+        "What controls stop invoices without a shipment?",
+        "When can the fraud presumption for revenue be overcome?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00076.tbs-steps.v1",
+      "id": "TBS-AUD-00076.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Fallowdene (first table, B2).** These bicycles are on consignment, and the dealer had sold only 40%. The other 60% is not yet revenue: 60% × $75,000 = $45,000 overstated.\n2. **Barrowdene and Trethowan (B3, B8).** Barrowdene's goods left on December 29 under FOB shipping point, and the sale was recorded that day. Trethowan's arrived on January 2 under FOB destination, and the sale was recorded in January. Both are in the right year, so enter 0.\n3. **Cloverley (B4).** Under FOB destination, control passed on January 4, so $62,000 is overstated.\n4. **Eastcote (B5).** Skarne may use the frames for other customers, so the bill-and-hold conditions are not met. All $90,000 is overstated.\n5. **Glimmerton (B6).** There is no order and no shipment, so the $38,000 sale did not occur and is overstated.\n6. **Orrisdale (B7).** Under FOB shipping point, control passed on December 31, but the sale was recorded in January. Revenue is understated, so enter -$56,000.\n7. **Entries 1 and 2.** Reverse the sale and its cost. For Cloverley, debit Sales revenue and credit Accounts receivable for $62,000, and debit Inventory and credit Cost of goods sold for $37,200. For Fallowdene, use the same accounts for $45,000 and for a cost of 60% × $45,000 = $27,000.\n8. **Entry 3.** Add Orrisdale's sale. Debit Accounts receivable and credit Sales revenue for $56,000, and debit Cost of goods sold and credit Inventory for $33,600.\n9. **Income before taxes (second table, B2).** Net revenue is overstated by $45,000 + $62,000 + $90,000 + $38,000 - $56,000 = $179,000. The related cost is $27,000 + $37,200 + $54,000 + $22,800 - $33,600 = $107,400. Income is overstated by $179,000 - $107,400 = $71,600.\n10. **Invoice 4425 (B3).** The sales manager entered it with no order or shipment behind it, and their bonus depends on sales. Evaluate it as possible fraud, look for others like it, and tell higher management.",
+      "text": "1. **Fallowdene (first table, B2).** Customer File Notes say that these goods are on consignment, which overrides the FOB terms. Fallowdene had sold only 40%, so the rest is not yet revenue: 60% × $75,000 = **45,000**.\n2. **Barrowdene (B3).** Under FOB shipping point, control passed when the goods left on December 29, the day the sale was recorded: **0**. The January delivery does not matter.\n3. **Cloverley (B4).** Under FOB destination, control passed on delivery, January 4, Year 3. The sale was recorded on December 30, so all **62,000** is overstated.\n4. **Eastcote (B5).** Test the bill-and-hold conditions. Eastcote asked for the arrangement, and the frames are finished and set apart in its name. But Skarne may use them for other customers, and failing one condition is enough: **90,000**.\n5. **Glimmerton (B6).** There is no order, contract, or bill of lading, and the district says it ordered nothing. The sale never occurred: **38,000**.\n6. **Orrisdale (B7).** Under FOB shipping point, control passed on December 31, but the sale was recorded on January 2. Year 2 revenue is understated: **-56,000**.\n7. **Trethowan (B8).** Under FOB destination, control passed on January 2, and the sale was recorded in January: **0**. Leaving in December does not make it a December sale.\n8. **Cloverley (entry 1).** Reverse the sale, and put the cost from the Sales Journal Excerpt back in inventory:\n\n```journal\nDr. Sales revenue[r] 62,000\nDr. Inventory[a] 37,200\nCr. Accounts receivable[a] 62,000\nCr. Cost of goods sold[x] 37,200\n```\n\n9. **Fallowdene (entry 2).** Reverse only the unsold 60%. Its cost is 60% × $45,000 = $27,000:\n\n```journal\nDr. Sales revenue[r] 45,000\nDr. Inventory[a] 27,000\nCr. Accounts receivable[a] 45,000\nCr. Cost of goods sold[x] 27,000\n```\n\n10. **Orrisdale (entry 3).** Add the missing sale and take its cost out of inventory:\n\n```journal\nDr. Accounts receivable[a] 56,000\nDr. Cost of goods sold[x] 33,600\nCr. Sales revenue[r] 56,000\nCr. Inventory[a] 33,600\n```\n\n11. **Income before taxes (second table, B2).** Revenue is overstated by $45,000 + $62,000 + $90,000 + $38,000 - $56,000 = $179,000. The cost that goes with it is $27,000 + $37,200 + $54,000 + $22,800 - $33,600 = $107,400. Income is overstated by $179,000 - $107,400 = **$71,600**. Stopping at $179,000 forgets that the cost was recorded too.\n12. **Invoice 4425 (B3).** The sales manager entered a sale with nothing behind it, and their bonus depends on Year 2 sales. That points to fraud, so correcting one invoice is not enough: **Evaluate it as possible fraud, look for other invoices like it, and tell higher management**. A statement from the sales manager would be weak evidence, and the district has already answered what a confirmation would ask.",
       "followups": [
-        "What entry would correct the Eastcote invoice?",
-        "Why is inventory adjusted along with cost of goods sold?",
-        "How would cutoff testing find the Orrisdale sale?"
+        "How would a cutoff test pick up the Orrisdale sale?",
+        "What change to the agreement would let Skarne record Eastcote's sale?",
+        "Which assertion fails for the Glimmerton invoice?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00076.tbs-exhibits.v1",
+      "id": "TBS-AUD-00076.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Sales Journal Excerpt.** The date recorded tells you which year each sale is in now. The sales amounts are for the first table, and the cost column is for the second half of each entry and for the income question. The paragraph below the table names the accounts that the system uses.\n\n**Shipping Records.** For each invoice, read the shipping terms first. They tell you whether the shipping date or the delivery date matters. Then compare that date with the date recorded. Note which invoices have no dates, and look for the reason in the next exhibit.\n\n**Customer File Notes.** An agreement here can overrule the shipping terms. For Fallowdene, look at when it must pay, what it may return, and the share that it had sold by year end. For Eastcote, test the agreement against the conditions for a bill-and-hold sale. For Glimmerton, consider what evidence there is of a sale, who entered the invoice, and what that person stood to gain. That note also serves the last question. Cloverley's payment terms of 60 days affect nothing.",
+      "text": "**Sales Journal Excerpt.** This shows what the books say now, before any correction.\n\n- **Date recorded.** It tells you which year holds each sale today. Compare it with the date control passed.\n- **Sales.** These amounts are for the first table and for the revenue half of each entry.\n- **Cost.** This column is for the inventory half of each entry and for the question on income before taxes.\n- **The paragraph under the table.** It names the four accounts that the system uses for every sale, so it tells you which four a correction has to touch.\n\n**Shipping Records.** This supplies the date that matters for each shipment.\n\n- **Shipping terms.** Read these first. They tell you which of the two dates to use, and the other one can be ignored.\n- **Shipped and delivered.** Set the date you chose beside the date recorded, and ask whether the two fall in the same year. If they do not, decide which way revenue is wrong.\n- **Rows without dates.** Two invoices have none. Look for the reason in the customer's file before you decide what it means.\n\n**Customer File Notes.** An agreement can overrule the shipping terms, so check this exhibit before you settle on any amount.\n\n- **Fallowdene.** Look at what the dealer may return, when it pays, and the share it had sold by December 31. That share applies to the cost as well as to the price.\n- **Eastcote.** Test the letter, the state of the frames, and every sentence of the agreement against the four bill-and-hold conditions.\n- **Glimmerton.** Weigh what evidence there is of a sale. Who entered the invoice, and what that person stood to gain, are for the last question.\n- **Cloverley.** The 60 days to pay changes no answer.\n- **The last note.** It tells you that the other three sales have signed orders, so only their timing is in question.",
       "followups": [
-        "How do shipping terms decide when revenue is recorded?",
-        "When does a consignor record revenue?",
-        "What documents support that a sale occurred?"
+        "Why does a cutoff error affect receivables too?",
+        "Which documents test whether every shipment was recorded?",
+        "How does an auditor confirm goods held by dealers?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00076.tbs-concept": 1,
-    "TBS-AUD-00076.tbs-steps": 1,
-    "TBS-AUD-00076.tbs-exhibits": 1
+    "TBS-AUD-00076.tbs-concept": 2,
+    "TBS-AUD-00076.tbs-steps": 2,
+    "TBS-AUD-00076.tbs-exhibits": 2
   }
 }

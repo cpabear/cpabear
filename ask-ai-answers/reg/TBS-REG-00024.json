@@ -3,45 +3,45 @@
   "hash": "8a78b86b89e2",
   "answers": [
     {
-      "id": "TBS-REG-00024.tbs-concept.v1",
+      "id": "TBS-REG-00024.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Capital gains and losses are sorted by holding period and rate group, then netted.\n\n- **Holding period.** More than one year is long-term. One year or less is short-term.\n- **Long-term rate groups.** Collectibles, such as gold coins, fall in the 28% group. Stock and digital assets held as investments generally fall in the 0%/15%/20% group.\n- **Netting order.** A long-term loss carryover and then a net short-term loss offset the 28% group first.\n- **Outside the netting.** Staking rewards are ordinary income. A loss on personal-use property is not deductible. Moving your own assets between wallets is not taxable.\n\nWendell's items span all of these, so classify each one before adding. See [Netting Gains and Losses](/reg/property-transactions/gains-and-losses#netting-gains-and-losses).",
+      "text": "Long-term gains are not all taxed at the same rate, so capital gains and losses cannot simply be added up. Each item is classified first, sorted into a group, and then netted in a set order that uses losses against the most heavily taxed gains first.\n\n- **Is it a taxable event?** Selling a digital asset, or trading one for another, is a disposition. Moving assets between your own wallets is not.\n- **Is it capital?** Stocks, tokens, and coins held as investments are capital assets. Staking rewards are ordinary income at their value when the taxpayer gains control of them, and that value becomes their basis. Personal-use property is one-sided: a gain is taxed, but a loss is never deductible.\n- **How long was it held?** Long-term means more than one year. The count starts the day after purchase and includes the day of sale, so an exact anniversary needs care.\n- **Which rate group?** Long-term gains on collectibles fall in the 28% group. Most other long-term gains, including those on stock and on ordinary digital tokens, fall in the 0%/15%/20% group.\n- **In what order?** Net within each group first. A long-term loss carried over from last year goes into the 28% group. A net short-term loss then offsets the 28% group before it reaches the 0%/15%/20% group. This order favors the taxpayer, because it removes the gain with the highest rate.\n\nFor Wendell, the results turn on the dates of each purchase and sale, on what he used each asset for, and on the label of his carryover. Settle the first table before you add anything. See [Netting Gains and Losses](/reg/property-transactions/gains-and-losses#netting-gains-and-losses).",
       "followups": [
-        "What makes an item a collectible?",
-        "How are digital asset exchanges taxed?",
-        "Why is the 28% group offset first?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00024.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Corvan (B2).** It was bought April 29, 2025, and sold April 29, 2026, so Wendell held it exactly one year. Long-term requires more than one year, so it is short-term.\n2. **Coins (B3).** An investment coin collection held over a year is in the 28% group.\n3. **Token B (B4).** Swapping it for Token C is a taxable sale. It was held under a year, so the result is short-term.\n4. **Staking and wallet move (B5, B6).** Staking rewards are ordinary income when Wendell gains control. Moving tokens to his own wallet is not a taxable event.\n5. **Car (B7).** It was for personal use, so its loss is nondeductible.\n6. **Token A (B8).** It was held over a year and is not a collectible: 0%/15%/20% group.\n7. **Net short-term (B2, second table).** Halden gained $21,500 - $15,000 = $6,500. Corvan lost $23,000 - $9,000 = $14,000, and Token B lost $9,000 - $6,000 = $3,000. The net is $6,500 - $14,000 - $3,000 = -$10,500.\n8. **28% group (B3, second table).** The coin gain is $30,000 - $12,000 = $18,000. The long-term carryover and the net short-term loss both offset this group before the other one: $18,000 - $4,000 - $10,500 = $3,500.\n9. **0%/15%/20% group (B4, second table).** The Token A sale gained $52,000 - $40,000 = $12,000, and the Mercer stock lost $16,000 - $11,000 = $5,000. The carryover and short-term loss are already used up, so enter $12,000 - $5,000 = $7,000.",
-      "followups": [
-        "What if Corvan had been sold one day later?",
-        "Why is the car loss not deductible?",
-        "What is Wendell's basis in the staking rewards?"
+        "How much net capital loss can offset wages each year?",
+        "What kind of gain goes into the 25% group?",
+        "Does the wash sale rule apply to bitcoin?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00024.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Form 1099-B Summary.** Use each stock's dates to set its holding period, and proceeds less basis for gain or loss. Compare the Corvan dates day by day. These feed the netting table.\n\n**Form 1099-DA and Wallet Records.** For Token A, take the acquisition date and cost from Wendell's own records, since the form omits them. For Token B, use the form's dates and amounts. Then decide whether the exchange, the wallet move, and the staking receipt are each taxable, and how.\n\n**Client Notes.** Classify the coins and the car by how Wendell used them. The carryover, with its long-term or short-term label, goes into the netting. Decide whether the salary and savings interest affect any response.",
+      "id": "TBS-REG-00024.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Corvan (first table, B2).** The 1099-B shows a purchase on April 29, 2025, and a sale on April 29, 2026. The count starts on April 30, so he held the stock for exactly one year. Long-term needs more than one: **Short-term capital gain or loss**.\n2. **Gold coins (B3).** The client notes say he bought them in 2019 as an investment. Coins are collectibles, so this is **Long-term capital gain or loss, 28% group**.\n3. **Token B for Token C (B4).** Trading one digital asset for another is a taxable exchange, because like-kind treatment covers only real property. He held Token B from January to June: **Short-term capital gain or loss**.\n4. **Staking rewards (B5).** The $1,200 is **Ordinary income** when he gained control of the new units in November. It is not a gain, because he sold nothing.\n5. **Move to his wallet (B6).** He owned the same Token C before and after: **Not a taxable event**.\n6. **Car (B7).** He sold it for $9,000 after paying $31,000. It was personal-use property, so this is a **Nondeductible loss**.\n7. **Token A (B8).** The form leaves out the date and the basis, so use his own records: bought March 4, 2024, and sold in August 2026. A token like this is property, not a collectible: **Long-term capital gain or loss, 0%/15%/20% group**.\n8. **Net short-term result (second table, B2).** There are three items. Halden: $21,500 - $15,000 = $6,500 gain. Corvan: $23,000 - $9,000 = $14,000 loss. Token B: $9,000 - $6,000 = $3,000 loss. The net is $6,500 - $14,000 - $3,000 = **-$10,500**.\n9. **28% gain (B3).** Start with the coins: $30,000 - $12,000 = $18,000. The long-term carryover comes off here first: $18,000 - $4,000 = $14,000. Then the net short-term loss: $14,000 - $10,500 = **$3,500**.\n10. **0%/15%/20% gain (B4).** Token A gained $52,000 - $40,000 = $12,000. The Mercer stock, held since 2015, lost $16,000 - $11,000 = $5,000. The net is $12,000 - $5,000 = **$7,000**. Nothing more comes off, because the 28% group absorbed both the carryover and the short-term loss. Taking them here instead would leave the 28% gain too high.",
       "followups": [
-        "How is a holding period counted?",
-        "What is personal-use property?",
-        "How does a capital loss carryover keep its character?"
+        "What if Corvan had been sold one day later?",
+        "What is Wendell's basis in the Token C he received?",
+        "What if the net short-term loss had been $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00024.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Form 1099-B Summary.** This is for the Corvan row and for two of the three amounts in the second table.\n\n- **The dates.** Work out the holding period of each stock. Count the Corvan dates day by day, starting the day after purchase.\n- **Proceeds and basis.** Subtract to find each gain or loss, then place it in the group that its holding period calls for. Commissions are already in the figures, so do not adjust for them again.\n\n**Form 1099-DA and Wallet Records.** This covers the four digital asset rows and two more figures for the netting.\n\n- **Token A.** The form does not report when he bought it or for how much. Take both from Wendell's own records below the table.\n- **Token B.** Decide whether a trade with no cash is a sale. If it is, the value received and the basis give the result, and the two dates give the holding period.\n- **The wallet move and the staking.** For each, ask whether Wendell gave something up, received something new, or did neither. Then decide what kind of income a reward is, if it is income at all.\n\n**Client Notes.** This is for the coins, the car, and the last figure in the netting.\n\n- **Coins and car.** Compare how he used each one, not only the price. Use decides whether a loss counts. The type of asset decides the rate group.\n- **Carryover.** Read its label, short-term or long-term, and work out which group it enters first.\n- **Salary and interest.** Neither is a capital item, so they change no answer.",
+      "followups": [
+        "When must a broker report basis on Form 1099-DA?",
+        "Can an NFT be taxed as a collectible?",
+        "How is a gain on personal-use property taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00024.tbs-concept": 1,
-    "TBS-REG-00024.tbs-steps": 2,
-    "TBS-REG-00024.tbs-exhibits": 1
+    "TBS-REG-00024.tbs-concept": 2,
+    "TBS-REG-00024.tbs-steps": 3,
+    "TBS-REG-00024.tbs-exhibits": 2
   }
 }

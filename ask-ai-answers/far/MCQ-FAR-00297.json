@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00297.mcq-steps.v1",
+      "id": "MCQ-FAR-00297.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the costs.** Capitalize the license ($90,000), installation and configuration ($30,000), and testing ($6,000). Expense the training ($8,000) and data conversion ($4,000).\n2. **Total the capitalized cost.** $90,000 + $30,000 + $6,000 = $126,000.\n3. **Compute annual amortization.** $126,000 ÷ 5 = $25,200.\n4. **Count the months in Year 2.** Amortization starts when the software is ready for use, July 1, so July through December: 6 months.\n5. **Compute Year 2 amortization.** $25,200 × 6/12 = $12,600.\n6. **Find the carrying amount.** $126,000 - $12,600 = $113,400.\n\nOn the exam, watch for two dates: the purchase date and the ready-for-use date. Amortization runs from the second.",
+      "text": "1. **Costs to capitalize.** The software's cost includes what Polar paid to get it working: the license, the installation and configuration, and the testing. $90,000 + $30,000 + $6,000 = $126,000.\n2. **Costs to expense.** Training prepares Polar's people, and data conversion prepares its records. Neither makes the software work, so the $8,000 and $4,000 are expensed as incurred.\n3. **Yearly amortization.** $126,000 ÷ 5 = $25,200.\n4. **Months in Year 2.** Amortization starts when the software is ready for its intended use, July 1. Until then, Polar gets no benefit from it: $25,200 × 6/12 = $12,600.\n5. **Carrying amount.** $126,000 - $12,600 = **$113,400**.\n\nThe most common slip is to start amortizing on March 1, the purchase date, which takes ten months and gives $105,000. Taking a full year gives $100,800. Capitalizing the training and data conversion gives $124,200.",
       "followups": [
         "What is Polar's total Year 2 expense for the software?",
         "What is the carrying amount at December 31, Year 3?",
         "What if the software was ready on October 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00297.mcq-explain-choices": 1,
     "MCQ-FAR-00297.mcq-concept": 1,
-    "MCQ-FAR-00297.mcq-steps": 1
+    "MCQ-FAR-00297.mcq-steps": 2
   }
 }

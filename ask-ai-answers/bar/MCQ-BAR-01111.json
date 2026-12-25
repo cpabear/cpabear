@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01111.mcq-concept.v2",
+      "id": "MCQ-BAR-01111.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under GASB 87, the **lease liability** is the present value of the payments still expected. The **lease asset** is the cost of the right to use the equipment:\n\n- The lease liability\n- Plus payments made at or before commencement\n- Plus initial direct costs needed to place the asset into service\n- Less lease incentives received\n\nIt is amortized over the **shorter** of the lease term or the underlying asset's useful life. Here the four-year term is shorter. See [Leases (GASB 87)](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87).",
+      "text": "This question tests how a lessee measures and amortizes a lease asset under GASB 87.\n\nThe idea: the lease asset is the cost of the right to use the equipment. That cost includes what Bear still owes (the lease liability), what it already paid to get the lease started, and what it spent to get the equipment working, less anything the lessor paid back to it.\n\nThe rules:\n\n- The **lease liability** is the present value of the payments expected during the lease term.\n- The **lease asset** is the lease liability, plus payments made at or before commencement and initial direct costs needed to place the asset into service, less lease incentives received.\n- The lease asset is **amortized** over the shorter of the lease term or the useful life of the underlying asset.\n\n| Component | Amount |\n|---|--:|\n| Lease liability (present value of remaining payments) | $300,000 |\n| Payment made at commencement | 80,000 |\n| Initial direct costs | 6,000 |\n| Lease incentive received | (10,000) |\n| Lease asset | $376,000 |\n\nIn the government-wide statements:\n\n```journal\nJan 1, Year 2\nDr. Lease Asset (Equipment)[a] 376,000\nCr. Lease Liability[l] 300,000\nCr. Cash[a] 76,000\n```\n\nThe cash credit is the $80,000 payment plus the $6,000 of costs, less the $10,000 incentive received. The lease term, four years, is shorter than the eight-year useful life, so amortization is $376,000 ÷ 4 = $94,000 a year. See [Leases (GASB 87)](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87).",
       "followups": [
         "Does GASB 87 split leases into operating and finance?",
         "Which function's expense is the amortization charged to?",
         "What is the lease asset's carrying amount at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01111.mcq-steps.v1",
+      "id": "MCQ-BAR-01111.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the lease liability.** Present value of the remaining payments: $300,000.\n2. **Add the payment at commencement.** $300,000 + $80,000 = $380,000.\n3. **Add the initial direct costs.** $380,000 + $6,000 = $386,000.\n4. **Subtract the incentive received.** $386,000 - $10,000 = $376,000 lease asset.\n5. **Choose the amortization period.** The shorter of the four-year lease term and the eight-year useful life: four years.\n6. **Amortize.** $376,000 ÷ 4 = $94,000.\n\nThe answer is $94,000.\n\nOn the exam, build the lease asset with \"liability plus paid, plus costs, minus incentives,\" then divide by the shorter period.",
+      "text": "1. **Lease liability.** The lease asset starts from the liability, the present value of the payments still to come: $300,000.\n2. **Payment at commencement.** The first $80,000 is not in the liability because it was already paid, but it also bought the right to use the equipment: $300,000 + $80,000 = $380,000.\n3. **Direct costs and incentive.** Costs of placing the equipment into service add to the asset. The incentive is money back from the lessor, so it reduces the asset: $380,000 + $6,000 - $10,000 = $376,000.\n4. **Amortization period.** Use the shorter of the lease term or the useful life. With no purchase option, Bear City gives up the equipment after four years, so its eight-year life does not matter.\n5. **Year 2 amortization.** The lease began on January 1, so Year 2 gets a full year: $376,000 ÷ 4 = **$94,000**.\n\nThe most common slip is to amortize only the liability, which gives $75,000. Using the eight-year life gives $47,000.",
       "followups": [
         "What amortization entry does Bear City record for Year 2?",
         "What if the equipment's useful life were three years?",
         "How would the asset be shown in the capital asset note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01111.mcq-explain-choices": 1,
-    "MCQ-BAR-01111.mcq-concept": 2,
-    "MCQ-BAR-01111.mcq-steps": 1
+    "MCQ-BAR-01111.mcq-concept": 3,
+    "MCQ-BAR-01111.mcq-steps": 2
   }
 }

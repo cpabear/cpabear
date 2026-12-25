@@ -3,33 +3,33 @@
   "hash": "469f5fbfc68e",
   "answers": [
     {
-      "id": "MCQ-AUD-00017.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00017.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is her retirement payments varying with the firm's annual profits. A former employee who takes a key position at an attest client must be truly separated from the firm. So any payment formula must stay fixed.\n\n**She joined Honey less than one year after leaving the firm.** The one-year cooling-off period is an SEC rule for issuers. The AICPA Code sets none for nonissuers.\n\n**Her retirement payments vary with the firm's annual profits.** This is the answer. She still has a stake in how well the firm does, so she is not separated from it.\n\n**She was a senior manager on the Honey audit until she left.** Her knowledge creates a familiarity threat to consider, perhaps by changing the team or audit plan. It does not impair independence by itself.\n\n**The firm owes her a fixed, immaterial balance paid on a set schedule.** The rule allows this, because the amount is immaterial and fixed.",
+      "text": "The answer is her retirement payments varying with the firm's annual profits. When a former professional employee joins an attest client in a key position, independence is preserved only if she has truly separated from the firm, and that includes payments made under a formula that stays fixed during the payout period. Payments that move with the firm's profits keep her tied to the firm.\n\n**She joined Honey less than one year after leaving the firm.** The AICPA Code sets no waiting period before a former professional employee joins a nonissuer attest client. A one-year cooling-off period applies to audits of issuers under SEC rules, which is the rule this choice borrows.\n\n**Her retirement payments vary with the firm's annual profits.** This is the answer. The formula for amounts owed to her must stay fixed. A payment tied to the firm's profits gives her a continuing stake in how the firm does, so she has not truly separated, and independence is impaired.\n\n**She was a senior manager on the Honey audit until she left.** Her knowledge of the audit creates a familiarity threat that the firm considers, for example by changing the engagement team or modifying the audit plan. It does not impair independence by itself.\n\n**The firm owes her a fixed, immaterial balance paid on a set schedule.** This is what the rule permits. Fixed, immaterial amounts paid on a set schedule do not impair independence.\n\nThe stem settles the remaining condition in advance: she has no further role in the firm's business and is not in a position to influence it.",
       "followups": [
         "What if the amounts owed her were material to the firm?",
         "How might the firm respond to the familiarity threat?",
         "Does the same test apply if she joins Honey's board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00017.mcq-concept.v2",
+      "id": "MCQ-AUD-00017.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a former partner or professional employee joins an attest client in a key position or on its board, independence is impaired unless all three are true:\n\n1. Amounts owed to the person, such as capital and retirement benefits, are immaterial to the firm.\n2. The payment formula stays fixed during the payout period.\n3. The person does not participate, or appear to participate, in the firm's business and cannot influence it.\n\nEven then, the firm considers safeguards against familiarity. Profit-based retirement payments fail the second test. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "text": "This question tests what happens when someone from the audit firm goes to work for an audit client in a key position. The concern is that she stays tied to the firm, or that the firm's audit is shaped by her knowledge of it.\n\nThe rule: when a former partner or professional employee joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. That requires all three of these:\n\n1. Amounts owed to the individual, such as capital balances and retirement benefits, are immaterial to the firm.\n2. The formula used to calculate the payments stays fixed during the payout period.\n3. The individual does not participate, or appear to participate, in the firm's business and is not in a position to influence it.\n\nEven when all three are met, the firm considers whether the familiarity threat calls for safeguards, such as changing the engagement team or modifying the audit plan, because the former employee knows the firm's approach.\n\nFor nonissuer clients, the AICPA Code sets no waiting period before the move. A one-year cooling-off period comes from SEC rules for audits of issuers, which is why that choice looks plausible.\n\nFor Honey's new controller, the stem meets the third condition. A fixed, immaterial balance would meet the first two. Retirement payments that vary with the firm's profits fail the second condition, so they impair independence. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
       "followups": [
         "What must a team member do on receiving a client's job offer?",
         "Is a controller a key position under the Code?",
         "Can she keep a small capital balance with the firm?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00017.mcq-explain-choices": 2,
-    "MCQ-AUD-00017.mcq-concept": 2,
+    "MCQ-AUD-00017.mcq-explain-choices": 3,
+    "MCQ-AUD-00017.mcq-concept": 3,
     "MCQ-AUD-00017.mcq-remember": 1
   }
 }

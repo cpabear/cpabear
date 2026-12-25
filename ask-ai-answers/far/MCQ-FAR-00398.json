@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00398.mcq-concept.v2",
+      "id": "MCQ-FAR-00398.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An **assurance-type warranty** promises only that the product works as intended. Its expected cost belongs to the year of the sale, not the year of the repair.\n\n- **At the sale:** debit warranty expense and credit warranty liability for the expected cost.\n- **When a claim is paid:** debit the liability, not expense, whichever year's sale it relates to.\n\nSo Grizzly's balance rises by the $36,000 expected on Year 2 sales and falls by the $45,000 paid, ending at $31,000.\n\nSee [Warranties](/far/liabilities/commitments-and-warranties#warranties).",
+      "text": "This question tests the expense warranty approach (the accrual approach) for an **assurance-type warranty**, one that promises only that the product works as intended.\n\nThe idea is matching. Selling a scooter with a warranty creates a probable future cost, and experience gives its amount, so the cost belongs to the year of the sale, not the year of the repair. At the sale, the company debits warranty expense and credits a warranty liability for the expected cost. When it later pays a claim, it debits the liability, not expense, because the cost was already expensed.\n\nFor Grizzly's Year 2 sales, the expected cost is 6,000 × 5% × $120 = $36,000:\n\n```journal\nYear 2\nDr. Warranty expense[x] 36,000\nCr. Warranty liability[l] 36,000\n```\n\nClaims paid during Year 2 come out of the liability, whichever year's scooters they fix:\n\n```journal\nYear 2\nDr. Warranty liability[l] 45,000\nCr. Cash[a] 45,000\n```\n\nThe liability rolls forward the way the notes present it:\n\n| Warranty liability | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $40,000 |\n| Accrual for Year 2 sales | 36,000 |\n| Claims paid | (45,000) |\n| Balance, December 31, Year 2 | $31,000 |\n\nSo the answer is $31,000. See [Warranties](/far/liabilities/commitments-and-warranties#warranties).",
       "followups": [
         "How is a service-type warranty accounted for instead?",
         "Why aren't claims paid charged to expense?",
         "What if the claim rate estimate proves too low?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00398.mcq-steps.v1",
+      "id": "MCQ-FAR-00398.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the expected claims on Year 2 sales.** 6,000 scooters × 5% = 300 claims.\n2. **Cost them.** 300 × $120 = $36,000, accrued as warranty expense and added to the liability in Year 2.\n3. **Start from the beginning balance.** $40,000 at January 1, Year 2.\n4. **Add the accrual.** $40,000 + $36,000 = $76,000.\n5. **Subtract claims paid.** $76,000 - $45,000 = $31,000.\n\nThe answer is $31,000. The $900 selling price is not used.\n\nOn the exam, set up a liability rollforward (beginning balance, plus accrual, minus claims paid, equals ending balance) whenever a warranty question gives a beginning balance.",
+      "text": "1. **Expected claims on Year 2 sales.** An assurance-type warranty is accrued when the goods are sold, not when they are repaired, so estimate all claims on this year's sales: 6,000 × 5% = 300 claims.\n2. **Accrual for the year.** 300 × $120 = $36,000. It is warranty expense and an addition to the liability.\n3. **Beginning balance plus accrual.** The $40,000 is still owed on earlier sales, so it carries forward: $40,000 + $36,000 = $76,000.\n4. **Ending liability.** Claims paid settle the liability, whichever year's scooters they repaired, and add no new expense: $76,000 - $45,000 = **$31,000**.\n5. **Selling price.** The $900 stays out, because the accrual depends on the number of claims and their cost.\n\nThe most common slip is to stop at the year's accrual and report $36,000, which leaves out both the opening balance and the payments. Forgetting to subtract the claims paid gives $76,000.",
       "followups": [
-        "How much warranty expense does Grizzly report for Year 2?",
+        "What if the coverage were a service-type warranty?",
         "What if 6% of scooters needed repairs?",
         "What journal entry records the claims paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00398.mcq-explain-choices": 1,
-    "MCQ-FAR-00398.mcq-concept": 2,
-    "MCQ-FAR-00398.mcq-steps": 1
+    "MCQ-FAR-00398.mcq-concept": 3,
+    "MCQ-FAR-00398.mcq-steps": 2
   }
 }

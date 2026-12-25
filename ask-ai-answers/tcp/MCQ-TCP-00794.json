@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00794.mcq-concept.v2",
+      "id": "MCQ-TCP-00794.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "§1239 makes the seller's whole gain ordinary, so an owner cannot take capital gain while a controlled buyer depreciates a higher basis.\n\nIt needs:\n\n| Requirement | Here |\n|---|---|\n| Sale at a gain | $650,000 - ($500,000 - $200,000) = $350,000 |\n| Depreciable to the buyer | Polar uses it in business |\n| Related persons | Kai controls Panda (80%) and Polar (70%) |\n\nAll are met, so all of it is ordinary, even the appreciation above cost. Without §1239, §291 would make only 20% × $200,000 = $40,000 ordinary. See [The Rule](/tcp/property-transactions/related-party-transactions#the-rule).",
+      "text": "This question tests §1239, which turns all of the gain on a sale of depreciable property between related persons into ordinary income.\n\nIn plain English, without this rule an owner could sell an appreciated building to a company he controls, pay tax on a capital gain, and let the buyer depreciate the stepped-up basis against ordinary income. Section 1239 shuts that down by making the seller's whole gain ordinary.\n\nThe rule has three requirements:\n\n| Requirement | Here |\n|---|---|\n| A sale at a gain | $650,000 - ($500,000 - $200,000) = $350,000 gain |\n| Property depreciable by the buyer | Polar will depreciate the warehouse in its business |\n| Related persons under §1239 | Two entities controlled by the same person: Kai owns 80% of Panda and 70% of Polar |\n\nAll three are met, so the entire $350,000 is ordinary income, including the $150,000 of appreciation above Panda's cost. The usual recapture rules stop well short of that. Section 1245 recaptures depreciation but does not apply to a building, and §291, which applies to a corporation's sale of real property, would make only 20% × $200,000 = $40,000 ordinary, leaving $310,000 of §1231 gain.\n\nSo the answer is $350,000. See [The Rule](/tcp/property-transactions/related-party-transactions#the-rule).",
       "followups": [
         "Who counts as a controlled entity under §1239?",
         "Does §1239 apply if the same sale produces a loss?",
         "Would siblings selling a building to each other trigger §1239?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00794.mcq-steps.v2",
+      "id": "MCQ-TCP-00794.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Adjusted basis:** $500,000 - $200,000 = $300,000.\n2. **Gain:** $650,000 - $300,000 = $350,000.\n3. **Related?** Kai owns over 50% of both, so both are controlled entities, related to each other.\n4. **Depreciable to the buyer?** Yes, Polar will depreciate it.\n5. **Apply §1239:** all **$350,000** is ordinary.\n\nCheck for a related buyer before using §1245, §1250, or §291.",
+      "text": "1. **Compute Panda's adjusted basis.** $500,000 cost - $200,000 depreciation = $300,000.\n2. **Compute the gain.** $650,000 - $300,000 = $350,000.\n3. **Test whether the parties are related under §1239.** Kai owns 80% of Panda and 70% of Polar, more than 50% of each, so both are his controlled entities. Two entities controlled by the same person are related.\n4. **Test the property.** Polar will depreciate the warehouse in its business, so it is depreciable in the buyer's hands. The land is not part of this sale.\n5. **Apply §1239.** All of the gain is ordinary: $350,000.\n6. **Compare it with the result without §1239.** Section 291 would make 20% × $200,000 = $40,000 ordinary, and $350,000 - $40,000 = $310,000 would be §1231 gain.\n\nAnswer: $350,000.\n\nBefore reaching for §1245, §1250, or §291, check whether the buyer is a related person who will depreciate the asset. If it is, §1239 makes the whole gain ordinary, and the recapture arithmetic drops out.",
       "followups": [
         "How much would be §1231 gain without §1239?",
         "What if Kai owned 45% of Polar?",
         "Could Panda report this gain on the installment method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00794.mcq-explain-choices": 1,
-    "MCQ-TCP-00794.mcq-concept": 2,
-    "MCQ-TCP-00794.mcq-steps": 2
+    "MCQ-TCP-00794.mcq-concept": 3,
+    "MCQ-TCP-00794.mcq-steps": 3
   }
 }

@@ -121,7 +121,7 @@ A partner's outside basis includes a share of the partnership's debts. This is t
 | **Nonrecourse** | All partners, generally by their **profit-sharing ratios** | No |
 | **Qualified nonrecourse financing** (real estate) | Like other nonrecourse debt | Yes |
 
-When a partner lends money to the partnership, the partnership has a liability to that partner. Because the lending partner bears the risk of loss on the loan, it is a recourse liability allocated entirely to that partner, so it increases only the lender's outside basis.
+When a partner lends money to the partnership, the partnership has a liability to that partner. If no other partner is personally liable on the loan, the lending partner bears the risk of loss, so it is a recourse liability allocated entirely to that partner and increases only the lender's outside basis. If the general partner is personally liable on it, the general partner bears that risk instead, and the basis goes with it.
 
 > **Example:** Grizzly Partners LP has two partners who share profits equally: Jamie, the general partner, and Sarah, a limited partner. During the year, the partnership borrows \$100,000 from a bank on a recourse loan (Jamie bears the risk), borrows \$200,000 on a nonrecourse mortgage, and borrows \$40,000 from Sarah.
 >
@@ -151,7 +151,7 @@ The recourse loan is allocated entirely to Jamie, who bears its risk of loss. Th
 
 <MultipleChoice id="MCQ-TCP-00359">
 
-Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During 2026, Sarah lends Grizzly \$60,000 at 7% interest. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
+Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During 2026, Sarah lends Grizzly \$60,000 at 7% interest on a note on which no other partner is liable. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
 
 - \$40,000
   > This leaves out Sarah's own loan. A loan from a partner is a partnership liability, and it increases the lending partner's outside basis.
@@ -162,7 +162,7 @@ Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly P
 - \$120,000
   > This also gives Sarah 40% of the recourse bank loan. A recourse liability goes to the partner who bears its economic risk of loss, here Jamie.
 
-When a partner lends money to the partnership, the partner bears the risk of loss on the loan, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
+When a partner lends money to the partnership and no other partner is liable on the loan, the lender bears the risk of loss, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
 
 </MultipleChoice>
 
@@ -275,7 +275,14 @@ A partnership may elect out of the centralized audit regime, one year at a time 
 
 A new partnership spends money to come into existence and, often, to raise its capital, and §709 treats the two kinds of cost differently. **Organization costs** are the costs of creating the partnership: legal fees for drafting the partnership agreement, accounting fees for setting up its books, and state filing fees. The partnership may deduct up to \$5,000 of them in the year it begins business, reduced dollar for dollar by the amount by which the total exceeds \$50,000, and amortize the rest evenly over 180 months, starting with the month it begins business. It is treated as making this election unless it chooses on a timely return to capitalize the costs instead. **Syndication costs** are the costs of selling interests in the partnership, such as brokers' commissions, registration fees, and the cost of printing an offering memorandum. They are neither deducted nor amortized.
 
-> **Example:** Kodiak Partners begins business on July 1, 2026, after paying \$53,000 of organization costs and \$20,000 of commissions to a broker who sold interests in it. Its immediate deduction is \$5,000 - (\$53,000 - \$50,000) = \$2,000. The other \$51,000 is amortized over 180 months, \$51,000 × 6 / 180 = \$1,700 for July through December. Kodiak deducts \$3,700 for 2026 and never deducts the \$20,000 of commissions.
+> **Example:** Kodiak Partners begins business on July 1, 2026, after paying \$53,000 of organization costs and \$20,000 of commissions to a broker who sold interests in it.
+>
+> 1. **Immediate deduction:** \$5,000 - (\$53,000 - \$50,000) = \$2,000
+> 2. **Costs left to amortize over 180 months:** \$53,000 - \$2,000 = \$51,000
+> 3. **Amortization for July through December:** \$51,000 × 6 ÷ 180 = \$1,700
+> 4. **Deduction for 2026:** \$2,000 + \$1,700 = **\$3,700**
+>
+> Kodiak never deducts the \$20,000 of commissions.
 
 <MultipleChoice id="MCQ-TCP-00363">
 
@@ -621,7 +628,14 @@ Under §707(a)(2)(B), a contribution of property and a related distribution to t
 
 When a partner sells an interest during the year, the year's income must be split between the seller and the buyer. The default is the **interim closing of the books** method, which allocates actual results before and after the sale. The partners may agree to use the **proration** method instead, which spreads the full year's results evenly by day.
 
-> **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months. Under an interim closing, Sam is allocated 25% × \$80,000 = **\$20,000** and Pat is allocated 25% × \$40,000 = **\$10,000**. Under proration, the \$30,000 annual share would be split by days: about \$22,438 to Sam (273 days) and \$7,562 to Pat (92 days).
+> **Example:** Sam sells his 25% interest in Kodiak Partners to Pat on September 30. Kodiak earns \$80,000 in the first 9 months and \$40,000 in the last 3 months.
+>
+> | Method | Sam | Pat |
+> |---|---:|---:|
+> | Interim closing | 25% × \$80,000 = **\$20,000** | 25% × \$40,000 = **\$10,000** |
+> | Proration | 273/365 × \$30,000 = **\$22,438** | 92/365 × \$30,000 = **\$7,562** |
+>
+> Proration ignores when the income was earned. It splits the 25% share of the whole year's income, \$30,000, by days.
 
 The partnership's tax year closes for the seller on the date of the sale, and the income allocated to the seller for the part of the year before the sale increases the seller's outside basis before the gain on the sale is figured. The buyer's outside basis starts at the price paid plus the buyer's share of partnership liabilities, and the buyer's share of income after the sale increases it.
 

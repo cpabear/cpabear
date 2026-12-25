@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00109.mcq-concept.v2",
+      "id": "MCQ-AUD-00109.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor may agree to lower an audit to a review or compilation only with **reasonable justification**, such as:\n\n- a change in circumstances that affects the need for the service, such as a lender that no longer requires an audit; or\n- a misunderstanding about the service originally requested.\n\nA change is not justified if it tries to avoid an unfavorable result, such as after the auditor finds a problem, or if it would hide a failure to get sufficient appropriate evidence. The auditor also considers how much work remains to finish the audit.\n\nHere the bank's new position changes the need for an audit.\n\nSee [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
+      "text": "This question tests when an auditor may agree to change an audit into a lower level of service, such as a review or a compilation, after the audit has started.\n\nThe idea is that a client may have good reasons to want less, and bad ones. The auditor should agree only if there is **reasonable justification**. The chapter gives two legitimate reasons:\n\n- a change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements; or\n- a misunderstanding about the nature of the service originally requested.\n\nA change is not justified when it is an attempt to avoid an unfavorable result: when the request follows the auditor's discovery of a problem, or when the auditor has been unable to obtain sufficient appropriate evidence and the change would hide that scope limitation. In deciding, the auditor also considers how much additional work would be needed to complete the original engagement.\n\nApplied to Grizzly's four circumstances:\n\n| Circumstance | Justified? |\n|---|---|\n| Management blocks receivable confirmations | No: the change would hide a scope limitation |\n| Proposed adjustments turn income into a loss | No: an attempt to avoid an unfavorable finding |\n| Inventory records incomplete and unreliable | No: avoids a modified opinion |\n| The bank now accepts reviewed statements | Yes: the need for the service changed |\n\nSo the bank's acceptance of reviewed statements gives the reasonable justification. See [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
       "followups": [
         "How are the new terms documented after a justified change?",
         "Can a misunderstanding about the service justify a change?",
         "Would a change to a compilation follow the same rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00109.mcq-explain-choices": 1,
-    "MCQ-AUD-00109.mcq-concept": 2,
+    "MCQ-AUD-00109.mcq-concept": 3,
     "MCQ-AUD-00109.mcq-remember": 1
   }
 }

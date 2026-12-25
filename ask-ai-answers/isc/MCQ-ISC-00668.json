@@ -3,33 +3,33 @@
   "hash": "dcf4327d8f7d",
   "answers": [
     {
-      "id": "MCQ-ISC-00668.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00668.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the daily update of each fund's securities to market prices. No one initiates a price change, yet it changes the funds' amounts, so it falls under item 4 of AT-C 320.15.\n\n**A fund's purchase of 10,000 shares through a broker.** The fund initiates a purchase, so it is a transaction, described under item 2.\n\n**A shareholder's redemption of shares in one of the funds.** A redemption is a transaction the shareholder requests. It also belongs under item 2.\n\n**The daily update of each fund's securities to market prices.** This is the answer. A market price movement is a condition. The description should explain how the system gets the prices, applies them to holdings, and reports the results.\n\n**The payment of a fund's monthly management fee to its adviser.** A fee payment is a transaction, even though it recurs on a schedule.",
+      "text": "The answer is the daily update of each fund's securities to market prices. No one initiates a change in market prices, yet it changes the amounts in the funds' financial statements, so item 4 of AT-C 320.15 asks how the system captures it.\n\n**A fund's purchase of 10,000 shares through a broker.** A purchase is a transaction the fund initiates. The description follows it under item 2, from the trade instruction through processing to the fund's records and reports. The broker and the share count do not make it anything other than a transaction.\n\n**A shareholder's redemption of shares in one of the funds.** A redemption is a transaction between a fund and its shareholder, started by the shareholder's request. It also belongs under item 2.\n\n**The daily update of each fund's securities to market prices.** This is the answer. A movement in market prices is a condition, not a transaction: nobody sends Panda an instruction, but each day's prices change the values the funds report. The description should explain how Panda's system obtains the prices, applies them to the holdings, and reports the results to the funds.\n\n**The payment of a fund's monthly management fee to its adviser.** A fee payment is a transaction the fund makes, even if it recurs every month on a schedule. It goes with the other transactions under item 2.\n\nThe test is simple: if someone initiates it, it is a transaction under item 2; if the system captures it because time passed or a market or index moved, it is an event or condition under item 4.",
       "followups": [
         "How should Panda describe where its prices come from?",
         "Is a loan's daily interest accrual an item 4 event?",
         "What does item 2 require for a fund purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00668.mcq-concept.v2",
+      "id": "MCQ-ISC-00668.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most amounts come from transactions that someone initiates. Some change with no transaction: interest accrues, rates reset, and securities change value with market prices.\n\nAT-C 320.15 asks the description to show how the system captures and addresses these significant events and conditions (item 4), along with its procedures for transactions (item 2). User auditors need both.\n\nSo Panda's share purchases, redemptions, and fee payments are item 2 transactions. The daily pricing of securities is the item 4 condition.\n\nSee [Transactions, Errors, and Other Events](/isc/soc-engagements/the-system-description#transactions-errors-and-other-events).",
+      "text": "This question tests item 4 of the SOC 1® criteria: significant events and conditions other than transactions.\n\nThe idea: most amounts in a user entity's financial statements come from transactions, which someone initiates and the system processes. But some amounts change with no transaction at all. Interest accrues as days pass, a rate resets when an index moves, and securities change in value when market prices change. The service organization's system captures these on its own, and the user entities record the results. A user auditor needs to know how that happens just as much as how transactions are processed.\n\nThe rule: AT-C 320.15 asks the description to present how the system captures and addresses significant events and conditions other than transactions (item 4), alongside the procedures for transactions themselves (item 2).\n\n| Item | What it covers | Panda's examples |\n|---|---|---|\n| Item 2 | Transactions: initiated, authorized, recorded, processed, corrected as necessary, and transferred to reports | Purchases of shares, redemptions, fee payments |\n| Item 4 | Events and conditions the system captures with no transaction behind them | The daily pricing of each fund's securities |\n\nApplied to Panda Industries: a purchase, a redemption, and a fee payment are each initiated by someone, so they are item 2 transactions. The daily update of securities to market prices is initiated by no one, yet it changes what every fund reports. That makes it the event or condition the description should present under item 4. See [Transactions, Errors, and Other Events](/isc/soc-engagements/the-system-description#transactions-errors-and-other-events).",
       "followups": [
         "What does the Kodiak Corp. example treat as item 4?",
         "Why do drafts often miss item 4?",
         "What if the criteria left item 4 out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00668.mcq-explain-choices": 2,
-    "MCQ-ISC-00668.mcq-concept": 2,
+    "MCQ-ISC-00668.mcq-explain-choices": 3,
+    "MCQ-ISC-00668.mcq-concept": 3,
     "MCQ-ISC-00668.mcq-remember": 1
   }
 }

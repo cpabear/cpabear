@@ -1312,7 +1312,7 @@ const receivableConfirmations: TbsQuestion = {
           ],
           [
             "Toller Ridge Orchards",
-            "$38,500",
+            "$58,500",
             "Reply: \"Nothing owed. Paid in full by check mailed December 30, Year 2.\" Brayford's records show the check deposited January 3, Year 3.",
           ],
           [
@@ -1421,7 +1421,7 @@ const receivableConfirmations: TbsQuestion = {
         cell("Toller Ridge Orchards"),
         confirmResult(
           "Not a misstatement; a timing difference to be traced to the January cash receipts",
-          "Brayford correctly carried the receivable until it received the check on January 3, Year 3. The team traces the $38,500 to the January deposit and remittance to confirm the explanation.",
+          "Brayford correctly carried the receivable until it received the check on January 3, Year 3. The team traces the $58,500 to the January deposit and remittance to confirm the explanation.",
         ),
       ],
       [

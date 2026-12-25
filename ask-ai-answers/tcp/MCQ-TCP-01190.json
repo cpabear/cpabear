@@ -3,45 +3,45 @@
   "hash": "381f077d215b",
   "answers": [
     {
-      "id": "MCQ-TCP-01190.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01190.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. Installment gain on a building counts as unrecaptured §1250 gain first, but each year it is limited to that year's net §1231 gain.\n\n**$20,000.** This is the answer. The layer is $160,000, and 2025 reported 60% × $200,000 = $120,000, leaving $40,000. The 2026 installment gain is 60% × $150,000 = $90,000, so net §1231 gain is $90,000 - $70,000 machine loss = $20,000.\n\n**$40,000.** This is what remains of the layer, but it forgets the net §1231 limit.\n\n**$48,000.** This prorates the 2026 installment gain between the two rates. The 25% gain comes first, and the limit applies anyway.\n\n**$90,000.** This treats all the 2026 gain as 25% gain. Only $40,000 of layer remained.",
+      "text": "The answer is $20,000. Installment gain on a building is unrecaptured §1250 gain first, until the whole amount for the sale has been reported, but each year the 25% gain is limited to that year's net §1231 gain.\n\n**$20,000.** This is the answer. After 2025, $40,000 of the $160,000 layer remains, so the first $40,000 of the 2026 installment gain is in the 25% layer. But the machine's $70,000 §1231 loss reduces the year's net §1231 gain to $90,000 - $70,000 = $20,000, and unrecaptured §1250 gain cannot exceed it.\n\n**$40,000.** This is the part of the layer left after 2025, before the limit. It applies the ordering rule correctly but forgets that the 25% gain in any year is capped at that year's net §1231 gain, the same limit that applies in the year of sale.\n\n**$48,000.** This splits the $90,000 of 2026 gain pro rata, $160,000 ÷ $300,000 of it, as if each payment carried the same mix of 25% gain and lower-rate gain. The regulations take the unrecaptured §1250 gain into account first, and the net §1231 gain limits it in any case.\n\n**$90,000.** This treats all of the 2026 installment gain as 25% gain. Only $40,000 of the layer was left after the 2025 payment brought $120,000, and the net §1231 gain caps the year's amount at $20,000.\n\n| Step | Amount |\n|---|---:|\n| Unrecaptured §1250 gain for the sale | $160,000 |\n| Reported in 2025 (60% × $200,000) | $120,000 |\n| Left in the layer for 2026 | $40,000 |\n| 2026 net §1231 gain ($90,000 - $70,000) | $20,000 |\n| 2026 unrecaptured §1250 gain (the lesser) | $20,000 |",
       "followups": [
         "What if Jordan had a nonrecaptured §1231 loss from 2023?",
         "Where does the reviewer track the remaining 25% layer?",
         "How would §1250 recapture change this sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01190.mcq-concept.v3",
+      "id": "MCQ-TCP-01190.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "On an installment sale of a straight-line building, the depreciation-related gain, taxed at up to 25%, comes out **first** (Reg. §1.453-12). Each year's gain is unrecaptured §1250 gain until the whole layer is reported.\n\nBut each year it is still limited to that year's net §1231 gain, then reduced by any lookback.\n\nJordan has $40,000 of layer left in 2026, but the machine loss shrinks net §1231 gain to $20,000, which caps it. The reviewer tracks the remaining layer in workpapers. See [Unrecaptured §1250 Gain Comes Out First](/tcp/property-transactions/how-to-review-asset-disposition-schedules#unrecaptured-1250-gain-comes-out-first).",
+      "text": "The question tests how unrecaptured §1250 gain is reported on an installment sale of a building, and the limit that applies each year.\n\nThe idea: when a building depreciated straight-line is sold at a gain, the part of the gain that reflects depreciation is taxed at up to 25%, and the rest at 0%, 15%, or 20%. On the installment method, the gain arrives over several years, so the question is which layer each payment carries. The regulations (Reg. §1.453-12) answer that the 25% layer comes out first: each year's installment gain is unrecaptured §1250 gain until the whole amount computed for the sale has been reported. Each year, though, the 25% gain is still limited to that year's net §1231 gain and reduced first by any lookback, as in the year of sale.\n\nHere, the $160,000 of straight-line depreciation is the layer, and the gross profit percentage is 60%. The 2025 payment brought $120,000 of gain, all at 25%, leaving $40,000. The 2026 payment brings $90,000, and its first $40,000 is in the layer. But Jordan sold her machine at a $70,000 §1231 loss, so her 2026 net §1231 gain is only $20,000, and that caps the 25% gain at $20,000. Form 6252 shows the gain but not the layer, so the reviewer carries the remaining 25% gain from year to year in the workpapers.\n\nSee [Unrecaptured §1250 Gain Comes Out First](/tcp/property-transactions/how-to-review-asset-disposition-schedules#unrecaptured-1250-gain-comes-out-first).",
       "followups": [
         "Is the lookback subtracted before the 25% limit applies?",
         "Why doesn't Form 6252 show the 25% layer?",
         "What if the machine had been sold at a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01190.mcq-steps.v3",
+      "id": "MCQ-TCP-01190.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Compute gain and percentage.** $500,000 - $200,000 = $300,000, and $300,000 ÷ $500,000 = 60%.\n2. **Size the layer.** The $160,000 of depreciation.\n3. **Use it in 2025.** 60% × $200,000 = $120,000, leaving $40,000.\n4. **Find the 2026 gain.** 60% × $150,000 = $90,000.\n5. **Apply the limit.** Net §1231 gain is $90,000 - $70,000 = $20,000, so **$20,000** is 25% gain.",
+      "text": "1. **Compute the gain and the percentage.** $500,000 - $200,000 = $300,000 of gain, with no §1250 recapture after straight-line depreciation. Gross profit percentage: $300,000 ÷ $500,000 = 60%.\n2. **Size the 25% layer.** The lesser of the gain or the depreciation: $160,000.\n3. **Use up the layer in order.** 2025 gain: 60% × $200,000 = $120,000, all in the layer, leaving $160,000 - $120,000 = $40,000.\n4. **Compute the 2026 installment gain.** 60% × $150,000 = $90,000. The first $40,000 is in the layer.\n5. **Compute the year's net §1231 gain.** $90,000 - $70,000 machine loss = $20,000.\n6. **Apply the limit.** The lesser of $40,000 or $20,000 is $20,000.\n\nThe answer is $20,000. On the exam, after finding the year's slice of the layer, always cap it at that year's net §1231 gain.",
       "followups": [
         "How much of the 2026 gain is taxed at lower rates?",
         "Would a lookback loss reduce the $20,000 further?",
         "What if the machine's loss had been only $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01190.mcq-explain-choices": 3,
-    "MCQ-TCP-01190.mcq-concept": 3,
-    "MCQ-TCP-01190.mcq-steps": 3
+    "MCQ-TCP-01190.mcq-explain-choices": 4,
+    "MCQ-TCP-01190.mcq-concept": 4,
+    "MCQ-TCP-01190.mcq-steps": 4
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0f276cee61f0",
   "answers": [
     {
-      "id": "MCQ-AUD-01089.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01089.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to include the Other Information section with no misstatement described. The auditor had the annual report before the report date, so the section is required. Management fixed the letter, so nothing is left uncorrected.\n\n**Add an emphasis-of-matter paragraph about the corrected letter.** That paragraph is for matters properly presented or disclosed in the financial statements. The letter is not part of them.\n\n**Describe the corrected error in the Other Information section.** The section describes only uncorrected material misstatements. The letter now agrees with the $32 million of debt.\n\n**Include the Other Information section with no misstatement described.** This is the answer. The section has its standard statements about management's responsibility and the auditor's role.\n\n**Omit the Other Information section, because management corrected the letter.** Correcting the letter removes the need to describe an error, not the section.",
+      "text": "The answer is to include the Other Information section with no misstatement described. The auditor obtained Bear's final annual report before the report date, which is what requires the section, and management corrected the letter, so no uncorrected material misstatement remains to describe.\n\n**Add an emphasis-of-matter paragraph about the corrected letter.** An emphasis-of-matter paragraph draws attention to a matter appropriately presented or disclosed in the financial statements. The letter is other information, not part of the statements, and a corrected error in it needs no emphasis.\n\n**Describe the corrected error in the Other Information section.** The section describes only an uncorrected material misstatement of the other information. Once the letter was revised to agree with the $32 million in the balance sheet, there is nothing to describe.\n\n**Include the Other Information section with no misstatement described.** This is the answer. The section states management's responsibility for the other information, identifies the documents obtained, says the opinion does not cover them and that no assurance is given, and describes the auditor's responsibility to read and consider them. With the letter fixed, it ends there.\n\n**Omit the Other Information section, because management corrected the letter.** The section is required whenever the auditor obtains some or all of the other information by the report date. Correcting the letter removes the need to describe a misstatement, not the section itself.\n\nThe opinion on the financial statements is unaffected throughout, because the balance sheet's $32 million of debt was right all along.",
       "followups": [
         "What if management had refused to correct the letter?",
         "What does the section say about the auditor's responsibility?",
         "Would an issuer's report mention the corrected letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01089.mcq-concept.v2",
+      "id": "MCQ-AUD-01089.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two separate questions decide what a nonissuer's report says:\n\n| Question | What decides it | Bear Co. |\n|---|---|---|\n| Is there an Other Information section? | Whether some or all other information was obtained by the report date | Yes |\n| Does it describe a misstatement? | Whether an uncorrected material misstatement remains | No |\n\nThe section always states management's responsibility, identifies the documents, disclaims any opinion or assurance, describes the auditor's duty to read and consider them, and says any uncorrected material misstatement must be described.\n\nSo Bear's report has the standard section, and the opinion on the statements is unmodified. See [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
+      "text": "This question tests two separate decisions about a nonissuer's Other Information section: whether the section appears, and what it describes. Each turns on a different fact.\n\n| Question | What decides it | Bear Co. |\n|---|---|---|\n| Does the report include an Other Information section? | Whether the auditor obtained some or all of the other information by the report date | Yes: the final annual report came before the report date |\n| Does the section describe a misstatement? | Whether an uncorrected material misstatement of the other information remains | No: management corrected the letter |\n\nThe section itself always carries the same core statements: management is responsible for the other information; the documents obtained are identified; the opinion does not cover them and no opinion or any form of assurance is expressed; the auditor read them and considered whether they are materially inconsistent with the statements or otherwise appear materially misstated; and any uncorrected material misstatement must be described.\n\nBear's letter said total debt fell to $20 million while the correct balance sheet shows $32 million. The auditor raised the inconsistency, and management fixed the letter before the report was dated. So the report includes the section in its standard form, with no misstatement described, and the opinion on the statements is unmodified. See [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
       "followups": [
         "What are the standard statements in the section?",
         "When is the Other Information section left out entirely?",
         "Does a corrected letter affect the opinion at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01089.mcq-explain-choices": 2,
-    "MCQ-AUD-01089.mcq-concept": 2,
+    "MCQ-AUD-01089.mcq-explain-choices": 3,
+    "MCQ-AUD-01089.mcq-concept": 3,
     "MCQ-AUD-01089.mcq-remember": 1
   }
 }

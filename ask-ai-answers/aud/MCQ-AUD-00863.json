@@ -3,33 +3,33 @@
   "hash": "f115a70bcad3",
   "answers": [
     {
-      "id": "MCQ-AUD-00863.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00863.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it may lead to a qualified opinion or to a disclaimer. The related party representation is not about management's responsibilities, so the auditor weighs its importance.\n\n**A disclaimer or withdrawal, as any refusal does.** Not every refusal requires that. It is required for the responsibility representations: fair presentation, internal control, complete information and access, and all transactions recorded.\n\n**No effect, since related party procedures found nothing.** The representation is required on every audit, and procedures cannot replace it. Clean results cannot show what management has not disclosed.\n\n**An emphasis-of-matter paragraph on related parties.** That highlights a matter properly presented. It cannot make up for a refused representation.\n\n**It may lead to a qualified opinion or to a disclaimer.** This is the answer. The auditor discusses the refusal, reevaluates management's integrity and other evidence, and judges how important the missing representation is. Leases with the CEO's brother's company make related parties a sensitive area.",
+      "text": "The answer is that it may lead to a qualified opinion or to a disclaimer. The related party representation is not one of the representations about management's responsibilities, so the auditor evaluates its importance rather than disclaiming automatically.\n\n**A disclaimer or withdrawal, as any refusal does.** Not every refusal leads there. A disclaimer or withdrawal is required when management refuses a representation about its responsibilities: that it prepared and fairly presented the statements, maintained internal control relevant to them, provided all relevant information and access, and recorded all transactions. For other representations, the effect depends on their importance.\n\n**No effect, since related party procedures found nothing.** The related party representation is required on every audit, and procedures cannot replace it. The refusal must be evaluated for its effect on the opinion, and it bears on management's integrity as well.\n\n**An emphasis-of-matter paragraph on related parties.** An emphasis-of-matter paragraph draws attention to a matter properly presented in the statements. It does nothing to make up for a representation management will not give.\n\n**It may lead to a qualified opinion or to a disclaimer.** This is the answer. After discussing the refusal with management, the auditor reevaluates management's integrity and the reliability of its other representations and evidence, then judges how important the missing representation is. Polar has several leases with a company owned by the CEO's brother, so a refusal to confirm that all related parties have been disclosed goes to the heart of a sensitive area. Depending on its importance, the result is a qualified opinion or a disclaimer.\n\nThe clean results of the related party procedures are there to suggest that the refusal does not matter. They cannot show what related parties management has not disclosed.",
       "followups": [
         "What makes a refusal important enough for a disclaimer?",
         "Would the answer change if Polar were an issuer?",
         "How does the refusal affect the other representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00863.mcq-concept.v2",
+      "id": "MCQ-AUD-00863.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For any refusal, the auditor discusses it with management, reevaluates management's integrity and the reliability of other representations and evidence, and determines the effect on the opinion. The result depends on what was refused:\n\n| Representation refused | Result |\n|---|---|\n| About management's responsibilities | Disclaim or withdraw |\n| Any other, such as related parties | Judge its importance; may be a qualified opinion or a disclaimer |\n\nThe related party representation is required, so Polar's refusal cannot be ignored, even though procedures found nothing. But it is not a responsibility representation, so the result is not automatic. See [Refusal to Provide Representations](/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations).",
+      "text": "This question tests how the effect of a refused representation depends on which representation is refused.\n\nWhatever is refused, the auditor starts the same way: it discusses the matter with management, reevaluates management's integrity and the effect on the reliability of other representations and evidence, and determines the effect on the opinion. Where it ends up depends on the representation:\n\n| Representation refused | Result |\n|---|---|\n| About management's responsibilities: prepared and fairly presented the statements, provided all relevant information and access, recorded all transactions | Disclaim an opinion or withdraw |\n| Any other requested representation, such as related parties | Evaluate its importance; may be a qualified opinion or a disclaimer |\n\nThe responsibility representations are the foundation of the audit, so the response to refusing one is fixed. Other representations, including the specific matters required on every audit, call for judgment about how much the gap matters.\n\nPolar's management refused the representation that the identity of related parties, and all related party relationships and transactions, have been disclosed to the auditor and properly accounted for. That is a required representation, so the auditor cannot ignore the refusal, and procedures that found nothing unusual cannot replace it. But it is not a responsibility representation, so the response is not automatic. The auditor weighs its importance, and the refusal may lead to a qualified opinion or a disclaimer. See [Refusal to Provide Representations](/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations).",
       "followups": [
         "Which specific matters must every representation letter cover?",
         "What does reevaluating management's integrity involve?",
         "Can the refusal undermine the other representations Polar gave?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00863.mcq-explain-choices": 3,
-    "MCQ-AUD-00863.mcq-concept": 2,
+    "MCQ-AUD-00863.mcq-explain-choices": 4,
+    "MCQ-AUD-00863.mcq-concept": 3,
     "MCQ-AUD-00863.mcq-remember": 1
   }
 }

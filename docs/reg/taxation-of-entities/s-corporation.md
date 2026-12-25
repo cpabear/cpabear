@@ -739,7 +739,10 @@ Polar's last S year ended December 31, 2026. The post-termination transition per
 
 If the corporation repays a shareholder loan whose debt basis was reduced by losses, part of each repayment is **gain**. The gain is the repayment times the ratio of the gain built into the loan (face amount minus debt basis) to the face amount. The gain is capital if the loan is evidenced by a written note, and ordinary if it is an open account.
 
-> **Example:** Continue with Marcus. The next year, a year in which Cub Entertainment has no net income to restore his debt basis, Cub Entertainment repays \$6,000 of the \$15,000 loan, which is evidenced by a note. His debt basis is \$0, so the entire \$6,000 repayment is capital gain. If losses had reduced his debt basis only to \$5,000, the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000, and his debt basis would fall to \$5,000 - \$2,000 = \$3,000.
+> **Example:** Continue with Marcus. The next year, Cub Entertainment has no net income to restore his debt basis, and it repays \$6,000 of the \$15,000 loan, which is evidenced by a note.
+>
+> - **His debt basis is \$0:** the entire \$6,000 repayment is capital gain.
+> - **If losses had reduced it only to \$5,000:** the gain would be \$6,000 × (\$10,000 ÷ \$15,000) = \$4,000. The other \$2,000 would recover basis, leaving \$5,000 - \$2,000 = \$3,000.
 
 <MultipleChoice id="MCQ-REG-00798">
 

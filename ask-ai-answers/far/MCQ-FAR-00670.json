@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00670.mcq-steps.v1",
+      "id": "MCQ-FAR-00670.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each item.** The euro cash and the euro payable are monetary; the inventory is nonmonetary.\n2. **Find the rate change.** $1.12 - $1.08 = $0.04 per euro.\n3. **Remeasure the cash.** €200,000 × $0.04 = $8,000. An asset worth more dollars is a gain.\n4. **Remeasure the payable.** €150,000 × $0.04 = $6,000. A liability that costs more dollars is a loss.\n5. **Leave the inventory at cost.** €50,000 × $1.08 = $54,000, with no remeasurement.\n6. **Net.** $8,000 gain - $6,000 loss = $2,000 gain.\n\nOn the exam, foreign currency cash is the item most often missed. Treat it exactly like a receivable.",
+      "text": "1. **Monetary items.** Cash and payables are fixed numbers of euros, so their dollar value moves with the rate. Both are restated at the year-end spot rate.\n2. **Inventory.** It is a nonmonetary item. Polar has already paid for it and holds goods, not a claim to euros, so it stays at €50,000 × $1.08 = $54,000.\n3. **Rate change.** $1.12 - $1.08 = $0.04 a euro.\n4. **Cash.** The euros Polar holds are worth more dollars, a gain: €200,000 × $0.04 = $8,000.\n5. **Accounts payable.** The euros Polar owes cost more dollars, a loss: €150,000 × $0.04 = $6,000.\n6. **Net.** $8,000 - $6,000 = $2,000, a **$2,000 gain**.\n\nThe most common slip is to forget that euro cash is restated like a receivable, which leaves a $6,000 loss. Restating the inventory too gives a $4,000 gain, and reading the payable's increase as a gain gives $14,000.",
       "followups": [
         "What if the payable were €250,000 instead?",
         "What entry records the gain on the euro cash?",
-        "Does the inventory ever pick up the rate change?"
+        "What if the inventory's net realizable value fell below cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00670.mcq-explain-choices": 1,
     "MCQ-FAR-00670.mcq-concept": 1,
-    "MCQ-FAR-00670.mcq-steps": 1
+    "MCQ-FAR-00670.mcq-steps": 2
   }
 }

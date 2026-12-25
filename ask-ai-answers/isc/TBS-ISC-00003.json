@@ -3,45 +3,45 @@
   "hash": "cbb2458be973",
   "answers": [
     {
-      "id": "TBS-ISC-00003.tbs-concept.v1",
+      "id": "TBS-ISC-00003.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Judge an improvement by its lasting benefits against its full costs, then add controls for the new risks it creates.\n\n- **Annual cost and net benefit.** Annual cost includes the work that remains, such as exceptions and oversight, plus yearly fees. One-time costs come out once, from the multi-year savings.\n- **Bots.** A bot needs its own limited access, controlled changes to its rules, and monitoring, because a changed screen can stop it.\n- **Outsourcing.** The company stays responsible. It needs assurance over the provider's controls and must perform its own user entity controls, the ones the provider's report assumes.\n\nHere, price each option against today's manual process, then match each risk to the control that acts on its cause. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "text": "An improvement is worth making if it saves more than it costs over its life and if the new risks it brings can be controlled. The two questions are separate, and an option can win on one and lose on the other.\n\n**Costs and savings**\n\n- **Annual cost.** Count the work that remains as well as the fees. Automation leaves exceptions to resolve and output to review. Outsourcing leaves oversight.\n- **One-time cost.** Building or moving is paid once. It does not belong in an annual cost, and it comes off the savings of the whole period once.\n- **Net benefit.** Multiply the annual saving by the number of years, then subtract the one-time cost.\n\n**Controls**\n\n- **Software bots.** A bot acts under whatever rights its account has, so its account matters as much as a person's. It follows its rules exactly, so whoever can change the rules can change the results. It reads screens, so it fails when a screen changes. Each of these calls for a different control.\n- **Outsourcing.** The provider does the work, but the company still answers for its own financial statements. It needs evidence about the provider's controls. The provider's controls may also assume that the customer does certain things itself.\n\nTo match a risk to a control, name the cause first. Then ask whether the control acts on that cause or only looks nearby. A control that is good in general may miss the risk in question.\n\nFor Pell & Rowan, find the yearly number of settlements first, because every cost builds on it. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
       "followups": [
-        "Which costs are one-time and which recur?",
-        "Why is a bot fragile when screens change?",
-        "What risks does robotic process automation add?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00003.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Current cost (first table, B2).** The Settlement Process Summary gives 9 sources × 260 days = 2,340 settlements. At 30 minutes each, that is 1,170 hours, and 1,170 × $45 = $52,650.\n2. **Option A annual cost (B3).** Exceptions are 10% of 2,340, or 234, at 40 minutes each: 156 hours. Daily review adds 260 × 15 minutes = 65 hours. So (156 + 65) × $45 = $9,945, plus $14,000 in fees = $23,945.\n3. **Option A net benefit (B4).** Yearly savings are $52,650 - $23,945 = $28,705. Three years give $86,115, and subtracting the $26,000 build cost leaves $60,115.\n4. **Option B annual cost (B5).** Keystone's fees are 2,340 × $17 = $39,780. Oversight is 120 × $45 = $5,400. The total is $45,180.\n5. **Option B net benefit (B6).** Yearly savings are $52,650 - $45,180 = $7,470. Three years give $22,410, less the $12,000 transition cost: $10,410.\n6. **Borrowed user ID (second table, B2).** Give the bot its own account with only the access its task needs. The assistant controller's ID can also approve payments.\n7. **Wider tolerance (B3).** Route every change to the bot's rules through change management, so that a new tolerance is approved and tested first. The daily review would miss it, because the bot would stop sending those differences to the exception queue.\n8. **Portal redesign (B4).** Review the bot's run log and exception queue each business day, which catches a failed download quickly. Pell & Rowan cannot control the marketplace's changes.\n9. **Reliance on Keystone (B5).** Obtain Keystone's SOC 1 Type 2 report each year, because it tests financial reporting controls over a period.\n10. **Controls Keystone assumes (B6).** Perform the user entity controls listed in Keystone's report. Just obtaining the report does not perform them.",
-      "followups": [
-        "Why isn't a SOC 2 report the right one here?",
-        "What are complementary user entity controls?",
-        "Why should a bot not share a person's user ID?"
+        "How do you work out a payback period?",
+        "When is configuring the ERP better than using a bot?",
+        "Which benefits other than staff time can be counted?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00003.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Settlement Process Summary.** Use it for the current cost and both options' settlement volume: sources, business days, minutes per settlement, and hourly cost. Skip the $84 million of deposits.\n\n**Proposals.** For Option A, take the exception rate and time, the daily review time, and the two costs. For Option B, take the fee per settlement, oversight hours, and transition cost. Sort each cost into one-time or annual. Keystone's SOC 1 statement matters for the Option B risks.\n\n**Email from Assistant Controller.** The pilot's user ID and the tolerance feed the bot risks in the second table, as does the portal redesign. Note who can change the tolerance and what else that user ID can do. The lost staff accountant changes no response.",
+      "id": "TBS-ISC-00003.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Current process (first table, B2).** The Settlement Process Summary gives 9 sources × 260 days = 2,340 settlements a year. At 30 minutes each, that is 1,170 hours, and 1,170 × $45 = **$52,650**.\n2. **Option A, annual cost (B3).** Exceptions are 2,340 × 10% = 234. At 40 minutes each, they take 156 hours. The daily review takes 260 × 15 minutes = 65 hours. Staff cost is (156 + 65) × $45 = $9,945. Adding the license gives $9,945 + $14,000 = **$23,945**. The $26,000 build cost is paid once, so it stays out.\n3. **Option A, net benefit (B4).** The annual saving is $52,650 - $23,945 = $28,705. Three years give 3 × $28,705 = $86,115, and $86,115 - $26,000 = **$60,115**.\n4. **Option B, annual cost (B5).** Keystone charges 2,340 × $17 = $39,780. Oversight costs 120 × $45 = $5,400. The total is $39,780 + $5,400 = **$45,180**. Leaving out the oversight would understate it.\n5. **Option B, net benefit (B6).** The annual saving is $52,650 - $45,180 = $7,470. Three years give 3 × $7,470 = $22,410, and $22,410 - $12,000 = **$10,410**.\n6. **Bot under a person's ID (second table, B2): Give the bot its own account with only the access its task needs.** The email says that the assistant controller's ID can also post manual entries and approve vendor payments. The bot has settlements to post and nothing else, and the logs could not tell the two apart.\n7. **Wider tolerance (B3): Route every change to the bot's rules through change management.** Then a new tolerance is approved and tested first. Reviewing the exception queue is tempting, but with a wider tolerance those differences would no longer reach the queue.\n8. **Redesigned portal (B4): Review the bot's run log and exception queue each business day.** A failed download shows up within a day. Change management cannot help, because the marketplace makes this change without notice.\n9. **Dependence on Keystone (B5): Obtain Keystone's SOC 1 Type 2 report each year.** Posting and matching affect financial reporting, which is the subject of SOC 1. Type 2 tests operation over a period. A SOC 2 report on security and availability answers another question.\n10. **What Keystone assumes (B6): Perform the user entity controls listed in Keystone's report.** Having the report does not get them done. If no one reports a new bank account, its settlements could go unmatched.",
       "followups": [
-        "How is a 3-year net benefit worked out?",
-        "What controls does a software bot need?",
-        "What does a SOC 1 Type 2 report cover?"
+        "What if only 70% of settlements matched under Option A?",
+        "What is Option A's payback period?",
+        "What if Ardent's $14,000 fee rose each year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00003.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Settlement Process Summary.** This gives the base for every amount.\n\n- **Settlement sources and business days.** Together they give the number of settlements in a year. Both options use the same number.\n- **Time and staff cost.** Use them for the current process. The hourly cost applies to any staff time left under either option too.\n- **Net deposits.** The $84 million changes no answer, because cost depends on the number of settlements and not their size.\n\n**Proposals.** Sort every figure into one of three groups: staff time, an annual fee, or a one-time cost.\n\n- **Option A.** There are two kinds of remaining staff work. One depends on the number of settlements and the other on the number of business days. Convert minutes to hours before you multiply.\n- **Option B.** One cost depends on the number of settlements, and the oversight hours are given for the whole year.\n- **Keystone's SOC 1 report.** The sentence on what each user entity must do is for the second table.\n\n**Email from Assistant Controller.** This is for the risks in the second table. Each bullet points to a cause.\n\n- **The pilot's user ID.** Note what else that ID can do.\n- **The tolerance.** Note who can change it. Then ask what would happen to a settlement that falls inside a wider one.\n- **The redesigned portal.** Note who makes the change and how much warning there is.\n- **The staff accountant who left.** This changes no answer.\n\nFor each risk, compare the choices by asking which one would stop or find that problem. Two or three may sound sensible and still act on something else.",
+      "followups": [
+        "What should Pell & Rowan check before choosing a provider?",
+        "What access should a settlement bot have?",
+        "Who is responsible for a process after it is outsourced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00003.tbs-concept": 1,
-    "TBS-ISC-00003.tbs-steps": 2,
-    "TBS-ISC-00003.tbs-exhibits": 1
+    "TBS-ISC-00003.tbs-concept": 2,
+    "TBS-ISC-00003.tbs-steps": 3,
+    "TBS-ISC-00003.tbs-exhibits": 2
   }
 }

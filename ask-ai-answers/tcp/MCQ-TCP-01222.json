@@ -3,28 +3,28 @@
   "hash": "f21fb2fb7de4",
   "answers": [
     {
-      "id": "MCQ-TCP-01222.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01222.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $120,116 of ordinary income. §1274 cuts the price to present value, and §1239 makes the gain ordinary.\n\n**$120,116 of ordinary income.** This is the answer: at the 5% mid-term rate, $600,000 × 0.783526 = $470,116, less $350,000 basis. Kodiak is controlled and will depreciate the building.\n\n**$120,116 of §1231 gain.** That would apply to an unrelated buyer. §1239 overrides it.\n\n**$143,156 of ordinary income.** This uses the 4% short-term rate, $600,000 × 0.821927 = $493,156. A 5-year note takes mid-term.\n\n**$250,000 of ordinary income.** This takes the $600,000 face as the price. With no stated interest, $129,884 is interest (original issue discount).",
+      "text": "The answer is $120,116 of ordinary income. Two rules combine: §1274 cuts the selling price to the note's present value, and §1239 makes the resulting gain ordinary because the buyer is Harper's controlled entity and will depreciate the building.\n\n**$120,116 of ordinary income.** This is the answer. The note is due in 5 years, so it is discounted at the mid-term AFR: $600,000 × 0.783526 = $470,116. Harper's gain is $470,116 - $350,000 = $120,116. She owns all of Kodiak, and Kodiak will depreciate the warehouse, so all of the gain is ordinary.\n\n**$120,116 of §1231 gain.** The amount is right, but the character is not. Sold to an unrelated buyer, a straight-line building held by an individual produces §1231 gain with no §1250 recapture. Section 1239 overrides that when the buyer is the seller's controlled entity and the property is depreciable in its hands.\n\n**$143,156 of ordinary income.** This discounts at the 4% short-term AFR: $600,000 × 0.821927 = $493,156, less the $350,000 basis. The short-term rate covers notes of 3 years or less. A 5-year note takes the mid-term rate, which gives a smaller present value and a smaller gain.\n\n**$250,000 of ordinary income.** This takes the $600,000 face of the note as the selling price. Because the price is more than $250,000 and the note carries no interest, §1274 treats $129,884 of it as original issue discount, which is interest, not part of the price.\n\nHarper cannot spread the gain over the note's life either: depreciable property sold to a controlled entity cannot use the installment method, so she reports the $120,116 in 2027. The $129,884 of original issue discount is interest income to her, and interest expense to Kodiak, as it accrues over the 5 years.",
       "followups": [
         "What is Kodiak's basis in the warehouse?",
         "What if the price were $240,000 instead?",
         "How much interest does Harper report for 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01222.mcq-concept.v3",
+      "id": "MCQ-TCP-01222.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "§1274 stops a seller from building interest into the price.\n\n1. Discount the payments at the AFR for the term.\n2. If that is below the stated principal, the difference is original issue discount: interest to the seller as it accrues.\n3. The amount realized and buyer's basis drop to present value.\n\nIt applies above $250,000; at or below, §483 does similar work. Then §1239 sets character: a controlled buyer that depreciates the property makes all gain ordinary, with no installment method. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274) and [The Rule](/tcp/property-transactions/related-party-transactions#the-rule).",
+      "text": "The question tests §1274, which recasts a seller-financed sale whose note carries too little interest, here combined with §1239.\n\nThe idea: a seller who finances a sale can raise the price and drop the interest. Without a rule, interest that would be taxed as ordinary income would become part of the selling price, and possibly capital gain. Section 1274 undoes that by treating part of the stated price as interest.\n\nThe rule, in three steps:\n\n1. Compute the present value of all payments on the note, discounted at the AFR for its term.\n2. If the present value is less than the stated principal, the difference is original issue discount (OID): interest income to the seller and interest expense to the buyer as it accrues.\n3. The selling price, and so the seller's amount realized and the buyer's basis, is reduced to the present value.\n\nSection 1274 applies when the selling price is more than $250,000; at $250,000 or less, §483 imputes interest in much the same way.\n\nApplied here: the $600,000 price is over $250,000, and the 5-year note takes the mid-term AFR. The present value is $600,000 × 0.783526 = $470,116, so Harper's amount realized is $470,116, her gain is $120,116, and $129,884 is OID. Then §1239 decides the character: Kodiak is Harper's controlled entity and will depreciate the warehouse, so the whole gain is ordinary income. Section 1274 shrinks the gain, and §1239 makes what is left ordinary.\n\nSee [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274) and [The Rule](/tcp/property-transactions/related-party-transactions#the-rule).",
       "followups": [
         "Does Kodiak deduct the OID as it accrues?",
         "Could Harper use the installment method here?",
         "What if Harper sold land instead of a building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01222.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01222.mcq-explain-choices": 3,
-    "MCQ-TCP-01222.mcq-concept": 3,
+    "MCQ-TCP-01222.mcq-explain-choices": 4,
+    "MCQ-TCP-01222.mcq-concept": 4,
     "MCQ-TCP-01222.mcq-steps": 2
   }
 }

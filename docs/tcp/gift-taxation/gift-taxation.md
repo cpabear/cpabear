@@ -520,7 +520,17 @@ The gift and estate taxes share one rate schedule, but they measure their bases 
 
 There is a backstop. Gift tax paid on a gift made within **3 years** of the donor's death is added to the gross estate (§2035(b)), which takes the saving away. The gift itself is not added back to the gross estate; it enters the estate tax computation as an adjusted taxable gift, at its value on the date of the gift.
 
-> **Example:** Morgan has used her basic exclusion amount, and her transfers are taxed at 40%. She has \$1,400,000 she wants to pass to her son, beyond what her annual exclusions cover. If she keeps it until death, the estate tax is 40% × \$1,400,000 = \$560,000, and her son receives \$840,000. If she gives him \$1,000,000 now, the gift tax is 40% × \$1,000,000 = \$400,000, which uses the rest of the \$1,400,000, and her son receives \$1,000,000. If she lives 3 more years, the gift saves \$160,000 of transfer tax. If she dies sooner, the \$400,000 of gift tax is added to her estate and taxed at 40%, and the saving is gone.
+> **Example:** Morgan has used her basic exclusion amount, and her transfers are taxed at 40%. She has \$1,400,000 she wants to pass to her son, beyond what her annual exclusions cover.
+>
+> | Result | Keep it until death | Give \$1,000,000 now |
+> |---|---:|---:|
+> | Transfer tax | 40% × \$1,400,000 = \$560,000 | 40% × \$1,000,000 = \$400,000 |
+> | Her son receives | \$840,000 | \$1,000,000 |
+>
+> The gift and its tax use up the \$1,400,000. What the gift saves depends on how long she lives:
+>
+> - **At least 3 more years:** the gift saves **\$160,000** of transfer tax
+> - **Less than 3 years:** the \$400,000 of gift tax is added to her estate and taxed at 40%, and the saving is gone
 
 <MultipleChoice id="MCQ-TCP-00166">
 

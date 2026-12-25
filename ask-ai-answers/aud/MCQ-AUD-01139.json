@@ -3,33 +3,33 @@
   "hash": "fbeab19f0f91",
   "answers": [
     {
-      "id": "MCQ-AUD-01139.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01139.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the three larger differences and a description of the $250 limit. Materiality applies to findings only if the engaging party agrees to a limit, and then the report describes it.\n\n**All seven differences, since materiality does not apply to findings.** That misses the exception. The bank agreed to the $250 limit.\n\n**The three larger differences, with no mention of the $250 limit.** Readers would think these were the only differences found.\n\n**The three larger differences and a description of the $250 limit.** This is the answer. List the $900, $1,600, and $5,200 differences.\n\n**A conclusion that the receivables are not materially misstated.** An agreed-upon procedures report gives findings only, never a conclusion, however few the differences.",
+      "text": "The answer is the three larger differences and a description of the $250 limit. In an agreed-upon procedures engagement, materiality does not apply to findings unless the engaging party agrees to a limit, and when it does, the report describes the agreed-upon limit so readers know what was left out.\n\n**All seven differences, since materiality does not apply to findings.** This states the general rule but misses its exception. Kodiak Bank agreed in the engagement letter that differences under $250 need not be reported, so the four small differences, $410 in total, are left out.\n\n**The three larger differences, with no mention of the $250 limit.** Leaving out the small differences is right, but readers must be told why. Without a description of the limit, a reader would think the three differences were the only ones the procedure found.\n\n**The three larger differences and a description of the $250 limit.** This is the answer. The report lists the differences of $900, $1,600, and $5,200 and describes the agreed $250 limit.\n\n**A conclusion that the receivables are not materially misstated.** An agreed-upon procedures report presents procedures and findings only. It gives no opinion or conclusion, however small or few the differences.\n\nThe $4,000,000 loan is there to distract. The size of the loan does not affect which findings are reported; only the agreed limit does.",
       "followups": [
         "What if Kodiak Bank had not agreed to any limit?",
         "How should each difference be worded in the report?",
         "Can the CPA set a materiality limit without the bank?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01139.mcq-concept.v2",
+      "id": "MCQ-AUD-01139.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An agreed-upon procedures engagement gives no opinion or conclusion; users draw their own. So a filter the users did not agree to could hide facts they care about.\n\n- With no agreed limit, report all findings.\n- If the engaging party agrees to a limit defined in advance, omit findings below it and describe the limit.\n\nEither way, report facts such as amounts, not judgments like \"appear reasonable.\" Kodiak Bank agreed to a $250 limit, so the four smaller differences are left out and the limit is disclosed. See [Findings and Materiality Limits](/aud/attestation-and-review-engagements/attestation-engagements#findings-and-materiality-limits).",
+      "text": "This question tests how materiality works in an agreed-upon procedures engagement. In an audit or an examination, materiality is the filter that decides what matters. An AUP engagement is different: the practitioner gives no opinion or conclusion, and users draw their own conclusions from the findings. A filter the users did not agree to would take away facts they may care about, so the default is to report every finding.\n\nThe rule has one exception:\n\n- With no agreed limit, the practitioner reports all findings from the procedures.\n- If the engaging party agrees to a materiality limit, defined in advance, findings below it are left out, and the report describes the limit.\n\nEither way, the findings are stated as facts the procedures produced, such as the amount of each difference, never as a judgment such as \"the balances appear reasonable.\"\n\nKodiak Bank, the engaging party, agreed in the engagement letter that differences under $250 need not be reported. Four of the seven differences fall below $250 ($410 in total) and are left out. The three of $900, $1,600, and $5,200 are listed, and the report describes the $250 limit so readers know smaller differences may exist. So the report includes the three larger differences and a description of the $250 limit. See [Findings and Materiality Limits](/aud/attestation-and-review-engagements/attestation-engagements#findings-and-materiality-limits).",
       "followups": [
         "Why can't the report say the receivables appear reasonable?",
         "What does an AUP report say about examinations and reviews?",
         "Who agrees to the procedures in this engagement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01139.mcq-explain-choices": 2,
-    "MCQ-AUD-01139.mcq-concept": 2,
+    "MCQ-AUD-01139.mcq-explain-choices": 3,
+    "MCQ-AUD-01139.mcq-concept": 3,
     "MCQ-AUD-01139.mcq-remember": 1
   }
 }

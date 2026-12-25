@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01268.mcq-steps.v1",
+      "id": "MCQ-FAR-01268.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take the observable price.** Machine: $120,000.\n2. **Estimate the missing price.** Installation: $24,000 × 1.25 = $30,000.\n3. **Total the standalone selling prices.** $120,000 + $30,000 = $150,000.\n4. **Find the ratio.** $135,000 ÷ $150,000 = 90%.\n5. **Allocate.** Installation: 90% × $30,000 = $27,000. Machine: 90% × $120,000 = $108,000.\n6. **Check.** $27,000 + $108,000 = $135,000.\n\nThe installation is allocated $27,000. On the exam, read a markup as a percentage of cost, and check that the allocations add back to the transaction price.",
+      "text": "1. **Machine's standalone selling price.** Kodiak sells the machine on its own, so its observable price is the best evidence: $120,000.\n2. **Installation's standalone selling price.** It is never sold alone, so it must be estimated. Kodiak would charge its expected cost plus its usual markup: $24,000 × 1.25 = $30,000.\n3. **Discount.** The two prices total $120,000 + $30,000 = $150,000, but the customer pays $135,000. Nothing ties the discount to one obligation, so both share it in proportion.\n4. **Share of the price.** $135,000 ÷ $150,000 = 90%, so each obligation gets 90% of its standalone selling price.\n5. **Installation.** 90% × $30,000 = **$27,000**.\n6. **Check.** The machine gets 90% × $120,000 = $108,000, and $108,000 + $27,000 = $135,000.\n\nThe most common slip is to use the $24,000 cost without the markup, which gives $22,500. Another is to give the machine its full $120,000 and the installation what is left, which gives $15,000 and puts the whole discount on the installation.",
       "followups": [
         "What if the 25% were a margin on the price?",
         "How much revenue is recognized when the machine is delivered?",
         "How would observable evidence change the discount allocation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01268.mcq-explain-choices": 1,
     "MCQ-FAR-01268.mcq-concept": 1,
-    "MCQ-FAR-01268.mcq-steps": 1
+    "MCQ-FAR-01268.mcq-steps": 2
   }
 }

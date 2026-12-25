@@ -3,32 +3,32 @@
   "hash": "4558c7114ddb",
   "answers": [
     {
-      "id": "MCQ-REG-00909.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00909.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the court may order Casey to stop claiming she is an enrolled agent. Under §7407, a district court may stop specific conduct by a preparer, and misrepresenting eligibility to practice before the IRS is a listed ground.\n\n**Order her to stop.** This is the answer. The court found an injunction appropriate to prevent the conduct from happening again.\n\n**Bar her from preparing returns.** A complete bar requires continual or repeated conduct that a narrower order would not stop. Casey ran one advertisement.\n\n**Disbar her under Circular 230.** The Office of Professional Responsibility imposes that sanction, not a court.\n\n**Nothing, with no penalty assessed.** Conduct subject to a penalty is only one ground for an injunction. Misrepresenting eligibility is another.",
+      "text": "The answer is that the court may order Casey to stop claiming she is an enrolled agent. Under §7407, a district court may order a preparer to stop specific conduct that is one of the listed grounds, and misrepresenting eligibility to practice before the IRS is one.\n\n**Order her to stop.** This is the answer. Casey misrepresented her eligibility to practice, and the court found an injunction appropriate to prevent the conduct from happening again, so it may order her to stop that conduct.\n\n**Bar her from preparing returns.** A complete bar is reserved for a preparer who has engaged in listed conduct continually or repeatedly, when an order aimed at the conduct alone would not be enough. One advertisement is not continual or repeated conduct. The mistake is jumping to the broadest remedy.\n\n**Disbar her under Circular 230.** Disbarment is a sanction the Office of Professional Responsibility imposes under Circular 230. A court in a §7407 suit grants injunctions, not Circular 230 sanctions. The mistake is mixing up the two enforcement systems.\n\n**Nothing, with no penalty assessed.** Conduct subject to a §6694 or §6695 penalty is one ground for an injunction, but not the only one. Misrepresenting eligibility to practice, guaranteeing a refund or credit, and other fraudulent or deceptive conduct are separate grounds that need no penalty.\n\n| Remedy | When it is available |\n|---|---|\n| Order to stop specific conduct | Listed conduct, and an injunction is appropriate to prevent recurrence |\n| Bar from preparing returns | The conduct is continual or repeated, and a narrower order is not enough |",
       "followups": [
         "What crime applies to willfully preparing a false return?",
         "Which court hears a §7407 injunction suit?",
         "Does guaranteeing clients a refund justify an injunction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00909.mcq-concept.v3",
+      "id": "MCQ-REG-00909.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An injunction can stop a preparer from doing something, which a money penalty cannot. Under §7407, the United States may sue a preparer in federal district court on any of these grounds:\n\n- Conduct subject to a §6694, §6695, or criminal penalty\n- Misrepresenting eligibility to practice before the IRS, or experience or education\n- Guaranteeing a refund or a credit\n- Other fraudulent or deceptive conduct that substantially interferes with tax administration\n\nThe court may order the preparer to stop the conduct if that is appropriate to prevent it from recurring. It may bar the person from preparing returns only if the conduct is continual or repeated and a narrower order is not enough. See [Injunctions and Criminal Prosecution](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#injunctions-and-criminal-prosecution).",
+      "text": "The question tests injunctions against tax return preparers under §7407.\n\nThe idea: penalties cost a preparer money but do not stop the preparer from working. An injunction can. The court first aims at the specific bad conduct and keeps the most drastic remedy, a ban on preparing returns, for persistent offenders.\n\nThe rule: at the IRS's request, the United States may sue a tax return preparer in federal district court. The court may order the preparer to stop specific conduct if the preparer has:\n\n- Engaged in conduct subject to a §6694 or §6695 penalty or a criminal penalty,\n- Misrepresented eligibility to practice before the IRS, or experience or education,\n- Guaranteed the payment of a refund or the allowance of a credit, or\n- Engaged in other fraudulent or deceptive conduct that substantially interferes with tax administration,\n\nand an injunction is appropriate to prevent the conduct from happening again. If the conduct was continual or repeated and a narrower order would not be enough, the court may bar the person from acting as a tax return preparer at all.\n\nApplied here, Casey's one advertisement misrepresented her eligibility, so the court may order her to stop. It was a single instance, so a complete bar is not available.\n\nSee [Injunctions and Criminal Prosecution](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#injunctions-and-criminal-prosecution).",
       "followups": [
         "Who may ask a court for a §7407 injunction?",
         "How does the §7206(2) felony differ from §7216?",
         "Can a court bar a preparer after years of fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00909.mcq-explain-choices": 3,
-    "MCQ-REG-00909.mcq-concept": 3
+    "MCQ-REG-00909.mcq-explain-choices": 4,
+    "MCQ-REG-00909.mcq-concept": 4
   }
 }

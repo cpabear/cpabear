@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01133.mcq-concept.v2",
+      "id": "MCQ-BAR-01133.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A governmental fund records no long-term liability for a bond issue. It reports each piece on its own line, even if the underwriter keeps some cash:\n\n- Face amount: **other financing source**\n- Discount: **other financing use** (a premium would be another source)\n- Issuance costs: **expenditure**\n\nGovernment-wide, the same issue is shown as bonds payable with a discount amortized into interest expense, and the costs are expensed when incurred.\n\nSo the fund shows the full face and the full costs.\n\nSee [Bonds: Governmental Fund Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-governmental-fund-entries).",
+      "text": "This question tests how a governmental fund reports a bond issue that sells at a discount with issuance costs withheld.\n\nA governmental fund uses the current financial resources focus, so it records no long-term liability. Instead, it reports the inflow from the bonds as a flow in its operating statement, and it keeps each piece on its own line: the face amount is an **other financing source**, a discount is an **other financing use** (a premium would be another source), and issuance costs are an **expenditure**. Nothing is netted, even when the underwriter keeps part of the cash.\n\nBear City's capital projects fund records:\n\n```journal\nMar 1, Year 2\nDr. Cash[a] 5,830,000\nDr. Other Financing Uses (Discount on Bonds)[ofu] 120,000\nDr. Expenditures (Bond Issuance Costs)[xp] 50,000\nCr. Other Financing Sources (Bond Proceeds)[ofs] 6,000,000\n```\n\nThe government-wide statements treat the same issue differently:\n\n| Piece | Capital projects fund | Government-wide |\n|---|---|---|\n| Face amount, $6,000,000 | Other financing source | Bonds payable |\n| Discount, $120,000 | Other financing use | Discount on bonds payable, amortized into interest expense |\n| Issuance costs, $50,000 | Expenditure | Expense when incurred |\n\nSo the fund reports $6,000,000 of other financing sources and $50,000 of expenditures. See [Bonds: Governmental Fund Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-governmental-fund-entries).",
       "followups": [
         "Why does a governmental fund report no bond liability?",
         "How does the fund report later principal payments?",
         "What is the fund's net change in fund balance from the issue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01133.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01133.mcq-explain-choices": 1,
-    "MCQ-BAR-01133.mcq-concept": 2,
+    "MCQ-BAR-01133.mcq-concept": 3,
     "MCQ-BAR-01133.mcq-steps": 1
   }
 }

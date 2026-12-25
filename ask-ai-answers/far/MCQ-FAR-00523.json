@@ -3,33 +3,33 @@
   "hash": "83143e846c91",
   "answers": [
     {
-      "id": "MCQ-FAR-00523.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00523.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A machine whose acceptance depends on tests Panda runs before shipping.\" Panda can tell for itself that the machine meets the specifications, so acceptance is a formality.\n\n**A machine at a dealer that pays Panda only after reselling it.** This is a consignment. Panda keeps control until the dealer resells.\n\n**A machine sent to a customer for a 60-day trial before it buys.** Control has not passed until the customer accepts or the trial lapses. It cannot have lapsed by December 31.\n\n**A machine whose acceptance depends on its results in the customer's line.** Panda cannot know the results in advance, so it waits for acceptance.\n\n**A machine whose acceptance depends on tests Panda runs before shipping.** This is the answer. Control passed on delivery.",
+      "text": "The answer is \"A machine whose acceptance depends on tests Panda runs before shipping.\" An acceptance clause delays revenue only when the seller cannot objectively determine that the product meets the agreed specifications. Here Panda can, so acceptance is a formality.\n\n**A machine at a dealer that pays Panda only after reselling it.** This is a consignment. The dealer has no obligation to pay until it resells the machine, so Panda keeps control and recognizes revenue when the dealer sells to an end customer.\n\n**A machine sent to a customer for a 60-day trial before it buys.** A product delivered for a trial or evaluation is not transferred until the customer accepts it or the trial period lapses. Delivery was in December, so 60 days cannot have passed by December 31, and the customer has not accepted.\n\n**A machine whose acceptance depends on its results in the customer's line.** Panda cannot objectively determine in advance how the machine will perform in the customer's environment, so it cannot conclude that the customer has control until the customer accepts.\n\n**A machine whose acceptance depends on tests Panda runs before shipping.** This is the answer. Panda measures the machine against the specifications itself before shipping, so it already knows the machine meets them. Control transferred on delivery in Year 1, and the missing formal acceptance does not delay revenue.\n\nNone of the four had paid by year-end. That does not matter: payment is not what transfers control.",
       "followups": [
         "When does a trial period stop deferring revenue?",
         "What are the indicators that control has transferred?",
         "When does a consignor recognize revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00523.mcq-concept.v2",
+      "id": "MCQ-FAR-00523.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Acceptance is one sign that the customer has **control**. Whether a clause delays revenue depends on what it turns on:\n\n| Acceptance based on | Revenue recognized |\n|---|---|\n| Specifications the seller can test itself | At the usual time, such as delivery |\n| Performance in the customer's environment | When the customer accepts |\n| A trial with no commitment to pay | On acceptance or when the trial lapses |\n\nA consignment is different: the dealer holds the goods and owes nothing until it resells them.\n\nSee [Customer Acceptance Clauses](/far/special-topics-and-transactions/revenue-recognition#customer-acceptance-clauses).",
+      "text": "Revenue at a point in time is recognized when the customer obtains **control**, and customer acceptance is one of the indicators of control. Whether an acceptance clause actually delays revenue depends on what the customer is accepting:\n\n| Acceptance based on | Can the seller tell in advance? | Revenue recognized |\n|---|---|---|\n| Specifications the seller can test, such as size, weight, or output in its own test | Yes | At the usual time, such as delivery |\n| Performance in the customer's own environment | No | When the customer accepts |\n| A trial or evaluation, with no commitment to pay | The customer has not decided to buy | When the customer accepts or the trial lapses |\n\nThe logic: if the seller already knows the product meets the specifications, the customer's sign-off is a formality, and control passed on delivery. If the seller cannot know, it cannot conclude the customer has control until acceptance.\n\nA consignment is a different case: the dealer holds the machine for Panda and owes nothing until it resells it, so Panda keeps control until the sale to the end customer.\n\nOf Panda's four machines, only the one tested by Panda before shipping had transferred control by December 31, Year 1. See [Customer Acceptance Clauses](/far/special-topics-and-transactions/revenue-recognition#customer-acceptance-clauses).",
       "followups": [
         "What if the trial's 60 days ended in Year 1?",
         "Is customer acceptance the only indicator of control?",
         "How does a bill-and-hold arrangement transfer control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00523.mcq-explain-choices": 2,
-    "MCQ-FAR-00523.mcq-concept": 2,
+    "MCQ-FAR-00523.mcq-explain-choices": 3,
+    "MCQ-FAR-00523.mcq-concept": 3,
     "MCQ-FAR-00523.mcq-remember": 1
   }
 }

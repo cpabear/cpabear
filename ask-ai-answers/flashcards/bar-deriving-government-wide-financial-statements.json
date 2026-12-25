@@ -6,46 +6,47 @@
       "hash": "54fc5002f4eb",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Governmental funds track cash-like money in and out, not the buildings owned, the debt owed, or promised vacation pay. The first three groups add what is owned, what was borrowed, and unrecorded earnings and promises. Internal service funds, such as a city garage, already use full accrual, but join governmental activities because they serve city departments.",
+          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Governmental funds report **current financial resources**, meaning what can be spent soon, on the modified accrual basis. The government-wide statements report **all economic resources and obligations** on the accrual basis. Each group closes one part of that gap.\n\n1. **Capital assets.** The funds charge a new building to expenditures and keep no asset. The conversion removes the outlay, puts the building on the books, and records depreciation. If an asset is sold, the proceeds are replaced by a gain or loss.\n2. **Long-term debt.** The funds report proceeds as an other financing source and principal paid as an expenditure. The conversion replaces both with changes in a liability. It also accrues interest and amortizes any premium or discount.\n3. **Other accruals and deferrals.** Revenue that was earned but not available moves out of deferred inflows. Compensated absences, pensions, OPEB, and claims are recorded in full, not only the amounts that have matured.\n4. **Internal service funds.** A city garage is already on the accrual basis, so its amounts need no change of basis. It is moved into governmental activities because it mainly serves governmental departments, and its internal billings are eliminated.\n\nThe worksheet also removes amounts due between governmental funds and transfers between them. Those entries take equal amounts from both sides, so they never appear as a line in a reconciliation.\n\nOn the exam, name the group first. It tells you whether the item adds or subtracts, and which entry goes with it.",
           "followups": [
-            "Do proprietary funds need any conversion?",
-            "Which liabilities go in the third group?",
-            "Are transfers between governmental funds part of the reconciliation?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example.v2",
-          "preset": "card-example",
-          "text": "On January 1, Cub City borrows $600,000 on a note to buy a fire engine with a 10-year life. Interest of 5% is due each January 1. The fund shows no change: proceeds and expenditure cancel. At December 31, the conversion adds:\n\n- **Capital asset:** $600,000, less $60,000 depreciation.\n- **Debt:** the $600,000 note, plus $30,000 accrued interest.\n\nNet position is therefore $60,000 + $30,000 = **$90,000 lower**.",
-          "followups": [
-            "What happens next year when the interest is paid?",
-            "Where does the depreciation appear in the statement of activities?",
-            "What if the city had paid cash for the engine?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Fund statements show only whether there is money to spend this year, not worn-out roads or long-term debts and pensions. Leave out the debts and the city looks too rich. Leave out the capital assets and it can look bankrupt. Voters and bond investors need the whole picture to judge the city.",
-          "followups": [
+            "What if an internal service fund mainly serves an enterprise fund?",
             "Which reconciliations does GASB require?",
-            "Where are the reconciliations presented?",
             "How are pension contributions handled in the conversion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example.v3",
+          "preset": "card-example",
+          "text": "On January 1, Cub City borrows $600,000 on a note and buys a fire engine with a 10-year life. Interest of 5% is due each January 1.\n\n1. **In the fund.** The $600,000 of proceeds and the $600,000 expenditure cancel. The first interest is not due until next year, so the fund reports none, and fund balance is unchanged.\n2. **Capital assets group.** Add the engine at $600,000 less depreciation of $600,000 ÷ 10 = $60,000, or $540,000.\n3. **Long-term debt group.** Subtract the $600,000 note and accrued interest of 5% × $600,000 = $30,000.\n\nNet position changes by $540,000 - $600,000 - $30,000 = **-$90,000**, which is the year's depreciation and interest.\n\n**Change one fact.** The city pays $600,000 of its own cash for the engine. Fund balance falls by $600,000. The conversion adds the $540,000 engine and has no debt to subtract, so net position falls by $600,000 - $540,000 = $60,000, the depreciation alone.",
+          "followups": [
+            "What happens next year when the interest is paid?",
+            "What would the worksheet entries look like?",
+            "What if a donor had given the city the engine?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The funds answer one question: is there money to spend soon? Residents and bond investors also need to know whether the government is getting richer or poorer, and a missed group gives them the wrong answer.\n\nSuppose Koala City has fund balances of $4,000,000, capital assets of $30,000,000 net of depreciation, bonds of $18,000,000, and a net pension liability of $25,000,000. Net position is $4,000,000 + $30,000,000 - $18,000,000 - $25,000,000 = -$9,000,000.\n\n- **Leave out the third group,** and the pension liability disappears. Net position reads $16,000,000. The council believes that it can afford raises, and the shortfall goes to later taxpayers.\n- **Leave out the first group,** and the roads and buildings disappear. Net position reads -$39,000,000. Lenders charge the city more than its condition deserves.\n- **Leave out the second group,** and $18,000,000 of bonds is missing. A deficit of $9,000,000 turns into a net position of $9,000,000.\n\nEach mistake is large, and no one could spot it by looking at the total. Working through the four groups as a checklist is the simplest protection, because every item the funds leave out belongs to one of them.",
+          "followups": [
+            "Where are the reconciliations presented?",
+            "Which pension amounts besides the liability are recorded?",
+            "Why do transfers between governmental funds not appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-plain": 2,
-        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example": 2,
-        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters": 2
+        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example": 3,
+        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters": 3,
+        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "27df1a6ff482",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The General Fund counts spendable money. It never listed the equipment as something it owned, because the whole cost went out as spending the year it was bought. So when $30,000 comes in, the fund is simply $30,000 better off.\n\nThe government-wide statements did list the equipment, still valued at $20,000. Swapping a $20,000 machine for $30,000 of cash leaves the government only $10,000 better off.\n\nSame sale, same check. One statement asks how much cash arrived, the other how much richer the government became. The gap between the answers is the book value of the machine that left.",
-          "followups": [
-            "What if the equipment had been scrapped for nothing?",
-            "What if the proceeds were below book value?",
-            "Why is the sale not revenue in the General Fund?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps.v2",
-          "preset": "card-steps",
-          "text": "1. **Fund view:** the General Fund carries no equipment, so the $30,000 cash is an other financing source.\n2. **Book value:** $100,000 - $80,000 = $20,000.\n3. **Gain:** $30,000 - $20,000 = **$10,000** in the statement of activities.\n4. **Reconcile:** fund balances rose $30,000 but net position only $10,000, so subtract **$20,000**.\n\nSubtract the book value, not the gain.",
+          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two statements ask different questions about the same check.\n\n**The General Fund asks how much cash came in.** It never listed the equipment as an asset, because the whole cost was an expenditure in the year it was bought. There is no book value to compare with the price. The full $30,000 is an increase in spendable resources, reported as an other financing source rather than revenue.\n\n**The government-wide statements ask how much better off the government is.** They did list the equipment, at $100,000 - $80,000 = $20,000. The government gave up something carried at $20,000 and received $30,000, so it gained $10,000.\n\n**The reconciling item is the book value.** Fund balance went up by $30,000 and net position by $10,000. The difference is always the book value of what left, whether the sale produced a gain or a loss. Had the equipment sold for $12,000, the fund would report $12,000 and the statement of activities a loss of $8,000, and the difference would still be $20,000.\n\n**Scrapping is the extreme case.** With no proceeds, the fund reports nothing at all, and the book value is a loss government-wide.\n\nExam choices may include a $10,000 gain in the General Fund. A governmental fund does not report gains and losses on its capital assets. An enterprise fund would, because it uses the accrual basis and keeps its capital assets on its own books.",
           "followups": [
             "What would the worksheet entry look like?",
-            "How does a loss change the reconciling item?",
+            "Which other items are other financing sources?",
+            "How is the purchase of the equipment converted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps.v4",
+          "preset": "card-steps",
+          "text": "1. **General Fund.** The fund carries no equipment, so the whole price is an inflow: **$30,000** other financing source.\n2. **Book value.** Government-wide, the equipment is an asset at cost less accumulated depreciation: $100,000 - $80,000 = $20,000.\n3. **Gain.** Compare the proceeds with the book value: $30,000 - $20,000 = **$10,000** in the statement of activities.\n4. **Reconciling item.** Fund balances rose by $30,000 and net position by $10,000, so subtract $30,000 - $10,000 = **$20,000**.\n5. **Check.** The reconciling item equals the book value of the asset that left.\n\nAn easy mistake is to subtract the $10,000 gain instead of the $20,000 book value. That leaves $30,000 - $10,000 = $20,000 in the change in net position, twice the true gain. Another is to add the gain without removing the proceeds, which gives $40,000 and counts the same sale twice. The proceeds are replaced by the gain. They do not sit beside it.",
+          "followups": [
+            "What if the proceeds were only $15,000?",
+            "What if the equipment had been scrapped for nothing?",
             "What would an enterprise fund report for this sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters.v2",
+          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters.v3",
           "preset": "card-matters",
-          "text": "A one-time $30,000 sale can make a tight budget year look comfortable in the General Fund. The government-wide statements show that only $10,000 is gain, because a $20,000 asset was given up. Without that, a city selling trucks to pay bills would look as if it were improving.",
+          "text": "Selling an asset can make a weak budget look balanced, and only the government-wide view shows the cost.\n\nSuppose Bear City's General Fund is $500,000 short for the year. The city sells a parking lot for $500,000. The lot has a book value of $450,000, and it has been bringing in rent.\n\n- **In the General Fund,** the $500,000 other financing source closes the gap. Fund balance does not fall.\n- **Government-wide,** the city is better off by only $500,000 - $450,000 = $50,000 from the sale. The change in net position still shows that the year's costs were not covered.\n\nIf the reconciliation left the full proceeds in, net position would be overstated by $450,000, and both statements would tell residents that all was well. The council might promise no tax increase. Next year the same shortage returns, the lot is gone, and so is its rent.\n\nA bond investor who reads the reconciling line sees what happened. A large amount subtracted for the book value of assets sold means that the city turned property into spending money. It can do that only while it has property left to sell, and future residents are the ones who will do without it.",
           "followups": [
-            "What other items are other financing sources?",
+            "Why is the sale not revenue in the General Fund?",
             "What happens when an asset is retired without proceeds?",
-            "Can the city spend the proceeds on anything?"
+            "Where does the gain appear government-wide?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps": 2,
-        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters": 2
+        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps": 4,
+        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters": 3,
+        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "7f758931d2f5",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Start with fund balances, then ask what the funds left out. Something owned that is missing, such as a courthouse, gets added. Something owed that is missing, such as bonds, gets subtracted. Unavailable property taxes are added too: the funds defer them, but the government-wide statements count them as earned.",
+          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Start from fund balances and ask what the funds left out. If the missing item makes the government better off, add it. If it makes it worse off, subtract it.\n\n**Added:**\n\n- **Capital assets, net.** The funds charged them to expenditures when they were bought.\n- **Pension deferred outflows.** They relate to later years, and the funds do not report them.\n- **Unavailable property tax revenue.** The funds show the receivable but hold it in deferred inflows. Government-wide, it is already revenue.\n- **An internal service fund's net position,** if the fund serves governmental departments and its net position is positive.\n\n**Subtracted:**\n\n- **Bonds and any unamortized premium,** since the premium is part of the debt.\n- **Accrued interest,** which the funds ignore until it is due.\n- **Compensated absences and the net pension liability,** beyond any amounts that have matured.\n- **Pension deferred inflows.**\n\nThe property tax line is the one to study. It involves a deferred inflow, and deferred inflows sound like something to subtract. But the direction depends on who reports it. Here the **funds** report the deferred inflow, and it holds fund balance down. Removing it raises net position. A pension deferred inflow is reported only **government-wide**, so it lowers net position.\n\nThis reconciliation uses year-end balances. The other one, for the change in net position, uses the year's activity, so do not carry an amount from one to the other.",
           "followups": [
             "Are taxes collected in advance added too?",
-            "What about a bond premium?",
-            "How is an internal service fund treated here?"
+            "What if the bonds were issued at a discount?",
+            "Where does this reconciliation appear in the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-example.v1",
+          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-example.v2",
           "preset": "card-example",
-          "text": "Koala County's governmental funds report total fund balances of $3,000,000. The funds leave out:\n\n| Item | Effect |\n|---|---:|\n| Buildings and roads, net | +$8,000,000 |\n| Pension deferred outflows | +$400,000 |\n| Bonds payable | -$6,000,000 |\n| Accrued interest payable | -$100,000 |\n\nNet position of governmental activities is $3,000,000 + $8,000,000 + $400,000 - $6,000,000 - $100,000 = **$5,300,000**.\n\nThe first two make the county better off than its fund balances suggest, so they go up. The last two are debts that the funds never showed, so they go down.",
+          "text": "Koala County's governmental funds report total fund balances of $3,000,000. The funds leave out four items.\n\n| Item | Direction |\n|---|---:|\n| Buildings and roads, net | +$8,000,000 |\n| Pension deferred outflows | +$400,000 |\n| Bonds payable | -$6,000,000 |\n| Accrued interest payable | -$100,000 |\n\n1. **Add what makes the county better off:** $3,000,000 + $8,000,000 + $400,000 = $11,400,000.\n2. **Subtract what it owes:** $11,400,000 - $6,000,000 - $100,000 = **$5,300,000**, the net position of governmental activities.\n\n**Change one fact.** The funds also hold $200,000 of current-year property taxes in deferred inflows, because they will be collected too late to be available. Government-wide, that amount is already revenue, so add it: $5,300,000 + $200,000 = $5,500,000.\n\nIf the $200,000 were **next year's** taxes collected early, nothing would be added. They are a deferred inflow on both bases, so there is no difference to reconcile.",
           "followups": [
             "Where would the net pension liability go?",
-            "What if the county had unavailable taxes of $200,000?",
-            "Would the bonds change fund balance in any year?"
+            "What if the bonds had an unamortized premium?",
+            "How would an internal service fund change the total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters.v2",
+          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters.v3",
           "preset": "card-matters",
-          "text": "A sign error here is doubled. Subtract $150,000 of unavailable taxes that should be added, and net position is wrong by $300,000. Flip the sign on bonds and a county that owes millions seems to own them.\n\nThe reconciliation is also the page where a reader sees why the two halves of the report disagree. A resident may ask how the county can have $3,000,000 in its funds and yet a deficit in net position. The subtracted lines answer: the bonds, the pension liability, and the interest already owed. If the lines point the wrong way, that explanation is lost along with the total.",
+          "text": "A wrong sign does twice the damage of a missing line, and this schedule is where readers go to find out why two parts of the report disagree.\n\nSuppose Panda County has $1,500,000 of property taxes in deferred inflows because they were not available. The preparer sees \"deferred inflow\" and subtracts the amount.\n\n- It should have been added, so net position is wrong by $1,500,000 + $1,500,000 = $3,000,000.\n- The statement of net position was built correctly from the worksheet, so the schedule no longer agrees with it.\n- Someone under pressure to finish may force a balance by adjusting another line, and a second number is now wrong.\n\nReaders lose more than the total. Say that a resident asks how the county can have $3,000,000 in its funds and a deficit in net position. The subtracted lines are the answer: the bonds, the pension liability, and the interest that has built up. If the lines point the wrong way, the county cannot explain its own finances. A bond analyst who finds that the schedule does not add up will wonder what else is wrong and will ask for a higher rate, which taxpayers pay for as long as the bonds are outstanding.",
           "followups": [
-            "How does an internal service fund enter this reconciliation?",
-            "Where does this reconciliation appear in the report?",
-            "Which deferred inflows are not reconciling items?"
+            "Which deferred inflows are not reconciling items?",
+            "Why do the funds leave out capital assets?",
+            "What does the reconciliation of changes start from?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain": 2,
-        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters": 2
+        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-example": 2,
+        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters": 3,
+        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "46604abc60d3",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The funds say this government has $2,000,000 left. That is the cash-drawer view. Now widen it. The government also owns buildings and roads worth $9,000,000 on its books, and it owes $5,000,000 on bonds. Neither one shows in the funds.\n\nIt has also billed $150,000 of property taxes that will come in too late for the funds to count. Taxpayers already owe that money, so the wider view counts it now.\n\nOwn more, add. Owe more, subtract. Most of the $6,150,000 turns out to be tied up in buildings and roads, which cannot be spent.",
+          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fund balance is a narrow view, and each step widens it.\n\n**Fund balances, $2,000,000.** What the governmental funds hold in spendable resources, less the bills due soon.\n\n**Capital assets, $9,000,000.** The funds treated each purchase as money gone. Government-wide, roads and buildings are resources, carried at cost less accumulated depreciation. The word \"net\" matters here. The depreciation is already out, so it is not subtracted again.\n\n**Bonds, $5,000,000.** The funds report no long-term debt. When the bonds were sold, the proceeds even raised fund balance. Government-wide, they are owed.\n\n**Unavailable property taxes, $150,000.** The taxes were levied for this year, and taxpayers owe them, but the cash will arrive too late for the funds to count. The funds hold the amount in deferred inflows. The accrual basis has no such delay, so it is already revenue.\n\n**What the result means.** $6,150,000 is not money to spend. Most of it is $9,000,000 - $5,000,000 = $4,000,000 of roads and buildings, net of the debt, assuming that the bonds paid for capital assets.\n\n**What a real government would add.** Its list is longer: accrued interest, compensated absences, pension amounts, and internal service funds. An exam question gives only some of these. Use every item it gives, and decide on each one separately. A question may also include an item that needs no adjustment, such as taxes collected in advance for next year.",
           "followups": [
             "How much of this net position could be spent?",
-            "Which component of net position holds the capital assets?",
-            "What if there were accrued interest on the bonds?"
+            "What if there were accrued interest on the bonds?",
+            "How is the change in net position computed instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps.v1",
+          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with fund balances:** $2,000,000.\n2. **Add the capital assets, net,** which the funds charged to expenditures when they were bought: $2,000,000 + $9,000,000 = $11,000,000.\n3. **Subtract the bonds,** a long-term liability that the funds do not report: $11,000,000 - $5,000,000 = $6,000,000.\n4. **Add the unavailable property taxes.** The funds show the receivable with a deferred inflow against it, so it is not yet in fund balance: $6,000,000 + $150,000 = **$6,150,000**.\n\nCandidates often subtract the taxes because a deferred inflow sits with the liabilities. That gives $5,850,000. The conversion removes the deferred inflow and recognizes revenue, which raises net position.",
+          "text": "1. **Start with fund balances:** $2,000,000.\n2. **Add net capital assets.** The funds charged them to expenditures, so they are missing: $2,000,000 + $9,000,000 = $11,000,000.\n3. **Subtract the bonds.** They are a long-term liability that the funds do not report: $11,000,000 - $5,000,000 = $6,000,000.\n4. **Add the unavailable property taxes.** The funds show the receivable with an equal deferred inflow, so the amount is not in fund balance yet: $6,000,000 + $150,000 = **$6,150,000**.\n5. **Check.** Total additions of $9,150,000 less $5,000,000 is $4,150,000, and $2,000,000 + $4,150,000 = $6,150,000.\n\nAn easy mistake is to subtract the taxes, because a deferred inflow is listed near the liabilities. That gives $6,000,000 - $150,000 = $5,850,000, which is $300,000 too low. The conversion removes the deferred inflow and recognizes revenue, and that raises net position. Leaving the taxes out gives $6,000,000, which is wrong by $150,000.",
           "followups": [
             "What if the taxes were levied for next year?",
-            "Would accumulated depreciation be subtracted again?",
-            "How would an internal service fund change the total?"
+            "What if the bonds had a $200,000 unamortized premium?",
+            "How would a net pension liability change the total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two figures lead to different decisions. The $2,000,000 tells the council what it has for near-term spending. The $6,150,000 tells a bond investor whether the government owns more than it owes.\n\nMix them up and somebody overspends or overpays. A council that hears \"we have $6,150,000\" might approve a new program, though $4,000,000 of it is roads and buildings net of debt. An investor who sees only the $2,000,000 might demand a higher interest rate from a government that is in better shape than that suggests. Taxpayers cover the cost of either mistake.",
+          "text": "The $2,000,000 and the $6,150,000 are both right, and each is dangerous when used for the other's purpose.\n\n**Net position used as a budget.** Suppose the council hears \"we have $6,150,000\" and approves a $4,000,000 recreation program. Only about $2,000,000 is spendable, and some of that may be restricted. The rest is roads and buildings, which cannot pay a salary. Halfway through the year, the money runs out, and the council must cut services or borrow for operating costs.\n\n**Fund balance used to judge solvency.** An investor who sees $2,000,000 beside $5,000,000 of bonds may think that the government owes more than it has. The $9,000,000 of capital assets is missing from that picture. The investor demands a higher rate, and taxpayers pay it.\n\n**An error in the conversion itself** has the same kind of effect. If the bonds were forgotten, net position would read $11,150,000, and nothing on the statement would warn the reader that $5,000,000 has to be repaid from future taxes.\n\nThe reconciliation exists so that a reader can go from one number to the other and see each item that separates them. It lets a council member and an investor use the same report without misreading it.",
           "followups": [
-            "What is net investment in capital assets here?",
             "Why do the funds leave out capital assets?",
-            "How does unrestricted net position differ from fund balance?"
+            "Which other liabilities do the funds not report?",
+            "Why does accrued interest lower net position?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps": 3,
+        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-matters": 2,
+        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "1b4433a4c437",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Funds treat borrowing as money coming in and buying a building as money going out, and they ignore wear. To see whether the government is better off, add back the building and the debt repaid, since neither made it poorer. Remove the borrowing and subtract depreciation. The $400,000 increase becomes $200,000.",
-          "followups": [
-            "What if no bonds had been issued this year?",
-            "Why is principal paid not an expense?",
-            "Where would a bond premium fit in?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Start** with the net change in fund balances: $400,000.\n2. **Add the capital outlay.** It was an expenditure, but it bought an asset: $400,000 + $900,000 = $1,300,000.\n3. **Add the principal paid.** It was an expenditure, but it only reduced a liability: $1,300,000 + $250,000 = $1,550,000.\n4. **Subtract the bond proceeds.** They raised fund balance, but they are owed back: $1,550,000 - $1,000,000 = $550,000.\n5. **Subtract depreciation,** an expense the funds never record: $550,000 - $350,000 = **$200,000**.\n\nA common slip is to stop after step 4 because depreciation does not appear in the funds. That is exactly why it has to be subtracted here.",
+          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fund balance moves with money. Net position moves only when the government becomes better or worse off. Each item is an event that affects the two differently.\n\n**Capital outlay, +$900,000.** The money left the fund, but a building or a truck took its place. The fund's decrease is not an expense, so add it back.\n\n**Principal paid, +$250,000.** Money left, and the debt fell by the same amount. The government is no poorer, so add it back.\n\n**Bond proceeds, -$1,000,000.** Money arrived, and a debt of equal size came with it. The fund's increase is not revenue, so take it out.\n\n**Depreciation, -$350,000.** No money moved, so the funds are silent. But the assets wore out, and that is a cost of the year's services.\n\nThere are really two kinds of adjustment. The first three remove something the funds recorded that did not change net position. The last adds something that changed net position and that the funds did not record. Asking which kind you are looking at will give you the sign.\n\nEverything else that affected the funds, such as taxes collected and salaries paid, is already in the $400,000 and needs no adjustment.\n\nThis is the year's activity, so use this year's amounts. The balance of bonds outstanding, accumulated depreciation, and the total cost of capital assets belong in the other reconciliation, and exam questions may include them as extra facts.",
           "followups": [
             "How would a $20,000 increase in accrued interest change this?",
-            "How are the bonds shown in the statement of net position?",
+            "Where would a bond premium fit in?",
             "What if equipment had been sold during the year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A mayor could announce that the city \"finished the year $400,000 ahead\". It borrowed $1,000,000 to do it. Without the borrowing, fund balances would have fallen by $600,000.\n\nThe change in net position is not fooled by the loan. It asks whether this year's taxes and fees covered this year's cost of services, including the wear on roads and buildings. If the proceeds were left in, the city would look $1,000,000 better off, and future residents, who will repay the bonds, would be the last to hear about it. Leave out the capital outlay adjustment instead, and every year of building looks like a year of losses.",
+          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Start** with the net change in fund balances: $400,000.\n2. **Add the capital outlay.** It was an expenditure, but it bought an asset: $400,000 + $900,000 = $1,300,000.\n3. **Add the principal paid.** It was an expenditure, but it only reduced a liability: $1,300,000 + $250,000 = $1,550,000.\n4. **Subtract the bond proceeds.** They raised fund balance, but they must be repaid: $1,550,000 - $1,000,000 = $550,000.\n5. **Subtract depreciation.** It is an expense that the funds never record: $550,000 - $350,000 = **$200,000**.\n6. **Check in pairs.** Capital assets: $900,000 - $350,000 = +$550,000. Debt: $250,000 - $1,000,000 = -$750,000. Then $400,000 + $550,000 - $750,000 = $200,000.\n\nAn easy mistake is to stop after step 4, because depreciation does not appear anywhere in the funds. That gives $550,000, which is $350,000 too high. It is missing from the funds, and that is why it has to be subtracted here. Reversing all four signs is another slip, and it gives $600,000.",
           "followups": [
-            "What does a falling net position tell residents?",
-            "Why do the funds count bond proceeds at all?",
-            "How is premium amortization treated in this reconciliation?"
+            "What if no bonds had been issued this year?",
+            "Why is principal paid not an expense?",
+            "What worksheet entry goes with the bond proceeds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A growing fund balance can come from borrowing, and only this computation shows it.\n\nA mayor could announce that the city \"finished the year $400,000 ahead.\" It borrowed $1,000,000 along the way. Without the bonds, fund balances would have fallen by $600,000.\n\nSuppose the preparer forgets to remove the proceeds. The change in net position reads $1,200,000 instead of $200,000. Residents conclude that their taxes more than covered the year's services, and the council cuts the tax rate. The bonds still have to be repaid, with interest, by people who were told that the city had a surplus.\n\nThe opposite error hurts as well. If the $900,000 of capital outlay is not added back, the result is $200,000 - $900,000 = -$700,000. A city that is replacing its old fire stations seems to be losing money. Voters may block the next project, and the stations get older.\n\nThe $200,000 is the useful figure because it answers one question: did this year's taxes and fees cover this year's cost of services, including the wear on what the city owns? They did, with a little to spare. That is a much more modest claim than the mayor's, and it is the one that investors and residents can rely on.",
+          "followups": [
+            "Why do the funds count bond proceeds at all?",
+            "How is premium amortization treated in this reconciliation?",
+            "How does pension expense affect the change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain": 2,
-        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps": 3,
+        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-matters": 2,
+        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "fa1a6def7fa7",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "During the year, two bills grew that nobody had to pay yet. Interest built up on the bonds, and employees earned leave that they have not used. The funds record a cost only when it comes due, so they were silent about both.\n\nThe government is still $50,000 worse off, because it owes $50,000 more than it did a year ago. The wider statements charge that cost to the year in which it built up. Since the funds missed it, you subtract it.\n\nIt is like a credit card balance that rose during the month: your bank account has not moved, but you are poorer.",
+          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both liabilities grew during the year, and neither growth went through the funds.\n\n**Accrued interest.** A governmental fund reports interest when it is due. If the bonds pay interest once a year, in September, and the year ends in June, nine or ten months of interest have built up without an expenditure. The statement of activities charges the interest as it accrues. When the accrual is $10,000 higher at the end of the year than at the start, its interest expense is $10,000 more than the fund's expenditure.\n\n**Compensated absences.** The funds report only amounts that have matured, such as a payout owed to an employee who has left. The statement of activities charges leave as employees earn it. An increase of $40,000 in the liability means that $40,000 more was earned than was charged in the funds.\n\n**Why subtract.** Both raise expenses and lower the change in net position. The government owes $50,000 more than it did a year ago.\n\n**Why only the increase.** Last year's liability was charged to last year's expense. Using the ending balances would charge it again. Those balances belong in the other reconciliation, the one from fund balances to net position.\n\n**A decrease works the other way.** If a liability falls, the funds paid more than the year's expense, so the difference is added.\n\nClaims follow the same pattern. Pensions have the same idea but a different computation: contributions reported as expenditures less pension expense.",
           "followups": [
-            "What if accrued interest had gone down instead?",
-            "When do the funds report compensated absences?",
-            "Would an enterprise fund need this adjustment?"
+            "What is the worksheet entry for accrued interest?",
+            "Would an enterprise fund need this adjustment?",
+            "Why does premium amortization go the other way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps.v1",
+          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest.** The funds report interest when it is due. The statement of activities reports it as it accrues, so its expense is higher by the growth in the accrual: $10,000.\n2. **Compensated absences.** The funds report only the amounts that have matured, such as payouts due to employees who have left. The rest of what was earned is an added expense: $40,000.\n3. **Combine.** $10,000 + $40,000 = **$50,000**, subtracted from the net change in fund balances because both raise expenses.\n\nTwo slips are common. One is using the ending liabilities instead of the year's increases, which charges earlier years' costs again. The other is adding, as if a larger liability meant more resources.",
+          "text": "1. **Interest.** The funds report interest when it is due, and the statement of activities as it accrues. The accrual grew by $10,000, so expense government-wide is **$10,000** higher than the fund's expenditure.\n2. **Compensated absences.** The funds report only matured amounts. The liability grew by $40,000, so there is **$40,000** of expense that the funds never showed.\n3. **Combine.** $10,000 + $40,000 = $50,000 of additional expense.\n4. **Choose the sign.** Expenses lower the change in net position, and the net change in fund balances does not include these. **Subtract $50,000.**\n5. **Check with the balance sheet.** Liabilities rose by $50,000 and no asset rose with them, so net position must be $50,000 lower.\n\nAn easy mistake is to add the $50,000, on the idea that a cost not yet paid leaves more money in the fund. It does, but the reconciliation starts from the fund's number, which already leaves the cost out. Adding it puts the answer $50,000 + $50,000 = $100,000 too high.",
           "followups": [
+            "What if accrued interest had gone down by $10,000?",
             "How are the ending liabilities used in the other reconciliation?",
-            "What is the worksheet entry for accrued interest?",
             "How is pension expense handled in this reconciliation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters.v2",
+          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Unused leave is a favorite place for costs to hide. A city can hold down this year's spending by asking employees to save their vacation days, and its fund statements will look better for it. The bill arrives when those employees retire, and it is paid by taxpayers who never received their work.\n\nSubtracting the increase puts the cost in the year the work was done. Leave it out, and the change in net position is $40,000 too high, which might be read as proof that taxes are covering the cost of services when they are falling a little short each year.",
+          "text": "A cost that nobody has to pay yet is easy to pass along to later taxpayers. These adjustments charge it to the year in which it arose.\n\nSuppose Grizzly City asks its employees to save their vacation days, so that it can avoid paying for overtime cover. Unused leave grows by $600,000. In the funds, spending is down, and the year looks like a success.\n\n- **With the adjustment,** the statement of activities includes the $600,000 as an expense. Residents see that the services cost as much as ever.\n- **Without it,** the change in net position is $600,000 too high. If it reads +$450,000, the true figure is $450,000 - $600,000 = -$150,000. Taxes are not covering costs, and nobody is told.\n\nThe council, pleased with the result, repeats the plan for three more years. Then a group of long-serving employees retires. The payouts come due in a single budget, and taxpayers who never received those employees' work have to pay for it, or do without other services.\n\nAccrued interest is smaller but works the same way. A city that issues bonds shortly before year-end can report almost no interest in its funds while the cost is already running. The adjustment keeps the first year from looking better than the ones that follow.",
           "followups": [
-            "How is the compensated absences liability measured?",
-            "Which statement shows the full liability?",
-            "Do claims and judgments work the same way?"
+            "Which statement shows the full compensated absences liability?",
+            "When do the funds report compensated absences?",
+            "Which other long-term obligations need an adjustment?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters": 2
+        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps": 3,
+        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters": 3,
+        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "1a0621e2fc8f",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-plain.v1",
-          "preset": "card-plain",
-          "text": "When a governmental fund buys a building, it records money spent, the same way it records salaries. The wider statements see it differently: the money is not gone, it has turned into a building.\n\nThe worksheet entry corrects the record. It wipes out the spending and puts the building on the books. The credit to expenditures can look odd, but it is just an eraser for something the fund wrote down.\n\nThe building does lose value as it is used. That cost was never in the funds, so it needs an entry of its own.",
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The fund recorded money spent. The government-wide statements need an asset. The entry replaces one with the other.\n\n**The credit removes the expenditure.** Capital outlay sits in the fund's statement as a use of resources. Government-wide, no resource was used up. Cash became a building, so the expenditure must go. Crediting an expenditure account can look odd, but it only takes out a debit that the fund put in.\n\n**The debit sets up the asset** at the amount spent, $700,000.\n\n**Depreciation is separate.** The building will wear out, and that is a real cost of the year's services. The funds never report depreciation, so there is nothing to replace. A second entry adds the expense and the accumulated depreciation. Land needs no such entry, because it is not depreciated.\n\n**The entry is on the worksheet only.** The fund's own books keep the expenditure, and the fund statements do not change. That is why the conversion starts from fund amounts again next year. The asset must then be brought in as an opening balance, since the funds still will not show it.\n\n**Effect on the reconciliation.** The $700,000 is added back to the net change in fund balances, and depreciation is subtracted.\n\nA donated asset is different. The fund recorded nothing, so no expenditure can be removed. The credit goes to capital grants and contributions, and the amount is the asset's acquisition value.",
           "followups": [
             "What is the entry for depreciation expense?",
-            "Is this entry posted to the fund's own books?",
-            "How does it affect the change in net position?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-example.v1",
-          "preset": "card-example",
-          "text": "Polar City's capital projects fund spends $2,400,000 on a library, finished on the first day of the fiscal year, with a 40-year life. The worksheet needs two entries. The first turns the spending into an asset:\n\n```journal\nDr. Capital Assets[a] 2,400,000\nCr. Expenditures (Capital Outlay)[xp] 2,400,000\n```\n\nThe second records the year's use, $2,400,000 ÷ 40 = $60,000:\n\n```journal\nDr. Depreciation Expense[x] 60,000\nCr. Accumulated Depreciation[ca] 60,000\n```\n\nTogether they add $2,400,000 - $60,000 = **$2,340,000** when the net change in fund balances is reconciled to the change in net position.",
-          "followups": [
-            "What if the library had been donated instead?",
-            "How are the bonds that paid for it converted?",
-            "What appears in next year's worksheet?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Leave out this entry and the statement of activities charges the whole $700,000 to one year. That year's services look wildly expensive, and the years that use the asset look free. A resident comparing the cost of police protection across years would see a jump that comes only from buying cars.\n\nThe statement of net position suffers too: the government would report bonds but not the buildings they paid for. And if someone capitalizes the outlay but forgets depreciation, the error flips. Costs look too low every year, and a council may set taxes that never cover the wear on what it owns.",
-          "followups": [
             "What happens on the worksheet when an asset is retired?",
-            "Is repair spending capitalized as well?",
-            "Does fund balance change because of this entry?"
+            "Which entry handles the bonds that paid for the outlay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar City's capital projects fund spends $2,400,000 on a library, finished on the first day of the fiscal year. The library has a 40-year life.\n\n**First entry.** Turn the spending into an asset:\n\n```journal\nDr. Capital Assets[a] 2,400,000\nCr. Expenditures (Capital Outlay)[xp] 2,400,000\n```\n\n**Second entry.** Record the year's use, $2,400,000 ÷ 40 = $60,000:\n\n```journal\nDr. Depreciation Expense[x] 60,000\nCr. Accumulated Depreciation[ca] 60,000\n```\n\nTogether they add $2,400,000 - $60,000 = **$2,340,000** when the net change in fund balances is reconciled to the change in net position.\n\n**Change one fact.** A developer gives the city the library, with an acquisition value of $2,400,000. The fund has no expenditure to remove, so the credit in the first entry is to revenue, Capital Grants and Contributions. The second entry is the same, and so is the $2,340,000 added in the reconciliation. The difference is in the funds. In the first case, fund balance fell by $2,400,000, and here it did not move, so the city ends up better off by $2,340,000.",
+          "followups": [
+            "What appears in next year's worksheet for the library?",
+            "What if the developer's cost were $2,000,000?",
+            "How are bonds issued to build a library converted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Without this entry, the year of a purchase looks terrible and the years of use look free.\n\nSuppose Kodiak City spends $12,000,000 on a bridge with a 50-year life. It forgets the entry.\n\n- **Statement of activities.** The whole $12,000,000 is charged to transportation in one year. The right charge is depreciation, $12,000,000 ÷ 50 = $240,000 a year.\n- **Statement of net position.** If the city sold bonds to pay for the bridge, the bonds are there and the bridge is not. Net position is about $12,000,000 too low.\n\nA resident who compares transportation costs with those of the next city sees waste where there is only a new bridge. A lender sees debt with nothing behind it.\n\nThe error can also be half made. If someone capitalizes the outlay but forgets the depreciation, transportation looks $240,000 too cheap every year. The council sets taxes that never cover the wear on the bridge. Fifty years later the bridge has to be replaced, and the people living there then must pay for all of it, because no one was told what its use was costing.\n\nBoth entries together spread the cost over the residents who drive across it.",
+          "followups": [
+            "Does fund balance change because of this entry?",
+            "Which reconciliation includes capital outlay?",
+            "How are donated capital assets measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-example": 2,
+        "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-matters": 2,
+        "bar-deriving-government-wide-financial-statements.worksheet-capital-outlay.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "9288be871d84",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Paying back a loan leaves you with less cash but also less debt, so you are no poorer. A debt service fund sees only the first half. It never showed the bonds as a liability, so all it can record is $300,000 going out.\n\nThe government-wide statements do show the bonds. There, the payment should shrink the debt and should not count as a cost. The worksheet entry makes that swap: erase the spending, lower the bonds.\n\nInterest is another matter. It is the price of borrowing, so it stays a cost on both sets of statements.",
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Repaying a loan leaves the government with less cash and less debt. It is no poorer. The fund's record shows only the first half.\n\n**What the fund did.** The debt service fund does not list the bonds as a liability, so it had nothing to reduce. It reported $300,000 of expenditures, because $300,000 of spendable resources went out.\n\n**What the entry does.** The credit removes the expenditure, so that no cost appears in the statement of activities. The debit lowers Bonds Payable, which the government-wide statements do carry.\n\n**What it leaves alone.** Interest is the price of using the money, and it is a cost on both bases. The fund's interest expenditure stays and becomes interest expense, adjusted for any change in accrued interest and for the amortization of a premium or discount. Exam questions may give one debt service total, so split it before you start.\n\n**Its mirror image.** When bonds are issued, the fund reports an other financing source. The worksheet debits that source and credits Bonds Payable. Issuance and repayment are both changes in a liability, and neither is revenue or expense.\n\n**Effect on the reconciliation.** Principal paid is added back to the net change in fund balances. In the other reconciliation, the lower bonds payable balance is subtracted.\n\nThe wrong choice to watch for debits an expense. That would treat repayment as a cost and leave the debt on the books.",
           "followups": [
             "How is the interest payment converted?",
-            "What entry was made when the bonds were issued?",
-            "Does this raise or lower the change in net position?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak County's debt service fund pays $500,000 of principal and $120,000 of interest on its bonds, both due during the year. The fund reports $620,000 of expenditures. The worksheet touches only the principal:\n\n```journal\nDr. Bonds Payable[l] 500,000\nCr. Expenditures (Debt Service, Principal)[xp] 500,000\n```\n\nThe $120,000 of interest stays as an expense in the statement of activities, adjusted only for any change in accrued interest. If fund balances fell by $620,000 because of these payments, net position falls by just $620,000 - $500,000 = **$120,000**.",
-          "followups": [
-            "What if accrued interest rose by $15,000?",
-            "How would amortizing a premium change interest expense?",
-            "What if the bonds belonged to an enterprise fund?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Without this entry, two errors appear at once. Expenses in the statement of activities are $300,000 too high, so services seem to cost more than they do. And bonds payable stays $300,000 too high, so the government seems to owe money it has already repaid.\n\nBoth make a careful government look worse than it is. A county that pays down debt quickly would report bigger \"costs\" than one that lets its debt ride, and a lender comparing the two could favor the wrong one. The entry makes repayment show up as what it is: a smaller debt.",
-          "followups": [
-            "Which reconciliation includes principal payments?",
             "How is a bond premium handled on the worksheet?",
             "Why do governmental funds leave out bonds payable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak County's debt service fund pays $500,000 of principal and $120,000 of interest on its bonds, both due during the year. It reports $500,000 + $120,000 = $620,000 of expenditures.\n\n1. **Principal.** Replace the expenditure with a smaller liability:\n\n```journal\nDr. Bonds Payable[l] 500,000\nCr. Expenditures (Debt Service, Principal)[xp] 500,000\n```\n\n2. **Interest.** The $120,000 remains a cost in the statement of activities.\n3. **Effect.** These payments lowered fund balances by $620,000. Net position falls by only $620,000 - $500,000 = **$120,000**.\n\n**Change one fact.** Accrued interest was $15,000 higher at year-end than at the start. The principal entry is the same. A second entry debits Interest Expense and credits Accrued Interest Payable for $15,000, so interest expense is $135,000, and net position falls by $135,000. The reconciliation adds $500,000 for the principal and subtracts $15,000 for the interest.",
+          "followups": [
+            "How would amortizing a premium change interest expense?",
+            "What entry was made when the bonds were issued?",
+            "What if the bonds belonged to an enterprise fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Leaving this entry out makes a government look worse for paying what it owes, and two statements go wrong at once.\n\nSuppose Sloth City and Cub City provide the same services at the same cost, $20,000,000 a year. Sloth City repays $3,000,000 of bonds this year. Cub City repays nothing. Neither makes the principal entry.\n\n- **Statement of activities.** Sloth City reports expenses of $23,000,000 and Cub City $20,000,000. Sloth City looks 15% more expensive.\n- **Statement of net position.** Sloth City still lists the $3,000,000 it has repaid, so its debt looks no lower than before.\n\nA lender comparing the two prefers Cub City, the one that is not reducing its debt. Residents of Sloth City complain about costs, and its council may decide that repaying debt is not worth the criticism.\n\nWith the entry, both cities report $20,000,000 of expenses, and Sloth City's liability is $3,000,000 lower. The repayment shows up as what it was.\n\nThe entry matters for the reconciliation too. If the $3,000,000 is not added back, the schedule will not reach the change in net position, and the preparer has to hunt for the gap.",
+          "followups": [
+            "Which reconciliation includes principal payments?",
+            "Why is interest a cost on both bases?",
+            "How is a new bond issue shown in each statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-example": 2,
+        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-matters": 2,
+        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-detail": 2
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "decdd1d35f22",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some taxpayers pay late. The General Fund counts tax money only if it arrives soon enough to pay this year's bills, so late taxes wait in a holding account called deferred inflows.\n\nThe wider statements do not ask when the cash will come. The taxes were levied for this year, so they are this year's revenue. The entry empties the holding account of this year's $45,000 increase and calls it revenue.\n\nOnly the increase is used, because the amount already waiting at the start of the year was counted as revenue in the wider statements last year.",
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some taxpayers pay late. The two sets of statements disagree about when their taxes count.\n\n**In the General Fund,** revenue must be measurable **and** available, meaning that it will be collected soon enough to pay this year's bills. Taxes that will come in later are recorded as a receivable with a deferred inflow against it. They add nothing to fund balance.\n\n**Government-wide,** there is no availability test. Property taxes are revenue of the period for which they are levied. If this year's levy is unpaid at year-end, it is still this year's revenue, less an allowance for what will not be collected.\n\n**The entry** empties the deferred inflow and recognizes the revenue. The receivable needs no entry, because both sets of statements already show it.\n\n**Why only the increase.** The deferred inflow at the start of the year was recognized government-wide in an earlier year. When those taxes are collected this year, the fund reports revenue and the statement of activities must not report it again. Using the net increase takes care of both effects at once. If the balance had fallen, the entry would reverse, and the amount would be subtracted.\n\n**The trap is the other kind of deferred inflow.** Taxes for next year that were collected early are deferred on both bases, because the period they are levied for has not begun. They get no entry. Read what the deferred inflow is for before you convert it.",
           "followups": [
             "What if unavailable taxes had fallen this year?",
-            "How soon must taxes be collected to be available?",
-            "What about taxes collected in advance for next year?"
+            "Do grants create unavailable revenue too?",
+            "Is this a reconciling item in both reconciliations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-example.v1",
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-example.v2",
           "preset": "card-example",
-          "text": "Panda City's General Fund had $80,000 of unavailable property taxes at the start of the year and has $110,000 at the end. The increase is $110,000 - $80,000 = $30,000:\n\n```journal\nDr. Deferred Inflows of Resources (Unavailable Revenue)[di] 30,000\nCr. Property Tax Revenue[r] 30,000\n```\n\nThe $30,000 is added in reconciling the **change** in fund balances to the change in net position. The other reconciliation, which works from year-end balances, adds the full $110,000, because all of it is missing from fund balance at that date.",
+          "text": "Panda City's General Fund had $80,000 of unavailable property taxes at the start of the year and has $110,000 at the end.\n\n1. **Find the increase:** $110,000 - $80,000 = $30,000.\n2. **Make the entry:**\n\n```journal\nDr. Deferred Inflows of Resources (Unavailable Revenue)[di] 30,000\nCr. Property Tax Revenue[r] 30,000\n```\n\n3. **Reconcile the change.** Add **$30,000** in going from the net change in fund balances to the change in net position.\n4. **Reconcile the balances.** Add the full **$110,000** in going from fund balances to net position, because all of it is missing from fund balance at that date.\n\n**Change one fact.** The balance fell to $65,000. The fund collected more old taxes than it deferred new ones, and it reported $80,000 - $65,000 = $15,000 of revenue that the statement of activities had already counted. Reverse the entry for $15,000 and subtract it in the first reconciliation. The second still adds the balance, now $65,000.",
           "followups": [
             "Why are the two reconciling amounts different?",
-            "What if some of the taxes will never be collected?",
-            "Do grants create unavailable revenue too?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The funds are cautious about slow taxes for a good reason: money that arrives next spring cannot pay this month's salaries. But if the government-wide statements copied that caution, a city would seem to raise less than its levy in any year when payments came in slowly, and to raise more the next.\n\nA reader asking whether this year's taxes covered this year's services would get an answer that depends on the mail. Forget the adjustment and revenue is $45,000 too low. Post it from the ending balance instead of the increase, and last year's taxes are counted twice.",
-          "followups": [
-            "Which other revenues can be unavailable?",
-            "Is this a reconciling item in both reconciliations?",
+            "How would next year's taxes, collected early, be treated?",
             "Do both sets of statements show the receivable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The funds are careful about slow taxes for a good reason: money that arrives next spring cannot pay this month's salaries. The government-wide statements ask another question, whether this year's taxes covered this year's services, and the answer should not depend on how fast the mail comes.\n\nSuppose Bear City levies $10,000,000 a year. In a recession, $900,000 of this year's levy will be paid late, and nothing was late before. The General Fund reports $9,100,000.\n\n- **With the entry,** the statement of activities reports the full $10,000,000 (assuming that all of it will be collected).\n- **Without it,** revenue is $900,000 too low this year. Next year, when the late taxes arrive, it is $900,000 too high.\n\nA council reading the wrong figures would see a sudden loss of tax revenue and might raise the rate, only to see an equally false jump the year after.\n\nThe other mistake is to post the ending balance each year instead of the increase. If $900,000 is late every year, the true adjustment after the first year is zero. Posting $900,000 again counts last year's taxes twice, and each year's change in net position is overstated by that amount.",
+          "followups": [
+            "How soon must taxes be collected to be available?",
+            "What about grants whose cash arrives late?",
+            "Which deferred inflows stay in the statement of net position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-example": 2,
+        "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-matters": 2,
+        "bar-deriving-government-wide-financial-statements.worksheet-unavailable-revenue.card-detail": 1
       }
     },
     {
@@ -429,37 +438,37 @@
       "hash": "90dba5b58a24",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A city garage that repairs police cars moves money within the same government. So for the government-wide view, bring the garage in with governmental activities, remove the internal bills so the cost is not counted twice, and give any profit or loss back to the departments that paid. What remains is the true cost of the repairs.",
+          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An internal service fund, such as a garage or a computer center, sells services to other parts of the same government. Seen from outside, those sales are not real transactions. The three adjustments make the government look like one organization.\n\n1. **Add.** The fund's assets and liabilities join governmental activities. In the fund statements, it is a proprietary fund, on the accrual basis. Government-wide, it is placed by the customers it serves, and most internal service funds mainly serve governmental departments. Because it is already on the accrual basis, its capital assets and debt need no conversion.\n2. **Eliminate.** The departments recorded the billings as expenditures, and the fund recorded them as revenue. The fund's own salaries, parts, and depreciation are also expenses. Without the elimination, one repair is counted twice: once as the garage's cost and once as the police department's.\n3. **Allocate.** If the billings were higher than the cost, the departments' expenses contain a profit that the government made from itself. The profit is returned to the functions in proportion to what each was billed. A loss is charged to them in the same way.\n\nWhat remains is the fund's actual cost, spread over the functions that used it.\n\nIn the reconciliations, the fund takes one line each: its **net position** in the first, and its **net revenue** in the second.\n\nThe exam trap is step 1. \"Proprietary\" suggests business-type activities, but that column would be right only for a fund that mainly serves enterprise funds.",
           "followups": [
-            "Where is the fund reported in the fund statements?",
-            "What if the garage mainly serves an enterprise fund?",
+            "What if part of the billings went to the water utility?",
+            "Is the profit still shown in the proprietary fund statements?",
             "Which expenses remain after the elimination?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-example.v1",
+          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City's garage bills the police $60,000 and streets $40,000 for the year. Its actual costs are $90,000, so it earns $100,000 - $90,000 = $10,000.\n\n1. **Add** the garage's assets and liabilities to governmental activities.\n2. **Eliminate** the $100,000 of billings from both sides.\n3. **Allocate** the $10,000 profit back in proportion to the billings: 60% × $10,000 = $6,000 to police and 40% × $10,000 = $4,000 to streets.\n\nPolice expense becomes $60,000 - $6,000 = $54,000, and streets $40,000 - $4,000 = $36,000. The total, **$90,000**, is exactly what the garage spent.",
+          "text": "Bear City's garage bills the police $60,000 and streets $40,000 for the year. Its actual costs are $90,000, so it earns $100,000 - $90,000 = $10,000.\n\n1. **Add** the garage's assets and liabilities to governmental activities.\n2. **Eliminate** the $100,000 of billings: the garage's revenue and the departments' charges.\n3. **Allocate** the $10,000 profit in proportion to the billings.\n   - Police: 60% × $10,000 = $6,000.\n   - Streets: 40% × $10,000 = $4,000.\n\nEach function ends up with its share of the real cost. Police: $60,000 - $6,000 = $54,000. Streets: $40,000 - $4,000 = $36,000. The total, $54,000 + $36,000 = **$90,000**, is exactly what the garage spent.\n\n**Change one fact.** The garage's costs are $115,000, so it loses $15,000. The departments were charged too little, and the loss is added: police $60,000 + $9,000 = $69,000 and streets $40,000 + $6,000 = $46,000, a total of $115,000. Actual cost is again what remains.",
           "followups": [
-            "What if the garage had lost $10,000?",
-            "What if part of the billings went to the water utility?",
-            "How does the garage affect the balance sheet reconciliation?"
+            "What is the look-back adjustment?",
+            "How does the garage affect the balance sheet reconciliation?",
+            "Does the garage refund cash to the departments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters.v2",
+          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each step stops a different distortion. Take a garage that bills city departments. Leave out its assets, and its lifts, parts, and cash vanish from the city's balance sheet. Leave in the billings, and each repair is reported twice, once as the garage's costs and again as the police department's.\n\nThe allocation protects the cost of each service. A garage that overcharges could make police protection look expensive while the garage itself shows a profit. A council might then cut patrols or hire an outside garage, when the only problem was the price the city was charging itself.",
+          "text": "Each step stops a different distortion, and together they keep a government from fooling itself about what its services cost.\n\nSuppose Koala City's computer center bills departments $5,000,000 for work that cost $4,000,000.\n\n- **If its assets are left out,** servers, cash, and any debt of the center vanish from the statement of net position.\n- **If the billings are not eliminated,** the city reports the center's $4,000,000 of costs and the departments' $5,000,000 of charges. Expenses are $9,000,000 for work that cost $4,000,000, with $5,000,000 of revenue that no outsider paid.\n- **If the $1,000,000 profit is not allocated,** the departments' costs stay $1,000,000 too high.\n\nThe last one leads to bad decisions. The library is told that its computing costs $500,000, when the real cost was $400,000. An outside company offers to do the work for $450,000. The library switches, thinking that it saves $50,000. The center's costs hardly change, so the city as a whole now pays the outside company on top of the staff and servers it already has.\n\nTaxpayers cover the difference. The real problem was only the price that one part of the city charged another.",
           "followups": [
-            "Why is it a proprietary fund if it serves governmental departments?",
-            "What is the look-back adjustment?",
-            "Does the reconciliation show the fund on one line?"
+            "What if the center had lost money instead?",
+            "Why is it a proprietary fund if it serves departments?",
+            "How does the reconciliation show the fund?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -467,8 +476,9 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain": 2,
-        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters": 2
+        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-example": 2,
+        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters": 3,
+        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "b1410050d99d",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The internal service fund is supposed to charge departments what its services cost. It ended the year $50,000 ahead, so it charged too much.\n\nFrom the government's point of view, that profit is not real: one part of the city took it from another. So you look back over the year and return the extra to the departments that paid it. Public safety paid 70% of the bills, so it gets 70% of the extra back, and parks gets the rest.\n\n\"Getting it back\" means that each function's reported expenses go down, not that cash changes hands.",
+          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An internal service fund is meant to charge departments what its services cost. At year-end, the government looks back to see whether it did.\n\n**A $50,000 profit means that it charged too much.** The extra is sitting inside the expenses of public safety and parks. From the point of view of the whole government, nobody earned anything. One part took $50,000 from another. So the expenses are cut back until they equal cost.\n\n**The split follows the billings.** Each function overpaid in proportion to what it was billed. Public safety received 70% of the bills, so it takes 70% of the correction, and parks takes 30%. Headcount, budgets, and the size of each department do not matter.\n\n**No cash changes hands.** The adjustment is made in the conversion to the government-wide statements. The internal service fund keeps its $50,000 profit in the proprietary fund statements, and the departments' expenditures in the governmental funds stay as they were.\n\n**A loss reverses the direction.** The departments paid less than the services cost, so their expenses go up by the same shares.\n\n**How it fits with the other steps.** The billings themselves are eliminated first, as revenue of the fund and charges to the departments. The look-back then makes sure that what is left in each function is its share of the actual cost.\n\nIf a question also includes billings to an enterprise fund, that share of the profit or loss does not belong to the governmental functions, so work out the percentages on all the billings.",
           "followups": [
-            "Does the fund itself refund any cash?",
-            "What happens to each function if there is a loss?",
-            "Why is the split based on billings?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Read the sign.** A $50,000 profit means that the departments were billed $50,000 more than the services cost, so expenses must come down.\n2. **Public safety's share:** 70% × $50,000 = **$35,000** less expense.\n3. **Parks' share:** 30% × $50,000 = **$15,000** less expense.\n4. **Check the total:** $35,000 + $15,000 = $50,000, the whole profit.\n\nThe usual slip is the direction. Profit sounds like something to add, but here it is an overcharge sitting inside the functions' expenses, so it comes out. A $50,000 loss would add the same amounts, because the departments would have paid less than the services cost.",
-          "followups": [
-            "What if billings to an enterprise fund were included?",
+            "Which step comes before this allocation?",
             "How does this affect the change in net position?",
-            "Which step comes before this allocation?"
+            "Where is the fund's own net position reported government-wide?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters.v2",
-          "preset": "card-matters",
-          "text": "The statement of activities is built to show what each service costs. If overcharges stay in, public safety's cost is $35,000 too high, and a citizen comparing it with a neighboring city's would be comparing prices the city invented for itself.\n\nLosses are the more dangerous case. An internal service fund that undercharges makes every department look cheap while its own deficit grows. The adjustment pushes that shortfall back to the functions that benefited, so the council sees the true cost of police and parks before the internal service fund runs out of cash and needs a rescue from the General Fund.",
+          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Read the sign.** A $50,000 profit means that the departments were billed $50,000 more than the services cost. Their expenses are too high and must come down.\n2. **Public safety.** It received 70% of the billings: 70% × $50,000 = **$35,000** less expense.\n3. **Parks.** It received 30%: 30% × $50,000 = **$15,000** less expense.\n4. **Check the total.** $35,000 + $15,000 = $50,000, the whole profit, so no overcharge is left.\n\nAn easy mistake is the direction. Profit sounds like something to add, and a candidate raises public safety's expenses by $35,000. That leaves them $35,000 + $35,000 = $70,000 too high, because the overcharge was already in there once.\n\nA second mistake is to split the profit evenly, $25,000 each. The functions did not use the service evenly, so public safety would keep $10,000 of overcharge, and parks would be $10,000 below its real cost.\n\nWith a $50,000 loss, the amounts are the same and the signs reverse.",
           "followups": [
-            "Where is the fund's own net position reported government-wide?",
-            "Is the profit still shown in the proprietary fund statements?",
-            "How are the internal billings themselves removed?"
+            "What if the fund had lost $20,000?",
+            "What if a third department had been billed?",
+            "Does the fund itself refund any cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The statement of activities is meant to show what each service costs. Without the look-back, it shows what one part of the government chose to charge another.\n\n**Overcharges.** Suppose Panda City's garage makes a $300,000 profit, and 80% of its billings go to the police. Police costs are 80% × $300,000 = $240,000 too high. A newspaper compares them with a neighboring city's and reports that Panda City overspends. The council cuts patrols to answer a complaint about a price that the city set for itself.\n\n**Undercharges** are more dangerous, because everyone is happy with them. Suppose the garage charges $2,000,000 a year for work that costs $2,400,000. Every department looks cheap, and the garage's losses pile up in a fund that few people read.\n\n- Reported costs are $400,000 a year too low.\n- After three years, the garage has lost $1,200,000 and is out of cash.\n- The General Fund has to rescue it, in a year when nobody planned for it.\n\nWith the adjustment, the $400,000 appears in the costs of police, streets, and parks every year. The council sees that these services cost more than the departments' budgets say, and it can raise the garage's prices or cut its costs while the problem is still small.",
+          "followups": [
+            "Why is the split based on billings?",
+            "How are the internal billings themselves removed?",
+            "Is the profit still shown in the fund statements?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters": 2
+        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps": 3,
+        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters": 3,
+        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-detail": 1
       }
     }
   ]

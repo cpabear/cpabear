@@ -3,16 +3,16 @@
   "hash": "50821fafca9d",
   "answers": [
     {
-      "id": "MCQ-REG-01136.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01136.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $7,650. Starting in 2026, a gambler deducts the lesser of 90% of wagering losses or the year's winnings, and only as an itemized deduction.\n\n**$7,200.** This takes 90% of the $8,000 of winnings. The 90% applies to the losses. Winnings are only the cap.\n\n**$7,650.** This is the answer: 90% × $8,500 of losses. That is below the $8,000 of winnings, so the cap does not matter.\n\n**$8,000.** This deducts losses up to winnings, the whole rule through 2025. Now losses are cut to 90% first.\n\n**$8,500.** This deducts every dollar lost. The deduction cannot exceed winnings, and only 90% of losses count.",
+      "text": "The answer is $7,650. Starting in 2026, a gambler deducts the lesser of 90% of wagering losses or the year's gambling winnings, and only as an itemized deduction.\n\n**$7,200.** This takes 90% of the $8,000 of winnings. The 90% applies to the losses: 90% × $8,500. Winnings are the cap, not the base.\n\n**$7,650.** This is the answer. Ninety percent of $8,500 of losses is $7,650, and that is less than the $8,000 of winnings, so the cap does not bind.\n\n**$8,000.** This deducts losses up to winnings, which was the whole rule through 2025. Since 2026 the losses are first cut to 90% and only then compared with winnings. Here 90% of the losses falls below the cap, so the cut matters.\n\n**$8,500.** This deducts every dollar lost. Even before 2026, gambling losses were deductible only up to the year's winnings, and now only 90% of them count.\n\n| Step | Amount |\n|---|--:|\n| Wagering losses | $8,500 |\n| 90% of losses | $7,650 |\n| Cap: gambling winnings | $8,000 |\n| Deduction (the lesser) | $7,650 |\n\nThe result: Hoyt reports $8,000 of winnings and deducts $7,650, so $350 of gambling income is taxed even though he lost $500 for the year. The $850 of losses he cannot deduct is gone; it does not carry to another year. His $60,000 of wages does not affect the computation.",
       "followups": [
         "What if Hoyt had taken the standard deduction?",
         "What if his losses had been $12,000?",
         "Does the 90% rule apply to professional gamblers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01136.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01136.mcq-steps.v1",
+      "id": "MCQ-REG-01136.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Include winnings in income.** The $8,000 goes into gross income in full.\n2. **Confirm he itemizes.** Gambling losses are deductible only as an itemized deduction, and Hoyt itemizes.\n3. **Take 90% of the losses.** 90% × $8,500 = $7,650.\n4. **Apply the winnings cap.** The lesser of $7,650 or $8,000 is $7,650.\n5. **Check the net effect.** $8,000 of winnings - $7,650 of deduction = $350 of taxable gambling income. The other $850 of losses is lost for good.\n\nHoyt deducts $7,650. On the exam, cut the losses to 90% first, then cap the result at winnings.",
+      "text": "1. **Winnings.** All $8,000 goes into gross income. Hoyt may not report only the net result for the year.\n2. **Where the losses go.** Gambling losses are deductible only as an itemized deduction, and Hoyt itemizes.\n3. **90% limit.** Starting in 2026, only 90% of the losses can be deducted: 90% × $8,500 = $7,650.\n4. **Winnings cap.** The deduction also may not exceed the year's winnings. The lesser of $7,650 or $8,000 is **$7,650**.\n5. **Wages.** The $60,000 stays out, because the cap looks only at gambling winnings.\n6. **Result.** $8,000 - $7,650 = $350 of his gambling is taxed, although he lost $500 on the year. The $850 he cannot deduct does not carry to another year.\n\nThe most common slip is to use the rule through 2025, losses up to winnings, which gives $8,000. Another is to take 90% of the winnings instead of the losses, which gives $7,200.",
       "followups": [
         "What if his losses were $9,500?",
-        "How much of his gambling income ends up taxed?",
+        "What if Hoyt took the standard deduction instead?",
         "Does the loss deduction reduce Hoyt's AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01136.mcq-explain-choices": 2,
+    "MCQ-REG-01136.mcq-explain-choices": 3,
     "MCQ-REG-01136.mcq-concept": 1,
-    "MCQ-REG-01136.mcq-steps": 1
+    "MCQ-REG-01136.mcq-steps": 2
   }
 }

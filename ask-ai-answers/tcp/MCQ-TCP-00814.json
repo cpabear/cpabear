@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00814.mcq-concept.v3",
+      "id": "MCQ-TCP-00814.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "§1239 applies to a sale at a gain of property the buyer can depreciate, between related persons: a person and a more-than-50% controlled entity, two entities controlled by one person, a taxpayer and a trust benefiting them or a spouse, or an executor and an estate beneficiary.\n\n| Ellis's sale | Missing piece |\n|---|---|\n| Rental building to sister | Direct sibling sales are not covered |\n| Land to wholly owned corporation | Land is not depreciable |\n| Warehouse to 50% owned corporation | 50% is not more than 50% |\n| Building to a trust for Ellis | Nothing: all met |\n\nSo only the trust sale gives ordinary income. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
+      "text": "This question tests §1239's three requirements and its own list of related persons, which differs from §267's.\n\nIn plain English, §1239 targets one move: selling an appreciated asset to an insider who will depreciate it, so the seller gets capital gain while the buyer gets ordinary deductions. Its list of insiders is built around entities and fiduciary relationships, not family alone.\n\n| Requirement | What it means |\n|---|---|\n| Sale at a gain | Losses are left to §267 |\n| Depreciable by the buyer | Land never qualifies |\n| Related under §1239 | A person and a controlled entity (more than 50%), two entities controlled by the same person, a taxpayer and a trust in which the taxpayer or spouse is a beneficiary, an executor and a beneficiary of an estate |\n\n| Ellis's sale | Missing piece |\n|---|---|\n| Rental building to his sister | Related persons: siblings selling directly are not covered |\n| Land to his wholly owned corporation | Depreciable property |\n| Warehouse to a 50% owned corporation | Control: 50% is not more than 50% |\n| Building to a trust for his benefit | None: all three are met |\n\nEllis is a beneficiary of his late father's trust, so he and the trust are related, and the building will be depreciable by the trust. His gain is ordinary income. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
       "followups": [
         "How is control measured for §1239?",
         "What if Ellis's interest in the trust were remote?",
         "What if Ellis's son owned another 10% of that corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00814.mcq-explain-choices": 2,
-    "MCQ-TCP-00814.mcq-concept": 3,
+    "MCQ-TCP-00814.mcq-concept": 4,
     "MCQ-TCP-00814.mcq-remember": 1
   }
 }

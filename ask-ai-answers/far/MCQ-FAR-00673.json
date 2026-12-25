@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00673.mcq-concept.v2",
+      "id": "MCQ-FAR-00673.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two kinds of foreign currency adjustments go to different places.\n\n- **Transaction gains and losses** come from the entity's own receivables, payables, and other monetary items in a foreign currency. They go to **net income**.\n- **Translation adjustments** come from restating a foreign subsidiary's statements into dollars when its functional currency is its local currency. They go to **OCI**, as part of the cumulative translation adjustment.\n\nSo only Bear's receivable gain reaches net income. (If the subsidiary's functional currency were the dollar, its statements would be remeasured, with the adjustment in net income.) See [Looking Ahead to BAR: Hedging and Translation](/far/special-topics-and-transactions/foreign-currency-issues#looking-ahead-to-bar-hedging-and-translation).",
+      "text": "This question tests where two different kinds of foreign currency adjustments are reported.\n\n**Transaction gains and losses** come from the entity's own receivables, payables, and other monetary items denominated in a foreign currency. They are reported in **net income**, typically in other income and expense. The $40,000 increase in Bear's pound receivable is one.\n\n**Translation adjustments** come from restating a foreign subsidiary's whole set of statements in dollars for consolidation. When the subsidiary's functional currency is its local currency, as with this Canadian subsidiary, it is translated with the current rate method, and the adjustment goes to **other comprehensive income** as part of the cumulative translation adjustment (CTA). This is a BAR topic, previewed at the end of the chapter.\n\n| Item | Kind | Where reported | Year 2 amount |\n|---|---|---|---|\n| Gain on the pound receivable | Transaction | Net income | $40,000 gain |\n| Canadian subsidiary's adjustment | Translation | Other comprehensive income | $25,000 negative |\n\nSo consolidated net income includes only the $40,000 gain, and the $25,000 reduces other comprehensive income instead.\n\nOne contrast to keep in mind: if a subsidiary's functional currency were the U.S. dollar, its statements would be remeasured instead, and that adjustment would go to net income. See [Looking Ahead to BAR: Hedging and Translation](/far/special-topics-and-transactions/foreign-currency-issues#looking-ahead-to-bar-hedging-and-translation).",
       "followups": [
         "How does a highly inflationary economy change the method?",
         "Would a hedge of the receivable change net income?",
         "How does translation differ from remeasurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00673.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00673.mcq-explain-choices": 1,
-    "MCQ-FAR-00673.mcq-concept": 2,
+    "MCQ-FAR-00673.mcq-concept": 3,
     "MCQ-FAR-00673.mcq-steps": 1
   }
 }

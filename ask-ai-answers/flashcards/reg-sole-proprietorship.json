@@ -6,46 +6,47 @@
       "hash": "b1c1ff03f705",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.schedule-c-net-profit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Schedule C asks one thing: what did the *business* make? Fees come in, and the ordinary costs of earning them, rent and employees' pay, come off.\n\nThe other two costs fail that test for different reasons. The retirement contribution is for the owner, not a worker, and the owner is the same person as the business. So it helps the owner on another part of the return, outside Schedule C. The fine is a cost of breaking a rule, and the tax law will not share it, on Schedule C or anywhere else.",
+          "id": "reg-sole-proprietorship.schedule-c-net-profit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Schedule C answers one question: what did the business make? Fees come in, and the ordinary and necessary costs of earning them come off. The rent and the employees' wages are such costs. The other two items fail the test for different reasons.\n\n**The SEP contribution is for the owner.** A sole proprietor is not an employee of the business. The owner and the business are the same person. So the owner's own retirement contribution is not a business cost. It is still deductible, but as an adjustment to income on another part of Form 1040. A SEP contribution made for an **employee** is different. That is part of the employee's pay, and it goes on Schedule C.\n\n**The fine is deductible nowhere.** A penalty paid to a government for breaking the law is refused on public policy grounds, even when it arose in the business.\n\nThe same reasoning sorts other items:\n\n- The owner's health insurance is an adjustment to income, like the SEP.\n- Cash the owner takes from the business account is not a wage and not a deduction. It is a draw of the owner's own money.\n- Federal income tax is never deductible.\n\nSo a payment has three possible places: Schedule C, elsewhere on the return, or nowhere. An exam question may put at least one of each in the list.",
           "followups": [
-            "Would a SEP contribution for an employee be deductible here?",
-            "Where does net profit go after Schedule C?",
-            "What if the owner also paid themselves a salary?"
+            "How does net profit affect self-employment tax?",
+            "Does the SEP contribution reduce QBI?",
+            "Which other costs are never deductible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.schedule-c-net-profit.card-steps.v1",
+          "id": "reg-sole-proprietorship.schedule-c-net-profit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with gross receipts:** $120,000 of fees.\n2. **Subtract the rent,** an ordinary business cost: $120,000 - $24,000 = $96,000.\n3. **Subtract the employees' wages:** $96,000 - $30,000 = **$66,000**.\n4. **Leave out the SEP contribution.** The owner's $10,000 is an adjustment to income elsewhere on Form 1040.\n5. **Leave out the fine.** The $1,000 is not deductible at all.\n\nThe usual slip is to deduct all five items and get $55,000. That also understates self-employment tax, which starts from Schedule C net profit. The SEP contribution lowers income tax but not self-employment tax.",
+          "text": "1. **Start with gross receipts.** The fees are $120,000.\n2. **Subtract the rent.** It is an ordinary cost of the business: $120,000 - $24,000 = $96,000.\n3. **Subtract the employees' wages.** They are deductible if they are reasonable: $96,000 - $30,000 = **$66,000**.\n4. **Leave out the owner's SEP contribution.** The $10,000 is an adjustment to income elsewhere on Form 1040. It lowers income tax but not Schedule C profit.\n5. **Leave out the fine.** The $1,000 is not deductible at all.\n\nAn easy mistake is to subtract every payment, which gives $66,000 - $10,000 - $1,000 = $55,000. Leaving out only the fine gives $56,000, which is wrong too, because the owner's SEP contribution does not belong on Schedule C. Either answer also makes self-employment tax too low, since that tax starts from Schedule C net profit.",
           "followups": [
             "How much self-employment tax does $66,000 produce?",
-            "Does the SEP contribution reduce QBI?",
+            "What if the SEP contribution had been for an employee?",
             "Where would the owner's health insurance go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.schedule-c-net-profit.card-matters.v1",
+          "id": "reg-sole-proprietorship.schedule-c-net-profit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Schedule C net profit feeds two taxes: income tax and self-employment tax, which runs a little over 14% of profit. Putting the owner's $10,000 SEP contribution on Schedule C would cut self-employment tax by about $1,413 that the owner really owes. The IRS can bill that later, with interest.\n\nThe fine is a smaller trap with the same result. Once it is posted to an account like \"licenses and fees,\" it slides into the deductions unless the preparer asks what it was for. The owner pays for the mistake, and the preparer has to answer for a deduction the law plainly denies.",
+          "text": "Schedule C net profit feeds two taxes. Income tax is figured after other adjustments, but self-employment tax starts straight from net profit and takes a little over 14% of it. So an item in the wrong place can change one tax even when the deduction itself is allowed.\n\nSuppose the preparer puts the owner's $10,000 SEP contribution on Schedule C.\n\n- Net earnings fall by 92.35% × $10,000 = $9,235.\n- Self-employment tax comes out 15.3% × $9,235 = $1,413 too low.\n- Income tax looks almost right, because the $10,000 is deductible somewhere. Nothing on the return looks odd.\n- The IRS can bill the $1,413 later, with interest.\n\nThe fine is a smaller amount with a similar path. It gets posted to an account such as \"licenses and fees\" and becomes a deduction unless someone asks what it was for.\n\nThe owner pays for both mistakes. The preparer has to explain why a cost the law plainly disallows was on the return. Reading the detail behind each expense total, and asking who benefited from each payment, catches most of them.",
           "followups": [
-            "Which other costs are never deductible on Schedule C?",
-            "How does net profit affect the QBI deduction?",
-            "Can a Schedule C loss offset other income?"
+            "Can a Schedule C loss offset other income?",
+            "How is the deduction for half of SE tax taken?",
+            "What makes an expense ordinary and necessary?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.schedule-c-net-profit.card-plain": 1,
-        "reg-sole-proprietorship.schedule-c-net-profit.card-steps": 1,
-        "reg-sole-proprietorship.schedule-c-net-profit.card-matters": 1
+        "reg-sole-proprietorship.schedule-c-net-profit.card-steps": 3,
+        "reg-sole-proprietorship.schedule-c-net-profit.card-matters": 2,
+        "reg-sole-proprietorship.schedule-c-net-profit.card-detail": 1
       }
     },
     {
@@ -53,93 +54,95 @@
       "hash": "d690e32f5fc4",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.barter-without-a-form.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine the same deal done with cash. The dentist pays $900 for the website, and the designer hands the $900 back for the dental work. Everyone would agree that the designer earned $900.\n\nSkipping the cash changes nothing. The designer was paid for work; the pay just came as dental care instead of money. Its value is what the designer would have had to spend to get it.\n\nThe form is beside the point. An information return is a copy of the news for the IRS, not the event itself. Income exists because it was earned, not because someone reported it.",
+          "id": "reg-sole-proprietorship.barter-without-a-form.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Imagine the same deal in cash. The dentist pays $900 for the website, and the designer hands the $900 back for the dental work. Everyone would agree that the designer earned $900. Leaving out the cash changes nothing. The designer was paid for work, and the pay came as dental care.\n\n**The amount** is the fair market value of what was received. That is the value of the dental work here, not what the designer would normally charge for a website.\n\n**The kind of income** is business income. It came from the designer's trade, so it goes in gross receipts on Schedule C. It bears self-employment tax as well as income tax.\n\n**The missing form does not matter.** An information return tells the IRS about income. It does not create the income. For 2026, a business payor files Form 1099-NEC or 1099-MISC only when its payments reach $2,000 ($2,100 for 2027), up from $600. So more income arrives with no form at all. All of it is still taxable.\n\n**The dentist has income too.** Each side was paid with the other's services, and each reports the value of what it received.\n\nOn the exam, a choice of $0 may rest on \"no cash changed hands\" or \"no Form 1099 was issued.\" Neither is a reason to leave income out.",
           "followups": [
-            "Does the dentist have income too?",
-            "Is barter income subject to self-employment tax?",
-            "What if the two services had different values?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-sole-proprietorship.barter-without-a-form.card-example.v2",
-          "preset": "card-example",
-          "text": "Kai, a sole proprietor who does landscaping, had these receipts in 2026: $1,500 from one client, who sent no form because the amount is under $2,000; $5,000 from another, who sent a Form 1099-NEC; and a laptop worth $1,100 from a client in exchange for a garden design.\n\nKai's gross receipts are $1,500 + $5,000 + $1,100 = **$7,600**.\n\nReporting only the $5,000 that shows on a form would leave out $2,600. The laptop counts at its fair market value, whatever Kai would normally have charged for the design.",
-          "followups": [
-            "Can Kai depreciate the laptop if it is used for work?",
-            "Does Kai owe self-employment tax on the laptop's value?",
-            "What records should Kai keep of the trade?"
+            "What else counts as gross receipts on Schedule C?",
+            "When does a payment platform file Form 1099-K?",
+            "Is the dental work itself a business deduction?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.barter-without-a-form.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A freelancer who reports only what arrives on Forms 1099 is likely to leave out real income, and more of it now that a payor files only at $2,000 instead of $600. Unreported income means back income tax, self-employment tax, and interest, often for several years at once, because the habit repeats.\n\nIt is a trap for the preparer as well. Adding up a client's forms is not the same as finding gross receipts. A preparer compares the figure with the client's invoices, bank deposits, and trades, and asks about any gap.",
+          "id": "reg-sole-proprietorship.barter-without-a-form.card-example.v3",
+          "preset": "card-example",
+          "text": "Kai, a sole proprietor who does landscaping, was paid by three clients in 2026.\n\n1. **$1,500 by check,** with no form, because the total was under $2,000. It counts.\n2. **$5,000 by check,** reported on Form 1099-NEC. It counts.\n3. **A laptop worth $1,100,** in exchange for a garden design. It counts at its fair market value, whatever Kai usually charges for a design.\n\nKai's gross receipts are $1,500 + $5,000 + $1,100 = **$7,600**. Reporting only the amount on the form would leave out $2,600.\n\n**Change one fact.** The laptop did not come from a client. Kai's sister gave it to Kai as a birthday present. It was not payment for work, so it is not business income, and gross receipts are $6,500. What matters is why Kai received the laptop. The fact that no form was issued is the same in both cases and decides nothing.",
           "followups": [
-            "When does a payment platform send Form 1099-K?",
-            "What else counts as gross receipts?",
-            "How does a preparer reconcile gross receipts?"
+            "Does Kai owe self-employment tax on the laptop's value?",
+            "What records should Kai keep of the trade?",
+            "What if Kai had returned $300 to an unhappy client?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-sole-proprietorship.barter-without-a-form.card-matters.v2",
+          "preset": "card-matters",
+          "text": "If only reported payments were taxed, two people with the same earnings would owe different amounts, depending on their customers' paperwork. The rule makes the income itself count, in whatever form it comes.\n\nThe habit of reporting only what is on a form is common among freelancers, and higher filing thresholds make it more costly. Suppose a photographer has $60,000 on forms and another $12,000 from small clients and trades. The return shows $60,000.\n\n- Self-employment tax is short by 15.3% × 92.35% × $12,000 = $1,696.\n- Income tax is short as well, and interest runs on both.\n- The habit repeats, so an examination of one year usually opens the others.\n\nBank deposits, invoices, and a calendar full of jobs make the gap easy to find.\n\nIt is a trap for the preparer too. Adding up a client's forms does not give gross receipts. A preparer should compare the total with the client's own records and ask directly, \"Did you trade work for anything this year?\" Many owners do not know that a trade is income and would never think to mention it.",
+          "followups": [
+            "What is the current filing threshold for Form 1099-NEC?",
+            "Are recoveries of earlier deductions income?",
+            "Does interest on a business account go on Schedule C?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.barter-without-a-form.card-plain": 1,
-        "reg-sole-proprietorship.barter-without-a-form.card-example": 2,
-        "reg-sole-proprietorship.barter-without-a-form.card-matters": 1
+        "reg-sole-proprietorship.barter-without-a-form.card-example": 3,
+        "reg-sole-proprietorship.barter-without-a-form.card-matters": 2,
+        "reg-sole-proprietorship.barter-without-a-form.card-detail": 1
       }
     },
     {
       "question": "reg-sole-proprietorship.home-office-tests",
-      "hash": "768599fe27cc",
+      "hash": "4b5a05e78c13",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.home-office-tests.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A home is personal by default, so the tax law wants proof that part of it has truly stopped being home.\n\nFirst, the space must be the business's alone. A desk in the guest room fails if guests still sleep there. *Exclusively* is meant literally, and *regularly* means more than now and then.\n\nSecond, the space must be where the business really lives: its main place of work, or a place where clients regularly come. Someone who works at customers' sites all day can still pass if the home office is the only place where they do the billing and scheduling.",
+          "id": "reg-sole-proprietorship.home-office-tests.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Costs of a home are personal unless the owner can show that part of it has truly become a place of business. Both tests must be met.\n\n**1. Used regularly and exclusively**\n\n- **Exclusively** is meant literally. The space must be used for the business and nothing else. A desk in a guest room where visitors sleep fails.\n- **Regularly** means as a continuing habit. A few hours before tax season is not enough.\n- The space does not have to be a separate room, but it must be a definite area.\n\n**2. The right kind of place**\n\n- It is the owner's principal place of business, or\n- It is where the owner regularly meets clients, or\n- It is a separate structure, such as a detached studio, used in connection with the business.\n\nA person who works at customers' sites all day can still have a principal place of business at home. The space qualifies if the owner does the administrative and management work there, such as billing and scheduling, and has **no other fixed location** for that work.\n\nPassing the tests does not settle the amount. The owner then chooses between a flat rate for each square foot and a share of the home's actual costs, and the business's income limits both.\n\nAn exam question may make one test fail quietly: a home office where children also do homework, or an owner who has a rented office for the same paperwork.",
           "followups": [
-            "What if the office is also used for homework?",
-            "Does a separate rented office rule this out?",
-            "How is the deduction measured once I qualify?"
+            "How is the deduction measured once the space qualifies?",
+            "What happens if the business earns too little?",
+            "Can the owner change methods from year to year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.home-office-tests.card-example.v1",
+          "id": "reg-sole-proprietorship.home-office-tests.card-example.v3",
           "preset": "card-example",
-          "text": "Riley and Alex each run a sole proprietorship from home.\n\nRiley is a plumber who works at customers' houses. A spare room is used every day for invoices and scheduling, and for nothing else. Riley has no other office. The room **qualifies**, because it is the only fixed place for the business's administrative work.\n\nAlex is a consultant who writes reports every day at the dining table, where the family also eats. The work is regular, and home is the main place of business, but the space is not used exclusively for it. Alex gets **no deduction**.",
+          "text": "Riley and Alex each run a sole proprietorship from home.\n\n1. **Riley** is a plumber who works at customers' houses. A spare room is used every day for invoices and scheduling and for nothing else. Riley has no other office. The use is regular and exclusive, and the room is the only fixed place for the administrative work. It **qualifies**, although most of the plumbing is done elsewhere.\n2. **Alex** is a consultant who writes reports every day at the dining table, where the family also eats. The work is regular, and home is the main place of business. But the space is not used exclusively for the business. Alex gets **no deduction**.\n\n**Change one fact.** Riley rents a small office downtown and does the invoices and scheduling there, using the spare room only for overflow paperwork. Riley now has another fixed location for the administrative work, and no clients come to the house. The room is no longer the principal place of business, so it does not qualify.",
           "followups": [
-            "What if Riley also rented a small office downtown?",
             "What could Alex change to qualify next year?",
-            "Which two methods could Riley choose from?"
+            "Which two methods could Riley choose from?",
+            "Can Riley deduct the rent on the downtown office?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.home-office-tests.card-matters.v1",
+          "id": "reg-sole-proprietorship.home-office-tests.card-matters.v3",
           "preset": "card-matters",
-          "text": "Rent, utilities, and insurance on a home are personal costs that nobody else gets to deduct. The two tests are what stop everyone with a laptop from writing off part of a living room.\n\nFor an owner who fails one, the loss can be the whole deduction, since the exclusive-use test has no partial credit. A room that is a home office 90% of the time earns nothing. For an owner who passes and does not claim it, the cost is real too: the deduction lowers Schedule C net profit, so it cuts self-employment tax as well as income tax.",
+          "text": "Everyone pays for housing, and most people cannot deduct it. The two tests keep a business owner from turning part of an ordinary living room into a deduction, while still allowing one for a real workplace.\n\nThe exclusive-use test gives no partial credit, so a small personal use can cost the whole amount. Suppose an owner claims $4,000 for a room that is an office on weekdays and a guest room on weekends.\n\n- On examination, the entire $4,000 is disallowed, not a weekend share of it.\n- Self-employment tax goes up by 15.3% × 92.35% × $4,000 = $565, because the deduction had lowered Schedule C profit.\n- Income tax goes up too, and interest is added to both.\n\nAn owner who qualifies and does not claim the deduction loses in the other direction. Some believe that a home office invites an examination, or that it is only for people who never work anywhere else. A tradesperson with no other office may pay those two taxes on $4,000 for years without needing to. One conversation about how the space is used settles it either way.",
           "followups": [
-            "How do the simplified and regular methods compare?",
-            "What if the business had a loss this year?",
-            "Can an unused deduction carry forward?"
+            "Which form is used for the regular method?",
+            "How is an owner's rent treated under the simplified method?",
+            "Can an unused home office deduction be carried forward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.home-office-tests.card-plain": 1,
-        "reg-sole-proprietorship.home-office-tests.card-example": 1,
-        "reg-sole-proprietorship.home-office-tests.card-matters": 1
+        "reg-sole-proprietorship.home-office-tests.card-example": 3,
+        "reg-sole-proprietorship.home-office-tests.card-matters": 3,
+        "reg-sole-proprietorship.home-office-tests.card-detail": 2
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "eede860283aa",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.simplified-home-office.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The simplified method swaps receipts for a flat rate. You measure the room, multiply by $5, and you are done. To keep it modest, the count stops at 300 square feet, so anything bigger earns the same $1,500.\n\nThe flat amount stands in for the office's share of rent, utilities, repairs, and depreciation. But mortgage interest and property taxes have a life of their own on Schedule A. Since none of them was used up on Schedule C, an owner who itemizes deducts them there as if there were no office.",
+          "id": "reg-sole-proprietorship.simplified-home-office.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The simplified method replaces receipts with a flat rate. Measure the office, multiply by $5, and the work is done. The count stops at 300 square feet, so the largest possible deduction is 300 × $5 = $1,500. A 350-square-foot office gets the same amount as one of 300.\n\n**What the flat amount replaces.** It stands in for the office's share of the home's actual costs: utilities, insurance, repairs, rent, and depreciation. The owner may not deduct any of those on Schedule C as well.\n\n**What it leaves alone.** Mortgage interest and real estate taxes can be deducted on Schedule A by an owner who itemizes. Since the simplified method uses none of them, all of them stay there. Under the regular method, the office's share moves to Schedule C.\n\n**What it does not change.** The space must still be used regularly and exclusively for the business and be the right kind of place. Simplified refers to the computation, not to the tests for qualifying.\n\n**The trade-off.** There is no depreciation to track, but any amount the income limit disallows is lost rather than carried forward.\n\nThe owner makes the choice again each year. On the exam, look for an office larger than 300 square feet. Multiplying the full size by $5 is the answer the question hopes you will pick.",
           "followups": [
-            "When does the regular method give more?",
-            "Can I switch methods from year to year?",
-            "What happens if the business has little income?"
+            "When does the regular method give a larger deduction?",
+            "What is the income limit on the home office deduction?",
+            "What are the two tests for a home office?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.simplified-home-office.card-example.v1",
+          "id": "reg-sole-proprietorship.simplified-home-office.card-example.v2",
           "preset": "card-example",
-          "text": "Mira's home office is 250 of the home's 2,500 square feet, or 10%. The home's actual costs for the year, including depreciation, are $17,000. Mira's business has plenty of income.\n\n- **Simplified:** 250 × $5 = **$1,250**, and if Mira itemizes, all of the mortgage interest and real estate taxes stay on Schedule A.\n- **Regular:** 10% × $17,000 = **$1,700**, but 10% of the interest and taxes is used here and leaves Schedule A.\n\nIf Mira's office were 400 square feet, the simplified deduction would be 300 × $5 = $1,500, not $2,000.",
+          "text": "Mira's home office is 250 of the home's 2,500 square feet, or 10%. The home's actual costs for the year, including depreciation, are $17,000. Mira's business has plenty of income.\n\n1. **Simplified method.** 250 × $5 = **$1,250**. If Mira itemizes, all of the mortgage interest and real estate taxes stay on Schedule A.\n2. **Regular method.** 10% × $17,000 = **$1,700**. But 10% of the interest and taxes is part of that amount, so it leaves Schedule A.\n\nThe regular method gives $450 more on Schedule C, in return for more records.\n\n**Change one fact.** The office is 400 square feet, or 16% of the home. The simplified method stops at 300 square feet: 300 × $5 = $1,500, not $2,000. The regular method gives 16% × $17,000 = $2,720. The gap grows to $1,220, because the regular method has no limit on size.",
           "followups": [
-            "What records does the regular method need?",
-            "What if the business had only $800 of income?",
-            "Which form does the regular method use?"
+            "What if Mira's business had only $800 of income?",
+            "Which costs make up the actual expenses?",
+            "Can Mira use a different method next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.simplified-home-office.card-matters.v1",
+          "id": "reg-sole-proprietorship.simplified-home-office.card-matters.v2",
           "preset": "card-matters",
-          "text": "For many small offices the math favors less paperwork: no utility bills to split and no depreciation on the home to track. Forgetting the 300-foot cap, though, overstates the deduction. An owner with 350 square feet who claims $1,750 has taken $250 too much.\n\nThe more expensive mistake can be to choose the method by habit. For a 400-square-foot office in a costly city, the actual share might be $6,000 against a flat $1,500. That $4,500 of lost deductions would have lowered both income tax and self-employment tax for the year.",
+          "text": "Many owners with a small office never claimed the deduction, because the records were more trouble than it was worth. A flat rate makes it practical. It saves work, not necessarily tax.\n\nTwo mistakes cost money. The first is to forget the cap. An owner with 350 square feet who claims 350 × $5 = $1,750 has deducted $250 too much, and the error is visible to anyone who knows the rule.\n\nThe second is to choose the method by habit. Suppose Koala Co.'s owner has a 400-square-foot office in an expensive city, and the actual share of the home's costs is $6,000.\n\n- The simplified method gives $1,500, so $4,500 of deductions goes unused.\n- Self-employment tax is higher by 15.3% × 92.35% × $4,500 = $636.\n- In the 22% bracket, income tax may be higher by as much as 22% × $4,500 = $990.\n\nFor that owner, one afternoon with the utility bills would have paid well. For an owner with a 100-square-foot corner and modest bills, the two methods may differ by only a few dollars, and the flat rate is the sensible choice. The way to know is to estimate both before filing.",
           "followups": [
-            "Is the choice of method made every year?",
-            "What happens to a disallowed amount under this method?",
-            "How does the regular method treat mortgage interest?"
+            "How does the regular method treat mortgage interest?",
+            "Is a disallowed amount lost under this method?",
+            "What else reduces self-employment tax on Schedule C?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.simplified-home-office.card-plain": 1,
-        "reg-sole-proprietorship.simplified-home-office.card-example": 1,
-        "reg-sole-proprietorship.simplified-home-office.card-matters": 1
+        "reg-sole-proprietorship.simplified-home-office.card-example": 2,
+        "reg-sole-proprietorship.simplified-home-office.card-matters": 2,
+        "reg-sole-proprietorship.simplified-home-office.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "eda1b510cb8f",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.home-office-income-limit.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A home office may shrink a business's profit to zero, but it is not supposed to create a loss. When the business earned too little, part of the deduction does not fit this year.\n\nWhat happens to the leftover depends on the method. The regular method is built from real bills, so the unused part waits for a better year. The simplified method is a flat allowance, a shortcut, and an allowance you cannot use simply disappears.\n\nDepreciation goes last in line, so it is the first thing to be pushed into next year when room runs out.",
+          "id": "reg-sole-proprietorship.home-office-income-limit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A home office may reduce a business's profit to zero, but its operating costs and depreciation are not supposed to create a loss. When the business earned too little, part of the deduction does not fit. The two methods treat that part differently.\n\n**How the limit works under the regular method.** Start with the business's gross income. Subtract its other expenses and the office's share of mortgage interest and real estate taxes. What is left is the room for the remaining home costs, taken in this order:\n\n1. Operating expenses, such as utilities, insurance, and repairs.\n2. Depreciation on the home.\n\nDepreciation comes last, so it is the first to be cut off when the room runs out. The interest and taxes are not held back by the limit.\n\n**Why the leftovers differ.** The regular method is built from costs the owner really paid or depreciation that really accrued. An amount that does not fit this year is saved for the next. The simplified method is a flat allowance given in place of records. With no actual costs behind it, there is nothing to carry forward.\n\nAn amount carried forward does not have to be used at once. It joins the next year's home office deduction, under that year's limit.\n\nOn the exam, find the method first. The same facts lead to \"carried forward\" under one and \"lost\" under the other.",
           "followups": [
-            "What exactly is the income limit measured from?",
-            "Is the mortgage interest share limited too?",
-            "Does the order of the deductions matter?"
+            "Which form tracks the carryforward?",
+            "How large can the simplified deduction be?",
+            "Can other Schedule C expenses create a loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.home-office-income-limit.card-example.v1",
+          "id": "reg-sole-proprietorship.home-office-income-limit.card-example.v2",
           "preset": "card-example",
-          "text": "Kai's business has $30,000 of gross income and $29,000 of expenses unrelated to the home, leaving $1,000.\n\n**Regular method.** The office's share of interest and taxes is $400, deducted first. That leaves $600 of room. Utilities and insurance of $500 fit, then only $100 of the $700 of depreciation. The other **$600 carries forward**.\n\n**Simplified method.** A 300-square-foot office gives $1,500, but only $1,000 fits. The other **$500 is lost**.\n\nEither way, Kai's net profit this year is $0. The difference is that the regular method leaves a deduction for next year.",
+          "text": "Kai's business has $30,000 of gross income and $29,000 of expenses that have nothing to do with the home, which leaves $1,000.\n\n**Regular method**\n\n1. The office's share of interest and taxes is $400. It comes first: $1,000 - $400 = $600 of room.\n2. Utilities and insurance are $500. They fit, and $100 of room is left.\n3. Depreciation is $700. Only $100 fits, and **$600 carries forward**.\n\n**Simplified method**\n\n1. A 300-square-foot office gives $1,500.\n2. Only $1,000 fits, and the other **$500 is lost**.\n\nNet profit this year is $0 either way. The regular method also leaves Kai a $600 deduction for later.\n\n**Change one fact.** The other expenses are only $25,000, which leaves $5,000. Now everything fits: $400 + $500 + $700 = $1,600 under the regular method, or $1,500 under the simplified one. With enough income, the limit does nothing.",
           "followups": [
-            "Why does depreciation come last in the order?",
+            "Does Kai owe self-employment tax on a $0 profit?",
             "What if next year is also a poor year?",
-            "Does Kai owe any self-employment tax this year?"
+            "Could Kai switch to the simplified method next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.home-office-income-limit.card-matters.v2",
+          "id": "reg-sole-proprietorship.home-office-income-limit.card-matters.v3",
           "preset": "card-matters",
-          "text": "The people hit by this limit are usually those with the least to spare: someone in the first year of a business, or in a slow one. If such an owner picks the simplified method for convenience, the disallowed part is gone. With the regular method, $600 pushed forward this year can lower both income tax and self-employment tax once the business earns money.\n\nThe carryover is also easy to lose by accident. If a new preparer does not ask for last year's Form 8829, the unused amount stays in an old file and the owner overpays.",
+          "text": "The limit stops owners from using the costs of their home to shelter other income, such as a spouse's wages. It mostly affects people with little to spare: a business in its first year, or one in a slow year.\n\nFor them, the choice of method decides whether the deduction survives. Suppose Bear Co.'s owner has $2,000 of income before a home office with $5,000 of actual operating costs. The simplified amount would be $1,500.\n\n- **Simplified:** all $1,500 fits, profit is $500, and nothing carries forward.\n- **Regular:** $2,000 fits, profit is $0, and $3,000 carries forward to a year that can use it.\n\nThe owner who chose the short form to save time gave up $500 of deductions now and $3,000 later.\n\nThe carryforward is also easy to lose by accident. It appears on last year's Form 8829. If a new preparer does not ask for that form, the amount stays in an old file, and the owner pays more tax than necessary in the first good year. Asking for prior-year carryforwards belongs in every new client meeting.",
           "followups": [
-            "Which costs count toward the income limit?",
-            "Can the owner switch methods from year to year?",
-            "Can other Schedule C losses offset wages?"
+            "Is the choice of method made every year?",
+            "What limits apply to a Schedule C loss?",
+            "Why is depreciation taken last?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "reg-sole-proprietorship.home-office-income-limit.card-plain": 1,
-        "reg-sole-proprietorship.home-office-income-limit.card-example": 1,
-        "reg-sole-proprietorship.home-office-income-limit.card-matters": 2
+        "reg-sole-proprietorship.home-office-income-limit.card-example": 2,
+        "reg-sole-proprietorship.home-office-income-limit.card-matters": 3,
+        "reg-sole-proprietorship.home-office-income-limit.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "ab9682333d10",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.meals-and-entertainment.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three outings, three answers, because the tax law asks how much of each was really business.\n\nA client lunch is half business, half simply eating, so half counts. A party for the whole staff is a benefit for employees, closer to pay than to pleasure, so all of it counts. Golf with clients is fun first, whatever was discussed on the course, so none of it counts.\n\nThe question to ask is not \"Was a client there?\" but \"Was this a meal, a staff event, or entertainment?\" Each kind has its own percentage.",
+          "id": "reg-sole-proprietorship.meals-and-entertainment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The tax law sorts these costs by what they are, not by who was there or how useful they were.\n\n- **Client lunches: 50%.** Everyone has to eat, so a business meal is partly personal. The law allows half. The meal must have a clear business purpose and not be lavish, and the owner or an employee must be present. Meals while traveling away from home on business also get 50%.\n- **Party for all employees: 100%.** A holiday party or picnic for the whole staff is a benefit for the employees, so the 50% limit does not apply. A dinner for a few favored people is not the same thing.\n- **Golf: 0%.** It is entertainment. Talking business on the course does not help. Tickets to games and concerts are treated the same way.\n\n**The changed rule to know.** Starting in 2026, meals that an employer provides on its premises for its own convenience are not deductible at all. An older book may still show 50%.\n\n**Food at an entertainment event.** A meal bought before or after the golf is a separate cost. It can qualify for the 50% if it is billed separately and meets the usual conditions.\n\nOn the exam, match each cost to its own percentage before adding anything. A single percentage for the total is always a wrong choice.",
           "followups": [
-            "What makes a client lunch \"lavish\"?",
-            "What about meals while traveling for business?",
-            "Can a client lunch count if nobody from the business attends?"
+            "What records does the owner need for a client meal?",
+            "How are gifts to clients treated?",
+            "Are travel costs other than meals fully deductible?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.meals-and-entertainment.card-steps.v1",
+          "id": "reg-sole-proprietorship.meals-and-entertainment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Client lunches, 50%.** 50% × $3,000 = $1,500.\n2. **Party for all employees, 100%.** The full $1,200.\n3. **Golf, 0%.** Golf is entertainment, so $0.\n4. **Total.** $1,500 + $1,200 + $0 = **$2,700** on Schedule C.\n\nThe owner spent $6,200, so $6,200 - $2,700 = $3,500 is never deductible.\n\nThe usual slip is to apply 50% to everything: 50% × $6,200 = $3,100. That gives too much for the golf and too little for the party. Another is to cut the party to half because food was served. The whole staff was invited, so the 50% limit does not apply.",
+          "text": "1. **Client lunches, 50%.** They are business meals: 50% × $3,000 = $1,500.\n2. **Party for all employees, 100%.** It is for the whole staff, so no limit applies: 100% × $1,200 = $1,200.\n3. **Golf, 0%.** It is entertainment, whatever was discussed: 0% × $2,000 = $0.\n4. **Add the three.** $1,500 + $1,200 + $0 = **$2,700** on Schedule C.\n5. **Find what is not deductible.** The owner spent $3,000 + $1,200 + $2,000 = $6,200, so $6,200 - $2,700 = $3,500 is never deducted.\n\nAn easy mistake is to apply 50% to everything: 50% × $6,200 = $3,100. That allows $1,000 for the golf, which gets nothing, and only $600 for the party, which gets all of it. Halving the party alone, because food was served there, gives $2,100.",
           "followups": [
-            "What if the owner also paid for on-site staff lunches?",
-            "What records does each of these need?",
-            "How much self-employment tax does $2,700 save?"
+            "What if nobody from the business attended the lunches?",
+            "What if the party had been only for clients?",
+            "How would on-site staff lunches be treated in 2026?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.meals-and-entertainment.card-matters.v1",
+          "id": "reg-sole-proprietorship.meals-and-entertainment.card-matters.v2",
           "preset": "card-matters",
-          "text": "These costs often sit in one account, and one percentage for all of it is wrong in both directions. Here, halving everything would overstate deductions by $400. In a year with more golf and fewer parties, the error grows quickly.\n\nThe rule also shows an owner where money goes further. A $1,200 picnic for the staff is fully deductible, so taxes absorb part of its cost. A $2,000 golf day comes entirely out of the owner's pocket. Someone who assumed that both were \"business expenses\" finds out in April that tax is due on money already spent on greens fees.",
+          "text": "Meals and entertainment give the owner some personal enjoyment, and that is why the law limits them. The different percentages are a rough way of separating business from pleasure without examining every bill.\n\nIn many small businesses, all of these costs sit in one account, so the percentages can be applied only if someone splits it. Suppose Cub Co.'s owner has $10,000 in \"meals and entertainment\": $3,000 of client lunches and $7,000 of sports tickets. The preparer takes half of the total.\n\n- The return deducts $5,000. The right amount is 50% × $3,000 = $1,500.\n- Net profit is understated by $3,500, so both income tax and self-employment tax are too low.\n- An examiner who asks for the detail of the account will find the tickets at once.\n\nThe rule also helps an owner decide how to spend. A $2,000 staff picnic is fully deductible, so taxes pay part of its cost. A $2,000 golf day comes entirely out of the owner's pocket. Separate accounts for client meals, staff events, and entertainment, set up in January, make the return right and the choice clear.",
           "followups": [
-            "What changed for employer-provided meals in 2026?",
-            "How should an owner split these accounts?",
-            "What proof does the owner need for a client meal?"
+            "What makes a client meal qualify for the 50%?",
+            "When is a receipt required for a meal?",
+            "How are meals during business travel treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.meals-and-entertainment.card-plain": 1,
-        "reg-sole-proprietorship.meals-and-entertainment.card-steps": 1,
-        "reg-sole-proprietorship.meals-and-entertainment.card-matters": 1
+        "reg-sole-proprietorship.meals-and-entertainment.card-steps": 3,
+        "reg-sole-proprietorship.meals-and-entertainment.card-matters": 2,
+        "reg-sole-proprietorship.meals-and-entertainment.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "4519be412b1f",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.business-gifts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A gift to a client is partly business and partly generosity, and the line is hard to police. So the tax law uses a small flat limit: the business may deduct $25 for each person each year, and anything above that is on the owner.\n\nGetting the gift to the client is a different matter. Shipping, wrapping, and engraving add little to what the client receives, so they are ordinary costs, deducted on top of the $25. Of each $68 spent here, $33 counts and $35 does not.",
-          "followups": [
-            "What if one client receives two gifts in a year?",
-            "Do pens with a logo count toward the limit?",
-            "What records must the owner keep for gifts?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-sole-proprietorship.business-gifts.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Limit the gift.** Each cost $60, but only $25 per recipient per year is deductible: $25.\n2. **Add the shipping in full.** It is an incidental cost outside the limit: $25 + $8 = $33 per client.\n3. **Multiply by the clients.** 10 × $33 = **$330**.\n\nThe owner spent 10 × $68 = $680, so $680 - $330 = $350 is not deductible.\n\nTwo slips are common. One is to put the shipping under the cap and deduct 10 × $25 = $250. The other is to give gifts the 50% that applies to meals, which has nothing to do with them.",
-          "followups": [
-            "What if each gift had cost $20 plus $8 shipping?",
-            "What if the owner also mailed imprinted $3 pens?",
-            "How does this limit differ from the meals rule?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-sole-proprietorship.business-gifts.card-matters.v1",
-          "preset": "card-matters",
-          "text": "An owner who plans on deducting $680 and gets $330 has spent $350 with no tax benefit. Multiply that by a few hundred clients and the holiday mailing costs far more after tax than expected.\n\nThe limit is per person per year, so the records have to show who got what. Without a note of the amount, the date, the business purpose, and the recipient's relationship to the business, even the $25 is lost, because an estimate made later does not count. That turns a small limit into no deduction at all for an owner who kept only a credit card total.",
+          "id": "reg-sole-proprietorship.business-gifts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A gift to a client is partly business and partly generosity, and it is hard to tell how much of each. So the law uses a small flat limit. The business may deduct up to $25 for each person each year, and anything above that is the owner's own cost.\n\n**The limit is per recipient per year.** Two $20 gifts to the same client in one year are treated as $40, and only $25 is deductible. A gift that costs less than $25 is deductible at its actual cost, not at $25.\n\n**Incidental costs are outside the limit.** Shipping, packaging, and engraving get the gift to the client without adding much to its value. They are deducted in full on top of the $25.\n\n**Some items are not gifts at all.** Pens, calendars, and similar items that cost $4 or less, carry the business's name permanently, and are given out widely are fully deductible. So are signs and display racks given to a retailer to use on its premises.\n\n**Records are strict.** The owner needs to show the amount, the date, the business purpose, and the business relationship with the recipient. Without those, even the $25 is lost.\n\nOn the exam, do not confuse this rule with the one for meals. Gifts have a dollar cap for each person. Client meals have a percentage and no dollar cap.",
           "followups": [
             "When is a receipt required?",
-            "Which giveaways are fully deductible?",
-            "Do the same record rules cover travel and cars?"
+            "What other costs face these strict record rules?",
+            "Is a ticket to a game a gift or entertainment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-sole-proprietorship.business-gifts.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Limit each gift.** The gift cost $60, but only $25 per recipient per year is deductible.\n2. **Add the shipping in full.** It is an incidental cost and does not count toward the $25: $25 + $8 = $33 per client.\n3. **Multiply by the number of clients.** 10 × $33 = **$330**.\n4. **Find what is not deductible.** The owner spent 10 × ($60 + $8) = $680, so $680 - $330 = $350 gives no deduction.\n\nAn easy mistake is to put the shipping under the cap, which gives 10 × $25 = $250. Another is to treat the gifts like client meals and take 50% of the total: 50% × $680 = $340. That is close to the right answer only by accident. With $100 gifts, it would give $540, while the correct amount would still be $330.",
+          "followups": [
+            "What if each gift had cost $20 plus $8 of shipping?",
+            "What if one client received two of the gifts?",
+            "What if the owner had mailed imprinted $3 pens instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-sole-proprietorship.business-gifts.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Without a limit, an owner could pass generosity to friends through the business and have taxpayers share the cost. A small flat cap removes the reward for expensive gifts and is easy to check.\n\nThe cap surprises owners who plan on deducting what they spend. Suppose Polar Inc. is run as a sole proprietorship, and its owner sends 200 clients a $75 basket that costs $10 to ship, $17,000 in all.\n\n- Deductible: 200 × ($25 + $10) = $7,000.\n- Not deductible: $10,000.\n- If the owner deducts the full $17,000, net profit is understated by $10,000, and both income tax and self-employment tax are too low.\n\nRecords cause a different loss. An owner who kept only a credit card total cannot show who received what or why. An estimate made at tax time does not meet the rules, so the whole deduction can be denied, including the part under the cap. Keeping a list of names, dates, and amounts when the baskets go out takes a few minutes and protects the $7,000.",
+          "followups": [
+            "Which promotional items are not treated as gifts?",
+            "What must the records for a gift show?",
+            "How does the limit compare with the one for meals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.business-gifts.card-plain": 1,
-        "reg-sole-proprietorship.business-gifts.card-steps": 1,
-        "reg-sole-proprietorship.business-gifts.card-matters": 1
+        "reg-sole-proprietorship.business-gifts.card-steps": 3,
+        "reg-sole-proprietorship.business-gifts.card-matters": 2,
+        "reg-sole-proprietorship.business-gifts.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "e28d9baba141",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A deduction for a bad debt undoes income you reported and never collected. So the first question is whether you reported it.\n\nOn the accrual method, the owner counted the $5,000 as income when sending the bill and may have paid tax on it. When the client fails to pay, the deduction puts that right.\n\nOn the cash method, the owner waited for the money, so the $5,000 was never income. There is nothing to undo. The owner feels the loss either way, but letting the cash-method owner deduct it would count the same missing $5,000 twice.",
+          "id": "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A bad debt deduction undoes income that was reported and never collected. So the first question is whether the income was reported.\n\n**Accrual method.** The owner counted the $5,000 as income when it was earned and billed. Tax may already have been paid on it. When the client fails to pay, the deduction takes the income back out. It is an ordinary deduction on Schedule C, in the year the bill becomes worthless.\n\n**Cash method.** The owner counts income only when the money arrives. The $5,000 never arrived, so it was never income. \"No basis\" means that the owner has no taxed amount invested in the receivable. Allowing a deduction would subtract the same missing $5,000 twice: once by never counting it, and again as a loss.\n\n**What still counts for the cash-method owner.** The costs of doing the work, such as supplies and employees' wages, remain deductible. Only the unpaid fee, including the value of the owner's own time, gives no deduction.\n\n**How bad the debt must be.** A business bad debt can be deducted when a specific bill is wholly or partly worthless. A general allowance for expected losses, as in financial accounting, is not deductible.\n\nOn the exam, the word \"cash-method\" or \"accrual-method\" in the first line may be the fact that decides the answer.",
           "followups": [
-            "Can the owner deduct the costs of doing the work?",
-            "What if only part of the bill is uncollectible?",
-            "What if the client pays after the write-off?"
+            "What if the client pays after the write-off?",
+            "Does a loan to a client follow the same rule?",
+            "Is the deduction ordinary or a capital loss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-example.v1",
+          "id": "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-example.v2",
           "preset": "card-example",
-          "text": "Dana and Ben, both sole proprietors, each bill a client $7,000 in December of Year 1. Both clients go bankrupt in Year 2 and pay nothing.\n\n| | Dana (accrual) | Ben (cash) |\n|---|---:|---:|\n| Year 1 income | $7,000 | $0 |\n| Year 2 bad debt deduction | $7,000 | $0 |\n| Net over two years | $0 | $0 |\n\nBoth end in the same place, taxed on nothing. Dana got there by reporting and then deducting. Ben never reported, so a $7,000 deduction would leave Ben $7,000 *below* zero for work that brought in no money.",
+          "text": "Dana and Ben, both sole proprietors, each bill a client $7,000 in December of Year 1. Both clients go bankrupt in Year 2 and pay nothing.\n\n| | Dana (accrual) | Ben (cash) |\n|---|---:|---:|\n| Year 1 income | $7,000 | $0 |\n| Year 2 bad debt deduction | $7,000 | $0 |\n| Net over two years | $0 | $0 |\n\nBoth end in the same place, taxed on nothing. Dana got there by reporting the fee and then deducting it. Ben never reported it. A $7,000 deduction would leave Ben $7,000 **below** zero for work that brought in no money.\n\n**Change one fact.** In Year 3, each client's bankruptcy pays $2,000 of the bill. Dana already deducted the full amount, so the $2,000 is income as a recovery. Ben reports $2,000 as well, but for a simpler reason: it is the first money received for the work. Again, both report the same total over the years, $2,000.",
           "followups": [
-            "What if Dana's client later pays $2,000?",
+            "What if Dana's bill had been only partly worthless?",
             "What if Ben had lent the client cash instead?",
             "Where does Dana report the deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-matters.v1",
+          "id": "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-matters.v2",
           "preset": "card-matters",
-          "text": "Most small service businesses use the cash method, and unpaid invoices are the loss they feel most. A cash-method freelancer who deducts a $5,000 unpaid bill lowers net profit for a loss that was never income, and both income tax and self-employment tax come out too low. The IRS recovers them with interest.\n\nAn accrual-method owner has the opposite problem. Tax was already paid on the $5,000, so failing to deduct it means paying tax on money that never arrived. The deduction belongs to the year the bill becomes worthless, so old receivables need a look every year.",
+          "text": "The rule makes both methods tax an owner on what is really collected in the end. A mistake breaks that balance in one direction or the other.\n\nMost small service businesses use the cash method, and an unpaid invoice feels like a loss. Suppose a cash-method designer with $60,000 of collected fees deducts a $5,000 unpaid bill.\n\n- Net profit shows $5,000 less than was really earned.\n- Self-employment tax is short by 15.3% × 92.35% × $5,000 = $706, and income tax is short as well.\n- An examiner needs only one question, \"In what year did you report this income?\", to disallow it.\n\nAn accrual-method owner can lose by doing nothing. The $5,000 was taxed in the year it was billed. If nobody reviews old receivables, the deduction is never taken, and the owner has paid tax on money that never came. The deduction belongs to the year the bill becomes worthless, so waiting until someone happens to clean up the ledger can put it in the wrong year. A short review each December, with notes on why each bill cannot be collected, prevents both problems.",
           "followups": [
-            "How do I show that a receivable is worthless?",
-            "Does a loan to a client follow the same rule?",
-            "What is meant by a receivable having no basis?"
+            "How do the methods differ for a loan gone bad?",
+            "What is the treatment of a partly worthless business debt?",
+            "Can the owner deduct the costs of the unpaid work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-plain": 1,
-        "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-example": 1,
-        "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-matters": 1
+        "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-example": 2,
+        "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-matters": 2,
+        "reg-sole-proprietorship.bad-debt-cash-vs-accrual.card-detail": 2
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "95b86e6e9eec",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.worthless-loans.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Lending money is different from sending a bill. Cash you already owned, and already paid tax on, left your hands. So if it does not come back you have a real loss, and the accounting method does not matter.\n\nWhat matters is *why* you lent it. Money lent to keep a supplier running was spent for the business, so the loss is a business cost, deducted in full against business income. Money lent to a friend was a personal favor. The tax law still recognizes the loss, but treats it like a loss on a short-term investment, with the limits that come with one.",
+          "id": "reg-sole-proprietorship.worthless-loans.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Lending money is different from sending a bill. The cash was already the owner's, and it left the owner's hands. That amount is the basis of the loan, so there is a real loss when it does not come back. The accounting method makes no difference.\n\nWhat matters is **why** the money was lent.\n\n**Business reason: the supplier.** The loan kept a key supplier running, so it was made for the business.\n\n- The loss is an ordinary deduction on Schedule C.\n- It is allowed when the debt is partly worthless as well as when it is wholly worthless.\n\n**Personal reason: the friend.** The loan was a favor.\n\n- The loss is a nonbusiness bad debt. Nothing is deductible until the debt is **wholly** worthless.\n- It is a short-term capital loss on Schedule D, however long the loan was outstanding.\n- It offsets capital gains first, then only $3,000 of other income a year ($1,500 for a married person filing separately). The rest carries forward.\n\n**It must be a loan.** Money given with no real expectation of repayment is a gift, and a gift gives no deduction at all. A note, a payment schedule, and efforts to collect show that it was a debt.\n\nAn exam question may make the friend a business owner too. The borrower's business does not matter. The lender's reason does.",
           "followups": [
-            "What if the friend repays part of the loan?",
-            "Why is the loss short-term even after several years?",
-            "What if the money was a gift, not a loan?"
+            "How does an unpaid client bill differ from a loan?",
+            "Does the business loss reduce self-employment tax?",
+            "What if the friend repays part of the loan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.worthless-loans.card-example.v1",
+          "id": "reg-sole-proprietorship.worthless-loans.card-example.v2",
           "preset": "card-example",
-          "text": "Alex, a single, cash-method sole proprietor with no capital gains, lent $10,000 to an important customer to keep it open and $8,000 to a cousin. Both loans become wholly worthless in the same year.\n\n- **Customer:** $10,000 is deducted on Schedule C this year.\n- **Cousin:** $8,000 is a short-term capital loss on Schedule D. Only $3,000 of it can offset Alex's other income this year, and $5,000 carries forward.\n\nIf the cousin could still repay $2,000, Alex would deduct nothing on that loan yet, because a nonbusiness debt must be *wholly* worthless.",
+          "text": "Alex is a single, cash-method sole proprietor with no capital gains. Alex lent $10,000 to an important customer to keep it open and $8,000 to a cousin. Both loans become wholly worthless in the same year.\n\n1. **The customer's loan.** It had a business reason, so $10,000 is an ordinary deduction on Schedule C this year. The cash method does not prevent it, because the cash itself is the basis.\n2. **The cousin's loan.** It was personal, so $8,000 is a short-term capital loss on Schedule D. With no capital gains, only $3,000 offsets other income this year. The other $8,000 - $3,000 = $5,000 carries forward.\n\n**Change one fact.** Both borrowers could still repay $2,000. On the customer's loan, Alex can deduct the $8,000 that is worthless, because a business debt may be partly worthless. On the cousin's loan, Alex deducts **nothing** yet. A nonbusiness debt has to be wholly worthless first.",
           "followups": [
-            "What if the customer could still repay part?",
-            "What if Alex had capital gains this year?",
-            "Would an unpaid bill from the customer be different?"
+            "What if Alex had $6,000 of capital gains this year?",
+            "What if the customer owed an unpaid bill, not a loan?",
+            "What if the cousin's money had really been a gift?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.worthless-loans.card-matters.v2",
+          "id": "reg-sole-proprietorship.worthless-loans.card-matters.v3",
           "preset": "card-matters",
-          "text": "The same $20,000 loss can be worth very different amounts. As a business bad debt, it lowers this year's income tax and self-employment tax in full. As a nonbusiness one, with no capital gains to absorb it, it may take seven years to use at $3,000 a year.\n\nSo people are tempted to call a favor to a friend a business loan. What protects an owner is proof made at the time: a signed note, a business reason, and efforts to collect. Without them, the IRS can move the loss to Schedule D, or treat the money as a gift and allow nothing.",
+          "text": "The law treats a business loss as a cost of earning income, and a personal loss more like a bad investment. The same dollars can therefore be worth very different amounts.\n\nSuppose an owner loses $20,000 on a loan and has no capital gains.\n\n- **As a business bad debt,** all $20,000 lowers this year's income tax. Because it is on Schedule C, it lowers self-employment tax as well.\n- **As a nonbusiness bad debt,** $3,000 is used each year. It takes seven years to use the full amount, and it never reduces self-employment tax.\n\nThat difference tempts people to call a favor to a friend a business loan. If the IRS moves the loss to Schedule D, the owner owes the tax saved on up to $17,000 of the deduction, plus interest. If there was never a real loan, the money is a gift, and even the $3,000 is lost.\n\nWhat protects an owner is proof made when the money was lent: a signed note, a sentence on why the business needed the loan, and later, letters that ask for payment. None of this can be created convincingly after the borrower has failed.",
           "followups": [
             "What counts as a business reason for a loan?",
-            "Why must a personal loan be wholly worthless?",
-            "How does an unpaid client bill differ from a loan?"
+            "Is the loss still short-term after several years?",
+            "Can an accrual-method owner deduct an unpaid fee?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "reg-sole-proprietorship.worthless-loans.card-plain": 1,
-        "reg-sole-proprietorship.worthless-loans.card-example": 1,
-        "reg-sole-proprietorship.worthless-loans.card-matters": 2
+        "reg-sole-proprietorship.worthless-loans.card-example": 2,
+        "reg-sole-proprietorship.worthless-loans.card-matters": 3,
+        "reg-sole-proprietorship.worthless-loans.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "2457d3b009b6",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.never-deductible.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"It helped my business\" is not enough. The tax law first asks whether a cost is ordinary and necessary for the business, and business insurance passes easily. Then it has a list of costs it refuses no matter how useful they were.\n\nClub dues are refused because a club is mostly for the owner's enjoyment. Fines, bribes, and kickbacks are refused because a deduction would reward breaking the law. Political spending is refused so that other taxpayers do not help pay for it. Family expenses are refused because everyone has them, with or without a business.",
+          "id": "reg-sole-proprietorship.never-deductible.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Business insurance is an ordinary and necessary cost, so it passes. The other two are on a list of costs that the law refuses however useful they were. \"It helped my business\" is not enough to get around that list.\n\nIt helps to know why each kind is refused:\n\n- **Mostly personal.** Dues to country clubs and social clubs pay for the owner's enjoyment, even if clients are met there. Commuting to a regular workplace, family expenses, and life insurance that benefits the owner's family fall here too.\n- **Against public policy.** Fines and penalties paid to a government, bribes, and kickbacks. A deduction would lower the cost of breaking the law.\n- **Political.** Contributions to candidates and most lobbying costs. A deduction would make other taxpayers share them.\n- **The tax itself.** Federal income tax is a use of income, not a cost of earning it.\n\nSome costs near these are treated differently. A client meal at the club can still be 50% deductible as a business meal, although the dues are not deductible. The owner's health insurance is not on Schedule C, but it can be deducted elsewhere on the return, so it is not on this list.\n\nOn the exam, a cost paid from the business account, or one that brought in customers, is not deductible for that reason alone. Look at what the cost is.",
           "followups": [
-            "Is commuting to a rented office deductible?",
-            "What about life insurance on the owner?",
-            "Is the owner's health insurance on the list?"
+            "Which business expenses are only partly deductible?",
+            "Is travel between two work sites deductible?",
+            "What does ordinary and necessary mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.never-deductible.card-example.v1",
+          "id": "reg-sole-proprietorship.never-deductible.card-example.v2",
           "preset": "card-example",
-          "text": "Riley's design business paid these costs from its bank account this year: $2,400 for liability insurance, $1,800 of dues to a country club where Riley meets clients, a $300 city penalty for a late permit, and $500 to a candidate for mayor.\n\nRiley deducts **$2,400** on Schedule C. The other $2,600 is not deductible.\n\nMeeting clients at the club does not rescue the dues, since club dues are specifically disallowed. A client lunch there is another matter: it can still be 50% deductible as a business meal if it meets the usual conditions.",
+          "text": "Riley's design business paid these costs from its bank account this year.\n\n1. **$2,400 of liability insurance.** Ordinary and necessary. Deductible.\n2. **$1,800 of dues to a country club** where Riley meets clients. Club dues are specifically disallowed, whatever happens at the club.\n3. **A $300 city penalty** for a late permit. A fine paid to a government is not deductible.\n4. **$500 to a candidate for mayor.** A political contribution is not deductible.\n\nRiley deducts **$2,400** on Schedule C. The other $1,800 + $300 + $500 = $2,600 gives no deduction anywhere on the return.\n\n**Change one fact.** Riley also spends $200 on lunch at the club with a client, to discuss a new project. The lunch is judged by the rules for meals, not by the rule for dues. It has a business purpose, it is not lavish, and Riley is there, so 50% × $200 = $100 is deductible. The dues still are not.",
           "followups": [
-            "What are the conditions for a business meal?",
-            "Does Riley's self-employment tax change too?",
-            "Which other costs are never deductible?"
+            "What if Riley and the client had played golf instead?",
+            "Would Riley's own health insurance be on Schedule C?",
+            "Does the $2,400 lower self-employment tax too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.never-deductible.card-matters.v1",
+          "id": "reg-sole-proprietorship.never-deductible.card-matters.v2",
           "preset": "card-matters",
-          "text": "A sole proprietor's business and personal money often run through one account, and everything paid from it can look like a business cost. Deducting $2,600 of disallowed items lowers both income tax and self-employment tax, and both come back with interest if the return is examined.\n\nThese items also draw attention to everything else. Someone who finds country club dues and parking fines among the \"office expenses\" has good reason to test the rest of the return. The preparer who never asked what was in the account is the one who has to explain it.",
+          "text": "A sole proprietor's business and personal money often run through one account, and everything paid from it can look like a business cost. The list draws a line that does not depend on the owner's opinion of what was useful.\n\nSuppose the return of Kodiak Co.'s owner deducts $5,000 of club dues, fines, and campaign gifts.\n\n- Self-employment tax is understated by 15.3% × 92.35% × $5,000 = $706.\n- In the 24% bracket, income tax may be understated by as much as 24% × $5,000 = $1,200.\n- Both come back with interest if the return is examined.\n\nThe larger cost may be what the items suggest. An examiner who finds country club dues among the \"office expenses\" has a good reason to test the travel, the car, and the meals as well.\n\nThe preparer is involved too. These costs are rarely hidden. They sit in accounts with ordinary names, such as \"memberships\" and \"licenses,\" and one look at the payees would find them. A preparer who sees a round total and never asks has to explain why a cost that the law specifically denies was on a signed return.",
           "followups": [
-            "How does a preparer spot these costs?",
-            "Are federal income taxes deductible on Schedule C?",
-            "Which expenses are only partly deductible?"
+            "How are bribes and kickbacks treated?",
+            "Is commuting to a rented office deductible?",
+            "Can the owner deduct federal income tax anywhere?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.never-deductible.card-plain": 1,
-        "reg-sole-proprietorship.never-deductible.card-example": 1,
-        "reg-sole-proprietorship.never-deductible.card-matters": 1
+        "reg-sole-proprietorship.never-deductible.card-example": 2,
+        "reg-sole-proprietorship.never-deductible.card-matters": 2,
+        "reg-sole-proprietorship.never-deductible.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "98e8b432244b",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "There are two taxes here and one starting point. Schedule C net profit feeds the self-employment tax first. Then the return moves on to figure income tax, and along the way it lets the owner subtract some personal items.\n\nThe owner's health insurance and half of the self-employment tax are in that second stage. They make the income tax smaller, but by then the self-employment tax is already set. It is a matter of order: a deduction can only reduce a tax that is figured after it.",
+          "id": "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The return works in stages, and a deduction can reduce only a tax that is figured after it.\n\n1. **Schedule C** produces net profit.\n2. **Self-employment (SE) tax** is computed from that net profit.\n3. **Adjustments to income** come next. The owner's health insurance and half of the SE tax are deducted here.\n4. **Income tax** is figured later, on what is left.\n\nSo the two deductions lower income tax, but the SE tax has already been set.\n\n**Why the insurance is not on Schedule C.** A sole proprietor is not an employee of the business, so the owner's own coverage is treated as a personal cost with a special deduction. Premiums the business pays for its **employees** are different. They are a cost of having employees, and they go on Schedule C, where they reduce both taxes.\n\n**Why half of the SE tax is deductible.** SE tax covers both the employer's and the employee's halves of Social Security and Medicare. An ordinary employer deducts its half, so the owner gets the same result through an adjustment.\n\nBoth are available to an owner who takes the standard deduction, because adjustments come before the choice to itemize. The owner's contributions to a SEP work the same way. All three also reduce qualified business income, even though they are not on Schedule C.",
           "followups": [
-            "Would health insurance for employees go on Schedule C?",
-            "Why is only half of the SE tax deducted?",
-            "Do these two deductions reduce QBI?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-example.v1",
-          "preset": "card-example",
-          "text": "Morgan, a sole proprietor, has $80,000 of Schedule C net profit and pays $9,000 for their own health insurance.\n\n- **Self-employment tax:** $80,000 × 92.35% = $73,880, and $73,880 × 15.3% = **$11,304**. The insurance plays no part.\n- **Adjustments to income:** $9,000 of insurance plus half of the tax, $5,652, or $14,652 in all.\n\nIf Morgan had put the insurance on Schedule C, net profit would show as $71,000 and self-employment tax would come out about $1,272 too low.",
-          "followups": [
-            "What is Morgan's AGI if there is no other income?",
-            "What is Morgan's qualified business income?",
-            "What if Morgan also had wages from a job?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Premiums are often the owner's largest personal cost, and they are usually paid from the business account, so they drift onto Schedule C. On $15,000 of premiums, that understates self-employment tax by about $2,119, which the owner owes later with interest.\n\nThe opposite mistake is to see that they do not belong on Schedule C and drop them. They are still deductible, even for someone who does not itemize. In a 22% bracket, forgetting the $15,000 costs $3,300 of income tax for no reason. The place matters, and so does taking the deduction at all.",
-          "followups": [
-            "What other items are adjustments rather than Schedule C deductions?",
             "How is self-employment tax computed?",
-            "How would an S corporation change this?"
+            "When does the additional 0.9% Medicare tax apply?",
+            "How does an S corporation report an owner's premiums?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-example.v2",
+          "preset": "card-example",
+          "text": "Morgan, a sole proprietor, has $80,000 of Schedule C net profit and pays $9,000 for Morgan's own health insurance.\n\n1. **Self-employment tax.** $80,000 × 92.35% = $73,880, and $73,880 × 15.3% = **$11,304**. The insurance plays no part.\n2. **Half of that tax.** $11,304 ÷ 2 = $5,652.\n3. **Adjustments to income.** $9,000 + $5,652 = **$14,652**, taken on Schedule 1 of Form 1040.\n\n**Change one fact.** The $9,000 is for Morgan's only employee, not for Morgan, and the $80,000 is the profit before that cost. Now the premiums are a business expense. Net profit is $80,000 - $9,000 = $71,000, and the tax is $71,000 × 92.35% × 15.3% = $10,032. The same payment saves $11,304 - $10,032 = $1,272 of self-employment tax, only because of who was covered.",
+          "followups": [
+            "What is Morgan's qualified business income in the first case?",
+            "What if Morgan also had wages from another job?",
+            "Where would Morgan's own SEP contribution go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Where a deduction goes decides which taxes it reduces. The owner's premiums are a common place to get that wrong, because they are large and are usually paid from the business account.\n\nSuppose Panda Industries is a sole proprietorship whose owner pays $15,000 of premiums. Two mistakes are possible.\n\n- **The preparer puts them on Schedule C.** Self-employment tax is understated by 15.3% × 92.35% × $15,000 = $2,119. The owner owes it later, with interest. Income tax looks nearly right, so nothing seems wrong.\n- **The preparer leaves them off entirely,** knowing that they do not belong on Schedule C. In the 22% bracket, the owner may pay as much as 22% × $15,000 = $3,300 of income tax for no reason. No one will write to say that a deduction was missed.\n\nThe second mistake is the quieter one. The IRS may find the first, but the owner has to find the second.\n\nWhen you see personal items in the business books, moving them off Schedule C is only half of the job. The other half is to ask whether they have a place somewhere else on the return.",
+          "followups": [
+            "Do these adjustments reduce QBI?",
+            "What other owner costs are adjustments to income?",
+            "Is life insurance on the owner deductible too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-plain": 1,
-        "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-example": 1,
-        "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-matters": 1
+        "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-example": 2,
+        "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-matters": 2,
+        "reg-sole-proprietorship.owner-health-insurance-and-se-tax.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "e2905ff815cd",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Social Security and Medicare are taxes on *work*. For a sole proprietor, the law does not try to split pay for work from profit on the business. It treats the whole profit as earned by the owner's labor.\n\nAn S corporation is a separate employer. It pays the owner a wage, and that wage is the pay for work. What is left is a return on owning the company, so it bears income tax but no payroll tax.\n\nThat is also why the wage must be reasonable. An owner who works full time cannot call it all profit.",
+          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Social Security and Medicare taxes fall on pay for work. The two forms of business define that pay differently.\n\n**Sole proprietorship.** The owner and the business are one person, so nobody pays the owner a wage. The law does not try to separate pay for work from profit on the business. All net profit counts. It is multiplied by 92.35%, which stands in for the deduction an employer would get for its half of the tax.\n\n**S corporation.** The corporation is a separate employer. It pays the owner a wage for the work, and only the wage bears payroll taxes. What is left passes through as a return on owning the company. It bears income tax, but no Social Security or Medicare tax.\n\n**What does not change**\n\n- All $90,000 is still taxed to the owner as income, part as wages and part as profit.\n- The total rate on what is covered is the same 15.3% either way. The corporation and the employee each pay half, and the sole proprietor pays both halves.\n\n**The condition.** The wage must be reasonable for the work done. If the $50,000 were too low, the IRS could treat distributions as wages and collect the payroll taxes.\n\nA common wrong choice says that an S corporation owner owes payroll tax on all $90,000, or on none of it. The answer is the wages alone.",
           "followups": [
-            "What makes an owner's wage reasonable?",
-            "Does the rest of the profit still bear income tax?",
-            "Why is profit multiplied by 92.35%?"
+            "What makes a shareholder's wage reasonable?",
+            "How does the Social Security wage base affect this?",
+            "How much of the SE tax can a sole proprietor deduct?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-steps.v1",
+          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sole proprietorship.** All of the net profit counts, after the 92.35% factor: 92.35% × $90,000 = **$83,115**.\n2. **S corporation.** Only wages count: **$50,000**, if that is reasonable pay for the owner's work.\n3. **What the gap is worth.** Assume both amounts are under the Social Security wage base, so the full 15.3% applies. Sole proprietor: 15.3% × $83,115 = $12,717. S corporation, both halves together: 15.3% × $50,000 = $7,650. The difference is $5,067.\n\nThe slip is to treat the S corporation's remaining profit as tax-free. It still bears income tax on the owner's return. It only escapes payroll tax.",
+          "text": "1. **Sole proprietorship: find the amount taxed.** All net profit counts, after the 92.35% factor: 92.35% × $90,000 = **$83,115**.\n2. **S corporation: find the amount taxed.** Only the wages count: **$50,000**, if that is reasonable pay for the owner's work.\n3. **Compute the tax on each.** Assume that both amounts are under the Social Security wage base, so the full 15.3% applies. Sole proprietor: 15.3% × $83,115 = $12,717. S corporation, both halves together: 15.3% × $50,000 = $7,650.\n4. **Compare.** $12,717 - $7,650 = $5,067 less employment tax with the S corporation, before the costs of running one.\n\nAn easy mistake is to skip the 92.35% and tax the full $90,000, which gives 15.3% × $90,000 = $13,770. Another is to apply 92.35% to the wages. That factor belongs only to self-employment income.",
           "followups": [
+            "What if reasonable pay were $80,000?",
             "What if the owner took no wages at all?",
-            "How is half of the SE tax deducted?",
             "What if profit were above the wage base?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters.v2",
+          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The lower employment tax is why many owners think about an S corporation once profit is well above what their work would earn as pay. It is not free: there is a payroll to run and another return to file, so at lower profits the costs can eat the saving.\n\nThe wage is where it goes wrong. An owner who pays themselves $10,000 for full-time work to save more tax invites the IRS to treat distributions as wages. Then the corporation owes the unpaid payroll taxes with penalties and interest.",
+          "text": "For a small business with good profit, employment tax can be larger than income tax, so this difference is a main reason that owners choose an S corporation. It is worth knowing both when it helps and when it does not.\n\nThe saving comes from the gap between profit and reasonable pay. If the owner's work is worth everything the business earns, there is no gap and no saving. The corporation also has costs: a payroll to run, a second return to file, and rules on who may own the stock.\n\nThe wage is where it goes wrong. Suppose the owner in this question works full time but takes only $10,000 of wages and $80,000 of distributions. Reasonable pay is $50,000.\n\n- The IRS can treat $50,000 - $10,000 = $40,000 of the distributions as wages.\n- The payroll tax on that is 15.3% × $40,000 = $6,120 a year, plus interest and penalties, often for several years.\n\nA plan meant to save about $5,000 a year now costs more than it saved. The benefit is real only for an owner who pays a wage that would stand up to a comparison with the market.",
           "followups": [
-            "Does an S corporation change the owner's liability?",
-            "What does a sole proprietorship cost to run by comparison?",
-            "How does each choice affect the QBI deduction?"
+            "Does an S corporation protect the owner from business debts?",
+            "How does each choice affect the QBI deduction?",
+            "Does the rest of the profit still bear income tax?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "reg-sole-proprietorship.se-tax-vs-s-corporation.card-plain": 1,
-        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-steps": 1,
-        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters": 2
+        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-steps": 3,
+        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters": 3,
+        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "2d0d5fdf72d5",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.qbi-what-it-reduces.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A tax return is a series of steps: business profit, then AGI, then taxable income. The QBI deduction comes in at the last step.\n\nSo it cannot touch anything figured earlier. AGI was settled a step before, and self-employment tax comes straight from business profit. The deduction also is not a cost the business paid. It is a break the law gives on business income, which is why it never appears on Schedule C.\n\nThe result: less income tax, the same self-employment tax, and the same AGI for any limit that depends on AGI.",
+          "id": "reg-sole-proprietorship.qbi-what-it-reduces.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A return is a series of steps, and the deduction for qualified business income (QBI) comes near the end.\n\n1. Schedule C net profit is found, and self-employment tax is computed from it.\n2. Adjustments to income lead to adjusted gross income (AGI).\n3. The standard or itemized deductions **and the QBI deduction** lead to taxable income.\n4. Income tax is computed.\n\nA deduction in step 3 cannot change anything settled in steps 1 and 2. So self-employment tax and AGI stay as they were, and only the income tax falls.\n\n**It is not a business expense.** The owner did not spend anything. It is a break the law gives on business income, worth up to 20% of it, so it never appears on Schedule C.\n\n**It is not an itemized deduction either.** An owner who takes the standard deduction still gets it.\n\n**What limits it.** For an owner below the income threshold, the deduction is the smaller of 20% of QBI or 20% of taxable income (before this deduction) less net capital gain. QBI itself is net profit less half of the self-employment tax, the owner's health insurance, and the owner's retirement contributions.\n\nAn exam question may list three effects and ask which is true. \"Reduces AGI\" and \"reduces self-employment tax\" are both wrong, however natural they sound for a business deduction.",
           "followups": [
-            "Do I have to itemize to claim it?",
-            "What does \"qualified business income\" leave out?",
-            "What is the overall limit on the deduction?"
+            "What income does QBI leave out?",
+            "What happens above the income threshold?",
+            "Do S corporation shareholders get this deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.qbi-what-it-reduces.card-example.v1",
+          "id": "reg-sole-proprietorship.qbi-what-it-reduces.card-example.v2",
           "preset": "card-example",
-          "text": "Sam is single, and a sole proprietorship is Sam's only source of income. After the adjustment for half of the self-employment tax, AGI is $75,000. Suppose the standard deduction is $16,000.\n\n- Taxable income before the QBI deduction: $75,000 - $16,000 = $59,000.\n- QBI is also $75,000, so the deduction is the lesser of 20% × $75,000 = $15,000 or 20% × $59,000 = $11,800: **$11,800**.\n- Taxable income: $59,000 - $11,800 = $47,200.\n\nAGI is still $75,000, and Sam's self-employment tax is the same as if the deduction did not exist.",
+          "text": "Sam is single, and a sole proprietorship is Sam's only source of income. After the adjustment for half of the self-employment tax, AGI is $75,000. QBI is also $75,000. Suppose that the standard deduction is $16,000.\n\n1. **Taxable income before the QBI deduction.** $75,000 - $16,000 = $59,000.\n2. **The two limits.** 20% × $75,000 = $15,000 of QBI, and 20% × $59,000 = $11,800 of taxable income. The smaller is **$11,800**.\n3. **Taxable income.** $59,000 - $11,800 = $47,200.\n\nAGI is still $75,000, and self-employment tax is the same as if the deduction did not exist.\n\n**Change one fact.** Sam also earns $40,000 of wages at another job. AGI is $115,000, and taxable income before the deduction is $99,000. Now 20% × $99,000 = $19,800 is the larger limit, so Sam gets the full 20% of QBI, $15,000. The wages are not QBI, but they raised the ceiling.",
           "followups": [
             "What if Sam also had a large capital gain?",
             "What if Sam paid for their own health insurance?",
-            "What happens above the income threshold?"
+            "Would interest earned on Sam's savings be QBI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.qbi-what-it-reduces.card-matters.v1",
+          "id": "reg-sole-proprietorship.qbi-what-it-reduces.card-matters.v2",
           "preset": "card-matters",
-          "text": "Expecting too much from this deduction leads to a surprise in April. An owner with a $10,000 QBI deduction in a 22% bracket saves $2,200 of income tax. Someone who thinks it also cuts self-employment tax may set aside about $1,400 too little.\n\nAGI matters because other things hang on it, such as credits that shrink as AGI rises. An owner hoping that the QBI deduction will bring AGI under one of those limits will be disappointed. A deductible retirement contribution or self-employed health insurance does lower AGI.",
+          "text": "The deduction was created to lower income tax on business profit, not to change what owners pay into Social Security and Medicare. Expecting more from it leads to shortfalls and bad plans.\n\n**Too little set aside.** Suppose Grizzly Inc. is a sole proprietorship whose owner expects a $10,000 QBI deduction. In the 22% bracket, it saves 22% × $10,000 = $2,200 of income tax. If the owner assumes that it lowers self-employment tax too, the estimated payments will be short by 15.3% × 92.35% × $10,000 = $1,413. That shows up in April as a balance due, perhaps with a penalty.\n\n**A plan that cannot work.** Other tax benefits shrink or end as AGI rises. An owner whose AGI is $4,000 over such a limit may count on the $10,000 deduction to get under it. It will not, because the deduction comes after AGI. A deductible retirement contribution of $4,000 would have worked. By the time the return is prepared, it may be too late to make some of those choices.\n\nBoth problems come from one mistaken picture: that this is an ordinary business expense. It is a step on the way to taxable income, and nothing earlier on the return feels it.",
           "followups": [
-            "How do those adjustments change QBI?",
-            "Is the deduction available to every kind of business?",
-            "Does an S corporation owner get this deduction?"
+            "Which deductions do lower AGI?",
+            "How do retirement contributions affect QBI?",
+            "Is reasonable S corporation pay counted as QBI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.qbi-what-it-reduces.card-plain": 1,
-        "reg-sole-proprietorship.qbi-what-it-reduces.card-example": 1,
-        "reg-sole-proprietorship.qbi-what-it-reduces.card-matters": 1
+        "reg-sole-proprietorship.qbi-what-it-reduces.card-example": 2,
+        "reg-sole-proprietorship.qbi-what-it-reduces.card-matters": 2,
+        "reg-sole-proprietorship.qbi-what-it-reduces.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "e556d440ffae",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.sale-of-the-business.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You can sell a corporation by handing over its stock. A sole proprietorship has no such thing to hand over. The business *is* the owner's equipment, inventory, and customer goodwill, so selling it means selling those things one by one, even if the buyer writes one check.\n\nThe price is divided among the assets, and each one is taxed the way it would be on its own. Inventory is what the business sells, so its profit is ordinary income. Depreciation already deducted on equipment comes back as ordinary income. Goodwill is usually where the capital gain is.",
+          "id": "reg-sole-proprietorship.sale-of-the-business.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A corporation can be sold by handing over its stock. A sole proprietorship has nothing like that. The business **is** the owner's equipment, inventory, receivables, and goodwill. Selling it means selling those things one by one, even if the buyer writes a single check.\n\nSo the price is divided among the assets, and the gain or loss on each is found from that asset's own basis. Each then keeps its own character:\n\n- **Inventory:** ordinary income. Selling it is what the business does.\n- **Equipment, up to the depreciation taken:** ordinary income. The deductions reduced ordinary income earlier, and recapture takes that back.\n- **Equipment, above its original cost:** Section 1231 gain, if it was held more than one year.\n- **Land and buildings used in the business:** generally Section 1231 gain, with special rules for the depreciation on buildings.\n- **Goodwill the owner built up:** capital gain. Its basis is usually zero, because the owner never paid for it.\n\nOne asset can produce a loss while another produces a gain, and they are not simply netted into one figure of one kind.\n\nA choice that treats the whole gain as capital gain, or that compares the total price with one \"basis in the business,\" is wrong. There is no single basis, which is why the owner has to track each asset separately from the day it was bought.",
           "followups": [
-            "How is the price divided among the assets?",
-            "What if one asset sells at a loss?",
-            "How does this differ from selling a partnership interest?"
+            "How does selling a corporation's stock differ?",
+            "What is depreciation recapture?",
+            "How are net Section 1231 gains taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.sale-of-the-business.card-example.v1",
+          "id": "reg-sole-proprietorship.sale-of-the-business.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan sells a repair shop, owned for ten years, for $84,000:\n\n| Asset | Price | Basis | Result |\n|---|---:|---:|---|\n| Inventory | $14,000 | $10,000 | $4,000 ordinary |\n| Equipment (cost $30,000) | $20,000 | $8,000 | $12,000 ordinary, depreciation recapture |\n| Goodwill Jordan built up | $50,000 | $0 | $50,000 long-term capital gain |\n\nThe total gain is $66,000, of which **$16,000 is ordinary** and **$50,000 is capital**. The equipment's gain is all recapture because Jordan had deducted $22,000 of depreciation on it, more than the gain.",
+          "text": "Jordan sells a repair shop, owned for ten years, for $84,000.\n\n| Asset | Price | Basis | Result |\n|---|---:|---:|---|\n| Inventory | $14,000 | $10,000 | $4,000 ordinary |\n| Equipment (cost $30,000) | $20,000 | $8,000 | $12,000 ordinary |\n| Goodwill Jordan built up | $50,000 | $0 | $50,000 long-term capital gain |\n\nThe equipment's gain is all recapture. Jordan had deducted $30,000 - $8,000 = $22,000 of depreciation, more than the $12,000 gain. In total, **$16,000 is ordinary** and **$50,000 is capital**.\n\n**Change one fact.** The equipment sells for $35,000, more than it cost. The gain is $35,000 - $8,000 = $27,000. The first $22,000 is ordinary, matching the depreciation taken. The other $5,000 is the rise above original cost, and it is Section 1231 gain. The total price is then $99,000, with $26,000 ordinary, $5,000 Section 1231, and $50,000 capital.",
           "followups": [
-            "When would the equipment produce §1231 gain?",
-            "What if the shop included a building?",
-            "Who decides how the price is allocated?"
+            "What if the inventory sold for less than its basis?",
+            "What if Jordan had bought the goodwill from someone else?",
+            "What if the shop's building were included?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-sole-proprietorship.sale-of-the-business.card-matters.v1",
+          "id": "reg-sole-proprietorship.sale-of-the-business.card-matters.v2",
           "preset": "card-matters",
-          "text": "An owner who has heard that \"selling a business is a capital gain\" can badly underestimate the tax. On $100,000 of ordinary income, a seller in a 32% bracket owes $32,000, compared with $15,000 at a 15% long-term rate. Money already promised to a retirement account or a new house may have to go to the IRS.\n\nIt also makes the price split worth negotiating. More on goodwill helps the seller, and more on equipment gives the buyer faster write-offs. An owner who signs without looking at the allocation, or who never kept the basis of each asset, gives up money at the table.",
+          "text": "Taxing each asset by itself keeps an owner from turning ordinary income into capital gain just by selling everything at once. Profit on inventory is ordinary whether it is sold over a year of trade or in one afternoon.\n\nAn owner who has heard that selling a business is a capital gain can badly underestimate the tax. Suppose Sloth Bear Co., a sole proprietorship, is sold, and $100,000 of the gain turns out to be on inventory and recapture.\n\n- At a 15% long-term rate, the owner expected 15% × $100,000 = $15,000.\n- In the 32% bracket, the tax is 32% × $100,000 = $32,000.\n- The missing $17,000 may already be promised to a new house or a retirement account.\n\nIt also makes the division of the price worth attention. More on goodwill helps the seller. More on equipment and inventory gives the buyer faster deductions. The two sides want opposite things, and an owner who signs without looking at the schedule has let the buyer decide.\n\nRecords matter as well. An owner who cannot prove what an asset cost, or what depreciation was taken, may end up paying tax on more gain than there was.",
           "followups": [
-            "What records of basis should an owner keep?",
-            "How is the sale of a corporation's stock different?",
-            "What part of a sale can be §1231 gain?"
+            "Why is the basis of self-created goodwill usually zero?",
+            "Can one asset be sold at a loss in the same deal?",
+            "Does an owner have a basis in the business as a whole?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sole-proprietorship.sale-of-the-business.card-plain": 1,
-        "reg-sole-proprietorship.sale-of-the-business.card-example": 1,
-        "reg-sole-proprietorship.sale-of-the-business.card-matters": 1
+        "reg-sole-proprietorship.sale-of-the-business.card-example": 2,
+        "reg-sole-proprietorship.sale-of-the-business.card-matters": 2,
+        "reg-sole-proprietorship.sale-of-the-business.card-detail": 1
       }
     }
   ]

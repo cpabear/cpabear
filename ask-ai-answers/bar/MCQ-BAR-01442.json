@@ -3,16 +3,16 @@
   "hash": "e582fd351711",
   "answers": [
     {
-      "id": "MCQ-BAR-01442.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01442.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 70.0%. ABC analysis ranks items by annual dollar usage, which is units used times unit cost. Headlamps and tents rank highest and are the A items.\n\n**33.3%.** This is the A items' share of the number of products, two of six. The question asks for their share of dollar usage.\n\n**40.0%.** This ranks by unit cost, so it picks kayaks and tents, $400,000 of the $1,000,000 total.\n\n**45.0%.** This ranks by units used, so it picks tent stakes and headlamps, $450,000. Many cheap units can still add up to little money.\n\n**70.0%.** This is the answer. Headlamps at $400,000 and tents at $300,000 make $700,000 of $1,000,000.",
+      "text": "The answer is 70.0%. ABC analysis ranks items by annual dollar usage, units used times unit cost, and the A items are usually a small share of the items but a large share of the dollars.\n\n**33.3%.** This is the A items' share of the products, two of six. ABC analysis cares about their share of the money: a small fraction of the items typically accounts for most of the dollar usage.\n\n**40.0%.** This ranks the products by unit cost, which picks kayaks ($200) and tents ($150), with dollar usage of $100,000 and $300,000. Kayaks sell only 500 units a year, so despite their price they rank third by dollar usage.\n\n**45.0%.** This ranks the products by units used, which picks tent stakes (250,000) and headlamps (50,000), with dollar usage of $50,000 and $400,000. Tent stakes are used in the largest numbers but cost $0.20 each, so they have the smallest dollar usage of all.\n\n**70.0%.** This is the answer. Headlamps ($400,000) and tents ($300,000) lead the dollar ranking, $700,000 of the $1,000,000 total.\n\n| Product | Dollar usage | Rank |\n|---|---:|---:|\n| Headlamps | $400,000 | 1 |\n| Tents | 300,000 | 2 |\n| Kayaks | 100,000 | 3 |\n| Camp stoves | 90,000 | 4 |\n| Water bottles | 60,000 | 5 |\n| Tent stakes | 50,000 | 6 |\n| Total | $1,000,000 | |",
       "followups": [
         "What control suits the tent stakes?",
         "Why do A items need frequent counts?",
         "How does a two-bin system work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01442.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01442.mcq-steps.v1",
+      "id": "MCQ-BAR-01442.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Dollar usage of each product.** Kayaks 500 × $200 = $100,000; tents 2,000 × $150 = $300,000; headlamps 50,000 × $8 = $400,000; camp stoves 1,000 × $90 = $90,000; water bottles 20,000 × $3 = $60,000; tent stakes 250,000 × $0.20 = $50,000.\n2. **Total.** $1,000,000.\n3. **Rank and take the top two.** Headlamps and tents: $400,000 + $300,000 = $700,000.\n4. **Share.** $700,000 ÷ $1,000,000 = 70.0%.\n\nThe answer is 70.0%. On the exam, multiply before you rank: neither unit cost nor units alone decides the class.",
+      "text": "1. **What to rank by.** ABC analysis puts control where the money goes, so rank by annual dollar usage: units times unit cost. Neither figure alone shows it.\n2. **Dollar usage.** Compute it for each product.\n   - Kayaks: 500 × $200 = $100,000.\n   - Tents: 2,000 × $150 = $300,000.\n   - Headlamps: 50,000 × $8 = $400,000.\n   - Camp stoves: 1,000 × $90 = $90,000.\n   - Water bottles: 20,000 × $3 = $60,000.\n   - Tent stakes: 250,000 × $0.20 = $50,000.\n3. **Total.** The six add up to $1,000,000.\n4. **A items.** The two highest are headlamps and tents: $400,000 + $300,000 = $700,000.\n5. **Share.** $700,000 ÷ $1,000,000 = **70.0%**.\n\nThe most common slip is to rank by unit cost, which picks kayaks and tents and gives 40.0%. Ranking by units picks tent stakes and headlamps and gives 45.0%. Two of six products, 33.3%, is the share of items, not of dollars.",
       "followups": [
-        "What share of dollar usage do the other four have?",
+        "How should Sun Bear control its A items?",
         "What if kayak sales rose to 2,500 units?",
-        "Which products might be B items here?"
+        "Why keep generous stocks of cheap C items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01442.mcq-explain-choices": 2,
+    "MCQ-BAR-01442.mcq-explain-choices": 3,
     "MCQ-BAR-01442.mcq-concept": 1,
-    "MCQ-BAR-01442.mcq-steps": 1
+    "MCQ-BAR-01442.mcq-steps": 2
   }
 }

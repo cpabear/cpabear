@@ -201,7 +201,13 @@ When a corporation gives property rather than cash, the first step is to measure
 
 C corporations get one more rule. Inventory given to a public charity that uses it solely for the care of the ill, the needy, or infants, with a written statement from the charity confirming that use, qualifies for an **enhanced** amount: basis plus half of the appreciation, but never more than twice the basis. Only C corporations may use this rule for general inventory.
 
-> **Example:** Panda Industries gives new blankets from its inventory, with a basis of \$12,000 and a fair market value of \$20,000, to a homeless shelter that is a public charity and gives them to people in need. Its contribution is \$12,000 + ½ × \$8,000 = \$16,000, under the ceiling of 2 × \$12,000 = \$24,000. Had Panda given the blankets to an art museum to sell in its gift shop, the contribution would be only the \$12,000 basis.
+> **Example:** Panda Industries gives new blankets from its inventory, with a basis of \$12,000 and a fair market value of \$20,000, to a homeless shelter that is a public charity and gives them to people in need.
+>
+> - **Basis plus half of the appreciation:** \$12,000 + ½ × \$8,000 = \$16,000
+> - **Ceiling, twice the basis:** 2 × \$12,000 = \$24,000
+> - **Contribution:** **\$16,000**, because it is under the ceiling
+>
+> Had Panda given the blankets to an art museum to sell in its gift shop, the contribution would be only the \$12,000 basis.
 
 <MultipleChoice id="MCQ-REG-00748">
 
@@ -459,7 +465,15 @@ An NOL carryforward does more than reduce taxable income. It also shrinks the ba
 
 The two deductions meet at the other end too, because the 80% limit on a post-2017 NOL is measured on taxable income **after** the charitable deduction. If the NOL is smaller than that limit, it is deducted in full, and the steps below work in order. If the limit binds, each deduction depends on the other, and the two amounts have to be solved for together, a job for tax software.
 
-> **Example:** In 2026, Bear Co. has taxable income of \$400,000 before the charitable and NOL deductions, and no dividends. It has a \$100,000 NOL carryforward from 2024 and gives \$40,000 of cash to public charities. The NOL is far below its 80% limit, so Bear deducts all of it, and the charitable base is \$300,000. The floor is \$3,000 and the cap is \$30,000, so Bear deducts \$30,000 - \$3,000 = **\$27,000** of contributions. Taxable income is \$400,000 - \$27,000 - \$100,000 = **\$273,000**. Measured on \$400,000 instead, the charitable deduction would come to \$36,000, which is \$9,000 too much.
+> **Example:** In 2026, Bear Co. has taxable income of \$400,000 before the charitable and NOL deductions, and no dividends. It has a \$100,000 NOL carryforward from 2024 and gives \$40,000 of cash to public charities.
+>
+> 1. **NOL deduction:** all \$100,000, which is far below the 80% limit
+> 2. **Charitable base:** \$400,000 - \$100,000 = \$300,000
+> 3. **Floor and cap:** 1% × \$300,000 = \$3,000, and 10% × \$300,000 = \$30,000
+> 4. **Contribution deduction:** \$30,000 - \$3,000 = **\$27,000**
+> 5. **Taxable income:** \$400,000 - \$27,000 - \$100,000 = **\$273,000**
+>
+> Measured on \$400,000 instead, the charitable deduction would come to \$36,000, which is \$9,000 too much.
 
 ### Putting it together {/* #putting-it-together */}
 
@@ -528,7 +542,7 @@ Credits reduce the tax dollar for dollar:
 | **Research credit** | 20% of qualified research expenses above a base amount, or 14% under the alternative simplified method |
 | **Foreign tax credit** | Credit for foreign income taxes, limited to the U.S. tax on foreign-source income; excess credits carry back 1 year and forward 10 |
 
-The general business credit for a year cannot exceed the corporation's net income tax minus 25% of the part of its net regular tax liability above \$25,000 (or minus its tentative minimum tax, if that is larger, which is rare outside the largest corporations).
+The general business credit for a year cannot exceed the corporation's net income tax minus 25% of the part of that tax above \$25,000.
 
 > **Example:** Panda Industries' \$420,000 tax allows up to \$420,000 - 25% × (\$420,000 - \$25,000) = \$420,000 - \$98,750 = **\$321,250** of general business credits this year. Any excess carries back 1 year and forward 20.
 
@@ -545,7 +559,7 @@ Polar Co., a calendar-year C corporation, has 2026 taxable income of \$500,000 a
 - [o] \$85,000
   > The limit is \$105,000 - 25% × (\$105,000 - \$25,000) = \$105,000 - \$20,000 = \$85,000, which is less than the \$90,000 available.
 
-The general business credit cannot exceed net income tax minus 25% of the net regular tax liability above \$25,000: \$105,000 - 25% × \$80,000 = \$85,000. Polar uses \$85,000 of its \$90,000 of credits, leaving \$20,000 of tax due, and carries the other \$5,000 back 1 year and then forward up to 20 years.
+The general business credit cannot exceed net income tax minus 25% of the part of that tax above \$25,000: \$105,000 - 25% × \$80,000 = \$85,000. Polar uses \$85,000 of its \$90,000 of credits, leaving \$20,000 of tax due, and carries the other \$5,000 back 1 year and then forward up to 20 years.
 
 </MultipleChoice>
 
@@ -680,6 +694,29 @@ A nonliquidating distribution is taxed in three tiers. It is a dividend to the e
 ### Formation {/* #formation */}
 
 When one or more persons transfer property to a corporation for its stock and together **control** it (own at least 80%) immediately afterward, no gain or loss is generally recognized under **Section 351**. The shareholders take a basis in their stock equal to the basis of the property transferred, adjusted for any boot, and the corporation takes a carryover basis in the property.
+
+Two things a founder often brings to a new corporation, a debt and personal work, can be taxed even though the rest of the exchange is not:
+
+- **Debt greater than basis.** When a corporation takes over a shareholder's debt, the relief is generally not boot. But if the debt assumed exceeds the total basis of the property the shareholder transfers, the excess is gain under **Section 357(c)**. Debt assumed also lowers the shareholder's stock basis, which cannot go below zero, and any gain the shareholder recognizes raises both the stock basis and the corporation's basis in the property.
+- **Stock for services.** Services are not property, so Section 351 does not cover them. A person who receives stock for services has **ordinary income** equal to the stock's fair market value and takes that value as basis. Unless that person also transfers property, those shares do not count toward the 80% control test.
+
+> **Example:** Taylor, Morgan, and Casey form Cub Supply, which also takes over the mortgage on Taylor's land.
+>
+> | Shareholder | Contributes | Shares |
+> |---|---|---:|
+> | Taylor | Land: value \$95,000, basis \$30,000, mortgage \$45,000 | 50 |
+> | Morgan | Cash of \$40,000 | 40 |
+> | Casey | Legal work worth \$10,000 | 10 |
+>
+> Taylor and Morgan transferred property, and together they own 90% of the shares, so Section 351 applies.
+>
+> - **Taylor's gain:** \$45,000 - \$30,000 = **\$15,000**, because the debt is greater than the basis
+> - **Taylor's stock basis:** \$30,000 - \$45,000 + \$15,000 = **\$0**
+> - **Cub Supply's basis in the land:** \$30,000 + \$15,000 = **\$45,000**
+> - **Morgan:** no gain, and a stock basis of **\$40,000**
+> - **Casey:** ordinary income of **\$10,000**, and a stock basis of **\$10,000**
+
+TCP tests these exchanges in more depth, including boot, the holding period, and debt assumed for a tax-avoidance purpose: see [Contributions of Property](../../tcp/entity-tax-compliance/c-corporations.md#contributions-of-property-351).
 
 <MultipleChoice id="MCQ-REG-00765">
 

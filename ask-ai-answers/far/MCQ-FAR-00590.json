@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00590.mcq-concept.v2",
+      "id": "MCQ-FAR-00590.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The effective tax rate is total tax expense, current plus deferred, divided by pretax financial income.\n\nTemporary differences shift tax between years. The deferred tax offsets them, so with one rate they do not change the effective rate. Permanent differences never reverse, so they do.\n\nHere, the municipal interest pulls the rate down, and the fines push it up less. The depreciation difference has no net effect. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
+      "text": "This question tests the effective tax rate and why only permanent differences move it.\n\nThe effective tax rate is total income tax expense, current plus deferred, divided by pretax financial income. Temporary differences shift tax between years, but each one comes with a deferred tax that offsets its effect on this year's expense, so on their own they leave total expense at the statutory rate times book income. Permanent differences never reverse and get no deferred tax, so they change total expense for good and move the effective rate.\n\nGrizzly's total expense is $182,700 current + $16,800 deferred = $199,500, or 19.95% of $1,000,000. A rate reconciliation, like the one a public business entity presents, shows where the gap from 21% comes from:\n\n| | Amount | Percent |\n|---|--:|--:|\n| Tax at the statutory rate ($1,000,000 × 21%) | $210,000 | 21.00% |\n| Municipal bond interest, nontaxable ($60,000 × 21%) | (12,600) | (1.26%) |\n| Fines, nondeductible ($10,000 × 21%) | 2,100 | 0.21% |\n| Income tax expense and effective rate | $199,500 | 19.95% |\n\nThe $80,000 depreciation difference does not appear: it lowers current tax by $16,800 and raises deferred tax by the same $16,800. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
       "followups": [
         "What if the enacted rate changed during the year?",
         "Do tax credits change the effective rate too?",
         "Which items appear in a rate reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00590.mcq-steps.v1",
+      "id": "MCQ-FAR-00590.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute taxable income.** $1,000,000 - $60,000 (tax-free interest) + $10,000 (nondeductible fines) - $80,000 (extra tax depreciation) = $870,000.\n2. **Compute current tax.** $870,000 × 21% = $182,700.\n3. **Compute deferred tax.** The extra tax depreciation will be taxed later: $80,000 × 21% = $16,800 of deferred tax expense.\n4. **Total the expense.** $182,700 + $16,800 = $199,500.\n5. **Divide by pretax financial income.** $199,500 ÷ $1,000,000 = 19.95%.\n\nA faster route on the exam: with one rate for all years, apply it to book income adjusted for permanent differences only. ($1,000,000 - $60,000 + $10,000) × 21% = $199,500, which gives 19.95% without touching the temporary difference.",
+      "text": "1. **Taxable income.** The municipal bond interest is never taxed, the fines are never deductible, and the return takes $80,000 more depreciation: $1,000,000 - $60,000 + $10,000 - $80,000 = $870,000.\n2. **Current tax.** This is the tax owed for Year 1: $870,000 × 21% = $182,700.\n3. **Deferred tax.** The extra depreciation only postpones tax, so the tax on it is still a Year 1 expense: $80,000 × 21% = $16,800.\n4. **Total tax expense.** The effective rate uses both parts: $182,700 + $16,800 = $199,500.\n5. **Effective rate.** Divide by pretax financial income: $199,500 ÷ $1,000,000 = **19.95%**.\n6. **Shortcut.** The $80,000 lowers current tax and raises deferred tax by the same amount, so it drops out. Only the permanent differences move the rate: ($1,000,000 - $60,000 + $10,000) × 21% = $199,500.\n\nThe usual slip is to stop at current tax, which gives 18.27%. Another is to treat the fines as deductible, which gives 19.74%.",
       "followups": [
         "What if the fines had been $30,000?",
-        "What would Grizzly's income taxes payable be?",
+        "How would the rate reconciliation show these differences?",
         "What if tax depreciation were $80,000 less than book?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00590.mcq-explain-choices": 1,
-    "MCQ-FAR-00590.mcq-concept": 2,
-    "MCQ-FAR-00590.mcq-steps": 1
+    "MCQ-FAR-00590.mcq-concept": 3,
+    "MCQ-FAR-00590.mcq-steps": 2
   }
 }

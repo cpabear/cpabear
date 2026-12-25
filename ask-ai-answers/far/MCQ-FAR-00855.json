@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00855.mcq-steps.v1",
+      "id": "MCQ-FAR-00855.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the liabilities.** Current liabilities of $180,000 + long-term notes of $420,000 = $600,000.\n2. **Build total assets from the accounting equation.** Liabilities + equity = $600,000 + $900,000 = $1,500,000.\n3. **Divide.** $600,000 ÷ $1,500,000 = 0.40.\n4. **Check the complement.** Equity ÷ assets = $900,000 ÷ $1,500,000 = 0.60, and 0.40 + 0.60 = 1.00.\n5. **Read the result.** Creditors finance 40% of Cub's assets and owners the other 60%.\n\nOn the exam, a solvency question often leaves out total assets. Add liabilities and equity to get them, and keep both current and long-term liabilities in the numerator.",
+      "text": "1. **Total liabilities.** The ratio measures how much of the assets creditors finance, and short-term creditors count as much as long-term ones: $180,000 + $420,000 = $600,000.\n2. **Total assets.** The question does not give them, but assets always equal liabilities plus equity: $600,000 + $900,000 = $1,500,000.\n3. **Debt-to-assets ratio.** $600,000 ÷ $1,500,000 = **0.40**.\n4. **Meaning.** Creditors finance 40% of Cub's assets. The lower the ratio, the more the assets could fall in value before creditors were at risk.\n5. **Check.** Owners finance the rest: $900,000 ÷ $1,500,000 = 0.60, and 0.40 + 0.60 = 1.00.\n\nThe most common slip is to divide by the $900,000 of equity because it is the figure given. That is the debt-to-equity ratio, 0.67. Another is to count only the long-term notes as debt, which gives 0.28.",
       "followups": [
-        "What would Cub's debt-to-equity ratio be?",
+        "How would borrowing another $300,000 change the ratio?",
         "What if Cub repaid $100,000 of the notes with cash?",
         "How does the equity multiplier relate to this ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00855.mcq-explain-choices": 1,
     "MCQ-FAR-00855.mcq-concept": 1,
-    "MCQ-FAR-00855.mcq-steps": 1
+    "MCQ-FAR-00855.mcq-steps": 2
   }
 }

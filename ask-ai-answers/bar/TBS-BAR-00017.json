@@ -3,45 +3,45 @@
   "hash": "a7820bf4c860",
   "answers": [
     {
-      "id": "TBS-BAR-00017.tbs-concept.v1",
+      "id": "TBS-BAR-00017.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Choose a hedge by asking which price movement hurts, then take a position that gains when it happens. Stay within the company's policy.\n\n- **Currency.** Net what you will receive and pay in the same currency and date, then sell or buy that amount forward.\n- **Interest rates.** A pay-fixed swap turns floating-rate debt into fixed-rate debt.\n- **Commodities.** A future buyer buys futures; a holder or producer sells them.\n- **Bond values.** Shorter duration means a smaller loss when yields rise.\n- **Liquidity.** A shortage of cash calls for borrowing capacity, not a price derivative.\n\nCalloway expects rates to rise and limits how derivatives may be used. See [Mitigating Financial Risks](/bar/business-analysis-prospective/risk-management#mitigating-financial-risks).",
+      "text": "A hedge is a second position that gains when the first one loses. To choose one, ask which movement in a price or a rate would hurt the company, then find the action that pays off, or shrinks the loss, when that movement comes. The aim is to bring risk within the company's limits, not to profit from a forecast.\n\n- **Currency.** A company that will receive a foreign currency loses if that currency weakens, and one that will pay it loses if it strengthens. Amounts to be received and paid in the same currency on the same date offset each other, which is a natural hedge. Only the difference needs a forward contract, which fixes the rate now.\n- **Floating-rate debt.** The borrower loses if rates rise. A swap trades one kind of interest for the other without refinancing. For the total cost, add every rate the company pays and subtract every rate it receives.\n- **Commodities.** Futures gain or lose with the market price. A company that will buy the commodity and one that will sell it face opposite risks, so they need opposite positions.\n- **Bond prices.** They fall when yields rise. Modified duration estimates by how much: duration times the change in yield times the value of the bonds.\n- **Liquidity.** Running short of cash is not a price risk. It calls for cash, or borrowing capacity arranged in advance.\n\nA good hedge must also be one the company allows. For Calloway, settle the direction of each exposure from the treasury report first. Then check the committee's minutes for what may be hedged, with what, and how much of it, before you compute anything. See [Mitigating Financial Risks](/bar/business-analysis-prospective/risk-management#mitigating-financial-risks).",
+      "followups": [
+        "How does an interest rate cap differ from a swap?",
+        "When would a currency option beat a forward contract?",
+        "What does a zero-cost collar give up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00017.tbs-steps.v2",
+      "preset": "tbs-steps",
+      "text": "1. **Euros (first table, B2).** Calloway will receive more euros than it will pay on June 29, so it loses if the euro weakens. Choose **Sell euros under a 90-day forward contract**. Buying euros would add to the exposure.\n2. **Term loan (B3).** The rate floats, and the treasurer expects SOFR to rise. Choose **Enter a swap to pay fixed and receive SOFR**. The SOFR received covers the SOFR on the loan.\n3. **Wheat (B4).** A future buyer loses when the price rises, and a futures contract to buy gains then. Choose **Buy wheat futures contracts**. Selling futures protects someone who holds or grows wheat.\n4. **Bonds (B5).** Higher yields would cut the bonds' prices, and a shorter duration makes the loss smaller. Choose **Shift the portfolio to bonds with a shorter duration**. A swap is tempting, but the minutes say that this risk is managed through the bonds themselves.\n5. **Shortfall (B6).** The problem is a lack of cash for two months, not a price. Choose **Arrange a committed revolving credit facility**.\n6. **Euros to sell (second table, B2).** The minutes say that currency is hedged net: €4,000,000 - €1,500,000 = **€2,500,000**. Selling all €4,000,000 would leave Calloway exposed the other way on €1,500,000.\n7. **Unhedged loss (B3).** The euro falls by $1.10 - $1.04 = $0.06. The receivable loses 4,000,000 × $0.06 = $240,000, and the payable gets cheaper by 1,500,000 × $0.06 = $90,000. The net loss is $240,000 - $90,000 = **$150,000**. The $1.09 forward rate is not used, because this row assumes no hedge.\n8. **Loan and swap (B4).** SOFR paid on the loan and SOFR received on the swap cancel. What remains is the 1.75% spread and the 4.10% fixed rate: 1.75% + 4.10% = 5.85%. The cost is $20,000,000 × 5.85% = **$1,170,000**, whatever SOFR does, so today's 3.60% plays no part.\n9. **Wheat (B5).** July is more than 60 days away, so the policy allows two-thirds: 600,000 × 2/3 = 400,000 bushels.\n   - Cost of the wheat: 600,000 × $6.90 = $4,140,000.\n   - Futures gain: 400,000 × ($6.90 - $6.20) = $280,000.\n   - Net cost: $4,140,000 - $280,000 = **$3,860,000**.\n\n   The $6.40 spot price in March is not used.\n10. **Portfolio decline (B6).** Multiply the duration, the change in yield, and the value: 4.0 × 1.5% × $5,000,000 = **$300,000**.",
+      "followups": [
+        "What if the euro strengthened instead of falling?",
+        "What if SOFR fell after Calloway entered the swap?",
+        "What would buying a cap instead of the swap change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00017.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Treasury Exposure Report.** Each row here is an exposure in the first table. For each, ask what movement would hurt Calloway, or whether the problem is a price at all.\n\n- **Euro receivable and payable.** Compare the currency, the due dates, and the amounts. Both feed the first two rows of the second table.\n- **Term loan.** Note that the rate resets, what it resets to, and the spread above it. Decide whether the current SOFR matters once a swap is in place.\n- **Wheat purchases.** Take the number of bushels and the month. Calloway is a buyer, not a grower.\n- **Reserve portfolio.** The value and the modified duration go into the last computation.\n- **Seasonal cash needs.** Note how long the shortfall lasts, what causes it, and what Calloway has in place today.\n\n**Market Quotes.** This gives the prices of possible hedges. Not every quote is used.\n\n- **Euro spot and forward.** The task names the rate to measure the loss from, so check which quote that is.\n- **Swap.** It can run either way at the same fixed rate. The direction you choose tells you whether that rate is paid or received.\n- **Wheat spot and futures.** Compare what each price is for: wheat bought today, or wheat for July.\n- **Credit facility.** Its size and term show what it could cover. The task asks for no amount from the draw rate or the commitment fee.\n\n**Risk Committee Minutes.** This limits what you may recommend, so an action that would work in theory can still be ruled out.\n\n- **Item 1.** Calloway hedges, and it does not take positions for profit.\n- **Item 2.** The rate outlook bears on two of the exposures.\n- **Item 3.** Read this one closely. It covers what derivatives may be used for, how the portfolio's risk is managed, how currency is hedged, and how much of a purchase may be hedged early. Count the days from March 31 to July.\n- **Item 4.** This is a schedule and changes no answer.",
       "followups": [
         "What is a natural hedge?",
-        "How does a swap change floating-rate interest?",
-        "What does modified duration measure?"
+        "What is the difference between a forward and an option?",
+        "What are the common defenses against liquidity risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00017.tbs-steps.v1",
-      "preset": "tbs-steps",
-      "text": "1. **Euros (B2).** Calloway expects a net €2,500,000 on June 29, so sell euros under a 90-day forward contract.\n2. **Term loan (B3).** Rates are expected to rise, so enter a swap to pay fixed and receive SOFR.\n3. **Wheat (B4).** A buyer loses if the price rises, so buy wheat futures contracts.\n4. **Bonds (B5).** Yields should rise and policy manages this portfolio through its bonds, so shift to a shorter duration.\n5. **Shortfall (B6).** Arrange a committed revolving credit facility to have cash when it is needed.\n6. **Euros to sell (second table, B2).** Both amounts are due the same day, so net the receivable against the payable: €4,000,000 - €1,500,000 = €2,500,000.\n7. **Unhedged loss (B3).** A fall from $1.10 to $1.04 is $0.06 per euro. On the net €2,500,000, the loss is $150,000.\n8. **Loan cost (B4).** SOFR received on the swap offsets SOFR on the loan. What is left is 1.75% + 4.10% = 5.85%, and $20,000,000 × 5.85% = $1,170,000.\n9. **Wheat net cost (B5).** More than 60 days ahead, policy allows two-thirds, or 400,000 bushels. Wheat costs 600,000 × $6.90 = $4,140,000, less a futures gain of 400,000 × ($6.90 - $6.20) = $280,000, for $3,860,000.\n10. **Portfolio decline (B6).** Multiply duration by the yield change and value: 4.0 × 1.5% × $5,000,000 = $300,000.",
-      "followups": [
-        "Why is the euro position netted before hedging?",
-        "Why does SOFR cancel out in the swap?",
-        "Why can't a derivative fix a cash shortfall?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00017.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Treasury Exposure Report.** Each row of the first table matches an exposure here. For each, note the amount, date, and which price or rate movement would hurt. The loan spread, bushels, bond duration, and shortfall feed the second table or the choice of action.\n\n**Market Quotes.** Use the euro spot and forward, the swap's fixed rate, the wheat futures price, and the facility terms. Decide which quoted prices each measure needs, as the task fixes some future prices itself.\n\n**Risk Committee Minutes.** Items 1 to 3 limit your choices: the risk appetite, the rate outlook, what derivatives may cover, how currency is hedged, how the portfolio is managed, and how much wheat may be hedged early. You can skip item 4.",
-      "followups": [
-        "How does a forward contract lock in a rate?",
-        "Which way does a futures hedge protect a buyer?",
-        "What risk does a committed credit line address?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00017.tbs-concept": 1,
-    "TBS-BAR-00017.tbs-steps": 1,
-    "TBS-BAR-00017.tbs-exhibits": 1
+    "TBS-BAR-00017.tbs-concept": 2,
+    "TBS-BAR-00017.tbs-steps": 2,
+    "TBS-BAR-00017.tbs-exhibits": 2
   }
 }

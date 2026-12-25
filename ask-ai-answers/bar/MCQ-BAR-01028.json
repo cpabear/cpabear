@@ -3,33 +3,33 @@
   "hash": "1f6087339407",
   "answers": [
     {
-      "id": "MCQ-BAR-01028.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01028.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the nonprofit corporation of which Bear City is the sole corporate member. That is one of the four blending criteria.\n\n**A housing authority that serves the public and repays its bonds from rents.** It meets no blending criterion, so it is discretely presented.\n\n**A nonprofit corporation of which Bear City is the sole corporate member.** This is the answer. GASB 80 requires blending it.\n\n**A transit authority whose board the mayor appoints and whose deficits the city funds.** Those facts make it a component unit, not a blended one. Its board is not the council, and it serves the public.\n\n**A hospital governed by the city council but run by its own managers, with no financial benefit or burden.** A shared governing body leads to blending only with a financial benefit or burden, or operational responsibility by city management. It has neither.",
+      "text": "The answer is a nonprofit corporation of which Bear City is the sole corporate member. Being a component unit only brings an organization into the reporting entity. It is blended only if it meets one of four criteria, and GASB 80 made sole corporate membership one of them.\n\n**A housing authority that serves the public and repays its bonds from rents.** This meets no blending criterion. It serves the public, not the city, and repays its own debt from its own revenues, so it is discretely presented.\n\n**A nonprofit corporation of which Bear City is the sole corporate member.** This is the answer. A component unit organized as a not-for-profit corporation in which the primary government is the sole corporate member is blended.\n\n**A transit authority whose board the mayor appoints and whose deficits the city funds.** Appointing the board and funding deficits are the facts that make the authority a component unit: majority appointment plus a financial burden. Neither is a blending criterion. Its board is not the city council, it serves the public rather than the city, and nothing says the city repays its debt, so it is discretely presented.\n\n**A hospital governed by the city council but run by its own managers, with no financial benefit or burden.** This has only half of the same-governing-body criterion. A governing body substantively the same as the city's leads to blending only with a financial benefit or burden relationship or operational responsibility by the city's management. The hospital has its own managers and no benefit or burden, so it is discretely presented.",
       "followups": [
         "What if city staff ran the hospital day to day?",
         "How is a blended nonprofit reported in the fund statements?",
         "How would the transit authority's deficit funding be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01028.mcq-concept.v2",
+      "id": "MCQ-BAR-01028.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most component units are **discretely presented**, apart from the government. A component unit is **blended**, reported as part of the primary government, if any one of these applies:\n\n| Criterion | Test |\n|---|---|\n| Same governing body, plus a link | Substantively the same governing body, **and** a financial benefit or burden or operational responsibility by the government's management |\n| Exclusive benefit | Serves or benefits the government entirely or almost entirely |\n| Debt repaid by the government | Total debt, including leases, expected to be repaid entirely or almost entirely with its resources |\n| Sole corporate member | A not-for-profit corporation with the government as sole corporate member (GASB 80) |\n\nSee [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
+      "text": "This question tests the second decision in every component unit question: blended or discretely presented.\n\nThe idea: most component units are kept apart from the primary government, so readers can tell the government from the organizations it is accountable for. A component unit is **blended**, reported as though it were part of the primary government, only when it is so closely tied to the government that it is, in substance, part of it.\n\nThe rule: a component unit is blended when any one of these criteria is met:\n\n| Criterion | Test |\n|---|---|\n| Same governing body, plus a link | Governing body substantively the same as the primary government's, **and** a financial benefit or burden or operational responsibility by the government's management |\n| Exclusive benefit | Serves or benefits the primary government entirely or almost entirely |\n| Debt repaid by the primary government | Total debt, including leases, expected to be repaid entirely or almost entirely with the government's resources |\n| Sole corporate member | A not-for-profit corporation in which the primary government is the sole corporate member (GASB 80) |\n\nApplied here: the nonprofit corporation meets the fourth criterion. The hospital meets only half of the first: the council is its board, but it has its own managers and no benefit or burden. The housing and transit authorities serve the public and meet none. Those three are discretely presented. See [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
       "followups": [
         "Which GASB statement tightened the same-governing-body test?",
         "How are a blended unit's funds reported?",
         "Does serving city residents count as serving the city?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01028.mcq-explain-choices": 2,
-    "MCQ-BAR-01028.mcq-concept": 2,
+    "MCQ-BAR-01028.mcq-explain-choices": 3,
+    "MCQ-BAR-01028.mcq-concept": 3,
     "MCQ-BAR-01028.mcq-remember": 1
   }
 }

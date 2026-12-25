@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00097.mcq-concept.v2",
+      "id": "MCQ-FAR-00097.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Debt due within a year is current only to the extent it will be paid with **current assets**. The part paid from a noncurrent fund, such as a bond sinking fund, stays noncurrent, because paying it will not use working capital.\n\n| Part of the $500,000 due March 31, Year 3 | Paid from | Classification |\n|---|---|---|\n| $380,000 | Sinking fund (investments and funds) | Noncurrent |\n| $120,000 | Operating cash (current asset) | Current |\n\nSee [Debt to Be Paid from a Sinking Fund](/far/financial-statement-presentation/balance-sheet#debt-to-be-paid-from-a-sinking-fund).",
+      "text": "This question tests the exception for debt that will be paid from a noncurrent fund.\n\nThe current portion of long-term debt is current because it will be paid with current assets. The same reasoning runs the other way: debt due within the next year that will be paid from assets **not** classified as current, such as a bond sinking fund, stays a noncurrent liability. Paying it will not use up working capital, so reporting it as current would make the company look less liquid than it is.\n\nThe rule matches each piece of the debt to the asset that will pay it:\n\n| Part of the $500,000 due March 31, Year 3 | Paid from | Classification |\n|---|---|---|\n| $380,000 | Sinking fund (investments and funds) | Noncurrent |\n| $120,000 | Operating cash (current asset) | Current |\n\nPanda's current liabilities are the accounts payable, the accrued interest, and the $120,000 part of the bonds: $150,000 + $30,000 + $120,000 = $300,000. The fund stays with investments and funds, and the $380,000 it will retire stays with long-term liabilities, so both sides of the balance sheet treat the fund consistently.\n\nThe chapter's Kodiak Corp. example splits a $600,000 bond issue the same way when its fund holds only $450,000: $150,000 current and $450,000 noncurrent. See [Debt to Be Paid from a Sinking Fund](/far/financial-statement-presentation/balance-sheet#debt-to-be-paid-from-a-sinking-fund).",
       "followups": [
         "Why isn't the sinking fund a current asset?",
         "How does this rule mirror the current portion of long-term debt?",
         "What if Panda planned to refinance the $120,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00097.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00097.mcq-explain-choices": 1,
-    "MCQ-FAR-00097.mcq-concept": 2,
+    "MCQ-FAR-00097.mcq-concept": 3,
     "MCQ-FAR-00097.mcq-steps": 1
   }
 }

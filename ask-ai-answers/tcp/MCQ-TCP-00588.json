@@ -3,28 +3,28 @@
   "hash": "77e2131c9bf1",
   "answers": [
     {
-      "id": "MCQ-TCP-00588.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00588.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. The year's items net to a $60,000 loss, which is ignored when measuring AAA for the distribution. So $45,000 comes from AAA and $15,000 from AE&P.\n\n**$0.** This adds the $20,000 gain to AAA first: $45,000 + $20,000 = $65,000, enough to cover $60,000. When reductions exceed increases, the whole net adjustment is set aside, so the gain does not raise AAA either.\n\n**$15,000.** This is the answer. Reductions of $80,000 exceed increases of $20,000. That net negative adjustment is ignored, so the first $45,000 of the $60,000 comes from AAA, tax-free. The remaining $15,000 is a dividend from AE&P.\n\n**$30,000.** This reduces AAA by the net loss first: $45,000 - $60,000 is below zero, so all $30,000 of AE&P would be a dividend. The net negative adjustment applies after distributions.\n\n**$60,000.** This treats the whole distribution as a dividend, as for a C corporation. The first $45,000 comes from AAA.",
+      "text": "The answer is $15,000. The year's items net to a $60,000 negative adjustment, which is disregarded in measuring AAA for the distribution. AAA for the distribution is the beginning $45,000, and the next $15,000 comes out of AE&P as a dividend.\n\n**$0.** This adds the $20,000 gain to AAA before the distribution and holds back only the loss, as the stock basis rules do: $45,000 + $20,000 = $65,000 of AAA, enough to cover $60,000. When the year's reductions exceed its increases, the whole net adjustment is disregarded, so the gain does not raise AAA for the distribution either.\n\n**$15,000.** This is the answer. Reductions of $80,000 exceed increases of $20,000, a $60,000 net negative adjustment, which is ignored for the distribution. The first $45,000 of the $60,000 distribution comes from AAA, tax-free, and the remaining $15,000 comes from AE&P as a dividend.\n\n**$30,000.** This reduces AAA by the net loss before the distribution: $45,000 - $60,000 leaves AAA below zero, so all $30,000 of AE&P comes out as a dividend. The Code applies the net negative adjustment after distributions, precisely to keep a loss year from turning distributions into dividends.\n\n**$60,000.** This treats the whole distribution as a dividend, as if Panda were a C corporation. Only the part that comes out of AE&P is a dividend, and the first $45,000 comes from AAA.\n\nAfter the distribution, AAA ends at $45,000 - $45,000 - $60,000 = ($60,000), and $15,000 of AE&P remains. Sam's basis goes to $120,000 for the gain, $75,000 after the $45,000 from AAA (the dividend does not reduce it), and the loss uses that $75,000, with $5,000 suspended.",
       "followups": [
         "Why does the stock basis order differ from the AAA order?",
         "How much of the $80,000 loss can Sam deduct?",
         "What if Panda had made the AE&P-first election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00588.mcq-concept.v2",
+      "id": "MCQ-TCP-00588.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A loss year should not turn distributions into dividends. So AAA for the year's distributions is figured **without** the year's **net negative adjustment**: the amount by which the year's reductions to AAA (other than distributions) exceed its increases.\n\nThe loss reduces AAA only after the distributions, and it can push AAA below zero.\n\nStock basis works differently: income raises it before distributions, and losses reduce it after. For AAA in a net loss year, the income is set aside along with the losses.\n\nPanda can therefore distribute only its beginning AAA of $45,000 without a dividend. The rest of the $60,000 is a dividend. See [Distributions in a Loss Year](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-in-a-loss-year).",
+      "text": "This question tests how AAA is measured for distributions in a year when the corporation's items net to a loss.\n\nIn plain English, without a special rule, a loss year would be a bad time to distribute: the loss would shrink AAA first, and more of the distribution would spill into AE&P as a taxable dividend. The Code prevents that by measuring AAA for the year's distributions as if the year's items netted to zero.\n\nThe rule: in applying the ordering rules to a year's distributions, AAA is figured **without** the year's **net negative adjustment**, the excess of the year's reductions to AAA (other than for distributions) over its increases. The net loss reduces AAA after the distributions, and it can take AAA below zero.\n\nThis differs from the stock basis order, where income increases basis first, then distributions reduce it, then losses. For AAA, when losses exceed income, the whole net adjustment is set aside, so the income does not raise AAA for the distribution either.\n\n| AAA for Panda's distribution | Amount |\n|---|---:|\n| Beginning AAA | $45,000 |\n| Increases ($20,000 gain) less reductions ($80,000 loss) | net (60,000), disregarded |\n| AAA available for the distribution | $45,000 |\n| Distribution from AAA | 45,000 |\n| Distribution from AE&P (dividend) | 15,000 |\n\nA corporation with AE&P can therefore distribute up to its beginning AAA in a loss year without a dividend. Panda distributed $15,000 more than that, and that excess is the dividend. See [Distributions in a Loss Year](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-in-a-loss-year).",
       "followups": [
         "What if Panda had net income for the year?",
         "Can AAA really end the year below zero?",
         "How much could Panda distribute with no dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00588.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00588.mcq-explain-choices": 2,
-    "MCQ-TCP-00588.mcq-concept": 2,
+    "MCQ-TCP-00588.mcq-explain-choices": 3,
+    "MCQ-TCP-00588.mcq-concept": 3,
     "MCQ-TCP-00588.mcq-steps": 1
   }
 }

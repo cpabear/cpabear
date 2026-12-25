@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00979.mcq-concept.v2",
+      "id": "MCQ-REG-00979.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Keep two ideas apart.\n\nA **nondischargeable debt** survives by itself while other debts are wiped out. Examples are domestic support, most student loans, recent income taxes, debts from fraud or willful and malicious injury, government fines, and unlisted debts.\n\nA **denial of discharge** punishes abuse of the process, and every debt survives. Grounds include concealing or destroying property, fraudulent transfers, failing to explain lost assets, and a Chapter 7 discharge within the prior 8 years.\n\nHiding jewelry is concealment, so it falls in the second group. See [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
+      "text": "The question tests the difference between a debt that is not dischargeable and the denial of a discharge.\n\nThe idea: a Chapter 7 discharge releases an individual from personal liability for most debts that arose before the case. Some kinds of debt are too important or too blameworthy to wipe out, so they survive one by one. But a debtor who abuses the process loses the discharge altogether.\n\nThe rule: nondischargeable debts include domestic support obligations, most student loans, recent income taxes, debts obtained by fraud or false pretenses, debts for willful and malicious injury, fines and penalties owed to a government, and debts the debtor failed to list. A court may deny a discharge entirely if the debtor concealed or destroyed property, made fraudulent transfers, failed to explain a loss of assets, or received a Chapter 7 discharge within the prior 8 years.\n\nApplied here: the alimony and the loan obtained by lying are nondischargeable debts, so each survives while Ava's other debts are discharged. The earlier discharge, 10 years ago, falls outside the 8-year bar. Hiding jewelry from the trustee is concealment of property, so the court would deny the discharge entirely, and all of her debts would survive.\n\nSee [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
       "followups": [
         "When are income taxes too recent to discharge?",
         "Can Ava keep paying a debt she wants to keep?",
         "What can the trustee do about property Ava gave away?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00979.mcq-explain-choices": 1,
-    "MCQ-REG-00979.mcq-concept": 2
+    "MCQ-REG-00979.mcq-concept": 3
   }
 }

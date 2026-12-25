@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00809.mcq-concept.v2",
+      "id": "MCQ-BAR-00809.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Plan statements use accrual accounting, so money owed at year-end is an asset even if paid later. A contribution is receivable when due under a legal or contractual requirement or a **formal commitment**. Evidence includes:\n\n- A board resolution approving a specified contribution.\n- A consistent pattern of paying after year-end, under an established funding policy, amounts attributed to the year just ended.\n- A tax deduction for a period ending on or before the reporting date.\n- The employer's recording a contribution payable.\n\nAccrued pension cost alone is not enough. Participant contributions withheld but unsent are also receivable.\n\nSee [Contributions Receivable](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable).",
+      "text": "This question tests when a plan records a contribution it has not yet received.\n\nThe idea: plan statements are prepared on the accrual basis, so money owed to the plan at year-end is an asset even when the cash arrives later. The question is what counts as owed.\n\nThe rule: a contribution is receivable when it is due to the plan at the reporting date under a legal or contractual requirement or a formal commitment by the employer. Evidence of a formal commitment includes:\n\n- A resolution by the employer's board approving a specified contribution.\n- A consistent pattern of paying contributions after year-end, under an established funding policy, that are attributed to the year just ended.\n- A deduction of the contribution for federal income tax purposes for a period ending on or before the reporting date.\n- The employer's recognition, at the reporting date, of a contribution payable to the plan.\n\nThe sponsor's accrued pension cost is not enough by itself, because it measures the sponsor's expense, not a commitment to pay.\n\n| Item | Receivable at December 31, Year 2? |\n|---|---|\n| $400,000 approved by the board on December 10, Year 2 | Yes, a formal commitment |\n| $60,000 withheld from December pay | Yes, owed to the plan |\n| $250,000 excess of accrued pension cost | No, pension cost alone is not a commitment |\n| $300,000 approved January 20, Year 3, for Year 3 | No, nothing was committed at year-end |\n\nContributions receivable are $400,000 + $60,000 = $460,000. See [Contributions Receivable](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#contributions-receivable).",
       "followups": [
         "How does the receivable affect Year 2 employer contributions?",
         "Would a Year 2 tax deduction create a receivable?",
         "Why isn't the sponsor's pension cost enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00809.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00809.mcq-explain-choices": 1,
-    "MCQ-BAR-00809.mcq-concept": 2,
+    "MCQ-BAR-00809.mcq-concept": 3,
     "MCQ-BAR-00809.mcq-steps": 1
   }
 }

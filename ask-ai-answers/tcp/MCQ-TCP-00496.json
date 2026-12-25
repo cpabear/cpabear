@@ -3,33 +3,33 @@
   "hash": "23ba2d880e0b",
   "answers": [
     {
-      "id": "MCQ-TCP-00496.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00496.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an S corporation. Protection for every owner, tax only on built-in gains, and no basis from bank loans fit only an S corporation.\n\n**An S corporation.** This is the answer. Its 40 U.S. citizen owners are eligible and within the 100 limit, and voting differences alone do not create a second class of stock. Owners get basis only for loans they make directly.\n\n**A C corporation.** It protects its owners, but it pays 21% tax on all its income, not only on built-in gains.\n\n**A limited partnership.** It needs a general partner who is personally liable, and partners get basis from partnership debt.\n\n**An LLC taxed as a partnership.** This gives limited liability and no entity tax, but members get basis from bank loans, and it never owes built-in gains tax.",
+      "text": "The answer is an S corporation. Three facts together fit only an S corporation: every owner is protected from the entity's debts, the entity owes tax only on built-in gains, and its bank loans give the owners no basis.\n\n**An S corporation.** This is the answer. The 40 owners are within the 100-shareholder limit, and individuals who are U.S. citizens are eligible shareholders. Voting and nonvoting interests with identical rights to distributions and liquidation proceeds are still one class of stock, because differences in voting rights alone are allowed. An S corporation generally pays no income tax, but the built-in gains tax is one of its few entity-level taxes. And S shareholders get basis only for loans they make to the corporation directly, so the bank loans add nothing to their basis.\n\n**A C corporation.** Shareholders are protected, and a C corporation can have any number of owners and classes of stock. But it pays tax at 21% on all of its income every year, not only on built-in gains, so \"generally pays no income tax\" rules it out.\n\n**A limited partnership.** A limited partnership must have at least one general partner, who is personally liable for its debts, so it cannot match \"none of them is personally liable.\" Its partners also include their shares of its debts, recourse and nonrecourse, in outside basis.\n\n**An LLC taxed as a partnership.** This is the closest distractor, because it matches the limited liability and the absence of an entity-level income tax. But members of an LLC taxed as a partnership include their shares of its debts, bank loans included, in outside basis, and a partnership never owes a built-in gains tax.",
       "followups": [
         "Why don't voting differences create a second class of stock?",
         "How does an S shareholder get basis from a loan?",
         "What is the excess passive income tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00496.mcq-concept.v2",
+      "id": "MCQ-TCP-00496.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Some traits are shared, so look for the ones only one entity has. An S corporation and an LLC taxed as a partnership both give limited liability and pass-through tax. They differ here:\n\n- **Debt basis.** S shareholders get it only for direct loans. Partners get it from entity debt.\n- **Entity tax.** An S corporation can owe tax on built-in gains or excess passive income. A partnership owes none.\n\nA general or limited partnership leaves a general partner liable, and a C corporation is taxed on all its income. So Grizzly is an S corporation. See [Legal Characteristics](/tcp/entity-tax-planning/formation-and-liquidation#legal-characteristics).",
+      "text": "This question tests whether you can name an entity from its tax characteristics. Several traits are shared, so the skill is to find the ones that only one entity has.\n\nLimited liability and pass-through taxation, the first facts most people notice, describe both an S corporation and an LLC taxed as a partnership. The facts that separate them are quieter:\n\n| Trait | C corporation | S corporation | Partnership or LLC |\n|---|---|---|---|\n| Entity-level income tax | Yes, 21% on all income | Generally no; built-in gains tax and excess passive income tax are exceptions | No |\n| Basis from entity debt | Not applicable | Only from direct shareholder loans | Yes, recourse and nonrecourse |\n| Owners and classes | Unlimited | No more than 100 eligible owners; one class of stock, voting differences allowed | Anyone; flexible |\n| Owner liability | Protected | Protected | General partners exposed; limited partners and LLC members protected |\n\nApply the facts to the table. No owner is personally liable, which rules out a general partnership and a limited partnership, since each has at least one general partner. The entity generally pays no income tax, which rules out a C corporation. It can owe a built-in gains tax, and its bank loans give the owners no basis, which rules out any entity taxed as a partnership. What remains is an S corporation, and its other facts agree: 40 owners who are U.S. citizens, and voting and nonvoting interests with identical economic rights, which count as one class of stock. See [Legal Characteristics](/tcp/entity-tax-planning/formation-and-liquidation#legal-characteristics).",
       "followups": [
         "Would a nonresident alien owner change the answer?",
         "When does a single-member LLC count as a partnership?",
         "Do S corporation losses face the same basis limits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00496.mcq-explain-choices": 2,
-    "MCQ-TCP-00496.mcq-concept": 2,
+    "MCQ-TCP-00496.mcq-explain-choices": 3,
+    "MCQ-TCP-00496.mcq-concept": 3,
     "MCQ-TCP-00496.mcq-remember": 1
   }
 }

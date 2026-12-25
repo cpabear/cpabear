@@ -3,45 +3,45 @@
   "hash": "f06f57a3379f",
   "answers": [
     {
-      "id": "TBS-BAR-00054.tbs-concept.v1",
+      "id": "TBS-BAR-00054.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When a foreign subsidiary's functional currency is the U.S. dollar, its books are remeasured into dollars as if the dollar had been used all along. This is the temporal method.\n\n- **Monetary items.** Cash, receivables, and payables are fixed amounts of foreign currency. They use the current rate.\n- **Nonmonetary items.** Inventory at cost, prepaid items, equipment, and stock use historical rates.\n- **Income statement.** Items spread evenly use the average rate. Cost of goods sold and depreciation follow the historical rates of their assets.\n- **Gain or loss.** It goes in net income.\n\nHere, each account of the Brazilian subsidiary is restated this way, and the gain or loss is what makes the statements balance. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "text": "Remeasurement asks what a subsidiary's statements would have shown if it had kept its books in dollars from the start. That is the right question when the subsidiary's functional currency, the one its business really runs on, is the dollar. The method is called temporal because each item takes the rate of the date its amount comes from.\n\n- **Monetary items.** Cash and amounts to be received or paid in a fixed number of units of the local currency take the current rate, because their dollar value changes with every movement in the rate.\n- **Nonmonetary items.** Anything carried at a past cost keeps the rate of the day it was bought, and stock keeps the rate of the day it was issued.\n- **Income statement.** Items that arise evenly over the year take the weighted-average rate as a shortcut. A cost that comes from using up a nonmonetary asset takes that asset's rate. Cost of goods sold is built in pieces: opening inventory plus purchases less closing inventory, each at its own rate.\n- **The gain or loss.** Only monetary items are exposed to the rate, so a gain or loss arises on them. It can be found as the amount that makes the dollar statements balance.\n- **Where it goes.** Under remeasurement, it goes to net income. Under translation, used when the functional currency is the local one, the adjustment goes to other comprehensive income. A highly inflationary economy, with about 100% cumulative inflation over three years, also requires remeasurement.\n\nFor Verrano do Brasil, sort each account first, then find the date behind it. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
       "followups": [
-        "How does remeasurement differ from translation?",
-        "What makes an economy highly inflationary?",
-        "What determines a subsidiary's functional currency?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00054.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Rates (B2 to B5).** Prepaid rent is nonmonetary, so it uses the historical rate. The note is monetary, so it uses the current rate at December 31. Sales accrued evenly, so they use the weighted-average rate. Depreciation follows the equipment at historical rates.\n2. **Inventory (second table, B2).** Ending inventory uses the fourth-quarter rate when it was bought: BRL 1,200,000 × 0.184 = $220,800. Net realizable value exceeds cost, so there is no write-down.\n3. **Equipment, net (B3).** The old equipment has three years of depreciation: BRL 5,000,000 - 3 × BRL 500,000 = BRL 3,500,000, times 0.220, or $770,000. The new has BRL 1,200,000 - BRL 60,000 = BRL 1,140,000, times 0.188, or $214,320. Together, $984,320.\n4. **Cost of goods sold (B4).** Add beginning inventory, BRL 1,000,000 × 0.205 = $205,000, to purchases, BRL 6,200,000 × 0.190 = $1,178,000. Subtract ending inventory of $220,800 to get $1,162,200.\n5. **Depreciation (B5).** The two pieces are BRL 500,000 × 0.220 = $110,000 and BRL 60,000 × 0.188 = $11,280, totaling $121,280.\n6. **Net income (for B6).** Work back from the balance sheet. Cash and receivables are BRL 1,150,000 × 0.180 = $207,000, and prepaid rent is BRL 150,000 × 0.182 = $27,300. With inventory and equipment, assets are $207,000 + $27,300 + $220,800 + $984,320 = $1,439,420. Subtract the two payables, BRL 2,700,000 × 0.180 = $486,000, and common stock, BRL 2,500,000 × 0.220 = $550,000, to get retained earnings of $403,420. Less the $235,000 opening balance, net income is $168,420.\n7. **Gain (B6).** At the 0.190 average rate, sales are $1,710,000, operating expenses $247,000, and interest $38,000. Income before remeasurement is $1,710,000 - $1,162,200 - $247,000 - $38,000 - $121,280 = $141,520. The rest of net income is the gain: $168,420 - $141,520 = $26,900.\n8. **Where reported (third table, B2).** Choose net income, because the functional currency is the U.S. dollar. Other comprehensive income applies only to translation.",
-      "followups": [
-        "Why does a net liability position produce a gain?",
-        "Why isn't the average rate used for cost of goods sold?",
-        "What changes if the real were the functional currency?"
+        "Which rate applies to shares held at fair value?",
+        "What happens when books need both remeasurement and translation?",
+        "How is cumulative inflation over three years computed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00054.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Trial Balance.** These are the reais amounts to restate. For the gain or loss you need every asset, liability, common stock, and income statement account. Sort each balance into monetary or nonmonetary before choosing a rate.\n\n**Exchange Rates.** Match each item to the date or period that fits it. Note the formation date for the stock and original equipment, July 1 for the new equipment, and the two fourth quarters for inventory.\n\n**Notes for Remeasurement.** Note 1 gives the functional currency, and note 2 the inflation figure to weigh for the reporting question. Note 3 builds cost of goods sold and tests for a write-down. Note 4 splits the equipment and depreciation. Note 5 says which items accrued evenly and when the rent was paid. Note 6 gives the opening retained earnings in dollars.",
+      "id": "TBS-BAR-00054.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Prepaid rent (first table, B2).** It will be used up as rent, not collected in reais, so it is nonmonetary: **Historical rate**. That is the December 15 rate, when it was paid.\n2. **Note payable (B3).** It is a fixed number of reais owed: **Current rate at December 31, Year 3**.\n3. **Sales (B4).** The controller's notes say that sales came evenly: **Weighted-average rate for Year 3**.\n4. **Depreciation (B5).** It uses up equipment that keeps its purchase-date rates: **Historical rate**.\n5. **Inventory (second table, B2).** The goods were bought in the fourth quarter: BRL 1,200,000 × $0.184 = **$220,800**. Test for a write-down in dollars. Net realizable value is BRL 1,500,000 × $0.180 = $270,000, which is above cost, so none is needed.\n6. **Equipment, net (B3).** The original equipment has three years of depreciation: BRL 5,000,000 - 3 × BRL 500,000 = BRL 3,500,000, and BRL 3,500,000 × $0.220 = $770,000. The new equipment is BRL 1,200,000 - BRL 60,000 = BRL 1,140,000, and BRL 1,140,000 × $0.188 = $214,320. The total is $770,000 + $214,320 = **$984,320**.\n7. **Cost of goods sold (B4).** Opening inventory is BRL 1,000,000 × $0.205 = $205,000, and purchases are BRL 6,200,000 × $0.190 = $1,178,000. Then $205,000 + $1,178,000 - $220,800 = **$1,162,200**. One average rate for the whole BRL 6,000,000 would give $1,140,000.\n8. **Depreciation expense (B5).** BRL 500,000 × $0.220 = $110,000, and BRL 60,000 × $0.188 = $11,280. The total is $110,000 + $11,280 = **$121,280**.\n9. **Net income from the balance sheet (for B6).** Cash and receivables are BRL 1,150,000 × $0.180 = $207,000, and prepaid rent is BRL 150,000 × $0.182 = $27,300. Assets are $207,000 + $27,300 + $220,800 + $984,320 = $1,439,420. Liabilities are BRL 2,700,000 × $0.180 = $486,000, and stock is BRL 2,500,000 × $0.220 = $550,000. Ending retained earnings are $1,439,420 - $486,000 - $550,000 = $403,420. No dividends were paid, so net income is $403,420 - $235,000 = $168,420.\n10. **Remeasurement gain (B6).** At $0.190, sales are $1,710,000, operating expenses $247,000, and interest $38,000. Income before the gain is $1,710,000 - $1,162,200 - $247,000 - $38,000 - $121,280 = $141,520. The gain is $168,420 - $141,520 = **$26,900**. It makes sense, because the subsidiary owes more reais than it holds, and the real fell.\n11. **Where it is reported (third table, B2).** Choose **In net income, because the subsidiary's functional currency is the U.S. dollar**. Inflation of about 15% is far from highly inflationary, so that is not the reason.",
       "followups": [
-        "What is the difference between monetary and nonmonetary items?",
-        "When is the weighted-average rate acceptable?",
-        "How is cost of goods sold built under the temporal method?"
+        "How can the gain be computed from the net monetary position?",
+        "What if the real had been the functional currency?",
+        "What if net realizable value were BRL 1,210,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00054.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Trial Balance.** This holds the amounts in reais to restate.\n\n- **Balance sheet accounts.** Mark each one as monetary or nonmonetary before you pick a rate. Ask whether it will be settled in a fixed number of reais.\n- **Income statement accounts.** Separate those that arose evenly over the year from those that use up an asset.\n- **For the gain or loss.** You need every account, not only the ones in the tables. The reais columns balance. Once the accounts are at different rates, the dollar amounts will not, and that gap is what you are looking for.\n\n**Exchange Rates.** Each rate has a date or a period, so the work is matching.\n\n- **Events in the past.** The labels tell you when the stock was issued, both sets of equipment were bought, each inventory was acquired, and the rent was paid.\n- **December 31 and the weighted average.** Decide which kinds of accounts take each.\n- **January 1, Year 3.** Ask whether anything in the trial balance dates from that day before you use this rate.\n\n**Notes for Remeasurement.** This gives the reasons and the breakdowns.\n\n- **Notes 1 and 2.** One gives the functional currency, and the other an inflation figure to compare with the test for a highly inflationary economy. Both bear on the last question.\n- **Note 3.** It has the pieces of cost of goods sold, and the net realizable value for the write-down test.\n- **Note 4.** It splits the equipment and the depreciation by purchase date. Count the years of depreciation on the original equipment.\n- **Note 5.** It says when the rent was paid and which items came evenly.\n- **Note 6.** Opening retained earnings are already in dollars, so they need no rate.",
+      "followups": [
+        "What indicators decide a subsidiary's functional currency?",
+        "Which rate does deferred revenue take?",
+        "How are intercompany balances handled in consolidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00054.tbs-concept": 1,
-    "TBS-BAR-00054.tbs-steps": 2,
-    "TBS-BAR-00054.tbs-exhibits": 1
+    "TBS-BAR-00054.tbs-concept": 2,
+    "TBS-BAR-00054.tbs-steps": 3,
+    "TBS-BAR-00054.tbs-exhibits": 2
   }
 }

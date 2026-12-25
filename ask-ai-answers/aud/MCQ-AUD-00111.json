@@ -3,33 +3,33 @@
   "hash": "992887c4d77c",
   "answers": [
     {
-      "id": "MCQ-AUD-00111.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00111.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to list the confirmation procedure and its findings with the others. An agreed-upon procedures report consists of the procedures and findings, so an agreed procedure is listed even if first done in the audit.\n\n**List the confirmation procedure and its findings with the others.** This is the answer. Confirming receivables is one of the agreed procedures. The report does not call it an audit procedure.\n\n**Omit it, since procedures from the original engagement are never reported.** \"Never\" is wrong. Agreed-upon procedures are the exception to that general rule.\n\n**Describe it as part of an audit that was not completed at Panda's request.** The report still does not refer to the original audit.\n\n**Express an opinion on receivables based on the confirmations.** An agreed-upon procedures report gives findings with no opinion or conclusion.",
+      "text": "The answer is to list the confirmation procedure and its findings with the others. When an audit is changed to an agreed-upon procedures engagement, reporting the procedures performed is a normal part of the new report, so a procedure the parties agreed to is listed with its findings, even if the firm first performed it during the audit.\n\n**List the confirmation procedure and its findings with the others.** This is the answer. Confirming receivables is one of the procedures agreed for the new engagement, and the firm has already performed it. The report describes it and its findings like any other procedure, without calling it an audit procedure.\n\n**Omit it, since procedures from the original engagement are never reported.** \"Never\" is the mistake. The general rule keeps procedures from the original engagement out of the new report, but an agreed-upon procedures report is the exception, because it consists of the procedures and findings.\n\n**Describe it as part of an audit that was not completed at Panda's request.** The report for the new engagement still does not refer to the original audit engagement, even when it lists procedures first performed during the audit. The exception covers the procedure, not the history.\n\n**Express an opinion on receivables based on the confirmations.** An agreed-upon procedures report gives the findings without an opinion or conclusion. Panda's lender draws its own conclusions.",
       "followups": [
         "Which standard governs the agreed-upon procedures engagement?",
         "What must the engaging party acknowledge in AT-C 215?",
         "Does the report call the confirmation an audit procedure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00111.mcq-concept.v2",
+      "id": "MCQ-AUD-00111.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**General rule.** After a justified change from an audit, the new report does not mention the original engagement, its procedures, or any scope limitation that led to the change.\n\n**Exception.** An agreed-upon procedures report lists the procedures and findings. So an agreed procedure done before the change is reported like any other.\n\nThe report still does not refer to the audit or call the work audit procedures, and it gives no opinion. The new engagement follows AT-C 215, which calls for written terms and the engaging party's acknowledgment that the procedures suit its purpose.\n\nSo Panda's confirmations are listed with their findings.\n\nSee [Changing to an Agreed-Upon Procedures Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changing-to-an-agreed-upon-procedures-engagement).",
+      "text": "This question tests the one exception to the rule about reports after a change in the terms of an engagement.\n\n**The general rule.** When an auditor agrees, with reasonable justification, to change an audit to another engagement, the report is the one appropriate for the new engagement. It does not mention the original engagement, any procedures performed under it, or any scope limitation that led to the change.\n\n**The exception.** When the new engagement is agreed-upon procedures, the report lists the procedures performed and the findings, because that is what an agreed-upon procedures report is. So if work done before the change is among the procedures the engaging party agrees to, the report describes that procedure and its findings like any other.\n\n**What does not change.** The report still does not refer to the original audit engagement or describe the work as audit procedures, and it expresses no opinion. The new engagement follows AT-C 215, which calls for a written agreement on the terms and the engaging party's acknowledgment that the procedures are appropriate for its purpose.\n\n| In the AUP report | Included? |\n|---|---|\n| The confirmation procedure and its findings | Yes |\n| A reference to the original audit | No |\n| An opinion on receivables | No |\n\nThe chapter's Grizzly example has the same shape: the lender asks for procedures on receivables and inventory, the firm had already confirmed receivables, and the report lists the confirmation with its findings. Panda's case is the same, so the report lists the confirmation procedure and its findings with the others. See [Changing to an Agreed-Upon Procedures Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changing-to-an-agreed-upon-procedures-engagement).",
       "followups": [
         "Why can a review report not list audit procedures?",
         "Does a change to agreed-upon procedures need reasonable justification?",
         "Who draws conclusions from an agreed-upon procedures report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00111.mcq-explain-choices": 2,
-    "MCQ-AUD-00111.mcq-concept": 2,
+    "MCQ-AUD-00111.mcq-explain-choices": 3,
+    "MCQ-AUD-00111.mcq-concept": 3,
     "MCQ-AUD-00111.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "30dce0bad87a",
   "answers": [
     {
-      "id": "TBS-BAR-00048.tbs-concept.v1",
+      "id": "TBS-BAR-00048.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Government-wide net position is split into three components according to what limits the use of the resources.\n\n- **Net investment in capital assets.** Capital assets, less the debt and deferred amounts attributable to them. Debt for unspent proceeds or for noncapital purposes is not deducted here.\n- **Restricted.** Limits set by creditors, grantors, donors, outside laws or enabling legislation. Liabilities payable from restricted assets reduce it. Permanent principal is shown as nonexpendable.\n- **Unrestricted.** The remainder, which may be a deficit. A council's own set-aside stays here.\n\nBriarwood's task is to trace each debt to what it financed and each asset to who limits it. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
+      "text": "Net position is what a government has left after its obligations. One total does not show how much of it can be spent, so it is split into three components according to what ties the resources up.\n\n**Net investment in capital assets.** Take capital assets, net of depreciation, and subtract the debt that paid for them. What matters is what the money bought, not the name of the debt.\n\n- Refunding bonds take on the character of the bonds they replaced, and a deferred loss or gain on that refunding goes with them.\n- Debt for unspent proceeds is left out here. It goes into the same component as the unspent cash.\n- Debt that paid for anything else belongs in unrestricted.\n\n**Restricted.** The limit must come from outside, such as creditors, grantors, donors, or another government's law, or from enabling legislation. That is a law of the government's own that raises a revenue and legally requires it to be used for one purpose. A limit that the governing body can lift by itself does not count.\n\n- Subtract the liabilities that will be paid from the restricted assets.\n- Show principal that must be kept forever as nonexpendable, and amounts that may be spent for the purpose as expendable.\n\n**Unrestricted.** This is whatever remains. It can be negative, because large obligations such as pensions have no matching asset.\n\nFor Briarwood, ask two questions again and again. What did each debt pay for? Who set the limit on each pool of cash, and who could remove it? See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
       "followups": [
-        "What is enabling legislation?",
-        "Why can unrestricted net position be a deficit?",
-        "How are unspent bond proceeds handled?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00048.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Net investment in capital assets (B2).** Start with $57,500,000 of capital assets and use the Long-Term Debt Schedule to find the capital debt. The Year 3 bonds count only for what was spent, $8,000,000 - $3,200,000 = $4,800,000. The refunding bonds and premium are $12,500,000 + $300,000 = $12,800,000. The Year 1 bonds count for 80% × $5,000,000 = $4,000,000, and the leases for $1,150,000. Add the $450,000 refunding loss: $57,500,000 - $4,800,000 - $12,800,000 - $4,000,000 - $1,150,000 + $450,000 = $35,200,000.\n2. **Transportation (B3).** Net the grant cash against the road bills it will pay, then add the fuel taxes: $750,000 - $130,000 + $420,000 = $1,040,000.\n3. **Debt service (B4).** The bond covenants restrict the debt service account, and the accrued interest paid from it reduces the amount: $900,000 - $160,000 = $740,000.\n4. **Tourism and projects (B5, B6).** The hotel tax ordinance restricts $280,000. The $3,200,000 of unspent bond cash is offset by its debt, so capital projects is 0.\n5. **Cemetery (B7, B8).** The permanent principal is nonexpendable, $1,500,000. Its spendable earnings are expendable, $95,000.\n6. **Total net position (B10).** Assets are $14,620,000 + $7,050,000 + $57,500,000 = $79,170,000, and deferred outflows are $3,400,000 + $450,000 = $3,850,000. The five liabilities total $50,490,000, and deferred inflows are $1,600,000 + $5,200,000 = $6,800,000. So $79,170,000 + $3,850,000 - $50,490,000 - $6,800,000 = $25,730,000.\n7. **Unrestricted (B9).** Subtract the other components from the total: $25,730,000 - $35,200,000 - $1,040,000 - $740,000 - $280,000 - $1,500,000 - $95,000 = -$13,125,000. The council's park set-aside stays in here.",
-      "followups": [
-        "Why do pension obligation bonds stay unrestricted?",
-        "Why does the refunding debt count as capital debt?",
-        "Why is the council's park money not restricted?"
+        "How does net position differ from fund balance?",
+        "What makes enabling legislation legally enforceable?",
+        "Does a deficit in unrestricted net position mean financial trouble?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00048.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Governmental Activities Balances.** Use every line for total net position, watching which are deferred outflows or inflows. Capital assets also start the first component.\n\n**Memo from Finance Director.** For each pool of cash, identify who imposed the limit and whether it can be lifted. Note which payables and interest will be paid from restricted money. The construction and lease assets are already within the capital assets figure.\n\n**Long-Term Debt Schedule.** For each debt, decide whether it financed capital assets, is still unspent, or paid for something else. The note below the table gives the split for the Year 1 bonds and explains the deferred loss.",
+      "id": "TBS-BAR-00048.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Net investment in capital assets (B2).** Start with the $57,500,000 of capital assets, and take each debt from the debt schedule:\n   - Year 3 bonds: the finance director's memo shows $3,200,000 unspent, so $8,000,000 - $3,200,000 = $4,800,000 counts.\n   - Refunding bonds and premium: they replaced the City Hall bonds, so all $12,500,000 + $300,000 = $12,800,000 counts.\n   - Year 1 bonds: only the road share counts, 80% × $5,000,000 = $4,000,000.\n   - Leases: $1,150,000. The leased assets are already in the capital assets.\n   - Pension obligation bonds: none, because they bought no capital asset.\n\n   Then add the $450,000 deferred loss on the refunding: $57,500,000 - $4,800,000 - $12,800,000 - $4,000,000 - $1,150,000 + $450,000 = **$35,200,000**.\n2. **Transportation (B3).** The state limits both the grant and the fuel taxes. The grant will pay $130,000 of the accounts payable: $750,000 - $130,000 + $420,000 = **$1,040,000**.\n3. **Debt service (B4).** Bond covenants restrict the account, and the accrued interest will be paid from it: $900,000 - $160,000 = **$740,000**.\n4. **Tourism promotion (B5).** The ordinance both levies the hotel tax and legally requires its use, which makes it enabling legislation: **$280,000**.\n5. **Capital projects (B6).** The $3,200,000 of restricted bond cash is offset by the $3,200,000 of debt left out of B2: **$0**. Reporting the cash alone would overstate restricted net position.\n6. **Cemetery (B7 and B8).** The principal must be kept permanently, so **$1,500,000** is nonexpendable. The earnings may be spent on upkeep, so **$95,000** is expendable.\n7. **Total net position (B10).** Work this out before B9, from the balances exhibit:\n   - Assets: $14,620,000 + $7,050,000 + $57,500,000 = $79,170,000.\n   - Deferred outflows: $3,400,000 + $450,000 = $3,850,000.\n   - Liabilities: $1,280,000 + $160,000 + $32,950,000 + $1,900,000 + $14,200,000 = $50,490,000.\n   - Deferred inflows: $1,600,000 + $5,200,000 = $6,800,000.\n\n   $79,170,000 + $3,850,000 - $50,490,000 - $6,800,000 = **$25,730,000**.\n8. **Unrestricted (B9).** This is the remainder: $25,730,000 - $35,200,000 - $1,040,000 - $740,000 - $280,000 - $0 - $1,500,000 - $95,000 = **-$13,125,000**. The $600,000 for parks stays here, because the Council can redirect it by another resolution. So do the pension obligation bonds and the $1,000,000 of Year 1 bonds that paid the settlement. The deficit comes mostly from pension obligations, which have no asset to set against them.",
       "followups": [
-        "Which limits make a resource restricted?",
-        "What counts as capital-related debt?",
-        "How are deferred outflows treated in net position?"
+        "What changes when the city spends the state grant?",
+        "How would paying bond principal move these amounts?",
+        "What if the Year 3 bond proceeds were all spent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00048.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Governmental Activities Balances.** This gives everything you need for total net position.\n\n- **Every line.** Sort each into assets, deferred outflows, liabilities, or deferred inflows. The signs are the main risk, so check the deferred items twice.\n- **Capital assets.** The figure is already net, and it also starts the first component.\n- **The two deferred outflows.** They have different causes. Decide which one is connected to capital debt.\n- **The one line for debt.** Do not subtract it whole from capital assets. The third exhibit breaks it down.\n\n**Memo from Finance Director.** This is the evidence for the restricted lines.\n\n- **Each pool of cash.** Write down who set the limit and what would be needed to remove it. Watch for wording such as \"covenants require,\" \"state law requires,\" \"ordinance,\" and \"resolution.\"\n- **The unspent bond proceeds.** Remember that a debt came with this cash.\n- **The cemetery money.** Separate what must be kept from what may be used.\n- **The paragraph on payables and interest.** It says which liabilities will be paid from which restricted money.\n- **Construction in progress and lease assets.** They are already part of capital assets, so do not add them again.\n\n**Long-Term Debt Schedule.** This is for the first component.\n\n- **Each row.** Ask what the borrowed money paid for, and whether it has been spent.\n- **The refunding bonds and their premium.** Look at what the old bonds had financed.\n- **The note on the Year 1 bonds.** One issue paid for two things, so split it.\n- **The total.** It agrees with the balances exhibit. Use it for total net position only.",
+      "followups": [
+        "What is a deferred inflow of resources?",
+        "How does depreciation change the components?",
+        "Which common types of debt are not capital-related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00048.tbs-concept": 1,
-    "TBS-BAR-00048.tbs-steps": 2,
-    "TBS-BAR-00048.tbs-exhibits": 1
+    "TBS-BAR-00048.tbs-concept": 2,
+    "TBS-BAR-00048.tbs-steps": 3,
+    "TBS-BAR-00048.tbs-exhibits": 2
   }
 }

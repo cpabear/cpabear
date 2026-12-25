@@ -3,33 +3,33 @@
   "hash": "2296fc361db9",
   "answers": [
     {
-      "id": "MCQ-AUD-01063.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01063.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain representation letters from management and the successor. A predecessor that reissues its report is still responsible for it. It first reads the current statements, compares the Year 1 statements it reported on with those now presented, and obtains these letters.\n\n**Perform its own audit procedures on Kodiak's Year 2 transactions.** The predecessor is not engaged to audit Year 2; it only reads those statements.\n\n**Review the successor's Year 2 audit documentation in detail.** The predecessor does not review working papers. The successor's representation letter says whether anything affects Year 1.\n\n**Redate its report to the date of the successor's report.** A reissued report keeps its original date. Redating would imply work through the later date that was not done.\n\n**Obtain representation letters from management and the successor.** This is the answer. They tell the predecessor whether anything since its original report affects the Year 1 statements.",
+      "text": "The answer is to obtain representation letters from management and the successor. A predecessor whose report is reissued is still responsible for it, so before reissuing it reads the current statements, compares the Year 1 statements it reported on with those now presented, and obtains representation letters from Kodiak's management and from the successor auditor.\n\n**Perform its own audit procedures on Kodiak's Year 2 transactions.** The predecessor is not engaged to audit Year 2. It reads the Year 2 statements to see whether anything bears on Year 1, but it does not audit the later period.\n\n**Review the successor's Year 2 audit documentation in detail.** The predecessor does not review the successor's working papers. It relies instead on the successor's representation letter, which states whether the successor's audit revealed anything that might materially affect the Year 1 statements.\n\n**Redate its report to the date of the successor's report.** A reissued report keeps its original date. Redating it would imply the predecessor performed work through the later date, which it did not. The predecessor dual-dates its report only if a later event requires revising the report or the Year 1 statements.\n\n**Obtain representation letters from management and the successor.** This is the answer. Together with reading the current statements and comparing the Year 1 statements, the two letters tell the predecessor whether anything since its original report date affects the statements it reported on.",
       "followups": [
         "What does the successor's representation letter say?",
         "What if the successor's audit revealed a Year 1 error?",
         "Who asks the predecessor to reissue its report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01063.mcq-concept.v2",
+      "id": "MCQ-AUD-01063.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a client changes auditors, the prior report can appear again beside the successor's. Management asks the predecessor to reissue it, and it remains the predecessor's responsibility. So the predecessor checks whether anything since its original report date affects those statements:\n\n1. **Read** the current-period financial statements.\n2. **Compare** the prior-period statements it reported on with those now presented.\n3. **Obtain representation letters** from the former client's management and from the successor auditor. The successor's letter states whether its audit revealed anything that might materially affect the prior-period statements.\n\nIt does not audit the later period, review the successor's working papers, or redate its report, except to dual-date it if a later event requires a revision. See [A Predecessor Audited the Prior Period](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period).",
+      "text": "This question tests what a predecessor auditor does before reissuing its report on prior-period statements.\n\nWhen a client changes auditors and presents comparative statements, the prior year's audit report can appear again beside the successor's report. Management, not the successor, asks the predecessor to reissue it. The reissued report still carries the predecessor's name and remains its responsibility, so the predecessor checks whether anything since its original report date affects the prior-period statements. It does that without auditing the later period:\n\n1. **Read** the current-period financial statements.\n2. **Compare** the prior-period statements it reported on with those now presented.\n3. **Obtain representation letters** from the former client's management and from the successor auditor. The successor's letter states whether its audit revealed anything that might materially affect the prior-period statements.\n\nWhat the predecessor does not do: audit the later period, review the successor's working papers, or redate its report. The reissued report keeps its original date, dual-dated only if a later event requires revising the report or the prior-period statements.\n\nFor Kodiak, the predecessor reads the Year 2 statements, compares the Year 1 statements it audited with the Year 1 statements now presented, and obtains letters from Kodiak's management and from the successor. If nothing turns up, it reissues its unmodified report with its original date. See [A Predecessor Audited the Prior Period](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period).",
       "followups": [
         "What does the successor's report say when the predecessor reissues?",
         "When would the predecessor dual-date its report?",
         "What if the predecessor's report is not reissued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01063.mcq-explain-choices": 2,
-    "MCQ-AUD-01063.mcq-concept": 2,
+    "MCQ-AUD-01063.mcq-explain-choices": 3,
+    "MCQ-AUD-01063.mcq-concept": 3,
     "MCQ-AUD-01063.mcq-remember": 1
   }
 }

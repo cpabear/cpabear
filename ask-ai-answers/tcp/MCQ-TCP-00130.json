@@ -3,33 +3,33 @@
   "hash": "3df65be40e82",
   "answers": [
     {
-      "id": "MCQ-TCP-00130.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00130.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the retiree. A real estate professional must spend more than 750 hours, and more than half of all work time, in real property businesses where they materially participate.\n\n**A retiree who spends 800 hours managing his own apartment buildings.** This is the answer. His 800 hours top 750, and he has no other work, so he passes both tests.\n\n**A full-time accountant who spends 900 hours managing her rentals.** She has the hours but not the half. Her accounting job takes most of her working time.\n\n**A leasing agent who owns no stock in her employer and works 2,000 hours.** Employee hours count only if the employee owns more than 5% of the employer. None of hers count.\n\n**A spouse who spends 400 hours while the other spouse spends 500 hours.** Spouses cannot add hours to qualify. One spouse must pass both tests alone, and neither tops 750.",
+      "text": "The answer is the retiree who spends 800 hours a year managing his own apartment buildings. A real estate professional must pass two tests in the same year: more than 750 hours in real property trades or businesses in which the taxpayer materially participates, and more than half of all personal services performed in those businesses.\n\n**A retiree who spends 800 hours managing his own apartment buildings.** This is the answer. His 800 hours are more than 750, and managing his own buildings is a real property business in which he materially participates. He has no other work, so all of his personal services, not just half, are in real property. He passes both tests.\n\n**A full-time accountant who spends 900 hours managing her rentals.** She passes the hours test but fails the half test. Her accounting practice takes most of her working time, so the 900 rental hours are less than half of her personal services. A full-time job outside real estate is the usual reason a busy landlord cannot qualify.\n\n**A leasing agent who owns no stock in her employer and works 2,000 hours.** Leasing is real property work, but she does it as an employee. Hours worked as an employee count only if the employee owns more than 5% of the employer. She owns none, so none of her 2,000 hours qualify.\n\n**A spouse who spends 400 hours while the other spouse spends 500 hours.** This adds the spouses' hours together to reach 900. On a joint return, one spouse must meet both tests alone, and neither has more than 750 hours. A spouse's hours do count toward material participation in the rentals, but not toward qualifying as a real estate professional.",
       "followups": [
         "Does the retiree still need to materially participate in each rental?",
         "Why would a real estate professional elect to group rentals?",
         "What if the leasing agent owned 10% of her employer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00130.mcq-concept.v3",
+      "id": "MCQ-TCP-00130.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Rental activities are passive by definition. The exception is for people whose main work is real estate: their rentals are passive only if they do not materially participate.\n\nTo qualify under §469(c)(7), a taxpayer must, in the same year:\n\n1. Spend more than **750 hours** in real property trades or businesses where they materially participate, and\n2. Spend **more than half** of all personal services in those businesses.\n\nOne spouse must meet both alone. Employee hours count only for an owner of more than 5%. A spouse's hours help with material participation in the rentals, not with qualifying.\n\nEach rental still needs material participation, so many real estate professionals elect to treat all rentals as one activity. See [Exception 2: Real Estate Professionals](/tcp/passive-activity-and-at-risk-loss-limitations/#exception-2-real-estate-professionals).",
+      "text": "This question tests who qualifies as a real estate professional, the second exception that keeps rental real estate losses from being passive automatically.\n\nRental activities are passive by definition, however involved the owner is. The exception carves out people whose main line of work is real estate: for them, a rental is treated like any other business and is passive only if they do not materially participate in it. The two tests make sure real estate really is the taxpayer's main work, not a sideline.\n\nTo qualify for the year under §469(c)(7), the taxpayer must:\n\n1. Spend more than **750 hours** in real property trades or businesses in which the taxpayer materially participates, and\n2. Spend **more than half** of all personal services performed during the year in those businesses.\n\nThree details shape the tests:\n\n| Detail | Rule |\n|---|---|\n| Joint return | One spouse must meet both tests alone; hours cannot be combined |\n| Employee hours | Count only if the employee owns more than 5% of the employer |\n| Spouse's hours | Count toward material participation in the rentals, not toward qualifying |\n\nHere, the full-time accountant has the hours but fails the half test, the leasing agent's employee hours do not count, and the married couple cannot add 400 and 500 hours together. The retiree has 800 hours of real property work and no other work, so he passes both tests.\n\nQualifying is only the first step. Each rental is nonpassive only if he also materially participates in it, which is why most real estate professionals elect to treat all their rentals as one activity. See [Exception 2: Real Estate Professionals](/tcp/passive-activity-and-at-risk-loss-limitations/#exception-2-real-estate-professionals).",
       "followups": [
         "What happens to a qualifying professional's rental losses?",
         "Is running a real estate brokerage a real property business?",
         "What if the retiree also worked 1,000 hours at a store?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00130.mcq-explain-choices": 3,
-    "MCQ-TCP-00130.mcq-concept": 3,
+    "MCQ-TCP-00130.mcq-explain-choices": 4,
+    "MCQ-TCP-00130.mcq-concept": 4,
     "MCQ-TCP-00130.mcq-remember": 2
   }
 }

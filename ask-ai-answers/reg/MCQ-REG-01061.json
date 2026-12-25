@@ -3,16 +3,16 @@
   "hash": "16482a117f58",
   "answers": [
     {
-      "id": "MCQ-REG-01061.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01061.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the customer list acquired with the competing business. Section 197 covers mainly intangibles acquired in buying a business. They are amortized straight-line over 15 years (180 months).\n\n**Legal fees to incorporate Grizzly.** These are organizational costs, which have their own amortization rules. They are not Section 197 intangibles.\n\n**A self-developed patent.** Self-created intangibles generally are not Section 197 intangibles. A patent bought as part of the competitor's business would be one.\n\n**Off-the-shelf software.** This is not a Section 197 intangible. It qualifies for bonus depreciation and Section 179 instead.\n\n**A customer list acquired with the competing business.** This is the answer, along with items such as goodwill and workforce in place. Amortization starts in the month acquired, March 2026, so 2026 gets 10 months.",
+      "text": "The answer is the customer list acquired with the competing business. Section 197 intangibles are mainly intangibles acquired in the purchase of a business, and customer lists are among them, amortized straight-line over 15 years (180 months) from the month of acquisition.\n\n**Legal fees to incorporate Grizzly.** These are organizational costs, which have their own amortization rules, covered in the chapter on determination of basis. They are not Section 197 intangibles, even though both are recovered over long periods.\n\n**A self-developed patent.** Self-created intangibles, such as a patent the taxpayer develops itself, generally are not Section 197 intangibles. A patent Grizzly acquired as part of buying the competitor's business would be one.\n\n**Off-the-shelf software.** Off-the-shelf computer software is not a Section 197 intangible. It is eligible for bonus depreciation and Section 179 instead.\n\n**A customer list acquired with the competing business.** This is the answer. Customer lists, along with goodwill, going-concern value, supplier relationships, workforce in place, and covenants not to compete made in connection with the purchase, are classic Section 197 intangibles. Grizzly amortizes the list over 180 months beginning in March 2026, the month of acquisition, so 2026 gets 10 months.\n\n| Item | Section 197 intangible? | How it is recovered |\n|---|---|---|\n| Customer list acquired with a business | Yes | 15 years from the month acquired |\n| Self-developed patent | No | Not under Section 197 |\n| Off-the-shelf software | No | Bonus depreciation or Section 179 |\n| Legal fees to incorporate | No | Organizational cost rules |",
       "followups": [
         "Is a covenant not to compete always a Section 197 intangible?",
         "What if Grizzly later abandons the customer list?",
         "Is goodwill amortized for tax purposes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01061.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01061.mcq-explain-choices": 2,
+    "MCQ-REG-01061.mcq-explain-choices": 3,
     "MCQ-REG-01061.mcq-concept": 1
   }
 }

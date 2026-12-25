@@ -3,33 +3,33 @@
   "hash": "50c29f4a0b2d",
   "answers": [
     {
-      "id": "MCQ-REG-00432.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00432.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Ana's father, a citizen and resident of Mexico. A dependent must be a U.S. citizen, national, or resident, or a resident of Canada or Mexico.\n\n**Ivan's niece, a citizen and resident of Brazil.** She fails that rule. She has no U.S. status, and Brazil is not Canada or Mexico.\n\n**Ana's father, a citizen and resident of Mexico.** This is the answer. Living in Mexico satisfies the rule, and he meets the other tests.\n\n**Omar's son, who files a joint return to report his wife's wages.** A person who files a joint return cannot be a dependent unless the return is filed only to claim a refund. This one reports wages.\n\n**Tess's son, while Tess is herself her parents' dependent.** Someone who is another person's dependent cannot claim dependents, even if her son meets every other test.",
+      "text": "The answer is Ana's father, a citizen and resident of Mexico. A dependent must be a U.S. citizen, national, or resident, or a resident of Canada or Mexico, so a resident of Mexico qualifies even though he is not a U.S. citizen or resident.\n\n**Ivan's niece, a citizen and resident of Brazil.** She fails the citizenship or residency rule. The only foreign residents who can be dependents are residents of Canada or Mexico, and a citizen and resident of Brazil is neither a U.S. citizen, national, or resident nor a resident of either neighbor.\n\n**Ana's father, a citizen and resident of Mexico.** This is the answer. Residence in Mexico satisfies the rule on its own, and the stem says he meets the other tests, so Ana may claim him.\n\n**Omar's son, who files a joint return to report his wife's wages.** A person who files a joint return cannot be a dependent unless the return is filed only to claim a refund. This return reports the wife's wages, so it is not a refund-only return, and the son cannot be Omar's dependent.\n\n**Tess's son, while Tess is herself her parents' dependent.** A taxpayer who is someone else's dependent cannot claim dependents of his or her own. Tess's son may meet every other test, but Tess cannot claim him as long as she is her parents' dependent.\n\nThe stem's opening sentence frames the question: each person already meets the qualifying child or qualifying relative tests, so only the three rules that apply to every dependent decide it.",
       "followups": [
         "What if Omar's son filed jointly only to claim a refund?",
         "Would a resident of Canada qualify the same way?",
         "What credit can Ana take for her father?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00432.mcq-concept.v2",
+      "id": "MCQ-REG-00432.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A qualifying child and a qualifying relative have their own tests. But three rules apply to every dependent:\n\n| Rule | What it requires |\n|---|---|\n| Citizenship or residency | The dependent is a U.S. citizen, national, or resident, or a resident of Canada or Mexico |\n| No joint return | The dependent does not file a joint return, unless it is filed only to claim a refund |\n| No dependents of dependents | A taxpayer who is someone else's dependent cannot claim dependents |\n\nThe niece fails the first rule, Omar's son the second, and Tess the third. Ana's father passes all three.\n\nDependency still matters although the personal exemption is zero: it unlocks head of household status and credits such as the child tax credit. See [Dependents](/reg/taxation-of-individuals/filing-status#dependents).",
+      "text": "This question tests the rules that sit on top of both dependency tests.\n\nA person can be a dependent in one of two ways, as a qualifying child or as a qualifying relative, and each route has its own tests. But three rules apply to every dependent, whichever route he or she takes:\n\n| Rule | What it requires |\n|---|---|\n| Citizenship or residency | The dependent is a U.S. citizen, national, or resident, or a resident of Canada or Mexico |\n| No joint return | The dependent does not file a joint return, unless it is filed only to claim a refund |\n| No dependents of dependents | A taxpayer who is someone else's dependent cannot claim dependents |\n\nThe stem says each person already meets the qualifying child or qualifying relative tests, so only these three rules decide the question:\n\n- Ivan's niece lives in Brazil, outside the United States, Canada, and Mexico, so she fails the first rule.\n- Ana's father lives in Mexico, which satisfies the first rule, and nothing in the stem trips the other two.\n- Omar's son files a joint return that reports his wife's wages, not one filed only for a refund, so he fails the second.\n- Tess is her parents' dependent, so she fails the third and cannot claim her son.\n\nDependency still matters even though the personal exemption deduction is zero: it unlocks head of household and qualifying surviving spouse status, and credits such as the child tax credit and the $500 credit for other dependents. See [Dependents](/reg/taxation-of-individuals/filing-status#dependents).",
       "followups": [
         "Can Tess claim her son once she stops being a dependent?",
         "What if Ivan's niece moved to Mexico?",
         "Which credits depend on having a dependent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00432.mcq-explain-choices": 2,
-    "MCQ-REG-00432.mcq-concept": 2,
+    "MCQ-REG-00432.mcq-explain-choices": 3,
+    "MCQ-REG-00432.mcq-concept": 3,
     "MCQ-REG-00432.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "160e49ca2a76",
   "answers": [
     {
-      "id": "MCQ-ISC-00286.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00286.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that lower levels must match the context diagram's flows, which is called balancing. The context diagram sends a tax return to the IRS, but level 0 shows no such flow.\n\n**Every process must produce at least one data flow as output.** A process with no output is a black hole. The problem here is a flow missing from the whole diagram, not one process's output.\n\n**Every process must receive at least one data flow as input.** A process with no input is a miracle. Nothing suggests one.\n\n**Lower levels must match the context diagram's flows.** This is the answer. Level 0 must keep every flow that crosses the boundary.\n\n**Every data flow must start or end at a numbered process.** This forbids direct entity-to-store flows. Here a flow is missing, not misconnected.",
+      "text": "The answer is that lower levels must match the context diagram's flows, the rule called balancing. The context diagram shows a quarterly tax return going out to the IRS, and the level 0 diagram has no flow to the IRS anywhere, so the two levels no longer agree at the boundary.\n\n**Every process must produce at least one data flow as output.** A process with inputs and no output is a black hole. That rule is about one process. The facts describe a flow missing from the diagram as a whole; nothing says any of the four processes lacks an output.\n\n**Every process must receive at least one data flow as input.** A process with outputs and no inputs is a miracle. Nothing in the facts describes a process without inputs either.\n\n**Lower levels must match the context diagram's flows.** This is the answer. A context diagram marks the system boundary: what comes in from external entities and what goes out to them. When the level 0 diagram opens process 0 into smaller processes and data stores, it must keep those same boundary flows. Grizzly's level 0 diagram has lost the tax return to the IRS.\n\n**Every data flow must start or end at a numbered process.** This rule stops data moving directly between entities and data stores, or between two of either. The problem here is not a flow drawn between the wrong elements but a flow that is missing.\n\nBefore relying on the diagram, the reviewer should find out whether it is simply incomplete or whether the process that prepares the return is missing.",
       "followups": [
         "What does a level 0 diagram add to the context diagram?",
         "Why can't a DFD show whether payroll is approved?",
         "Does balancing apply to levels below level 0?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00286.mcq-concept.v2",
+      "id": "MCQ-ISC-00286.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A data flow diagram can be drawn at several levels of detail. The **context diagram** shows the whole process as one, numbered 0, with its external entities. **Level 0** opens that process into main processes and data stores.\n\nOpening it adds detail inside the boundary but must not change what crosses it. This is **balancing**. Grizzly's level 0 has lost the tax return to the IRS, so either the diagram is incomplete or the process that prepares the return is missing. See [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
+      "text": "This question tests balancing, the rule that ties the levels of a data flow diagram together.\n\nThe idea: a DFD can be drawn at several levels of detail, like zooming in on a map. The context diagram is the widest view: the whole process as one process, numbered 0, with the external entities around it. It marks the boundary, showing everything that comes in and goes out. A level 0 diagram zooms in on process 0, opening it into its main processes and adding the data stores. Zooming in adds detail inside the boundary, but it cannot change what crosses the boundary.\n\nThe rule: a lower level's inputs from and outputs to external entities must match the level above.\n\n| | Context diagram | Grizzly's level 0 diagram |\n|---|---|---|\n| Processes | One, numbered 0 | Four |\n| Data stores | None | Two |\n| Quarterly tax return to the IRS | Shown | Missing |\n\nThe level 0 diagram has lost an output to an external entity, so it does not balance. That is not a black hole or a miracle, which are problems with one process's own flows, and it is not a flow drawn between the wrong elements.\n\nA balancing failure is a signal to investigate: either the level 0 diagram is incomplete, or the process that prepares the return is missing. See [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
       "followups": [
         "Why does a context diagram show no data stores?",
         "How would a missing process make the IRS flow vanish?",
         "What is a black hole in a DFD?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00286.mcq-explain-choices": 2,
-    "MCQ-ISC-00286.mcq-concept": 2,
+    "MCQ-ISC-00286.mcq-explain-choices": 3,
+    "MCQ-ISC-00286.mcq-concept": 3,
     "MCQ-ISC-00286.mcq-remember": 1
   }
 }

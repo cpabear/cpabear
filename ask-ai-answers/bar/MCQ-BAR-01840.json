@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01840.mcq-steps.v1",
+      "id": "MCQ-BAR-01840.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Recognize both gifts as revenue.** Permanent and term endowments are revenue when received: $3,000,000 + $400,000 = $3,400,000.\n2. **Find what must be held permanently.** Only the $3,000,000 permanent endowment principal.\n3. **Classify the term endowment.** It may be spent after five years, so its $400,000 is restricted, expendable.\n4. **Classify the earnings.** $120,000 - $70,000 = $50,000 unspent, restricted to park maintenance and expendable.\n5. **Read off nonexpendable.** $3,000,000.\n\nRestricted net position, nonexpendable, is $3,000,000. On the exam, ask one question of each restricted amount: must it be held permanently? Only a yes makes it nonexpendable.",
+      "text": "1. **The question to ask.** Nonexpendable means that the money can never be spent. For each amount, ask whether the city must hold it permanently.\n2. **Permanent endowment.** The city may spend only the earnings, so the gift itself is held for good: $3,000,000, nonexpendable.\n3. **Term endowment.** The city may spend it after five years. It is restricted, but the $400,000 is expendable.\n4. **Unspent earnings.** $120,000 - $70,000 = $50,000 is left. It may be spent on park maintenance, so it is restricted and expendable.\n5. **Amount reported.** Only the permanent endowment qualifies: **$3,000,000**.\n\nThe most common slip is to add the term endowment because it cannot be spent yet, which gives $3,400,000. A wait is not the same as never. Another is to add the unspent earnings, which gives $3,050,000. Answering $0 treats the gift as a deferred inflow, but endowments are revenue when received.",
       "followups": [
         "What is Bear's restricted, expendable net position?",
         "What total revenue does Bear report from the gifts?",
         "What if the permanent gift were spendable after 20 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01840.mcq-explain-choices": 1,
     "MCQ-BAR-01840.mcq-concept": 1,
-    "MCQ-BAR-01840.mcq-steps": 1
+    "MCQ-BAR-01840.mcq-steps": 2
   }
 }

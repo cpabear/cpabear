@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01095.mcq-concept.v2",
+      "id": "MCQ-AUD-01095.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An interim review by the entity's auditor and a SSARS review both use questions, analysis, and written representations. The difference is what lies underneath.\n\nThe AU-C 930 review rests on an understanding of the entity, including its internal control over annual and interim reporting. That understanding mostly comes from the annual audit and is updated for changes. The auditor uses it to spot likely misstatements and choose procedures. A SSARS review does not require an understanding of internal control.\n\nSo updating the understanding of Kodiak's internal control is what only Honeycomb & Hollow's review requires. See [Procedures](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures).",
+      "text": "This question tests what sets an interim review by the entity's auditor apart from a review by an accountant who is not the auditor. On the surface they look alike: both ask questions, analyze numbers, and get written representations. The difference is the foundation underneath.\n\nAn AU-C 930 review is performed by the entity's auditor, and it rests on an understanding of the entity and its environment, including its internal control over both annual and interim financial reporting. That understanding is largely carried over from the annual audit and updated for changes. The auditor uses it to identify the kinds of misstatements that could occur and to choose its review procedures. A review of financial statements under the SSARSs also uses analytical procedures, inquiries, and written representations, but the accountant is not required to obtain an understanding of internal control.\n\n| Requirement | AU-C 930 review by the auditor | SSARS review |\n|---|---|---|\n| Analytical procedures | Yes | Yes |\n| Inquiries of management | Yes | Yes |\n| Written representations | Yes | Yes |\n| Understanding of internal control | Yes, updated from the audit | Not required |\n\nSo updating its understanding of Kodiak's internal control is the requirement Honeycomb & Hollow's review has and the other firm's review does not. See [Procedures](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures).",
       "followups": [
         "Which internal control does the AU-C 930 review cover?",
         "What does the auditor update the understanding for?",
         "Why does AU-C 930 apply only to the entity's auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01095.mcq-explain-choices": 1,
-    "MCQ-AUD-01095.mcq-concept": 2,
+    "MCQ-AUD-01095.mcq-concept": 3,
     "MCQ-AUD-01095.mcq-remember": 1
   }
 }

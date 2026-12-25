@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00253.mcq-concept.v2",
+      "id": "MCQ-REG-00253.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bad check or fraud gives the buyer **voidable** title, which the owner can undo. Until then, the buyer can pass good title to a good-faith purchaser who gives value. The law favors that innocent purchaser.\n\n| How the seller got the goods | What the seller has | A good-faith buyer from the seller |\n|---|---|---|\n| Theft | No title (void) | Gets no title; the owner can recover the goods |\n| Purchase by fraud or a bad check | Voidable title | Takes good title if it gives value |\n| Entrusting to a merchant who deals in goods of that kind | No title, but the power to transfer the owner's rights | Takes good title if a buyer in the ordinary course |\n\nSo Cara, a good-faith buyer for value, took good title. See [Voidable Title](/reg/business-law/sales-article-of-the-ucc#voidable-title).",
+      "text": "This question tests voidable title, the second way a buyer can get better title than its seller had.\n\nWhen an owner sells goods to someone who pays with a bad check or obtains them by fraud, the owner really did intend to transfer them. The buyer gets title, but title the owner can undo, or avoid. Until the owner acts, the buyer holds voidable title, and under UCC §2-403 it can pass good title to a good-faith purchaser for value. Between the deceived owner and an innocent purchaser who paid, the law protects the purchaser.\n\nThe rule applies even if the owner was deceived about who the buyer was, the buyer paid with a check that was later dishonored, or the sale was agreed to be for cash.\n\n| How the seller got the goods | What the seller has | A good-faith buyer from the seller |\n|---|---|---|\n| Theft | No title (void) | Gets no title; the owner can recover the goods |\n| Purchase by fraud or a bad check | Voidable title | Takes good title if it gives value |\n| Entrusting to a merchant who deals in goods of that kind | No title, but the power to transfer the owner's rights | Takes good title if a buyer in the ordinary course |\n\nBen bought the piano from Ava, so he is in the middle row. Cara bought from Ben in good faith and paid $4,800, which is value even though it is less than Ben's price. She took good title before Ava avoided Ben's, so the piano is Cara's, and Ava's claim is against Ben. See [Voidable Title](/reg/business-law/sales-article-of-the-ucc#voidable-title).",
       "followups": [
         "Does the purchaser have to pay full price?",
         "What if Ben had given the piano to Cara?",
         "Does it matter that the sale was for cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00253.mcq-explain-choices": 1,
-    "MCQ-REG-00253.mcq-concept": 2,
+    "MCQ-REG-00253.mcq-concept": 3,
     "MCQ-REG-00253.mcq-remember": 1
   }
 }

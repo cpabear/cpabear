@@ -3,45 +3,45 @@
   "hash": "c845e9c6368f",
   "answers": [
     {
-      "id": "TBS-TCP-00050.tbs-concept.v1",
+      "id": "TBS-TCP-00050.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Capital gains and losses are netted by holding period, and individuals and C corporations may use a net loss differently.\n\n- **Netting.** Net short-term items with each other, and long-term items with each other, then net the two results.\n- **Individuals.** Up to $3,000 of net capital loss ($1,500 if married filing separately) offsets ordinary income. The rest carries forward indefinitely and keeps its character.\n- **Personal-use property.** A loss on its sale is not deductible.\n- **C corporations.** Capital losses offset only capital gains. The excess goes back 3 years, then forward 5, as short-term.\n\nHere Theo and his corporation follow different rules. See [Capital Losses and the 25% Layer](/tcp/property-transactions/gains-and-losses-on-asset-disposition#capital-losses-and-the-25-layer).",
+      "text": "Capital gains and losses are netted in two groups before any rate or limit applies. What happens to a loss that is left over depends on whether the taxpayer is an individual or a corporation.\n\n- **Sort by holding period.** Property held one year or less goes in the short-term group and everything else in the long-term group. A carryover from an earlier year joins the group that matches its character.\n- **Net each group, then net the two results.** Gains on collectibles are long-term and go into the same netting. Their special 28% rate matters only if a net capital gain is left at the end.\n- **An individual with a net loss.** Up to $3,000 a year ($1,500 for a married person filing separately) reduces ordinary income. The rest carries forward without a time limit and keeps its character. Short-term losses are treated as used first, and any net short-term gain has already absorbed long-term loss.\n- **A C corporation with a net loss.** None of it reduces ordinary income. It goes back three years, then forward five, and it is treated as short-term in those years whatever it was before. A corporation has no lower rate for long-term gain, so the label costs it nothing.\n- **Personal-use property.** An individual may not deduct a loss on something used only for personal purposes, although a gain on it is taxed.\n\nTheo and Marchetti Tile are separate taxpayers, so keep their items and their rules apart. For each sale, start with two questions: how long was it held, and what was it used for? See [Capital Losses and the 25% Layer](/tcp/property-transactions/gains-and-losses-on-asset-disposition#capital-losses-and-the-25-layer).",
       "followups": [
-        "What counts as a capital asset?",
-        "When is collectibles gain taxed at 28%?",
-        "Why can't personal-use losses be deducted?"
+        "What if Theo's loss were on §1244 small business stock?",
+        "When does the holding period start and end?",
+        "How is stock that becomes worthless treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00050.tbs-steps.v1",
+      "id": "TBS-TCP-00050.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Short-term (first table, B2).** Arbor Biotech was held under a year. Subtract the 2025 short-term carryover from its gain: $14,000 - $6,000 = $8,000.\n2. **Long-term (B3).** Add the coin and lot gains, then subtract the Kestrel Rail loss: $12,000 + $9,000 - $40,000 = -$19,000. Leave out the personal SUV.\n3. **Deduction and carryover (B4, B5).** The net loss is $19,000 - $8,000 = $11,000. Deduct $3,000 and carry $8,000 forward.\n4. **Collectibles (B6).** With a net capital loss, no gain is left to tax at 28%, so enter 0.\n5. **Carryover character (second table, B2).** The short-term gain and the $3,000 deduction absorb long-term loss, so choose long-term.\n6. **SUV (B3).** It was personal-use property, so choose not deductible.\n7. **Corporate deduction (third table, B2).** The net loss is $60,000 - $25,000 - $10,000 = $25,000. It cannot offset ordinary income, so enter 0.\n8. **Corporate carryover (B3).** No gains existed in 2023 to 2025 for a carryback, so the whole $25,000 carries forward.\n9. **Corporate life (fourth table, B2).** A corporation's carryforward lasts 5 years and is treated as short-term. Choose the short-term loss usable through 2031.",
+      "text": "1. **Net short-term result (first table, B2).** Theo held the Arbor Biotech shares from April to December, so the gain is short-term. The carryover worksheet shows a $6,000 short-term loss from 2025: $14,000 - $6,000 = **$8,000**.\n2. **Net long-term result (B3).** The coins, the lot, and Kestrel Rail were all held more than a year: $12,000 + $9,000 - $40,000 = **-$19,000**. Leave the SUV out, because its loss is not a capital loss for tax purposes.\n3. **Deducted against ordinary income (B4).** Net the two groups: $8,000 - $19,000 = -$11,000. An individual may use only **$3,000** of that against wages and other income. The couple files jointly, so the $1,500 limit for separate returns does not apply.\n4. **Carryover to 2027 (B5).** $11,000 - $3,000 = **$8,000**.\n5. **Gain taxed at 28% (B6).** Special rates apply only to a net capital gain, and here there is a net loss. The $12,000 on the coins was absorbed in the long-term group, so enter **0**.\n6. **Character of the carryover (second table, B2).** The short-term group ended with a gain, so no short-term loss is left. The $8,000 short-term gain and the $3,000 deduction both used up long-term loss: $19,000 - $8,000 - $3,000 = $8,000. Choose **long-term capital loss**.\n7. **Family SUV (B3).** Choose **not deductible**, because it was personal-use property. It cannot offset gains on other personal property either.\n8. **Marchetti Tile, deduction (third table, B2).** The corporation's items net to $25,000 + $10,000 - $60,000 = -$25,000. A corporation's capital loss offsets only capital gains, so **0** reduces the $400,000 of other income. The $3,000 allowance is for individuals.\n9. **Marchetti Tile, carryover (B3).** The loss would go back to 2023, 2024, and 2025 first, but the exhibit says there were no capital gains in those years. All **$25,000** carries forward.\n10. **Character and life (fourth table, B2).** Five years after 2026 is 2031, and a corporation's carryover is always short-term. Choose the **short-term capital loss that can be used through 2031**, although most of the loss came from land held four years.",
       "followups": [
-        "What would change with a 2024 corporate capital gain?",
-        "Would a married-filing-separately return change the deduction?",
-        "How long can Theo carry his loss?"
+        "What if Marchetti Tile had a $15,000 capital gain in 2024?",
+        "What if Theo had sold the Kestrel Rail shares at a gain?",
+        "How would a net §1231 gain change Theo's netting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00050.tbs-exhibits.v1",
+      "id": "TBS-TCP-00050.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Theo Marchetti: 2026 Sales.** Sort each sale by holding period and use. Use each gain or loss for Theo's rows. The note on Kestrel Rail confirms no wash sale, and the SUV line says it was personal.\n\n**2025 Carryover Worksheet.** It shows last year's loss carried into 2026 and whether it is short-term or long-term. Use it in Theo's netting rows.\n\n**Marchetti Tile Corp.: Capital Transactions.** Use these three gains and losses and their holding periods for the corporation's rows. The note that there were no capital gains in 2023 through 2025 matters for the carryback. The $400,000 of income helps you decide whether any loss offsets it.",
+      "text": "**Theo Marchetti: 2026 Sales.** This is for the first two tables, together with the carryover worksheet.\n\n- **Acquired and Sold.** Put each item in the short-term or the long-term group. Where only a year is given, the gap is wide enough to decide.\n- **What each item is.** One is a collectible, and one was for personal use only. Ask what each label changes: the rate, the netting, or whether the item counts at all.\n- **Gain (loss).** These are computed for you. Proceeds and basis are needed only as a check.\n- **The note on Kestrel Rail.** Theo bought no similar shares within 30 days, so the wash sale rule does not get in the way of that loss.\n\n**2025 Carryover Worksheet.** This is for the first row, and it affects every row after it.\n\n- **Short-term and long-term lines.** Put the carryover in the group that matches its character. The zero on the second line means that nothing from 2025 joins the other group.\n\n**Marchetti Tile Corp.: Capital Transactions.** This is for the last two tables. The corporation is a separate taxpayer, so nothing here mixes with Theo's figures.\n\n- **Gain (loss).** Net the three items. The holding periods matter less than they do for Theo, so ask whether a corporation's result depends on them.\n- **Taxable income before capital items.** Decide whether a capital loss may reduce this $400,000.\n- **The history of earlier years.** Use it to see whether any of a loss could be carried back, and to confirm that no older loss has to be used first.\n- **What to work out from the rules.** The exhibit does not say how long a corporate loss lasts or what character it takes, so bring those yourself and count from 2026.",
       "followups": [
-        "How long must an asset be held for long-term treatment?",
-        "How do corporations use capital losses?",
-        "What is a wash sale?"
+        "What makes an asset a collectible for the 28% rate?",
+        "Which gains do capital losses reduce first?",
+        "Are digital assets treated as capital assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00050.tbs-concept": 1,
-    "TBS-TCP-00050.tbs-steps": 1,
-    "TBS-TCP-00050.tbs-exhibits": 1
+    "TBS-TCP-00050.tbs-concept": 2,
+    "TBS-TCP-00050.tbs-steps": 2,
+    "TBS-TCP-00050.tbs-exhibits": 2
   }
 }

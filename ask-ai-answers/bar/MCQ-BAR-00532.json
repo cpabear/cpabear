@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00532.mcq-concept.v2",
+      "id": "MCQ-BAR-00532.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Three steps decide this.\n\n**Price:** variable consideration is included only to the extent it is probable that a significant reversal will not occur. Kodiak has no experience with this equipment, so the $60,000 bonus is out and the price is $900,000.\n\n**Allocation:** by relative standalone selling price, which spreads the $100,000 discount. The equipment gets 80%, or $720,000.\n\n**Recognition:** the equipment has no alternative use and Kodiak has a right to payment for work to date, so it is earned over time. At 40% complete, that is $288,000.\n\nSee [Putting It Together: A Multi-Element Contract](/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract).",
+      "text": "This question walks one contract through Steps 3, 4, and 5 of the model, and each step rules out a wrong choice.\n\n**Step 3, the transaction price.** The $60,000 bonus is variable consideration, included only to the extent it is probable that a significant reversal will not occur. Limited experience with similar contracts raises the risk of a reversal, and Kodiak has none with this type of equipment. So the bonus is excluded, and the transaction price is the fixed $900,000.\n\n**Step 4, allocation.** The price is allocated by relative standalone selling price, which spreads the $100,000 discount over all three obligations:\n\n| Obligation | SSP | Share | Allocated |\n|---|--:|--:|--:|\n| Custom equipment | $800,000 | 80% | $720,000 |\n| Installation | 50,000 | 5% | 45,000 |\n| Maintenance | 150,000 | 15% | 135,000 |\n| Total | $1,000,000 | 100% | $900,000 |\n\n**Step 5, recognition.** The equipment has no alternative use to Kodiak, and Kodiak has a right to payment for work to date, so it is recognized over time: $720,000 × 40% = $288,000. Installation and maintenance have not begun.\n\nThe contrast with the chapter's Bear Co. contract is the bonus. Bear had met the output level on 9 of its last 10 similar contracts, so it included its bonus. Kodiak has no record at all and must leave its bonus out until the uncertainty resolves. That is why the answer is $288,000. See [Putting It Together: A Multi-Element Contract](/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract).",
       "followups": [
         "How would the bonus be allocated if it were included?",
         "What entry records the $288,000?",
         "Why is the equipment recognized over time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00532.mcq-steps.v2",
+      "id": "MCQ-BAR-00532.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set the price.** The bonus is constrained: $900,000.\n2. **Total standalone prices.** $800,000 + $50,000 + $150,000 = $1,000,000.\n3. **Allocate to equipment.** $900,000 × 80% = $720,000.\n4. **Apply progress.** $720,000 × 40% = **$288,000**.\n\nInstallation and maintenance have not begun.",
+      "text": "1. **Set the transaction price.** Kodiak has never built equipment of this type and has no basis for predicting the output level, so it cannot conclude that a significant reversal probably will not occur. The $60,000 bonus is constrained, and the price is $900,000.\n2. **Total the standalone selling prices.** $800,000 + $50,000 + $150,000 = $1,000,000.\n3. **Allocate to the equipment.** $800,000 ÷ $1,000,000 = 80%, and $900,000 × 80% = $720,000.\n4. **Apply progress.** The equipment is 40% complete: $720,000 × 40% = $288,000.\n5. **Add the other obligations.** Installation and maintenance have not begun: $0.\n6. **Total.** $288,000.\n\nThe answer is $288,000.\n\nOn the exam, multi-element questions reward going in order. Settle the price, then the allocation, then the timing, and each distractor falls away at its own step.",
       "followups": [
         "What amount is allocated to the installation?",
         "How much maintenance revenue is recognized per quarter later?",
         "What if the equipment were 100% complete at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00532.mcq-explain-choices": 1,
-    "MCQ-BAR-00532.mcq-concept": 2,
-    "MCQ-BAR-00532.mcq-steps": 2
+    "MCQ-BAR-00532.mcq-concept": 3,
+    "MCQ-BAR-00532.mcq-steps": 3
   }
 }

@@ -3,28 +3,28 @@
   "hash": "736578b6b36f",
   "answers": [
     {
-      "id": "MCQ-REG-00812.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00812.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $120,000. The gain up to the depreciation taken is unrecaptured §1250 gain.\n\n**$0.** Straight-line depreciation causes no §1250 recapture, so no ordinary income. The gain up to the depreciation is still unrecaptured §1250 gain.\n\n**$50,000.** This is the gain above original cost, $650,000 - $600,000. Line 9c reports the part equal to depreciation.\n\n**$120,000.** This is the answer. Basis is $600,000 - $120,000 = $480,000, so the gain is $650,000 - $480,000 = $170,000. All $120,000 of depreciation sits within it.\n\n**$170,000.** This takes the whole gain. The $50,000 above cost is not unrecaptured §1250 gain.",
+      "text": "The answer is $120,000. Polar's gain is $170,000, and the part of it up to the $120,000 of depreciation taken is unrecaptured §1250 gain.\n\n**$0.** This treats straight-line depreciation as leaving nothing to report. It is true that there is no §1250 recapture, so none of the gain is ordinary income. But the gain up to the depreciation taken is still unrecaptured §1250 gain, which the partners need to apply the 25% maximum rate.\n\n**$50,000.** This is the gain above the building's original cost: $650,000 - $600,000 = $50,000. Unrecaptured §1250 gain is the other part, the gain equal to the depreciation taken, which here is the larger part.\n\n**$120,000.** This is the answer. The adjusted basis is $600,000 - $120,000 = $480,000, so the gain is $650,000 - $480,000 = $170,000. The gain exceeds the $120,000 of depreciation taken, so all $120,000 of depreciation is reflected in the gain and is reported on line 9c.\n\n**$170,000.** This treats the whole gain as unrecaptured §1250 gain. Only the gain up to the depreciation taken is; the $50,000 above the original cost is not.\n\nAll $170,000 is §1231 gain on Schedule K, line 10. Line 9c does not add to that total; it tells each partner how much of it to tax at no more than 25% if his or her net §1231 gain turns out to be long-term capital gain. Ordinary business income is unaffected.",
       "followups": [
         "What if the building had sold for $550,000?",
         "Why is there no §1250 recapture on this building?",
         "Which part of Form 4797 reports this sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00812.mcq-concept.v3",
+      "id": "MCQ-REG-00812.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Depreciation lowered ordinary income while Polar held the building. When the building sells at a gain, part of the gain gives that depreciation back.\n\n- A building placed in service after 1986 is depreciated straight-line, so a partnership has no §1250 recapture. The **whole gain is §1231 gain** (line 10).\n- The part up to the depreciation taken is **unrecaptured §1250 gain** (line 9c). If it ends up as long-term capital gain, a partner taxes it at no more than 25%.\n\nLine 9c labels part of the line 10 gain; it does not add to it. See [Sales of business property](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#sales-of-business-property).",
+      "text": "This question tests what a partnership reports when it sells a building depreciated straight-line.\n\nThe idea: depreciation lowered the partners' ordinary income while Polar held the building. When the building sells at a gain, part of that gain simply gives the depreciation back. For a building, that part is not taxed as ordinary income, but it does not get the lowest capital gain rates either: if it ends up as long-term capital gain, the partner taxes it at no more than 25%. The partnership's job is to report the amount so the partners can apply the rate.\n\nThe rules, as the chapter states them:\n\n- Buildings placed in service after 1986 are depreciated straight-line, so their sale produces no §1250 recapture for a partnership, and the **whole gain is §1231 gain** (Schedule K, line 10).\n- Schedule K also reports **unrecaptured §1250 gain**, the part of the gain up to the depreciation taken (line 9c).\n\n| Piece of Polar's gain | Amount | Reported |\n|---|---:|---|\n| Total gain ($650,000 - $480,000) | $170,000 | §1231 gain, line 10 |\n| Part equal to depreciation taken | 120,000 | Also on line 9c |\n| Part above original cost | 50,000 | §1231 gain only |\n\nThe two pieces of the gain add up to the total; line 9c is a label on part of the line 10 amount, not an extra gain. So the answer is $120,000. See [Sales of business property](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#sales-of-business-property).",
       "followups": [
         "How would the answer change if the building were equipment?",
         "Where does an S corporation report unrecaptured §1250 gain?",
         "What if a partner has §1231 losses from elsewhere?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00812.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00812.mcq-explain-choices": 3,
-    "MCQ-REG-00812.mcq-concept": 3,
+    "MCQ-REG-00812.mcq-explain-choices": 4,
+    "MCQ-REG-00812.mcq-concept": 4,
     "MCQ-REG-00812.mcq-steps": 2
   }
 }

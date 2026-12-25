@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00544.mcq-concept.v2",
+      "id": "MCQ-TCP-00544.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "States source service receipts for the sales factor in one of two ways:\n\n- **Cost of performance** (the older rule): all receipts from a service go to the state where the greater part of the costs of performing it is incurred.\n- **Market-based sourcing** (most states now): receipts go where the customer receives the benefit.\n\nAll of Kodiak's costs are in State M, so cost of performance gives it every receipt, a 100% factor. Market-based sourcing gives State M only its own customers' $1,000,000, a 20% factor, since 80% of receipts come from State N. See [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
+      "text": "This question tests the two ways states source receipts from services for the sales factor.\n\nIn plain English, a sale of goods goes to where the goods are delivered. A service is harder to place: it is performed in one place and may benefit a customer in another. States answer that one of two ways, and for a service business whose people and customers are in different states, the choice can move most of its income.\n\nThe rules:\n\n- **Cost of performance** (the older rule): all receipts from a service go to the state where the greater part of the costs of performing it is incurred.\n- **Market-based sourcing** (most states now): receipts go to the state where the customer receives the benefit.\n\n| State M sales factor | Receipts in numerator | Factor | Tax: 8% × factor × $2,000,000 |\n|---|---:|---:|---:|\n| Cost of performance | $5,000,000 | 100% | $160,000 |\n| Market-based sourcing | 1,000,000 | 20% | 32,000 |\n\nAll of Kodiak's costs are in State M, so cost of performance puts every receipt there. Market-based sourcing follows the customers, and 80% of the receipts come from State N. That is why the answer is $160,000; $32,000, and why the move to market-based sourcing shifts a service firm's income toward its customers' states. See [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
       "followups": [
         "Is a single sales factor the same as market sourcing?",
         "What if most of Kodiak's costs were in State N?",
         "How does throwback apply to sales of goods?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00544.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00544.mcq-explain-choices": 1,
-    "MCQ-TCP-00544.mcq-concept": 2,
+    "MCQ-TCP-00544.mcq-concept": 3,
     "MCQ-TCP-00544.mcq-steps": 1
   }
 }

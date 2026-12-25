@@ -3,33 +3,33 @@
   "hash": "0a16b026955c",
   "answers": [
     {
-      "id": "MCQ-BAR-00934.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00934.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It now has a statement of changes in fiduciary net position.\" An agency fund had no operating statement. A custodial fund, like a trust fund, does.\n\n**It now appears in the government-wide statements.** This assumes the new standard moved the activity. Fiduciary activities were never in those statements and still are not, because the money is the towns'.\n\n**It now uses the modified accrual basis of accounting.** Modified accrual is for governmental funds. Custodial funds use the accrual basis.\n\n**It now has a statement of changes in fiduciary net position.** This is the answer. The county now shows collections as additions and payments to the towns as deductions.\n\n**It now reports only assets and the liabilities that offset them.** This describes the old agency fund, which GASB 84 replaced.",
+      "text": "The answer is \"It now has a statement of changes in fiduciary net position.\" When GASB 84 replaced agency funds with custodial funds, the reporting changed: an agency fund had no operating statement, while a custodial fund reports net position and a statement of changes in fiduciary net position, like the trust funds.\n\n**It now appears in the government-wide statements.** Nothing changed here. Fiduciary activities, custodial funds included, are never in the government-wide statements. The sales taxes belong to the towns, not to Grizzly County, so they appear only in the fiduciary fund statements.\n\n**It now uses the modified accrual basis of accounting.** Modified accrual is the basis of governmental funds. Custodial funds, like all fiduciary funds, use the economic resources measurement focus and the accrual basis, the same as proprietary funds and the government-wide statements.\n\n**It now has a statement of changes in fiduciary net position.** This is the answer. Grizzly now reports the sales taxes it collects as additions and the amounts it pays to the towns as deductions. Any amount it holds that no event yet compels it to pay is net position, restricted for the towns, rather than a liability.\n\n**It now reports only assets and the liabilities that offset them.** This describes the old agency fund, not the new custodial fund. It is the format GASB 84 did away with. Under it, every dollar held was matched by a liability to the towns, so there was never any net position and nothing to report in an operating statement.",
       "followups": [
         "When does Grizzly report a liability to the towns?",
         "May a custodial fund show additions as a single line?",
         "How is a custodial fund different from a trust fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00934.mcq-concept.v3",
+      "id": "MCQ-BAR-00934.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An agency fund treated every dollar held as owed to the towns. It showed only assets and equal liabilities. GASB 84's custodial fund reports more like a trust fund.\n\n| Feature | Agency fund | Custodial fund |\n|---|---|---|\n| Balance sheet | Assets and offsetting liabilities | Assets, liabilities, net position |\n| Amounts not yet owed | A liability | Restricted net position |\n| Operating statement | None | Statement of changes |\n\nA liability arises only when an event compels payment, such as a demand or no remaining condition to meet.\n\nWhat did not change: fiduciary funds use accrual and stay out of the government-wide statements.\n\nSee [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
+      "text": "This question tests what changed when GASB 84 replaced agency funds with custodial funds.\n\nThe idea: a government sometimes holds money that belongs to someone else, such as sales taxes it collects for the towns within the county. Under the old model, an agency fund treated every dollar held as owed to the towns at once, so it reported assets and an equal liability, never any net position, and had no statement showing flows. GASB 84 brought custodial funds into line with the trust funds: they report the money coming in and going out, and they report net position for amounts not yet owed.\n\nThe rule: a fiduciary fund recognizes a liability to its beneficiaries only when an event has occurred that compels the government to disburse the resources, such as a demand for payment or the absence of any further condition the beneficiary must meet. Until then, the amount is net position, restricted for the beneficiaries.\n\n| Feature | Old agency fund | Custodial fund (GASB 84) |\n|---|---|---|\n| Balance sheet | Assets and offsetting liabilities only | Assets, liabilities, and net position |\n| Amounts not yet owed to the towns | A liability anyway | Net position, restricted for the towns |\n| Operating statement | None | Statement of changes in fiduciary net position |\n\nTwo things hold for every fiduciary fund and are not part of the change: fiduciary funds use the accrual basis, and they stay out of the government-wide statements. What is new is the operating statement, with collections as additions and payments to the towns as deductions. That is why the answer is the statement of changes in fiduciary net position. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
       "followups": [
         "What entries record collecting and paying the towns' taxes?",
         "Which fiduciary fund types are trust funds?",
         "Why are donations excluded from fiduciary activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00934.mcq-explain-choices": 3,
-    "MCQ-BAR-00934.mcq-concept": 3,
+    "MCQ-BAR-00934.mcq-explain-choices": 4,
+    "MCQ-BAR-00934.mcq-concept": 4,
     "MCQ-BAR-00934.mcq-remember": 2
   }
 }

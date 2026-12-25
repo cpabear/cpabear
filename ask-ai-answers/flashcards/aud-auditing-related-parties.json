@@ -6,46 +6,47 @@
       "hash": "2adc54d6f52c",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.principal-owner-threshold.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Someone who holds a big enough slice of a company's votes can lean on it: push for a contract, a job, or a loan on friendly terms. The accounting rules draw a line so nobody has to argue about how much ownership counts. Past 10% of the voting interests, the owner is treated as an insider.\n\nClose family are included because a favor to a spouse or a child is as good as a favor to the owner. The same reasoning covers managers and their immediate families, who need no shares at all: running the company gives them influence enough.",
+          "id": "aud-auditing-related-parties.principal-owner-threshold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A large enough holding of votes lets an owner lean on a company: push for a contract, a job, or a loan on friendly terms. ASC 850 sets a line so that nobody has to argue about how much is enough. Above 10% of the voting interests, the owner is a principal owner and is a related party without any further test.\n\nThree details decide most questions:\n\n- **More than 10%, not 10% or more.** An owner of exactly 10% is not a principal owner.\n- **Voting interests.** The measure is votes, so a large holding of nonvoting stock does not count toward it.\n- **Immediate family.** A favor to a spouse or child is as good as a favor to the owner, so family members are related parties even if they own nothing.\n\nManagers and their immediate families are covered at any level of ownership. Running the company gives them influence without a single share.\n\nFalling below the line is not a complete escape. Any party that can significantly influence the entity's policies is related, whatever it owns. A 6% shareholder with that kind of power, perhaps through an agreement that gives a say over major contracts, is a related party.\n\nImportance is a different matter. A customer that buys half the output, or a bank that lends on ordinary terms, is not related merely because the company depends on it. That is a concentration.",
           "followups": [
-            "Is someone who owns exactly 10% a principal owner?",
-            "Can a smaller shareholder still be a related party?",
-            "Which other parties count as related?"
+            "Are equity method investees related parties too?",
+            "What must the notes say about dealings with a principal owner?",
+            "How does the auditor find out who owns the shares?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.principal-owner-threshold.card-example.v1",
+          "id": "aud-auditing-related-parties.principal-owner-threshold.card-example.v2",
           "preset": "card-example",
-          "text": "Three people do business with Bear Co., and the auditor sorts them:\n\n- **Ana** owns 14% of Bear's voting shares and leases it a warehouse. She is past the 10% line, so she is a related party.\n- **Ben** is Ana's husband and consults for Bear. He owns no shares, but he is immediate family of a principal owner, so he is one too.\n- **Carl** owns 6% and repairs Bear's trucks. His stake does not make him a principal owner. Unless he can significantly influence Bear's policies some other way, he is an ordinary vendor.\n\nBear's note has to cover the material dealings with Ana and Ben, not those with Carl.",
+          "text": "Four people do business with Bear Co., and the auditor sorts them:\n\n1. **Ana** owns 14% of Bear's voting shares and leases it a warehouse. She is above 10%, so she is a principal owner and a related party.\n2. **Ben** is Ana's husband and consults for Bear. He owns no shares, but he is immediate family of a principal owner, so he is related too.\n3. **Carl** owns exactly 10% and repairs Bear's trucks. The line is more than 10%, so he is not a principal owner. With no other means of influence, he is an ordinary vendor.\n4. **Dana** owns no shares and is Bear's CFO. She is management, so she is related.\n\nBear's notes cover material dealings with Ana, Ben, and Dana, not with Carl.\n\n**Change one fact.** Suppose a shareholder agreement lets Carl veto Bear's budgets and major contracts. He still owns only 10%, but he can now significantly influence Bear's policies. He is a related party for that reason, and his truck repairs, if material, belong in the notes.",
           "followups": [
-            "What would give Carl significant influence without more shares?",
-            "What must Bear's note say about Ana's lease?",
+            "Is Dana's ordinary salary disclosed as a related party transaction?",
+            "What if Ana's company had no dealings with Bear this year?",
             "How would the auditor learn that Ben is Ana's husband?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.principal-owner-threshold.card-matters.v1",
+          "id": "aud-auditing-related-parties.principal-owner-threshold.card-matters.v3",
           "preset": "card-matters",
-          "text": "Whoever falls outside the definition falls outside the note. Suppose a 12% owner's daughter sells the company supplies at double the market price, and the auditor asks only about the owner's own contracts. The purchases look like any others, the notes stay silent, and the smaller shareholders never learn that their money is flowing to an insider's family.\n\nThe threshold also works in the other direction. Treating every shareholder as related would bury the few dealings that deserve attention under hundreds that do not.",
+          "text": "Whoever falls outside the definition falls outside the note. The line has to be low enough to catch people with real influence, and clear enough that management cannot argue its way around it.\n\nSuppose a 12% owner of Koala Co. has a daughter who sells the company supplies for $600,000 a year, at double the market price. The auditor asks only about contracts in the owner's own name, and nobody mentions the daughter.\n\n- **Expenses** are recorded at what was paid, so the totals look normal.\n- **The notes** stay silent about $600,000 of purchases from a principal owner's family.\n- **The company** loses about $300,000 a year to an insider's family, and the other shareholders never learn of it.\n\nThe cost is real, and no figure on the statements gives it away. Only the disclosure would have prompted someone to ask about the price.\n\nThe threshold protects readers in the other direction as well. If every shareholder counted as related, the few dealings that deserve attention would be buried among hundreds that do not.\n\nFor the auditor, the definition is the starting list for the work. Miss a category, such as managers' families, and nobody will look for those transactions.",
           "followups": [
-            "Does a big customer count as a related party?",
-            "Is an equity method investee a related party?",
-            "Why must management's families be considered?"
+            "Which sources reveal officers' outside business interests?",
+            "When does a major customer become a related party?",
+            "What makes a price far from market a warning sign?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.principal-owner-threshold.card-plain": 1,
-        "aud-auditing-related-parties.principal-owner-threshold.card-example": 1,
-        "aud-auditing-related-parties.principal-owner-threshold.card-matters": 1
+        "aud-auditing-related-parties.principal-owner-threshold.card-example": 2,
+        "aud-auditing-related-parties.principal-owner-threshold.card-matters": 3,
+        "aud-auditing-related-parties.principal-owner-threshold.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "f27084fe7e05",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.related-party-disclosure-contents.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A deal with an insider may be perfectly fair, but a reader cannot tell from the totals on the statements. So the company has to lay the facts out: who this party is to us, what we did together, how much money was involved, and what is still owed between us at year-end.\n\nThe first two explain why the deal deserves a second look. The last two show how much of the company's results and balance sheet rest on it. With all four, readers can judge for themselves.",
+          "id": "aud-auditing-related-parties.related-party-disclosure-contents.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A deal with an insider may be perfectly fair, but the totals on the statements cannot show a reader that an insider was involved. ASC 850 therefore asks for four facts, and each answers a different question:\n\n1. **Nature of the relationship.** Who is this party to the company? \"Owned by the CFO\" tells the reader why the terms might not have been bargained hard. \"A related party\" alone does not.\n2. **Description of the transactions.** What was done: sales, rent, a loan, a guarantee?\n3. **Dollar amounts.** How much of the company's results rest on this party?\n4. **Balances owed at year-end.** How much of the balance sheet depends on the insider paying, or being paid?\n\nThe amounts and the balances are not the same thing. A company may sell $900,000 to an affiliate during the year and be owed only $50,000 at the end, or the other way around if nothing was collected.\n\n**What is left out.** Officers' salaries and expense allowances in the ordinary course of business are excluded, and transactions eliminated in consolidated statements are not disclosed there. **What may be added.** Common control may have to be disclosed even in a year with no transactions.\n\nAn exam question may offer a tempting extra item, such as a statement that the terms were fair. The rule does not ask for one, and allows it only with support.",
           "followups": [
-            "Which related party transactions need no disclosure?",
-            "Are officers' salaries part of this note?",
-            "Can the note be needed when there were no transactions?"
+            "Why are transactions with an equity method investee still disclosed?",
+            "When must common control be disclosed without any transactions?",
+            "What supports a claim that terms were at arm's length?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-disclosure-contents.card-example.v1",
+          "id": "aud-auditing-related-parties.related-party-disclosure-contents.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. rents its headquarters from a company its CFO owns. The draft note reads: \"The Company leases office space from a related party for $240,000 a year.\"\n\nThe auditor checks it against the four items. The transaction and the amount are there. Missing are the **nature of the relationship** (the landlord is owned by the CFO) and the **balance at year-end** ($60,000 of rent was still unpaid).\n\nThe auditor asks management to add both. If it refuses and the matter is material, the disclosure departs from GAAP and the opinion is affected.",
+          "text": "Koala Co. rents its headquarters from a company its CFO owns. The draft note reads: \"The Company leases office space from a related party for $240,000 a year.\" The auditor checks it against the four items:\n\n1. **Nature of the relationship:** missing. \"Related party\" does not say that the CFO owns the landlord.\n2. **Description:** present. It is a lease of office space.\n3. **Dollar amount:** present, $240,000. It agrees with the lease: 12 × $20,000 a month.\n4. **Year-end balance:** missing. Three months were unpaid at December 31: 3 × $20,000 = **$60,000**.\n\nThe auditor asks management to add both. If management refuses and the omissions are material, the disclosure departs from GAAP and the opinion is modified.\n\n**Change one fact.** Suppose the landlord were Koala's wholly owned subsidiary. In Koala's consolidated statements, the rent paid by one and received by the other is eliminated, along with the $60,000 owed between them. No related party note about the lease would be needed there.",
           "followups": [
-            "How does the auditor test the $60,000 balance?",
-            "Could Koala say the rent is at market?",
-            "What opinion follows if Koala refuses to fix the note?"
+            "Could Koala say that the rent is at the market rate?",
+            "Which opinion fits if Koala leaves the note incomplete?",
+            "What would the auditor read in the lease itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-disclosure-contents.card-matters.v1",
+          "id": "aud-auditing-related-parties.related-party-disclosure-contents.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each missing item misleads in its own way. Leave out the relationship, and a lender takes sales to the owner's other company for ordinary demand. Leave out the amounts, and it cannot tell a $5,000 favor from a third of revenue. Leave out the year-end balance, and nobody sees that a large receivable depends on an insider choosing to pay it.\n\nThese notes are often the only place an outsider can learn any of this, since the income statement does not split sales by who bought.",
+          "text": "The income statement does not split sales by who bought, and the balance sheet does not say which receivables are owed by insiders. For most readers, the note is the only place to learn it.\n\nEach missing item misleads in its own way. Suppose Grizzly Inc. reports revenue of $10,000,000, and $3,500,000 of it comes from a company its owner controls, which still owes $2,000,000 at year-end.\n\n- **Leave out the relationship,** and a lender takes 35% of revenue for ordinary demand.\n- **Leave out the amounts,** and the reader cannot tell a trivial favor from a third of the business.\n- **Leave out the balance,** and nobody sees that $2,000,000 of assets depends on the owner's choice to pay.\n\nEvery total on the statements is correct, yet the lender's decision is wrong. If the owner stops buying, revenue falls by more than a third, and the receivable may go with it.\n\nBecause the statements would be incomplete without the note, a material omission is a departure from GAAP, not a matter of style. The auditor's opinion has to change if management will not correct it.",
           "followups": [
-            "Why are parent and subsidiary sales left out of consolidated notes?",
-            "What if a related party cannot pay its balance?",
-            "Who reads related party notes most closely?"
+            "How does the auditor judge whether the related party can pay?",
+            "Does a complete note lead to an unmodified opinion?",
+            "Which transactions are excluded from this disclosure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.related-party-disclosure-contents.card-plain": 1,
-        "aud-auditing-related-parties.related-party-disclosure-contents.card-example": 1,
-        "aud-auditing-related-parties.related-party-disclosure-contents.card-matters": 1
+        "aud-auditing-related-parties.related-party-disclosure-contents.card-example": 2,
+        "aud-auditing-related-parties.related-party-disclosure-contents.card-matters": 2,
+        "aud-auditing-related-parties.related-party-disclosure-contents.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "0cd1d4e68c7d",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.arms-length-disclosure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Arm's length\" describes a deal between strangers, each looking out for itself. With an insider on the other side, nobody was bargaining that way, so the usual reason to trust the price is gone.\n\nManagement may believe the price was fair, but saying so in the notes tells readers to stop worrying. The rules allow that comfort only when there is something behind it, such as outside quotes or comparable deals. With nothing to show, the company describes the transaction and leaves out the claim.",
+          "id": "aud-auditing-related-parties.arms-length-disclosure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"Arm's length\" describes a deal between unrelated parties, each looking out for itself. That tension is why readers trust a market price. When an insider sits on the other side, the tension is missing, so the usual reason to trust the price is gone.\n\nA company may believe that its price was fair. Saying so in the notes is a separate step, because it tells readers that they can stop worrying. ASC 850 allows that comfort only when management can substantiate the claim.\n\n**Support** might include quotes from unrelated suppliers for the same goods, prices charged to other customers on similar terms, or an independent appraisal. The comparison has to be close: same item, same quantity, same timing and payment terms.\n\n**What does not support it:** management's opinion, the board's approval, or the insider's own statement that the price was reasonable. Approval shows that the deal was authorized, not what a stranger would have paid.\n\nIf there is no support, the company leaves the sentence out and still gives the required facts: the relationship, the transaction, the amounts, and the balances. Nothing requires a note to say how the terms compare with the market.\n\nNote who carries the burden. Management makes the claim, so management must support it. The auditor does not have to prove that the terms were unfair.",
           "followups": [
-            "What evidence could support an arm's-length claim?",
-            "Must a note say whether the terms were at market?",
-            "What if management will not remove the claim?"
+            "What happens to the opinion if an unsupported claim stays?",
+            "Why can the auditor rarely confirm such terms independently?",
+            "Which related party transactions need no disclosure at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.arms-length-disclosure.card-example.v1",
+          "id": "aud-auditing-related-parties.arms-length-disclosure.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. buys packaging from a company its president owns and wants its note to say the prices were \"equivalent to those of an arm's-length transaction.\"\n\nThe auditor asks for support. Management produces written quotes from three unrelated suppliers for the same boxes and quantities, all within 2% of the price Cub paid. That is real evidence, and once the auditor has tested it, the sentence can stay.\n\nCub also paid the president's company $90,000 for \"advice,\" with no comparable quotes and no other support. The same sentence about the advice has to come out.",
+          "text": "Sloth Bear Co. bought two things from a company its president owns. Its draft note says that both were \"on terms equivalent to those of an arm's-length transaction\".\n\n1. **Boxes, $400,000.** Management produces written quotes from three unrelated suppliers for the same boxes and quantities, all within 2% of what Sloth Bear paid. The auditor checks that the quotes are genuine and cover the same terms. The claim is supported and can stay.\n2. **\"Business advice\", $90,000.** Management has no comparable quotes, no proposal from another adviser, and no report showing what was delivered. The claim is unsupported and has to come out.\n\nThe note still describes the $90,000 payment in full. Only the sentence about its terms goes.\n\n**Change one fact.** Suppose the box quotes were for orders ten times as large. Bigger orders usually earn lower prices, so the comparison no longer shows what a stranger would have charged for Sloth Bear's order. Management would need better evidence, or would have to drop the claim for the boxes too.",
           "followups": [
-            "How would the auditor test the three quotes?",
-            "Does removing the claim cure the disclosure?",
-            "Which services are hardest to compare with market terms?"
+            "What must the note say about the $90,000 payment?",
+            "Does the missing business purpose raise a separate concern?",
+            "What would the auditor do if management kept both claims?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.arms-length-disclosure.card-matters.v1",
+          "id": "aud-auditing-related-parties.arms-length-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "That one sentence can switch off a reader's caution. A minority shareholder who reads that the CEO's company charged market prices has no reason to ask more. If the price was really 30% too high, the shareholder is paying the CEO's company through lower profits and has been told in writing that all is well.\n\nIt also puts the auditor on the spot. Proving that an insider deal matched what strangers would have agreed is very hard, so an auditor who lets the sentence pass without support stands behind a claim nobody can back up.",
+          "text": "One sentence can switch off a reader's caution. A note that describes an insider deal invites questions about the price. A note that adds \"on arm's-length terms\" answers them, so the answer had better be true.\n\nSuppose Panda Industries buys $2,000,000 of materials a year from its CEO's company and says that the terms are equivalent to arm's length. Nobody checked. Unrelated suppliers would have charged $1,500,000.\n\n- **Cost of goods sold** is recorded at the $2,000,000 actually paid, so no total is wrong.\n- **Profit** is $500,000 lower than it would have been, year after year.\n- **Minority shareholders** have been told in writing that nothing is amiss, so they do not object.\n\nWithout the sentence, a shareholder might have asked for a second quote. With it, the money keeps moving to the CEO.\n\nThe rule also protects the audit. Showing that an insider deal matched what strangers would have agreed is difficult, because the comparison is with a transaction that never took place. By requiring support, the rule puts that work on management, which knows how the price was set and chose to make the claim.",
           "followups": [
-            "Why can the auditor rarely confirm arm's-length terms?",
             "Is an unsupported claim a GAAP departure or a scope limitation?",
-            "What must the note disclose without the claim?"
+            "Which warning signs suggest that a price is not at market?",
+            "What evidence would the auditor ask Panda to provide?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.arms-length-disclosure.card-plain": 1,
-        "aud-auditing-related-parties.arms-length-disclosure.card-example": 1,
-        "aud-auditing-related-parties.arms-length-disclosure.card-matters": 1
+        "aud-auditing-related-parties.arms-length-disclosure.card-example": 2,
+        "aud-auditing-related-parties.arms-length-disclosure.card-matters": 2,
+        "aud-auditing-related-parties.arms-length-disclosure.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "ca7dfeedfad1",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.related-party-inquiries.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Nobody knows a company's inside connections better than the people who run it, so the auditor starts by asking them: who is connected to you, how, and what business did you do together this year? The three questions build on each other, from the name to the link to the deals.\n\nThe catch is that the people answering are the ones who might want to keep something quiet. Their list is a starting point, not a finding. For the rest of the audit, the team reads every contract and set of minutes with one more question in mind: is anyone here missing from that list?",
+          "id": "aud-auditing-related-parties.related-party-inquiries.card-detail.v1",
+          "preset": "card-detail",
+          "text": "No one knows a company's inside connections better than the people who run it, so the auditor starts by asking them. The three topics build on one another:\n\n1. **Who.** The names: owners, managers, their families, affiliates, equity method investees, and companies that any of them control.\n2. **The nature of each relationship.** Whether the party is an owner, a relative, or a business that a manager controls. This tells the auditor how much influence is involved and what the note must say.\n3. **The transactions.** What was bought, sold, lent, or guaranteed. A list of names with no transactions leaves the auditor nothing to test.\n\nThe auditor also learns how the company finds, authorizes, and records these dealings. If officers never fill in a questionnaire, management's own list may be incomplete even though it is given in good faith.\n\n**Inquiry is where the work starts, not where it ends.** The person answering may be the one with something to hide, or may not know. So for the rest of the audit, the team reads minutes, contracts, confirmations, and tax returns with one more question in mind: is anyone here missing from the list?\n\nA written representation at the end repeats the point formally. It does not replace the search either. On the exam, a choice that relies on management's answer or its letter alone is wrong.",
           "followups": [
-            "Which documents help find names management left out?",
-            "Does the auditor look at controls over related parties too?",
-            "What happens if the list turns out to be incomplete?"
+            "Which documents reveal guarantees management did not mention?",
+            "What does the auditor do when a new related party turns up?",
+            "Where does the engagement team discuss related party fraud risk?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-inquiries.card-example.v1",
+          "id": "aud-auditing-related-parties.related-party-inquiries.card-example.v2",
           "preset": "card-example",
-          "text": "At the start of the audit of Kodiak Co., the auditor asks the controller for the year's related parties. The answer: \"Just our owner's real estate company.\"\n\nThe auditor presses on the other two topics. The nature: the owner holds 100% of it. The transactions: Kodiak pays it $15,000 a month in rent, and it borrowed $200,000 from Kodiak in June.\n\nThe loan would never have surfaced from a list of names alone. The auditor still does not stop there, and later compares the list with the board minutes and the bank confirmations for anyone else.",
+          "text": "At the start of the audit, the auditor asks Kodiak Co.'s controller about related parties. The first answer is \"Just our owner's real estate company.\" The auditor takes it through all three topics:\n\n1. **Who:** Den Properties.\n2. **Nature:** Kodiak's owner holds 100% of it.\n3. **Transactions:** Kodiak pays it rent of $15,000 a month, so 12 × $15,000 = $180,000 for the year. Den Properties also borrowed $200,000 from Kodiak in June.\n\nThe loan would never have come up from a list of names. The auditor now has $180,000 of expense and a $200,000 receivable to test.\n\nLater, the board minutes show approval of a contract with a trucking firm owned by the controller's husband. Nobody had listed it. The auditor returns to management with that name and asks for every transaction with the firm.\n\n**Change one fact.** Suppose the minutes, contracts, and confirmations had shown no other names. The auditor would then have some support for the list, but would still stay alert until the end of the audit.",
           "followups": [
-            "What would the auditor test about the $200,000 loan?",
-            "Who besides the controller should be asked?",
-            "How would board minutes show another related party?"
+            "How would the auditor judge whether Den Properties can repay?",
+            "What could bank confirmations reveal that the controller did not?",
+            "Which four facts about the loan belong in the notes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-inquiries.card-matters.v1",
+          "id": "aud-auditing-related-parties.related-party-inquiries.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who asks and then stops has handed the search to the person with the most to hide. If the CFO leaves out a supplier the CFO secretly owns, the audit file will show a complete list, a signed representation, and clean tests of every party on it. The one that mattered was never tested.\n\nAsking all three questions still pays off. A specific false answer is hard to explain away later, and it tells the auditor how far to trust everything else management has said.",
+          "text": "An auditor who asks and then stops has handed the search to the person with the most to hide. The questions matter because they are specific. The follow-up matters because the answers may be incomplete.\n\nSuppose Polar Inc.'s CFO secretly owns a supplier that sold Polar $1,200,000 of parts at inflated prices. Asked about related parties, the CFO names two harmless ones.\n\n- **The file looks complete.** It holds a list, a signed representation, and clean tests of both parties.\n- **The notes omit** $1,200,000 of purchases from a company that management controls.\n- **Shareholders** pay too much for parts and are not told who benefits.\n\nThe auditor tested everything on the list. The one relationship that mattered was not on it.\n\nAsking about the nature of the relationships and the transactions, not only the names, still pays off in this case. A vague answer can be explained away later. A specific false one cannot. If the hidden supplier comes to light, the auditor knows that management misled the audit, and must ask what else it has said that cannot be relied on.",
           "followups": [
-            "What does a false answer say about management's other representations?",
-            "Does the engagement team discuss related party fraud risk?",
-            "How do prior-year files help here?"
+            "What signs might have pointed to the CFO's supplier?",
+            "Which written representations cover related parties?",
+            "How do prior-year files help test management's list?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.related-party-inquiries.card-plain": 1,
-        "aud-auditing-related-parties.related-party-inquiries.card-example": 1,
-        "aud-auditing-related-parties.related-party-inquiries.card-matters": 1
+        "aud-auditing-related-parties.related-party-inquiries.card-example": 2,
+        "aud-auditing-related-parties.related-party-inquiries.card-matters": 2,
+        "aud-auditing-related-parties.related-party-inquiries.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "cb7528d8cf9f",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Different secrets leave different paper trails. If an officer owns part of another business, the trail is in forms where people declare their interests: the company's own conflict-of-interest questionnaire, or the ownership disclosures a public company files with the SEC.\n\nA guarantee is a promise to pay someone else's debt. Nothing changes hands when it is made, so it may never reach the books. It shows up where the lender insisted on it: in the contract or loan agreement, or in what the bank or the lawyer writes back to the auditor.",
+          "id": "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Match the source to the kind of fact. Each fact is recorded where someone had a reason to write it down.\n\n**Outside interests** are recorded where people must declare them. A conflict-of-interest questionnaire asks officers and directors directly about other businesses they own or serve. For issuers, the proxy statement and other SEC filings show beneficial ownership and transactions with directors and officers. A private company has no proxy statement, so its questionnaires, tax returns, and ownership records matter more.\n\n**Guarantees** are recorded where a lender insisted on them. A guarantee is a promise to pay someone else's debt if that person does not. No cash moves when it is signed, so there may be no entry in the ledger to find. The promise appears in the contract or loan agreement, or in what the bank or the lawyer writes back to the auditor.\n\nBoard and committee minutes can help with both, because they may record the approval of transactions with officers, directors, or affiliates.\n\nAn exam question may name a fact and ask for the best source. Think about who would know and what would make them write it down. An officer's questionnaire is a weak place to look for a company guarantee, since the form asks about personal interests. A bank confirmation is a weak place to look for a director's stake in a supplier, because the bank may know nothing of it.",
           "followups": [
-            "What can board minutes reveal about related parties?",
-            "Why would a guarantee be missing from the books?",
-            "Which sources exist only for public companies?"
+            "What can prior-year files and the predecessor auditor add?",
+            "Why is inquiry of management not enough here?",
+            "Must a guarantee of an officer's debt be disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-example.v1",
+          "id": "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company. The auditor has two worries.\n\nFirst, does any director own part of a supplier? The auditor reads this year's questionnaires and the proxy statement. One director reports a 20% stake in a freight company that Polar pays $700,000 a year.\n\nSecond, has Polar promised to cover an insider's debts? The questionnaires say nothing, but the reply from Polar's bank lists a guarantee of a $1,500,000 loan to a business the CEO owns.\n\nSwapping the sources would have failed: a bank would not know about the freight stake, and the proxy statement did not mention the guarantee.",
+          "text": "Polar Inc. is a public company. The auditor has two questions.\n\n1. **Does any director own part of a supplier?** The auditor reads this year's questionnaires and the proxy statement. One director reports a 20% stake in a freight company that Polar paid $700,000 this year. Management had not listed it.\n2. **Has Polar promised to cover an insider's debts?** The questionnaires say nothing. The reply from Polar's bank, though, lists Polar's guarantee of a $1,500,000 loan to a business the CEO owns. The auditor then reads the loan agreement for the terms.\n\nSwapping the sources would have failed. The bank had no reason to know about the freight stake, and no questionnaire mentioned the guarantee.\n\n**Change one fact.** Suppose Polar were private. There would be no proxy statement. The auditor would lean on the questionnaires, tax returns, ownership records, and board minutes to find the freight stake. The search for guarantees would not change, because lenders demand the same paperwork from private companies.",
           "followups": [
-            "What must Polar disclose about the freight company?",
-            "What does the auditor do about the undisclosed guarantee?",
-            "How else could the freight stake be discovered?"
+            "What does the auditor do about the unlisted freight company?",
+            "How would the auditor evaluate the business purpose of the guarantee?",
+            "What else might a legal confirmation reveal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-matters.v1",
+          "id": "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-matters.v2",
           "preset": "card-matters",
-          "text": "A guarantee of an officer's debt can sink a company that looks healthy. If the officer stops paying, the lender comes to the company, and investors who saw no mention of it take the loss. Because no cash moved when it was signed, testing the ledger will never find it.\n\nAn outside interest does its damage more slowly, through prices a little too high for years. Knowing which document holds which fact lets the auditor look where the evidence is, rather than conclude from the wrong file that there is nothing to find.",
+          "text": "A fact that never reached the ledger cannot be found by testing the ledger. Knowing which document holds which fact keeps the auditor from searching the wrong file and concluding that there is nothing to find.\n\nSuppose Grizzly Inc. guaranteed $4,000,000 of its CEO's personal debt. Grizzly's own equity is $6,000,000. The auditor tests every recorded liability, finds no exceptions, and never reads the CEO's loan agreement or asks the bank about guarantees.\n\n- **The balance sheet** gives no hint, because nothing was paid.\n- **The notes** omit a commitment equal to two thirds of equity.\n- **When the CEO defaults,** the bank turns to Grizzly, and investors who were never warned take the loss.\n\nAn outside interest does its damage more slowly. A director's company charges prices a little too high for years, each invoice looks normal, and only a questionnaire or a proxy statement shows who is behind it.\n\nThe two searches cost little, since the auditor already obtains most of these documents for other reasons. What they need is someone reading them with related parties in mind.",
           "followups": [
-            "Do legal letters ever reveal related parties?",
-            "How do tax returns help find affiliates?",
-            "What if an officer refuses to complete the questionnaire?"
+            "What does the auditor do once an undisclosed guarantee is found?",
+            "Which prices or terms point to a hidden relationship?",
+            "How do board minutes help identify related parties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-plain": 1,
-        "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-example": 1,
-        "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-matters": 1
+        "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-example": 2,
+        "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-matters": 2,
+        "aud-auditing-related-parties.sources-of-undisclosed-relationships.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "a05d45cb07c7",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Most of what a business does looks alike: the same kinds of sales, to the same kinds of customers, all year. Now and then something stands out because it is far bigger, oddly timed, or just not what this company does.\n\nStanding out is not wrong. Companies sell buildings and sign big one-time deals. The auditor's question is simply **why**: what did the company get out of this? A good deal has an answer that makes sense. When it does not, someone may have wanted the transaction for how it looks on the statements, or for whom it pays.",
+          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most of what a business does looks alike: the same kinds of sales to the same kinds of customers, all year. A transaction is significant and unusual when it stands apart from that pattern.\n\n**Outside the normal course** means that this company does not usually do this, such as a bakery that sells software. **Timing, size, or nature** covers transactions of a familiar kind that are odd in some other way: a normal product sold in ten times the usual quantity, or on December 31 with a year to pay.\n\nUnusual does not mean wrong. Companies sell buildings and sign large one-time contracts. The label tells the auditor to ask one question: **why did the company do this?** A sound transaction has an answer that makes sense for both sides, and the documents support it.\n\nWhen there is no sensible answer, two explanations are likely:\n\n- **A hidden related party.** The other side agreed because of who controls it, not because of the terms.\n- **A misstatement by design.** The transaction was created for how it looks in the statements.\n\nThe two can occur together, and that is why the topic sits with related parties although the other side may be a stranger.\n\nSize alone does not settle the matter. A very large order from a longtime customer in its busy season is normal. A smaller one that management cannot explain is not.",
           "followups": [
-            "Is every large transaction a significant unusual one?",
-            "What records help the auditor judge business purpose?",
-            "How do these transactions relate to fraud risk?"
+            "Must the auditor also understand executives' pay and loans?",
+            "Which documents show whether the transaction was properly approved?",
+            "Who hears about significant unusual transactions at an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-example.v1",
+          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries makes snack foods. On December 30, it records a $3,000,000 sale of \"consulting services\" to a company formed that same month, with payment due in two years.\n\nIt is unusual on every measure: the nature (Panda does not consult), the size, and the timing. The auditor reads the contract and asks what was delivered and why the buyer needed it. Management cannot say.\n\nWith no sensible rationale, the auditor looks for who owns the buyer and whether the sale was booked only to reach a target. By contrast, a big December order of snacks from a long-time grocery chain is seasonal, not unusual.",
+          "text": "Panda Industries makes snack foods. On December 30 it records a $3,000,000 sale of \"consulting services\" to a company formed that same month, with payment due in two years. Without the sale, Panda would report a pretax loss of $400,000.\n\n1. **Is it unusual?** Yes, on every measure. Panda does not consult, the amount is large, and the date is one day before year-end.\n2. **What is the business purpose?** The auditor asks what was delivered and why the buyer needed it. Management cannot say.\n3. **What does it do to the statements?** It turns a $400,000 loss into a profit of $3,000,000 - $400,000 = $2,600,000.\n4. **What next?** The auditor looks for who owns the buyer, whether it could ever pay, and who approved the contract.\n\n**Change one fact.** Suppose the December entry were a $3,000,000 order of snacks from a grocery chain that places a similar order every holiday season on 30-day terms. Large, but in line with the business. It would be tested like other sales, with no special question about its purpose.",
           "followups": [
-            "How could the auditor find out who owns the buyer?",
-            "Would the $3,000,000 count as revenue under GAAP?",
-            "Why are extended payment terms suspicious?"
+            "How might the auditor learn who owns the new company?",
+            "What if the buyer shares an address with a Panda director?",
+            "Which response fits if the buyer turns out to be related?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-matters.v1",
+          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-matters.v3",
           "preset": "card-matters",
-          "text": "Big frauds often need only one or two transactions, booked near year-end, that turn a loss into a profit. Tested as one more invoice, such a sale passes: there is a signed contract, an entry, and perhaps even cash. The problem shows only when someone asks why any sane buyer would agree to it.\n\nIf the auditor accepts the paperwork without that question, investors buy shares on earnings that will never come in, and lenders extend credit against a receivable no one means to pay.",
+          "text": "A large misstatement does not need hundreds of false entries. One or two transactions booked near year-end can turn a loss into a profit. Tested like any other invoice, such a sale passes: there is a signed contract, an entry, and sometimes even cash.\n\nSuppose Koala Co. sells an unused patent for $5,000,000 on December 31 to a company nobody has heard of. The patent cost $200,000 a few weeks earlier, and the buyer is really funded by Koala's own chair.\n\n- **Pretax income** rises by $5,000,000 - $200,000 = $4,800,000.\n- **The notes** say nothing about a related party.\n- **Investors** buy shares on earnings that will not recur and were never bargained for.\n\nThe auditor who agrees the $5,000,000 to the contract and the bank deposit finds no error, because the paper is in order. Only one question exposes the problem: why would an independent buyer pay 25 times the cost of a patent that nobody uses?\n\nThat is the reason the standards ask for the business purpose and not only for support. The documents show what was agreed. They do not show why anyone would agree to it.",
           "followups": [
-            "What should the auditor do when the purpose makes no sense?",
-            "Who should approve transactions like these?",
-            "Does the audit committee hear about them?"
+            "What does the auditor tell those charged with governance?",
+            "How does a related party with dominant influence raise this risk?",
+            "What if the sale is disclosed fully and accurately?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.significant-unusual-transactions.card-plain": 1,
-        "aud-auditing-related-parties.significant-unusual-transactions.card-example": 1,
-        "aud-auditing-related-parties.significant-unusual-transactions.card-matters": 1
+        "aud-auditing-related-parties.significant-unusual-transactions.card-example": 2,
+        "aud-auditing-related-parties.significant-unusual-transactions.card-matters": 3,
+        "aud-auditing-related-parties.significant-unusual-transactions.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "0d2dcbeea44e",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.related-party-warning-signs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Strangers do not give each other gifts. When a price is far too good or far too bad, when a deal runs through companies that seem to do nothing, or when the \"outside\" supplier shares the boss's address, the likely explanation is that the two sides know each other.\n\nNone of these proves anything by itself. A bargain can be real, and two businesses can share an office building. They are clues that tell the auditor to find out who is on the other side before accepting the transaction as ordinary.",
+          "id": "aud-auditing-related-parties.related-party-warning-signs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management will not hand over a list of relationships it wants to hide. The auditor has to notice them through their effects, and each of these signs is an effect of two sides that know each other.\n\n1. **Prices or terms far from market.** Strangers do not give each other gifts. An interest-free loan to an officer, or a purchase at twice the going rate, suggests that someone wanted the other side to gain. The distortion can run either way: the entity may be overpaying an insider or receiving an unreal bargain that flatters its results.\n2. **Complex structures or entities with no economic substance.** A payment that passes through several companies, or a counterparty with no staff, premises, or other customers, may exist only to hide who is behind it.\n3. **A shared address, owner, or officer.** This is the most direct clue, because it links the two sides by name. Comparing the vendor file with employee records can bring it out.\n\n**None of these is proof.** A bargain may be genuine, a group may have tax reasons for its structure, and two firms may share an office building. A sign tells the auditor to find out who is on the other side before accepting the transaction as ordinary.\n\nSeveral signs together deserve more weight than one alone. If the party does turn out to be related and management had not said so, the matter changes from a clue to a serious finding.",
           "followups": [
-            "What does the auditor do after spotting one of these?",
-            "Why would a company use an entity with no substance?",
-            "Can a shared address have an innocent explanation?"
+            "What are the first steps after finding an undisclosed party?",
+            "How do these signs relate to significant unusual transactions?",
+            "Which records can confirm who owns a supplier?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-warning-signs.card-example.v1",
+          "id": "aud-auditing-related-parties.related-party-warning-signs.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. pays Northside Supply $48 a case for cleaning products. The auditor notices that Grizzly's other supplier charges $20 for the same case.\n\nThat is one sign, price far from market. Looking further, the auditor finds that Northside's invoices carry the home address of Grizzly's purchasing director: a second sign.\n\nManagement had not named Northside as a related party. The auditor now asks who owns it, checks ownership records, and tells the engagement team. A high price alone might have been poor buying. A high price paid to an address on the payroll is something else.",
+          "text": "Grizzly Inc. buys cleaning products from Northside Supply at $48 a case. It bought 5,000 cases this year.\n\n1. **First sign: price.** Another supplier charges Grizzly $20 for the same case. The extra cost is 5,000 × ($48 - $20) = **$140,000**.\n2. **Second sign: address.** Northside's invoices carry the home address of Grizzly's purchasing director.\n3. **What the auditor does.** Management had not named Northside as a related party. The auditor checks ownership records, tells the engagement team, and asks management who owns the company and who approved its prices.\n\nThe high price alone might have been poor buying. A high price paid to an address in the employee file needs a better explanation.\n\n**Change one fact.** Suppose the address belonged to a large office park where Grizzly also rents space, and Northside charged $20.50 a case. A shared address with a normal price has an innocent explanation. The auditor would note it, make a quick check of who owns Northside, and probably move on.",
           "followups": [
-            "Would this make Northside a related party?",
-            "Which audit procedures would catch the matching address?",
-            "What does the auditor ask management to do next?"
+            "Would a purchasing director always count as management?",
+            "What must the notes say if Northside is a related party?",
+            "Why might the auditor question Grizzly's controls over vendors?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-warning-signs.card-matters.v1",
+          "id": "aud-auditing-related-parties.related-party-warning-signs.card-matters.v2",
           "preset": "card-matters",
-          "text": "Hidden relationships are hidden from the people whose job is to report them, so nobody will hand the auditor a list. The clues sit in files the audit team already has: a price on an invoice, an address in the vendor master file, a loan with no interest.\n\nMissing them has a cost for owners who are not in on the deal. Paying an insider's company double drains cash out of the business year after year, and the statements show it only as an ordinary expense, with no note to raise a question.",
+          "text": "Hidden relationships are kept from the people whose job is to report them. The signs matter because they are often the only trace, and they sit in files the audit team already has: a price on an invoice, an address in the vendor file, a loan with no interest.\n\nSuppose Sloth Bear Co. lends $800,000 to a company with no employees and no due date on the note. The loan carries no interest. The auditor agrees the amount to the bank statement and moves on.\n\n- **Assets** include $800,000 that may never be repaid.\n- **The notes** say nothing, because nobody asked who owns the borrower. It is the CEO's brother.\n- **A bank** lends against total assets that include a gift to an insider's family.\n\nTwo signs were in plain view: terms no stranger would offer, and a borrower with no substance. Either should have led to one more question.\n\nThe people who pay are the owners outside the deal. Money leaves the business, the statements show an ordinary asset or an ordinary expense, and there is no note to make anyone wonder.",
           "followups": [
-            "How can data analytics match addresses across files?",
-            "What if several signs appear together?",
-            "Does an interest-free officer loan need disclosure?"
+            "How would the auditor judge whether the borrower can repay?",
+            "What business purpose might support a loan like this?",
+            "Which inquiries come before any search for hidden parties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.related-party-warning-signs.card-plain": 1,
-        "aud-auditing-related-parties.related-party-warning-signs.card-example": 1,
-        "aud-auditing-related-parties.related-party-warning-signs.card-matters": 1
+        "aud-auditing-related-parties.related-party-warning-signs.card-example": 2,
+        "aud-auditing-related-parties.related-party-warning-signs.card-matters": 2,
+        "aud-auditing-related-parties.related-party-warning-signs.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "d58d93e70358",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.testing-an-identified-transaction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Once the auditor knows about a deal with an insider, the next step is to read the actual contract, with three questions in mind. Why did the company do this? Does the paper say what management told me it says? Did the right people, ideally not the insider, approve it?\n\nEach question catches a different problem: a deal that helps only the insider, a story that does not match the facts, and an insider who approved their own bargain.",
+          "id": "aud-auditing-related-parties.testing-an-identified-transaction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Once the auditor knows about a deal with an insider, the next step is to read the actual agreement. The ledger shows an amount. The agreement shows what was promised, and each of the three questions catches a different problem.\n\n1. **Business purpose.** What does the company gain? A deal that helps only the insider may be a disguised payment, or may exist to change how the statements look.\n2. **Terms against management's explanation.** Compare price, due date, interest, collateral, and rights of return with what management said. A mismatch raises two issues at once: the accounting may be wrong, and management's word may be unreliable.\n3. **Authorization and approval.** Someone other than the insider should have reviewed it, such as the independent members of the board. An insider who approves the insider's own bargain is no check at all.\n\nA deal can pass one question and fail another. A loan may have a sensible purpose and still carry terms that nobody mentioned, or be fairly priced and never approved.\n\nReading the agreement is not the whole response. The auditor also evaluates the accounting and the note, and considers confirming the amounts and terms with the other party or with a bank or guarantor when the entity's own evidence is not enough. For a large balance owed by the insider, the auditor considers whether the insider can pay.",
           "followups": [
-            "Who should approve a deal with the CEO's company?",
-            "When would the auditor confirm terms with the related party?",
-            "What if the agreement was never put in writing?"
+            "Why might the insider's own confirmation be weak evidence?",
+            "What evidence shows that a related party can repay a loan?",
+            "What if the board always approves whatever the founder proposes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.testing-an-identified-transaction.card-example.v1",
+          "id": "aud-auditing-related-parties.testing-an-identified-transaction.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. lent $500,000 to a company its CEO owns. Management tells the auditor it is a one-year loan at 7%, made to secure a supply of parts.\n\nThe auditor reads the agreement:\n\n- **Purpose:** the borrower does sell Bear parts, so the reason is plausible.\n- **Terms:** the note has no due date and charges 1%. That does not match what management said.\n- **Approval:** the only signature is the CEO's. The board minutes never mention it.\n\nOne item passes and two fail. The auditor asks management to explain, takes the matter to those charged with governance, and considers whether the borrower can repay.",
+          "text": "Bear Co. lent $500,000 to a company its CEO owns. Management tells the auditor that it is a one-year loan at 7%, made to secure a supply of parts. The auditor reads the agreement:\n\n1. **Purpose.** The borrower does sell parts to Bear, so the reason is plausible.\n2. **Terms.** The note has no due date and charges 1%. A year's interest would be 1% × $500,000 = $5,000, not the 7% × $500,000 = $35,000 that management described.\n3. **Approval.** The only signature for Bear is the CEO's. The board minutes never mention the loan.\n\nOne item passes and two fail. The auditor asks management to explain, raises the matter with those charged with governance, and considers whether the borrower can repay. The recorded interest income also needs a check, since the difference is $35,000 - $5,000 = **$30,000** a year.\n\n**Change one fact.** Suppose the note did say 7% and one year, and the independent directors had approved it. All three questions would be answered well. The loan would still need full disclosure in the notes, because the borrower is a related party.",
           "followups": [
-            "How does the auditor assess whether the borrower can repay?",
-            "What does the mismatch say about management's other answers?",
-            "How should Bear's note describe this loan?"
+            "How should Bear's note describe this loan?",
+            "What does the mismatch suggest about management's other answers?",
+            "Would Bear's balance sheet need any correction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.testing-an-identified-transaction.card-matters.v1",
+          "id": "aud-auditing-related-parties.testing-an-identified-transaction.card-matters.v2",
           "preset": "card-matters",
-          "text": "A ledger shows that $500,000 went out and was called a loan receivable. It does not show that the borrower may never have to pay it back, or that the CEO approved a payment to the CEO. Only the agreement does.\n\nAn auditor who ticks the amount and skips the reading can leave an asset on the balance sheet that is really a gift to an insider. The bank that lends against those assets and the other shareholders bear the loss when it is finally written off.",
+          "text": "A ledger can say that $900,000 went out and was called a loan. It cannot say that the borrower may never have to repay it, or that the person who approved the payment also received it. The agreement can.\n\nSuppose Kodiak Co.'s auditor agrees a $900,000 receivable from the chair's company to the bank transfer and stops. The agreement, unread, says that repayment is due \"if and when the borrower chooses\".\n\n- **Assets** include $900,000 that nobody is obliged to pay.\n- **Income** is overstated by the loss that should have been considered.\n- **The note**, if there is one, calls it a loan and does not mention the terms.\n\nA bank that lends against Kodiak's assets, and the shareholders who are not the chair, bear the cost when the balance is written off.\n\nEach question would have stopped this. What did Kodiak gain by lending the money? Do the terms match the word \"loan\"? Who approved it? None of them needs special skill, only the document and the patience to read it.\n\nThat is why agreeing an insider's transaction to a payment is never enough. The amount is usually the one part that nobody got wrong.",
           "followups": [
-            "Does a deal without a business purpose suggest fraud?",
-            "Is confirmation with the insider reliable evidence?",
-            "What else is tested besides the agreement?"
+            "When would the auditor confirm terms with a bank or guarantor?",
+            "What signs show that a related party dominates the company?",
+            "How does an undisclosed deal change the auditor's response?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.testing-an-identified-transaction.card-plain": 1,
-        "aud-auditing-related-parties.testing-an-identified-transaction.card-example": 1,
-        "aud-auditing-related-parties.testing-an-identified-transaction.card-matters": 1
+        "aud-auditing-related-parties.testing-an-identified-transaction.card-example": 2,
+        "aud-auditing-related-parties.testing-an-identified-transaction.card-matters": 2,
+        "aud-auditing-related-parties.testing-an-identified-transaction.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "735e64c9362d",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.undisclosed-related-party-found.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Finding a connection that management never mentioned is like finding one mouse in the kitchen: you do not just remove the mouse. You tell everyone in the house, look for the others, find the hole they came through, and check what was damaged.\n\nSo the team is warned first, since others may already have seen this name on documents. Then management must list everything done with that party, the auditor finds out why the company's own process missed it, and the transactions themselves get tested.",
+          "id": "aud-auditing-related-parties.undisclosed-related-party-found.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A party that management never mentioned shows two things at once: management's list is incomplete, and a control that should have caught it did not. The four steps respond to both.\n\n1. **Tell the engagement team.** Others may already have seen the name on an invoice, a contract, or a bank statement without knowing that it mattered.\n2. **Ask management for every transaction with the party.** The one that was noticed may not be the only one. The auditor needs the whole picture before testing.\n3. **Ask why the controls failed.** The answer may be simple, such as a questionnaire that was never collected. It may also be that someone kept quiet. The cause tells the auditor whether other parties could be missing for the same reason.\n4. **Test the transactions.** Read the agreements, check purpose, terms, and approval, and evaluate the accounting and the note.\n\nTwo further questions follow. **Could there be more?** The auditor reconsiders the risk that other related parties are undisclosed. **Was it deliberate?** If so, the auditor considers fraud and whether management's other representations can be believed.\n\nAn easy error on the exam is a response that is too small, such as adding the name to the note, or too large, such as issuing an adverse opinion at once. The opinion depends on what the testing shows and on whether management corrects the statements.",
           "followups": [
-            "What if the omission was deliberate?",
-            "Who else is told about the undisclosed party?",
-            "Could there be other undisclosed related parties?"
+            "Which opinion follows if the party is properly disclosed in time?",
+            "How do conflict-of-interest questionnaires work as a control?",
+            "What must an issuer's auditor tell the audit committee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.undisclosed-related-party-found.card-example.v1",
+          "id": "aud-auditing-related-parties.undisclosed-related-party-found.card-example.v2",
           "preset": "card-example",
-          "text": "In January, a staff auditor at Koala Co. learns that Delta Freight, paid $400,000 last year, is owned by the CFO's sister. Nobody had listed it.\n\nThe staff member tells the whole team the same day, and the senior working on payables recalls a $75,000 year-end balance with Delta. The auditor asks management for every Delta transaction, not just the ones already seen. Management says the CFO's questionnaire was never collected, which explains the control failure. The team then examines Delta's contracts, invoices, delivery records, and payments.\n\nThe auditor also asks whether the CFO simply forgot or kept quiet, because the answer affects how far to trust the CFO's other statements.",
+          "text": "In January, a staff auditor at Koala Co. learns that Delta Freight, which Koala paid $400,000 last year, is owned by the CFO's sister. Nobody had listed it.\n\n1. **Team.** The staff member tells everyone the same day. The senior on payables recalls a $75,000 balance owed to Delta at year-end.\n2. **Every transaction.** The auditor asks management for a full list. It adds a $60,000 deposit that Koala paid Delta in November.\n3. **Control failure.** Management says that the CFO's questionnaire was never collected.\n4. **Testing.** The team reads the contract, compares Delta's rates with other carriers, and vouches the payments to delivery records.\n\nThe notes now need the relationship, the freight services, the $400,000, and the year-end balances. The auditor also asks whether the CFO forgot or kept quiet, because the answer affects how far to trust the CFO on other matters.\n\n**Change one fact.** Suppose the CFO had returned a questionnaire that answered \"none\". The omission now looks intentional. The auditor evaluates it as a possible fraud matter and doubts other evidence that rests on the CFO's word.",
           "followups": [
-            "Is the uncollected questionnaire a control deficiency?",
-            "What must Koala now add to its notes?",
-            "How would the auditor test Delta's delivery records?"
+            "What if Koala refuses to add Delta to the notes?",
+            "Would the CFO's sister count as immediate family?",
+            "How would the auditor search for other undisclosed parties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.undisclosed-related-party-found.card-matters.v1",
+          "id": "aud-auditing-related-parties.undisclosed-related-party-found.card-matters.v2",
           "preset": "card-matters",
-          "text": "The easy mistake is to treat the discovery as one missing name, add it to the note, and move on. But the omission has already shown that management's list cannot be relied on and that a control did not work. There may be more transactions with this party, and more parties.\n\nIf the omission was intentional, it touches the whole audit, since the same people will sign the representation letter. An auditor who shrugs it off may issue a clean opinion on statements that hide other deals from shareholders.",
+          "text": "The easy mistake is to treat the discovery as one missing name, add it to the note, and move on. The steps exist because the omission is evidence about much more than one supplier.\n\nSuppose Polar Inc.'s auditor finds that a customer with $700,000 of sales belongs to the CEO. Management adds the sentence to the notes, and the auditor asks nothing further. Two other customers, with $1,900,000 of sales, belong to the CEO as well.\n\n- **The notes** disclose $700,000 when the CEO's companies bought $700,000 + $1,900,000 = $2,600,000.\n- **Revenue and receivables** may include sales that no outside buyer would have made, and that may never be collected.\n- **Readers are worse off than before,** because a note that names one party implies that there are no others.\n\nThe auditor then accepts a representation letter from the same CEO, signed as if nothing had happened.\n\nAsking for every transaction, and asking why the control failed, would probably have exposed the other two. If the silence was deliberate, the whole audit has leaned on someone who withheld facts, and that has to change how the rest of the evidence is weighed.",
           "followups": [
-            "When does this become a fraud matter?",
-            "Does the auditor report this to the audit committee?",
-            "Why must the engagement team hear promptly?"
+            "Which warning signs might have linked the other two customers?",
+            "What do management's written representations say on this subject?",
+            "How does dominant influence make such omissions more likely?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.undisclosed-related-party-found.card-plain": 1,
-        "aud-auditing-related-parties.undisclosed-related-party-found.card-example": 1,
-        "aud-auditing-related-parties.undisclosed-related-party-found.card-matters": 1
+        "aud-auditing-related-parties.undisclosed-related-party-found.card-example": 2,
+        "aud-auditing-related-parties.undisclosed-related-party-found.card-matters": 2,
+        "aud-auditing-related-parties.undisclosed-related-party-found.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "a8144b53e38c",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.unsupported-arms-length-claim.card-plain.v1",
-          "preset": "card-plain",
-          "text": "GAAP lets a company say \"we got market terms from our insider\" only if it can back that up. So a note that says it without support breaks the accounting rule, just as an overstated asset would.\n\nThat settles which opinions are possible. The auditor has not been kept from seeing anything; the auditor has seen the note, and it is wrong. A wrong statement leads to \"except for\" (**qualified**) when the harm is contained, or \"not fairly presented\" (**adverse**) when it runs through the statements as a whole.",
+          "id": "aud-auditing-related-parties.unsupported-arms-length-claim.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Start by naming the kind of problem, because that decides which opinions are possible.\n\nASC 850 lets a note claim arm's-length terms only when management can substantiate the claim. A note that makes the claim without support therefore breaks the accounting rule, just as an overstated asset would. That is a **departure from GAAP**, and it leads to one of two opinions:\n\n- **Qualified**, when the effect is material but contained: the statements are fair except for this matter.\n- **Adverse**, when the effect is material and pervasive, so the statements as a whole are not presented fairly.\n\n**Why it is not a scope limitation.** It is tempting to say that the auditor \"could not get evidence\", which would point to a qualified opinion or a disclaimer. But the auditor has seen everything there is. What is missing is management's support, and the framework says that without support the sentence may not be there. The evidence needed to conclude that the note is wrong is already in hand.\n\nA disclaimer is therefore a wrong answer here, however uncertain the true market price may be.\n\nThe opinion is the last step. First the auditor asks for evidence, then asks management to remove or revise the sentence. If the sentence comes out and the other required disclosures are complete, nothing is left to modify. If the matter is immaterial, the opinion does not change either.",
           "followups": [
-            "How does management fix the problem before the report?",
-            "What makes the effect of a disclosure pervasive?",
-            "What would make it a scope limitation instead?"
+            "What related party problem would be a scope limitation?",
+            "Which facts must the note keep after the claim is removed?",
+            "What kind of evidence could substantiate the claim?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.unsupported-arms-length-claim.card-example.v1",
+          "id": "aud-auditing-related-parties.unsupported-arms-length-claim.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s note says it sold land to its president's family \"on terms equivalent to an arm's-length transaction.\" There was no appraisal and no other offer. The auditor asks management to delete the sentence, and management refuses.\n\nThe land sale is material, but it is one transaction in one note, and the rest of the statements are sound. The auditor issues a **qualified opinion**, with a basis paragraph describing the unsupported claim.\n\nHad management deleted the sentence and kept the facts of the sale, the note would comply and the opinion could be unmodified.",
+          "text": "Sloth Bear Co. sold land to its president's family for $1,000,000. Its note says that the sale was \"on terms equivalent to an arm's-length transaction\".\n\n1. **Is there support?** No. There was no appraisal, no listing, and no other offer.\n2. **Can it be fixed?** The auditor asks management to delete the sentence. Management refuses.\n3. **What kind of problem is it?** The note makes a claim that GAAP does not allow, so it is a departure from GAAP.\n4. **How far does it reach?** The sale is material, but it is one transaction in one note, and the rest of the statements are sound. The auditor issues a **qualified opinion** and explains the unsupported claim in the basis paragraph.\n\n**Change one fact.** Suppose most of Sloth Bear's sales, purchases, and debt were with the president's companies, and the notes claimed arm's-length terms for all of it. The effect would reach the statements throughout, and the opinion would be **adverse**.",
           "followups": [
-            "Would an appraisal have supported the claim?",
-            "When would this have been adverse instead?",
-            "What does the basis for qualified opinion say here?"
+            "Would an independent appraisal have supported the claim?",
+            "What if management had deleted the sentence before issuance?",
+            "Must the land sale itself still be disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.unsupported-arms-length-claim.card-matters.v1",
+          "id": "aud-auditing-related-parties.unsupported-arms-length-claim.card-matters.v2",
           "preset": "card-matters",
-          "text": "Calling this a scope limitation sounds harmless: \"we could not verify it.\" It would tell readers that the claim might well be true and the auditor just lacked a document. A GAAP departure says something stronger, that the company made a statement it had no right to make.\n\nA bank deciding whether to lend to the company needs that difference. In the first case it shrugs. In the second it learns that management chose to vouch for an insider deal, was asked to take it back, and would not.",
+          "text": "The two labels send readers different messages. A scope limitation says that the auditor could not check something, so the claim might well be true. A GAAP departure says that the company made a statement it had no right to make.\n\nSuppose Grizzly Inc. claims arm's-length terms for $8,000,000 of purchases from its CEO's company, with no support, and will not remove the claim. The auditor calls it a scope limitation.\n\n- **A bank reads** that evidence was unavailable, assumes a missing document, and lends.\n- **What it should have read** is that management vouched for an insider deal, could not back it up, was asked to take the sentence out, and would not.\n- **The harm** falls on the bank if the prices were too high and the company's cash is draining away to its CEO.\n\nThe wrong label also opens the way to the wrong opinion. If the effect is pervasive, the mislabeled matter produces a disclaimer, which tells readers that the auditor has no view. The correct adverse opinion tells them that the statements are not fairly presented.\n\nNaming the problem correctly also keeps the burden in place. Management must support the claim or drop it.",
           "followups": [
-            "Why is a disclaimer the wrong answer here?",
-            "Who has the burden of supporting the claim?",
-            "What if the claim is immaterial?"
+            "Which opinion fits when management withholds related party records?",
+            "Why can the auditor rarely confirm arm's-length terms alone?",
+            "What does a fully disclosed related party deal do to the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.unsupported-arms-length-claim.card-plain": 1,
-        "aud-auditing-related-parties.unsupported-arms-length-claim.card-example": 1,
-        "aud-auditing-related-parties.unsupported-arms-length-claim.card-matters": 1
+        "aud-auditing-related-parties.unsupported-arms-length-claim.card-example": 2,
+        "aud-auditing-related-parties.unsupported-arms-length-claim.card-matters": 2,
+        "aud-auditing-related-parties.unsupported-arms-length-claim.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "b8480ed9cdc2",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.fully-disclosed-large-transactions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An audit opinion answers one question: do the statements follow the accounting rules? It does not say whether the business is run wisely or whether its customers are independent. Selling mostly to the boss's own company may be risky, but if the sales are recorded properly and the note says who, what, and how much, the statements tell the truth.\n\nAn honest account of an uncomfortable fact is still honest, so the opinion is clean. If the auditor thinks readers could skim past the note, an extra paragraph can point them to it without changing the opinion.",
+          "id": "aud-auditing-related-parties.fully-disclosed-large-transactions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An opinion answers one question: are the financial statements presented fairly under the framework? It does not grade the business. Selling 60% of output to the CEO's own company may be risky, but if the sales are recorded properly and the note gives the relationship, the transactions, the amounts, and the balances, the statements are right.\n\nGo through the reasons an opinion might change:\n\n- **Misstatement?** None. The accounting and the disclosure are correct.\n- **Scope limitation?** None. The auditor obtained the evidence.\n- **Size?** Not a reason. Materiality measures the effect of an error, and there is no error here.\n\nSo the opinion is unmodified. The auditor may add an **emphasis-of-matter paragraph** when the matter is fundamental to a reader's understanding. The paragraph refers to the note and does not change the opinion. It is optional here, and it cannot stand in for a disclosure the company failed to make.\n\nWatch for two wrong choices on the exam. One is a qualified opinion \"because of the related party\". The other is an adverse opinion \"because the transactions are so large\". Both treat an unwelcome fact as an error.\n\nLarge insider dealings do affect the work done before the opinion. They raise the risk, so the auditor tests purpose, terms, approval, and the related party's ability to pay more closely.",
           "followups": [
-            "What is an emphasis-of-matter paragraph for?",
-            "Would the opinion change if the note were left out?",
-            "Is depending on one customer disclosed as well?"
+            "What if the year-end balance were missing from the note?",
+            "What would an unsupported arm's-length claim do to this opinion?",
+            "How does the auditor evaluate a large balance the CEO's company owes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.fully-disclosed-large-transactions.card-example.v1",
+          "id": "aud-auditing-related-parties.fully-disclosed-large-transactions.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries is private and buys 75% of its raw materials from a company its chair owns, for $9,000,000 a year. The note names the relationship, describes the purchases, and gives the $9,000,000 and the $800,000 owed at year-end. The auditor tests all of it and finds no misstatement.\n\nThe opinion is **unmodified**. Because so much of Panda's cost depends on one insider, the auditor adds an emphasis-of-matter paragraph referring to the note and stating that the opinion is not modified for this matter.\n\nIf the note had left out the $800,000, the auditor would have a departure from GAAP to deal with, not something to emphasize.",
+          "text": "Panda Industries is private and buys raw materials for $12,000,000 a year. A company its chair owns supplies $9,000,000 of that, so $9,000,000 ÷ $12,000,000 = 75%.\n\n1. **The note.** It names the relationship, describes the purchases, and gives the $9,000,000 and the $800,000 owed at year-end.\n2. **The testing.** The auditor reads the supply contract, confirms the balance, and checks that the board approved the terms. No misstatement is found.\n3. **The opinion.** **Unmodified.** Nothing is wrong and nothing was withheld.\n4. **The extra paragraph.** Because so much of Panda's cost depends on one insider, the auditor chooses to add an emphasis-of-matter paragraph that points to the note.\n\n**Change one fact.** Suppose the note left out the $800,000 owed at year-end, and management would not add it. If that is material, the disclosure departs from GAAP. The opinion becomes qualified, or adverse if the effect is pervasive, and an emphasis paragraph could not repair it.",
           "followups": [
-            "Could the paragraph replace a missing disclosure?",
-            "Does size ever make a disclosed transaction a misstatement?",
-            "What is this paragraph called for a public company?"
+            "What would the auditor write if Panda refused to show the contract?",
+            "Is Panda's reliance on one supplier a concentration too?",
+            "What is this paragraph called in an issuer's report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.fully-disclosed-large-transactions.card-matters.v1",
+          "id": "aud-auditing-related-parties.fully-disclosed-large-transactions.card-matters.v2",
           "preset": "card-matters",
-          "text": "If size alone brought a qualified opinion, companies that told the truth about insider dealings would be punished for it, and the next one would keep quiet. The clean opinion rewards disclosure.\n\nIt also leaves the judgment where it belongs. A lender may well refuse a company that sells mostly to its CEO's other business, or charge it more. That is the lender's decision, made from the note. The auditor's part is to make sure the note is complete and correct, because the clean opinion tells the lender it can rely on it.",
+          "text": "If size alone brought a qualified opinion, companies that told the truth about insider dealings would be punished for it, and the next one would have a reason to keep quiet. The clean opinion protects the incentive to disclose.\n\nIt also leaves decisions where they belong. Suppose Koala Co. sells $6,000,000 of its $10,000,000 of output to its CEO's company and says so in a complete note.\n\n- **If the auditor qualifies the opinion anyway,** a bank reads that the statements contain an error. It may distrust the $6,000,000, the receivable, and everything else, although all of it is right.\n- **With the correct unmodified opinion,** the bank can rely on the numbers and turn to the real question: what happens to Koala if the CEO's company stops buying?\n\nThe bank may still refuse the loan or charge more for it. That is its decision, made from accurate information. The auditor's part is to make sure that the note is complete and correct.\n\nThere is a cost on the auditor's side too. A qualification with no misstatement and no scope limitation behind it has no basis, so the report itself would be wrong.",
           "followups": [
-            "Does a clean opinion mean the business is low risk?",
-            "What tests support the amounts in the note?",
-            "When does a related party matter lead to an adverse opinion?"
+            "When does a related party matter lead to an adverse opinion?",
+            "What tests support the amounts shown in the note?",
+            "Does common control need disclosure without any transactions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.fully-disclosed-large-transactions.card-plain": 1,
-        "aud-auditing-related-parties.fully-disclosed-large-transactions.card-example": 1,
-        "aud-auditing-related-parties.fully-disclosed-large-transactions.card-matters": 1
+        "aud-auditing-related-parties.fully-disclosed-large-transactions.card-example": 2,
+        "aud-auditing-related-parties.fully-disclosed-large-transactions.card-matters": 2,
+        "aud-auditing-related-parties.fully-disclosed-large-transactions.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "8f5332612338",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.records-withheld.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Here the auditor does not know that anything is wrong. The auditor knows only that management closed a door. Without the records, and with no other way to get the evidence, all the auditor can honestly say is \"I could not check this.\"\n\nWhen the unchecked area is contained, the opinion is \"fine, except for the part I could not see\" (**qualified**). When it could affect the statements throughout, there is no basis for any opinion, so the auditor gives none (a **disclaimer**). And since management chose to close the door, the auditor also has to wonder why.",
+          "id": "aud-auditing-related-parties.records-withheld.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Here the auditor does not know that anything is wrong. Management has closed a door, and no other evidence shows what lies behind it. All the auditor can honestly say is that this part could not be checked. That is a **scope limitation**, and it leads to one of two opinions:\n\n- **Qualified**, when the possible effects are material but confined to one area.\n- **Disclaimer**, when the possible effects are material and pervasive, so there is no basis for an opinion on the statements as a whole.\n\n**Why an adverse opinion is wrong.** An adverse opinion says that the statements are misstated. The auditor has no evidence of that, only a lack of evidence.\n\n**The words \"no other evidence\" matter.** If the auditor can get what is needed another way, such as through the bank or the other company, the limitation disappears and the opinion need not change.\n\n**Who imposed it matters too.** Records lost in a fire limit the scope just as much, but say nothing about honesty. A refusal by management does. So the auditor tells those charged with governance, who may be able to end the refusal, and reconsiders management's integrity and its other representations. When the possible effects are pervasive, withdrawing from the engagement may be appropriate where practicable.\n\nTo choose between this and a GAAP departure, ask whether the auditor saw something wrong or was kept from seeing.",
           "followups": [
-            "Why is an adverse opinion not possible here?",
-            "When might the auditor withdraw instead?",
-            "What other evidence could replace the withheld records?"
+            "Which opinion follows from an undisclosed related party transaction?",
+            "How could a bank or guarantor supply the missing evidence?",
+            "What related party matters go to those charged with governance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.records-withheld.card-example.v1",
+          "id": "aud-auditing-related-parties.records-withheld.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. paid $350,000 to a company owned by its CEO. Asked for the contracts and invoices, the CEO says they are \"personal\" and refuses. The auditor asks the other company to confirm the services and gets no reply. No other evidence is available.\n\nThe amount is material but limited to one expense line, so the auditor issues a **qualified opinion** for the scope limitation and reports the refusal to the board.\n\nIf the CEO's company had handled nearly all of Kodiak's sales and purchases, the possible effects would be pervasive, leading to a **disclaimer** or, where practicable, withdrawal.",
+          "text": "Kodiak Co. paid $350,000 to a company owned by its CEO and recorded it as consulting expense. Asked for the contract and invoices, the CEO says that they are \"personal\" and refuses.\n\n1. **Look for another route.** The auditor asks the CEO's company to confirm the services and gets no reply. The bank statement shows only that the money was paid. No other evidence is available.\n2. **Name the problem.** The auditor cannot tell whether there were any services, so this is a scope limitation, not a known misstatement.\n3. **Judge the reach.** The $350,000 is material but sits in one expense line. The opinion is **qualified**.\n4. **Tell the board.** The auditor reports the refusal and reconsiders how far to trust the CEO's other answers.\n\n**Change one fact.** Suppose the CEO's company had handled nearly all of Kodiak's sales and purchases, and its records were withheld too. The possible effects would reach revenue, costs, receivables, and payables. The auditor would **disclaim an opinion** or, where practicable, withdraw.",
           "followups": [
-            "How does the refusal affect management's written representations?",
-            "What does the report say about the missing evidence?",
-            "Does the board have to act on the refusal?"
+            "What if the board ordered the CEO to hand over the records?",
+            "What would the auditor look for in the contract?",
+            "How does the refusal affect the CEO's written representations?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.records-withheld.card-matters.v1",
+          "id": "aud-auditing-related-parties.records-withheld.card-matters.v2",
           "preset": "card-matters",
-          "text": "The records most likely to be refused are the ones that would show the problem. If an auditor accepted \"that's personal\" and issued a clean opinion, any executive could hide a payment to themselves just by refusing to discuss it, and shareholders would read a report saying all was well.\n\nThe modified opinion makes the refusal public to whoever reads the statements. Telling the board matters as well, because its members may not know that the CEO is blocking the audit, and they have the power to make the CEO stop.",
+          "text": "The records most likely to be refused are the ones that would show the problem. If \"that's personal\" were an acceptable answer, any executive could hide a payment by declining to discuss it.\n\nSuppose Bear Co.'s CEO refuses to explain $1,500,000 paid to a company the CEO owns, and the auditor issues a clean opinion with a private reminder to be more helpful next year.\n\n- **The statements** may include $1,500,000 of expense for services that were never performed.\n- **Shareholders** read a report that says all is well, although the auditor knows that part of the record was closed.\n- **The board** may not learn that its own CEO blocked the audit, so nobody with authority acts.\n\nThe modified opinion brings the refusal into the open for everyone who reads the statements. Telling the board brings it to the people who can order the records released.\n\nChoosing the wrong modification does harm as well. An adverse opinion would accuse Bear of a misstatement that the auditor cannot demonstrate. The right wording tells readers how much is known, which is that this part was not available for examination.",
           "followups": [
-            "How is this different from an undisclosed transaction?",
-            "Is every refusal by management a scope limitation?",
-            "What does the refusal say about management's integrity?"
+            "Which signs show that a related party dominates management?",
+            "When would withdrawal from the engagement be appropriate?",
+            "What if the auditor obtained the evidence from a bank instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.records-withheld.card-plain": 1,
-        "aud-auditing-related-parties.records-withheld.card-example": 1,
-        "aud-auditing-related-parties.records-withheld.card-matters": 1
+        "aud-auditing-related-parties.records-withheld.card-example": 2,
+        "aud-auditing-related-parties.records-withheld.card-matters": 2,
+        "aud-auditing-related-parties.records-withheld.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "0917f5157da5",
       "answers": [
         {
-          "id": "aud-auditing-related-parties.related-party-representations.card-plain.v1",
-          "preset": "card-plain",
-          "text": "At the end of the audit, management puts two promises in writing. One is about the auditor: \"we have told you everyone we are connected to and everything we did with them, as far as we know.\" The other is about the readers: \"we have recorded and described those dealings properly.\"\n\nThey are separate because management could keep one and break the other. It might tell the auditor about a deal but leave it out of the notes. The words \"of which it is aware\" keep the promise fair, since nobody can vouch for a connection they do not know about.",
+          "id": "aud-auditing-related-parties.related-party-representations.card-detail.v1",
+          "preset": "card-detail",
+          "text": "At the end of the audit, management puts two statements in writing. They sound alike, but they are addressed to different people.\n\n1. **Disclosed to the auditor.** Management has told the auditor the identity of all related parties, and all relationships and transactions, of which it is aware. This is about being open with the auditor during the audit.\n2. **Accounted for and disclosed.** Those relationships and transactions are recorded properly and described in the notes. This is about being fair to readers.\n\nOne can be true and the other false. Management might tell the auditor about a loan to an officer and still leave it out of the notes. Or the notes might be right about every party they mention, while another party was kept from the auditor.\n\nThe words **\"of which it is aware\"** set a fair limit. Management cannot vouch for a cousin's shareholding that nobody told it about. The words are no excuse for failing to ask, which is why the auditor also looks at the controls used to identify related parties.\n\n**What the letter is worth.** It is necessary evidence and never sufficient on its own. It comes from the people with the most to hide, so the auditor still reads agreements, minutes, and confirmations, and tests the transactions. An exam choice in which the letter replaces a procedure is wrong.",
           "followups": [
-            "Do these representations replace testing related party transactions?",
-            "Who signs the letter?",
-            "What if management will not give these representations?"
+            "What does the auditor do if a representation proves false?",
+            "Which procedures does the auditor perform on known transactions?",
+            "What must be communicated to the audit committee of an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-representations.card-example.v1",
+          "id": "aud-auditing-related-parties.related-party-representations.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private, and its letter says: \"We have disclosed to you the identity of our related parties and all related party relationships and transactions of which we are aware.\" The auditor sends it back.\n\nThe sentence covers only the first representation. Grizzly told the auditor about a $1,200,000 loan to an officer, but whether that loan is properly recorded and described is a different matter. The letter also needs to say that related party relationships and transactions have been **appropriately accounted for and disclosed**.\n\nEven with both sentences signed, the auditor still reads the loan agreement and checks the note.",
+          "text": "Grizzly Inc.'s draft letter says: \"We have disclosed to you the identity of our related parties and all related party relationships and transactions of which we are aware.\" The auditor compares it with what is needed:\n\n1. **First representation: present.** It covers what management told the auditor.\n2. **Second representation: missing.** Grizzly told the auditor about a $1,200,000 loan to an officer. Whether that loan is recorded properly and described in the notes is a separate matter, and the letter is silent on it.\n\nThe auditor asks for a sentence saying that related party relationships and transactions have been **appropriately accounted for and disclosed**. Even with both sentences signed, the auditor reads the loan agreement, considers whether the officer can repay, and checks the note.\n\n**Change one fact.** Suppose the letter had both sentences, but the auditor had already found a supplier owned by the CFO that management never mentioned. The first sentence would be false. The auditor would not simply accept the signature. The omission would have to be followed up, and other evidence that rests on management's word reconsidered.",
           "followups": [
-            "What should the note say about the officer loan?",
-            "What if the auditor already knows a statement is false?",
-            "How do these fit with the other written representations?"
+            "What should the note say about the officer's loan?",
+            "Why ask management why its controls missed a party?",
+            "How would the auditor evaluate the officer's ability to pay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.related-party-representations.card-matters.v1",
+          "id": "aud-auditing-related-parties.related-party-representations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Some relationships exist only in the heads of the people involved. When no document shows that the CFO's cousin owns a supplier, a signed statement is among the few pieces of evidence the auditor can get.\n\nSigning also changes behavior. An officer who stayed vague in conversation may hesitate before putting a false sentence over their own name. If one signs anyway and a hidden party turns up later, the auditor knows not just that a name was missing but that management's word is unreliable, which casts doubt on everything else it said.",
+          "text": "Some relationships exist only in the heads of the people involved. When no document shows that the CFO's cousin owns a supplier, a direct written statement is one of the few pieces of evidence the auditor can get.\n\nSigning also changes behavior. An officer who was vague in conversation may hesitate before putting a false sentence over a signature. And if someone signs anyway, the auditor learns something important when the truth comes out.\n\nSuppose Polar Inc.'s auditor drops the request because \"we already asked in the planning meeting\". Months later, a $2,000,000 customer turns out to be owned by the CEO.\n\n- **The notes** omit the relationship, and readers treat $2,000,000 of sales as ordinary demand.\n- **Management** says that it had misunderstood a casual question. Nothing in the file contradicts it.\n- **The auditor** cannot show that management was asked formally about every related party, and has failed to obtain a representation the standards require.\n\nA signed letter would not have proved that the list was complete. It would have fixed what management claimed, on a date and over a name. It might have brought the customer to light, too, because the CEO would have had to choose between disclosing it and signing a lie.",
           "followups": [
-            "Why is a signed letter weaker than a contract?",
-            "What does the auditor tell those charged with governance?",
-            "What happens if a hidden party surfaces after the letter?"
+            "Which other sources might have revealed the CEO's customer?",
+            "Why can this letter not replace substantive procedures?",
+            "What happens to the opinion if the relationship stays undisclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-auditing-related-parties.related-party-representations.card-plain": 1,
-        "aud-auditing-related-parties.related-party-representations.card-example": 1,
-        "aud-auditing-related-parties.related-party-representations.card-matters": 1
+        "aud-auditing-related-parties.related-party-representations.card-example": 2,
+        "aud-auditing-related-parties.related-party-representations.card-matters": 2,
+        "aud-auditing-related-parties.related-party-representations.card-detail": 1
       }
     }
   ]

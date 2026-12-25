@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00487.mcq-concept.v4",
+      "id": "MCQ-TCP-00487.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "Real estate rent is normally excluded from unrelated business income. When the organization borrows to buy the property, the debt-financed part is taxed.\n\nThe taxable share is average acquisition indebtedness divided by average adjusted basis. The same share of deductions is allowed, then the $1,000 specific deduction.\n\nHere the share is $800,000 / $1,600,000 = 50%, and original cost plays no part. Net income of $240,000 - $50,000 - $46,000 = $144,000, times 50%, is $72,000. Less $1,000, it is $71,000. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
+      "text": "This question tests the debt-financed property rules for unrelated business income.\n\nIn plain English, an exempt organization can normally collect rent on real estate free of tax, because passive rent does not compete with taxable businesses. When it borrows to buy the property, though, it is leveraging an investment the way a taxable investor would, so the Code taxes the part of the income that the debt paid for, even if that income would otherwise be excluded rent or capital gain.\n\nThe rule: the taxable share of the property's income is the **debt-financed percentage**, average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed, and the $1,000 specific deduction comes off the result.\n\n| Panda's building | Total | Debt-financed 50% |\n|---|---:|---:|\n| Rent | $240,000 | $120,000 |\n| Depreciation | (50,000) | (25,000) |\n| Mortgage interest | (46,000) | (23,000) |\n| Net | $144,000 | $72,000 |\n| Less: specific deduction | | (1,000) |\n| UBTI | | $71,000 |\n\nThe percentage is $800,000 / $1,600,000 = 50%; the building's $2,000,000 original cost plays no part. Panda is a nonprofit corporation, so its UBTI is taxed at the 21% corporate rate: $14,910. That is why the answer is $71,000. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
       "followups": [
         "Are dividends on stock bought with a loan taxed this way?",
         "What expenses count as directly connected deductions?",
         "What if the building were bought without any debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00487.mcq-steps.v3",
+      "id": "MCQ-TCP-00487.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Compute the debt-financed percentage.** Average acquisition indebtedness ÷ average adjusted basis: $800,000 / $1,600,000 = 50%. Ignore the $2,000,000 original cost.\n2. **Find gross UBTI.** $240,000 × 50% = $120,000.\n3. **Find the allowable deductions.** ($50,000 + $46,000) × 50% = $96,000 × 50% = $48,000.\n4. **Net them.** $120,000 - $48,000 = $72,000.\n5. **Take the specific deduction.** $72,000 - $1,000 = $71,000.\n\nAnswer: $71,000. Because Panda is a corporation, its tax would be 21% × $71,000 = $14,910.\n\nApply the debt-financed percentage to both the income and the deductions. Applying it to only one side, or using cost instead of average adjusted basis, produces the wrong choices.",
+      "text": "1. **Why the rent is taxed.** Rent from real property is normally excluded from UBTI. The exclusion gives way to the extent that borrowed money paid for the property.\n2. **Debt-financed percentage.** Divide the average debt by the building's average adjusted basis: $800,000 ÷ $1,600,000 = 50%. The $2,000,000 original cost stays out, because the rule uses the basis left after depreciation.\n3. **Taxable share of the rent.** $240,000 × 50% = $120,000.\n4. **Allowable deductions.** The same percentage applies to the costs of earning the rent: ($50,000 + $46,000) × 50% = $48,000.\n5. **Net.** $120,000 - $48,000 = $72,000.\n6. **Specific deduction.** Take it once, in full, after the percentage: $72,000 - $1,000 = **$71,000**.\n\nThe most common slip is to divide by original cost, which gives 40% and an answer of $56,600. Deducting all of the depreciation and interest against half of the rent gives $23,000.",
       "followups": [
         "What if average acquisition indebtedness were $400,000?",
-        "Is the specific deduction taken once or per business?",
-        "Why is real property rent normally excluded from UBTI?"
+        "What is Panda's tax on this income?",
+        "What if Panda sold the building at a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00487.mcq-explain-choices": 3,
-    "MCQ-TCP-00487.mcq-concept": 4,
-    "MCQ-TCP-00487.mcq-steps": 3
+    "MCQ-TCP-00487.mcq-concept": 5,
+    "MCQ-TCP-00487.mcq-steps": 4
   }
 }

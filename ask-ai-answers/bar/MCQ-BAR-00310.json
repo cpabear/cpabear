@@ -3,33 +3,33 @@
   "hash": "7b0a2501edd1",
   "answers": [
     {
-      "id": "MCQ-BAR-00310.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00310.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Reject it, because it would lower the division's ROI.\" The manager is paid on ROI, and this project lowers it, even though it creates value.\n\n**Reject it, because it would lower the division's ROI.** This is the answer. ROI is now $900,000 ÷ $6,000,000 = 15%. Adding the project gives NOPAT of $1,160,000 on capital of $8,000,000, or 14.5%.\n\n**Accept it, because it would raise the division's ROI.** The project earns $260,000 ÷ $2,000,000 = 13%, below 15%, so ROI falls.\n\n**Reject it, because it would lower the division's EVA.** EVA rises. The project earns $260,000 against a capital charge of $200,000, adding $60,000.\n\n**Accept it, because its return exceeds the cost of capital.** This is what Kodiak wants, since 13% beats 10%. But the manager acts in her own interest and is judged on ROI.",
+      "text": "The answer is \"Reject it, because it would lower the division's ROI.\" The manager is paid on ROI, and the project would pull the division's ROI down, even though it would create value for Kodiak.\n\n**Reject it, because it would lower the division's ROI.** This is the answer. The division earns $900,000 ÷ $6,000,000 = 15% now. The project earns $260,000 ÷ $2,000,000 = 13%. With it, the division's ROI becomes ($900,000 + $260,000) ÷ ($6,000,000 + $2,000,000) = $1,160,000 ÷ $8,000,000 = 14.5%, and her bonus falls with it.\n\n**Accept it, because it would raise the division's ROI.** Adding a 13% project to a division earning 15% lowers the average, to 14.5%. A project raises ROI only when its own return beats the division's current return.\n\n**Reject it, because it would lower the division's EVA.** The project raises EVA. It earns $260,000 against a capital charge of 10% × $2,000,000 = $200,000, adding $60,000. The division's EVA rises from $900,000 - $600,000 = $300,000 to $1,160,000 - $800,000 = $360,000.\n\n**Accept it, because its return exceeds the cost of capital.** This is what Kodiak wants, and what a manager judged on EVA would do: 13% beats the 10% WACC. But the question asks what this manager does in her own interest, and she is judged on ROI, which the project lowers.\n\nThe 25% tax rate is there to distract. NOPAT is already after tax, so it is not needed.",
       "followups": [
         "How could Kodiak redesign the bonus to fix this?",
         "What project return would leave ROI unchanged?",
         "Would a 9% project raise or lower EVA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00310.mcq-concept.v2",
+      "id": "MCQ-BAR-00310.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Goal congruence** means a performance measure leads managers to do what the company wants.\n\n**ROI** can fail that test. A manager with a high ROI may reject a project that earns less than the current ROI, even if it earns more than the cost of capital, because the average falls.\n\n**EVA** rises whenever a project's return beats the WACC, whatever the division earns now.\n\nThis project earns 13%: above the 10% WACC but below the 15% ROI. In that range, the two measures disagree. See [EVA Versus Return on Investment](/bar/business-analysis-prospective/investment-alternatives#eva-versus-return-on-investment).",
+      "text": "This question tests **goal congruence**: whether a performance measure leads a manager to make the choices the company wants.\n\n**Return on investment** is a percentage, NOPAT divided by invested capital. It makes divisions of different sizes easy to compare, but it has a flaw. A manager whose division already earns a high ROI will turn down any project that earns less than that, even one that earns well above the cost of capital, because the project pulls the average down.\n\n**EVA** does not have this flaw. A project adds to EVA whenever its NOPAT exceeds its own capital charge, that is, whenever its return beats the WACC, whatever the division earns now. What raises EVA is what creates value for the company.\n\n| | Without the project | With the project |\n|---|---:|---:|\n| NOPAT | $900,000 | $1,160,000 |\n| Invested capital | $6,000,000 | $8,000,000 |\n| ROI | 15.0% | 14.5% |\n| Capital charge at 10% | $600,000 | $800,000 |\n| EVA | $300,000 | $360,000 |\n\nThe project earns 13%, between Kodiak's 10% WACC and the division's 15% ROI. That is the zone where the two measures disagree. Kodiak gains $60,000 of EVA from it, but a manager paid on ROI sees her measure fall and rejects it. See [EVA Versus Return on Investment](/bar/business-analysis-prospective/investment-alternatives#eva-versus-return-on-investment).",
       "followups": [
         "Is ROI ever the better measure for comparing divisions?",
         "What if the division's ROI were only 12%?",
         "Why does EVA promote goal congruence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00310.mcq-explain-choices": 2,
-    "MCQ-BAR-00310.mcq-concept": 2,
+    "MCQ-BAR-00310.mcq-explain-choices": 3,
+    "MCQ-BAR-00310.mcq-concept": 3,
     "MCQ-BAR-00310.mcq-remember": 1
   }
 }

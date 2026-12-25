@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00586.mcq-steps.v1",
+      "id": "MCQ-REG-00586.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Current-year safe harbor.** 90% × $50,000 = $45,000.\n2. **Prior-year safe harbor.** His 2025 return covered a full year. His 2025 AGI of $180,000 exceeds $150,000, so use 110%: 110% × $40,000 = $44,000.\n3. **Take the lesser.** $44,000 is less than $45,000.\n4. **Spread it over the installments.** $44,000 ÷ 4 = $11,000 by each due date.\n5. **Answer.** $44,000. The remaining $50,000 - $44,000 = $6,000 is paid with the 2026 return, with no penalty.\n\nOn the exam, check the prior year's AGI before using 100%. Above $150,000 ($75,000 for married filing separately), the prior-year figure is 110%.",
+      "text": "1. **Two safe harbors.** Victor cannot know his 2026 tax for certain during the year, so the law also lets him go by last year's. Meeting either one is enough, so he needs only the lower.\n2. **Current-year safe harbor.** $50,000 × 90% = $45,000.\n3. **Prior-year safe harbor.** It is normally 100% of last year's tax. It rises to 110% because his 2025 AGI, $180,000, was above $150,000: $40,000 × 110% = $44,000.\n4. **Required payment.** The lesser of $45,000 and $44,000 is **$44,000**.\n5. **Installments.** $44,000 ÷ 4 = $11,000 by each due date. The remaining $50,000 - $44,000 = $6,000 is due with the return, with no penalty.\n\nThe most common slip is to use 100% of last year's tax, which gives $40,000. Paying $45,000 also avoids the penalty, but it is not the smallest amount. Taking 90% of last year's tax gives $36,000.",
       "followups": [
         "What if Victor paid it all in the fourth quarter?",
         "Would wage withholding from a part-time job help?",
         "What if Victor filed married filing separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00586.mcq-explain-choices": 1,
     "MCQ-REG-00586.mcq-concept": 1,
-    "MCQ-REG-00586.mcq-steps": 1
+    "MCQ-REG-00586.mcq-steps": 2
   }
 }

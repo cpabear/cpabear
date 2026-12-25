@@ -3,33 +3,33 @@
   "hash": "3fa1035f65ed",
   "answers": [
     {
-      "id": "MCQ-BAR-00679.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00679.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Polar sells its operations and is substantially liquidated.\" The cumulative translation adjustment (CTA) is fully released on sale, loss of control, or complete or substantially complete liquidation.\n\n**Polar pays Bear a dividend of half its retained earnings.** Bear still holds its whole investment, so none of the CTA is released.\n\n**Polar sells one of its three factories.** A sale inside Polar, short of liquidation, releases none. Polar keeps operating.\n\n**Polar sells its operations and is substantially liquidated.** This is the answer. Bear's net investment ends, so the whole CTA goes to net income.\n\n**Bear sells 20% of Polar and keeps control.** This is an equity transaction with no gain or loss. 20% of the CTA moves to the noncontrolling interest.",
+      "text": "The answer is \"Polar sells its operations and is substantially liquidated.\" The CTA is released in full when the investment is sold, when control is lost, or when the foreign entity is completely or substantially completely liquidated.\n\n**Polar pays Bear a dividend of half its retained earnings.** A dividend releases none of the CTA. Bear still holds its whole investment in Polar, and Polar keeps operating, so the exchange effect is still unrealized.\n\n**Polar sells one of its three factories.** The sale of a business or assets within a foreign entity, short of liquidating it, releases none of the CTA. This is a sale inside Polar, not a sale of Polar. Polar continues to operate, and Bear still owns all of it.\n\n**Polar sells its operations and is substantially liquidated.** This is the answer. A complete or substantially complete liquidation ends Bear's net investment in Polar, so the exchange effect is realized, and the entire CTA is removed from AOCI and reported in net income as part of the gain or loss.\n\n**Bear sells 20% of Polar and keeps control.** A partial sale that keeps control is an equity transaction, with no gain or loss in net income. None of the CTA is released. Instead, 20% of it is reattributed from Bear's AOCI to the new noncontrolling interest, with the offset in additional paid-in capital.",
       "followups": [
         "What if Bear sold 60% and lost control?",
         "What does Bear's OCI show when the CTA is released?",
         "Does a partial sale of an equity investee release anything?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00679.mcq-concept.v2",
+      "id": "MCQ-BAR-00679.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The CTA is the exchange effect on Bear's investment in Polar. It waits in AOCI until that investment ends.\n\n| Event | CTA released into net income |\n|---|---|\n| Sale of the entire investment | All of it |\n| Complete or substantially complete liquidation | All of it |\n| Loss of control, even if the parent keeps an interest | All of it |\n| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |\n| Partial sale of an equity method investment in a foreign entity | A pro rata share |\n| Sale of a business or assets within a foreign entity, short of liquidating it | None |\n| Dividends from the subsidiary | None |\n\nSee [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "text": "This question tests when the cumulative translation adjustment moves from AOCI into net income.\n\nThe idea: the CTA is the accumulated effect of exchange rates on Bear's investment in Polar. While Bear holds that investment, the effect is unrealized and stays in AOCI. It becomes realized when the investment ends, so that is when it moves into net income, as part of the gain or loss.\n\n| Event | CTA released into net income |\n|---|---|\n| Sale of the entire investment | All of it |\n| Complete or substantially complete liquidation | All of it |\n| Loss of control, even if the parent keeps an interest | All of it |\n| Partial sale of a subsidiary, control kept | None; a pro rata share moves to the NCI |\n| Partial sale of an equity method investment in a foreign entity | A pro rata share |\n| Sale of a business or assets within a foreign entity, short of liquidating it | None |\n| Dividends from the subsidiary | None |\n\nApply it to the choices. A dividend leaves Bear with its whole investment. Selling one factory shrinks Polar but leaves it operating. Selling 20% while keeping control only shifts part of the CTA to the NCI. Only the substantial liquidation ends Bear's investment in Polar, so only it releases the entire CTA. The release then shows in OCI as a reclassification adjustment, so the exchange effect is not counted twice in comprehensive income. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
       "followups": [
         "Why does losing control release the whole CTA?",
         "How is the CTA reattributed to a new NCI?",
         "Why doesn't a dividend release part of the CTA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00679.mcq-explain-choices": 2,
-    "MCQ-BAR-00679.mcq-concept": 2,
+    "MCQ-BAR-00679.mcq-explain-choices": 3,
+    "MCQ-BAR-00679.mcq-concept": 3,
     "MCQ-BAR-00679.mcq-remember": 1
   }
 }

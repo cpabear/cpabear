@@ -3,45 +3,45 @@
   "hash": "3301cb4bfffa",
   "answers": [
     {
-      "id": "TBS-FAR-00056.tbs-concept.v1",
+      "id": "TBS-FAR-00056.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partnership divides income as its agreement says, and each partner's capital rises with income and falls with drawings.\n\n- **Allowances.** Salaries and interest on capital are steps in sharing income, not expenses. Any remainder, even a loss, is split in the agreed ratio.\n- **Loans.** A partner's loan is a liability, not capital, and its interest is an expense.\n- **Bonus method.** When a partner joins or leaves, the gap between cash and capital moves between partners' capital accounts. No goodwill is recorded, and the earlier partners share it in their old ratio.\n\nFor Driftwood, close Year 2 first, then record the two changes in order. See [Bonus Method](/far/equity/partnerships#bonus-method).",
+      "text": "A partnership keeps a separate capital account for each owner, and almost everything in this case is a question of which account an amount belongs in. The partners' agreement supplies the terms, and the accounting carries them out.\n\n- **Dividing income.** Salary and interest allowances are steps in sharing income, not expenses. They are given in full even if they add up to more than the income. Whatever is left, positive or negative, is split in the agreed ratio.\n- **Drawings.** They are payments to owners, so they reduce capital and never touch net income.\n- **Partner loans.** A loan is owed back on set terms, so it is a liability. Its interest is an expense of the partnership, and the loan is no part of the capital that earns an interest allowance.\n- **Retirement by the bonus method.** The retiring partner's capital is closed. If the payment is more than that balance, the partners who stay give up the difference. If it is less, they gain it.\n- **Admission by the bonus method.** The new partner is credited with the agreed share of total capital, counting the new investment. Any difference from the amount invested is a bonus between the new partner and the earlier ones.\n- **Whose ratio.** A bonus relates to the business as it was before the change, so it follows the earlier partners' ratio. Total capital changes only by the cash paid or received, and no goodwill appears.\n\nDriftwood's events must be taken in date order, because each one starts from the capital balances that the last one left. See [Bonus Method](/far/equity/partnerships#bonus-method).",
       "followups": [
-        "How does the goodwill method differ?",
-        "Why are partners' salaries not an expense?",
-        "What happens if the allowances exceed income?"
+        "What if an agreement says nothing about sharing income?",
+        "Why do partnerships report no income tax expense?",
+        "How is interest on average capital computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00056.tbs-steps.v2",
+      "id": "TBS-FAR-00056.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Remainder.** Salaries of $144,000 and 8% interest of $40,000 total $184,000. That exceeds income by $34,000, which the partners share 50%, 30%, and 20% as a loss.\n2. **Income shares (B2, C2, D2).** Halloway gets $60,000 + $19,200 - $17,000 = $62,200. Ibarra gets $48,000 + $12,800 - $10,200 = $50,600. Quist gets $36,000 + $8,000 - $6,800 = $37,200. The loan earns no interest allowance.\n3. **Year-end capital (B3, C3, D3).** Each partner's ending capital is the January 1 balance plus that partner's income share, less drawings: $240,000 + $62,200 - $50,000 = $252,200, $160,000 + $50,600 - $40,000 = $170,600, and $100,000 + $37,200 - $30,000 = $107,200.\n4. **Retirement (entry 1).** Quist receives $16,000 more than the capital balance. Halloway and Ibarra bear it in their 50:30 remainder ratio, which is 5/8 and 3/8.\n\n```journal\nDr. Quist, capital[e] 107,200\nDr. Halloway, capital[e] 10,000\nDr. Ibarra, capital[e] 6,000\nCr. Cash[a] 123,200\n```\n\n5. **Admission (entry 2).** Capital after the retirement is ($252,200 - $10,000) + ($170,600 - $6,000) = $406,800, or $556,800 with Serrano's cash. A 25% share is $139,200. The $10,800 excess goes to the old partners in their 50:30 ratio.\n\n```journal\nDr. Cash[a] 150,000\nCr. Serrano, capital[e] 139,200\nCr. Halloway, capital[e] 6,750\nCr. Ibarra, capital[e] 4,050\n```\n\n6. **Halloway's balance (second table, B2).** Take out the retirement bonus and add the admission bonus: $252,200 - $10,000 + $6,750 = $248,950.",
+      "text": "1. **Remainder of income.** The Partnership Agreement Excerpts allow salaries of $60,000 + $48,000 + $36,000 = $144,000. Interest is 8% of January 1 capital: $500,000 × 8% = $40,000. The allowances total $144,000 + $40,000 = $184,000, but income is only $150,000. The shortfall, $184,000 - $150,000 = $34,000, is shared as a loss.\n2. **Income shares (first table, B2, C2, and D2).** Each partner gets salary plus interest, less a share of the shortfall.\n   - Halloway: interest is $240,000 × 8% = $19,200, and the shortfall is $34,000 × 50% = $17,000. $60,000 + $19,200 - $17,000 = **$62,200**.\n   - Ibarra: interest is $160,000 × 8% = $12,800, and the shortfall is $34,000 × 30% = $10,200. $48,000 + $12,800 - $10,200 = **$50,600**. The $40,000 loan earns no allowance, and its $2,000 of interest is already an expense.\n   - Quist: interest is $100,000 × 8% = $8,000, and the shortfall is $34,000 × 20% = $6,800. $36,000 + $8,000 - $6,800 = **$37,200**.\n3. **Year-end capital (B3, C3, and D3).** Add each share to January 1 capital and subtract drawings, all from the Capital Account Data.\n   - Halloway: $240,000 + $62,200 - $50,000 = **$252,200**.\n   - Ibarra: $160,000 + $50,600 - $40,000 = **$170,600**. The loan stays a liability.\n   - Quist: $100,000 + $37,200 - $30,000 = **$107,200**.\n4. **Retirement (entry 1).** The memo says that Quist was paid $123,200, which is $123,200 - $107,200 = $16,000 more than capital. Halloway and Ibarra bear it 50:30, or 5/8 and 3/8: $16,000 × 5/8 = $10,000 and $16,000 × 3/8 = $6,000. No goodwill is recorded.\n\n```journal\nDr. Quist, capital[e] 107,200\nDr. Halloway, capital[e] 10,000\nDr. Ibarra, capital[e] 6,000\nCr. Cash[a] 123,200\n```\n\n5. **Admission (entry 2).** After the retirement, Halloway has $252,200 - $10,000 = $242,200 and Ibarra has $170,600 - $6,000 = $164,600, together $406,800. With the investment, capital is $406,800 + $150,000 = $556,800, and Serrano's part is $556,800 × 25% = $139,200. The other $150,000 - $139,200 = $10,800 is a bonus to the earlier partners. It is shared 50:30, not in the Year 3 ratio: $10,800 × 5/8 = $6,750 and $10,800 × 3/8 = $4,050.\n\n```journal\nDr. Cash[a] 150,000\nCr. Serrano, capital[e] 139,200\nCr. Halloway, capital[e] 6,750\nCr. Ibarra, capital[e] 4,050\n```\n\n6. **Halloway's balance (second table, B2).** Take off the bonus paid to Quist and add the one from Serrano: $252,200 - $10,000 + $6,750 = **$248,950**.",
       "followups": [
-        "Why does the new ratio not apply to Serrano's bonus?",
-        "What if Quist were paid less than capital?",
-        "How is Serrano's 25% interest computed?"
+        "How would the goodwill method record Quist's retirement?",
+        "What if Serrano had bought Halloway's interest instead?",
+        "What entry closes a partner's drawing account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00056.tbs-exhibits.v1",
+      "id": "TBS-FAR-00056.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Partnership Agreement Excerpts.** Items 1 to 3 give the income division for the first table. Item 4 tells you how to treat Ibarra's loan. Item 5 sets the method and ratio for both entries.\n\n**Capital Account Data.** Use the January 1 balances for interest and capital, and the drawings for year-end balances. The notes give net income and the loan. Decide how the loan and its interest affect each partner.\n\n**Memo on Partner Changes.** The cash paid to Quist is for entry 1, and Serrano's investment and percentage are for entry 2. Note the dates, and decide which remainder ratio applies. No assets need revaluing.",
+      "text": "**Partnership Agreement Excerpts.** These are the rules for every amount in the task. Match each item to the part that uses it.\n\n- **Items 1 to 3.** They divide the year's income. Work through them in order, and look at what item 3 says about a loss as well as income.\n- **Item 4.** Read it before you decide what counts as Ibarra's capital.\n- **Item 5.** It governs both journal entries. Find the method, who shares a bonus, and which ratio applies. It also settles whether one of the accounts offered can be used at all.\n\n**Capital Account Data.** This supplies the amounts for the first table.\n\n- **January 1 balances.** They are used twice: as the base for the interest allowance and as the starting point for year-end capital.\n- **Drawings.** Decide whether they affect the income shares, the balances, or both.\n- **The loan.** Ask whether it belongs in capital. Then ask whether its interest has already been taken into account.\n- **Net income.** Compare it with the total of the allowances before you split anything. That comparison tells you the sign of the remainder.\n\n**Memo on Partner Changes.** This gives the facts for the two entries. The dates set the order.\n\n- **Quist's payment.** Compare it with Quist's capital after the year is closed, not with the January 1 balance.\n- **Serrano's investment.** The 25% applies to partnership capital. Decide what total to take it from, and include every change up to that date.\n- **The new sharing ratio.** Check when it starts and what it covers before you use it.\n- **Fair values.** The last sentence means that no assets are written up or down first, so it calls for no entry.",
       "followups": [
-        "What is a partner drawing?",
-        "Is a partner's loan part of capital?",
-        "How is the bonus method applied on admission?"
+        "When are assets revalued before a new partner joins?",
+        "At what amount are contributed assets recorded?",
+        "How is cash divided when a partnership liquidates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00056.tbs-concept": 1,
-    "TBS-FAR-00056.tbs-steps": 2,
-    "TBS-FAR-00056.tbs-exhibits": 1
+    "TBS-FAR-00056.tbs-concept": 2,
+    "TBS-FAR-00056.tbs-steps": 3,
+    "TBS-FAR-00056.tbs-exhibits": 2
   }
 }

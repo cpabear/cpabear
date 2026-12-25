@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00492.mcq-concept.v3",
+      "id": "MCQ-TCP-00492.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under §4968, for tax years beginning after 2025, a private college is taxed only if it has at least 3,000 tuition-paying students, more than half of them in the United States, and at least $500,000 of endowment per student. The rate is 1.4% up to $750,000 per student, 4% up to $2,000,000, and 8% above that.\n\nGrizzly has 3,200 students, 1,800 of them (about 56%) in the United States, so it is covered. At $1,500,000 per student the tax is 4% × $40,000,000 = $1,600,000. It keeps its exemption. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
+      "text": "This question tests both parts of §4968, the excise tax on the net investment income of large private colleges and universities, as OBBBA set it for tax years beginning after December 31, 2025: who is subject to it, and at what rate.\n\nFirst, the school must pass every test:\n\n| Test | Requirement | Grizzly |\n|---|---|---|\n| Kind of school | Private college or university | Yes |\n| Size | At least 3,000 tuition-paying students | 3,200 |\n| Location | More than half of them in the United States | 1,800 of 3,200, about 56% |\n| Endowment | At least $500,000 per student | $1,500,000 |\n\nSecond, the rate depends on the endowment per student: 1.4% from $500,000 to $750,000, 4% from $750,000 to $2,000,000, and 8% above $2,000,000.\n\nGrizzly passes all four tests, and $1,500,000 per student falls in the 4% tier. The tax is 4% × $40,000,000 = $1,600,000. The common slip is reading the location test as a second count of 3,000 students in the United States; it is a share, and 1,800 of 3,200 is more than half. Grizzly keeps its exemption: §4968 is one of the excise taxes that apply without revoking it. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
       "followups": [
         "What if Grizzly had only 2,900 tuition-paying students?",
         "How did the tax work before OBBBA?",
         "What is the §4960 tax on pay over $1,000,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00492.mcq-steps.v2",
+      "id": "MCQ-TCP-00492.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check the student count.** 3,200 tuition-paying students, at least 3,000. Passes.\n2. **Check the location test.** 1,800 / 3,200 = 56.25%, more than half in the United States. Passes.\n3. **Check the endowment floor.** $1,500,000 per student, at least $500,000. The tax applies.\n4. **Find the tier.** $1,500,000 is between $750,000 and $2,000,000: 4%.\n5. **Compute the tax.** 4% × $40,000,000 = $1,600,000.\n\nAnswer: $1,600,000.\n\nOn the exam, read the U.S. test as a share of the 3,000 or more students, not as a second count of 3,000. The tax needs more than half, and 1,800 of 3,200 clears it.",
+      "text": "1. **Size test.** The tax is aimed at large private colleges, those with at least 3,000 tuition-paying students. Grizzly has 3,200, so it passes.\n2. **Location test.** More than half of those students must be in the United States: 1,800 ÷ 3,200 = 56.25%. It passes again.\n3. **Rate.** The rate depends on wealth per student, not on the income earned. No tax applies below $500,000 per student. Grizzly's $1,500,000 falls in the tier from $750,000 to $2,000,000, where the rate is 4%.\n4. **Tax.** One rate applies to all of the net investment income: 4% × $40,000,000 = **$1,600,000**. The tiers do not work like individual tax brackets.\n\nThe most common slip is to require 3,000 students in the United States and answer $0. The 3,000 is a count of all tuition-paying students, and the U.S. test is only a share of them. The old flat rate of 1.4%, from before 2026, gives $560,000.",
       "followups": [
         "What if the endowment were $700,000 per student?",
         "What rate applies at $2,100,000 per student?",
         "Does owing this tax put Grizzly's exemption at risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00492.mcq-explain-choices": 2,
-    "MCQ-TCP-00492.mcq-concept": 3,
-    "MCQ-TCP-00492.mcq-steps": 2
+    "MCQ-TCP-00492.mcq-concept": 4,
+    "MCQ-TCP-00492.mcq-steps": 3
   }
 }

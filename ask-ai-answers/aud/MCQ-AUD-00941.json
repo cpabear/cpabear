@@ -3,33 +3,33 @@
   "hash": "369b1097b1de",
   "answers": [
     {
-      "id": "MCQ-AUD-00941.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00941.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the auditor expects about 10% of customers to report differences. AU-C 505 allows negative requests alone only if four conditions hold, including a very low expected exception rate.\n\n**The receivables consist of about 3,000 small balances of similar size.** This meets the condition of many small, similar balances.\n\n**The auditor assessed the risk as low and found the related controls effective.** This supports the approach, because it meets the condition of low risk with controls that work.\n\n**The auditor knows of no reason customers would disregard the requests.** This meets another condition, which matters because silence counts as agreement.\n\n**The auditor expects about 10% of customers to report differences.** This is the answer. With one in ten expected to differ, silence cannot be read as agreement.",
+      "text": "The answer is that the auditor expects about 10% of customers to report differences. Under AU-C 505, negative requests may be the sole substantive procedure for an assertion only when four conditions all hold, and an expected exception rate of 10% fails the one that calls for a very low exception rate.\n\n**The receivables consist of about 3,000 small balances of similar size.** This supports the approach. A large number of small, homogeneous balances is one of the four conditions, and 3,000 small balances of similar size meet it.\n\n**The auditor assessed the risk as low and found the related controls effective.** This also supports the approach. The first condition is a low assessed risk of material misstatement, backed by evidence that the relevant controls operate effectively.\n\n**The auditor knows of no reason customers would disregard the requests.** This supports the approach too. The fourth condition is that the auditor is not aware of anything suggesting recipients will ignore the requests, because a negative request treats silence as agreement.\n\n**The auditor expects about 10% of customers to report differences.** This is the answer. Negative requests alone are allowed only when a very low exception rate is expected. If one customer in ten is expected to find a difference, many of the customers who stay silent may have differences they never bothered to report, and silence can no longer be read as agreement. The auditor would need positive requests or other substantive procedures.\n\nBear is a nonissuer, which is why AU-C 505's four conditions apply. For an issuer, AS 2310 would not allow negative requests alone at all.",
       "followups": [
         "What would the auditor use instead of negative requests?",
         "Why does a high exception rate weaken silence as evidence?",
         "Could negative requests still supplement other procedures here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00941.mcq-concept.v2",
+      "id": "MCQ-AUD-00941.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A negative request asks the customer to reply only if it disagrees. Silence may mean agreement, or just that the letter was ignored. So under AU-C 505, negative requests can be the sole substantive procedure only if all four hold:\n\n1. Risk of material misstatement is low, with evidence that controls work.\n2. Many small, similar balances.\n3. A very low exception rate is expected.\n4. No reason to think recipients will ignore them.\n\nFor issuers, AS 2310 never lets them stand alone. Here the 10% rate fails the third. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "text": "This question tests when silence can count as evidence.\n\nA negative confirmation request asks the customer to reply only if it disagrees, and the auditor assumes the balance is correct when no reply comes. That assumption is fragile, because a customer may stay silent simply because it ignored the letter. So the standards allow negative requests to stand alone only where silence is likely to mean agreement.\n\nUnder AU-C 505, negative requests may be the **sole** substantive procedure for an assertion only when all four conditions hold:\n\n1. The risk of material misstatement is assessed as **low**, and the auditor has obtained evidence that the relevant controls operate effectively.\n2. The population is a **large number of small, homogeneous** balances.\n3. A **very low exception rate** is expected.\n4. The auditor is not aware of anything suggesting that recipients will **disregard** the requests.\n\nUnder the PCAOB's AS 2310, negative requests alone never provide sufficient appropriate evidence; they can only supplement other procedures.\n\nBear is a nonissuer, so the four conditions decide the question. The 3,000 similar small balances meet the second, the low assessed risk with effective controls meets the first, and having no reason to think customers will ignore the requests meets the fourth. An expected exception rate of about 10% fails the third. When many customers are expected to have differences, silence from the rest is not reliable agreement, so negative requests cannot be the only procedure. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
       "followups": [
         "How does the negative request wording differ from the positive one?",
         "Why is a positive request stronger evidence?",
         "What changes if Bear were an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00941.mcq-explain-choices": 2,
-    "MCQ-AUD-00941.mcq-concept": 2,
+    "MCQ-AUD-00941.mcq-explain-choices": 3,
+    "MCQ-AUD-00941.mcq-concept": 3,
     "MCQ-AUD-00941.mcq-remember": 1
   }
 }

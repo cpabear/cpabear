@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00908.mcq-concept.v2",
+      "id": "MCQ-BAR-00908.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For most proprietary funds, lending is a way to invest spare cash, so it is an investing activity.\n\nA fund that exists to lend is different. Loans that carry out its purpose are **program loans**. Amounts lent, principal collected, and interest received on them are **operating** cash flows. Interest earned on other investments, such as idle cash, stays investing.\n\nThe student loans are program loans. See [Program Loans](/bar/governmental-financial-statements/proprietary-funds-financial-statements#program-loans).",
+      "text": "This question tests the **program loan** exception in GASB 9's cash flow categories.\n\nThe idea: for most proprietary funds, making a loan is like buying a bond, a way to invest spare cash, so it is an investing activity. But some funds exist to lend: a housing loan fund that makes home loans to first-time buyers, or a student loan fund. For them, lending is the business, so treating it as investing would hide their operations.\n\nThe rule: loans that carry out the fund's purpose are program loans. The cash the fund lends, the principal it collects, and the interest it receives on those loans are **operating** cash flows. Interest the same fund earns on other investments, such as idle cash in Treasury securities, is still an investing inflow. This matches the operating statement, where GASB 103 makes interest on program loans operating revenue because lending is the fund's principal ongoing operation.\n\nFor the student loan fund:\n\n| Cash flow | Amount | Category |\n|---|--:|---|\n| Loans made to students | ($3,000,000) | Operating |\n| Principal collected on student loans | 1,800,000 | Operating |\n| Interest collected on student loans | 400,000 | Operating |\n| Paid to employees and suppliers | (500,000) | Operating |\n| Interest on idle cash investments | 90,000 | Investing |\n| Transfer in from the General Fund | 600,000 | Noncapital financing |\n\nNet cash used by operating activities is $1,300,000. See [Program Loans](/bar/governmental-financial-statements/proprietary-funds-financial-statements#program-loans).",
       "followups": [
         "Why would a fund report negative operating cash flows here?",
         "Why does GASB 9 normally treat loans as investing?",
         "How does the housing loan fund example compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00908.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00908.mcq-explain-choices": 1,
-    "MCQ-BAR-00908.mcq-concept": 2,
+    "MCQ-BAR-00908.mcq-concept": 3,
     "MCQ-BAR-00908.mcq-steps": 1
   }
 }

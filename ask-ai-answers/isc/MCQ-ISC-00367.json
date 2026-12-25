@@ -3,33 +3,33 @@
   "hash": "f23481bf5efb",
   "answers": [
     {
-      "id": "MCQ-ISC-00367.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00367.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it must meet the intent and rigor of the original requirement. This is one of four criteria every compensating control must satisfy.\n\n**It may be a control that another PCI DSS requirement already calls for.** A compensating control must go above and beyond the other PCI DSS requirements. A control Kodiak must have anyway makes up for nothing.\n\n**It must be approved in advance by the PCI Security Standards Council.** The Council does not approve individual entities' controls. Kodiak documents the control on a worksheet, and its assessor evaluates it.\n\n**It must provide more protection than the original requirement would.** It need only provide a similar level of defense. \"Above and beyond\" refers to the **other** requirements, not to the one being replaced.\n\n**It must meet the intent and rigor of the original requirement.** This is the answer. Patching keeps known weaknesses from being exploited, so the substitute must address that same risk with comparable strength.",
+      "text": "The answer is that it must meet the intent and rigor of the original requirement. That is one of the four criteria every compensating control must satisfy, along with a similar level of defense, going above and beyond the other PCI DSS requirements, and being commensurate with the added risk.\n\n**It may be a control that another PCI DSS requirement already calls for.** This is backward. A compensating control must go above and beyond the other PCI DSS requirements. A control Kodiak must have anyway, such as the network security controls of Requirement 1, does nothing to make up for the missing patches, because it would be there with or without the constraint.\n\n**It must be approved in advance by the PCI Security Standards Council.** The Council publishes the standard; it does not approve individual entities' controls. Kodiak documents the compensating control on a compensating controls worksheet, and its assessor evaluates it.\n\n**It must provide more protection than the original requirement would.** The control must provide a similar level of defense, not a greater one. The phrase \"above and beyond\" is the source of the mix-up: it means going beyond the **other** PCI DSS requirements, not beyond the requirement being replaced.\n\n**It must meet the intent and rigor of the original requirement.** This is the answer. Patching exists to keep known weaknesses from being exploited. Whatever Kodiak puts in place must address that same risk, with comparable strength.\n\nKodiak is entitled to use a compensating control in the first place because it has a legitimate, documented technical constraint (the vendor no longer releases patches) and is working under the defined approach.",
       "followups": [
         "What kind of control could compensate for the missing patches?",
         "Why can't Kodiak use a compensating control under the customized approach?",
         "Who evaluates Kodiak's compensating control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00367.mcq-concept.v2",
+      "id": "MCQ-ISC-00367.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A compensating control is an exception within the **defined approach**. It is for an entity that cannot meet a requirement as stated because of a legitimate, documented technical or business constraint. The entity must also have reduced the risk with other controls. The option does not exist under the customized approach.\n\nThe control must:\n\n1. meet the intent and rigor of the original requirement;\n2. provide a similar level of defense;\n3. go above and beyond the other PCI DSS requirements; and\n4. be commensurate with the added risk of not meeting the requirement.\n\nThe entity documents it on a compensating controls worksheet, and the assessor evaluates it. The vendor's ending of patches for Kodiak's server is such a constraint. See [Defined and Customized Approaches](/isc/regulations-standards-and-frameworks/#defined-and-customized-approaches).",
+      "text": "This question tests compensating controls under PCI DSS v4.0.1: when an entity may use one, and what the control must achieve.\n\nThe idea: sometimes an entity genuinely cannot meet a requirement as written. An old system's vendor stops releasing patches, for example. Rather than leave the risk open, PCI DSS lets the entity reduce it another way, but only under strict conditions, so that the exception does not become a loophole.\n\n**When it is available.** A compensating control belongs to the defined approach. It is for an entity that cannot meet a requirement as stated because of a legitimate, documented technical or business constraint, and has reduced the risk with other controls.\n\n**The four criteria.** The control must:\n\n1. meet the intent and rigor of the original requirement;\n2. provide a similar level of defense;\n3. go above and beyond the other PCI DSS requirements (a control another requirement already demands does not count); and\n4. be commensurate with the added risk of not meeting the requirement.\n\nThe entity documents it on a compensating controls worksheet, and the assessor evaluates it. Compensating controls are not an option under the customized approach.\n\nKodiak cannot patch its point-of-sale server and has documented the constraint. Isolating the server on a network segment of its own that only the payment terminals can reach, which PCI DSS does not otherwise require, is the kind of control that can qualify. Of the four statements, only \"meets the intent and rigor of the original requirement\" is a true criterion. See [Defined and Customized Approaches](/isc/regulations-standards-and-frameworks/#defined-and-customized-approaches).",
       "followups": [
         "Does isolating the server satisfy the above-and-beyond test?",
         "Does PCI DSS require network segmentation?",
         "What is the customized approach for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00367.mcq-explain-choices": 2,
-    "MCQ-ISC-00367.mcq-concept": 2,
+    "MCQ-ISC-00367.mcq-explain-choices": 3,
+    "MCQ-ISC-00367.mcq-concept": 3,
     "MCQ-ISC-00367.mcq-remember": 1
   }
 }

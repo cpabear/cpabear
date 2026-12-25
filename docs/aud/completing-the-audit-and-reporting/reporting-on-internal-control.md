@@ -13,7 +13,7 @@ The governing standard for issuers is **PCAOB AS 2201**, *An Audit of Internal C
 
 ## When an Integrated Audit Is Required {/* #when-an-integrated-audit-is-required */}
 
-Under SOX Section 404(a), the management of every public company must assess and report on the effectiveness of ICFR each year, using a suitable framework (almost always COSO). Under Section 404(b), the company's auditor must also attest to ICFR, but only for **accelerated filers and large accelerated filers**. Smaller public companies (non-accelerated filers) and emerging growth companies provide management's assessment without an auditor's opinion on ICFR.
+Under SOX Section 404(a), the management of every public company must assess and report on the effectiveness of ICFR each year, using a suitable framework (almost always COSO). A newly public company starts with its second annual report. Under Section 404(b), the company's auditor must also attest to ICFR, but only for **accelerated filers and large accelerated filers**. Smaller public companies (non-accelerated filers) and emerging growth companies provide management's assessment without an auditor's opinion on ICFR.
 
 In an integrated audit, the auditor:
 

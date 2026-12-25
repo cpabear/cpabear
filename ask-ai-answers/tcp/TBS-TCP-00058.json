@@ -3,45 +3,45 @@
   "hash": "29053151b2ca",
   "answers": [
     {
-      "id": "TBS-TCP-00058.tbs-concept.v2",
+      "id": "TBS-TCP-00058.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A partnership may split items as its agreement says, but the tax results depend on the kind of payment and on whether allocations have substantial economic effect.\n\n- **Guaranteed payment.** It is fixed without regard to income, deductible, and ordinary income to the partner. It is not qualified business income.\n- **Self-employment.** A general partner counts guaranteed payments for services and the distributive share of business income. A limited partner counts only the payments.\n- **Economic effect.** Capital accounts must follow the regulations, and liquidations must follow positive balances. A partner who need not restore a deficit can rely on a qualified income offset, which allocates income to cure an unexpected deficit. It supports only allocations that create no deficit.\n- **Substantiality.** An allocation fails if capital accounts will likely end up about the same while total tax falls.\n\nIone's plans and Bertrand's proposals are tested against these. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "text": "Partners may divide income almost any way they like, but the label and the terms of each arrangement decide how it is taxed. A split that changes only the tax bill, and not what each partner really gets, is not respected.\n\n- **Guaranteed payment.** This is pay for services or capital that is fixed without regard to the partnership's income. The partnership deducts it before it divides anything else, and the partner reports it as ordinary income whatever the year's result.\n- **Self-employment income.** A general partner counts guaranteed payments for services and the share of business income. A limited partner is treated more like an investor and counts only guaranteed payments for services.\n- **Qualified business income.** This is a partner's share of the business's income, not pay for the partner's work.\n- **Economic effect.** Three terms make an allocation real: capital accounts kept under the regulations, liquidating distributions that follow positive balances, and a duty to restore a deficit. A partner without that duty can rely on an alternate test if the agreement has a qualified income offset, a safeguard against unexpected deficits. An allocation then has economic effect only as far as it does not create or increase a deficit.\n- **Substantiality.** The effect must also matter apart from tax. It is not substantial if the capital accounts will very likely end up about where they would have been anyway, while the partners' total tax falls.\n\nAt Lumenfold, compare what each partner is, what each does, and what each owes the partnership on liquidation. For the interest, work out both partners' totals with and without the proposal before you judge it. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
       "followups": [
-        "What is a shifting allocation?",
-        "How do capital accounts relate to economic effect?",
-        "Why isn't a guaranteed payment qualified business income?"
+        "How is a guaranteed minimum payment taxed?",
+        "When is a payment to a partner treated as an outsider's?",
+        "Does a guaranteed payment change the partner's outside basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00058.tbs-steps.v2",
+      "id": "TBS-TCP-00058.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Plan A, typical year (first table, B2, B3).** After the guaranteed payment, income is $300,000 - $120,000 = $180,000. Ione's self-employment earnings are the payment for services plus, because she is a general partner, her 20% share: $120,000 + $36,000 = $156,000. Bertrand's share is 80% × $180,000 = $144,000.\n2. **Bertrand's self-employment (B4).** A limited partner with no guaranteed payment has none, so enter 0.\n3. **Plan B (B5).** With no guaranteed payment, Ione's self-employment earnings are her 50% share: 50% × $300,000 = $150,000.\n4. **Bad year (B6, B7).** The payment is still owed, so the loss is $80,000 - $120,000 = -$40,000. Bertrand takes 80% of it, -$32,000. Ione reports the whole payment less her 20% of the loss: $120,000 - $8,000 = $112,000.\n5. **Qualified business income (second table, B2).** Choose Plan B, because guaranteed payments are excluded. Plan A leaves only $36,000, versus $150,000.\n6. **Interest allocation (B3).** Under the 20/80 split, Bertrand gets 80% × $40,000 = $32,000 of interest. Under the proposal he gets $20,000 + $12,000 = $32,000, but more of it is tax-exempt. Capital accounts are unchanged while total tax falls, so the effect is not substantial.\n7. **Qualified income offset (B4).** After an unexpected deficit, Bertrand gets income and gain to eliminate it. He contributes nothing.\n8. **Depreciation (B5).** Bertrand need not restore a deficit, so the allocation has economic effect only until his capital account reaches zero. His projected balance is $210,000, so enter 210,000.",
+      "text": "1. **Ione's self-employment earnings, Plan A (first table, B2).** Income after the payment is $300,000 - $120,000 = $180,000, and her 20% is $36,000. She is a general partner, so both parts count: $120,000 + $36,000 = **$156,000**.\n2. **Bertrand's share, Plan A (B3).** 80% × $180,000 = **$144,000**. Taking 80% of $300,000 would ignore the partnership's deduction.\n3. **Bertrand's self-employment earnings (B4).** He is a limited partner, performs no services, and gets no guaranteed payment: **$0**. The $144,000 is still taxable income to him.\n4. **Ione's self-employment earnings, Plan B (B5).** With no guaranteed payment, her 50% share is all there is: 50% × $300,000 = **$150,000**.\n5. **Bertrand's share in the bad year (B6).** The payment does not depend on income, so it is still deducted: $80,000 - $120,000 = -$40,000. His 80% is **-$32,000**.\n6. **Ione's total in the bad year (B7).** She reports the whole payment and, separately, 20% of the loss: $120,000 - $8,000 = **$112,000**.\n7. **Larger qualified business income (second table, B2).** A guaranteed payment does not count. Plan A leaves only her $36,000 share, against $150,000 under Plan B. Choose **Plan B, because a guaranteed payment is not qualified business income**. Her total income is nearly the same under both plans, but this question is about what kind of income it is.\n8. **Interest allocation (B3).** Under the normal split, Bertrand would get 80% × $40,000 = $32,000 and Ione $8,000. Under the proposal he gets $20,000 + $12,000 = $32,000 and she gets $8,000. Capital accounts are the same, the bonds fix the amounts, and the tax-exempt part moves to the partner in the top bracket. Choose **No: the capital accounts will end up the same as under the 20/80 split while the partners' total tax falls, so the economic effect is not substantial**. The \"yes\" choice about economic effect stops one test too early.\n9. **Qualified income offset (B4).** Choose the answer that says that, after an unexpected deficit, Bertrand **must be allocated income and gain as quickly as possible to eliminate it**. Contributing cash is the duty to restore a deficit, which the agreement puts on Ione only.\n10. **Depreciation with economic effect (B5).** The agreement meets the alternate test for Bertrand, so his allocation holds until his capital account reaches zero. Ione's email projects a balance of $210,000, already adjusted, with no distributions planned. The answer is **$210,000**. The other $30,000 of the $240,000 would create a deficit, so it is reallocated.",
       "followups": [
-        "What happens to the other $30,000 of depreciation?",
-        "How is interest reallocated when an allocation fails?",
-        "What if Bertrand were paid for services to Lumenfold?"
+        "What if Ione's payment were a minimum instead of fixed?",
+        "What if Bertrand were paid $20,000 for design services?",
+        "What if Plan B gave Ione a cash draw each month?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00058.tbs-exhibits.v1",
+      "id": "TBS-TCP-00058.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Partnership Agreement Summary.** Note who is the general partner, who works, and the default 20/80 split. These drive the first table. The capital account, liquidation, deficit, and offset terms feed the second table's questions on the offset and the depreciation.\n\n**Email from Ione Etxeberria.** Use the typical and bad-year figures for the two plans, the interest figures and bracket facts for the second table's allocation question, and the capital account projection for the depreciation question. Note that no distributions are planned.\n\n**Research Notes.** Check each proposed allocation against the economic effect and substantiality rules. Look at which test fits a partner with no duty to restore a deficit.",
+      "text": "**Partnership Agreement Summary.** This tells you what each partner is, which decides more than the percentages do.\n\n- **The two partners.** Note who is the general partner, who is the limited partner, and who performs services. Use this for each self-employment row.\n- **Capital accounts, liquidation, and deficits.** Tick off the terms that the regulations require. Then compare the duty that each partner has when an account is negative. This is for the depreciation question and the one on the qualified income offset.\n- **The usual 20/80 split.** Use it for Plan A and as the measure of what the interest allocation would be without the proposal.\n- **The type of business.** Lumenfold is not a specified service business, so that limit does not affect the question on qualified business income.\n\n**Email from Ione Etxeberria.** Each numbered item has its own part of the task.\n\n- **Item 1.** Take the guaranteed payment out before you apply any percentage, and ask whether a bad year changes the payment. For the last row of the first table, keep the payment and the share of the result apart until the end. Plan B uses a different split.\n- **Item 2.** Add up each partner's interest under the proposal and under the usual split, tax-exempt and taxable together. The fixed amounts and the partners' brackets are both there for a reason.\n- **Item 3.** Compare the depreciation with the projected capital account. The projection already includes every required adjustment, so make no more. The purchase price of the equipment is not needed.\n\n**Research Notes.** These are the tests for the second table.\n\n- **Notes 2 and 3.** Decide which of the two applies to a partner with no duty to restore a deficit. Read what the offset does, and not only its name.\n- **Note 4.** Look for its two conditions, one about capital accounts and one about total tax, and test the interest proposal against both.",
       "followups": [
-        "What three requirements give an allocation economic effect?",
-        "Which partners' earnings are self-employment income?",
-        "What does the alternate test require?"
+        "When does a partner report a guaranteed payment as income?",
+        "How do cash distributions differ from guaranteed payments?",
+        "How does a partnership's deduction affect each partner's outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00058.tbs-concept": 2,
-    "TBS-TCP-00058.tbs-steps": 2,
-    "TBS-TCP-00058.tbs-exhibits": 1
+    "TBS-TCP-00058.tbs-concept": 3,
+    "TBS-TCP-00058.tbs-steps": 3,
+    "TBS-TCP-00058.tbs-exhibits": 2
   }
 }

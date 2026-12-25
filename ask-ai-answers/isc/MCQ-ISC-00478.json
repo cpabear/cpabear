@@ -3,33 +3,33 @@
   "hash": "ad4ae8100459",
   "answers": [
     {
-      "id": "MCQ-ISC-00478.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00478.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is allowlisting. It denies anything not on the approved list, including malware no one has seen before.\n\n**Allowlisting.** This is the answer. An allowlist (whitelist) permits only approved programs and blocks everything else by default. The new ransomware would not have been on Polar's approved list, so it could not have run.\n\n**Denylisting.** A denylist (blacklist) blocks known-bad programs and lets everything else run. Polar's antivirus already works this way. The new strain got through because no vendor had identified it yet.\n\n**Least privilege.** This limits the level of access users and systems receive, such as whether a clerk can enter, approve, or only view. It does not decide which programs may run.\n\n**Need to know.** This limits which information a person can see. It does not control which programs run on a workstation.",
+      "text": "The answer is allowlisting. Polar wants no program to run unless IT has approved it in advance, which is an allowlist's default: anything not on the approved list is denied, including malware no one has seen before.\n\n**Allowlisting.** This is the answer. An allowlist (whitelist) permits only explicitly approved items, here programs, and blocks everything else by default. The new ransomware strain was not on any list of known malware, but it would not have been on Polar's approved list either, so it could not have run.\n\n**Denylisting.** A denylist (blacklist) blocks known-bad programs and lets everything else run. That is how Polar's antivirus already works, and it is exactly why the new strain got through: no vendor had identified it yet, so it was not on the list of things to block.\n\n**Least privilege.** Least privilege limits the level of access users and systems receive, such as whether a clerk can enter, approve, or only view. It is about rights, not about which programs are allowed to run.\n\n**Need to know.** Need to know limits which information a person can see. It does not control which programs run on a workstation.\n\nThe stem's account of the antivirus is the setup for the contrast. Polar already has a denylist, and the incident shows its limit, so the answer is the approach with the opposite default.",
       "followups": [
         "Is application allowlisting a preventive control?",
         "What happens when an employee needs new software?",
         "Should Polar keep its antivirus after allowlisting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00478.mcq-concept.v2",
+      "id": "MCQ-ISC-00478.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Allowlisting and denylisting both keep a list. They differ in what happens to everything not on it:\n\n| Approach | What is on the list | Anything not on the list |\n|---|---|---|\n| Allowlisting (whitelisting) | Explicitly approved items | Denied by default |\n| Denylisting (blacklisting) | Known-bad items | Allowed by default |\n\nA denylist can block only what someone has already identified as bad, so malware that no vendor has seen will run. An allowlist needs to know nothing about the malware. It blocks it simply because it was never approved.\n\nPolar's antivirus is a denylist. Its goal, that no program runs unless IT has approved it, describes an allowlist. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
+      "text": "This question tests the difference between allowlisting and denylisting.\n\nBoth approaches keep a list. The difference is what happens to everything not on it:\n\n| Approach | What is on the list | Anything not on the list |\n|---|---|---|\n| Allowlisting (whitelisting) | Explicitly approved items | Denied by default |\n| Denylisting (blacklisting) | Known-bad items | Allowed by default |\n\nA denylist can only block what someone has already identified as bad. Malware that no vendor has seen is not on the list, so it runs. An allowlist does not need to know anything about the malware. It needs to know only what is approved, and anything else is blocked simply because it is not on the list. Allowlisting can apply to applications, IP addresses, or email senders; the chapter's example is allowing only approved software to run on company workstations. It is the same default-deny idea that ends a sound firewall rule set.\n\nPolar's antivirus blocks programs that match its list of known malware, which is a denylist, and a new strain of ransomware got through because it was not yet on that list. Polar's goal, that no program runs unless IT has approved it in advance, is a description of an allowlist. Least privilege and need to know govern access to systems and information, not which programs may run. So the approach that meets Polar's goal is allowlisting. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
       "followups": [
         "Can allowlisting apply to email senders too?",
         "How does default deny apply to firewall rules?",
         "Which principle limits what information a user sees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00478.mcq-explain-choices": 2,
-    "MCQ-ISC-00478.mcq-concept": 2,
+    "MCQ-ISC-00478.mcq-explain-choices": 3,
+    "MCQ-ISC-00478.mcq-concept": 3,
     "MCQ-ISC-00478.mcq-remember": 1
   }
 }

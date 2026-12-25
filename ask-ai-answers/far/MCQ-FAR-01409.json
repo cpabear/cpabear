@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01409.mcq-steps.v1",
+      "id": "MCQ-FAR-01409.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the revenue formula.** Revenue = cash collected + ending A/R - beginning A/R + beginning unearned fees - ending unearned fees.\n2. **Compute the receivables change.** $60,000 - $48,000 = $12,000 increase.\n3. **Compute the unearned fees change.** $25,000 - $18,000 = $7,000 decrease, which adds $7,000 in the formula.\n4. **Plug in.** $650,000 = cash collected + $12,000 + $7,000 = cash collected + $19,000.\n5. **Solve.** Cash collected = $650,000 - $19,000 = $631,000.\n6. **Ignore salaries payable.** It affects expenses, not collections.\n\nThe answer is $631,000. On the exam, write the formula first and solve for the unknown, rather than guessing which way each change goes.",
+      "text": "1. **Direction.** The question gives revenue and asks for cash, so work backward. For each balance, ask whether it made cash more or less than revenue.\n2. **Receivables.** They rose by $60,000 - $48,000 = $12,000. Kodiak earned that much without collecting it yet, so cash is lower than revenue.\n3. **Unearned fees.** They fell by $25,000 - $18,000 = $7,000. Kodiak earned that much from cash it had collected in Year 1, so it is Year 2 revenue with no Year 2 cash. Cash is lower again.\n4. **Cash collected.** $650,000 - $12,000 - $7,000 = **$631,000**.\n5. **Check.** Go forward from cash to revenue: $631,000 + $12,000 + $7,000 = $650,000.\n6. **Salaries payable.** It stays out, because it affects expenses, not collections from clients.\n\nThe most common slip is to use the cash-to-accrual adjustments without reversing them, which gives $669,000. Getting only the receivables backward gives $655,000, and getting only the unearned fees backward gives $645,000.",
       "followups": [
         "What if receivables had decreased by $12,000?",
         "How would a $5,000 write-off change cash collected?",
         "What would revenue be if Kodiak collected $640,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01409.mcq-explain-choices": 1,
     "MCQ-FAR-01409.mcq-concept": 1,
-    "MCQ-FAR-01409.mcq-steps": 1
+    "MCQ-FAR-01409.mcq-steps": 2
   }
 }

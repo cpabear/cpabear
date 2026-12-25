@@ -3,45 +3,45 @@
   "hash": "ab0673d04a75",
   "answers": [
     {
-      "id": "TBS-AUD-00056.tbs-concept.v1",
+      "id": "TBS-AUD-00056.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Before relying on a company's report, the auditor tests whether its data are reliable.\n\n- **Completeness.** Every item that belongs is there. Reconcile to control totals and check the parameters used to run the report.\n- **Accuracy.** Fields agree with source documents. A standard report and effective IT controls do not prove the logic is right.\n- **Authenticity and bias.** The data are what they claim to be, and management has not shaped them.\n- **Report error or transaction error.** A report can faithfully show a sale recorded in the wrong period.\n\nThe analytic matches every Year 2 invoice, so a gap or wrong quantity would undermine it. See [Attributes of Reliable Data](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data).",
+      "text": "An analytic is only as good as the data under it, so the auditor tests a company's report before using it as evidence. Four attributes matter, and each answers a different question.\n\n- **Completeness.** Does it hold every item that belongs in it? A report can leave items out without anyone meaning to, because of the settings used to run it.\n- **Accuracy.** Are the details of each item right? A total can agree while single rows are wrong, so totals alone do not settle this.\n- **Authenticity.** Is the file what it claims to be? Someone could have made it up, or altered it after it left the system.\n- **Susceptibility to management bias.** Could management have shaped the data? That takes both an opportunity and an incentive.\n\nTo place a procedure, ask what it would catch: a missing item, a wrong detail, a changed file, or a choice that suits management.\n\n**Controls help, but only so far.** Effective IT general controls make it less likely that a program or its data was changed improperly. They do not show that the person who ran the report chose the right settings, or that the report's logic suits the auditor's purpose.\n\n**Two kinds of exception.** A report can disagree with its source, which is a problem with the data. Or it can agree with its source while the transaction itself was recorded wrongly, which is a possible misstatement in the accounts. They need different follow-up.\n\nFor Harlow Ridge, explain every dollar and every invoice number that separates the report from the ledger and the log. Then think about which fields the planned analytic compares, and whether each can be trusted. See [Attributes of Reliable Data](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data).",
       "followups": [
-        "Why can a standard report still be wrong?",
-        "How are query criteria validated?",
-        "What is susceptibility to management bias?"
+        "Why is external information usually more reliable?",
+        "What does a hash total catch that a dollar total misses?",
+        "How would the auditor test a report made by AI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00056.tbs-steps.v1",
+      "id": "TBS-AUD-00056.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Differences (first table, B2, B3).** Account 4000 less SR-210 is $48,620,000 - $47,955,000 = $665,000. Removing $512,000 of manual invoices leaves $153,000. Returns sit in account 4100, so ignore them.\n2. **Missing numbers (B4).** The log issued 318,489 - 300,001 + 1 = 18,489 numbers. SR-210 has 18,412 rows, so 18,489 - 18,412 = 77 are missing.\n3. **Cause (second table, B2).** The filter \"before December 31\" dropped that day. The rerun found exactly $153,000.\n4. **Attributes (third table, B2 to B5).** The numbering comparison tests completeness, and matching fields tests accuracy. Watching the run and receiving the output directly tests authenticity. Asking about the controller's choices or edits addresses susceptibility to management bias.\n5. **Row 11 (fourth table, B2).** The report shows 200 units, but the invoice shows 160. This is a report exception from a flaw affecting partial shipments, so find its extent.\n6. **Row 23 (B3).** The report matches the invoice, but goods shipped January 3, Year 3. Evaluate a possible cutoff misstatement.\n7. **Using SR-210 (fifth table, B2).** First get a population that includes December 31 and manual invoices, with correct partial-shipment quantities.",
+      "text": "The first table uses the Reconciliation Workpaper.\n\n1. **Difference from account 4000 (B2).** $48,620,000 - $47,955,000 = **$665,000**. Leave out the $1,140,000 of returns, which are in account 4100.\n2. **After the manual invoices (B3).** They were posted to account 4000, but the report took only document type INV: $665,000 - $512,000 = **$153,000**.\n3. **Missing invoice numbers (B4).** Count both ends of the sequence: 318,489 - 300,001 + 1 = 18,489 invoices issued. Then 18,489 - 18,412 = **77**. Without the + 1 you would get 76.\n\nThe second table asks for the cause.\n\n4. **Remaining difference (B2).** The IT ticket shows a date filter of \"before 12/31/Year 2\", which drops the last day. The rerun for that day found 41 invoices for $153,000, the exact amount, and 36 + 41 = 77. Choose The invoice date parameter. Code 200 had no activity. Unposted invoices would be missing from the ledger too, so they could not explain a difference from it.\n\nThe third table matches procedures to attributes.\n\n5. **Row count against the numbering sequence (B2).** It shows whether any invoice is missing: Completeness.\n6. **Fields against the invoice (B3).** It shows whether the details are right: Accuracy.\n7. **Watching the run and receiving the output directly (B4).** No one can change the file on the way: Authenticity.\n8. **Asking about the controller's part (B5).** Choosing the parameters is the opportunity, and the bonus is the incentive: Susceptibility to management bias.\n\nThe fourth and fifth tables use the follow-up exhibit.\n\n9. **Row 11 (fourth table, B2).** The report shows 200 units and the invoice 160. The equal amounts do not help, since the analytic compares quantities. IT says that this happens on every partial shipment, about 6% of invoices, so it is not isolated. Choose Report exception, and find the cause and extent. Nothing suggests that the row was made up.\n10. **Row 23 (B3).** The report agrees with the invoice, so the data are right. But the goods left on January 3, Year 3, and the sale was billed on December 29. Choose Not a report exception, and evaluate a possible cutoff misstatement.\n11. **Using SR-210 (fifth table, B2).** It lacks 77 invoices and has wrong quantities for partial shipments. Choose to obtain a corrected population before running the analytic. Running it first would never test the missing invoices. Good IT controls and an unchanged report do not fix a wrong date or this quantity logic.",
       "followups": [
-        "How does a cutoff misstatement differ from a data error?",
-        "Why not give the controller the exception list?",
-        "What do IT general controls not cover?"
+        "How would the auditor confirm that the new population is complete?",
+        "What if the IT general controls had been deficient?",
+        "How can automatic matching hide small differences?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00056.tbs-exhibits.v1",
+      "id": "TBS-AUD-00056.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**IT Ticket: Report SR-210.** Check each parameter for what it could leave out, against the company codes, document types, and date range. Note the row count and total for the first table, and what is said about the system's controls for the last choice.\n\n**Reconciliation Workpaper.** This feeds the first two tables. Use the ledger balance, report total, manual invoices, and invoice number range. The returns line tells you which account returns sit in, so decide whether it belongs.\n\n**Follow-up and Sample Testing.** Use the rerun to test your cause. For each exception, compare the report, invoice, and shipping document field by field, and read IT's explanation and the share of partial shipments. The controller's request and bonus bear on bias.",
+      "text": "**IT Ticket: Report SR-210.** This shows how the report was made.\n\n- **The four settings.** For each one, read the exact wording and ask what it would leave out. Then check whether what is left out exists. The ticket says something about the second company code, for example.\n- **The output.** You need the row count and the total for the first table.\n- **The controls.** The ticket describes a standard report and effective IT controls. Decide what that proves and what it does not, for the last table.\n\n**Reconciliation Workpaper.** This feeds the first table.\n\n- **The three amounts.** Work down from the ledger to the report, one difference at a time.\n- **The returns line.** Look at which account they are in before you use the amount.\n- **The invoice log.** Compute how many numbers were issued, counting both the first and the last. No numbers were voided, and both kinds of invoice share the sequence, so each number should be an invoice.\n\n**Follow-up and Sample Testing.** This tests your explanation and feeds the later tables.\n\n- **The rerun.** Compare its count and amount with what you still have to explain.\n- **The two exceptions.** For each, compare three things: the report, the invoice, and the shipping document. Note which two disagree. That tells you whether the problem is in the report or in the sale.\n- **IT's explanation.** Ask whether the cause affects one row or many, and whether it touches a field that the planned analytic uses.\n- **The controller.** The bonus and the request for the exception list matter when you weigh who should receive the team's findings, and for one row of the third table.",
       "followups": [
-        "What does reconciling to control totals show?",
-        "How are sample rows tested for accuracy?",
-        "Why check the report's date parameters?"
+        "What are the main areas of IT general controls?",
+        "How are items chosen for agreeing to source documents?",
+        "Why are spreadsheets riskier than system reports?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00056.tbs-concept": 1,
-    "TBS-AUD-00056.tbs-steps": 1,
-    "TBS-AUD-00056.tbs-exhibits": 1
+    "TBS-AUD-00056.tbs-concept": 2,
+    "TBS-AUD-00056.tbs-steps": 2,
+    "TBS-AUD-00056.tbs-exhibits": 2
   }
 }

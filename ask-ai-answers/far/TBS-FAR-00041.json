@@ -3,45 +3,45 @@
   "hash": "99efccba8108",
   "answers": [
     {
-      "id": "TBS-FAR-00041.tbs-concept.v1",
+      "id": "TBS-FAR-00041.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "How you account for an accounting change depends on its type. So classify each matter first.\n\n- **Change in principle.** A move from one GAAP method to another preferable one. It is usually applied retrospectively, net of tax.\n- **Change in estimate.** New information or experience revises a judgment. It is applied prospectively. A change in depreciation method is treated this way too.\n- **Change in reporting entity.** The entities in combined or consolidated statements change. Prior periods are restated. Buying a business is not such a change.\n- **Error.** This includes moving from a non-GAAP method to a GAAP one. Prior periods are restated.\n\nThe Marlow matters each fit one treatment, or are no accounting change at all. See [The Four Types at a Glance](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance).",
+      "text": "The cause of an accounting change decides its treatment, because the cause tells you whether the old statements can stand. If they were right on what was known at the time, they are left alone. If a new method or a new group of companies would make the years hard to compare, the earlier years are redone. If they were wrong, they are corrected. ASC 250 sorts the causes this way:\n\n- **Change in accounting principle.** A move from one generally accepted method to another that is preferable. It is applied retrospectively: the years presented are restated as if the new method had always been used, and opening retained earnings of the earliest year presented takes the effect on all the years before it, net of tax. A change to LIFO is the usual exception.\n- **Change in accounting estimate.** New information or more experience revises a judgment made in good faith. It affects the current year and later years only.\n- **Change in estimate effected by a change in principle.** The method changes because the judgment behind it changed. It is applied like a change in estimate, but the new method must also be preferable.\n- **Change in reporting entity.** The statements now cover a different set of companies, and earlier years are restated as if that set had always reported. A new name in the statements does not always mean this type, so ask how the company came in and from what date.\n- **Correction of an error.** The earlier statements misapplied GAAP or misused facts that were available. Leaving a method that was never acceptable belongs here.\n\nFor the Marlow Companies, ask of each matter what prompted it and whether the old treatment was acceptable. The amounts then turn on the 25% tax rate and on Year 2 being the earliest year presented. See [The Four Types at a Glance](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-four-types-at-a-glance).",
       "followups": [
-        "How is a change in estimate different from an error?",
-        "Why is a change to LIFO handled differently?",
-        "What makes a new accounting method preferable?"
+        "When is retrospective application impracticable?",
+        "What must be disclosed about a change in principle?",
+        "How are indirect effects of a change in principle treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00041.tbs-steps.v2",
+      "id": "TBS-FAR-00041.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Inventory method (B2).** The Memo from Controller shows a move between two GAAP methods, so it is a change in accounting principle.\n2. **Truck depreciation (B3).** A new depreciation method reflects a new view of how benefits are used up. It is a change in estimate effected by a change in principle.\n3. **Warranty rate (B4).** New claims data revise an earlier good-faith rate, so this is a change in accounting estimate.\n4. **Crestline and Ridley (B5, B6).** Adding Crestline to the combined statements is a change in reporting entity. Buying Ridley is an acquisition, so it is not an accounting change.\n5. **Commissions (B7).** Expensing commissions only when paid is not GAAP, so moving to accrual is a correction of an error.\n6. **Inventory retained earnings (second table, B2).** Year 2 is the earliest year shown, so use the December 31, Year 1, costs. Weighted average is lower by $860,000 - $812,000 = $48,000. After 25% tax, $48,000 × 75% = $36,000, so enter -36,000.\n7. **Year 2 net income (second table, B3).** Year 2 beginning inventory is $48,000 lower, which reduces cost of goods sold. Ending inventory is lower by $940,000 - $884,000 = $56,000, which raises it. Cost of goods sold rises $56,000 - $48,000 = $8,000. After tax, income falls $8,000 × 75% = $6,000, so enter -6,000.\n8. **Year 3 depreciation (second table, B4).** The change is prospective. Start with the book value from the Delivery Fleet Record: $360,000 - $200,000 = $160,000. Subtract salvage and spread the rest over the 4 years left: ($160,000 - $20,000) ÷ 4 = $35,000.\n9. **Commissions retained earnings (second table, B5).** At January 1, Year 2, $30,000 of earned commissions were unrecorded. After tax, $30,000 × 75% = $22,500 comes out, so enter -22,500.",
+      "text": "1. **Inventory method (B2).** FIFO and weighted average are both generally accepted, and the controller's memo says the new method is preferable. That makes it a **change in accounting principle**, applied retrospectively.\n2. **Truck depreciation (B3).** The memo says the trucks' benefits are now consumed evenly. A new depreciation method reflects a new judgment about how an asset is used up, so this is a **change in estimate effected by a change in principle**.\n3. **Warranty rate (B4).** The 3% rate was a good-faith estimate made before there was any claims history. Two years of claims are new information, so this is a **change in accounting estimate**, not an error.\n4. **Crestline and Ridley (B5, B6).** The family has owned Crestline since Year 1. Adding it changes which companies the combined statements cover, a **change in reporting entity**. Ridley was bought from an outsider on July 1, Year 3. An acquisition brings in results from that date and restates nothing, so it is **not an accounting change**.\n5. **Commissions (B7).** Expensing commissions when paid is the cash basis, which GAAP does not allow for a cost already incurred. Moving from an unacceptable method to an acceptable one is the **correction of an error**.\n6. **Opening retained earnings, inventory (second table, B2).** Year 2 is the earliest year presented, so use the December 31, Year 1, costs: $860,000 - $812,000 = $48,000 lower under weighted average. After tax, $48,000 × 75% = $36,000, a decrease: **-36,000**. The Year 2 gap of $56,000 would be the adjustment at January 1, Year 3.\n7. **Year 2 net income, inventory (second table, B3).** Beginning inventory is $48,000 lower, which cuts cost of goods sold. Ending inventory is $940,000 - $884,000 = $56,000 lower, which raises it. Cost of goods sold rises by $8,000, and net income falls by $8,000 × 75% = $6,000: **-6,000**.\n8. **Year 3 truck depreciation (second table, B4).** The change is prospective, so start from book value in the fleet record: $360,000 - $200,000 = $160,000. Four of the six years remain: ($160,000 - $20,000) ÷ 4 = **$35,000**. Using ($360,000 - $20,000) ÷ 6 = $56,667 would treat the trucks as if straight-line had always applied.\n9. **Opening retained earnings, commissions (second table, B5).** Commissions of $30,000 were earned but unrecorded at December 31, Year 1, so the opening balance is too high by $30,000 × 75% = $22,500: **-22,500**. The $38,000 at the end of Year 2 affects restated Year 2 income, not the opening balance.",
       "followups": [
-        "Why isn't the Ridley purchase a change in reporting entity?",
-        "Why aren't prior years' depreciation amounts restated?",
-        "How is a prior period adjustment presented?"
+        "How would a change from FIFO to LIFO be recorded?",
+        "How would restated Year 2 income change for the commissions?",
+        "What entry records the inventory change at January 1, Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00041.tbs-exhibits.v1",
+      "id": "TBS-FAR-00041.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Controller.** Each numbered matter is one row of the first table. Ask what changed and why, and whether the old method was GAAP. Note the 25% tax rate and the Year 2 comparative column. The commission balances are for the retained earnings row. Decide which date's balance belongs there.\n\n**Inventory Cost Data.** Use the difference between the two cost columns for the inventory rows. Think about which year's beginning and ending inventory feed Year 2. You do not need the Year 2 net income of $1,284,000.\n\n**Delivery Fleet Record.** This is for the Year 3 depreciation row. Use cost, life, salvage value, and accumulated depreciation at December 31, Year 2. First decide whether the new method looks backward or only forward.",
+      "text": "**Memo from Controller.** This has the facts for the whole first table and the commissions row of the second.\n\n- **The opening paragraph.** Two facts here run through the second table: the years presented, which tell you whose opening retained earnings is adjusted, and the 25% tax rate.\n- **Matters 1 to 3.** For each, find the reason given. Ask whether the old treatment was acceptable, and whether the company changed a method, a judgment, or both at once.\n- **Matters 4 and 5.** Both add a company to the statements. Compare who owned each one before, since when, and the date from which its results are included.\n- **Matter 6.** First ask whether the old practice was allowed under GAAP. Then compare the two dates given for unpaid commissions with the date in the row, and use only the balance that fits.\n\n**Inventory Cost Data.** This is for the two inventory rows.\n\n- **The table.** Work with the gap between the two cost columns at each date. One gap measures the effect on all years before Year 2. For Year 2 income, remember that one year's ending inventory is the next year's beginning inventory, so two gaps matter, and they pull in opposite directions. The Year 3 line changes no answer.\n- **The note.** Cost was below net realizable value throughout, so no write-down disturbs the figures. The $1,284,000 of reported net income is not needed, because the row asks for the change and not the total.\n\n**Delivery Fleet Record.** This is for the depreciation row. Take the cost, the accumulated depreciation, the salvage value, and the life, and work out how much of the life is left. First decide whether the new method reaches back to Year 1 or starts from today's book value. The separate Year 1 and Year 2 charges only add up to the accumulated total, and the tax depreciation changes no answer.",
       "followups": [
-        "Which accounting changes are applied retrospectively?",
-        "Which balance sets the opening retained earnings adjustment?",
-        "How does inventory affect cost of goods sold?"
+        "Why must a new accounting method be preferable?",
+        "How is a prior period adjustment presented?",
+        "What must be disclosed when an estimate changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00041.tbs-concept": 1,
-    "TBS-FAR-00041.tbs-steps": 2,
-    "TBS-FAR-00041.tbs-exhibits": 1
+    "TBS-FAR-00041.tbs-concept": 2,
+    "TBS-FAR-00041.tbs-steps": 3,
+    "TBS-FAR-00041.tbs-exhibits": 2
   }
 }

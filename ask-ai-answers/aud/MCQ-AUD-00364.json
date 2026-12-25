@@ -3,33 +3,33 @@
   "hash": "379d1346baf2",
   "answers": [
     {
-      "id": "MCQ-AUD-00364.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00364.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to start from the significant accounts and disclosures and their relevant assertions. The auditor works backward from the statements to the processes that feed them.\n\n**Document every process Ursa runs.** Training and maintenance scheduling create no significant transactions, so this adds work and addresses no risk.\n\n**Document only the processes whose controls the auditor plans to test.** Understanding processes is part of risk assessment, even in a fully substantive audit.\n\n**Document the processes Ursa's internal auditors reviewed.** Internal audit's plan reflects its priorities and may miss a process the auditor needs.\n\n**Start from the significant accounts and disclosures and their relevant assertions.** This is the answer. It leads to processes such as order to cash, purchase to pay, and payroll.",
+      "text": "The answer is to start from the significant accounts and disclosures and their relevant assertions. The auditor works backward from the financial statements to the processes that feed them, not forward from a list of everything the entity does.\n\n**Document every process Ursa runs.** This sounds thorough, but it is not how the auditor scopes the work. The employee training program and the scheduling of building maintenance create no significant transactions or data, so documenting them adds work without addressing any risk of material misstatement.\n\n**Document only the processes whose controls the auditor plans to test.** The understanding of the processes is part of risk assessment, and it is required whether or not the auditor plans to rely on controls. A process behind a significant account must be understood even in a fully substantive audit.\n\n**Document the processes Ursa's internal auditors reviewed.** Internal audit's plan reflects its own priorities. The auditor's scope comes from its own identification of significant accounts and relevant assertions, and internal audit's list may leave out a process the auditor needs or include ones it does not.\n\n**Start from the significant accounts and disclosures and their relevant assertions.** This is the answer. For each significant class of transactions, account balance, and disclosure, the auditor asks which process creates the transactions and which IT applications capture, store, and process the data. At Ursa, that points to order to cash, purchase to pay, payroll, and the financial close, which is significant in every audit, and away from the training program and the maintenance schedule.",
       "followups": [
         "Why is the financial close significant in every audit?",
         "How are significant accounts identified in the first place?",
         "Which systems support the order-to-cash process?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00364.mcq-concept.v2",
+      "id": "MCQ-AUD-00364.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every amount in the statements comes from a process, but not every process leads to a significant amount. So the auditor starts with significant classes of transactions, balances, and disclosures and their relevant assertions. For each, it asks which process creates the transactions and which IT applications handle the data.\n\nThis is risk assessment work, needed even if no controls will be relied on. At Ursa, it covers order to cash, purchase to pay, payroll, and the financial close, which is significant in every audit. See [From Significant Accounts to Processes](/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes).",
+      "text": "This question tests how the auditor decides which business processes to understand and document.\n\nThe idea is to work backward from the numbers. Every amount in the financial statements is the end of a process, but not every process ends in a significant amount. So the auditor starts with the significant classes of transactions, account balances, and disclosures and their relevant assertions, then asks for each one which process creates the transactions and which IT applications capture, store, and process the data. Those are the processes to understand and document, and this understanding is part of risk assessment, so it is needed whether or not the auditor plans to rely on controls.\n\nApplied to Ursa:\n\n| Process | Feeds significant accounts? | Understand and document? |\n|---|---|---|\n| Order to cash | Yes: revenue, receivables, allowance | Yes |\n| Purchase to pay | Yes: purchases, payables, expenses | Yes |\n| Payroll | Yes: payroll expense, accrued payroll | Yes |\n| Financial close and reporting | Yes: every account and disclosure | Yes, in every audit |\n| Employee training program | No | No |\n| Building maintenance scheduling | No | No |\n\nThe financial close is not on Ursa's list of processes in the stem, but it is significant in every audit because every account passes through it. So the auditor starts from the significant accounts and disclosures and their relevant assertions. See [From Significant Accounts to Processes](/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes).",
       "followups": [
         "What are relevant assertions?",
         "Do indirect data flows need to be mapped too?",
         "What if part of payroll ran at a service organization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00364.mcq-explain-choices": 2,
-    "MCQ-AUD-00364.mcq-concept": 2,
+    "MCQ-AUD-00364.mcq-explain-choices": 3,
+    "MCQ-AUD-00364.mcq-concept": 3,
     "MCQ-AUD-00364.mcq-remember": 1
   }
 }

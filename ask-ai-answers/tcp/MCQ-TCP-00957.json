@@ -3,28 +3,28 @@
   "hash": "be75bec558f1",
   "answers": [
     {
-      "id": "MCQ-TCP-00957.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00957.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $530,000. Start with the separate incomes and defer profit on goods still inside the group. Intercompany rent cancels by itself.\n\n**$510,000.** This defers all $40,000 of the inventory profit. Half the goods were sold to outsiders, so $20,000 is taxed in 2026.\n\n**$530,000.** This is the answer: $400,000 + $150,000 - $20,000, the profit on goods Cub Supply still holds.\n\n**$550,000.** This just adds the separate incomes. It misses the $20,000 deferral.\n\n**$560,000.** This also adds back Cub Supply's $30,000 rent deduction while keeping Bear Co.'s rent income. The two already offset, so removing one side misstates CTI.",
+      "text": "The answer is $530,000. CTI starts with each member's separate taxable income and then adjusts for intercompany transactions: gains on property still inside the group are deferred, while intercompany rent needs no adjustment because the two sides offset.\n\n**$510,000.** This defers all $40,000 of Bear Co.'s profit on the inventory. Deferral reaches only goods still inside the group at year-end. Cub Supply resold half the goods to outside customers in 2026, so the $20,000 of Bear Co.'s profit on that half is taken into account in 2026.\n\n**$530,000.** This is the answer: $400,000 + $150,000 - $20,000. Half the goods, carrying $20,000 of Bear Co.'s profit, are still in Cub Supply's inventory, so that profit is deferred. The rent is left alone.\n\n**$550,000.** This simply adds the two members' separate taxable incomes. It misses the deferral: $20,000 of Bear Co.'s profit is on goods that have not left the group, and it waits until Cub Supply sells them to an outsider.\n\n**$560,000.** This defers the $20,000 correctly but adds back Cub Supply's $30,000 rent deduction while keeping Bear Co.'s $30,000 of rent income. Intercompany interest, rent, and service fees cancel out by themselves, because the income and the deduction are both already in CTI. Removing only one side misstates CTI.\n\n| Item | Adjustment |\n|---|---|\n| Separate taxable incomes | $550,000 |\n| Profit on goods Cub Supply still holds | - $20,000 |\n| Profit on goods resold to outsiders | None |\n| Intercompany rent | None |\n| CTI | $530,000 |",
       "followups": [
         "When is the deferred $20,000 taken into account?",
         "What if Cub Supply still held all the goods?",
         "How does this compare with FAR's intercompany profit elimination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00957.mcq-concept.v2",
+      "id": "MCQ-TCP-00957.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A group should not report profit from dealing with itself until the property leaves the group.\n\nFirst, compute each member's separate taxable income without the consolidated items. Second, adjust for intercompany transactions: defer gains and losses on property still inside, pick up deferred items now due, and exclude intercompany dividends. Interest, rent, and service fees need no adjustment, because income and deduction offset. Third, compute consolidated items. Fourth, apply 21%.\n\nHere half of Bear Co.'s $40,000 profit is on goods Cub Supply still holds, so only that $20,000 is removed from the $550,000 total.\n\nSee [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
+      "text": "The question tests the order of the consolidated computation, and especially step 2, the intercompany adjustments.\n\nThe idea: a group should not report profit from dealing with itself. When one member sells to another, nothing has happened from the group's point of view until the goods leave the group. Payments that are income to one member and a deduction to another in the same year already net to zero, so they need no fix.\n\nThe rule: CTI is built in layers. First, compute each member's separate taxable income, leaving out the consolidated items. Second, adjust for intercompany transactions: defer gains and losses on property still inside the group, take into account deferred items whose time has come, and exclude intercompany dividends. Intercompany interest, rent, and service fees need no adjustment. Third, compute the consolidated items on group totals. Fourth, apply the 21% rate.\n\nApplied here: the separate incomes total $550,000. Bear Co.'s $40,000 profit came from goods Cub Supply bought; Cub Supply resold half of them, so $20,000 of the profit is taken into account now, and the $20,000 on the goods it still holds is deferred. The $30,000 of rent is Bear Co.'s income and Cub Supply's deduction in the same year and cancels on its own. CTI is $530,000.\n\nSee [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
       "followups": [
         "Which items are left out of separate taxable income?",
         "Why is an 85%-owned member included in full?",
         "What happens to intercompany dividends in step 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00957.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00957.mcq-explain-choices": 2,
-    "MCQ-TCP-00957.mcq-concept": 2,
+    "MCQ-TCP-00957.mcq-explain-choices": 3,
+    "MCQ-TCP-00957.mcq-concept": 3,
     "MCQ-TCP-00957.mcq-steps": 1
   }
 }

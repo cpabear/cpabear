@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00392",
-  "hash": "0f98cd4509ad",
+  "hash": "08171487a18d",
   "answers": [
     {
-      "id": "MCQ-AUD-00392.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00392.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is supervisors' approval of each employee's recorded hours before payroll runs. Pay is hours times rate, and the risk here is in the hours. A supervisor knows who worked and for how long, so her approval before pay is calculated stops payment for time not worked.\n\n**Supervisors approve each employee's recorded hours before payroll runs.** This is the answer. It addresses the hours directly, and because it comes before payroll runs, it is preventive.\n\n**Human resources approves each employee's pay rate before it enters the master file.** This addresses the other half of the calculation. Pay for hours that were not worked can still be calculated at a properly approved rate.\n\n**Treasury reconciles the payroll bank account each month.** The reconciliation shows that the bank paid what payroll sent. It cannot tell whether the hours behind each payment were worked.\n\n**Payroll recalculates net pay from gross pay and withholdings.** Recalculating net pay checks the deductions, not the hours that produced gross pay. Padded hours give a larger gross pay that the recalculation would accept.\n\nEach control addresses only its own part of the calculation: approved hours, authorized rates, correct deductions, and payment of what was calculated.",
+      "text": "The answer is supervisors' approval of each employee's recorded hours before payroll runs. Pay is hours times rate, and the risk here is in the hours. A supervisor knows who worked and for how long, so her approval before pay is calculated stops payment for time not worked.\n\n**Supervisors approve each employee's recorded hours before payroll runs.** This is the answer. It addresses the hours directly, and because it comes before payroll runs, it is preventive.\n\n**Human resources approves each employee's pay rate before it enters the master file.** This addresses the other half of the calculation. Pay for hours that were not worked can still be calculated at a properly approved rate.\n\n**The controller's office reconciles the payroll bank account each month.** The reconciliation shows that the bank paid what payroll sent. It cannot tell whether the hours behind each payment were worked.\n\n**Payroll recalculates net pay from gross pay and withholdings.** Recalculating net pay checks the deductions, not the hours that produced gross pay. Padded hours give a larger gross pay that the recalculation would accept.\n\nEach control addresses only its own part of the calculation: approved hours, authorized rates, correct deductions, and payment of what was calculated.",
       "followups": [
         "Which control addresses an unauthorized pay rate change?",
         "Who should be able to change the employee master file?",
         "Would a manager's review of the register catch padded hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00392.mcq-concept.v2",
+      "id": "MCQ-AUD-00392.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Gross pay is approved hours times the authorized rate. Each payroll control protects one piece:\n\n| Piece | Control |\n|---|---|\n| Hours | Supervisors approve them before payroll runs |\n| Rate | HR approves rates and alone changes the master file |\n| Deductions and net pay | Recalculation |\n| Payment | Treasury reconciles the payroll bank account |\n\nPanda's risk is paying for hours not worked, so the control must test the hours. The supervisor is the person who knows whether they are real, and approval before payroll prevents the overpayment.\n\nSee [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).",
+      "text": "This question tests how payroll controls divide along the steps of the pay calculation.\n\nPayroll has four functions, and a sound design keeps them apart: personnel (HR approves hires, rates, and terminations, and alone can change the master file), timekeeping (hours captured by the timekeeping system and approved by supervisors), payroll preparation (pay calculated from approved hours and master-file rates), and payment (treasury releases net pay). Someone outside all four reconciles the payroll bank account.\n\nThe amount paid is right only if both inputs are right: gross pay = approved hours × authorized rate. Each control protects one piece:\n\n| Piece | Control |\n|---|---|\n| Hours | Supervisors approve recorded hours before payroll runs |\n| Rate | HR approves rates and alone can change the master file |\n| Deductions and net pay | Payroll's calculation, checked by recalculation |\n| Payment | A monthly reconciliation of the payroll bank account by someone outside payroll and treasury |\n\nPanda's risk, employees paid for hours they did not work, is a problem in the hours. Only a control over the hours can address it, and the person who knows whether the hours are real is the employee's supervisor. Approving them before payroll runs prevents the overpayment rather than finding it later. A properly approved rate, a correct net pay calculation, and a clean bank reconciliation would all accept padded hours without complaint. See [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).",
       "followups": [
         "What risks does the personnel function address?",
         "Why can't payroll staff change the master file?",
         "Is the supervisor's approval preventive or detective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00392.mcq-explain-choices": 1,
-    "MCQ-AUD-00392.mcq-concept": 2,
+    "MCQ-AUD-00392.mcq-explain-choices": 2,
+    "MCQ-AUD-00392.mcq-concept": 4,
     "MCQ-AUD-00392.mcq-remember": 1
   }
 }

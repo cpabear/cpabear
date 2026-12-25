@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00886.mcq-concept.v2",
+      "id": "MCQ-BAR-00886.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Governmental fund statements have a column for each **major** fund, one for all **nonmajor** funds together, and a total.\n\nA fund is major if any of these applies:\n\n- It is the general fund.\n- One element (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenditures) is at least 10% of the governmental funds total and at least 5% of the governmental and enterprise funds total.\n- Management considers it particularly important to users and reports it as major.\n\nThe third rule is how the cemetery permanent fund gets its own column. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
+      "text": "This question tests how the governmental fund statements are laid out: by major fund, not by fund type.\n\nThe idea: the statements give their own column to the funds readers most need to see separately, and pool the rest. Each statement has a column for every **major** fund, one aggregated column for all **nonmajor** funds, and a total column.\n\nA governmental fund is major if:\n\n- it is the **general fund**, which is always major;\n- the same element (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenditures) is at least 10% of the total for all governmental funds and at least 5% of the total for all governmental and enterprise funds; or\n- management believes it is particularly important to users and chooses to report it as major.\n\n| Bear City fund | Major? | Column |\n|---|---|---|\n| General fund | Always | Its own |\n| Debt service fund | Meets the size criteria | Its own |\n| Park capital projects fund | Meets the size criteria | Its own |\n| Cemetery permanent fund | Management's choice | Its own |\n| Library capital projects fund | No | Nonmajor |\n| Three special revenue funds | No | Nonmajor |\n\nFour major columns plus one nonmajor column make five, before the total. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
       "followups": [
         "What label does the nonmajor column usually carry?",
         "Why doesn't fund type decide the columns?",
         "Could a fund be major on one element alone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00886.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00886.mcq-explain-choices": 1,
-    "MCQ-BAR-00886.mcq-concept": 2,
+    "MCQ-BAR-00886.mcq-concept": 3,
     "MCQ-BAR-00886.mcq-steps": 1
   }
 }

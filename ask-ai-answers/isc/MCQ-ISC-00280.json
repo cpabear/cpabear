@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00280.mcq-concept.v2",
+      "id": "MCQ-ISC-00280.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A data set is **relevant** if it is the population the procedure needs, with nothing extra. It is **complete** if nothing in that population is left out.\n\nCheck each `WHERE` condition against the objective in words. Here it is every Illinois invoice, whatever its status. `c.State = 'IL'` matches it. `i.Status = 'Open'` does not, since it can only remove rows that belong. So the result is relevant but incomplete. The inner join does no harm here: only invoice 5007 drops, and it has no known customer. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
+      "text": "This question tests relevance and completeness against an objective written in words, the way the chapter's checklist begins.\n\n- A data set is **relevant** if it is the population the procedure needs, with nothing extra.\n- It is **complete** if nothing that belongs in that population was left out.\n\nThe objective here is every invoice billed to an Illinois customer, whatever its status, so each `WHERE` condition must match that objective exactly. `c.State = 'IL'` does. `i.Status = 'Open'` does not: the objective sets no status condition, so this one can only remove rows that belong.\n\n| Invoice | Customer | Status | Belongs? | Returned? |\n|---:|---|---|---|---|\n| 5001 | Polar Inc. | Paid | Yes | No |\n| 5003 | Polar Inc. | Open | Yes | Yes |\n| 5006 | Kodiak Partners | Open | Yes | Yes |\n\nNothing returned is out of scope, so the data set is relevant. One invoice in scope is missing, so it is incomplete. That is why the answer is relevant; incomplete. The inner join could have been a completeness risk, but the only invoice it drops, 5007, belongs to no known customer, so it cannot be an Illinois invoice. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
       "followups": [
         "Why write the objective before reading the SQL?",
         "When would an inner join make this incomplete?",
         "What would the query return using a subquery with IN?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00280.mcq-explain-choices": 1,
-    "MCQ-ISC-00280.mcq-concept": 2,
+    "MCQ-ISC-00280.mcq-concept": 3,
     "MCQ-ISC-00280.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00617.mcq-concept.v2",
+      "id": "MCQ-BAR-00617.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Gaining control changes an investment into a business. So the old interest is treated as if sold at fair value and bought back.\n\nOn the date of control, the acquirer remeasures the previously held interest to fair value, with a gain or loss in earnings. Goodwill then uses consideration, NCI, and the old interest, all at fair value, less identifiable net assets.\n\nHere that is $1,180,000 - $1,000,000, after a $60,000 gain:\n\n```journal\nJul 1, Year 2\nDr. Investment in Cub Entertainment[a] 60,000\nCr. Gain on previously held interest[g] 60,000\n```\n\nSee [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
+      "text": "This question tests a business combination achieved in stages, or step acquisition.\n\nThe idea: Bear held 20% of Cub as an equity method investment before it bought control. Gaining control changes what Bear holds from an investment into a business, so the old interest is treated as if Bear sold it at fair value and bought it back. That is why it enters goodwill at fair value, not at its carrying amount.\n\nThe rule: on the date control is obtained, the acquirer remeasures its previously held interest to fair value and recognizes the difference from its carrying amount as a gain or loss in earnings. Goodwill then uses all three pieces at fair value: the consideration transferred, the NCI, and the previously held interest.\n\n| | Amount |\n|---|---:|\n| Cash paid for 60% | $720,000 |\n| Noncontrolling interest, 20%, at fair value | 230,000 |\n| Previously held 20%, at fair value | 230,000 |\n| Total | $1,180,000 |\n| Less: identifiable net assets | (1,000,000) |\n| Goodwill | $180,000 |\n\nThe remeasurement comes first:\n\n```journal\nJul 1, Year 2\nDr. Investment in Cub Entertainment[a] 60,000\nCr. Gain on previously held interest[g] 60,000\n```\n\nIn consolidation, the remeasured $230,000 investment is eliminated along with the other pieces. See [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
       "followups": [
         "What entry records the consolidation on July 1?",
         "How would IFRS measure the NCI here?",
         "What if Bear had bought the other 80% at once?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00617.mcq-steps.v1",
+      "id": "MCQ-BAR-00617.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remeasure the old interest.** $230,000 fair value - $170,000 carrying amount = $60,000 gain in earnings.\n2. **Measure the NCI at fair value.** $230,000, not 20% of the net assets and not Bear's per-share price.\n3. **Add the three pieces.** $720,000 + $230,000 + $230,000 = $1,180,000.\n4. **Subtract the identifiable net assets.** $1,180,000 - $1,000,000 = $180,000.\n\nThe answer is $180,000.\n\nOn the exam, check that the ownership pieces add to 100% (60% + 20% + 20%). If they do, each piece should be at fair value.",
+      "text": "1. **Previously held interest.** Gaining control is treated as if Bear sold its old 20% and bought it back, so that interest enters at its $230,000 fair value. The increase of $230,000 - $170,000 = $60,000 is a gain in earnings, not goodwill.\n2. **Noncontrolling interest.** U.S. GAAP measures the outsiders' 20% at its own fair value, $230,000.\n3. **Value of the whole company.** The three pieces cover 100% of Cub (60%, 20%, and 20%): $720,000 + $230,000 + $230,000 = $1,180,000.\n4. **Goodwill.** Subtract the identifiable net assets: $1,180,000 - $1,000,000 = **$180,000**.\n\nThe most common slip is to use the old interest's $170,000 carrying amount, which gives $120,000 and misses the gain. Another is to value the outsiders' shares at the price Bear paid, $240,000 for 20%, which gives $190,000. Bear's price includes a premium for control.",
       "followups": [
-        "How much of the goodwill belongs to the NCI?",
+        "How much of the goodwill belongs to the noncontrolling interest?",
         "What if the net assets were worth $1,200,000?",
-        "Is the $60,000 gain part of goodwill?"
+        "What if the old interest were worth only $150,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00617.mcq-explain-choices": 1,
-    "MCQ-BAR-00617.mcq-concept": 2,
-    "MCQ-BAR-00617.mcq-steps": 1
+    "MCQ-BAR-00617.mcq-concept": 3,
+    "MCQ-BAR-00617.mcq-steps": 2
   }
 }

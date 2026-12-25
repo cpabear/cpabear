@@ -3,45 +3,45 @@
   "hash": "cee657798842",
   "answers": [
     {
-      "id": "TBS-REG-00034.tbs-concept.v2",
+      "id": "TBS-REG-00034.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "How an activity or a casualty is taxed depends first on its character: business, hobby, or personal.\n\n- **Profit motive.** A profit in 3 of the 5 years ending with the current year creates a presumption that the activity is for profit. Without that presumption, all the facts decide.\n- **Not for profit.** Income is taxed as other income, but expenses beyond cost of goods sold are not deductible.\n- **Personal casualty gain.** Insurance above basis is a gain.\n- **Personal casualty loss.** Outside a declared disaster, it is allowed only against personal casualty gains. Each event has a $100 floor.\n- **Netting.** If gains exceed losses, all are capital gains and losses, with no 10%-of-AGI floor.\n\nCheck each sentence of Corinne's memo against these rules. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "text": "The tax law starts from why the taxpayer did something or owned something. A business may deduct its costs and losses. A pastime or personal property generally may not, but any income or gain from it is still taxed. Two sets of rules apply that idea here.\n\n**An activity that may be a hobby**\n\n- **Profit motive.** A profit in 3 of the 5 years ending with the current year creates a presumption that the activity is for profit. A 2-of-7 test applies only to activities with horses. Missing the presumption settles nothing by itself: all the facts are then weighed.\n- **If it is not for profit.** Gross income is taxed as other income. For a seller of goods, gross income is sales less the cost of the goods sold. Before 2018, other expenses could be itemized above a floor of 2% of AGI, but that category is now permanently gone.\n- **Other taxes and benefits.** Self-employment tax and the deduction for qualified business income both require a trade or business.\n\n**Personal casualties and thefts**\n\n- **Gain.** It is the insurance received less basis. The property's value does not enter it.\n- **Loss.** It is the smaller of basis or the decline in value, less insurance and less $100 for each event. Without a declared disaster, it is allowed only against personal casualty gains.\n- **Netting.** If the year's gains exceed its losses, all of them are treated as capital gains and losses, and the floor of 10% of AGI does not apply.\n\nFor Corinne, count the profit years, separate the cost of the pieces she sold from her other costs, and compare basis, value, and insurance for each claim. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
       "followups": [
-        "What factors show a profit motive?",
-        "How is a personal casualty loss measured?",
-        "Can a gain from insurance be deferred?"
+        "What factors show that an activity has a profit motive?",
+        "Can the IRS challenge an activity that meets the presumption?",
+        "Is a loss on selling a personal car deductible?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00034.tbs-steps.v1",
+      "id": "TBS-REG-00034.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Because the activity showed a profit in two.\"** Woodworking Activity Results shows profits only in 2022 and 2024, short of 3 of 5 years. Choose the revision saying it is not presumed for profit, and is treated as not for profit on the other facts.\n2. **\"You will report $10,300 of other income.\"** Sales minus cost of goods sold is $14,500 - $4,200 = $10,300. Keep the original text.\n3. **\"Your other expenses of $13,800.\"** Hobby expenses beyond cost of goods sold are not deductible at all. Choose \"are not deductible.\"\n4. **\"The $10,300 is also subject to self-employment tax.\"** A hobby is not a trade or business, so its income bears no self-employment tax. Delete the text.\n5. **\"The theft of your painting.\"** The gain is insurance minus basis: $9,500 - $3,000 = $6,500. The $100 floor reduces only losses. Keep the original text.\n6. **\"Because the collision did not occur.\"** The car loss can still offset the theft gain. Take the smaller of basis or the value decline, $17,500 - $9,000 = $8,500. Subtract insurance and the floor: $8,500 - $5,000 - $100 = $3,400. Choose the $3,400 revision.\n7. **\"Because your casualty gain exceeds.\"** The gain exceeds the loss by $6,500 - $3,400 = $3,100. Both assets were held over a year, so it is long-term capital gain, with no 10% floor. Keep the original text.",
+      "text": "1. **\"Because the activity showed a profit in two.\"** Woodworking Activity Results shows profits only in 2022 and 2024. The presumption needs 3 of the 5 years ending with 2026, so it fails. The 2-of-7 test is only for horses, and failing does not create a presumption the other way. The partner weighed the other facts and concluded that it is not for profit. Choose the revision that says it is **not presumed to be engaged in for profit** and will be treated that way on the other facts.\n2. **\"You will report $10,300 of other income.\"** A hobby that sells goods reports sales less the cost of the goods sold: $14,500 - $4,200 = $10,300. The lumber, hardware, and finishes reduce gross receipts, so they are not a deduction. **Keep the original text.**\n3. **\"Your other expenses of $13,800.\"** These are $6,900 + $2,700 + $1,900 + $2,300 = $13,800 of tools, booth fees, travel, and electricity. The itemized deduction the memo describes no longer exists, and nothing lets them offset the hobby's income or carry forward. Choose **\"are not deductible.\"**\n4. **\"The $10,300 is also subject to self-employment tax.\"** A hobby is not a trade or business, so its income bears no self-employment tax. For the same reason it is not qualified business income, so the other revisions fail too. **Delete the text.**\n5. **\"The theft of your painting.\"** Insurance Claim Summaries gives insurance of $9,500 and basis of $3,000, so the gain is $9,500 - $3,000 = $6,500. The $11,000 value does not measure it, and the $100 floor reduces only losses. Corinne will not replace the painting, so the gain is not deferred. **Keep the original text.**\n6. **\"Because the collision did not occur.\"** No disaster was declared, but the loss is still allowed against her personal casualty gain. The decline in value is $17,500 - $9,000 = $8,500, which is less than the $26,000 basis. The loss is $8,500 - $5,000 - $100 = $3,400. Choose the revision that ends in **$3,400**. The $20,900 version starts from basis, and the $3,500 version forgets the $100 floor.\n7. **\"Because your casualty gain exceeds.\"** The net gain is $6,500 - $3,400 = $3,100. Because gains exceed losses, both are treated as capital, and the 10% floor does not apply. The painting was bought in 2015 and the car in 2023, so both were held for more than a year and the result is long-term. **Keep the original text.**",
       "followups": [
-        "What if Corinne had profits in three of five years?",
-        "What rate applies to gain on a collectible?",
-        "What if the loss had exceeded the gain?"
+        "What if Corinne had shown a profit in 2025 too?",
+        "What could Corinne change to show a profit motive?",
+        "How would the $3,500 loss be treated if this were a business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00034.tbs-exhibits.v1",
+      "id": "TBS-REG-00034.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Woodworking Activity Results.** Count the profit years to test the first passage about the activity. Use 2026 sales and the expense detail for the passages on other income, expenses, and self-employment tax. Separate the cost of the pieces sold from the other costs. The paragraph below the tables gives the partner's conclusion on profit motive, which you should rely on.\n\n**Insurance Claim Summaries.** Check the theft and collision passages here. Use each claim's basis, values, and insurance, and note how the property was used, when it was bought, and whether a disaster was declared. Corinne's plan not to replace the painting bears on the theft gain. Wages matter only if an AGI limit applies.",
+      "text": "**Woodworking Activity Results.** This decides the four passages about furniture making.\n\n- **Results by year.** Count the profitable years in the five that end with 2026, and compare the count with the test for the presumption. The size of each profit or loss does not affect that count.\n- **2026 expenses in detail.** Divide the list in two: what went into the pieces sold, and everything else. The first group bears on the income the memo reports. The second is the memo's $13,800, so decide whether the law still allows any deduction for it.\n- **The paragraph under the tables.** It describes how Corinne runs the activity and ends with the engagement partner's conclusion. Take that conclusion as given. Use it for the passage on self-employment tax as well: ask whether an activity of that kind is a trade or business.\n\n**Insurance Claim Summaries.** This decides the three passages about the theft and the collision.\n\n- **Property and use.** Both items were personal, so the rules for business property do not apply. The purchase dates tell you how long each was held, which you need for the last passage.\n- **Declared disaster area.** The answer is the same for both claims. Decide what it does to a loss when there is also a personal casualty gain in the same year.\n- **Basis, values, and insurance.** For the theft, compare the insurance with one of the other amounts to find the gain. For the collision, work out the decline in value and compare it with basis before you subtract anything. Then see which floors the memo has applied or left out.\n- **The paragraph under the table.** Her plan for the painting bears on whether a gain could be deferred. Her $92,000 of wages would matter only for a floor based on AGI, so decide first whether that floor applies.",
       "followups": [
-        "When is an activity presumed to be for profit?",
-        "How is a casualty gain computed?",
-        "When is a personal casualty loss deductible?"
+        "Do hobby losses ever offset other income?",
+        "When can a gain from insurance be deferred?",
+        "What happens to a gain on selling personal-use property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00034.tbs-concept": 2,
-    "TBS-REG-00034.tbs-steps": 1,
-    "TBS-REG-00034.tbs-exhibits": 1
+    "TBS-REG-00034.tbs-concept": 3,
+    "TBS-REG-00034.tbs-steps": 2,
+    "TBS-REG-00034.tbs-exhibits": 2
   }
 }

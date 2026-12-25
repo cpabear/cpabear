@@ -3,45 +3,45 @@
   "hash": "8ba09ea26a45",
   "answers": [
     {
-      "id": "TBS-BAR-00068.tbs-concept.v2",
+      "id": "TBS-BAR-00068.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Research and development (R&D) costs are generally expensed, but what a cost buys and when it is used decide the treatment.\n\n- **Alternative future use.** Equipment and materials with other uses are assets, expensed as used. Those built or bought for one project only are expensed.\n- **Advances.** A nonrefundable payment for later R&D services stays an asset until the work is done.\n- **Asset purchase.** Acquired in-process R&D with no other use is expensed, after allocating cost by relative fair value.\n- **Exclusions.** Market testing, early production follow-through, and patent legal work are not R&D.\n- **Funding.** Money the company is presumed to repay, such as money from a related party, is a liability. The costs it pays for are still R&D expense.\n\nSolvane's costs and agreements each fall under one of these. See [Costs Included in R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-included-in-rd).",
+      "text": "R&D costs are expensed as incurred because nobody can say at the time whether the work will pay off. An item escapes that rule only if it is worth something apart from the project's success, or if the work it pays for has not been done yet.\n\n- **Alternative future use.** Equipment and materials that can serve other research or regular operations are assets. The part used up in the period, through depreciation or consumption, is R&D expense. An item that can serve only one project is expensed in full.\n- **Advances for services.** A nonrefundable payment for future trials is an asset until the trials are performed. The company has paid, but it has not yet received the research.\n- **Assets bought as a group.** When the group is not a business, the purchase is measured at cost, including legal fees. That cost is spread over the assets by relative fair value, and no goodwill arises. The share given to unfinished research is expensed unless the research has an alternative future use. In a business combination, it would be an indefinite-lived intangible asset.\n- **What is not R&D.** Engineering follow-through in early production, market testing, patent legal work, and general overhead not clearly related to research are left out, even when a project was charged for them.\n- **Funding from others.** The question is who bears the risk of failure. If the funders truly do, the company is performing a service for them. If repayment is required, or presumed, the money is a borrowing. A significant related party relationship creates that presumption even when the contract says otherwise. The company's costs stay R&D expense.\n\nFor Solvane, check what each item can be used for next, how much work was done by December 31, what the whole Ostlin purchase cost, and who stands behind Zennor. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
       "followups": [
-        "What counts as an alternative future use?",
-        "How does a business combination treat in-process R&D?",
-        "What if funders bear the risk that the project fails?"
+        "What other conditions create a presumption of repayment?",
+        "How is acquired in-process R&D tested for impairment?",
+        "When may patent application costs be capitalized?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00068.tbs-steps.v2",
+      "id": "TBS-BAR-00068.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Growth chambers and test rig (first table, B2, B3).** The chambers have future uses, so capitalize and depreciate them as R&D expense. The rig serves one project, so it is R&D expense in Year 2.\n2. **Ulverston advance (B4).** It is a nonrefundable payment for trials not yet run, so it is an asset, with R&D expense as the work is performed.\n3. **Ostlin research (B5).** It was bought outside a business combination and has no other use, so it is R&D expense in Year 2.\n4. **Zennor funding (B6).** The CEO controls Zennor, so repayment is presumed. It is a liability, and the costs remain R&D expense.\n5. **Market testing (B7).** It is about selling the coating, not developing it, so choose expense, but not as research and development.\n6. **Ostlin amounts (second table, B2, B3).** Total cost is $1,150,000 + $50,000 = $1,200,000. Split it by fair value, $1,200,000 for the research and $300,000 for the equipment. The research takes $1,200,000 × $1,200,000 ÷ $1,500,000 = $960,000, and the equipment takes the other $240,000. Six months of depreciation is $240,000 ÷ 4 × 6/12 = $30,000, which leaves the equipment at $210,000.\n7. **Advance asset (B4).** Take the $480,000 paid less the $160,000 of trials performed: $320,000.\n8. **Total R&D (B5).** Add salaries $1,180,000, nine months of chamber depreciation ($600,000 ÷ 5 × 9/12 = $90,000), rig $210,000, materials used $255,000, building costs $150,000, trials $160,000, research $960,000, and Ostlin depreciation $30,000: $3,035,000. Leave out general overhead, follow-through, market testing, and patent fees, which are not R&D. Zennor's funding does not reduce it.",
+      "text": "1. **Growth chambers (first table, B2).** The note under the cost table says that future research projects will use them too, so choose **Capitalize; depreciate over its useful life as R&D expense**.\n2. **Test rig (B3).** It has no use after this project, so choose **Research and development expense in Year 2**, for the full $210,000.\n3. **Ulverston advance (B4).** The payment is nonrefundable, but the trials were still to come. Choose **Asset; R&D expense as the work is performed**.\n4. **Ostlin research project (B5).** The assets are not a business, and the project has no alternative future use. Choose **Research and development expense in Year 2**.\n5. **Zennor's funding (B6).** The contract calls for repayment only on success, which looks as if Zennor bears the risk. But Solvane's chief executive controls Zennor, so repayment is presumed. Choose **Liability; the related costs remain R&D expense**.\n6. **Market testing (B7).** It supports selling, so choose **Expense, but not as research and development**.\n7. **In-process R&D (second table, B2).** The purchase cost $1,150,000 + $50,000 = $1,200,000, and the fair values total $300,000 + $1,200,000 = $1,500,000. The project's share is $1,200,000 × $1,200,000 ÷ $1,500,000 = **$960,000**. Using its fair value would expense more than its share of what Solvane paid.\n8. **Ostlin equipment (B3).** Its share is $1,200,000 × $300,000 ÷ $1,500,000 = $240,000. Six months of a four-year life is $240,000 ÷ 4 × 6/12 = $30,000, so it is carried at $240,000 - $30,000 = **$210,000**.\n9. **Advance still an asset (B4).** $480,000 - $160,000 of trials performed = **$320,000**.\n10. **Total R&D (B5).** The chambers were bought April 1, so they add nine months: $600,000 ÷ 5 × 9/12 = $90,000. Only the materials used count.\n\n    | Item | R&D expense |\n    |---|---:|\n    | Salaries | $1,180,000 |\n    | Growth chamber depreciation | 90,000 |\n    | Test rig | 210,000 |\n    | Materials used | 255,000 |\n    | Laboratory building | 150,000 |\n    | Ulverston trials performed | 160,000 |\n    | Ostlin project | 960,000 |\n    | Ostlin equipment depreciation | 30,000 |\n    | **Total** | **$3,035,000** |\n\n    General overhead, follow-through, market testing, and patent fees are not R&D. Zennor's money does not reduce the total, because a borrowing is not a recovery of cost.",
       "followups": [
-        "Why is only the used material expensed?",
-        "Why allocate the Ostlin price by relative fair value?",
-        "How would an unrelated funder change the accounting?"
+        "What entry records the Ostlin purchase?",
+        "What if an unrelated investor had provided the funding?",
+        "What if Ostlin's assets had been a business?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00068.tbs-exhibits.v1",
+      "id": "TBS-BAR-00068.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Seed Coating Program Costs.** Each line must be sorted as R&D, an asset, or another expense. The notes below say how much material was used, when the growth chambers were bought, and their future use. These matter for the Year 2 total.\n\n**Agreements.** For Ulverston, compare the advance with the work performed. For Ostlin, use the purchase price, the legal fees, the fair values, the equipment's life, and the date it was bought. For Zennor, note the repayment terms and who controls the funder. Decide what each does to the expense and the balance sheet.",
+      "text": "**Seed Coating Program Costs.** This gives most of the pieces of total R&D expense and three rows of the first table.\n\n- **Salaries and laboratory building.** Check that each is tied to research alone.\n- **Growth chambers and test rig.** Compare what each can be used for once this project ends. For the chambers, the purchase date and the life matter as well.\n- **Laboratory materials.** Two amounts are given, bought and used. The note says what will happen to the rest.\n- **General corporate overhead.** It was allocated to the program, but decide whether it is clearly related to research.\n- **Follow-through, market testing, and legal fees.** Ask what each activity is for: finding out something new, starting production, selling, or protecting a right.\n\n**Agreements.** This covers the other three rows of the first table and three of the four amounts in the second.\n\n- **Ulverston.** Compare what was paid with what had been performed by December 31. The September 1 date alone does not tell you how much of the advance has been used.\n- **Ostlin.** Start with whether the assets are a business. Then work out the full cost of the purchase, which is more than the cash price, and share it using the fair values. The equipment's life and the July 1 date give its depreciation, and its use in the program tells you where that depreciation goes. The purchase brings the program two separate costs.\n- **Zennor.** Read the repayment term first, then the last sentence about who controls the fund. Decide whether the second fact changes what the first one seems to say, and whether the money has any place in the R&D total. The February 1 date changes no answer.",
       "followups": [
-        "Which costs does R&D include?",
-        "How are nonrefundable advances for research accounted for?",
-        "What is the difference between research and market testing?"
+        "Why do legal fees count in an asset acquisition's cost?",
+        "Who bears the risk in a true contract to perform research?",
+        "What must a company disclose about its R&D costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00068.tbs-concept": 2,
-    "TBS-BAR-00068.tbs-steps": 2,
-    "TBS-BAR-00068.tbs-exhibits": 1
+    "TBS-BAR-00068.tbs-concept": 3,
+    "TBS-BAR-00068.tbs-steps": 3,
+    "TBS-BAR-00068.tbs-exhibits": 2
   }
 }

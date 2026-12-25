@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00276.mcq-concept.v2",
+      "id": "MCQ-FAR-00276.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An investor's excess over book value is expensed as the investee uses up the related asset:\n\n| Asset | Treatment of the excess |\n|---|---|\n| Inventory | Expensed as the investee sells it, usually in the first year |\n| Depreciable assets | Amortized over the remaining useful life |\n| Land | Not amortized |\n| Goodwill | Not amortized |\n\nBear's inventory share is 40% × $100,000 = $40,000, all expensed in Year 2. The land and goodwill pieces stay. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
+      "text": "This question tests how an investor treats the excess it paid over book value when the excess relates to different kinds of assets.\n\nThe excess sits inside the investment account, but it affects income as the underlying assets are used up. Polar's own income statement is based on carrying amounts, so it does not reflect the extra value Bear paid for. Bear adjusts its equity in earnings as Polar uses up each asset:\n\n| Asset | Treatment of the excess |\n|---|---|\n| Inventory | Expensed as the investee sells it, usually in the first year |\n| Depreciable assets | Amortized over the remaining useful life |\n| Land | Not amortized |\n| Goodwill | Not amortized |\n\nFor Bear:\n\n| Component | Amount | Expensed in Year 2 |\n|---|---:|---:|\n| Cost | $1,000,000 | |\n| Share of book value (40% × $2,000,000) | (800,000) | |\n| Total excess | $200,000 | |\n| Inventory (40% × $100,000) | 40,000 | $40,000 |\n| Land (40% × $250,000) | 100,000 | 0 |\n| Goodwill (the remainder) | 60,000 | 0 |\n\nPolar sold all the inventory in Year 2, so the whole $40,000 is expensed this year:\n\n```journal\nDec 31, Year 2\nDr. Equity in earnings of investee[r] 40,000\nCr. Investment in Polar[a] 40,000\n```\n\nEquity in earnings is 40% × $300,000 - $40,000 = $80,000. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
       "followups": [
         "How would a building excess be handled?",
         "Is the goodwill inside the investment tested for impairment?",
-        "Why is the whole inventory excess expensed in Year 2?"
+        "What is Bear's investment in Polar at December 31, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00276.mcq-steps.v2",
+      "id": "MCQ-FAR-00276.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Share of income.** 40% × $300,000 = $120,000.\n2. **Share of inventory excess.** 40% × $100,000 = $40,000, expensed because the goods were sold.\n3. **Net them.** $120,000 - $40,000 = **$80,000**.\n\nThe land excess is not amortized, and dividends reduce only the investment.",
+      "text": "1. **Find Bear's share of book value.** 40% × $2,000,000 = $800,000.\n2. **Find the excess.** $1,000,000 - $800,000 = $200,000.\n3. **Allocate it.** Inventory: 40% × $100,000 = $40,000. Land: 40% × $250,000 = $100,000. Goodwill: $200,000 - $40,000 - $100,000 = $60,000.\n4. **Decide what is expensed in Year 2.** Polar sold all the inventory, so the $40,000 is expensed. Land and goodwill are not amortized.\n5. **Take Bear's share of net income.** 40% × $300,000 = $120,000.\n6. **Subtract the expensed excess.** $120,000 - $40,000 = $80,000.\n\nEquity in earnings is $80,000. Bear's 40% × $80,000 = $32,000 share of the dividends reduces the investment, not income.\n\nOn the exam, excess allocated to land and goodwill is not amortized, so it never reduces equity in earnings. Only the excess on assets the investee uses up, such as inventory and equipment, does.",
       "followups": [
         "What is Bear's investment balance at December 31, Year 2?",
         "How would an equipment excess change Year 2's amount?",
         "Where does the goodwill appear on Bear's balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00276.mcq-explain-choices": 1,
-    "MCQ-FAR-00276.mcq-concept": 2,
-    "MCQ-FAR-00276.mcq-steps": 2
+    "MCQ-FAR-00276.mcq-concept": 4,
+    "MCQ-FAR-00276.mcq-steps": 3
   }
 }

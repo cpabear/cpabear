@@ -3,33 +3,33 @@
   "hash": "f8987bdcb57c",
   "answers": [
     {
-      "id": "MCQ-ISC-00310.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00310.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a control gap, because the restriction was never set up in the system. The system does not enforce the narrative's control.\n\n**A control gap, because the restriction was never set up in the system.** This is the answer. The clerk's role can add employees, so nothing stops it. A documented control never put in place is a deficiency in design.\n\n**A deviation, because the clerk's role does not match the documented policy.** A deviation is a well-designed control not performed as designed. No one skipped anything; the restriction was never configured.\n\n**A documentation update, because no unauthorized employee was ever added.** That fits an acceptable change with the risk covered, which this is not.\n\n**No difference, because the clerk has not used the access to add employees.** The gap exists whether or not the access is used. The clerk enters hours and runs payroll, so a ghost employee could be added and paid.",
+      "text": "The answer is a control gap, because the restriction was never set up in the system. The narrative describes a control, HR alone adding employees, that the system does not enforce, so there is nothing for anyone to perform.\n\n**A control gap, because the restriction was never set up in the system.** This is the answer. Two questions sort a difference: does it affect a control, and would the control as documented address the risk if people performed it? Limiting additions to HR is a control, but it exists only in the narrative. The access listing shows the payroll clerk's role can add employees, so nothing stops her. A documented control that was never put in place is a deficiency in design.\n\n**A deviation, because the clerk's role does not match the documented policy.** A deviation is a well-designed control that is not performed, or not performed as designed, such as an approval skipped while a manager is away. No one skipped anything here. The restriction was never configured, so the problem lies in the design, not in how people carried it out.\n\n**A documentation update, because no unauthorized employee was ever added.** A documentation update fits a process that changed for an acceptable reason while the risk stays covered. The risk of a fictitious employee is not covered at all, so rewriting the narrative to match the system would only describe the weakness.\n\n**No difference, because the clerk has not used the access to add employees.** The difference lies between the documented control and the system as it is set up, and it exists whether or not anyone has used the access. Because the same clerk enters hours and runs payroll, she could add a ghost employee and pay it.\n\nThe clean change log, showing that HR added every new employee, is there to distract. It matters for deciding what to test, but it does not close the gap. The fix is to remove the add-employee right from the payroll role and have someone independent review the employee master change log.",
       "followups": [
         "Would an independent review of the change log compensate here?",
         "When would the same finding be called a deviation?",
         "Why is unused access still a risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00310.mcq-concept.v3",
+      "id": "MCQ-ISC-00310.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Sort a difference with two questions. Does it affect a control? If so, would the documented control address the risk if people performed it?\n\n| Classification | Test |\n|---|---|\n| Documentation update | The process changed for an acceptable reason, and the risk is still covered |\n| Inefficiency | A step that adds cost or delay but no control |\n| Control gap | No control addresses the risk: none was designed, the documented one was never put in place, or it would fail even if performed perfectly |\n| Deviation | A well-designed control is not performed, or not as designed |\n\nA control gap is a design failure; a deviation is an operating failure.\n\nPanda's restriction was never set up, so it is a control gap, though the change log shows no misuse yet.\n\nSee [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "text": "This question tests how a walkthrough classifies a difference between the documented process and the process as it really runs.\n\nNot every difference is a problem, and problems differ in kind. The chapter sorts them with two questions. Does the difference affect a control, a step that prevents or detects an error or fraud? If it does, would the control as documented address the risk if people performed it?\n\n| Classification | Test |\n|---|---|\n| Documentation update | The process changed for an acceptable reason, and the risk is still covered |\n| Inefficiency | A step that adds cost or delay but no control |\n| Control gap | No control addresses the risk: none was designed, the documented one was never put in place, or it would fail even if performed perfectly |\n| Deviation | A well-designed control is not performed, or not as designed |\n\nA control gap is a deficiency in design, and a deviation is a failure in operation. The test that separates them is whether there is a working control for someone to perform.\n\nAt Panda Industries, the narrative says only HR can add employees, but the system lets the payroll clerk's role do it too. The documented restriction was never set up, so there is nothing to perform: a control gap. The clean change log tells the auditor the gap has not been used, which shapes what to test, but the risk remains, because a clerk who can add employees, enter hours, and run payroll could create and pay a ghost employee. See [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
       "followups": [
         "Can one difference be both a deviation and a control gap?",
         "How does a compensating control change the severity?",
         "What would the auditor test after finding this gap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00310.mcq-explain-choices": 3,
-    "MCQ-ISC-00310.mcq-concept": 3,
+    "MCQ-ISC-00310.mcq-explain-choices": 4,
+    "MCQ-ISC-00310.mcq-concept": 4,
     "MCQ-ISC-00310.mcq-remember": 2
   }
 }

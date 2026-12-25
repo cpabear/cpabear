@@ -3,45 +3,45 @@
   "hash": "bc5c339bc3f6",
   "answers": [
     {
-      "id": "TBS-FAR-00018.tbs-concept.v2",
+      "id": "TBS-FAR-00018.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Accrual accounting records revenue when it is earned and expenses when they are incurred, whenever the cash moves.\n\n- **Revenue.** Start with collections, then adjust for changes in receivables and customer advances. Add back written-off accounts, which were billed but never collected.\n- **Expenses.** Start with cash paid, then adjust for changes in payables, accruals, prepayments, and supplies on hand.\n- **Noncash items.** Record depreciation, credit losses, and interest that has built up unpaid.\n- **Items outside income.** Borrowing is a liability, and distributions to owners reduce equity.\n\nEach year-end balance here converts one of the studio's cash figures. See [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
+      "text": "Cash records show when money moved. An accrual income statement shows when revenue was earned and costs were used up. Converting one to the other means correcting each cash figure for amounts that belong to another year.\n\n- **Revenue.** Start with collections. Add a rise in receivables, which is work billed but not yet paid for. Subtract a rise in customer advances, which is cash for work not yet done. Falls work the other way. Accounts written off need their own step: they were revenue when billed, but they never became cash, and they are gone from ending receivables.\n- **Credit loss expense.** This is what brings the allowance to its required ending balance. It covers the year's write-offs and any change in the allowance.\n- **Expenses paid in cash.** Start with the payments. Add a rise in what is still owed, and subtract a rise in what was paid ahead. For supplies, find purchases first, then adjust for the change in supplies on hand.\n- **Costs with no payment this year.** Depreciation spreads the cost of equipment over its life, from the date it is put to use. Interest builds up with time, whether or not it is due.\n- **Cash that is not income.** Borrowing creates a liability, buying equipment creates an asset, and distributions to owners reduce equity.\n\nFor the studio, match each cash line with the year-end balances that belong to it, and check whether the balance went up or down. See [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
       "followups": [
-        "Why do ending retainers reduce revenue?",
-        "How does the modified cash basis differ from the cash basis?",
-        "How do you convert supplier payments into expense?"
+        "What does the modified cash basis change?",
+        "How do you convert only net income to accrual?",
+        "How is cost of goods sold found from supplier payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00018.tbs-steps.v2",
+      "id": "TBS-FAR-00018.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Revenue (B2).** Start with the $1,284,000 collected. Add the rise in receivables, $118,000 - $96,000 = $22,000, and the $9,000 written off, because both were billed but not collected. Add the drop in retainers, $22,000 - $15,000 = $7,000, because that is work done this year for cash collected earlier. The total is $1,284,000 + $22,000 + $9,000 + $7,000 = $1,322,000.\n2. **Credit losses (B3).** The expense covers the $9,000 of write-offs and also the rise in the allowance, $7,500 - $6,000 = $1,500, so it is $9,000 + $1,500 = $10,500.\n3. **Supplies (B4).** Purchases are payments plus the payables increase, $96,000 + $3,500 = $99,500. Add the drop in supplies on hand: $99,500 + $2,000 = $101,500.\n4. **Salaries (B5).** Accrued salaries rose by $3,000, which is expense not yet paid, so add it to cash paid: $612,000 + $3,000 = $615,000.\n5. **Rent (B6).** Prepaid rent rose by $1,000, which is cash paid for a later year, so subtract it: $85,500 - $1,000 = $84,500.\n6. **Depreciation (B7).** New equipment gets nine months, $90,000 ÷ 5 × 9 ÷ 12 = $13,500. Adding the older $30,000 gives $43,500.\n7. **Interest (B8).** The loan ran for six months of Year 2, so that interest is expense even though none was paid: $150,000 × 8% × 6 ÷ 12 = $6,000.\n8. **Net income (B9).** Revenue less the six expenses is $1,322,000 - $10,500 - $101,500 - $615,000 - $84,500 - $43,500 - $6,000 = $461,000. Loan proceeds and distributions are not included.",
+      "text": "1. **Design fee revenue (B2).** Start with the $1,284,000 collected. From the Year-End Balances, add the rise in gross receivables, $118,000 - $96,000 = $22,000. Add the $9,000 written off, which was billed but is no longer in receivables. Add the fall in retainers, $22,000 - $15,000 = $7,000, because that work was done this year for cash collected earlier: $1,284,000 + $22,000 + $9,000 + $7,000 = **$1,322,000**. The loan proceeds are not revenue.\n2. **Credit loss expense (B3).** The expense has to cover the write-offs and raise the allowance to its ending balance: $9,000 + ($7,500 - $6,000) = **$10,500**. The write-offs alone are not the expense.\n3. **Supplies expense (B4).** Take two steps. Purchases are payments plus the rise in payables: $96,000 + $11,500 - $8,000 = $99,500. Supplies used are what was on hand, plus purchases, less what is left: $14,000 + $99,500 - $12,000 = **$101,500**.\n4. **Salaries and wages (B5).** Accrued pay at the end belongs to this year, and accrued pay at the start belonged to last year: $612,000 + $21,000 - $18,000 = **$615,000**.\n5. **Rent (B6).** Prepaid rent at the start was used this year, and prepaid rent at the end is for next year: $85,500 + $14,000 - $15,000 = **$84,500**. The signs are the reverse of those for accrued pay, because a prepayment is an asset.\n6. **Depreciation (B7).** The $90,000 of equipment is an asset, not an expense. It was in use from April 1, so take nine months: $90,000 ÷ 5 × 9/12 = $13,500. Add the older equipment: $13,500 + $30,000 = **$43,500**.\n7. **Interest (B8).** The first interest payment is not due until June 30, Year 3, but six months of interest built up in Year 2: $150,000 × 8% × 6/12 = **$6,000**.\n8. **Net income (B9).** Take the six expenses from revenue: $1,322,000 - $10,500 - $101,500 - $615,000 - $84,500 - $43,500 - $6,000 = **$461,000**. The $200,000 distributed to members reduces their equity, not income. The $350,500 excess of receipts over disbursements is not income either, since it includes the loan and leaves out everything above that did not move cash.",
       "followups": [
-        "What entry records the Year 2 write-offs?",
-        "Why are distributions left out of net income?",
-        "Why is the equipment purchase not an expense?"
+        "What would modified cash basis income be?",
+        "What entry records the Year 2 credit loss expense?",
+        "How would members' equity convert to the accrual basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00018.tbs-exhibits.v1",
+      "id": "TBS-FAR-00018.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Cash Receipts and Disbursements.** These are the cash starting points for revenue, supplies, salaries, and rent. For the loan proceeds, the equipment purchase, and the distributions, decide whether each belongs in income at all. The totals are not needed.\n\n**Year-End Balances.** Use the change between the two dates to convert each cash figure. Receivables and retainers adjust revenue, the allowance drives credit loss expense, and payables with supplies on hand give supplies expense. Accrued salaries and prepaid rent adjust their own rows.\n\n**Additional Information.** Use the write-offs for revenue and credit losses, the equipment details for depreciation, and the loan's date and rate for interest, noting when it is payable. You can skip the tax return method and the project count.",
+      "text": "**Cash Receipts and Disbursements.** Each line is either a starting point for the income statement or something to leave out of it.\n\n- **Collections, salaries, supplies, and rent.** These are the starting figures for four rows of the table. None is the accrual amount yet.\n- **Bank loan, plotter and workstations, and distributions.** Ask of each whether it is revenue, an expense, or a change in an asset, a liability, or equity. The dates of the loan and the purchase matter for later rows.\n- **Totals.** They mix all of these together, so they are not needed.\n\n**Year-End Balances.** Each line belongs to one row of the table, or to two. Use the change from one year-end to the next, and decide the direction of the adjustment from what the balance means.\n\n- **Receivables and retainers.** Both adjust revenue. The receivables are gross, before the allowance, which matters when accounts are written off.\n- **Allowance.** It belongs with credit loss expense, not with revenue.\n- **Payables and supplies on hand.** Both adjust supplies expense, one for what was bought and the other for what was used.\n- **Accrued salaries and prepaid rent.** One is a liability and the other an asset, so think about whether they adjust in the same direction.\n\n**Additional Information.** This supplies what neither schedule shows.\n\n- **Accounts written off.** Consider both rows that this amount affects.\n- **Depreciation.** It gives the older equipment's amount outright. For the new equipment, use the cost, the life, and the date it was bought.\n- **Bank loan.** Count the months the loan was outstanding in Year 2, and decide whether the date interest is payable matters.\n- **The last note.** The tax return's method and the number of projects change no answer.",
       "followups": [
-        "How is accrual revenue computed from cash collections?",
-        "When is interest expense recorded on the accrual basis?",
-        "How does a prepaid balance change expense?"
+        "What are customer advances on the balance sheet?",
+        "How do you find purchases from payments to suppliers?",
+        "How does equipment appear under the pure cash basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00018.tbs-concept": 2,
-    "TBS-FAR-00018.tbs-steps": 2,
-    "TBS-FAR-00018.tbs-exhibits": 1
+    "TBS-FAR-00018.tbs-concept": 3,
+    "TBS-FAR-00018.tbs-steps": 3,
+    "TBS-FAR-00018.tbs-exhibits": 2
   }
 }

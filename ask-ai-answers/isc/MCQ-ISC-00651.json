@@ -3,33 +3,33 @@
   "hash": "c2e58d61170a",
   "answers": [
     {
-      "id": "MCQ-ISC-00651.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00651.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to treat the move as a risk and test controls before and after it. A significant change during the period raises the risk for the controls it touched.\n\n**Test the controls only after the move, on the current platform.** This leaves the first seven months of Year 2 without evidence.\n\n**Rely on management's statement that the controls did not change.** This is inquiry, which is never enough on its own.\n\n**Plan the same tests as last year, since the controls are unchanged.** A significant change calls for more testing, and Year 1 results cannot reduce it.\n\n**Treat the move as a risk and test controls before and after it.** This is the answer. Samples from both sides of August also check management's claim.",
+      "text": "The answer is to treat the move as a risk and test controls before and after it. A significant change to the system during the period is one of the matters the service auditor considers in assessing risk, and it raises the risk for the controls it touched.\n\n**Test the controls only after the move, on the current platform.** A Type 2 opinion covers the whole of Year 2. Testing only after August would leave the first seven months without evidence.\n\n**Rely on management's statement that the controls did not change.** Management's statement is inquiry, and inquiry alone is never enough: it must be combined with inspection, observation, or reperformance. A platform move is exactly when controls that are \"the same\" on paper may work differently in practice.\n\n**Plan the same tests as last year, since the controls are unchanged.** Risk assessment drives the nature, timing, and extent of testing each year. A significant change during Year 2 calls for more testing, not the same amount, and the Year 1 report's clean results cannot reduce Year 2 testing.\n\n**Treat the move as a risk and test controls before and after it.** This is the answer. The service auditor plans more extensive tests of the database's access and change controls, with samples drawn from both sides of August. Those tests also corroborate, or contradict, management's statement that the controls stayed the same.\n\nThe clean Year 1 report is a distractor. Problems reported in prior SOC reports are among the matters the service auditor considers in assessing risk, but a clean history does not offset a significant change this year.",
       "followups": [
         "Can internal audit's work reduce the testing around the move?",
         "Which criterion covers management's own assessment of significant changes?",
         "What if the access controls had actually changed at the move?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00651.mcq-concept.v2",
+      "id": "MCQ-ISC-00651.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Testing effort goes where the risk is. A platform move can shift settings, permissions, and change procedures even if management means to keep them the same.\n\nThe assessed risks drive the nature, timing, and extent of testing. Significant changes during the period are one factor the service auditor considers. Others include complexity and reliance on IT, problems in prior SOC reports, internal audit work, and fraud risk.\n\nInquiry alone is never enough, and earlier examinations cannot reduce current testing. So the clean Year 1 report does not offset the August move. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
+      "text": "This question tests how the service auditor's risk assessment shapes the testing plan.\n\nThe idea: testing effort goes where the risk is. When a service organization moves a database to a new platform, settings, permissions, and change procedures can break or shift even if management means to keep them the same. That raises the risk that the controls over the database did not work throughout the year.\n\nThe rule: the service auditor obtains an understanding of the system and its environment and assesses the risks that the description is not presented as required and that controls were not suitably designed or did not operate effectively. Those risks drive the nature, timing, and extent of testing. Among the matters it considers:\n\n- how complex the system is and how much it relies on IT and automated controls;\n- significant changes to the system or controls during the period;\n- deviations and other problems reported in prior SOC reports;\n- the work of the internal audit function; and\n- fraud risk.\n\nTwo testing rules apply too: inquiry alone is never enough, and evidence from prior examinations cannot reduce current testing.\n\nApplied to Bear Co.: the August move is a significant change, so the risk is higher for the access and change controls over the payroll database. The service auditor plans more extensive tests of those controls, covering the months before and after the move. Management's statement that the controls stayed the same is inquiry to be corroborated, and the clean Year 1 report does not reduce the Year 2 work. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
       "followups": [
         "How does fraud risk enter the service auditor's assessment?",
         "What does the service auditor take from prior SOC reports?",
         "How does system complexity affect the testing plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00651.mcq-explain-choices": 2,
-    "MCQ-ISC-00651.mcq-concept": 2,
+    "MCQ-ISC-00651.mcq-explain-choices": 3,
+    "MCQ-ISC-00651.mcq-concept": 3,
     "MCQ-ISC-00651.mcq-remember": 1
   }
 }

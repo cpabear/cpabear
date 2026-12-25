@@ -3,33 +3,33 @@
   "hash": "89cc7a1d9b6f",
   "answers": [
     {
-      "id": "MCQ-ISC-00439.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00439.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is SIM swapping. The controller's phone lost service while still in her hand, the usual sign her number had moved to the attacker's SIM card.\n\n**Session hijacking.** This steals the token of a session already under way. This attacker signed in from scratch with a new code.\n\n**SIM swapping.** This is the answer. The attacker persuades the carrier to move the victim's number to a new SIM card. The attacker then receives her texts, including the bank's login code.\n\n**Shoulder surfing.** Watching could reveal a password, which the attacker already had. It cannot deliver a new code or cut off her service.\n\n**Smishing.** This tricks a victim by text into giving something up. She acted on no text; the genuine code just went to the wrong phone.",
+      "text": "The answer is SIM swapping. The controller's phone suddenly lost service while it was still in her hand, the usual sign that her number had been moved to a SIM card the attacker controlled, so the login code went to the attacker.\n\n**Session hijacking.** Session hijacking steals or predicts the token of a session already under way, so the attacker can act as the logged-in user without signing in. This attacker signed in from scratch, with her password and a newly sent login code.\n\n**SIM swapping.** This is the answer. In a SIM swap, the attacker persuades the mobile carrier to move the victim's phone number to a new SIM card, often using personal details gathered beforehand. The victim's phone loses service, and the attacker starts receiving her calls and text messages, including the login code the bank sent.\n\n**Shoulder surfing.** Watching the controller type might reveal her password, but the attacker already had the password from the earlier breach. Shoulder surfing cannot deliver a new login code to the attacker or cut off her phone's service.\n\n**Smishing.** Smishing is phishing by text message: it tricks the victim into giving something up. The controller did not reply to or act on any text. The text with the code was genuine; it simply went to the wrong phone.\n\nThe password exposed in an earlier breach explains how the attacker had the first factor; the SIM swap supplied the second. That is why text-message codes are weaker than they look. Codes from an authenticator app or a hardware security key are not tied to the phone number, and asking the carrier to require a PIN before moving the number also helps.",
       "followups": [
         "Why are authenticator apps safer than text-message codes?",
         "How can a carrier PIN stop a SIM swap?",
         "What other mobile device attacks does the chapter list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00439.mcq-concept.v2",
+      "id": "MCQ-ISC-00439.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A texted login code goes to whichever SIM card the carrier has assigned to the phone number. In a **SIM swap**, the attacker persuades the carrier to move the victim's number to the attacker's SIM, often using personal details gathered beforehand. The victim's calls and texts then go to the attacker.\n\nThe usual sign is a phone that loses service while still in the owner's hand. The defenses are:\n\n- Send login codes through an authenticator app or a hardware security key, which are not tied to the phone number.\n- Ask the carrier to require a PIN before moving the number.\n\nAt Bear, the password came from the earlier breach, and the code came through the moved number.\n\nSee [Web Application and Mobile Device Attacks](/isc/security/threats-and-attacks#web-application-and-mobile-device-attacks).",
+      "text": "This question tests SIM swapping, an attack on the phone number rather than the phone.\n\nMany organizations send login codes by text message as a second factor. The code goes to a phone number, and the number belongs to whatever SIM card the mobile carrier has assigned it to. In a SIM swap, the attacker persuades the carrier to move the victim's number to a new SIM card the attacker controls, often using personal details gathered beforehand. From that moment, the victim's calls and texts, login codes included, go to the attacker.\n\nThe usual sign is a phone that suddenly loses mobile service while it is still in the owner's hand. The defenses are:\n\n- Send login codes through an authenticator app or a hardware security key, which are not tied to the phone number.\n- Ask the carrier to require a PIN before moving the number.\n\nAt Bear, the controller's password was already exposed in a breach at another website. Her phone, which never left her possession, lost service, and within the hour someone signed in with her password and a code sent by text to her number. The password came from the breach; the code came from the moved number. Nothing suggests a hijacked session, a watcher at her desk, or a text she answered, so SIM swapping is what let the attacker receive the login code. The case shows why a stolen password plus text-message codes is weaker protection than it looks. See [Web Application and Mobile Device Attacks](/isc/security/threats-and-attacks#web-application-and-mobile-device-attacks).",
       "followups": [
         "How does session hijacking differ from this attack?",
         "What makes unsecured Wi-Fi a mobile risk?",
         "Why do attackers gather personal details before a SIM swap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00439.mcq-explain-choices": 2,
-    "MCQ-ISC-00439.mcq-concept": 2,
+    "MCQ-ISC-00439.mcq-explain-choices": 3,
+    "MCQ-ISC-00439.mcq-concept": 3,
     "MCQ-ISC-00439.mcq-remember": 1
   }
 }

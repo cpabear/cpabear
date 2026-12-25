@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00565.mcq-concept.v2",
+      "id": "MCQ-FAR-00565.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The **lease term** is:\n\n- the noncancelable period,\n- plus extension periods the lessee is reasonably certain to take,\n- plus periods after a termination option it is reasonably certain **not** to use.\n\nA termination penalty is a lease payment only if the term assumes the lessee terminates.\n\nPolar expects to stay, so the term is six years with no penalty. See [Lease Term](/far/special-topics-and-transactions/lease-accounting#lease-term).",
+      "text": "This question tests how an option to terminate affects the lease term and the lease payments. The lease term is meant to reflect how long the lessee expects to use the asset, so it looks past the contract's exit points to what the lessee is likely to do.\n\nThe lease term is:\n\n- the noncancelable period,\n- plus periods covered by an option to extend that the lessee is reasonably certain to exercise,\n- plus periods covered by an option to terminate that the lessee is reasonably certain **not** to exercise.\n\nA termination penalty is a lease payment only if the lease term reflects the lessee exercising the termination option. The term and the payments must tell the same story.\n\n| Polar's expectation | Lease term | Penalty a lease payment? | Liability |\n|---|---|---|--:|\n| Reasonably certain not to terminate (the facts) | 6 years | No | $60,000 × 4.766540 = $285,992 |\n| Expects to terminate after Year 4 | 4 years | Yes | $60,000 × 3.387211 + $20,000 × 0.762895 = $218,491 |\n\nPolar is reasonably certain not to terminate, so the term is six years, the penalty stays out, and the lease liability is $285,992. See [Lease Term](/far/special-topics-and-transactions/lease-accounting#lease-term).",
       "followups": [
         "How is a purchase option treated in the lease payments?",
         "What is the lease liability at the end of Year 1?",
         "Could a lease with a termination option be short-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00565.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00565.mcq-explain-choices": 1,
-    "MCQ-FAR-00565.mcq-concept": 2,
+    "MCQ-FAR-00565.mcq-concept": 3,
     "MCQ-FAR-00565.mcq-steps": 1
   }
 }

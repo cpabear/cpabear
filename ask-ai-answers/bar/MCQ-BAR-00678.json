@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00678.mcq-concept.v2",
+      "id": "MCQ-BAR-00678.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Comprehensive income should count each exchange gain only once. Grizzly Deutschland's translation gains went to OCI as they arose. On the sale, they move into the gain in net income.\n\nSo when the whole investment is sold, the entire CTA leaves AOCI and goes to net income. OCI shows a reclassification adjustment for the same amount, which takes it back out of OCI. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "text": "This question tests the reclassification adjustment that accompanies a release of the CTA.\n\nThe idea: comprehensive income should count each exchange gain once. Grizzly Deutschland's translation gains were reported in OCI in the years they arose, $50,000 before Year 3 and $10,000 during it. When Bear sells the subsidiary, those gains become part of the gain on the sale in net income. Unless OCI takes them back out in the same year, they would be counted again.\n\nThe rule: on the sale of the entire investment, the whole CTA is removed from AOCI and reported in net income as part of the gain or loss, and OCI shows a reclassification adjustment of the same amount.\n\n```journal\nDec 31, Year 3\nDr. Cash[a] 900,000\nDr. AOCI (Translation Adjustment)[e] 60,000\nCr. Net Assets of Grizzly Deutschland GmbH[a] 870,000\nCr. Gain on Sale of Grizzly Deutschland GmbH[g] 90,000\n```\n\n| Year 3 OCI from Grizzly Deutschland | Amount |\n|---|--:|\n| Translation gain arising during the year | $10,000 |\n| Reclassification adjustment: CTA released into the gain on the sale | (60,000) |\n| Net other comprehensive loss | ($50,000) |\n\nThe sale's effect on Year 3 comprehensive income is the $90,000 gain in net income less the $60,000 reclassification, or $30,000, which is just the excess of the price over the carrying amount. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
       "followups": [
         "Where is the reclassification adjustment presented?",
         "What if Bear sold only 30% and kept control?",
         "How does a debit CTA change the gain on sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00678.mcq-steps.v1",
+      "id": "MCQ-BAR-00678.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the CTA at the sale date.** $50,000 opening credit + $10,000 Year 3 gain = $60,000 credit.\n2. **Record the gain in net income.** $900,000 - $870,000 + $60,000 = $90,000 gain, with the whole CTA released into it.\n3. **Start Year 3 OCI with the year's adjustment.** A $10,000 translation gain.\n4. **Subtract the reclassification adjustment.** The whole $60,000 released: $10,000 - $60,000 = -$50,000.\n\nThe answer is ($50,000).\n\nOn the exam, the reclassification equals the entire CTA on the sale date, including the current year's adjustment, not just the opening balance.",
+      "text": "1. **Year 3 translation gain.** Bear owned the subsidiary until December 31, so the year's $10,000 gain goes to OCI first, as in any other year.\n2. **CTA on the sale date.** That gain joins the opening balance: $50,000 + $10,000 = $60,000 credit.\n3. **Release into net income.** Selling the whole investment realizes the CTA, so all of it leaves AOCI and becomes part of the gain on the sale: $900,000 - $870,000 + $60,000 = $90,000.\n4. **Reclassification adjustment.** The $60,000 was already in comprehensive income once, through OCI. Now that it is in net income, OCI must show an equal deduction, or it would count twice.\n5. **Year 3 OCI.** $10,000 - $60,000 = **($50,000)**.\n\nThe most common slip is to reclassify only the $50,000 opening balance, which gives ($40,000) and leaves $10,000 in AOCI for a subsidiary Bear no longer owns. Showing only the reclassification gives ($60,000) and drops the year's own gain.",
       "followups": [
         "What is the sale's total effect on comprehensive income?",
         "What if the sale happened on January 1, Year 3?",
-        "How does the $90,000 gain break down?"
+        "What if the CTA had been a debit balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00678.mcq-explain-choices": 1,
-    "MCQ-BAR-00678.mcq-concept": 2,
-    "MCQ-BAR-00678.mcq-steps": 1
+    "MCQ-BAR-00678.mcq-concept": 3,
+    "MCQ-BAR-00678.mcq-steps": 2
   }
 }

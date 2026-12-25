@@ -3,45 +3,45 @@
   "hash": "9960887b993b",
   "answers": [
     {
-      "id": "TBS-FAR-00026.tbs-concept.v2",
+      "id": "TBS-FAR-00026.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A company capitalizes some costs of getting and serving a contract, then amortizes them as it provides the services. Other costs are expensed.\n\n- **Obtaining.** Capitalize only incremental costs, those paid only because the contract was won, if recovery is expected. A one-year-or-less amortization period allows expensing.\n- **Fulfilling.** If no other guidance covers the cost, capitalize it when it relates directly to the contract, creates a resource for future performance, and is expected to be recovered.\n- **Wasted effort and owned assets.** Wasted labor is expensed. Equipment follows property and equipment rules.\n\nHere, sort each Wexford cost into one of these groups. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "text": "Some money spent on a contract pays for something that will help the company for years, so it is an asset at first and becomes expense as the service is provided. Other money is simply a cost of the period. ASC 340-40 tells the two apart, and it gives different tests for winning a contract and for serving it.\n\n- **Costs of obtaining a contract.** Capitalize only incremental costs, the ones the company would not have paid if it had lost the contract, and only if it expects to recover them. Costs payable win or lose are expensed. As a practical expedient, incremental costs may be expensed when the asset would be amortized over one year or less.\n- **Costs of fulfilling a contract.** First see whether other guidance covers the cost, such as the rules for inventory or for property and equipment. If it does, use that guidance. If not, capitalize the cost only when it relates directly to the contract, creates or improves a resource for future performance, and is expected to be recovered.\n- **Amortization.** The asset is spread over the services it relates to. Think about whether the payment bought only the first term or a longer relationship.\n- **Impairment.** The test asks whether this contract will still bring in enough to cover the asset. It looks at the contract's own money, not at a market price.\n- **Revenue.** It follows the transfer of services to the customer.\n\nFor Larchmont, sort each Wexford cost by why it was paid and what it left behind. Then check what the contract summary says about renewal and about commissions. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
       "followups": [
-        "How does a cost to obtain differ from a cost to fulfill?",
-        "Why can an expected renewal lengthen amortization?",
-        "How is a contract cost asset tested for impairment?"
+        "What entry records a capitalized commission and its amortization?",
+        "What if a new commission were paid at each renewal?",
+        "How is a nonrefundable setup fee from a customer recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00026.tbs-steps.v2",
+      "id": "TBS-FAR-00026.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Expense shortcut (\"As a practical expedient\").** Keep the original text. Costs may be expensed when the amortization period is one year or less.\n2. **Fulfillment conditions (\"Costs to fulfill a contract\").** Keep the original text, which states all three tests.\n3. **Impairment (\"An impairment loss\").** Replace it. A loss arises when the carrying amount exceeds the remaining consideration expected, less related costs not yet expensed. It is never reversed.\n4. **Capitalized amount (\"the $36,000 commission\").** Choose the $36,000 commission alone. Legal fees were payable win or lose, and the bonus depends on the region's total sales and the manager's performance rating, not on this contract.\n5. **Amortization (\"we are amortizing\").** Choose six years from January 1, Year 2. A renewal is expected, and no commission is paid on it, so the $36,000 relates to all six years of service.\n6. **Setup (\"The $54,000 spent in December\").** Choose capitalized as a cost to fulfill. It relates directly to Wexford, is used to serve them, and is recoverable.\n7. **Machines (\"The $25,000 of floor-cleaning machines\").** Choose property and equipment, depreciated. Larchmont owns the machines and can use them elsewhere for six years, so the property and equipment rules cover them, not the contract cost rules.\n8. **Rework (\"The $9,000 of overtime\").** Choose expensed as incurred. Wasted labor creates no resource and Wexford does not pay for it.\n9. **Revenue timing (\"Because the commission\").** Delete the text. Capitalizing a cost does not change when services are transferred, which is when revenue is earned.",
+      "text": "1. **Expense shortcut (\"As a practical expedient\").** Keep the **original text**. The test is the length of the amortization period, one year or less. The controller's email shows it at work: the $1,500 landscaping commission was for a six-month contract.\n2. **Conditions for fulfillment costs (\"Costs to fulfill a contract\").** Keep the **original text**. It gives all three conditions, and it starts with the right limit, that no other guidance covers the cost. Separate billing and the signing date are not tests.\n3. **Impairment (\"An impairment loss\").** Replace it. A loss arises when the carrying amount **exceeds the remaining consideration expected, less the related costs not yet expensed, and it is not reversed**. The choice that uses fair value borrows the wrong test.\n4. **Capitalized amount (\"the $36,000 commission\").** Choose **the $36,000 commission** alone. The cost list says it was payable only because the contract was signed. The $5,000 of legal fees was owed even if the bid lost. The $8,000 bonus depends on the region's total sales and a performance rating, so it is not incremental either.\n5. **Amortization (\"we are amortizing\").** Choose **six years, beginning January 1, Year 2**. Management expects Wexford to renew for three more years, and Larchmont pays no commission on renewals, so the one payment relates to both terms: $36,000 ÷ 6 = $6,000 a year.\n6. **Setup work (\"The $54,000 spent in December\").** Choose **capitalized as a cost to fulfill the contract**. It relates directly to Wexford, is used to provide the services, and is expected to be recovered. That it transfers nothing to Wexford means it is not a performance obligation. It does not make the cost an expense.\n7. **Machines (\"The $25,000 of floor-cleaning machines\").** Choose **property and equipment, depreciated**. Larchmont owns them for six years and can use them on other contracts. Other guidance covers them, so the contract cost rules do not apply.\n8. **Rework (\"The $9,000 of overtime\").** Choose **expensed as incurred**. Redoing damaged work creates nothing for future service, and Wexford does not pay for it. What Wexford owes has not changed, so the rework does not reduce the transaction price either.\n9. **Revenue timing (\"Because the commission\").** **Delete the text.** Larchmont recognizes revenue as it provides the services, evenly over the term. How it treats a cost has no effect on that, so neither replacement is right.",
       "followups": [
-        "What if Larchmont also paid a commission on the renewal?",
-        "How much commission is amortized each year?",
-        "Why is setup not a performance obligation?"
+        "What if Larchmont learned that Wexford would not renew?",
+        "What if the machines could be used only for Wexford?",
+        "How would a capitalized cost be reported if Wexford canceled early?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00026.tbs-exhibits.v1",
+      "id": "TBS-FAR-00026.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Wexford Contract Summary.** Note the signing date, the term, and the expectation that Wexford will renew. Also note that commissions are paid only on new contracts. These bear on the amortization passage.\n\n**Wexford Contract Costs.** For each cost, decide whether it was paid because of winning the contract, serves future performance, or is an owned asset. Use the descriptions to check the passages on capitalized amounts, setup, machines, and overtime. You can skip the year's wages and supplies.\n\n**Email from Controller.** The statement about Wexford's payments bears on whether capitalized costs can be recovered. The landscaping contract's six-month term and its commission help you check the practical expedient passage.",
+      "text": "**Wexford Contract Summary.** This gives the periods you need.\n\n- **Signing date and term.** They separate what happened before the contract was won, between signing and the first day of service, and during the service.\n- **The last paragraph.** Read it before you accept the draft's amortization period. It says what management expects at the end of the first term and when Larchmont pays commissions. Ask which years of service the one commission relates to.\n- **The monthly price.** It confirms that the service is provided and billed evenly. No passage needs a revenue figure.\n\n**Wexford Contract Costs.** This is the main exhibit. Take one line at a time and put three questions to it.\n\n- **Would it have been paid if the bid had failed?** Use this for the legal fees, the commission, and the manager's bonus. The words after \"payable\" and \"based on\" answer it.\n- **What did it leave behind?** Use this for the December setup work and the March overtime. Compare each with the three conditions for costs to fulfill.\n- **Does other guidance already cover it?** Use this for the machines. Note who owns them, how long they last, and where else they can be used.\n- **Year 2 wages and supplies.** They were expensed as the service was provided, and no passage mentions them.\n\n**Email from Controller.** Two facts here support the general policy paragraph.\n\n- **What Wexford will pay compared with the costs still to come.** This bears on whether the capitalized costs can be recovered, which every capitalized cost requires.\n- **The landscaping contract.** Its length and the way its commission was treated give you an example to set beside the passage on the practical expedient.\n- **The auditors' request.** It explains why the memo is being reviewed and changes no answer.",
       "followups": [
-        "What is the practical expedient for contract costs?",
-        "Which costs to fulfill are capitalized?",
-        "How are capitalized contract costs amortized?"
+        "Which salaries count as incremental costs of a contract?",
+        "Can costs for a contract not yet signed be capitalized?",
+        "Which other standards take priority over the contract cost rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00026.tbs-concept": 2,
-    "TBS-FAR-00026.tbs-steps": 2,
-    "TBS-FAR-00026.tbs-exhibits": 1
+    "TBS-FAR-00026.tbs-concept": 3,
+    "TBS-FAR-00026.tbs-steps": 3,
+    "TBS-FAR-00026.tbs-exhibits": 2
   }
 }

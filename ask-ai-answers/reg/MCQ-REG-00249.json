@@ -3,33 +3,33 @@
   "hash": "7237da80a1eb",
   "answers": [
     {
-      "id": "MCQ-REG-00249.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00249.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bear must accept the second lot, and the contract continues. In an installment contract, a buyer must accept a defective lot if the seller gives adequate assurance that it will cure (fix) the defect.\n\n**Bear may reject the second lot, because it does not conform to the contract.** That is the perfect tender rule. An installment lot may be rejected only if the defect substantially impairs it and cannot be cured.\n\n**Bear may cancel the whole contract, because Kodiak delivered nonconforming goods.** That needs substantial harm to the whole contract's value. Thirty chairs do not cause it.\n\n**Bear may withhold payment for every later lot until the chairs are replaced.** Suspending is allowed only while awaiting assurance, which Kodiak has given.\n\n**Bear must accept the second lot, and the contract continues.** This is the answer. Kodiak promptly assured a fix within a week.",
+      "text": "The answer is that Bear must accept the second lot, and the contract continues. Under UCC §2-612, an installment contract replaces the perfect tender rule with a substantial impairment test, and the buyer must accept a nonconforming installment if the seller gives adequate assurance that it will cure the defect.\n\n**Bear may reject the second lot, because it does not conform to the contract.** This applies the perfect tender rule, which lets a buyer reject goods that fail to conform in any respect. In an installment contract, the buyer may reject an installment only if its nonconformity substantially impairs the value of that installment and cannot be cured. Kodiak has promised a cure.\n\n**Bear may cancel the whole contract, because Kodiak delivered nonconforming goods.** Bear may treat the whole contract as breached only if the nonconformity substantially impairs the value of the whole contract. Thirty wrong-colored chairs in one lot of 1,000, with the later lots unaffected, come nowhere near that.\n\n**Bear may withhold payment for every later lot until the chairs are replaced.** A party may suspend its own performance while it waits for adequate assurance, but Kodiak has already given it. Bear has no ground to stop paying for later lots.\n\n**Bear must accept the second lot, and the contract continues.** This is the answer. Kodiak promptly gave adequate assurance that it will replace the 30 chairs within a week, and the defect does not affect the value of the later lots. Bear accepts the lot and keeps its right to damages if the replacement chairs do not arrive.",
       "followups": [
         "What if Kodiak had refused to replace the chairs?",
         "When could Bear cancel the whole contract?",
         "What if Bear accepted a bad lot without objecting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00249.mcq-concept.v2",
+      "id": "MCQ-REG-00249.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "For a single delivery, the perfect tender rule lets a buyer reject goods that fail to conform in any way, subject to the seller's right to cure. An installment contract, with separately accepted lots, uses a looser test.\n\n- A buyer may reject a lot only if the defect substantially impairs that lot's value **and** cannot be cured.\n- If the seller gives adequate assurance of cure, the buyer must accept the lot.\n- A buyer may cancel the whole contract only if the defect substantially impairs the value of the whole contract.\n\nKodiak's monthly lots make this an installment contract, and Kodiak has promised to replace the 30 chairs. See [Installment Contracts](/reg/business-law/sales-article-of-the-ucc#installment-contracts).",
+      "text": "This question tests how the perfect tender rule changes for an installment contract.\n\nFor a single delivery, the UCC's perfect tender rule lets a buyer reject goods that fail to conform in any respect, subject to the seller's right to cure. An installment contract calls for goods to be delivered in separate lots, each to be separately accepted, such as monthly shipments. Rejecting a whole lot for a small flaw would disrupt an ongoing relationship, so UCC §2-612 uses a substantial impairment test instead:\n\n| Question | Single delivery | Installment contract |\n|---|---|---|\n| May the buyer reject the delivery or lot? | Yes, for any nonconformity | Only if the defect substantially impairs that installment's value and cannot be cured |\n| The seller's chance to fix it | If the buyer rejects before the time for performance expires, the seller may deliver conforming goods within the contract period | If the seller gives adequate assurance of cure, the buyer must accept the installment |\n| May the buyer cancel the whole contract? | Not applicable | Only if the defect substantially impairs the value of the whole contract |\n\nA buyer that has the right to cancel but accepts a nonconforming installment without promptly notifying the seller, or demands future installments, reinstates the contract.\n\nBear's chairs come in six monthly lots, so this is an installment contract. The 30 wrong-colored chairs are a small part of one lot, Kodiak has given adequate assurance it will replace them within a week, and the later lots are unaffected. So Bear must accept the second lot, and the contract continues. See [Installment Contracts](/reg/business-law/sales-article-of-the-ucc#installment-contracts).",
       "followups": [
         "Does an installment contract need monthly deliveries?",
         "How does the seller's right to cure work for single deliveries?",
         "What makes a defect impair the whole contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00249.mcq-explain-choices": 2,
-    "MCQ-REG-00249.mcq-concept": 2,
+    "MCQ-REG-00249.mcq-explain-choices": 3,
+    "MCQ-REG-00249.mcq-concept": 3,
     "MCQ-REG-00249.mcq-remember": 1
   }
 }

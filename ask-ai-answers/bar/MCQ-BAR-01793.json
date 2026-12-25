@@ -3,16 +3,16 @@
   "hash": "53a8d2651b3d",
   "answers": [
     {
-      "id": "MCQ-BAR-01793.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01793.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0. Kodiak capitalizes its collection, so both items become capital assets. Inexhaustible items are not depreciated.\n\n**$0.** This is the answer. The painting is an asset at its $120,000 acquisition value, with contribution revenue. The sculpture is an asset at its $30,000 cost.\n\n**$30,000.** This expenses the sculpture, the treatment for a noncapitalized collection.\n\n**$120,000.** This records a program expense for the donated painting. That happens only when a gift joins a noncapitalized collection.\n\n**$150,000.** This treats both as expenses, as for a noncapitalized collection. Kodiak chose to capitalize, so both are assets.",
+      "text": "The answer is $0. When a government capitalizes its collection, additions are recorded as capital assets, and inexhaustible items are never depreciated, so neither addition produces an expense.\n\n**$0.** The painting is recorded as a capital asset at its $120,000 acquisition value, with $120,000 of contribution revenue. The sculpture is recorded as a capital asset at its $30,000 cost. Both are inexhaustible, so there is no depreciation, and Year 2 shows no expense for either item.\n\n**$30,000.** This expenses the purchased sculpture. That is the treatment for an item bought for a noncapitalized collection, where the cost is charged to the function that holds the collection. Kodiak chose to capitalize its collection, so the sculpture is an asset instead.\n\n**$120,000.** This records a program expense equal to the painting's contribution revenue. The offsetting expense exists only when a donated item joins a noncapitalized collection, because the item never reaches the statement of net position. Here it does, so there is revenue but no expense.\n\n**$150,000.** This applies the noncapitalized treatment to both items: a $120,000 program expense for the gift and a $30,000 expense for the purchase. It overlooks that the county chose to capitalize the collection.\n\nThe donor's $45,000 cost plays no part. A donated item is measured at its acquisition value on the date of the gift, and that measure only affects the revenue and the asset, not any expense here.",
       "followups": [
         "How is the gift reported for a noncapitalized collection?",
         "Why is the donor's original cost ignored?",
         "Would a capitalized exhaustible item be depreciated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01793.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01793.mcq-explain-choices": 2,
+    "MCQ-BAR-01793.mcq-explain-choices": 3,
     "MCQ-BAR-01793.mcq-concept": 1,
     "MCQ-BAR-01793.mcq-steps": 1
   }

@@ -3,16 +3,16 @@
   "hash": "d55676b2b837",
   "answers": [
     {
-      "id": "MCQ-FAR-01335.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01335.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a change in accounting principle. Pushdown accounting may be elected in the period control changes or in a later period.\n\n**It may not make it after Year 2.** The election does not close with that period. It can be made later for the most recent change in control.\n\n**A change in accounting estimate, applied prospectively.** An estimate revises a judgment, such as a useful life. Pushdown changes the basis of accounting.\n\n**A change in accounting principle.** This is the answer. A later election is treated this way, and it cannot be reversed.\n\n**The correction of an error.** Year 2 was not wrong, because pushdown accounting is optional.",
+      "text": "The answer is as a change in accounting principle. Pushdown accounting is optional, may be elected in the period of the change in control or later, and a later election is a change in accounting principle.\n\n**It may not make it after Year 2.** This assumes the election closes once the period of the change in control ends. It does not: an acquiree may elect pushdown accounting for its most recent change in control in a later period.\n\n**A change in accounting estimate, applied prospectively.** A change in estimate revises a judgment, such as a useful life, as new information arrives. Pushdown accounting is a different basis of accounting for Kodiak's assets and liabilities, so electing it changes the principle Kodiak applies, not an estimate.\n\n**A change in accounting principle.** This is the answer. Electing pushdown accounting after the period of the change in control is treated as a change in accounting principle. Once made, the election is irrevocable.\n\n**The correction of an error.** Kodiak's Year 2 statements without pushdown accounting were not wrong, because pushdown accounting is optional. Choosing it later is a voluntary change, not a fix.\n\nWhatever Kodiak decides, Grizzly's consolidated statements do not change. Pushdown accounting affects only Kodiak's own separate statements, where its assets and liabilities would be restated to the amounts Grizzly recognized, with goodwill recorded and the offset in additional paid-in capital.",
       "followups": [
         "Can Kodiak later stop applying pushdown accounting?",
         "How does Kodiak record goodwill under pushdown accounting?",
         "Where does a bargain purchase gain go under pushdown accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01335.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01335.mcq-explain-choices": 2,
+    "MCQ-FAR-01335.mcq-explain-choices": 3,
     "MCQ-FAR-01335.mcq-concept": 1,
     "MCQ-FAR-01335.mcq-remember": 1
   }

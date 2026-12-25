@@ -3,16 +3,16 @@
   "hash": "386be270797e",
   "answers": [
     {
-      "id": "MCQ-FAR-01485.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01485.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $495,000. Start with the $620,000 of additions and remove the $150,000 warehouse paid for in stock. Then add the $25,000 by which the amount owed to dealers fell.\n\n**$445,000.** This subtracts the $25,000. Owing less at year-end means Polar paid more than it bought, so add it.\n\n**$470,000.** This treats the $470,000 of purchases on account as the cash paid. It ignores that the amount owed to dealers fell from $60,000 to $35,000.\n\n**$495,000.** This is the answer. $620,000 - $150,000 + $60,000 - $35,000 = $495,000.\n\n**$645,000.** This counts the warehouse as a cash purchase. Paying with shares uses no cash, so it is only disclosed.",
+      "text": "The answer is $495,000. Cash paid for property, plant, and equipment is the additions line, less acquisitions that used no cash, adjusted for the change in what is owed for purchases on account.\n\n**$445,000.** This subtracts the $25,000 decrease in the amount owed to the dealers instead of adding it. A balance owed that falls during the year means Polar paid more than it bought: it paid off the $60,000 owed at January 1 as well as most of this year's purchases. $470,000 - $25,000 runs the adjustment backward.\n\n**$470,000.** This removes the warehouse correctly but treats the additions bought on account as the cash paid. Polar's payments also covered the $60,000 owed at the start of the year, while $35,000 of this year's purchases is still owed. Net, Polar paid $25,000 more than it bought.\n\n**$495,000.** This is the answer: $620,000 - $150,000 + $60,000 - $35,000. The $470,000 bought on account, plus the $25,000 by which the amount owed fell, is the cash that went to the dealers.\n\n**$645,000.** This leaves the $150,000 warehouse in the additions and adds the $25,000. A building acquired by issuing stock uses no cash. It is disclosed as a noncash investing and financing activity, not reported as an investing outflow.\n\n| Step | Amount |\n|---|---:|\n| Additions per rollforward | $620,000 |\n| Less: warehouse acquired for stock | (150,000) |\n| Add: owed to dealers, January 1 | 60,000 |\n| Less: owed to dealers, December 31 | (35,000) |\n| Cash paid for property, plant, and equipment | $495,000 |\n\nThe $84,000 of depreciation is a noncash expense and does not enter the computation.",
       "followups": [
         "How should Polar disclose the warehouse acquired for stock?",
         "What if the dealers' balance had risen instead?",
         "Where do later payments on a seller note appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01485.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01485.mcq-steps.v1",
+      "id": "MCQ-FAR-01485.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the additions line.** $620,000.\n2. **Remove noncash acquisitions.** The warehouse was paid for in stock: $620,000 - $150,000 = $470,000 bought on account.\n3. **Find the change in payables for PP&E.** $35,000 - $60,000 = a $25,000 decrease.\n4. **Adjust for it.** A decrease means Polar paid more than it bought, so add it: $470,000 + $25,000 = $495,000.\n5. **Leave out depreciation.** The $84,000 uses no cash.\n\nThe answer is $495,000. Exam habit: write the formula once, additions less noncash acquisitions plus beginning payables less ending payables, and check the sign of the payables change before you add or subtract.",
+      "text": "1. **Additions bought on account.** The statement of cash flows shows only cash, and the warehouse was paid for in stock, so take it out: $620,000 - $150,000 = $470,000.\n2. **Change in the amount owed.** The balance owed to the dealers fell by $60,000 - $35,000 = $25,000.\n3. **Cash paid.** When a payable falls, the company has paid for everything it bought and also for some of last year's purchases. Add the decrease: $470,000 + $25,000 = **$495,000**.\n4. **Check.** Polar owed $60,000 and bought $470,000 more, $530,000 in all. It still owes $35,000, so it paid $530,000 - $35,000 = $495,000.\n5. **Depreciation.** The $84,000 stays out, because it uses no cash.\n\nThe most common slip is to subtract the decrease in payables, which gives $445,000. Another is to leave the warehouse in, which gives $645,000 and reports a cash payment that never took place.",
       "followups": [
         "What if Polar owed the dealers $80,000 at year-end?",
         "Is depreciation added back in operating activities?",
         "How would a note to the seller change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01485.mcq-explain-choices": 2,
+    "MCQ-FAR-01485.mcq-explain-choices": 3,
     "MCQ-FAR-01485.mcq-concept": 1,
-    "MCQ-FAR-01485.mcq-steps": 1
+    "MCQ-FAR-01485.mcq-steps": 2
   }
 }

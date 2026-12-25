@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00729.mcq-concept.v2",
+      "id": "MCQ-AUD-00729.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ownership is tested with title documents. For land and buildings, the best is the deed, compared with the county's public records. Grizzly's deed is in its own name.\n\nA mortgage does not change ownership. The bank holds a lien, but Grizzly holds title. So the plant stays at its full $4,000,000, and the $1,500,000 loan is reported separately as debt.\n\nPledged assets must be disclosed. The auditor agrees the pledge to the loan agreement and bank confirmation and checks the note. So Grizzly reports the plant as its own, with the pledge disclosed. See [Impairment, Cutoff, and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#impairment-cutoff-and-disclosure).",
+      "text": "This question combines two parts of the chapter: evidence of ownership and the disclosure of pledged assets.\n\n**Ownership.** Seeing an asset proves it exists, not that the entity owns it, so the auditor tests the rights assertion with documents that show title. For land and buildings, the best evidence is the deed, compared with the copy recorded in the county's public records. Grizzly's deed is recorded in its own name.\n\n**A mortgage does not change ownership.** The bank lends against the plant and holds a lien, a claim on the plant if Grizzly does not repay. Grizzly still holds title. So the plant stays on Grizzly's balance sheet at its full $4,000,000 carrying amount, and the $1,500,000 loan is reported separately as debt, not netted against the plant.\n\n**Disclosure.** The auditor reviews the notes for the depreciation methods and useful lives, the balances of each major asset class and accumulated depreciation, assets pledged as collateral, impairment losses, and significant commitments to buy assets. The pledge of the plant belongs there. As in the chapter's Kodiak example, the auditor agrees the pledge to the loan agreement and the bank confirmation and checks that the note discloses it.\n\nPut together, Grizzly reports the plant as its own asset at $4,000,000, with the pledge disclosed. See [Impairment, Cutoff, and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#impairment-cutoff-and-disclosure).",
       "followups": [
         "What evidence shows ownership of Grizzly's vehicles?",
         "How would a leased plant be reported instead?",
         "Which commitments to buy assets need disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00729.mcq-explain-choices": 1,
-    "MCQ-AUD-00729.mcq-concept": 2,
+    "MCQ-AUD-00729.mcq-concept": 3,
     "MCQ-AUD-00729.mcq-remember": 1
   }
 }

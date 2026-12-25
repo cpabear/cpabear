@@ -3,33 +3,33 @@
   "hash": "92c33e9383fe",
   "answers": [
     {
-      "id": "MCQ-AUD-00433.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00433.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the report period ends six months, rather than one month, before year-end. The evidence needed for the gap depends on its length, the risks, the planned reliance, and Grizzly's controls.\n\n**The bridge letter reports no significant changes in the processor's controls.** This reassures about the gap and does not raise the evidence needed.\n\n**The report period ends six months, rather than one month, before year-end.** This is the answer. Half the year lacks the service auditor's tests, so more than a bridge letter is needed, such as tests of Grizzly's controls.\n\n**Grizzly reviews the processor's payroll registers each pay period.** This is another source of evidence about the gap, so it lowers the need.\n\n**The service auditor's opinion is unmodified, with no deviations noted.** Clean results do not add to the gap evidence needed.",
+      "text": "The answer is that the report period ends six months, rather than one month, before year-end. When a Type 2 report's period ends before the user entity's year-end, the evidence the user auditor needs about the remaining months depends on the length of the gap, the significance of the risks, the extent of planned reliance, and the controls at the user entity. Of the four facts, only the longer gap pushes that need up.\n\n**The bridge letter reports no significant changes in the processor's controls.** This is some evidence about the gap, from the processor's management. A letter reporting no changes does not add to what the auditor needs.\n\n**The report period ends six months, rather than one month, before year-end.** This is the answer. The longer the period the report does not cover, the more time has passed since the controls were tested, and the more of the year rests on other evidence. A six-month gap leaves half the year without the service auditor's tests and calls for more than a bridge letter, such as tests of Grizzly's own controls over the processor's output or more substantive procedures.\n\n**Grizzly reviews the processor's payroll registers each pay period.** This reduces the need. Effective controls at Grizzly over the processor's output give the auditor another source of evidence for the gap months.\n\n**The service auditor's opinion is unmodified, with no deviations noted.** Clean results for the report period are a reason for confidence in the controls, not a reason for more evidence about the gap.\n\nThree of the four choices are good news, and good news never adds to the work. Only the gap's length does.",
       "followups": [
         "What evidence could cover a six-month gap?",
         "Does heavier planned reliance also increase the evidence needed?",
         "What if the bridge letter reported a new deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00433.mcq-concept.v2",
+      "id": "MCQ-AUD-00433.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 2 report shows the controls worked during the period tested. It says less about the months that follow, so the user auditor needs evidence about them, often starting with a bridge letter from the service organization's management. Four factors decide how much more is needed:\n\n| Factor | Calls for more evidence when |\n|---|---|\n| Length of the gap | The gap is long |\n| Significance of the risks | The risks are significant |\n| Extent of planned reliance | Reliance is heavy |\n| Controls at the user entity | The user entity has little control over the processing |\n\nA short gap with modest reliance may need little more than the letter and the user entity's monitoring. Here only the six-month gap raises the need, since the other facts add reassurance. See [Gap Periods and Bridge Letters](/aud/internal-control/soc-reports#gap-periods-and-bridge-letters).",
+      "text": "This question tests how much evidence the user auditor needs about a gap period: the months between the end of a SOC 1 Type 2 report's period and the user entity's year-end.\n\nThe idea: a Type 2 report shows that the controls worked during the period tested. The further the year runs past that period, the less those tests say about the rest of it, and the more the auditor needs from other sources.\n\nThe rule: the user auditor obtains evidence about the remaining period, often starting with a bridge letter from service organization management, and decides what else it needs by considering four factors.\n\n| Factor | Calls for more evidence when |\n|---|---|\n| Length of the gap | The gap is long |\n| Significance of the risks | The risks are significant |\n| Extent of planned reliance | Reliance is heavy |\n| Controls at the user entity | The user entity has little control over the processing |\n\nA short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.\n\nOf the four facts in the question, only the six-month gap pushes the need up. The bridge letter reporting no changes, Grizzly's review of the payroll registers, and the clean opinion all support the controls or add evidence. See [Gap Periods and Bridge Letters](/aud/internal-control/soc-reports#gap-periods-and-bridge-letters).",
       "followups": [
         "Why does Grizzly's own review count as evidence?",
         "What if the processor's next report arrives in time?",
         "Who issues the bridge letter for the gap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00433.mcq-explain-choices": 2,
-    "MCQ-AUD-00433.mcq-concept": 2,
+    "MCQ-AUD-00433.mcq-explain-choices": 3,
+    "MCQ-AUD-00433.mcq-concept": 3,
     "MCQ-AUD-00433.mcq-remember": 1
   }
 }

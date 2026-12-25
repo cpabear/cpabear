@@ -3,45 +3,45 @@
   "hash": "7c4eb28a301d",
   "answers": [
     {
-      "id": "TBS-AUD-00031.tbs-concept.v1",
+      "id": "TBS-AUD-00031.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A subsequent event's treatment depends on when the underlying condition arose, not on when you learned of it.\n\n- **Recognized (Type 1).** The event gives better evidence about a condition that existed at the balance sheet date. The statements are adjusted.\n- **Nonrecognized (Type 2).** The condition arose after the balance sheet date. The statements are not adjusted, but a material event is disclosed.\n- **Dating a later change.** When a note is added after the report date but before release, the auditor may dual date the report or move the whole report to a later date. A single later date extends responsibility for all subsequent events.\n\nSo for each Harrowgate event, ask what was already true on December 31, Year 2. See [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events).",
+      "text": "Year-end statements should show things as they stood at the balance sheet date, using the best information available before the statements go out. So the question for every later event is when the condition behind it arose, not when the news arrived.\n\n- **Recognized events (Type 1).** The event gives better evidence about a condition that already existed at the balance sheet date. The statements are adjusted. Only the difference between the better figure and the amount already recorded changes income.\n- **Nonrecognized events (Type 2).** The condition arose after the balance sheet date. The numbers stay as they were. If the event is material, a note describes it and gives an estimate of its financial effect, or says that none can be made.\n- **Same event, different answer.** A customer's bankruptcy can be of either type, depending on how the customer was doing at year-end. So can a low selling price for inventory.\n- **Prices on the date.** Some assets are measured at the market price on the balance sheet date. A later price is a new fact, not a correction of the old one.\n- **Dating the report.** The auditor's search for subsequent events ends at the report date. When a note is added after that date but before release, the auditor has two choices. Dual dating keeps the original date for everything except the note, which gets a later date. A single later date moves the whole report, and the search with it. In both cases, a date is only as good as the evidence that reaches it.\n\nFor each Harrowgate event, find the earliest sign of trouble in the exhibits and compare it with December 31, Year 2. Then see what was already recorded. See [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events).",
       "followups": [
-        "What makes a subsequent event recognized rather than nonrecognized?",
-        "What must a nonrecognized event's disclosure include?",
-        "Why does the report date matter for subsequent events?"
+        "What procedures find subsequent events?",
+        "When are pro forma amounts disclosed for a later event?",
+        "How long does the search last for a registration statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00031.tbs-steps.v1",
+      "id": "TBS-AUD-00031.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Bayline Charters (B2, C2).** The Subsequent Events Inquiry Notes show missed payments since August, Year 2, so the bankruptcy confirms an existing condition. Adjust the financial statements. All $184,000 is uncollectible and $40,000 is already in the allowance. The extra expense is $184,000 - $40,000 = $144,000, so enter -144,000.\n2. **Navigation units (B3, C3).** Software support ended before year-end, so the February sale shows their value at December 31. Adjust the financial statements. The write-down is the $90,000 cost less $52,000 net realizable value, or $38,000. Enter -38,000.\n3. **Winch lawsuit (B4, C4).** The injury and suit existed at year-end, and the Board Minutes Excerpt gives the settlement. Adjust the financial statements. The added loss is $120,000 - $75,000 accrued = $45,000. Enter -45,000.\n4. **Warehouse storm (B5, C5).** The warehouse was intact at December 31, so the storm is a new condition. Disclose without adjusting, and enter 0.\n5. **Equity securities (B6, C6).** The February market decline is also a new condition, and year-end fair value stays. Disclose without adjusting, and enter 0.\n6. **Report date (B2 of the second table).** Choose \"March 6, Year 3, except for Note 16, as to which the date is March 18, Year 3.\" This limits added responsibility to the note. March 18 is when the team finished its evidence on it.\n7. **Single later date (B3 of the second table).** Extend subsequent events procedures for all matters through March 18, and obtain written representations dated March 18. The one date covers everything through that day.",
+      "text": "1. **Bayline Charters (the first table, B2 and C2).** The inquiry notes say that Bayline had missed every payment since August, Year 2. The January filing confirms a weakness that existed at year-end: **Adjust the financial statements**. The trustee expects creditors to receive nothing, so all $184,000 is lost, and $40,000 is already in the allowance. The added expense is $184,000 - $40,000 = $144,000. Enter **-144,000**.\n2. **CX-40 units (B3 and C3).** Software support ended in November, before year-end, so the units were already obsolete. The February sale shows what they were worth: **Adjust the financial statements**. Inventory is carried at the lower of cost and net realizable value: $90,000 - $52,000 = $38,000. Enter **-38,000**.\n3. **Winch lawsuit (B4 and C4).** The winch was sold in August and the suit filed in October, so the liability existed at year-end. The board minutes give a better figure for it, the $120,000 settlement: **Adjust the financial statements**. Harrowgate accrued $75,000, so the added loss is $120,000 - $75,000 = $45,000. Enter **-45,000**. The March 15 payment date does not matter.\n4. **Port Ellis storm (B5 and C5).** The minutes say that the warehouse was undamaged at December 31. The storm on February 9 is a new condition: **Disclose in the notes without adjusting**. The loss belongs to Year 3, so enter **0**, not the $610,000 cost.\n5. **Equity securities (B6 and C6).** They are measured at the market price on December 31, and the February decline is a new condition: **Disclose in the notes without adjusting**. The $340,000 stays, so enter **0**. The $85,000 drop ($340,000 - $255,000) is a Year 3 loss.\n6. **Dating the report (the second table, B2).** The partner wants responsibility after March 6 to cover the acquisition only, which is what dual dating does. The later date is the day the team had its evidence on the note: **March 6, Year 3, except for Note 16, as to which the date is March 18, Year 3**. March 12 is when the agreement was signed, not when it was audited.\n7. **One later date (B3).** A report dated March 18 covers everything through March 18. Choose **Extend its subsequent events procedures for all matters through March 18, Year 3, and obtain written representations dated March 18, Year 3**. Work on Note 16 alone would fit dual dating. The year-end balances do not have to be audited again.",
       "followups": [
-        "What procedures does the auditor use to find subsequent events?",
-        "How does dual dating limit the auditor's responsibility?",
-        "Why isn't the stock market decline recorded in Year 2?"
+        "What if management had refused to add Note 16?",
+        "What if Bayline had failed because of a January fire?",
+        "What if the acquisition came to light after the report's release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00031.tbs-exhibits.v1",
+      "id": "TBS-AUD-00031.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Subsequent Events Inquiry Notes.** These feed the Bayline, navigation unit, lawsuit, and securities rows. For each, look for when the trouble began and what was known or recorded at December 31, Year 2. Use the amounts owed, accrued, carried, or received for column C. You can skip the line of credit and collections notes.\n\n**Board Minutes Excerpt.** Item 1 is for the storm row: check the storm's date and the warehouse's condition at year-end. Item 2 gives the settlement for the lawsuit row. Items 3 and 4 change no answer.\n\n**Email From Controller.** This is for Part 2. Note when the report was dated, when the agreement was signed, and that only Note 16 was added. The task gives the date the team finished its work on that note.",
+      "text": "**Subsequent Events Inquiry Notes.** This is for four of the five events. For each one, look for two things: when the trouble began, and what was recorded at December 31, Year 2.\n\n- **Bayline Charters.** The payment history tells you about the customer's condition at year-end. For the amount, use the balance owed, what the trustee expects creditors to receive, and what the allowance already holds.\n- **CX-40 units.** Compare the date when software support ended with the date of the sale. For the amount, use the cost and the sale proceeds, which are already net of selling costs.\n- **Winch lawsuit.** Note the dates of the sale and the suit, and the amount accrued. The outcome is in the board minutes.\n- **Equity securities.** Decide which date's market price belongs in the Year 2 balance sheet, and what caused the change.\n- **Line of credit and collections.** The renewal and the ordinary collections change no answer.\n\n**Board Minutes Excerpt.** This completes two events.\n\n- **Item 1.** Compare the date of the storm with the balance sheet date, and note the condition of the warehouse at year-end. Decide which year the loss belongs to. The open insurance claim does not decide the type of event.\n- **Item 2.** Use the settlement amount with the accrual from the inquiry notes.\n- **Items 3 and 4.** They change no answer.\n\n**Email From Controller.** This is for the two questions on dating.\n\n- **Dates.** Line up four of them: the report date, the signing of the agreement, the end of the team's work on Note 16 (given in the task), and the release that the controller wants by March 20. Ask which one marks the end of evidence on the note.\n- **What changed.** Only Note 16 is new. The purchase price and the May closing change no answer.",
       "followups": [
-        "What does a recognized subsequent event look like?",
-        "How does a condition's timing affect the accounting?",
-        "What happens if a note is added after the report date?"
+        "When does the company's own search for subsequent events end?",
+        "How are later changes in exchange rates treated?",
+        "Why should the lawyer's letter be dated near the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00031.tbs-concept": 1,
-    "TBS-AUD-00031.tbs-steps": 1,
-    "TBS-AUD-00031.tbs-exhibits": 1
+    "TBS-AUD-00031.tbs-concept": 2,
+    "TBS-AUD-00031.tbs-steps": 2,
+    "TBS-AUD-00031.tbs-exhibits": 2
   }
 }

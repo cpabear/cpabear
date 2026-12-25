@@ -3,33 +3,33 @@
   "hash": "d099015f272e",
   "answers": [
     {
-      "id": "MCQ-AUD-00497.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00497.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The Year 4 audit.\" An unchanged control that addresses no significant risk must be tested at least once in every third audit. The Year 1 test can support Years 2 and 3.\n\n**The Year 2 audit.** Testing every year is the PCAOB approach for issuers. Polar is a nonissuer, so this is earlier than required.\n\n**The Year 3 audit.** Years 1, 2, and 3 already include the Year 1 test, so Year 3 can still rely on it.\n\n**The Year 4 audit.** This is the answer. Years 2 and 3 have no test, so Year 4 must have one. Before then, Honeycomb confirms each year that the control is unchanged.\n\n**The Year 5 audit.** This leaves three audits in a row, Years 2 through 4, without a test.",
+      "text": "The answer is the Year 4 audit. Under AU-C 330, an unchanged control that does not address a significant risk must be tested at least once in every third audit. The Year 1 test can support reliance in the next two audits, Year 2 and Year 3, so the next test comes no later than Year 4.\n\n**The Year 2 audit.** Testing every relied-on control every year is the PCAOB approach for issuers. Polar is a nonissuer, and AU-C 330 lets Honeycomb use prior-audit evidence about an unchanged control that does not address a significant risk, so Year 2 is earlier than the rule requires.\n\n**The Year 3 audit.** This allows only one audit without a test. \"At least once in every third audit\" means any three audits in a row must include a test. Years 1, 2, and 3 already include the Year 1 test, so Year 3 can still rely on it.\n\n**The Year 4 audit.** This is the answer. Years 2, 3, and 4 must also include a test, and Years 2 and 3 have none, so the control must be tested again no later than the Year 4 audit. In Years 2 and 3, Honeycomb must still confirm through inquiry combined with observation or inspection that the control has not changed.\n\n**The Year 5 audit.** This allows three audits without a test. Years 2, 3, and 4 would then be three audits in a row with no test, which breaks the rule.\n\nHoneycomb should also test some controls in each audit, so the retesting of all its relied-on controls does not fall in a single year.",
       "followups": [
         "What if the vendor approval control changed in Year 3?",
         "Why spread control testing across audits?",
         "Would a significant risk control follow this cycle?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00497.mcq-concept.v2",
+      "id": "MCQ-AUD-00497.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Evidence about a control goes stale. Under AU-C 330, a nonissuer's auditor may rely on an earlier test, within limits:\n\n- Each audit, confirm the control is unchanged, through inquiry combined with observation or inspection.\n- Test an unchanged control at least once every third audit.\n- Test controls over significant risks every time.\n- Test some controls in each audit.\n\nSo a Year 1 test of Polar's vendor approval covers Years 2 and 3, and Year 4 needs a new test. PCAOB standards have no such rotation.\n\nSee [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
+      "text": "This question tests how long prior-audit evidence about a control can last under AICPA standards.\n\nThe idea is that evidence goes stale. A control that worked when tested, and has not changed since, is likely still working, so a nonissuer's auditor may lean on that test for a while. AU-C 330 sets the limits:\n\n- The auditor must confirm in each audit, through inquiry combined with observation or inspection, that the control has not changed. A changed control is tested in the current audit.\n- An unchanged control must still be tested at least once in every third audit.\n- Controls that address a significant risk are tested in the current period.\n- The auditor should test some controls in each audit.\n\nFor Polar's vendor approval control, the timeline runs like this:\n\n| Audit | What Honeycomb does |\n|---|---|\n| Year 1 | Tests the control |\n| Year 2 | Confirms no change; uses the Year 1 evidence |\n| Year 3 | Confirms no change; uses the Year 1 evidence |\n| Year 4 | Tests the control again |\n\nPCAOB standards have no such rotation: an issuer's auditor obtains evidence each year about the controls it relies on, though knowledge from prior audits can reduce the testing.\n\nSo the latest audit in which Honeycomb must test the control again is Year 4. See [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
       "followups": [
         "What procedures confirm the control has not changed?",
         "How does this rule differ for an issuer?",
         "Can Honeycomb test the control earlier than Year 4?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00497.mcq-explain-choices": 2,
-    "MCQ-AUD-00497.mcq-concept": 2,
+    "MCQ-AUD-00497.mcq-explain-choices": 3,
+    "MCQ-AUD-00497.mcq-concept": 3,
     "MCQ-AUD-00497.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "94f9345c7862",
   "answers": [
     {
-      "id": "MCQ-REG-00426.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00426.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is joint return with Ned; married filing separately. Remarriage ends Vera's right to file jointly with Hugo.\n\n**Joint return with Hugo; joint return with Vera.** This would apply only if Vera had not remarried by year-end.\n\n**Joint return with Ned; single.** Hugo's status is tested at death, when Hugo was married, so single is wrong.\n\n**Married filing separately; married filing separately.** Vera and Ned are married on December 31 and want a joint return.\n\n**Joint return with Ned; married filing separately.** This is the answer. Hugo's $40,000 of wages goes only on Hugo's final return.",
+      "text": "The answer is joint return with Ned; married filing separately. Vera's remarriage before year-end ends her right to file jointly with Hugo, so she files with Ned, and Hugo's final return, with no joint return to join, is married filing separately.\n\n**Joint return with Hugo; joint return with Vera.** This would be right if Vera had stayed unmarried through December 31, since a survivor may usually file jointly with a spouse who died during the year. But a survivor who remarries before the end of the year may not file jointly with the deceased spouse, and Vera married Ned on December 12.\n\n**Joint return with Ned; single.** The first half is right. The second half tests Hugo's status on December 31, after his death. A decedent's marital status is tested at death, and on March 3 Hugo was married to Vera, so his return is married filing separately, not single.\n\n**Married filing separately; married filing separately.** This gets Hugo right but not Vera. Vera and Ned are married on December 31 and both want a joint return, so nothing stops them. Vera could file separately, but she does not have to.\n\n**Joint return with Ned; married filing separately.** This is the answer. Vera files jointly with Ned for 2026, and Hugo's executor files Hugo's final return as married filing separately. Hugo's $40,000 of wages appears only on his own final return, not on Vera and Ned's joint return.\n\nThe $40,000 of wages does not affect either filing status. It only determines where Hugo's income is reported.",
       "followups": [
         "What if Vera had married Ned in January 2027?",
         "Who decides whether Hugo joins in a joint return?",
         "Could Vera later qualify as a surviving spouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00426.mcq-concept.v2",
+      "id": "MCQ-REG-00426.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Usually a survivor is treated as married for the year of death and may file jointly with the deceased spouse. That return covers the decedent's income through death and the survivor's for the full year.\n\nRemarriage before December 31 closes that option (§6013(a)(2)). The survivor files with the new spouse, jointly or separately. The decedent was married at death, so with no joint return to join, the decedent's return is married filing separately, not single.\n\nSo Vera files jointly with Ned, and Hugo's executor files married filing separately.\n\nSee [Joint Returns in the Year a Spouse Dies](/reg/taxation-of-individuals/filing-status#joint-returns-in-the-year-a-spouse-dies).",
+      "text": "This question tests how a spouse's death and a remarriage in the same year fit together.\n\nNormally a death does not end the marriage for the year it happens. The survivor is treated as married, because marital status is tested at the spouse's death, and may file a joint return with the deceased spouse. That return reports the decedent's income from January 1 through the date of death and the survivor's for the whole year, with the full joint brackets and standard deduction. The executor decides whether the decedent joins in.\n\nRemarriage before December 31 closes that door. A survivor who remarries before the end of the year may not file jointly with the deceased spouse (§6013(a)(2)). The survivor files with the new spouse instead, jointly or separately. The decedent was married at death, so his status is not single; with no joint return to join, his final return is married filing separately.\n\n| Return | Vera stays unmarried | Vera remarries by December 31 |\n|---|---|---|\n| Vera's 2026 return | Joint with Hugo | Joint with Ned (or separate) |\n| Hugo's final 2026 return | Joint with Vera | Married filing separately |\n\nVera married Ned on December 12, so the right-hand column applies: a joint return with Ned for Vera, and married filing separately for Hugo. See [Joint Returns in the Year a Spouse Dies](/reg/taxation-of-individuals/filing-status#joint-returns-in-the-year-a-spouse-dies).",
       "followups": [
         "What income goes on a joint return with a decedent?",
         "What if no executor is appointed by the due date?",
         "Can an executor replace a survivor's joint return later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00426.mcq-explain-choices": 2,
-    "MCQ-REG-00426.mcq-concept": 2,
+    "MCQ-REG-00426.mcq-explain-choices": 3,
+    "MCQ-REG-00426.mcq-concept": 3,
     "MCQ-REG-00426.mcq-remember": 1
   }
 }

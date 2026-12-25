@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00807.mcq-concept.v2",
+      "id": "MCQ-FAR-00807.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To convert net income, start from cash-basis income and apply each balance's change once:\n\n| Change during the year in | Increase | Decrease |\n|---|---|---|\n| Receivables, prepaid expenses, and inventory | Add | Subtract |\n| Payables, accrued liabilities, and unearned revenue | Subtract | Add |\n\nThen deduct depreciation, since the cash basis records none, and add back any equipment purchases expensed when paid. Grizzly bought none. See [Converting Net Income and Equity](/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity).",
+      "text": "This question tests the shortcut for converting cash-basis net income to accrual net income. When a question asks only for net income, there is no need to rebuild each revenue and expense: start from cash-basis income and apply each balance's change once.\n\n| Change during the year in | Increase | Decrease |\n|---|---|---|\n| Receivables, prepaid expenses, and inventory | Add | Subtract |\n| Payables, accrued liabilities, and unearned revenue | Subtract | Add |\n\nThe logic: an asset increase means accrual income has something cash-basis income lacks (revenue earned but not collected, or a payment that is not yet expense). A liability increase means the reverse (an expense incurred but not paid, or cash collected that is not yet revenue).\n\nThen deal with long-lived assets. Starting from pure cash-basis income, add back any equipment purchases deducted when paid and subtract depreciation. Grizzly bought no equipment in Year 2, so there is nothing to add back, but the $12,000 of depreciation comes out.\n\nFor Grizzly:\n\n| Item | Change | Effect |\n|---|---|---:|\n| Accounts receivable | Up $12,000 | +$12,000 |\n| Prepaid insurance | Down $3,000 | -$3,000 |\n| Accrued wages payable | Up $6,000 | -$6,000 |\n| Unearned revenue | Down $6,000 | +$6,000 |\n| Depreciation | | -$12,000 |\n\n$150,000 + $12,000 - $3,000 - $6,000 + $6,000 - $12,000 = $147,000. See [Converting Net Income and Equity](/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity).",
       "followups": [
         "Where do inventory and payables fit in this table?",
         "When should I start from modified cash basis income?",
         "Can I check this by rebuilding revenue and expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00807.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00807.mcq-explain-choices": 1,
-    "MCQ-FAR-00807.mcq-concept": 2,
+    "MCQ-FAR-00807.mcq-concept": 3,
     "MCQ-FAR-00807.mcq-steps": 1
   }
 }

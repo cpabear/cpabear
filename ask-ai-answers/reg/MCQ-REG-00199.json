@@ -3,33 +3,33 @@
   "hash": "9518e4c151e3",
   "answers": [
     {
-      "id": "MCQ-REG-00199.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00199.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the contract to buy a month's supply of fresh produce. Under RUPA, an act apparently in the ordinary course binds the partnership unless the partner lacked authority and the other party knew or had notice. Other acts need actual authorization.\n\n**A contract to sell the building.** Selling the place where the restaurant operates is not part of running it. Ben and Cal did not authorize it.\n\n**A contract to buy a month's supply of fresh produce.** This is the answer. Buying food is ordinary restaurant business. Ava lacked authority, because the other two objected, but the seller did not know that.\n\n**A guarantee of a bank loan to her brother's bakery.** Guaranteeing another's debt is not restaurant business, and nobody authorized it.\n\n**A lease of space to open a car wash.** A car wash is not the kind of business Grizzly carries on. For such an act, the landlord's ignorance does not help.",
+      "text": "The answer is the contract to buy a month's supply of fresh produce. Under RUPA, a partner's act that is apparently for carrying on the partnership's business in the ordinary course binds the partnership, unless the partner lacked authority and the third party knew or had notice of that. An act outside the ordinary course binds the partnership only if the other partners actually authorized it.\n\n**A contract to sell the building.** Selling the building a restaurant operates from is not part of running a restaurant; it disposes of the place where the business is carried on. It binds Grizzly only if the other partners authorized it, and under the default rules a matter outside the ordinary course needs all of them. Ben and Cal objected.\n\n**A contract to buy a month's supply of fresh produce.** This is the answer. Buying food is exactly what a restaurant does, so the act is apparently in the ordinary course. Ava had no actual authority, because Ben and Cal, a majority, objected to an ordinary matter. But the produce seller knew nothing about the objections, so the exception does not apply, and Grizzly is bound.\n\n**A guarantee of a bank loan to her brother's bakery.** Guaranteeing someone else's debt is not apparently part of running a restaurant. It binds Grizzly only with the other partners' authorization, which they withheld.\n\n**A lease of space to open a car wash.** A car wash is not business of the kind Grizzly carries on, so starting one is outside the ordinary course. The landlord's ignorance of the objections does not help it, because for these acts the test is actual authorization, not notice.\n\nThe third party's ignorance matters only for the produce contract. For the other three acts, the question is whether the partners authorized them, and they did not.",
       "followups": [
         "Is Ava liable to Grizzly for the produce contract?",
         "What if the produce seller knew Ben and Cal objected?",
         "Could Grizzly's agreement give Ava power to sell the building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00199.mcq-concept.v2",
+      "id": "MCQ-REG-00199.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each partner is an agent of the partnership. Whether one partner's act binds it depends first on the kind of act:\n\n| Kind of act | Binds the partnership when |\n|---|---|\n| Apparently in the ordinary course of the business, or business of the kind it carries on | Always, unless the partner lacked authority **and** the third party knew or had notice of that |\n| Not apparently in the ordinary course | Only if the other partners actually authorized it |\n\nSo the partners' private disagreement does not defeat an ordinary contract with an unaware outsider. The partner who acted without authority is liable to the partnership for resulting loss.\n\nBuying produce is ordinary. The other three acts are not, and Ben and Cal refused consent. See [Partners' Authority to Bind the Partnership](/reg/business-law/business-structures#partners-authority-to-bind-the-partnership).",
+      "text": "This question tests when one partner can bind a general partnership on her own. Every partner is an agent of the partnership, so the answer turns on what kind of act it is, not on whether the other partners agreed.\n\nThe rule under RUPA has two parts:\n\n| Kind of act | Binds the partnership when |\n|---|---|\n| Apparently in the ordinary course of the partnership's business, or business of the kind it carries on | Always, unless the partner lacked authority **and** the third party knew or had notice of that |\n| Not apparently in the ordinary course | Only if the other partners actually authorized it |\n\nSo for an ordinary act, the partners' internal disagreement does not protect the partnership against an outsider who does not know about it. The outsider keeps the contract, and the partner who acted without authority is liable to the partnership for any resulting loss.\n\nApply it to Grizzly's restaurant. Buying a month of produce is in the ordinary course. Ava lacked actual authority, since Ben and Cal, a majority, objected to an ordinary matter, but the seller knew nothing of it, so Grizzly is bound. Selling the building, guaranteeing a relative's loan, and opening a car wash are not apparently in the ordinary course of running a restaurant. Under the default rules they need all the partners' consent, and Ben and Cal refused. That is why only the produce contract most likely binds Grizzly. See [Partners' Authority to Bind the Partnership](/reg/business-law/business-structures#partners-authority-to-bind-the-partnership).",
       "followups": [
         "How are ordinary matters decided among the partners?",
         "What counts as business of the kind a partnership carries on?",
         "Does a limit in the agreement bind outsiders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00199.mcq-explain-choices": 2,
-    "MCQ-REG-00199.mcq-concept": 2,
+    "MCQ-REG-00199.mcq-explain-choices": 3,
+    "MCQ-REG-00199.mcq-concept": 3,
     "MCQ-REG-00199.mcq-remember": 1
   }
 }

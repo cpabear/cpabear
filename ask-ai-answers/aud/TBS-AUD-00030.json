@@ -3,45 +3,45 @@
   "hash": "df76ff22f1d0",
   "answers": [
     {
-      "id": "TBS-AUD-00030.tbs-concept.v2",
+      "id": "TBS-AUD-00030.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "For debt and equity, the auditor looks beyond agreeing balances to completeness, covenants, classification, and authorization.\n\n- **Lenders.** Confirm even zero-balance lenders, to find unrecorded borrowing.\n- **Covenants.** After a violation, debt is current unless the lender waives its demand right for more than one year from the balance sheet date.\n- **Refinancing.** Short-term debt can be noncurrent if the company intends to refinance it long term and signs a qualifying agreement before the statements are issued. Only the amount that the agreement makes available counts.\n- **Dividends.** A liability arises at declaration, on outstanding shares only.\n- **Analytics.** Compare differences with the procedure's threshold.\n\nThe Stonebridge memo's passages turn on these ideas. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
+      "text": "A loan balance can agree with the lender's records and still be reported wrongly. So the auditor also asks whether any debt is missing, whether the terms were met, when the lender can demand payment, and who approved what the company did.\n\n- **Missing debt.** The client's records cannot show a loan that was never recorded. The auditor asks every lender the company dealt with during the year, and compares interest expense with what the known debt should cost.\n- **Covenants.** The auditor recalculates each ratio from audited figures. If a violation lets the lender demand repayment, the debt is current, because the company no longer controls when it pays. A waiver changes that only if the lender gives up its right for more than one year from the balance sheet date.\n- **Refinancing.** A note due within a year can be noncurrent if the company intends to replace it with long-term financing and shows, before the statements are issued, that it can. The exception stops at the amount that the new financing provides, since the rest will still use current cash.\n- **Dividends.** The liability arises when the board declares the dividend. The amount is the rate times the shares outstanding on the record date.\n- **What the evidence covers.** A confirmation supports only what the other party was asked about and answered. Approval by the board shows in its minutes.\n\nFor Stonebridge, set each sentence of the memo beside the dates, amounts, and terms in the exhibits, and ask whether the evidence it cites can support what it concludes. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
       "followups": [
-        "What does a debt covenant violation do to classification?",
-        "Why exclude treasury shares from dividends?",
-        "When can short-term debt be classified as noncurrent?"
+        "When does a grace period keep debt noncurrent?",
+        "What if a note is repaid before it is refinanced?",
+        "How can a covenant violation bear on going concern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00030.tbs-steps.v1",
+      "id": "TBS-AUD-00030.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"We did not send a request\".** Choose the revision that also sends Halvard a request, because a zero-balance lender can reveal unrecorded borrowing.\n2. **\"Because the replies agreed\".** Delete it. Agreeing balances say nothing about covenants, classification, or other debt.\n3. **\"Management computed the ratio\".** The audited ratio of 1.10 is below 1.25, so choose the revision saying the bank could demand repayment.\n4. **\"Because the waiver was obtained\".** The waiver ends March 31, Year 3, not more than one year after year end, so the whole $4,000,000 is current.\n5. **\"Because Stonebridge intends to refinance\".** The agreement provides $1,200,000, so that much is noncurrent and $300,000 is current.\n6. **\"Because the $48,000 difference\".** It exceeds the $20,000 threshold, so ask management for an explanation and corroborate it.\n7. **\"Dividends payable of $450,000\".** Treasury shares get no dividends, so only outstanding shares count: (900,000 - 60,000) × $0.50 = $420,000. Propose a $30,000 adjustment.\n8. **\"The dividend the board declared\".** Keep the original text. The dividend declared on February 2, Year 3, is not a liability at December 31, Year 2, but the team evaluates disclosure as a subsequent event.\n9. **\"We confirmed the shares authorized\".** Keep it. An independent transfer agent gives strong external evidence.\n10. **\"Because Keystone's reply agreed\".** Delete it. Share counts do not show authorization, which comes from board minutes.",
+      "text": "1. **\"We did not send a request to Halvard...\"** A zero balance in the client's records does not prove that nothing is owed. Choose **We also sent a request to Halvard Credit Union**. Management's representation cannot replace that evidence, and a negative request adds little.\n2. **\"Because the replies agreed, no further procedures...\"** Choose **[Delete Text]**. The replies support the balances. They say nothing about covenants, classification, interest, or other lenders, so both alternatives claim too much as well.\n3. **\"Management computed the ratio as 1.30...\"** Management used the unadjusted trial balance. The Debt Summary gives 1.10 from audited figures, below the 1.25 minimum. Choose the version ending **so the bank could demand repayment at December 31, Year 2**. A small shortfall is still a violation.\n4. **\"Because the waiver was obtained...\"** The bank's letter waives its right only through March 31, Year 3, three months after year-end. Choose the version in which **the whole $4,000,000 is classified as current**. Getting the waiver before issuance does not make it long enough.\n5. **\"Because Stonebridge intends to refinance the note...\"** Intent is not enough, but the Pinecrest agreement was signed on February 20, before the March 10 issuance, runs five years, and meets the other conditions. It provides $1,200,000, and $1,500,000 - $1,200,000 = $300,000. Choose **$1,200,000 of the note is classified as noncurrent and $300,000 as current**.\n6. **\"Because the $48,000 difference is less than performance materiality...\"** The Planning Notes set $20,000 for this procedure, and $423,000 - $375,000 = $48,000. Choose the version that will **ask management for an explanation, such as borrowing on the Halvard line during the year, and corroborate it**. An adjustment would be premature while the cause is unknown.\n7. **\"Dividends payable of $450,000...\"** The company holds 60,000 of its own shares, and treasury shares receive no dividends: 900,000 - 60,000 = 840,000 shares, and 840,000 × $0.50 = $420,000. Choose **Dividends payable should be $420,000**, with an adjustment of $450,000 - $420,000 = $30,000.\n8. **\"The dividend the board declared on February 2, Year 3...\"** Keep it: **[Original text]**. No obligation existed at year-end, because the board had not yet declared it.\n9. **\"We confirmed the shares authorized, issued and outstanding...\"** Keep it: **[Original text]**. Keystone is independent, so its reply is stronger than Stonebridge's own certificate book. The test is needed even with no new shares, because the dividend depends on the count.\n10. **\"Because Keystone's reply agreed, the dividends... were properly authorized.\"** Choose **[Delete Text]**. The agent confirmed shares, not approval, which the board minutes show. Its reply does not prove dividends payable or retained earnings either.",
       "followups": [
-        "Why is the threshold used instead of performance materiality?",
-        "Where does evidence of dividend authorization come from?",
-        "What if the waiver had run past one year?"
+        "What if the waiver ran through January of Year 4?",
+        "How would borrowing on the Halvard line change the expectation?",
+        "Would shares issued in January receive the December dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00030.tbs-exhibits.v2",
+      "id": "TBS-AUD-00030.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Debt Summary.** Use lenders, balances, rates, due dates, and the covenant to check the confirmation, covenant, refinancing, and interest passages. Note the line of credit's balance, the principal payment date, the recorded interest, and both coverage ratios, asking which ratio an auditor should rely on.\n\n**Minutes and Agreements.** Check the dividend passages against the declaration dates and share counts. Check the Ashcombe passage against the waiver's end date, and the Larchfield passage against the agreement's amount, date, and terms. For the capital stock passages, note who the transfer agent is, and decide what its reply about shares can and cannot show.\n\n**Planning Notes.** Use the interest threshold and performance materiality for the interest passage, deciding which applies. The expected issuance date helps with the refinancing and waiver passages.",
+      "text": "**Debt Summary.** Use this for the passages on confirmations, the covenant, and interest.\n\n- **The lenders.** Compare the three names with the lenders to whom the memo says requests were sent.\n- **Ashcombe's terms.** Note the minimum ratio, when it is measured, and what the bank may do if it is not met. Then look at the two ratios below the table and ask which figures each was computed from.\n- **The balances and rates.** The memo's expected interest of $375,000 uses them. Because the principal payment was made on the last day of the year, that expectation is computed correctly.\n- **Recorded interest.** Compare it with the expectation.\n\n**Minutes and Agreements.** Use this for classification, dividends, and shares.\n\n- **The two declarations.** For each one, compare the date of declaration with December 31. The record dates tell you which shares count.\n- **Ashcombe's letter.** Find the date on which the waiver ends, and measure from the balance sheet date.\n- **The Pinecrest agreement.** Check its date, its length, the lender's right to cancel, and its amount, and compare the amount with the Larchfield note.\n- **Capital stock.** Note how many shares are issued and how many the company holds itself, and decide which number a dividend is paid on. Note too who keeps the shareholder records, and what that party would and would not know.\n- **Dividends payable.** Recompute the recorded $450,000 yourself.\n\n**Planning Notes.** Use this for two decisions.\n\n- **The two limits.** Read what each amount is for, then decide which one the interest passage should use.\n- **The expected issuance date.** Compare it with the date of the refinancing agreement.",
       "followups": [
-        "What does a confirmation of debt prove?",
-        "Why look at minutes after year end?",
-        "How is an interest expense expectation built?"
+        "What else does the auditor ask lenders to confirm?",
+        "What do the articles of incorporation show?",
+        "Which entries in retained earnings deserve a close look?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00030.tbs-concept": 2,
-    "TBS-AUD-00030.tbs-steps": 1,
-    "TBS-AUD-00030.tbs-exhibits": 2
+    "TBS-AUD-00030.tbs-concept": 3,
+    "TBS-AUD-00030.tbs-steps": 2,
+    "TBS-AUD-00030.tbs-exhibits": 3
   }
 }

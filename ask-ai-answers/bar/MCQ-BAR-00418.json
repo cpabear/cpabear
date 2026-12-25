@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00418.mcq-steps.v1",
+      "id": "MCQ-BAR-00418.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Quick assets before.** Cash $1,000,000 + receivables $3,000,000 = $4,000,000.\n2. **Current liabilities before.** Payables $2,000,000 + bank borrowing $3,000,000 = $5,000,000, for a quick ratio of 0.80.\n3. **Apply just-in-time.** Inventory falls $2,000,000 and cash rises $2,000,000.\n4. **Apply the repayment.** Cash falls $2,000,000, back to $1,000,000, and bank borrowing falls to $1,000,000.\n5. **Quick assets after.** $1,000,000 + $3,000,000 = $4,000,000.\n6. **Current liabilities after.** $2,000,000 + $1,000,000 = $3,000,000.\n7. **Quick ratio.** $4,000,000 ÷ $3,000,000 = 1.33.\n\nThe answer is 1.33.\n\nOn the exam, follow the cash: when a question frees cash and then spends it, the ratio changes through what the cash pays for.",
+      "text": "1. **Quick assets before.** Inventory is left out, because it must be sold before it can pay a bill: $1,000,000 + $3,000,000 = $4,000,000.\n2. **Inventory cut.** Inventory falls by $2,000,000 and cash rises by the same amount, so for a moment quick assets are higher.\n3. **Repayment.** Sun Bear sends that cash straight to the bank. Cash is back at $1,000,000, and bank borrowing falls to $3,000,000 - $2,000,000 = $1,000,000.\n4. **Quick assets after.** Still $4,000,000.\n5. **Current liabilities after.** $2,000,000 + $1,000,000 = $3,000,000.\n6. **Quick ratio.** $4,000,000 ÷ $3,000,000 = **1.33**, up from 0.80.\n7. **Price increase.** The 0.5% stays out. It lowers future income, not these balances.\n\nThe most common slip is to stop after step 2, with the cash still on hand and the debt unpaid, which gives 1.20. Another is to include the remaining $4,000,000 of inventory, which gives the current ratio, 2.67.",
       "followups": [
         "What if Sun Bear repaid only $1,000,000?",
         "What happens to working capital after the change?",
-        "How would the ratios look if the cash bought inventory?"
+        "What would the current ratio have been before?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00418.mcq-explain-choices": 1,
     "MCQ-BAR-00418.mcq-concept": 1,
-    "MCQ-BAR-00418.mcq-steps": 1
+    "MCQ-BAR-00418.mcq-steps": 2
   }
 }

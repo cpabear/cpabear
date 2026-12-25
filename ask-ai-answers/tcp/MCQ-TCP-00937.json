@@ -3,28 +3,28 @@
   "hash": "b70947df8232",
   "answers": [
     {
-      "id": "MCQ-TCP-00937.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00937.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000; $90,000. A shareholder treats a complete liquidation as a sale of the stock (§331) and takes the property at FMV.\n\n**$0; $90,000.** This disallows the loss. The loss limits in a liquidation apply to the corporation's losses, not to a shareholder's loss on stock.\n\n**$0; $120,000.** This applies §332: no gain or loss and a carryover basis. That is only for a corporate parent owning at least 80%. Casey is an individual with 30%.\n\n**$20,000; $90,000.** This is the answer. Casey receives $40,000 + $90,000 = $130,000 for a $150,000 stock basis: a $20,000 long-term capital loss. The equipment takes its $90,000 FMV.\n\n**$20,000; $120,000.** The loss is right, but Grizzly's $120,000 basis does not carry over. Casey takes the equipment at FMV.",
+      "text": "The answer is $20,000; $90,000. In a complete liquidation, a shareholder treats the distribution as payment for the stock under §331, recognizing capital gain or loss, and takes the property at FMV.\n\n**$0; $90,000.** This disallows Casey's loss. The loss limits in a liquidation (no loss on certain distributions to a related shareholder, and no loss on property contributed to create one) apply to the corporation's losses on the property it distributes. They do not limit a shareholder's loss on her stock.\n\n**$0; $120,000.** This applies §332, under which a parent recognizes no gain or loss and takes the subsidiary's basis in the assets. Section 332 applies only to a corporate shareholder that owns at least 80% of the liquidating corporation's voting power and value. Casey is an individual with 30%.\n\n**$20,000; $90,000.** This is the answer. Casey's amount realized is $40,000 + $90,000 = $130,000, and her stock basis is $150,000, so she has a $20,000 capital loss, long-term because she held the stock for 6 years. Her basis in the equipment is its $90,000 FMV.\n\n**$20,000; $120,000.** This gets the loss right but carries over Grizzly's $120,000 basis in the equipment. A shareholder in a taxable liquidation takes the property at its FMV, as if she had bought it.\n\nGrizzly's $120,000 basis matters only for Grizzly's own loss on distributing the equipment.",
       "followups": [
         "Does Grizzly recognize its loss on the equipment?",
         "What if Casey's stock basis were $100,000?",
         "How would a mortgage on the equipment change Casey's result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00937.mcq-concept.v2",
+      "id": "MCQ-TCP-00937.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a complete liquidation, the shareholder gives up stock and receives the corporation's assets. Under §331, that is a sale of the stock. Gain or loss is the FMV of cash and property received minus stock basis. Each property takes a basis equal to its FMV.\n\nThe exception is §332: a corporate parent owning at least 80% of a subsidiary recognizes nothing and takes a carryover basis. Casey is an individual, so §331 applies, and Grizzly's basis does not matter to Casey. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "text": "The question tests the shareholder's side of a complete liquidation. The idea: when a corporation liquidates, the shareholder gives up her stock and gets the corporation's assets in return. Tax law treats that as a sale of the stock for whatever she receives.\n\nThe rule (§331): the shareholder recognizes capital gain or loss equal to the FMV of what she receives (cash plus property) minus her stock basis. Her basis in each property received is its FMV. On the other side, the corporation (§336) recognizes gain and loss as if it sold each asset at FMV, with loss limits for related shareholders and for property contributed to create a loss. The one big exception is §332: a corporate parent owning at least 80% of a subsidiary recognizes nothing and takes a carryover basis.\n\nApplied to Casey: she receives $40,000 of cash and equipment worth $90,000, $130,000 in all, for stock with a $150,000 basis. She recognizes a $20,000 capital loss, long-term because she held the stock for 6 years, and takes the equipment at a $90,000 basis. Grizzly's $120,000 basis does not carry over to her, because §332 does not apply to an individual 30% shareholder.\n\nThe chapter's table for both sides of a liquidation is in [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
       "followups": [
         "When is a corporation's liquidation loss disallowed?",
         "How does a §332 liquidation treat the subsidiary's NOLs?",
         "What if Casey were a corporation owning 85%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00937.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00937.mcq-explain-choices": 2,
-    "MCQ-TCP-00937.mcq-concept": 2,
+    "MCQ-TCP-00937.mcq-explain-choices": 3,
+    "MCQ-TCP-00937.mcq-concept": 3,
     "MCQ-TCP-00937.mcq-steps": 1
   }
 }

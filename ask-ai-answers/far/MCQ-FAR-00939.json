@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00939.mcq-concept.v2",
+      "id": "MCQ-FAR-00939.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a periodic system, cost of goods sold = beginning inventory + net purchases - ending inventory. Net purchases include what it cost to buy and bring in goods, less anything given back:\n\n| Item | Treatment |\n|---|---|\n| Purchases | Added |\n| Freight-in | Added, a cost of getting goods ready for sale |\n| Purchase returns and allowances | Subtracted |\n| Purchase discounts taken | Subtracted |\n| Freight-out | Left out, a selling expense |\n\nBear's net purchases are $511,000, so cost of goods sold is $496,000. Net sales are not used.\n\nSee [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system).",
+      "text": "This question tests what goes into net purchases in a periodic inventory rollforward. A periodic system has no running record of cost of goods sold. Instead, the count sets ending inventory, and cost of goods sold is whatever the identity leaves over:\n\nCost of goods sold = beginning inventory + net purchases - ending inventory\n\nNet purchases come from the ledger's purchase accounts, and the rule is that they hold everything it cost to buy the goods and bring them in, less anything given back:\n\n| Item | Treatment |\n|---|---|\n| Purchases | Added |\n| Freight-in | Added, a cost of getting goods ready for sale |\n| Purchase returns and allowances | Subtracted |\n| Purchase discounts taken | Subtracted |\n| Freight-out | Left out, a selling expense |\n\nFor Bear, net purchases are $520,000 + $12,000 - $14,000 - $7,000 = $511,000. Goods available for sale are $80,000 + $511,000 = $591,000, and with $95,000 counted at year-end, cost of goods sold is $496,000.\n\nNet sales of $800,000 do not enter the computation. They would come in only to estimate what should be on hand, as a check on the count. See [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system).",
       "followups": [
         "How does the gross profit method estimate ending inventory?",
         "Why isn't shrinkage recorded separately in a periodic system?",
         "What is Bear's gross profit for Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00939.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00939.mcq-explain-choices": 1,
-    "MCQ-FAR-00939.mcq-concept": 2,
+    "MCQ-FAR-00939.mcq-concept": 3,
     "MCQ-FAR-00939.mcq-steps": 1
   }
 }

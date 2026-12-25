@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00207.mcq-concept.v2",
+      "id": "MCQ-TCP-00207.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Only a surviving spouse may treat an inherited IRA as their own. The choice has a trade-off:\n\n- **Roll into her own IRA.** RMDs wait until Jamie reaches her own applicable age, but withdrawals before 59½ bear the 10% additional tax.\n- **Keep an inherited IRA.** The inherited IRA rules govern RMDs, but distributions are made because the owner died, so there is no additional tax at any age.\n\nIncome tax is the same either way. The IRA has no basis, so the whole $30,000 is ordinary income. A young spouse who needs cash soon often keeps the inherited IRA. See [Inherited IRAs](/tcp/personal-financial-planning/#inherited-iras).",
+      "text": "This question tests a surviving spouse's choice between rolling an inherited IRA into her own IRA and keeping it as an inherited IRA, and how the 10% additional tax differs between the two.\n\nIn plain English, a surviving spouse has an option no other beneficiary has: she can make the IRA her own. That postpones RMDs until she reaches her own applicable age, which helps later in life. But it also makes the money hers in every respect, including the rule that withdrawals before 59½ bear the additional tax. An inherited IRA, by contrast, pays out because the owner died, and distributions after the owner's death are exempt from the additional tax at any age.\n\nThe rules from the chapter, for a $30,000 withdrawal at 45:\n\n| | Roll into her own IRA | Keep as an inherited IRA |\n|---|---|---|\n| RMDs | Postponed to Jamie's own applicable age | Under the inherited IRA rules |\n| Ordinary income | $30,000 | $30,000 |\n| 10% additional tax | $3,000 | $0 |\n\nThe income tax is the same either way, since the IRA holds no basis. Only the additional tax differs, so the answer is $3,000; $0. A younger spouse who will need the money soon often keeps the inherited IRA. See [Inherited IRAs](/tcp/personal-financial-planning/#inherited-iras).",
       "followups": [
         "Is a surviving spouse an eligible designated beneficiary?",
         "Do other beneficiaries also escape the additional tax?",
         "Which beneficiaries must empty an inherited IRA in 10 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00207.mcq-steps.v2",
+      "id": "MCQ-TCP-00207.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the ordinary income:** there is no basis, so $30,000 is income either way.\n2. **Rollover case:** the IRA is now Jamie's own, she is under 59½, and paying a loan is no exception. $30,000 × 10% = $3,000.\n3. **Inherited IRA case:** the distribution follows the owner's death, so the additional tax is $0.\n4. **Answer in the order asked:** **$3,000; $0**.",
+      "text": "1. **Find the income on the withdrawal.** The IRA holds no basis, so the $30,000 is ordinary income either way.\n2. **Rollover case: whose IRA is it?** After the rollover it is Jamie's own IRA, and she is 45, under 59½.\n3. **Rollover case: compute the additional tax.** Paying off a loan is not an exception: $30,000 × 10% = $3,000.\n4. **Inherited IRA case: check the exception.** Distributions from an inherited IRA are made after the owner's death and never bear the additional tax.\n5. **Inherited IRA case: additional tax.** $0.\n6. **Answer in the order asked.** Rollover first, then inherited: $3,000; $0.\n\nAnswer: $3,000; $0.\n\nExam tip: the death-of-owner exception belongs to the inherited account, not to the beneficiary. Move the money into the beneficiary's own IRA and the exception is gone.",
       "followups": [
         "What if Jamie needed the money at age 60?",
         "How long can Jamie stretch an inherited IRA?",
         "Is the $30,000 income the same either way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00207.mcq-explain-choices": 1,
-    "MCQ-TCP-00207.mcq-concept": 2,
-    "MCQ-TCP-00207.mcq-steps": 2
+    "MCQ-TCP-00207.mcq-concept": 3,
+    "MCQ-TCP-00207.mcq-steps": 3
   }
 }

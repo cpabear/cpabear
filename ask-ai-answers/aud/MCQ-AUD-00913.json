@@ -3,33 +3,33 @@
   "hash": "ce015b32c236",
   "answers": [
     {
-      "id": "MCQ-AUD-00913.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00913.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion, with no statement of cash flows added. A missing statement makes the presentation incomplete under GAAP, and the auditor does not prepare it for management.\n\n**A qualified opinion, with no statement of cash flows added.** This is the answer. An explanatory paragraph says Polar declined to present the statement, which GAAP requires. The other statements are fairly presented, so a qualification is enough.\n\n**A qualified opinion, with a statement of cash flows the auditor prepares.** Drafting a basic financial statement would make the auditor a preparer. Having the data does not change that.\n\n**An unqualified opinion on the statements that Polar presents.** GAAP requires a statement of cash flows alongside these statements. Leaving it out is a departure from GAAP.\n\n**A disclaimer of opinion, because the presentation is incomplete.** A disclaimer is for a lack of evidence. The auditor could audit everything Polar presents; the problem is a missing statement.",
+      "text": "The answer is a qualified opinion, with no statement of cash flows added. A missing statement of cash flows makes the presentation incomplete under GAAP, which normally leads to a qualified opinion, and the auditor does not prepare the missing statement for the report.\n\n**A qualified opinion, with no statement of cash flows added.** This is the answer. The explanatory paragraph says that Polar declined to present statements of cash flows and that GAAP requires them, and the opinion reads \"except that the omission of a statement of cash flows results in an incomplete presentation.\" The rest of the statements are fairly presented, so the auditor qualifies rather than going further.\n\n**A qualified opinion, with a statement of cash flows the auditor prepares.** The auditor supplies omitted information only when doing so does not put it in the position of a preparer of financial information. Drafting a basic financial statement is preparing financial information, so the auditor is not required to do it. That Polar's records contain everything needed is the tempting detail here, but it does not change the answer: availability of the data is not the only test.\n\n**An unqualified opinion on the statements that Polar presents.** Balance sheets and statements of income and stockholders' equity purport to present financial position and results of operations, and GAAP requires a statement of cash flows to go with them. Without it, the presentation is incomplete, which is a departure from GAAP, not a narrower set of statements to opine on.\n\n**A disclaimer of opinion, because the presentation is incomplete.** A disclaimer is for an inability to obtain evidence. Nothing kept the auditor from evidence; it could audit every statement Polar presents. The problem is something missing from the financial statements, which is a departure from GAAP and leads to a qualified opinion.",
       "followups": [
         "Why can the auditor supply a missing disclosure but not a statement?",
         "What does the explanatory paragraph say about the missing statement?",
         "What other omissions does the auditor not supply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00913.mcq-concept.v2",
+      "id": "MCQ-AUD-00913.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a company leaves out something GAAP requires, the auditor modifies the opinion and gives readers the missing information if practicable. The auditor reports on statements but does not write them.\n\nSo omitted information is provided only if it is reasonably obtainable from management's records and providing it does not make the auditor a preparer. A missing statement of cash flows is the classic exception: the auditor normally qualifies the opinion, explains the omission, and is not required to prepare the statement.\n\nPolar's records would allow it, but that alone is not enough. So the report is qualified, with no cash flow statement. See [Omitted Disclosures and Statements](/aud/completing-the-audit-and-reporting/sample-audit-reports#omitted-disclosures-and-statements).",
+      "text": "This question tests a special case of omitted information: a whole financial statement left out.\n\nIn plain English: when a company leaves something required out of its financial statements, the auditor modifies the opinion and, where it reasonably can, gives readers the missing information in the report. But there is a line the auditor does not cross. Its role is to report on the statements, not to write them.\n\nThe rule, as the chapter states it for issuers:\n\n- Omitted information is provided in the report if practicable: reasonably obtainable from management's accounts and records, and providing it does not require the auditor to assume the position of a preparer of financial information.\n- A missing statement of cash flows is the classic case of information the auditor does not supply. When an issuer presents balance sheets and income statements but declines to present statements of cash flows, the auditor normally qualifies the opinion, explains that the company declined to present them and that GAAP requires them, and is not required to prepare the missing statement.\n\nThe qualified opinion reads \"except that the omission of a statement of cash flows results in an incomplete presentation.\"\n\nApplied to Polar, the omission is a departure from GAAP, so neither an unqualified opinion nor a disclaimer fits. And even though Polar's records would let the auditor build the statement, preparing it would make the auditor the preparer. So the report has a qualified opinion and no statement of cash flows. See [Omitted Disclosures and Statements](/aud/completing-the-audit-and-reporting/sample-audit-reports#omitted-disclosures-and-statements).",
       "followups": [
         "How is this different from omitted debt maturities?",
         "Where does the issuer report put the explanatory paragraph?",
         "When is omitted information considered practicable to provide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00913.mcq-explain-choices": 2,
-    "MCQ-AUD-00913.mcq-concept": 2,
+    "MCQ-AUD-00913.mcq-explain-choices": 3,
+    "MCQ-AUD-00913.mcq-concept": 3,
     "MCQ-AUD-00913.mcq-remember": 1
   }
 }

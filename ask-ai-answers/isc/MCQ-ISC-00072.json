@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00072.mcq-concept.v2",
+      "id": "MCQ-ISC-00072.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **differential** backup copies all data changed since the last **full** backup. An **incremental** backup copies only the data changed since the last backup of **any** type.\n\nSo a differential grows each night until the next full backup. It takes longer to run, but a restore needs only the full backup and the latest differential. Incrementals are quicker to take, but a restore needs all of them.\n\nHere the daily changes do not overlap, so Wednesday's differential holds all three days' changes.\n\nSee [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
+      "text": "This question tests what a differential backup copies, and why it grows each night.\n\nA **differential** backup copies all data changed since the last **full** backup. An **incremental** backup copies only the data changed since the last backup of **any** type. That one difference in starting point drives everything else:\n\n| Night | Changes that day | Incremental copies | Differential copies |\n|---|---:|---:|---:|\n| Monday | 10 GB | 10 GB | 10 GB |\n| Tuesday | 6 GB | 6 GB | 16 GB |\n| Wednesday | 8 GB | 8 GB | 24 GB |\n\nThe differential keeps reaching back to Sunday, so it grows each night until the next full backup starts it over. That is the trade-off: a differential takes longer each day, but the restore is simpler, needing only the last full backup and the latest differential. Incrementals are quickest to take, but a restore needs every one of them, in order.\n\nThe stem says each day's changes are in records not changed earlier in the week, so the daily amounts add with no overlap. Wednesday night's differential copies 10 GB + 6 GB + 8 GB = 24 GB. See [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
       "followups": [
         "Which backup type uses the least storage overall?",
         "Why is a differential restore faster than an incremental one?",
         "Would a full backup every night be better?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00072.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00072.mcq-explain-choices": 1,
-    "MCQ-ISC-00072.mcq-concept": 2,
+    "MCQ-ISC-00072.mcq-concept": 3,
     "MCQ-ISC-00072.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "c8f42c13d623",
   "answers": [
     {
-      "id": "MCQ-BAR-01803.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01803.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,100,000. An enterprise fund reports every long-term liability its own activity will repay, including its pension share.\n\n**$4,000,000.** This counts only revenue bonds. It misses the terminal bonds and the pension share.\n\n**$4,600,000.** This leaves out the $1,500,000 of terminal bonds. Landing fees repay them, so their general obligation backing does not matter.\n\n**$5,500,000.** This leaves out the $600,000 pension share. A proprietary fund reports its share.\n\n**$6,100,000.** This is the answer: $4,000,000 + $1,500,000 + $600,000. Park bonds and general employees' leave are governmental.",
+      "text": "The answer is $6,100,000. An enterprise fund reports every long-term liability that its own activity will repay, whatever secures it, including its share of the net pension liability.\n\n**$4,000,000.** This counts only the airport's revenue bonds. It misses two other proprietary liabilities: the general obligation bonds that landing fees will repay, and the airport's share of the net pension liability.\n\n**$4,600,000.** This adds the pension share but leaves out the $1,500,000 of terminal bonds, presumably because they are general obligation bonds backed by the county's full faith and credit. The activity that will repay a debt decides its category, not how the debt is secured. Landing fees will repay these bonds, so they belong to the airport.\n\n**$5,500,000.** This includes both kinds of bonds but leaves out the $600,000 pension share, as if net pension liabilities appeared only in the government-wide statements. A proprietary fund that participates in the plan reports its share of the net pension liability in its own statement of net position.\n\n**$6,100,000.** This is the answer: $4,000,000 + $1,500,000 + $600,000. The park bonds ($3,000,000) and the general government employees' compensated absences ($450,000) are general long-term liabilities. They appear only in the government-wide statement of net position, under governmental activities.\n\n| Liability | In the airport's statements? | Reason |\n|---|---|---|\n| Revenue bonds | Yes | Repaid from airport revenues |\n| Terminal bonds | Yes | Repaid from landing fees |\n| Airport's pension share | Yes | Proprietary funds report their share |\n| Park bonds | No | Repaid from property taxes |\n| General government compensated absences | No | Governmental activities |",
       "followups": [
         "Do the terminal bonds also appear in the government-wide statements?",
         "What if property taxes repaid the terminal bonds instead?",
         "Would the park bonds appear in any governmental fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01803.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01803.mcq-explain-choices": 2,
+    "MCQ-BAR-01803.mcq-explain-choices": 3,
     "MCQ-BAR-01803.mcq-concept": 1,
     "MCQ-BAR-01803.mcq-steps": 1
   }

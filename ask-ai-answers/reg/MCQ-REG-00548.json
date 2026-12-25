@@ -3,33 +3,33 @@
   "hash": "a3b1764ec783",
   "answers": [
     {
-      "id": "MCQ-REG-00548.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00548.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that she keeps separate books and has changed methods to cut costs. Profit motive depends on nine factors. Running the activity in a businesslike way points toward profit.\n\n**She earns a large salary, and the losses reduce her tax on it.** Other income for losses to shelter suggests a tax motive and points toward a hobby.\n\n**She enjoys the dog shows and travels to them with her family.** Personal pleasure or recreation is one of the factors, and it points toward a hobby.\n\n**Her losses have grown in each of the last six years.** A history of growing losses points away from profit.\n\n**She keeps separate books and has changed methods to cut costs.** This is the answer. It shows the manner of a business trying to make money.\n\nWith no profitable years, Tess cannot use the profit presumption.",
+      "text": "The answer is that she keeps separate books and has changed methods to cut costs. Whether an activity is engaged in for profit depends on all the facts, weighed through nine factors in the regulations. The first, the manner in which the activity is carried on, is shown by businesslike records, separate accounts, and changes in operating methods to improve profitability. That points toward a profit motive.\n\n**She earns a large salary, and the losses reduce her tax on it.** The taxpayer's financial status is a factor, but other income for the losses to shelter points toward a hobby, because it suggests a tax motive rather than a profit motive.\n\n**She enjoys the dog shows and travels to them with her family.** Elements of personal pleasure or recreation are a factor that points toward a hobby.\n\n**Her losses have grown in each of the last six years.** The activity's history of income or losses is a factor, and a history of growing losses points away from a profit motive.\n\n**She keeps separate books and has changed methods to cut costs.** This is the answer. Running the activity like a business, and changing it to try to make money, is the kind of fact that supports a profit motive.\n\nTess has had no profitable years, so she cannot rely on the presumption (a profit in 3 of the last 5 years for an activity other than horses) and must make her case from the factors.",
       "followups": [
         "What if Tess had profits in 3 of the last 5 years?",
         "How would her dog activity's income be taxed as a hobby?",
         "Would hiring an expert trainer help her case?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00548.mcq-concept.v2",
+      "id": "MCQ-REG-00548.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If an activity is not engaged in for profit, its losses cannot offset other income. Nine factors decide profit motive, and none is decisive. They include the manner of carrying on the activity, expertise, time spent, history of income or losses, financial status, and personal pleasure.\n\nA profit in 3 of the last 5 years (2 of 7 for horses) creates a presumption, but Tess has only losses. Of the facts offered, only businesslike conduct helps her. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "text": "This question tests how the hobby loss rules decide whether an activity is engaged in for profit.\n\nIf an activity is not engaged in for profit, its losses cannot offset other income. Whether there is a profit motive depends on all the facts, and the regulations list nine factors, none of them decisive: the manner in which the activity is carried on, the expertise of the taxpayer or her advisors, the time and effort spent, the expectation that assets will appreciate, success in similar activities, the history of income or losses, the amount of any occasional profits, the taxpayer's financial status, and elements of personal pleasure or recreation.\n\nThere is also a presumption for an activity that shows a profit in 3 of the last 5 years (2 of 7 for horses), but Tess has had losses in each of the last six years, so she must rely on the factors.\n\n| Fact | Factor | Points toward |\n|---|---|---|\n| Large salary sheltered by the losses | Financial status | Hobby |\n| Enjoys the shows, travels with family | Personal pleasure | Hobby |\n| Losses growing for six years | History of losses | Hobby |\n| Separate books, methods changed to cut costs | Manner of carrying on the activity | Profit |\n\nOnly the businesslike conduct of the activity supports her position, which makes it the answer. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
       "followups": [
         "Can the IRS rebut the profit presumption?",
         "Are hobby expenses deductible at all after 2025?",
         "Does cost of goods sold reduce a hobby's income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00548.mcq-explain-choices": 2,
-    "MCQ-REG-00548.mcq-concept": 2,
+    "MCQ-REG-00548.mcq-explain-choices": 3,
+    "MCQ-REG-00548.mcq-concept": 3,
     "MCQ-REG-00548.mcq-remember": 1
   }
 }

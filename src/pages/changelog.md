@@ -11,15 +11,16 @@ This page lists the changes worth knowing about, newest first. Small corrections
 
 ## December 2026
 
-- **Shorter Ask AI answers.** We went through the saved answers to Ask AI's suggested questions, on practice questions and flashcards, and rewrote the wordy ones. They now open with the point, use plainer words, and say each thing once. Answers to your own questions follow the same style.
+- **Longer Ask AI answers.** The saved answers to Ask AI's suggested questions, on practice questions, simulations, and flashcards, now explain more: the reason behind each step, the mistakes to watch for, and what would change the result. On flashcards, "Explain this in more detail" takes the place of "Explain this in plain English".
 - **New pages to start from.** The [textbook](/textbook) is now two shelves of books, the core sections over the disciplines, that open a little as you point at them. [Practice](/practice) has an answer sheet for each section, and [Flashcards](/flashcards) a stack of cards, and each leads to a page of its own, such as [FAR](/flashcards/far). The top bar has one link to each, in place of the menus, and every chapter now ends with links to its practice questions and flashcards.
+- **Flashcards start shuffled.** When you pick flashcards to study, they now come in random order unless you turn Shuffle off. Your browser remembers the choice.
 - **Flashcards that follow the exam.** We went through all of the flashcards against the 2027 blueprints. Topics the exam asks about most, such as revenue recognition, leases, income taxes, fraud, and independence, have more cards, and background and near-repeats are gone. While you study, you can drag anywhere around the card, not only on it.
 - **A new blueprint guide.** The [guide to the 2027 blueprints](/blueprint/2027) is redesigned, with each section's areas and weights and links to its chapters, practice, and flashcards.
 - **Go back to a random set.** A practice session now keeps its order. Its address holds the order, which questions there were when you started, and the question you are on, so a reload, a bookmark, or your [history](/account/history) opens the same questions in the same order, at the one you left. Questions added to the book later join new sessions, not that one.
 - **More ways to set up practice.** On a section's practice page, Custom lets you type how many questions you want, up to as many as your chapters have. Questions now come in random order unless you turn it off. The CPA Bear view is now called the study view.
 - **Shorter flashcards.** The front of each flashcard is now a few keywords or a short question, such as "OCI vs. AOCI" or "Bank overdraft: how reported?", rather than a full sentence or two. A card with figures to work gives the facts, then what to find.
 - **Your privacy choices.** We have started to collect a little data about how people use the site, with or without an account: the pages they study and for how long, their first answers to multiple-choice questions, and settings such as the text size. We use it to improve CPA Bear and for research. In the European Economic Area and the United Kingdom, a banner asks first. Anywhere, Privacy choices at the foot of the page turns it on or off. The [privacy policy](/privacy) lists what we collect and how long we keep it.
-- **Ask AI on flashcards.** While you study flashcards, an Ask AI button under the card opens Ask AI on it. Once you turn the card over, it can explain it in plain English, show you a short example or work through the calculation, and tell you why it matters. It follows you from card to card. You can read these answers for every card in all six sections, up to 20 a day without an account.
+- **Ask AI on flashcards.** While you study flashcards, an Ask AI button at the lower right opens Ask AI on it. Once you turn the card over, it can explain it in more detail, show you an example or work through the calculation, and tell you why it matters. It follows you from card to card. You can read these answers for every card in all six sections, up to 20 a day without an account.
 - **Explanations in the exam view look like the textbook's.** After you answer a question, each choice's explanation is now right under it, the choice you picked says whether it is right, and you can ask Ask AI about it from there.
 - **Terms of Service and a Privacy Policy.** The new [terms](/terms) and [privacy policy](/privacy) say what CPA Bear saves when you have an account, what it is used for, including improving the book and research, and how to pause or delete it. Everything is free today, and the terms say what will apply if paid features are added.
 - **Search works better.** Results now show each page's title, and you can move through them with the arrow keys.
@@ -32,6 +33,43 @@ This page lists the changes worth knowing about, newest first. Small corrections
 - **All of a chapter's questions in one place.** A practice set now includes the multiple-choice questions from its chapter, beside its own. To practice only questions that are not in the textbook, turn off "Include questions from the textbook" on a section's practice page.
 - **An About page.** The new [About page](/about) says what CPA Bear is and where it stands.
 - **Flashcards.** Every chapter now has flashcards: its key ideas as short cards, with a term or a short question on the front and the answer on the back. Open them from Flashcards in the top bar, then study a whole section, a few chapters, or just one, in order or shuffled. Click a card to turn it over, and drag it aside, or use the arrow keys, to go on to the next.
+- **Filled in: rules the REG, TCP, and BAR chapters left out or stated too broadly.** Each was checked against the Code, the regulations, or FASB's text:
+  - When a corporation takes over a shareholder's debt that exceeds the basis of the property transferred, the excess is gain, and stock received for services is ordinary income, even when the rest of the formation is tax-free.
+  - A federal court held in 2014 that the IRS cannot enforce its ban on contingent fees for a refund claim filed before any examination. The AICPA Code still prohibits those fees for CPAs. One wrong choice in a practice question is replaced.
+  - The valuation misstatement penalty applies only when the underpayment it causes exceeds \$5,000, or \$10,000 for most C corporations.
+  - Reasonable cause excuses a non-willful FBAR violation when the account balance was properly reported.
+  - Every state and general-purpose local government is a primary government. Only a special-purpose government has to meet the three criteria.
+  - When short-term rates are above long-term rates, an aggressive working capital strategy pays more interest, but it still saves money by holding fewer current assets.
+  - A private company may use the simplified expected term for options with a performance condition that is probable, not only for those with a service condition.
+  - For the foreign tax credit limitation, a U.S. company that sells its U.S.-made goods through an office abroad may treat up to half of that income as foreign-source, for tax years beginning after 2025.
+  - When Section 351 fails, a transferor who owns more than half of the stock cannot deduct a loss on the exchange.
+  - A payment for a retiring partner's share of partnership property usually brings capital gain or loss, but the hot asset rules can make part of it ordinary.
+  - Only a health FSA has to make the full year's election available on the first day. A dependent care FSA generally pays only what the employee has contributed so far.
+- **Corrected: unpaid fees, conflicts of interest, and other rules.** We read every flashcard's Ask AI answers a second time, and checked what looked doubtful against the standards, the Code, and the AICPA's ethics rules. The chapters had these wrong, incomplete, or out of date:
+  - Under the AICPA Code, significant fees unpaid for more than a year impair independence only if the firm applies no safeguards that bring the threat down, such as a payment schedule. Two practice questions now ask about the threat.
+  - A member discloses a conflict of interest to the affected clients and obtains their consent even when the threat is at an acceptable level.
+  - A loan can also be kept when it was obtained before the borrower became a covered member. The \$10,000 limit covers all of a member's consumer loans from the client together, not only credit cards.
+  - The Department of Labor's independence rules reach every partner in the firm, wherever the partner works. The PCAOB's EI 1000 covers reckless misstatements of fact as well as knowing ones.
+  - A newly public company's management first reports on internal control in its second annual report.
+  - When the auditor of an issuer divides responsibility, its report names the other firm.
+  - In an issuer's audit report, the matter behind a qualified opinion is explained in a paragraph right after the opinion.
+  - The requirements for a management's specialist are in AU-C 501, not AU-C 500.
+  - In a financial statement audit, tests of controls are also required when substantive procedures alone are not enough.
+  - A CPA firm with no office in a state may do attest work there without a permit if it meets the ownership and peer review requirements, in a state that has adopted firm mobility. One practice question has new facts.
+  - Form 1040 now has a box to check for a qualified charitable distribution.
+  - A separate structure used for the business, such as a detached studio, can qualify as a home office.
+  - The student loan interest deduction is lost when someone else claims the taxpayer as a dependent, not merely when someone could.
+  - The limit on the general business credit no longer mentions the tentative minimum tax, which does not enter into it for a corporation.
+  - A durable power of attorney survives the principal's incapacity, but not the principal's death.
+  - A partner's own loan to the partnership goes entirely to that partner's basis only if no other partner is liable on it.
+  - The election to reduce the basis of the stock instead of the property, when loss property goes into a corporation, is made by the shareholder and the corporation together.
+  - Cash restricted to buy or build a long-term asset is noncurrent even if it will be spent within a year.
+  - NIST released version 1.1 of its Privacy Framework in December 2026. The 2027 Blueprint still uses the names in version 1.0.
+- **Corrected: where an audit report covers supplementary information, and three other AUD rules.** Writing longer Ask AI answers turned up four things the AUD chapters, questions, flashcards, or simulations had wrong:
+  - In a nonissuer's audit report, required supplementary information and supplementary information each have a section of their own, not an other-matter paragraph. The other-matter paragraph was the rule before SAS 140. Two practice questions are replaced.
+  - Treasury releases the net pay, so someone outside payroll and treasury reconciles the payroll bank account.
+  - A simulation on sampling inventory prices let one misstatement out of the projection as an anomaly. U.S. standards have no such exception, so its answers have changed.
+  - Before internal auditors give direct assistance, the auditor obtains a written acknowledgment from the client that it will not intervene. A second agreement, signed by the internal auditors, is a rule of the international standards only.
 - **Corrected: reports on restated financial statements, and trust distributions.** Writing sixty more simulations turned up rules the book had wrong or stated too broadly:
   - When a nonissuer restates released statements to correct a material misstatement, the auditor's new report has an emphasis-of-matter paragraph that says so and refers to the note. It describes the earlier report only when the opinion has changed. The new report may be dual dated, as one that has not yet been released may be.
   - What a trust distributes beyond its distributable net income is tax-free to the beneficiaries, but it is not always corpus. The trusts chapter also gives the limit on the 65-day election.

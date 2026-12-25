@@ -3,16 +3,16 @@
   "hash": "adf86ed5cf94",
   "answers": [
     {
-      "id": "MCQ-TCP-01100.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01100.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000; $300,000. A corporation recognizes gain, but not loss, on property it distributes, and the dividend is the FMV received.\n\n**$0; $300,000.** A distribution of appreciated property is taxed to Bear as if it were sold.\n\n**$20,000; $300,000.** This nets Parcel 2's $60,000 loss against the gain. The loss is not recognized.\n\n**$80,000; $280,000.** This uses Bear's $280,000 basis as the dividend. Property is measured at FMV.\n\n**$80,000; $300,000.** This is the answer. Bear's gain is $200,000 - $120,000 = $80,000 on Parcel 1 only, and Alex's dividend is $200,000 + $100,000 = $300,000.",
+      "text": "The answer is $80,000; $300,000. A corporation recognizes gain on each appreciated property it distributes, as if it had sold it, but no loss on property worth less than its basis, and the shareholder's dividend is the FMV of everything received.\n\n**$0; $300,000.** This treats the distribution as tax-free to Bear. A corporation that distributes appreciated property recognizes gain as if it had sold the property at FMV.\n\n**$20,000; $300,000.** This nets Parcel 2's $60,000 loss against Parcel 1's $80,000 gain. Each property is looked at separately: the gain is recognized and the loss is not, so there is nothing to net.\n\n**$80,000; $280,000.** This measures Alex's dividend by Bear's $280,000 total basis in the land. A property distribution is measured at the property's FMV, $300,000, and with ample E&P all of it is a dividend.\n\n**$80,000; $300,000.** This is the answer. Bear recognizes $200,000 - $120,000 = $80,000 on Parcel 1 and nothing on Parcel 2, and Alex has a $300,000 dividend, taking each parcel at its FMV.\n\nA closing note: the $60,000 loss on Parcel 2 disappears, because Alex's basis in it is its $100,000 FMV. Bear should have sold Parcel 2 to an unrelated buyer and distributed the cash. The $60,000 capital loss would have offset the capital gain on Parcel 1, cutting Bear's tax from $16,800 to $4,200, and Alex's dividend would still be $300,000.",
       "followups": [
         "What basis does Alex take in each parcel?",
         "Why must the buyer of Parcel 2 be unrelated?",
         "Is Bear's $80,000 gain capital or ordinary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01100.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01100.mcq-steps.v1",
+      "id": "MCQ-TCP-01100.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Parcel 1, corporate gain.** FMV $200,000 - basis $120,000 = $80,000, recognized.\n2. **Parcel 2, corporate loss.** FMV $100,000 - basis $160,000 = a $60,000 loss, not recognized.\n3. **Bear's recognized gain.** $80,000, with no netting.\n4. **Alex's dividend.** FMV received: $200,000 + $100,000 = $300,000. Bear has ample E&P, so all $300,000 is a dividend.\n5. **Note what was lost.** Alex takes Parcel 2 at its $100,000 FMV, so its $60,000 loss is never deducted by anyone.\n\nThe answer is $80,000; $300,000. On the exam, test each distributed property on its own: gains count, losses do not.",
+      "text": "1. **Gain on Parcel 1.** A corporation that distributes appreciated property is taxed as if it had sold the property to the shareholder: $200,000 - $120,000 = $80,000.\n2. **Loss on Parcel 2.** Its basis is higher than its value, $160,000 - $100,000 = $60,000, but no loss is recognized on this kind of distribution.\n3. **Bear's recognized gain.** Each property is tested by itself, so the lost $60,000 cannot offset Parcel 1. The gain stays at $80,000.\n4. **Alex's dividend.** The shareholder is taxed on the value received, whatever the land cost Bear: $200,000 + $100,000 = $300,000. Ample E&P makes all of it a dividend.\n5. **Answer in the order asked.** Bear's gain first: **$80,000; $300,000**.\n\nThe most common slip is to net the loss against the gain, which gives $20,000; $300,000. That result was open to Bear only if it had sold Parcel 2 to an outsider. Measuring the dividend by Bear's basis in the land gives $80,000; $280,000.",
       "followups": [
-        "How much would selling Parcel 2 first save Bear?",
-        "What basis does Alex take in Parcel 1?",
-        "What if Parcel 2 had been worth more than its basis?"
+        "How much tax would selling Parcel 2 first save Bear?",
+        "What basis does Alex take in each parcel?",
+        "What if Bear's E&P were only $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01100.mcq-explain-choices": 2,
+    "MCQ-TCP-01100.mcq-explain-choices": 3,
     "MCQ-TCP-01100.mcq-concept": 1,
-    "MCQ-TCP-01100.mcq-steps": 1
+    "MCQ-TCP-01100.mcq-steps": 2
   }
 }

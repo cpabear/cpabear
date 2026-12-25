@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00096.mcq-concept.v2",
+      "id": "MCQ-FAR-00096.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Noncurrent liabilities are not due within a year. Bonds are shown net of discount, deferred tax liabilities are always noncurrent, and the part of debt or a lease due within a year is current.\n\nA short-term debt is noncurrent only if the entity both **intends** to refinance it long-term and **shows it can** before the statements are issued, by refinancing or a qualifying financing agreement.\n\nBear did so on February 1. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "text": "This question tests what makes up noncurrent liabilities, and in particular the rule for short-term debt that will be refinanced.\n\nNoncurrent liabilities are obligations not due within the next year (or operating cycle, if longer): long-term notes and bonds, net of any discount or premium; lease liabilities, less the part due within a year; deferred tax liabilities, which are always noncurrent; and pension obligations. The part of long-term debt or a lease liability due within the next year moves to current liabilities.\n\n**Short-term debt expected to be refinanced.** A short-term obligation is current unless the entity both intends to refinance it on a long-term basis and demonstrates the ability to do so before the statements are issued. It demonstrates that ability either by actually refinancing after the balance sheet date or by entering into a qualifying financing agreement. Then the obligation will not use current assets in the coming year, so it is reported as noncurrent.\n\n| Item | Noncurrent amount | Reason |\n|---|---:|---|\n| Bonds due Year 9 | $960,000 | Face $1,000,000 less $40,000 discount |\n| Lease liability | 250,000 | $300,000 less $50,000 due in Year 3 |\n| Deferred tax liability | 70,000 | Always noncurrent |\n| Note due June 30, Year 3 | 200,000 | Refinanced with $300,000 of 10-year bonds before issuance |\n| **Total** | **$1,480,000** | |\n\nThe accounts payable and the $50,000 current portion of the lease are current liabilities. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities), where the refinancing rule is set out.",
       "followups": [
         "What if Bear refinanced the note after issuing its statements?",
         "Where do pension obligations go on the balance sheet?",
         "Why are deferred tax liabilities always noncurrent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00096.mcq-steps.v2",
+      "id": "MCQ-FAR-00096.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Net the bonds.** $1,000,000 - $40,000 = $960,000.\n2. **Noncurrent lease.** $300,000 - $50,000 = $250,000.\n3. **Deferred tax.** $70,000.\n4. **Refinanced note.** $200,000, fully covered by the $300,000 of new bonds.\n5. **Add.** $960,000 + $250,000 + $70,000 + $200,000 = **$1,480,000**.",
+      "text": "1. **Net the bonds.** $1,000,000 face - $40,000 unamortized discount = $960,000, noncurrent because they are due in Year 9.\n2. **Split the lease liability.** $300,000 - $50,000 due in Year 3 = $250,000 noncurrent. The $50,000 is current.\n3. **Add the deferred tax liability.** Always noncurrent: $70,000.\n4. **Test the note for refinancing.** It is due June 30, Year 3, within a year, so it starts out current. But Bear intended to refinance it and did so on February 1, Year 3, before issuing its statements, by issuing 10-year bonds. The $300,000 of proceeds covers the whole $200,000, so all of it is noncurrent.\n5. **Leave out accounts payable.** The $120,000 is current.\n6. **Add.** $960,000 + $250,000 + $70,000 + $200,000 = $1,480,000.\n\nOn the exam, check the date of any refinancing against the date the statements are issued, and compare the new financing with the obligation: only as much as the new financing covers moves to noncurrent.",
       "followups": [
         "What would Bear's total current liabilities be?",
         "Could Bear refinance with new short-term borrowings instead?",
         "Is the bond discount ever reported as an asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00096.mcq-explain-choices": 1,
-    "MCQ-FAR-00096.mcq-concept": 2,
-    "MCQ-FAR-00096.mcq-steps": 2
+    "MCQ-FAR-00096.mcq-concept": 3,
+    "MCQ-FAR-00096.mcq-steps": 3
   }
 }

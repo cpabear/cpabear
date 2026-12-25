@@ -3,33 +3,33 @@
   "hash": "e0af2da6f3df",
   "answers": [
     {
-      "id": "MCQ-BAR-00880.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00880.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Special revenue fund; restricted.\" The tax is a specific revenue source limited to an operating purpose, and a state law limit is a restriction.\n\n**Special revenue fund; restricted.** This is the answer. Special revenue funds report specific revenue sources restricted or committed to purposes other than debt service or capital projects. The limit comes from outside the city's governing body, so GASB 54 calls it a restriction.\n\n**Capital projects fund; restricted.** The classification is right, but the fund is not. Capital projects funds are for acquiring or building capital assets. Maintaining streets is an operating purpose.\n\n**General fund; unassigned.** State law limits the tax to street maintenance. So the unspent proceeds are restricted, not free for any purpose.\n\n**Special revenue fund; committed.** The fund is right, but committed amounts are limited by the city's own highest decision-making authority, such as by ordinance. A state law is an outside constraint.",
+      "text": "The answer is \"Special revenue fund; restricted.\" A specific revenue source restricted to an operating purpose is the foundation of a special revenue fund, and a constraint imposed by state law is a restriction.\n\n**Special revenue fund; restricted.** This is the answer. Special revenue funds report the proceeds of specific revenue sources restricted or committed to purposes other than debt service or capital projects, and street maintenance is such a purpose. The constraint comes from state law, from outside the city's governing body, and GASB 54 treats constraints imposed by other governments' laws as restrictions.\n\n**Capital projects fund; restricted.** The classification is right, but the fund is not. Capital projects funds report resources for acquiring or building capital facilities and other capital assets. Maintaining existing streets is an operating purpose, not a capital project.\n\n**General fund; unassigned.** This treats the tax as a general revenue, free for any purpose. State law limits it to street maintenance, so the unspent proceeds are restricted, not unassigned, and a restricted revenue source is what a special revenue fund is built on.\n\n**Special revenue fund; committed.** The fund is right, but the classification is not. Committed amounts are constrained by formal action of the city's own highest decision-making authority, such as a council ordinance. A state law is an external constraint, which makes the amounts restricted.",
       "followups": [
         "What if a city ordinance had dedicated the tax instead?",
         "When must a government use a special revenue fund?",
         "What if the tax paid for building new streets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00880.mcq-concept.v2",
+      "id": "MCQ-BAR-00880.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two separate decisions apply to a dedicated revenue.\n\n**The fund:** a special revenue fund reports specific revenue sources that are restricted or committed to purposes other than debt service or capital projects. The source must be the fund's foundation.\n\n**The classification** depends on who imposed the limit:\n\n| Source of the constraint | Classification |\n|---|---|\n| Outside parties (creditors, grantors, contributors, other governments' laws), or the government's constitution or enabling legislation | Restricted |\n| Formal action of the government's own highest decision-making authority, such as an ordinance | Committed |\n| Intent of the governing body or a delegated official | Assigned |\n\nThe state legislature is outside the city's governing body, so the unspent sales tax is restricted. See [Fund Balance Classifications](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-classifications).",
+      "text": "This question combines two decisions about a dedicated revenue: which governmental fund reports it, and how its unspent balance is classified.\n\n**The fund.** Special revenue funds report the proceeds of specific revenue sources that are restricted or committed to purposes **other than** debt service or capital projects, and the restricted or committed revenue source must be the fund's foundation. A sales tax that may be spent only on street maintenance fits: a specific source, a restriction, and an operating purpose. If the tax were dedicated to paying bonds or to building new capital assets, a debt service or capital projects fund would fit instead.\n\n**The classification.** GASB 54 sorts fund balance by who imposed the constraint:\n\n| Source of the constraint | Classification |\n|---|---|\n| Outside parties (creditors, grantors, contributors, other governments' laws), or the government's constitution or enabling legislation | Restricted |\n| Formal action of the government's own highest decision-making authority, such as an ordinance | Committed |\n| Intent of the governing body or a delegated official | Assigned |\n\nThe state legislature is outside the city's governing body, so its law makes the unspent proceeds restricted. The answer is \"Special revenue fund; restricted.\" See [Fund Balance Classifications](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-classifications).",
       "followups": [
         "Is a grantor's restriction treated the same way?",
         "Could the general fund ever report this tax?",
         "How is a debt service fund's balance usually classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00880.mcq-explain-choices": 2,
-    "MCQ-BAR-00880.mcq-concept": 2,
+    "MCQ-BAR-00880.mcq-explain-choices": 3,
+    "MCQ-BAR-00880.mcq-concept": 3,
     "MCQ-BAR-00880.mcq-remember": 1
   }
 }

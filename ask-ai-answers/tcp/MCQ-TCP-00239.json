@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00239.mcq-concept.v2",
+      "id": "MCQ-TCP-00239.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Source rules** decide which country income comes from. For a U.S. corporation, this matters mainly for the foreign tax credit limit. Each kind of income looks at one fact:\n\n| Income | Source | Bear Co.'s item | Result |\n|---|---|---|---|\n| Rents and royalties | Where the property is located or used | Patent used in Canada | Foreign |\n| Interest | Residence of the payer | U.S. corporation's bonds | U.S. |\n| Compensation for services | Where the services are performed | Work done in Ohio | U.S. |\n| Dividends | Country of incorporation of the payer | U.S. company | U.S. |\n\nLook only at the fact the rule names. Where the bonds are held, where the customer is, and where the dividend payer earns its money do not count. Only the patent is used abroad, so only the royalties are foreign-source. See [Sourcing of Income](/tcp/entity-tax-compliance/c-corporations#sourcing-of-income).",
+      "text": "This question tests the **source rules**: how the tax law decides which country income comes from.\n\nFor a U.S. corporation like Bear Co., which is taxed on its worldwide income, sourcing matters mainly for the foreign tax credit limitation, which allows a credit only up to the U.S. tax on foreign-source income. For a foreign corporation, sourcing decides whether the United States can tax the income at all.\n\nThe rules look at a different fact for each kind of income:\n\n| Income | Source | Bear Co.'s item | Result |\n|---|---|---|---|\n| Rents and royalties | Where the property is located or used | Patent used in Canada | Foreign |\n| Interest | Residence of the payer | U.S. corporation's bonds | U.S. |\n| Compensation for services | Where the services are performed | Work done in Ohio | U.S. |\n| Dividends | Country of incorporation of the payer | U.S. company | U.S. |\n\nThe skill is to look only at the fact the rule names. Where the bonds are held, where the customer is, and where the dividend payer earns its money are all foreign facts, but none of them is the fact its rule asks about. Only the patent's place of use is abroad, so only the royalties are foreign-source. See [Sourcing of Income](/tcp/entity-tax-compliance/c-corporations#sourcing-of-income).",
       "followups": [
         "What if Bear Co.'s engineers did the work in Germany?",
         "How is purchased inventory sourced?",
         "How would a foreign corporation's U.S. royalties be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00239.mcq-explain-choices": 1,
-    "MCQ-TCP-00239.mcq-concept": 2,
+    "MCQ-TCP-00239.mcq-concept": 3,
     "MCQ-TCP-00239.mcq-remember": 1
   }
 }

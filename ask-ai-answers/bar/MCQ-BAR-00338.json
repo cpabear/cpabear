@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00338.mcq-concept.v2",
+      "id": "MCQ-BAR-00338.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A buyer who fears rising prices can buy futures. If prices rise, the futures gain offsets the higher purchase price. If prices fall, the futures lose and offset the saving. Either way, the hedged barrels effectively cost the futures price.\n\n**Net cost = cost at spot - futures gain (or + futures loss).**\n\nHere 60,000 barrels cost an effective $70, and the other 40,000 cost $80. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
+      "text": "This question tests how a futures contract hedges market (price) risk for a buyer. Panda needs oil next quarter and fears the price will rise. By buying futures, it agrees now to buy at $70 a barrel. If the market price rises, the contracts gain value, and that gain offsets the higher price Panda pays for the oil itself. If the price fell instead, the contracts would lose value, offsetting the saving. Either way, the hedged barrels end up costing the futures price.\n\nThe rule: net cost = the cost at the spot price - the gain on the futures (or + the loss). For a buyer, futures gain when the spot price rises above the futures price.\n\n| | Barrels | Price | Amount |\n|---|---:|---:|---:|\n| Oil bought at spot | 100,000 | $80 | $8,000,000 |\n| Gain on futures | 60,000 | $10 | (600,000) |\n| Net cost | | | $7,400,000 |\n\nThe hedge covers only 60,000 of the 100,000 barrels. Those cost an effective $70; the other 40,000 bear the full $80. Panda kept part of its exposure, so it pays an average of $74 a barrel rather than $70. The answer is $7,400,000. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
       "followups": [
         "How does Grizzly's oil example in the chapter work?",
         "What kinds of prices does market risk cover?",
         "What would Panda pay if the price fell to $65?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00338.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00338.mcq-explain-choices": 1,
-    "MCQ-BAR-00338.mcq-concept": 2,
+    "MCQ-BAR-00338.mcq-concept": 3,
     "MCQ-BAR-00338.mcq-steps": 1
   }
 }

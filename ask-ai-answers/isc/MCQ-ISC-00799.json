@@ -3,33 +3,33 @@
   "hash": "456107d8756b",
   "answers": [
     {
-      "id": "MCQ-ISC-00799.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00799.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in a separate section of other information that the opinion does not cover. A Year 2 fix and a Year 3 move are management's own statements, outside the Year 1 system and the service auditor's findings.\n\n**In the description of the system, covered by the opinion on the description.** The description presents the system during Year 1. Putting later items there would make them look covered by the opinion.\n\n**In the results column, after each exception it addresses.** Results are the service auditor's factual findings. Management's responses are not.\n\n**In a separate section of other information that the opinion does not cover.** This is the answer. This is usually Section V. The service auditor reads it for material inconsistencies and states that it expresses no opinion on it.\n\n**Nowhere, since a SOC 2® report may contain no information from management.** Management's assertion and description are both in the report, and other information may be added.",
+      "text": "The answer is in a separate section of other information that the opinion does not cover. A fix made in Year 2 and a move planned for Year 3 are management's own statements, outside both the Year 1 system and the service auditor's findings.\n\n**In the description of the system, covered by the opinion on the description.** The description presents Polar's system during Year 1, the period examined. The automated termination triggers arrived in February, Year 2, and the data center move is a plan for Year 3. Neither was part of the Year 1 system, and placing them in the description would invite users to read them as covered by the opinion.\n\n**In the results column, after each exception it addresses.** The results are the service auditor's factual findings from its tests. Management's response to an exception is management's statement, not something the service auditor found, so it does not belong there, however closely it relates to the exception.\n\n**In a separate section of other information that the opinion does not cover.** This is the answer. Information that management adds beyond the description of the system during the period, such as responses to exceptions and plans for future changes, goes in a separate section of other information provided by the service organization, usually Section V. The service auditor reads it for material inconsistencies with the description and the test results and states in its report that it expresses no opinion on it.\n\n**Nowhere, since a SOC 2® report may contain no information from management.** Much of a SOC 2® report is management's information already: management's assertion and the description of the system are both management's. The report may also carry other information, set apart from what the opinion covers.",
       "followups": [
         "What if Section V contradicts the test results?",
         "Does the service auditor test anything in Section V?",
         "What does the description need to say about significant changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00799.mcq-concept.v2",
+      "id": "MCQ-ISC-00799.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The report separates what the opinion covers from management's extra information, so users do not mistake one for the other.\n\n| Information | Where it goes | Covered by the opinion? |\n|---|---|---|\n| System and controls during the period | Section III, the description | Yes |\n| Service auditor's tests and results | Section IV | The findings are the service auditor's |\n| Management's responses and future plans | Section V, other information | No |\n\nThe service auditor reads Section V for material inconsistencies with the description and results, asks management to correct any, and states it expresses no opinion on it.\n\nPolar's Year 2 fix and Year 3 move are added information.\n\nSee [SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-2-report).",
+      "text": "This question tests the boundary between what a SOC 2® opinion covers and what it does not, and where management's extra information goes.\n\nThe idea: users read a SOC 2® report to learn what the service auditor examined and concluded. If management's responses and future plans were mixed into the description or the test results, users could mistake them for examined, opined-on information. So the report keeps them apart.\n\nThe rule:\n\n| Information | Where it goes | Covered by the opinion? |\n|---|---|---|\n| The system during the period, including its controls | Section III, the description | Yes |\n| The service auditor's tests and factual results | Section IV | Referred to in the report; the findings are the service auditor's |\n| Management's responses to exceptions and future plans | Section V, other information | No |\n\nFor Section V, the service auditor reads the information for material inconsistencies with the description and the test results, asks management to correct any, and states in its report that it expresses no opinion on it.\n\nPolar's examination covered Year 1. Its fix, installed in February, Year 2, responds to the late access removals found in testing, and its data center move is planned for Year 3. Neither describes the Year 1 system, and neither is the service auditor's finding. Both are management's added information, so they go in a separate section of other information that the opinion does not cover. See [SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-2-report).",
       "followups": [
         "How should the late access removals appear in the results?",
         "Is Section V the same in a SOC 1® report?",
         "Can the service auditor refuse to issue over Section V?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00799.mcq-explain-choices": 2,
-    "MCQ-ISC-00799.mcq-concept": 2,
+    "MCQ-ISC-00799.mcq-explain-choices": 3,
+    "MCQ-ISC-00799.mcq-concept": 3,
     "MCQ-ISC-00799.mcq-remember": 1
   }
 }

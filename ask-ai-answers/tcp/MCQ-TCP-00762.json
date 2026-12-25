@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00762.mcq-concept.v3",
+      "id": "MCQ-TCP-00762.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 1231 favors the taxpayer: a net gain is capital and a net loss is ordinary. The lookback stops a taxpayer from taking an ordinary loss one year and a capital gain later. A net gain is ordinary up to the **nonrecaptured** net §1231 losses of the prior five years, and each loss is recaptured only once.\n\nThe 2018 loss is outside 2021 through 2025. The 2022 loss of $20,000 was partly recaptured by 2024's $8,000 gain, leaving $12,000. So $12,000 of the 2026 gain is ordinary and $38,000 is long-term capital gain. Read all five prior returns, not just the loss years. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "This question tests the §1231 lookback, and how to track it across years.\n\nSection 1231 netting favors the taxpayer: a net gain is capital gain, and a net loss is ordinary. The lookback keeps a taxpayer from taking ordinary losses one year and capital gains the next. A net §1231 gain is ordinary income up to the nonrecaptured net §1231 losses of the prior five years. Each loss is recaptured only once, so every earlier gain that was made ordinary uses up part of it.\n\n| Year | Net §1231 | Effect on the lookback |\n|---|---:|---|\n| 2018 | ($30,000) | Outside 2021 through 2025, so ignored for 2026 |\n| 2022 | (20,000) | Nonrecaptured loss of $20,000 |\n| 2024 | 8,000 | Treated as ordinary, recapturing $8,000 of the 2022 loss |\n| 2026 | 50,000 | $12,000 left to recapture |\n\nSo $12,000 of the 2026 gain is ordinary income, on Form 4797, line 13, and the other $38,000 is long-term capital gain on Schedule D. The 2022 loss is then fully recaptured.\n\nThe chapter's review advice fits here: read the five prior returns, not just last year's carryover field. Kendall's 2024 recapture is easy to miss if the reviewer looks only at the loss years. The answer is $38,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
         "What if the 2024 gain had been $25,000?",
         "Why read five prior returns, not the carryover field?",
         "How does the lookback affect unrecaptured §1250 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00762.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00762.mcq-explain-choices": 2,
-    "MCQ-TCP-00762.mcq-concept": 3,
+    "MCQ-TCP-00762.mcq-concept": 4,
     "MCQ-TCP-00762.mcq-steps": 2
   }
 }

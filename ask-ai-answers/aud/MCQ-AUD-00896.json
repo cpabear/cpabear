@@ -3,33 +3,33 @@
   "hash": "37b7a23a1077",
   "answers": [
     {
-      "id": "MCQ-AUD-00896.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00896.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer of opinion. The auditor lacks evidence about a subsidiary that is 60% of consolidated assets and revenue, so the possible effects are material and pervasive.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** That paragraph cannot replace evidence the auditor could not get.\n\n**A qualified opinion.** It fits effects that are material but not pervasive. A 60% subsidiary is a substantial portion.\n\n**An adverse opinion.** That requires a found misstatement. Here the auditor cannot tell.\n\n**A disclaimer of opinion.** This is the answer. An evidence problem with pervasive possible effects leads to a disclaimer, whether fire or management caused it.",
+      "text": "The answer is a disclaimer of opinion. The auditor could not obtain sufficient appropriate evidence about the subsidiary, and the possible effects are material and pervasive, because the subsidiary is 60% of consolidated total assets and revenue.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter that is properly presented and supported. It cannot make up for evidence the auditor could not obtain.\n\n**A qualified opinion.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The limitation is confined to one subsidiary, but that subsidiary is 60% of consolidated assets and revenue, a substantial portion of the statements, so the possible effects are pervasive.\n\n**An adverse opinion.** An adverse opinion says the statements are materially and pervasively misstated. The auditor has found no misstatement; it simply cannot tell whether the subsidiary's amounts are right. That is an evidence problem, not a misstatement.\n\n**A disclaimer of opinion.** This is the answer. An evidence problem whose possible effects are material and pervasive leads to a disclaimer: the auditor states that it does not express an opinion.\n\nTwo facts are there to distract. The clean results on the rest of the group do not help, because the problem is the 60% the auditor could not test. And a fire, not management, caused the limitation; a scope limitation is judged by its possible effects, whatever its source.",
       "followups": [
         "Would a limitation imposed by management change the opinion?",
         "What if the subsidiary were 10% of consolidated assets?",
         "What does a disclaimer report say instead of an opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00896.mcq-concept.v2",
+      "id": "MCQ-AUD-00896.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the auditor cannot get evidence, whether from circumstances such as a fire or from management, the opinion depends on the possible effects:\n\n| Possible effects | Opinion |\n|---|---|\n| Material, not pervasive | Qualified |\n| Material and pervasive | Disclaimer |\n\nEffects are pervasive if not confined to specific items, or confined but a substantial portion of the statements. A disclaimer does not say statements are wrong, only that the auditor could not find out.\n\nPanda's 60% subsidiary makes the effects pervasive. See [When the Auditor Cannot Obtain Enough Evidence](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-auditor-cannot-obtain-enough-evidence).",
+      "text": "This question tests the scope limitation side of the modified opinion grid. In plain English: when the auditor cannot get the evidence it needs, the opinion depends on how much of the statements the gap could affect. A contained gap gets an \"except for\" opinion; a gap too large leaves no basis for any opinion.\n\nScope limitations come from circumstances, such as records destroyed in a fire, or from management, such as a refusal to let the auditor confirm receivables. Either way, the opinion depends on the possible effects:\n\n| Possible effects | Opinion |\n|---|---|\n| Material, not pervasive | Qualified (\"except for\") |\n| Material and pervasive | Disclaimer of opinion |\n\nPossible effects are pervasive when they are not confined to specific items, or when they are confined but represent a substantial portion of the statements.\n\nA disclaimer does not say the statements are wrong; it says the auditor could not find out. That is what sets it apart from an adverse opinion, which says the statements do not present fairly.\n\nPanda's subsidiary is one component, so the limitation is confined, but the subsidiary is 60% of consolidated total assets and revenue, a substantial portion of the statements. The possible effects are pervasive, and because the problem is evidence rather than misstatement, the auditor disclaims an opinion. See [When the Auditor Cannot Obtain Enough Evidence](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-auditor-cannot-obtain-enough-evidence).",
       "followups": [
         "Could the auditor withdraw instead of disclaiming?",
         "Does a disclaimer report include key audit matters?",
         "What other wording changes in a disclaimer report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00896.mcq-explain-choices": 2,
-    "MCQ-AUD-00896.mcq-concept": 2,
+    "MCQ-AUD-00896.mcq-explain-choices": 3,
+    "MCQ-AUD-00896.mcq-concept": 3,
     "MCQ-AUD-00896.mcq-remember": 1
   }
 }

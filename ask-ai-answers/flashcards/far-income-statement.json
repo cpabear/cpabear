@@ -6,37 +6,37 @@
       "hash": "73fc10adfcec",
       "answers": [
         {
-          "id": "far-income-statement.gross-vs-net-reporting.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A shop's sales tell you how big the business is, and its costs tell you what it takes to run. A reader needs both, in full.\n\nSelling the shop's old van is different. Nobody is going to judge the shop by how many vans it sells. All that matters is whether it came out ahead, so the statement gives one number: what the van brought in, less what it was still carried at. Showing the two amounts separately would make the shop look bigger than it is.",
+          "id": "far-income-statement.gross-vs-net-reporting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Gross means that both sides of the activity are shown in full. Net means that only the difference is shown. The income statement uses each where it tells the reader more.\n\n**Revenues and expenses: gross.** They come from the company's main business. A reader wants to know how much it sells and what it costs to do that. Sales of $1,000,000 with costs of $900,000 describe a different business from sales of $200,000 with costs of $100,000, though both leave $100,000.\n\n**Gains and losses: net.** They come from side events, such as selling old equipment or settling a lawsuit. The size of the event says little about the business. What matters is whether the company came out ahead, so one number is enough. For an asset sale it is:\n\n- **Proceeds** minus **carrying amount**, which is cost less accumulated depreciation\n\nIf the proceeds are higher, there is a gain. If they are lower, there is a loss.\n\n**What does not change.** Net income is the same either way. Gross reporting of an equipment sale would raise revenue and expenses by equal amounts.\n\n**The trap.** Netting applies within one event, not across the statement. A company does not net a gain on one asset against interest expense. And reductions of sales, such as returns, allowances, and discounts, are subtracted from revenue to reach net sales. That is still part of measuring revenue, not an exception to gross reporting.\n\nOn the exam, a choice that shows \"sales of equipment\" as revenue is wrong for any company that is not an equipment dealer.",
           "followups": [
-            "How is the gain on a sale computed?",
             "What makes something a gain and not revenue?",
-            "Does net income change if I report it gross?"
+            "Where does a gain on equipment go on the statement?",
+            "What does \"expired cost\" mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.gross-vs-net-reporting.card-example.v1",
+          "id": "far-income-statement.gross-vs-net-reporting.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. sells a truck for $22,000. The truck cost $80,000 and has accumulated depreciation of $65,000, so it is carried at $15,000. Polar reports one line, a **gain of $7,000**:\n\n```journal\nDr. Cash[a] 22,000\nDr. Accumulated depreciation[ca] 65,000\nCr. Truck[a] 80,000\nCr. Gain on sale of truck[g] 7,000\n```\n\nIn the same year, it sells $900,000 of goods that cost $600,000. That is its business, so it reports both amounts in full: sales of $900,000 and cost of goods sold of $600,000.",
+          "text": "Polar Inc. sells a truck for $22,000. The truck cost $80,000 and has accumulated depreciation of $65,000.\n\n1. **Carrying amount.** $80,000 - $65,000 = $15,000.\n2. **Result.** $22,000 - $15,000 = a **$7,000 gain**, reported on one line:\n\n```journal\nDr. Cash[a] 22,000\nDr. Accumulated depreciation[ca] 65,000\nCr. Truck[a] 80,000\nCr. Gain on sale of truck[g] 7,000\n```\n\n3. **Compare Polar's main business.** In the same year it sells $900,000 of goods that cost $600,000. It reports both amounts in full: sales of $900,000 and cost of goods sold of $600,000.\n\nThe statement never shows the $22,000 or the $15,000. The cash received appears in the statement of cash flows.\n\n**Change one fact.** Polar sells the truck for $12,000. Now $12,000 - $15,000 = -$3,000, so it reports one line, a **$3,000 loss**. It still does not report $12,000 of revenue and a $15,000 expense, although that would give the same net income.",
           "followups": [
-            "What if the truck had sold for $12,000?",
-            "Is the $7,000 part of operating income?",
-            "Where does the $22,000 of cash appear?"
+            "Is the $7,000 gain part of operating income?",
+            "What if Polar were a truck dealer?",
+            "How is the truck's gain treated if its division is discontinued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.gross-vs-net-reporting.card-matters.v2",
+          "id": "far-income-statement.gross-vs-net-reporting.card-matters.v3",
           "preset": "card-matters",
-          "text": "Report the proceeds of an equipment sale as revenue, and net income does not change, which is why the error is easy to excuse. But revenue does. Investors watch sales growth closely, and a company that sold off a few machines would seem to be winning customers.\n\nNetting in the wrong place hides just as much. If a company showed only sales less cost of goods sold, a reader could not tell a large business with thin margins from a small one with rich margins.",
+          "text": "Investors judge a company's size and growth by its revenue, so what goes into revenue has to come from the business itself.\n\nSuppose Grizzly Inc. sold $10,000,000 of goods last year and $9,500,000 this year. Demand is slipping. This year it also sold a warehouse for $1,200,000 that was carried at $1,150,000. If it reports the sale gross, revenue becomes $10,700,000 and seems to have grown by 7%. The true picture is a 5% fall in sales and a $50,000 gain.\n\nNet income is the same in both versions, which makes the error easy to excuse. But an investor who values the company on its growth pays for customers it does not have. Next year there is no warehouse to sell, and revenue appears to collapse.\n\nNetting in the wrong place hides just as much. If Grizzly showed only sales less cost of goods sold, a reader could not tell a large business with thin margins from a small one with rich margins. The first can be ruined by a small rise in costs, and the second can absorb it. A lender needs to know which one is asking for the loan.",
           "followups": [
-            "Which subtotal shows the margin on goods sold?",
-            "Are sales returns reported as an expense?",
-            "Is interest revenue reported gross?"
+            "What are the four elements of the income statement?",
+            "Which subtotal shows what is left after the cost of goods?",
+            "Are sales returns reported as an expense?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "far-income-statement.gross-vs-net-reporting.card-plain": 1,
-        "far-income-statement.gross-vs-net-reporting.card-example": 1,
-        "far-income-statement.gross-vs-net-reporting.card-matters": 2
+        "far-income-statement.gross-vs-net-reporting.card-example": 2,
+        "far-income-statement.gross-vs-net-reporting.card-matters": 3,
+        "far-income-statement.gross-vs-net-reporting.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "d51e9fa0db10",
       "answers": [
         {
-          "id": "far-income-statement.revenue-vs-gain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask what the company is in business to do. When a baker sells bread, that is revenue. When the baker sells an old oven, any profit on it is a gain. But when an oven dealer sells the very same oven, it is revenue.\n\nSo the thing sold does not decide. What decides is whether selling it is the company's main business or something that happened along the way. Costs divide the same way: flour is an expense, and a fire is a loss.",
+          "id": "far-income-statement.revenue-vs-gain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The same sale can be revenue for one company and a gain for another. What decides is the role the transaction plays in the business, not the thing that was sold.\n\n**Revenue** comes from ongoing major or central operations, the activities the company exists to carry out. For a store that means selling goods, for a law firm fees, and for a bank interest on loans.\n\n**A gain** comes from other events, usually incidental ones. Selling a used machine, winning a lawsuit, or selling an investment are common examples. The company may do such things, but they are not why it is in business.\n\n**The other side divides the same way.** Expenses are the costs of the main operations: cost of goods sold, salaries, depreciation. Losses come from side events, such as storm damage or an unfavorable settlement.\n\n**Two consequences follow from the label:**\n\n- **Presentation.** Revenues and expenses are shown gross. Gains and losses are shown net, on one line.\n- **What readers expect.** Revenue should continue. A gain may not happen again.\n\n**A trap.** The label does not settle where an item goes on a multiple-step statement. A gain on the sale of property, plant, and equipment is a gain, yet it is included in operating income. A gain on investments is reported below it. And interest is revenue for a bank, while a retailer reports its interest under other revenues.\n\nIn a question, find out what the company does before you classify anything.",
           "followups": [
-            "Is interest revenue or a gain?",
-            "Is winning a lawsuit revenue or a gain?",
-            "How does the presentation differ?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-income-statement.revenue-vs-gain.card-example.v1",
-          "preset": "card-example",
-          "text": "Bear Co. is a used car dealer. It sells a car from its lot for $18,000 that cost $15,000. It reports **sales revenue of $18,000** and cost of goods sold of $15,000.\n\nCub Co. is an accounting firm. It sells its office car, carried at $15,000, for $18,000. It reports a **gain of $3,000**, on one line.\n\nEach is $3,000 better off, from the same kind of car at the same price. But selling cars is what Bear does for a living, and for Cub it was a side event.",
-          "followups": [
-            "Where on the statement would Cub's gain go?",
-            "What if Cub had sold the car for $13,000?",
-            "What does Cub report as revenue?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-income-statement.revenue-vs-gain.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Readers expect revenue to come back next year and expect a gain not to. A company that sells its old headquarters at a large profit can do so only once. Call that revenue, and an investor will build next year's forecast on money that will never arrive again.\n\nMisplacing a loss does similar harm. Treat a one-time loss as an ordinary operating cost, and a lender will think that the business is more expensive to run than it is.",
-          "followups": [
-            "Why are gains shown net?",
+            "Why are gains shown net and revenues gross?",
             "How are unusual losses presented?",
-            "Do gains count in income from continuing operations?"
+            "Where does interest revenue go for a manufacturer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-income-statement.revenue-vs-gain.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Co. is a used car dealer. Honeycomb & Hollow LLP is an accounting firm. On the same day, each sells a car for $18,000.\n\n1. **Bear's car** came from its lot and cost $15,000. Selling cars is its business, so it reports **sales revenue of $18,000** and cost of goods sold of $15,000.\n2. **Honeycomb & Hollow's car** was used by its staff and has a carrying amount of $15,000. Selling cars is not its business. It reports a **gain of $3,000** on one line.\n\nEach is $3,000 better off, from the same kind of car at the same price. Only the role of the sale differs.\n\n**Change one fact.** Bear sells the tow truck it uses to move cars, carried at $15,000, for $18,000. Bear is a car dealer, but the tow truck was equipment, not goods for sale. Now Bear reports a $3,000 gain too. Being in the vehicle business does not turn every sale of a vehicle into revenue. Whether it was held for sale to customers does.",
+          "followups": [
+            "What if the accounting firm had sold its car for $13,000?",
+            "What does the accounting firm report as revenue?",
+            "Where on Bear's statement would the tow truck gain go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-income-statement.revenue-vs-gain.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Readers treat revenue as something that will come back next year and a gain as something that may not. The two labels let them tell the difference without knowing every transaction.\n\nSuppose Koala Co., a retailer, has sales of $5,000,000 and net income of $200,000. It also sells its old headquarters and makes $600,000, which it reports in revenue as \"property sales.\" Ignoring tax, net income is now $800,000, and revenue looks healthy.\n\nAn investor builds a forecast on those figures and offers a price based on $800,000 a year. The headquarters can be sold only once. Next year net income goes back to about $200,000, and the investor has paid roughly four times too much for the earning power that exists.\n\nA lender can be misled in the same way and set repayments that Koala cannot meet from sales of goods.\n\nA misplaced loss does harm in the other direction. If a one-time legal settlement is buried in operating expenses with no line of its own, the business looks more expensive to run than it is. A buyer may offer the owners too little. In both cases the total is right, and the reader still draws the wrong conclusion about the future.",
+          "followups": [
+            "What makes an event unusual or infrequent?",
+            "Do gains count in income from continuing operations?",
+            "Why does GAAP separate ongoing results from one-time events?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.revenue-vs-gain.card-plain": 1,
-        "far-income-statement.revenue-vs-gain.card-example": 1,
-        "far-income-statement.revenue-vs-gain.card-matters": 1
+        "far-income-statement.revenue-vs-gain.card-example": 2,
+        "far-income-statement.revenue-vs-gain.card-matters": 3,
+        "far-income-statement.revenue-vs-gain.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "701d1061af7a",
       "answers": [
         {
-          "id": "far-income-statement.multiple-step-subtotals.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A single-step statement answers one question: did the company make money? A multiple-step statement also shows **where** it made or lost it.\n\nFirst comes gross profit: what is left of sales after paying for the goods. Then operating income: what is left after paying to run the business. Only then come interest, investments, and taxes.\n\nIt is the same pile of numbers with two stops added along the way, so the bottom line cannot differ.",
+          "id": "far-income-statement.multiple-step-subtotals.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both formats use the same revenues, expenses, gains, and losses. The multiple-step statement stops twice on the way down to show how much is left at each point.\n\n**Gross profit** is net sales less cost of goods sold. It shows what the company keeps from its products before paying for anything else. A drop here points to selling prices or product costs.\n\n**Operating income** is gross profit less operating expenses, such as selling and administrative costs. It shows what the business earns from being run, before interest, investment results, and income taxes. A drop here with a steady gross profit points to overhead.\n\n**The order below that.** After operating income come other revenues, gains, expenses, and losses. Then come income tax expense, income from continuing operations, any discontinued operations net of tax, and net income.\n\n**The single-step statement** adds up all revenues and gains, then takes away all expenses and losses. It is short, but the reader has to work out the subtotals from the lines, if there is enough detail.\n\n**What is the same in both.** Net income. Income tax expense has its own line, and discontinued operations are still shown separately, net of tax.\n\n**Where candidates slip.** Not every gain or loss belongs below operating income. A gain or loss on the sale of property, plant, and equipment is included in operating income whenever that subtotal is shown. Interest, dividends, and results on investments are the usual items below it.\n\nGAAP requires neither format, so a question that says one is mandatory is wrong.",
           "followups": [
-            "Does GAAP require one of the formats?",
-            "What comes after operating income?",
-            "Is a gain on equipment above or below operating income?"
+            "How is net sales computed?",
+            "What comes right after income tax expense?",
+            "Where does an impairment loss on equipment go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.multiple-step-subtotals.card-example.v1",
+          "id": "far-income-statement.multiple-step-subtotals.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. has sales of $800,000, cost of goods sold of $500,000, operating expenses of $180,000, interest expense of $20,000, and income tax of $25,000.\n\n**Single-step:** $800,000 - $700,000 of expenses = $100,000 before tax, and $75,000 of net income.\n\n**Multiple-step:**\n\n- Gross profit: $800,000 - $500,000 = **$300,000**\n- Operating income: $300,000 - $180,000 = **$120,000**\n- Before tax: $120,000 - $20,000 = $100,000\n- Net income: $100,000 - $25,000 = $75,000",
+          "text": "Grizzly Inc. has sales of $800,000, cost of goods sold of $500,000, operating expenses of $180,000, interest expense of $20,000, and income tax expense of $25,000.\n\n**Single-step:**\n\n1. Expenses before tax: $500,000 + $180,000 + $20,000 = $700,000.\n2. $800,000 - $700,000 = $100,000 before tax, and $100,000 - $25,000 = **$75,000** of net income.\n\n**Multiple-step:**\n\n1. **Gross profit:** $800,000 - $500,000 = **$300,000**.\n2. **Operating income:** $300,000 - $180,000 = **$120,000**.\n3. Income before tax: $120,000 - $20,000 = $100,000.\n4. Net income: $100,000 - $25,000 = **$75,000**.\n\n**Change one fact.** Interest expense is $60,000, and tax falls to $15,000. Net income drops to $120,000 - $60,000 - $15,000 = $45,000. Gross profit and operating income are still $300,000 and $120,000. The subtotals show at once that the business runs as well as before and that the problem is its debt. The single-step version shows only the lower total.",
           "followups": [
             "What would a gain on investments change here?",
-            "What would an equipment sale loss change here?",
-            "Which expenses count as operating?"
+            "What would a loss on an equipment sale change here?",
+            "Which expenses count as operating expenses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.multiple-step-subtotals.card-matters.v2",
+          "id": "far-income-statement.multiple-step-subtotals.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two companies can each earn $75,000 and be in very different shape. One makes good money on its goods but owes a great deal to the bank. The other has little debt and barely covers the cost of what it sells. A bare bottom line makes them look the same.\n\nA lender wants to know whether operations earn enough to pay the interest, and an owner wants to know whether prices or overhead are the problem. Both need the subtotals in between. With a single-step statement, they have to rebuild them, if the detail is even there.",
+          "text": "Net income says how much was earned. The subtotals say where, and most decisions depend on where.\n\nCompare two companies, each with sales of $2,000,000 and net income of $90,000.\n\n| | Panda Industries | Kodiak Co. |\n|---|---:|---:|\n| Gross profit | $1,000,000 | $400,000 |\n| Operating income | $400,000 | $130,000 |\n| Interest expense | $280,000 | $10,000 |\n| Income before tax | $120,000 | $120,000 |\n| Net income | $90,000 | $90,000 |\n\nPanda sells its goods at a good profit and is weighed down by debt. Kodiak has almost no debt but keeps only 20 cents of each sales dollar after paying for its goods.\n\nA lender who sees only $90,000 for each might offer both the same loan. For Panda, another $100,000 of interest would leave almost nothing. For Kodiak, a 6.5% rise in the cost of goods sold ($1,600,000 × 6.5% = $104,000) would wipe out most of its income. The lender misjudges both risks.\n\nManagement needs the subtotals too. Panda should pay down debt, and Kodiak should look at its prices and suppliers. Without gross profit and operating income, both would be told only to \"do better.\"",
           "followups": [
-            "How is gross profit calculated?",
-            "Which items sit below operating income?",
-            "What does the expense disaggregation note add?"
+            "What does the expense disaggregation note add for public companies?",
+            "Which items appear between operating income and income before tax?",
+            "Does either format change income from continuing operations?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "far-income-statement.multiple-step-subtotals.card-plain": 1,
-        "far-income-statement.multiple-step-subtotals.card-example": 1,
-        "far-income-statement.multiple-step-subtotals.card-matters": 2
+        "far-income-statement.multiple-step-subtotals.card-example": 2,
+        "far-income-statement.multiple-step-subtotals.card-matters": 3,
+        "far-income-statement.multiple-step-subtotals.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "91c1f07397c9",
       "answers": [
         {
-          "id": "far-income-statement.lines-after-operating-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The order runs from what is likely to go on to what is not.\n\nFirst come the results of financing and investing, such as interest. Then the income tax on everything so far. That gives income from continuing operations: what was earned by the business that will still be here next year.\n\nOnly after that comes the part the company is giving up, already reduced by its own tax. Add it, and you have net income. A reader who wants to look ahead can stop one line earlier.",
-          "followups": [
-            "Why is only one section shown net of tax?",
-            "Which gains and losses belong in the first line?",
-            "Where does an earthquake loss go?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-income-statement.lines-after-operating-income.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. pays tax at 25%, and it is getting out of a division that lost $80,000 before tax.\n\n| Kodiak Co. | Amount |\n|---|--:|\n| Operating income | $400,000 |\n| Interest expense | (30,000) |\n| Gain on sale of investments | 10,000 |\n| Income before income taxes | 380,000 |\n| Income tax expense | (95,000) |\n| Income from continuing operations | 285,000 |\n| Discontinued operations, net of tax | (60,000) |\n| Net income | $225,000 |\n\nThe $95,000 is tax on continuing operations only. The division's tax saving, $20,000, is already inside the ($60,000).",
-          "followups": [
-            "What if there were no discontinued operations?",
-            "What if Kodiak also had a gain on equipment?",
-            "How is the ($60,000) made up?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "far-income-statement.lines-after-operating-income.card-matters.v1",
-          "preset": "card-matters",
-          "text": "The line that investors build on is income from continuing operations. Slip a discontinued division's loss in among the other losses, and that line is too low, so the business that remains looks weaker than it is. Slip a discontinued division's profit in, and the line is too high, resting on income that has just been sold.\n\nThe tax line suffers too. If it mixes tax on the kept business with tax on the part being sold, a reader who works out the company's tax rate gets a figure that will not hold next year.",
+          "id": "far-income-statement.lines-after-operating-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The lines run from what is likely to continue to what is not, so a reader can stop at the point that fits the question.\n\n1. **Other revenues, gains, expenses, and losses.** These come from financing and investing: interest, dividends, and gains or losses on investments. After them comes a subtotal, income before income taxes.\n2. **Income tax expense.** This is the tax on everything above it, and only that. Tax on discontinued operations is not here.\n3. **Income from continuing operations.** What the business that is staying earned, after tax. This is the figure most forecasts start from. With no discontinued operations, it is also net income.\n4. **Discontinued operations, net of tax.** The results of a component that has been sold or is held for sale, with its own tax already deducted. It is the only section shown net of tax.\n5. **Net income.** The sum of lines 3 and 4.\n\n**Why the tax is split.** If all of the tax were on one line, a reader could not tell how much belonged to the business that remains. Splitting it lets each part stand on its own.\n\n**Common traps.**\n\n- Unusual or infrequent losses, such as an earthquake, stay above the tax line and before tax. There is no section for extraordinary items.\n- A gain on the sale of equipment is already inside operating income, so it does not belong in line 1.\n- Computing tax on total income, including the discontinued part, gives the wrong tax expense.",
           "followups": [
             "What qualifies as a discontinued operation?",
-            "How are prior years shown?",
-            "Which costs cannot go to discontinued operations?"
+            "What are the two parts of discontinued operations?",
+            "Where does a loss from an earthquake go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-income-statement.lines-after-operating-income.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. pays tax at 25%. It is getting out of a division that qualifies as a discontinued operation and lost $80,000 before tax.\n\n| Kodiak Co. | Amount |\n|---|---:|\n| Operating income | $400,000 |\n| Interest expense | (30,000) |\n| Gain on sale of investments | 10,000 |\n| Income before income taxes | 380,000 |\n| Income tax expense | (95,000) |\n| Income from continuing operations | 285,000 |\n| Discontinued operations, net of tax | (60,000) |\n| **Net income** | **$225,000** |\n\n1. **Tax on continuing operations.** $380,000 × 25% = $95,000. The division's loss is not in this base.\n2. **Discontinued operations.** $80,000 × 75% = $60,000. The $20,000 tax saving is already inside this figure.\n\n**Change one fact.** The division does not qualify as a discontinued operation. Its $80,000 loss stays in continuing operations: $380,000 - $80,000 = $300,000 before tax, $75,000 of tax, and $225,000 of income from continuing operations. Net income is the same $225,000, but the reader no longer sees that the remaining business earned $285,000.",
+          "followups": [
+            "What if Kodiak also had a gain on selling equipment?",
+            "What if the division had earned a profit?",
+            "How would last year's column show the division?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-income-statement.lines-after-operating-income.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Someone deciding what a company is worth cares about what it will earn from now on. The order of these lines puts that figure, income from continuing operations, where it can be found and keeps the rest from mixing with it.\n\nSuppose Panda Industries is selling its toy division, which lost $400,000 before tax. Its other operations earned $1,000,000 before tax, and the tax rate is 25%. Done correctly, income from continuing operations is $750,000, and discontinued operations show a $300,000 loss.\n\nThe bookkeeper lists the $400,000 among other losses instead. Income from continuing operations becomes ($1,000,000 - $400,000) × 75% = $450,000. Net income is $450,000 in both versions, so nobody notices.\n\nA buyer who offers 10 times continuing income now bids $4,500,000 instead of $7,500,000. If the owners accept, they lose $3,000,000 because of one misplaced line.\n\nThe error can run the other way. If a division that is being sold earned a profit, leaving that profit in continuing operations makes the remaining business look richer than it is, and the buyer is the one who overpays. In both cases the total at the bottom gives no warning.",
+          "followups": [
+            "Why is only one section reported net of tax?",
+            "Which costs may not be moved to discontinued operations?",
+            "What happens to prior years when a division is discontinued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.lines-after-operating-income.card-plain": 1,
-        "far-income-statement.lines-after-operating-income.card-example": 1,
-        "far-income-statement.lines-after-operating-income.card-matters": 1
+        "far-income-statement.lines-after-operating-income.card-example": 2,
+        "far-income-statement.lines-after-operating-income.card-matters": 2,
+        "far-income-statement.lines-after-operating-income.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "6b3b8f370d7d",
       "answers": [
         {
-          "id": "far-income-statement.ppe-gain-in-operating-income.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It is tempting to push this gain below the line, because selling machines is not what the company does. But the machine was used in operations, and its depreciation was charged there for years.\n\nA gain on the sale mostly means that too much depreciation was charged, and a loss that too little was. The sale settles the account. That settlement belongs in the same place as the depreciation it corrects.\n\nGains on investments are another matter. The company never ran its operations with them.",
+          "id": "far-income-statement.ppe-gain-in-operating-income.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule follows the asset, not the event. Equipment was used in operations, so what happens when it is sold is part of operating results. GAAP requires it whenever a statement shows an operating income subtotal.\n\n**Why it makes sense.** Depreciation on the equipment was charged to operations for years. It was an estimate. When the equipment is sold for more than its carrying amount, one reason is often that too much depreciation was charged. When it is sold for less, too little was charged. The gain or loss settles the account, so it belongs in the same place as the depreciation.\n\n**What is included in operating income:**\n\n- A gain on the sale of property, plant, and equipment\n- A loss on the sale of such assets\n- An impairment loss on an asset held for use\n\n**What usually comes below it:** interest, dividends, and gains and losses on investments. The company did not run its operations with those.\n\n**Two limits.** If the statement has no operating income subtotal, as in the single-step format, the gain simply sits among revenues and gains. If the equipment belonged to a component reported as a discontinued operation, its results go there instead, net of tax.\n\n**The trap.** Many candidates learn that gains are \"nonoperating\" and put them all in the other section. An exam question may rely on it. A gain is still reported net, on one line, and is not revenue. It just sits above the operating income line.",
           "followups": [
-            "Where does an impairment loss on equipment go?",
-            "What if the equipment belonged to a discontinued division?",
-            "Is this gain reported gross or net?"
+            "How is the gain on a sale of equipment computed?",
+            "What makes an item revenue instead of a gain?",
+            "Where do foreign currency gains and losses go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.ppe-gain-in-operating-income.card-example.v1",
+          "id": "far-income-statement.ppe-gain-in-operating-income.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries has gross profit of $500,000 and other operating expenses of $350,000. During the year it sold a forklift at a $5,000 loss and some shares it held as an investment at a $12,000 gain.\n\n- **Operating income:** $500,000 - $350,000 - $5,000 = **$145,000**. The forklift was used in operations, so its loss counts.\n- **Income before tax:** $145,000 + $12,000 = $157,000. The gain on the shares comes below operating income.",
+          "text": "Panda Industries has gross profit of $500,000 and other operating expenses of $350,000. During the year it sold two things:\n\n- A forklift carried at $20,000, for $15,000\n- Shares it held as an investment, carried at $40,000, for $52,000\n\n1. **The forklift.** $15,000 - $20,000 = a $5,000 loss. The forklift was used in operations, so the loss is included in operating income.\n2. **Operating income.** $500,000 - $350,000 - $5,000 = **$145,000**.\n3. **The shares.** $52,000 - $40,000 = a $12,000 gain. It is an investment result, so it comes below operating income.\n4. **Income before tax.** $145,000 + $12,000 = $157,000.\n\n**Change one fact.** Panda sells the forklift for $32,000, a $12,000 gain. Operating income becomes $500,000 - $350,000 + $12,000 = $162,000, and income before tax is $174,000. Panda now has two gains of $12,000. One is in operating income and the other is not, because one asset was used to run the business and the other was not.",
           "followups": [
-            "What if the forklift had sold at a gain?",
-            "Where would dividend income go?",
-            "Does this matter on a single-step statement?"
+            "Where would dividends on the shares go?",
+            "What if the forklift had been written down before the sale?",
+            "Does the placement matter on a single-step statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.ppe-gain-in-operating-income.card-matters.v1",
+          "id": "far-income-statement.ppe-gain-in-operating-income.card-matters.v2",
           "preset": "card-matters",
-          "text": "If losses on equipment could go below the line, a company could depreciate too slowly, show good operating income for years, and then drop the shortfall where fewer people look. An investor comparing operating margins would never see the full cost of the machines.\n\nA gain needs the reader's attention as well. It is in operating income, but it will not repeat. A lender who sees operating income jump should check whether a sale of equipment is behind it before counting on the same amount next year.",
+          "text": "Operating income is meant to show the full cost of running the business, and equipment is part of that cost. If losses on equipment could be placed elsewhere, the cost could be hidden.\n\nSuppose Bear Co. buys machines for $1,000,000 and depreciates them over 10 years, though they last only 5. Each year it charges $100,000 instead of $200,000, so operating income is $100,000 too high. After five years the machines, carried at $500,000, are sold for nothing.\n\n- **Loss in operating income.** The missing $500,000 shows up where the low depreciation was. A reader sees that the earlier profits were too good.\n- **Loss placed below the line.** Operating income looks strong for all five years, and the $500,000 sits next to investment losses, where it seems to have nothing to do with the business.\n\nAn investor comparing Bear's operating margin with a careful competitor's would choose Bear and overpay.\n\nGains need the same care from the reader. A company can lift operating income in a weak year by selling a building at a profit. The rule puts the gain in operating income, but it will not repeat. A lender should look for it before counting on the same figure next year.",
           "followups": [
-            "What other items are usually nonoperating?",
-            "How is the gain itself computed?",
-            "Is interest expense in operating income?"
+            "Which items does GAAP usually place below operating income?",
+            "How would a separate line for the gain help readers?",
+            "Where is an impairment loss on held-for-sale divisions reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.ppe-gain-in-operating-income.card-plain": 1,
-        "far-income-statement.ppe-gain-in-operating-income.card-example": 1,
-        "far-income-statement.ppe-gain-in-operating-income.card-matters": 1
+        "far-income-statement.ppe-gain-in-operating-income.card-example": 2,
+        "far-income-statement.ppe-gain-in-operating-income.card-matters": 2,
+        "far-income-statement.ppe-gain-in-operating-income.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "4e114e3f53c7",
       "answers": [
         {
-          "id": "far-income-statement.operating-income-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Operating income is what the business earned by running itself, before its lenders and the tax authorities take their share.\n\nSelling the goods, paying the staff, and letting go of old equipment are all part of running it, so the $10,000 gain counts. Interest does not. It depends on how much the owners chose to borrow, not on how well the business is run. Two identical shops, one with a loan and one without, should show the same operating income.",
+          "id": "far-income-statement.operating-income-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Operating income is what the business earned from being run, before the cost of its debt and before income taxes. The amounts here sort into three groups.\n\n**In, as the core of the business.** Net sales of $1,000,000, cost of goods sold of $600,000, and selling and administrative expenses of $200,000. They leave $200,000.\n\n**In, because of the asset it came from.** The $10,000 gain on equipment. The equipment was used in operations, so GAAP includes a gain or loss on its sale in operating income whenever that subtotal is presented. That brings the total to $210,000.\n\n**Out, because it is financing.** The $20,000 of interest. It depends on how much the owners chose to borrow, not on how well the business is run. Two identical stores, one with a loan and one without, should report the same operating income. Interest comes next, and takes the total to $190,000 before tax.\n\n**How to sort other items you may be given:**\n\n- A loss on selling a building, or an impairment loss on equipment in use: in.\n- Depreciation, rent, and freight-out: in, as operating expenses.\n- Dividend income, or a gain on investments: out, below the line.\n- Income tax expense: out.\n\nThe exam's wrong choices may be $200,000, from leaving out the gain, and $190,000, from taking off the interest. Before choosing, check each gain or loss by asking what kind of asset produced it.",
           "followups": [
-            "What would a loss on investments do here?",
             "What is gross profit in this example?",
-            "Would single-step net income differ?"
+            "What would discontinued operations do to operating income?",
+            "Is the $10,000 gain the cash received for the equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.operating-income-computation.card-steps.v1",
+          "id": "far-income-statement.operating-income-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Gross profit.** $1,000,000 - $600,000 = $400,000.\n2. **Less operating expenses.** $400,000 - $200,000 = $200,000.\n3. **Plus the gain on equipment.** The equipment was used in operations: $200,000 + $10,000 = **$210,000**.\n4. **Stop there.** Interest comes next, below operating income: $210,000 - $20,000 = $190,000, which is income before tax.\n\nTwo slips give a wrong answer: leaving the gain out ($200,000), because gains are assumed to be nonoperating, and subtracting the interest ($190,000), because it is an expense like the others.",
+          "text": "1. **Gross profit.** $1,000,000 - $600,000 = $400,000. This is what is left after paying for the goods.\n2. **Subtract operating expenses.** $400,000 - $200,000 = $200,000. Selling and administrative costs are needed to run the business.\n3. **Add the gain on equipment.** $200,000 + $10,000 = **$210,000**. The equipment was used in operations, so the gain is included here.\n4. **Stop before interest.** The next line is $210,000 - $20,000 = $190,000, which is income before income taxes, not operating income.\n\nAn easy mistake is leaving out the gain, on the belief that every gain is nonoperating. That gives $200,000. Subtracting the interest gives $190,000, because it looks like one more expense in the list. Doing both gives $180,000. All three may appear among the choices, so decide on each item separately before adding.",
           "followups": [
             "What if the $10,000 were a gain on investments?",
             "What is net income at a 25% tax rate?",
-            "What if there were freight-out of $5,000 too?"
+            "What if the list also included freight-out of $5,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.operating-income-computation.card-matters.v1",
+          "id": "far-income-statement.operating-income-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender may compare operating income with interest to see how safely the company can pay: here, $210,000 ÷ $20,000, or 10.5 times. Subtract the interest first, and the borrower is marked down twice for the same debt.\n\nThe gain deserves a second look, though. It belongs in the total, but $10,000 of the $210,000 came from one sale. Someone forecasting next year should start nearer to $200,000, and can do so only because the gain has a line of its own.",
+          "text": "Lenders, buyers, and managers all use operating income to judge the business apart from how it is financed. An item on the wrong side of the line changes the answer for each of them.\n\nSuppose Kodiak Co. has these figures and asks for a loan. The bank compares operating income with interest: $210,000 ÷ $20,000 = 10.5 times.\n\n**Interest taken off first.** The bank is given $190,000 as \"operating income\" and gets 9.5 times. The interest has been counted twice, once in the figure and once in the comparison. With heavier debt the distortion grows. At $150,000 of interest, operating income of $210,000 covers it 1.4 times, but the wrong figure of $60,000 covers it only 0.4 times. A sound loan could be refused.\n\n**The gain forgotten.** Operating income is reported at $200,000, and the $10,000 turns up further down with investment results. A reader comparing the company with a rival that follows the rule compares two different things.\n\nThere is one more point for the careful reader. The gain is rightly included, but it came from a single sale. Anyone forecasting next year should start nearer to $200,000, and can do so only if the gain is shown on its own line.",
           "followups": [
-            "Which gains and losses are nonoperating?",
-            "What other subtotals does this format show?",
-            "Does an impairment loss reduce operating income?"
+            "What if the equipment had been sold at a loss?",
+            "Which other subtotals does a multiple-step statement show?",
+            "Why are interest and dividends usually nonoperating?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.operating-income-computation.card-plain": 1,
-        "far-income-statement.operating-income-computation.card-steps": 1,
-        "far-income-statement.operating-income-computation.card-matters": 1
+        "far-income-statement.operating-income-computation.card-steps": 3,
+        "far-income-statement.operating-income-computation.card-matters": 2,
+        "far-income-statement.operating-income-computation.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "70cb6aea6347",
       "answers": [
         {
-          "id": "far-income-statement.unusual-or-infrequent-items.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Fires, floods, and lawsuits are bad luck, but the business that carries on has to bear them. So the loss stays with its regular results, before tax, and the one tax line covers it along with everything else.\n\nThere was once a separate section at the bottom for \"extraordinary\" items. GAAP dropped it. A company may still point the loss out, on a line of its own or in the notes, so that a reader knows it is not an everyday cost. It just may not move it out of the way.",
+          "id": "far-income-statement.unusual-or-infrequent-items.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An unusual loss is still a loss of the business that carries on, so it stays with that business's results.\n\n**Where it goes.** Above the income tax line, within income from continuing operations. It is reported at its full amount before tax. The single line for income tax expense then covers it together with everything else.\n\n**How it may be pointed out.** The company may give it a line of its own or explain it in the notes. That tells readers that it is not an everyday cost. What the company may not do is move it below income from continuing operations or show it net of tax.\n\n**Which items this covers.** Those that are unusual in nature, infrequent in occurrence, or both. A large earthquake loss, a fire, and a major legal settlement are typical. Unusual gains follow the same rule.\n\n**Why there is no special section.** GAAP once had a category for extraordinary items, shown net of tax near the bottom. It was removed. Deciding what was extraordinary took a lot of judgment and gave readers little. An older book, or a wrong answer choice, may still mention it.\n\n**How this differs from discontinued operations.** A component that is being sold in a strategic shift will not be part of the company in the future, so it has its own section, net of tax. A flood does not end the business.\n\nIf a question offers \"net of tax\" for a disaster loss, that choice is wrong, however rare the disaster.",
           "followups": [
-            "Is an unusual gain treated the same way?",
-            "Why are discontinued operations treated differently?",
-            "Can the loss be shown net of tax?"
+            "What makes a disposal a discontinued operation?",
+            "What else is in income from continuing operations?",
+            "Why are discontinued operations shown net of tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.unusual-or-infrequent-items.card-example.v1",
+          "id": "far-income-statement.unusual-or-infrequent-items.card-example.v2",
           "preset": "card-example",
-          "text": "A flood costs Koala Co. $60,000. Its other pretax income is $300,000, and its tax rate is 25%.\n\n- Income before tax, after a separate line for the flood loss: $300,000 - $60,000 = $240,000\n- Income tax expense: $240,000 × 25% = $60,000\n- **Income from continuing operations: $180,000**\n\nWhat Koala may not do is report $225,000 from continuing operations ($300,000 less 25% tax) and then the flood below it at $45,000, net of tax. Net income would be the same $180,000, but the loss would look as if it had happened to somebody else.",
+          "text": "A flood costs Koala Co. $60,000. Its other income before tax is $300,000, and its tax rate is 25%.\n\n1. **Income before tax.** The flood loss has a line of its own: $300,000 - $60,000 = $240,000.\n2. **Income tax expense.** $240,000 × 25% = $60,000. The flood's tax saving is inside this figure.\n3. **Income from continuing operations.** $240,000 - $60,000 = **$180,000**, which is also net income.\n\nWhat Koala may not do is report $300,000 × 75% = $225,000 from continuing operations and then a flood loss of $60,000 × 75% = $45,000 below it. The bottom line is $180,000 either way, but the loss would look as if it had nothing to do with the business.\n\n**Change one fact.** After the flood, Koala sells the whole flooded division, a major line of business, before year-end. That is a strategic shift. Now the division's results go in discontinued operations, net of tax. The sale of the division caused the change, not the flood.",
           "followups": [
-            "Could Koala disclose the flood only in a note?",
-            "What if Koala closed the flooded division for good?",
-            "What if Koala also had interest expense?"
+            "Could Koala describe the flood only in the notes?",
+            "How would an unusual gain be reported?",
+            "What if the tax rate were 21%?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.unusual-or-infrequent-items.card-matters.v2",
+          "id": "far-income-statement.unusual-or-infrequent-items.card-matters.v3",
           "preset": "card-matters",
-          "text": "Every manager would like bad news set apart as a one-time event. If GAAP allowed it, the main result would stay smooth, and the losses would pile up in a section that readers are invited to skip. In a company with a \"one-time\" loss each year, that would hide a real cost of doing business.\n\nReporting the loss net of tax would make it look smaller as well. At a 25% tax rate, a $60,000 loss would appear as $45,000, and an investor would underestimate the damage.",
+          "text": "Every manager would like bad news to be treated as something separate that will never happen again. If GAAP allowed that, the main result would always look smooth.\n\nSuppose Sloth Bear Co. earns $500,000 before tax each year before its \"one-time\" items. In Year 1 it has an $80,000 lawsuit loss, in Year 2 a $100,000 fire, and in Year 3 a $90,000 storm. If each were moved to a section at the bottom, income from continuing operations would show no trace of them. Yet over three years they cost $270,000, or $90,000 a year. A company that has a rare event every year has a cost of doing business.\n\nAn investor who pays 10 times pretax income would offer $5,000,000 based on $500,000 and only $4,100,000 based on $410,000. Hiding the losses would cost that investor $900,000.\n\nShowing the loss net of tax would mislead as well. At a 25% rate, a $100,000 fire would appear as $75,000, and a reader comparing it with pretax expenses would think it smaller than it was.\n\nA separate line within continuing operations gives both facts: the loss counts, and it is unusual. The reader decides what to make of it.",
           "followups": [
-            "What does income from continuing operations include?",
-            "What kinds of events count as unusual?",
-            "How would an earthquake loss affect income tax expense?"
+            "Which section of the statement is still shown net of tax?",
+            "How does a separate line item help forecast next year?",
+            "Would a loss on selling equipment be treated differently?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "far-income-statement.unusual-or-infrequent-items.card-plain": 1,
-        "far-income-statement.unusual-or-infrequent-items.card-example": 1,
-        "far-income-statement.unusual-or-infrequent-items.card-matters": 2
+        "far-income-statement.unusual-or-infrequent-items.card-example": 2,
+        "far-income-statement.unusual-or-infrequent-items.card-matters": 3,
+        "far-income-statement.unusual-or-infrequent-items.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "6f532d53824c",
       "answers": [
         {
-          "id": "far-income-statement.net-sales.card-plain.v1",
-          "preset": "card-plain",
-          "text": "How much will the company really keep from its customers? Goods that came back, prices cut to settle a complaint, and discounts for paying early are all money that it billed but will not have. Take them off, and what is left is the sales that count.\n\nFreight-out is not like that. The customer paid the full price, and then the company paid a trucker to make the delivery. That is a cost of selling, not a smaller sale, so it goes further down the statement.",
+          "id": "far-income-statement.net-sales.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net sales is the amount the company expects to keep from its customers. Gross sales is only what it billed.\n\n**What comes off gross sales:**\n\n- **Returns.** Customers sent goods back and do not have to pay for them.\n- **Allowances.** Customers kept goods with a problem in exchange for a lower price.\n- **Sales discounts.** Customers paid less than the invoice, usually for paying early.\n\nIn each case the customer pays less than was billed. The original sale turned out to be smaller than it looked. So these items reduce revenue. They are not expenses, because no goods or services were used up.\n\n**What does not come off.** Freight-out is $5,000 the company paid to a carrier to deliver goods. The customer still owes the full price, so the sale is no smaller. It is a cost of selling and is reported with selling expenses, below gross profit.\n\n**What is easy to confuse with these.** Purchase returns and purchase discounts sound alike, but they belong to the other side. They reduce the cost of what the company bought and end up in cost of goods sold. Freight-in goes there too, as an addition.\n\n**Why the line matters for the next one.** Gross profit is net sales less cost of goods sold. An error in net sales passes straight into it.\n\nA simple test for any item is to ask whether it changes what the customer pays. If it does, it reduces sales. If it changes what the company pays someone else, it is a cost.",
           "followups": [
-            "Are returns an expense?",
-            "Where does freight-in go?",
-            "What comes right after net sales?"
+            "What makes up net purchases?",
+            "Where does freight-in go on the income statement?",
+            "What comes right after net sales on the statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.net-sales.card-steps.v1",
+          "id": "far-income-statement.net-sales.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with gross sales.** $500,000, everything billed.\n2. **Take off returns and allowances.** $500,000 - $12,000 = $488,000.\n3. **Take off sales discounts.** $488,000 - $8,000 = **$480,000**.\n4. **Leave freight-out for later.** The $5,000 is a selling expense, below gross profit.\n\nThe slip is to subtract the freight as well, which gives $475,000. Ask whether an item changed what the customer owes. Returns, allowances, and discounts did. The trucker's bill did not.",
+          "text": "1. **Start with gross sales.** $500,000, everything billed to customers.\n2. **Take off returns and allowances.** $500,000 - $12,000 = $488,000. Customers will not pay for these goods, or will pay less.\n3. **Take off sales discounts.** $488,000 - $8,000 = **$480,000**. Customers paid early and kept the difference.\n4. **Leave freight-out where it belongs.** The $5,000 is a selling expense, further down the statement.\n5. **Check the total reduction.** $12,000 + $8,000 = $20,000, and $500,000 - $20,000 = $480,000.\n\nAn easy mistake is subtracting the freight as well: $480,000 - $5,000 = $475,000. The customer owes the same amount whether delivery cost $5,000 or nothing, so it cannot change net sales. Stopping after returns gives $488,000, which is the other choice to watch for, since discounts are easy to mistake for a financing cost.",
           "followups": [
-            "What is gross profit if goods cost $300,000?",
-            "What if freight-in were given too?",
-            "Do purchase discounts affect net sales?"
+            "What is gross profit if the goods sold cost $300,000?",
+            "What if purchase discounts of $4,000 were given too?",
+            "What is operating income if other operating expenses are $100,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.net-sales.card-matters.v1",
+          "id": "far-income-statement.net-sales.card-matters.v2",
           "preset": "card-matters",
-          "text": "Report $500,000 as revenue, and sales look 4% larger than what the company will keep. Something else is lost as well: returns that climb from one year to the next are an early sign of poor quality or of pushing goods on customers, and nobody would notice.\n\nSubtracting the freight misleads in a different way. Net income is right, but net sales and gross profit are each $5,000 too low. An investor comparing gross margins would think that this company has weaker prices than a rival that did it correctly.",
+          "text": "Net sales is the first line many readers look at, and every margin is computed from it. Items that customers will never pay do not belong in it.\n\nSuppose Panda Industries reports gross sales of $5,000,000 in each of two years. Returns were $100,000 in the first year and $600,000 in the second. If only the gross figure were reported as revenue, sales would look steady. Net sales fell from $4,900,000 to $4,400,000, about 10%. Customers are sending goods back, perhaps because quality has slipped or because salespeople pushed goods on stores that did not want them. An investor who sees only $5,000,000 misses the warning and pays too much.\n\nPutting freight-out in the wrong place causes a quieter problem. Suppose Panda subtracts $300,000 of delivery cost from sales. Net income is right, but net sales and gross profit are both $300,000 too low. Someone comparing Panda's gross margin with a competitor's would conclude that Panda charges too little or buys badly. Management might raise prices and lose customers, when the real question was whether to find a cheaper carrier.\n\nBoth errors leave a believable statement. Only the details show that something was put on the wrong line.",
           "followups": [
-            "How do sales discounts differ from purchase discounts?",
-            "Why does gross profit matter to readers?",
-            "What makes up net purchases?"
+            "How is gross profit computed from net sales?",
+            "Why are returns not reported as an expense?",
+            "Which freight cost does affect gross profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.net-sales.card-plain": 1,
-        "far-income-statement.net-sales.card-steps": 1,
-        "far-income-statement.net-sales.card-matters": 1
+        "far-income-statement.net-sales.card-steps": 3,
+        "far-income-statement.net-sales.card-matters": 2,
+        "far-income-statement.net-sales.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "82642c6881a1",
       "answers": [
         {
-          "id": "far-income-statement.freight-in-vs-freight-out.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Watch which way the truck is going.\n\nIf it is coming **to** you, the shipping is part of what the goods cost, the same as the price. That cost stays with the goods. It waits in inventory while they sit on the shelf and becomes cost of goods sold when they are sold.\n\nIf the truck is going **from** you to a customer, the goods are already sold. The shipping is a cost of making the sale, like a salesperson's commission, so it is an expense right away.",
+          "id": "far-income-statement.freight-in-vs-freight-out.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The direction of the shipment decides. Freight-in brings goods to the company. Freight-out takes them to customers.\n\n**Freight-in is a product cost.** Goods are worth nothing to a store until they arrive, so the cost of getting them there is part of what they cost, like the price. It is added to purchases to reach net purchases. From there it follows the goods:\n\n- For goods **sold** this year, it is part of cost of goods sold.\n- For goods **still on hand**, it stays in inventory, an asset, until they are sold.\n\n**Freight-out is a period cost.** The goods have already been sold, and delivery is part of making the sale, like a salesperson's commission. It adds nothing to any goods still on the shelf. The whole amount is a selling expense in the period the goods are shipped.\n\n**Where the difference shows.** Freight-in lowers gross profit when the goods are sold. Freight-out does not touch gross profit, but it lowers operating income. Neither one reduces net sales.\n\n**Traps on the exam:**\n\n- In a periodic calculation, freight-in is *added* to purchases. It often sits in a list next to returns and discounts, which are subtracted.\n- A question about cost of goods sold may include freight-out to see whether you leave it out.\n- If a question asks for the cost of ending inventory, a share of freight-in belongs there.",
           "followups": [
-            "When does freight-in become an expense?",
-            "What else goes into net purchases?",
-            "Does freight-out affect operating income?"
+            "What are net purchases?",
+            "How is cost of goods sold computed in a periodic system?",
+            "Which other costs are selling expenses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.freight-in-vs-freight-out.card-example.v1",
+          "id": "far-income-statement.freight-in-vs-freight-out.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. buys 1,000 lamps at $20 each and pays $2,000 to have them delivered to its warehouse. Each lamp now costs $20 + $2 = $22. It sells 600 lamps and pays $900 to ship them to customers.\n\n- **Cost of goods sold:** 600 × $22 = **$13,200**, including $1,200 of freight-in\n- **Inventory:** 400 × $22 = **$8,800**, with the other $800 of freight-in still in it\n- **Selling expense:** the whole **$900** of freight-out",
+          "text": "Bear Co. buys 1,000 lamps at $20 each and pays $2,000 to have them delivered to its warehouse. It sells 600 lamps at $35 each and pays $900 to ship them to customers.\n\n1. **Cost of each lamp.** ($20,000 + $2,000) ÷ 1,000 = $22.\n2. **Cost of goods sold.** 600 × $22 = **$13,200**, which includes $1,200 of freight-in.\n3. **Gross profit.** 600 × $35 = $21,000 of sales, less $13,200 = $7,800.\n4. **Selling expense.** The whole **$900** of freight-out, below gross profit.\n5. **Inventory.** 400 × $22 = **$8,800**, which still holds the other $800 of freight-in.\n\n**Change one fact.** Bear sells all 1,000 lamps, and shipping them costs $1,500. Now all $2,000 of freight-in is in cost of goods sold, 1,000 × $22 = $22,000, and none is left in inventory. Freight-out is still a selling expense in full, $1,500. Only freight-in ever waits on the balance sheet.",
           "followups": [
-            "What happens to the $800 next year?",
-            "What if the supplier had paid the freight?",
-            "What is gross profit if lamps sell for $35?"
+            "What happens to the $800 when the last lamps are sold?",
+            "What if the supplier had paid for the delivery?",
+            "What would a purchase discount do to the $22?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.freight-in-vs-freight-out.card-matters.v1",
+          "id": "far-income-statement.freight-in-vs-freight-out.card-matters.v2",
           "preset": "card-matters",
-          "text": "Expense freight-in on arrival, and goods still on the shelf are carried for less than they cost. Inventory and profit are both too low this year, and next year's profit is too high when those goods are sold.\n\nPut freight-out in cost of goods sold, and net income survives, but gross profit does not. A company that ships a lot to its customers would seem to buy badly or price too low, and its owner might raise prices to fix a problem that is really about delivery.",
+          "text": "Each kind of freight answers a different question. What did the goods cost? What did it cost to sell them? Mixing the two spoils one answer or moves profit between years.\n\n**Freight-in expensed at once.** Suppose Grizzly Inc. pays $100,000 of freight-in on a large shipment that arrives in December, and none of it has been sold. The bookkeeper charges the $100,000 to delivery expense. Inventory and this year's pretax income are both $100,000 too low. Next year, when the goods are sold, their cost seems $100,000 lower and profit is too high. A lender sees a weak year followed by a strong one, though the business did not change.\n\n**Freight-out in cost of goods sold.** Suppose Grizzly also puts $200,000 of deliveries to customers in cost of goods sold. Net income is right, but gross profit is $200,000 too low. On sales of $2,000,000, the gross margin falls by 10 points. The owner thinks that suppliers are charging too much and switches to a cheaper one with poorer goods. The real cost was delivery, and a better shipping contract would have solved it.\n\nOne error misleads outsiders about timing. The other misleads the owner about the cause.",
           "followups": [
-            "How is cost of goods sold computed under a periodic system?",
-            "Is freight-out a reduction of net sales?",
-            "Where do purchase returns go?"
+            "Which format shows gross profit as a subtotal?",
+            "When does an inventory cost become an expense?",
+            "Does freight-out reduce net sales?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.freight-in-vs-freight-out.card-plain": 1,
-        "far-income-statement.freight-in-vs-freight-out.card-example": 1,
-        "far-income-statement.freight-in-vs-freight-out.card-matters": 1
+        "far-income-statement.freight-in-vs-freight-out.card-example": 2,
+        "far-income-statement.freight-in-vs-freight-out.card-matters": 2,
+        "far-income-statement.freight-in-vs-freight-out.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "15b206205c4b",
       "answers": [
         {
-          "id": "far-income-statement.periodic-cost-of-goods-sold.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A periodic system does not keep track of what each sale cost. It finds out by elimination.\n\nTake what you had at the start, add what you bought, and you know everything you **could** have sold. Then count what is still on the shelves. Whatever is not there must have gone out the door, and its cost is cost of goods sold.\n\n\"What it bought\" means what the goods really cost to get: the price plus shipping in, less anything returned or discounted.",
+          "id": "far-income-statement.periodic-cost-of-goods-sold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A periodic system does not record the cost of each sale as it happens. It works out the total at the end of the period by elimination: whatever could have been sold and is no longer there must have been sold.\n\n**Net purchases, $410,000.** This is what the year's goods really cost to obtain.\n\n- Freight-in is **added**, because bringing goods in is part of their cost.\n- Purchase returns and allowances are **subtracted**, because the goods went back or the price was cut.\n- Purchase discounts are **subtracted**, because the company paid less by paying early.\n\n**Goods available for sale, $470,000.** Beginning inventory plus net purchases. Everything in this figure has only two places to go: sold, or still on hand.\n\n**Ending inventory, $70,000.** This comes from counting the goods and pricing them. Taking it away leaves cost of goods sold of $400,000.\n\n**The weakness of the method.** Anything missing from the count is treated as sold. Theft, breakage, and counting errors all end up in cost of goods sold, and the calculation cannot tell them apart.\n\n**A quick check.** Inventory grew by $10,000, from $60,000 to $70,000. So the company bought $10,000 more than it sold, and cost of goods sold must be $10,000 *less* than net purchases: $410,000 - $10,000 = $400,000.\n\nFreight-out and sales discounts often appear in the same list to distract you. Neither belongs here. The first is a selling expense, and the second reduces net sales.",
           "followups": [
-            "What are net purchases?",
-            "How does freight-in affect the answer?",
-            "Why isn't freight-out in the calculation?"
+            "What comes after cost of goods sold on a multiple-step statement?",
+            "How does ending inventory affect next year's cost of goods sold?",
+            "Why is freight-out left out of this calculation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.periodic-cost-of-goods-sold.card-steps.v1",
+          "id": "far-income-statement.periodic-cost-of-goods-sold.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **What did this year's buying really cost?** Add freight-in, and take off returns and discounts: $400,000 + $20,000 - $6,000 - $4,000 = $410,000.\n2. **What could have been sold?** Add the goods on hand at the start: $60,000 + $410,000 = $470,000.\n3. **What was sold?** Take out what is left: $470,000 - $70,000 = **$400,000**.\n\nIt is a coincidence that this equals the $400,000 of purchases. The usual slips are subtracting freight-in, because it sits among the deductions, and swapping the two inventories, which gives $70,000 + $410,000 - $60,000 = $420,000.",
+          "text": "1. **Find net purchases.** $400,000 + $20,000 - $6,000 - $4,000 = $410,000. Freight-in adds to the cost of the goods, and returns and discounts reduce it.\n2. **Find goods available for sale.** $60,000 + $410,000 = $470,000. This is everything the company could have sold.\n3. **Subtract what is left.** $470,000 - $70,000 = **$400,000**, the cost of what was sold.\n4. **Check with the change in inventory.** Inventory rose by $70,000 - $60,000 = $10,000, so cost of goods sold is $410,000 - $10,000 = $400,000.\n\nIt is a coincidence that the answer equals the $400,000 of purchases.\n\nAn easy mistake is subtracting freight-in, because it sits among the deductions. That gives net purchases of $370,000 and cost of goods sold of $360,000. Swapping the two inventories is another: $70,000 + $410,000 - $60,000 = $420,000.",
           "followups": [
             "What if ending inventory were $80,000?",
             "What is gross profit on net sales of $650,000?",
             "Where would freight-out of $7,000 go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.periodic-cost-of-goods-sold.card-matters.v1",
+          "id": "far-income-statement.periodic-cost-of-goods-sold.card-matters.v2",
           "preset": "card-matters",
-          "text": "Everything here hangs on the count at year-end. Count $10,000 of goods that are not there, and cost of goods sold is $10,000 too low, while inventory and pretax income are $10,000 too high. A lender relying on that inventory as collateral is relying on empty shelves.\n\nThe mistake then turns around. This year's ending inventory is next year's beginning inventory, so next year's cost is $10,000 too high. An investor sees one good year followed by a poor one, when nothing in the business changed.",
+          "text": "Everything in a periodic system rests on the count at year-end, because cost of goods sold is whatever the count does not find.\n\nSuppose Koala Co. counts $90,000 of goods when only $70,000 is there, because one storeroom was counted twice.\n\n- **Cost of goods sold** is $20,000 too low.\n- **Gross profit and pretax income** are $20,000 too high.\n- **Inventory** on the balance sheet is $20,000 too high.\n\nA bank that lends against inventory is now relying on goods that do not exist. If Koala fails, that part of the security is an empty shelf.\n\nThe error then reverses. This year's ending inventory is next year's beginning inventory, so next year's cost of goods sold is $20,000 too high and its income $20,000 too low. An investor sees a good year followed by a poor one and may sell, though the business was the same in both.\n\nOver the two years the total is right, which is why such errors can go unnoticed. It is also why a dishonest manager may be tempted by them: a false count lifts this year's bonus and leaves the shortfall for the next. That is one reason auditors watch inventory being counted.",
           "followups": [
             "What are goods available for sale?",
-            "What if a purchase return were left out?",
-            "What comes after cost of goods sold on the statement?"
+            "What if a purchase return were left out of the records?",
+            "Where does theft of goods show up in this calculation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.periodic-cost-of-goods-sold.card-plain": 1,
-        "far-income-statement.periodic-cost-of-goods-sold.card-steps": 1,
-        "far-income-statement.periodic-cost-of-goods-sold.card-matters": 1
+        "far-income-statement.periodic-cost-of-goods-sold.card-steps": 3,
+        "far-income-statement.periodic-cost-of-goods-sold.card-matters": 2,
+        "far-income-statement.periodic-cost-of-goods-sold.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "054c41cd7f70",
       "answers": [
         {
-          "id": "far-income-statement.strategic-shift-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Companies close and sell pieces of themselves all the time. Most of it is ordinary housekeeping, and it belongs in ordinary results.\n\nNow and then a sale changes what the company **is**: it leaves a whole line of business, or a whole region. Then last year's results no longer tell you much about next year's, and readers need the departing part shown separately. That is what \"strategic shift with a major effect\" is getting at.\n\nA plan is not enough. The part has to be gone already, or formally up for sale.",
+          "id": "far-income-statement.strategic-shift-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two tests must both be met, one about how important the disposal is and one about how far it has gone.\n\n**First, is it a component?** The part being given up must have operations and cash flows that can be clearly told apart from the rest of the company. A division, a subsidiary, or a group of stores can qualify. A single machine cannot.\n\n**Is it a strategic shift with a major effect?** The disposal must change the direction of the company and matter to its results. Typical examples are leaving:\n\n- A major line of business\n- A major geographical area\n- A major equity method investment\n\nClosing one store in a chain of hundreds is ordinary housekeeping. The company is still the same business afterward.\n\n**Has it happened, or is it formally for sale?** By the end of the period, the component must have been disposed of or be classified as held for sale. A plan that the board is only discussing does not count. If the criteria are first met after year-end, even before the statements are issued, the component stays in continuing operations for that year, and the notes describe the plan.\n\n**What follows when both are met.** The component's results move below income from continuing operations, net of tax, for every period presented.\n\n**The trap.** Size alone is not the test, and neither is bad performance. A question may describe a losing store that is closed for good. It is gone, but if the company has not changed direction, its results stay in continuing operations. Losing money does not make something discontinued.",
           "followups": [
-            "What is a component of an entity?",
-            "What does held for sale require?",
-            "Can an equity method investment qualify?"
+            "What does classification as held for sale do to depreciation?",
+            "What are the two parts of a discontinued operation's results?",
+            "How are earlier years shown?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.strategic-shift-test.card-example.v1",
+          "id": "far-income-statement.strategic-shift-test.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. runs 300 grocery stores and a chain of pharmacies that brings in 30% of its revenue. This year it does two things:\n\n- **It sells 4 grocery stores.** Bear is still a grocer, in the same regions. There is no strategic shift, so the results and any gain or loss stay in continuing operations.\n- **It agrees to sell all the pharmacies**, which are held for sale at year-end. Bear is leaving a major line of business. This is a **discontinued operation**, reported below continuing operations, net of tax.",
+          "text": "Bear Co. runs 300 grocery stores and a chain of pharmacies that brings in 30% of its revenue. This year it does two things.\n\n1. **It sells 4 grocery stores.** They may well be components, since each has its own operations and cash flows. But Bear is still a grocer in the same regions. There is no strategic shift, so their results and any gain or loss on the sale stay in **continuing operations**.\n2. **It agrees to sell all the pharmacies,** which are classified as held for sale at year-end. Bear is leaving a major line of business. This is a **discontinued operation**, reported net of tax below income from continuing operations.\n\n**Change one fact.** The board commits to selling the pharmacies on January 20, and the held-for-sale criteria are first met that day, before the statements are issued. The shift is just as strategic, but at December 31 it had not been met. The pharmacies stay in continuing operations this year, and the notes describe the planned sale. Next year they are discontinued.",
           "followups": [
-            "What if the pharmacies met the criteria in January?",
-            "How would Bear show last year's pharmacy results?",
-            "What if Bear sold all its stores in one region?"
+            "How would Bear show last year's pharmacy results next year?",
+            "What if Bear sold every store in one region?",
+            "Would the pharmacies' share of head office costs move too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.strategic-shift-test.card-matters.v1",
+          "id": "far-income-statement.strategic-shift-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Make the test too easy, and a retailer could label each losing store \"discontinued\", move its losses out of sight, and show a continuing business in which every store makes money. Investors would pay for a chain that does not exist.\n\nIgnore the test when it is met, and the harm runs the other way. The results of a business that has been sold would stay in the main figures, and a lender would count on income that now belongs to somebody else.",
+          "text": "The test decides what counts as the \"continuing\" business, which is the part that investors pay for. It has to be hard to pass and hard to dodge.\n\n**Too easy.** Suppose Grizzly Inc. has 100 stores that together earn $2,000,000 before tax. Of these, 90 earn $5,000,000, and 10 lose $3,000,000. It closes the 10 losing stores and calls them discontinued. Continuing operations now show $5,000,000. A buyer pays for a chain in which every store makes money. But stores open and close every year, and next year another group will be losing. Closing weak stores is part of running a chain, and its cost belongs in the results.\n\n**Ignored when met.** Suppose Grizzly instead sells its whole restaurant business, which earned $1,500,000 of its $2,000,000. If that stays in continuing operations, a lender sees $2,000,000 of income available to repay a loan. The buyer of the restaurants will receive three quarters of it. Only $500,000 is left for the lender.\n\nThe first mistake hides losses that will come back. The second shows profits that will not. Asking whether the company has changed direction, and whether the change is real by year-end, guards against both.",
           "followups": [
-            "What are the two parts of discontinued operations?",
-            "Why is closing one store not enough?",
-            "Where do discontinued operations appear on the statement?"
+            "Can an investment in another company be a discontinued operation?",
+            "Where are results shown if the test is not met?",
+            "What must the notes say about a planned disposal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.strategic-shift-test.card-plain": 1,
-        "far-income-statement.strategic-shift-test.card-example": 1,
-        "far-income-statement.strategic-shift-test.card-matters": 1
+        "far-income-statement.strategic-shift-test.card-example": 2,
+        "far-income-statement.strategic-shift-test.card-matters": 2,
+        "far-income-statement.strategic-shift-test.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "a0d4ec2f4b4e",
       "answers": [
         {
-          "id": "far-income-statement.prior-years-reclassified.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A comparison works only if both columns measure the same thing. The Year 3 column shows the continuing business without the division. If Year 2 still had the division mixed in, the two figures would describe two different companies.\n\nSo Year 2 is sorted again: the division's share moves down to discontinued operations. Nothing is being corrected. Year 2 net income stays exactly what it was. Only the line on which part of it appears has changed.",
+          "id": "far-income-statement.prior-years-reclassified.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Comparative statements are useful only if each column measures the same thing. Once the division is out of continuing operations in Year 3, it has to come out of the Year 2 column too.\n\n**What moves.** The division's Year 2 revenues and expenses leave their usual lines. Their net amount, after tax, appears in discontinued operations in the Year 2 column. If Year 1 is presented as well, it is treated the same way.\n\n**What does not change.** Year 2 net income. The same revenues and expenses are there, sorted differently. Income tax expense on the Year 2 continuing line also falls or rises, because the tax on the division's results goes with the division.\n\n**Why this is not a correction.** Nothing was wrong in the Year 2 statements as issued. At that time the division was held and used, so its results belonged in continuing operations. The reclassification makes the old year comparable with the new one. It is not an error correction, and opening retained earnings is not adjusted.\n\n**A related timing point.** If the held-for-sale criteria are met after the end of Year 2 but before those statements are issued, Year 2 is still issued with the division in continuing operations, and the notes describe the plan. The reclassification comes a year later, in the Year 3 statements.\n\n**The trap.** One wrong answer leaves Year 2 as it was \"because it was correct when issued.\" It was correct, but it is no longer comparable. Another restates net income.",
           "followups": [
-            "Were the original Year 2 statements wrong?",
-            "What if the decision came just after year-end?",
-            "Is the reclassified amount net of tax?"
+            "What makes a disposal qualify as a discontinued operation?",
+            "Is general corporate overhead reclassified too?",
+            "What do the notes say when criteria are met after year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.prior-years-reclassified.card-example.v1",
+          "id": "far-income-statement.prior-years-reclassified.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. sells a division in Year 3. A year ago, it reported Year 2 income from continuing operations of $500,000, of which the division had earned $80,000 after tax. The Year 3 statements show:\n\n| | Year 3 | Year 2 |\n|---|--:|--:|\n| Income from continuing operations | $450,000 | $420,000 |\n| Discontinued operations, net of tax | 30,000 | 80,000 |\n| Net income | $480,000 | $500,000 |\n\nThe business Grizzly kept **grew**, from $420,000 to $450,000. Set beside the old $500,000, it would have seemed to shrink.",
+          "text": "Grizzly Inc. sells a division in Year 3, a strategic shift. A year ago it reported Year 2 income from continuing operations of $500,000, of which the division had earned $80,000 after tax. The Year 3 statements show:\n\n| | Year 3 | Year 2 |\n|---|---:|---:|\n| Income from continuing operations | $450,000 | $420,000 |\n| Discontinued operations, net of tax | 30,000 | 80,000 |\n| Net income | $480,000 | $500,000 |\n\n1. **Year 2 continuing income.** $500,000 - $80,000 = $420,000.\n2. **Year 2 net income.** $420,000 + $80,000 = $500,000, the same as before.\n3. **The trend.** The business Grizzly kept grew by $450,000 - $420,000 = $30,000.\n\n**Change one fact.** In Year 2 the division *lost* $80,000 after tax. Without it, Year 2 continuing income would have been $500,000 + $80,000 = $580,000. The Year 2 column now shows $580,000, less an $80,000 loss, for the same $500,000. The kept business fell from $580,000 to $450,000.",
           "followups": [
             "What would the $30,000 in Year 3 include?",
-            "Does Year 2 net income ever change?",
-            "What if Grizzly also presented Year 1?"
+            "What if Grizzly presented Year 1 too?",
+            "What if the division did not qualify as discontinued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.prior-years-reclassified.card-matters.v1",
+          "id": "far-income-statement.prior-years-reclassified.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave Year 2 alone, and the trend lies. Continuing income seems to drop in Year 3, though all that happened is that a division was moved out of one column and not the other. An investor might sell the shares over a decline that never took place.\n\nIf the division had been losing money, the trick would work the other way: the remaining business would seem to have improved overnight. A manager could take credit for a turnaround that came from rearranging the page.",
+          "text": "Readers look at two or three years side by side to see which way a business is going. If only one column leaves out the division, the direction they see may be false.\n\nSuppose Polar Inc. earned $1,000,000 from continuing operations in Year 2, including $400,000 from a division it sells in Year 3. The rest of the company earns $600,000 in Year 2 and $660,000 in Year 3.\n\n- **Year 2 left alone:** continuing income seems to fall from $1,000,000 to $660,000, a drop of 34%. An investor sells the shares, and a lender asks for more security. The business they are worried about actually grew by 10%.\n- **Year 2 reclassified:** the columns show $600,000 and $660,000, and the growth is in plain sight.\n\nA division that lost money creates the opposite illusion. If it lost $400,000 in Year 2, the unchanged column would show only $200,000 for the whole company, against $660,000 in Year 3. Management could claim that it had tripled earnings and collect a bonus for it. Nearly all of the \"improvement\" would come from moving the loss off one side of the page.\n\nReclassifying takes that option away. Net income in both columns stays as reported, so nobody can say that history was rewritten.",
           "followups": [
-            "What makes a disposal a discontinued operation?",
-            "Do the notes explain the disposal?",
-            "When are results left in continuing operations?"
+            "Which line do forecasts usually start from?",
+            "When do a component's results stay in continuing operations?",
+            "Does the balance sheet treat the division's assets differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.prior-years-reclassified.card-plain": 1,
-        "far-income-statement.prior-years-reclassified.card-example": 1,
-        "far-income-statement.prior-years-reclassified.card-matters": 1
+        "far-income-statement.prior-years-reclassified.card-example": 2,
+        "far-income-statement.prior-years-reclassified.card-matters": 2,
+        "far-income-statement.prior-years-reclassified.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "0c463302c6ec",
       "answers": [
         {
-          "id": "far-income-statement.discontinued-operations-two-parts.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two separate things happened. For part of the year the division was still running, and it made or lost money. Then the company gave it up, for more or less than it was carried at.\n\nThe first tells you how the business was doing. The second tells you how the exit went. A healthy division can be sold badly, and a failing one can be sold well, so a reader wants to know both.\n\nA write-down when the division is put up for sale counts with the second. It is a loss on the exit, recorded early.",
+          "id": "far-income-statement.discontinued-operations-two-parts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two parts answer two questions: how did the component do while the company still had it, and how did the company do in getting rid of it?\n\n**Part 1: operations.** The component's own revenues less its own expenses for the period, up to the sale or the end of the year.\n\n- Depreciation is included only until the date it is classified as held for sale.\n- Interest is included on debt that the buyer will assume or that must be repaid because of the sale.\n- General corporate overhead is left out. It stays in continuing operations.\n\n**Part 2: disposal.** The gain or loss when the component is sold. If it has not been sold yet, this part holds any impairment loss from writing it down to fair value less costs to sell. That loss is an early view of the loss on the exit. If the value recovers later, a gain is recorded here, but only up to the losses already recognized.\n\n**How they are presented.** Both are net of tax and below income from continuing operations. The disposal gain or loss may have its own line on the face of the statement or be disclosed in the notes.\n\n**What to watch for.** The two parts can point in opposite directions, so give each its own sign before adding. Do not leave out the write-down because \"nothing has been sold.\" And do not put it with ordinary impairment losses. An impairment of an asset held for use is in operating income, but one on a discontinued component is not.",
           "followups": [
-            "How is a component held for sale measured?",
-            "Can a write-down be reversed later?",
-            "Must the disposal gain or loss be shown separately?"
+            "What limits a gain when the value recovers?",
+            "Which costs can never go in part 1?",
+            "Where does this section sit on the income statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.discontinued-operations-two-parts.card-example.v1",
+          "id": "far-income-statement.discontinued-operations-two-parts.card-example.v2",
           "preset": "card-example",
-          "text": "On September 30, Kodiak Co. sells its boat division, a major line of business that it had not written down before. The tax rate is 25%.\n\n1. **Operations.** From January through September, the division earned $40,000 before tax: $40,000 × 75% = $30,000 of income.\n2. **Disposal.** Kodiak received $700,000 after selling costs for net assets carried at $820,000. The $120,000 loss is $120,000 × 75% = $90,000 after tax.\n\nDiscontinued operations show $30,000 of income less a $90,000 loss, a net **$60,000 loss**, below income from continuing operations.",
+          "text": "On September 30, Kodiak Co. sells its boat division, a major line of business that it had not written down before. The tax rate is 25%.\n\n1. **Operations.** From January through September, the division earned $40,000 before tax. After tax: $40,000 × 75% = **$30,000 of income**.\n2. **Disposal.** Kodiak received $700,000 after selling costs for net assets carried at $820,000. The loss is $120,000 before tax and $120,000 × 75% = **$90,000 after tax**.\n3. **Total.** $30,000 - $90,000 = a **$60,000 loss** from discontinued operations, below income from continuing operations.\n\nThe division was profitable, and the exit was costly. The two parts show both facts.\n\n**Change one fact.** The division is still unsold on December 31. It is held for sale, with fair value less costs to sell of $700,000 and a carrying amount of $820,000. Nothing has been sold, but Kodiak still records the $120,000 as an impairment loss, $90,000 after tax, in the second part. The sale is not needed for the loss to be reported.",
           "followups": [
-            "What if the division were unsold at year-end?",
-            "What if the sale had been at a gain?",
-            "Where does Kodiak's head office cost go?"
+            "What if the sale had brought $900,000?",
+            "What if the value rose after the write-down?",
+            "Where do the division's shared head office costs go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.discontinued-operations-two-parts.card-matters.v1",
+          "id": "far-income-statement.discontinued-operations-two-parts.card-matters.v2",
           "preset": "card-matters",
-          "text": "Run the two together, and a profitable division that was sold too cheaply looks like a failing one that the company was wise to drop. Shareholders asking whether management made a good deal would never see that the question needs asking.\n\nThe write-down is the piece most often misplaced. Put it with ordinary impairment losses in operating income, and the business that remains is charged for a loss that belongs to the one being sold. Continuing income is too low, and so is any forecast built on it.",
+          "text": "Shareholders judge two separate things about a disposal: whether the division was worth keeping and whether management got a fair price. One combined number answers neither.\n\nSuppose Panda Industries reports a single $600,000 loss from discontinued operations. That could mean either of these:\n\n- The division lost $550,000 running the business and was sold for almost what it was carried at. Panda was right to leave.\n- The division *earned* $400,000 and was sold at a $1,000,000 loss. Panda gave away a healthy business.\n\nThe total is the same, and the judgment of management could not be more different. In the second case shareholders lost a good source of income and $1,000,000 of value, and may want to know who approved the deal. With one number, nobody asks.\n\n**The write-down in the wrong place.** Suppose a $1,000,000 impairment of a division held for sale is reported in operating income with other impairments. The business that remains now seems to earn $1,000,000 less. An investor lowers the value of the whole company because of a loss that belongs to the part that is leaving.\n\nThe two-part rule keeps the running of the division, the exit from it, and the business that stays apart, so each can be judged on its own.",
           "followups": [
-            "Which impairment losses stay in operating income?",
-            "What costs go into the first part?",
-            "Why is each part net of tax?"
+            "When is an impairment loss included in operating income?",
+            "Must the disposal loss be on the face of the statement?",
+            "How is a component held for sale measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.discontinued-operations-two-parts.card-plain": 1,
-        "far-income-statement.discontinued-operations-two-parts.card-example": 1,
-        "far-income-statement.discontinued-operations-two-parts.card-matters": 1
+        "far-income-statement.discontinued-operations-two-parts.card-example": 2,
+        "far-income-statement.discontinued-operations-two-parts.card-matters": 2,
+        "far-income-statement.discontinued-operations-two-parts.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "8f277fb4c4bc",
       "answers": [
         {
-          "id": "far-income-statement.discontinued-operations-net-of-tax.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The division cost the company money twice. It lost $40,000 by running, and it is worth $80,000 less than the books say. The company does not wait for the sale to admit the second loss. It records it as soon as the division is put up for sale.\n\nLosses also bring a smaller tax bill. At 25%, the government in effect bears $30,000 of the $120,000, and the company bears $90,000. That smaller figure is the one shown, because this section carries its own tax.",
+          "id": "far-income-statement.discontinued-operations-net-of-tax.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two losses go into this section, and then one tax effect comes off both.\n\n**The impairment loss, $80,000.** A component held for sale is carried at the lower of its carrying amount and its fair value less costs to sell. It is on the books at $500,000 but is expected to bring only $420,000, so it is written down now. The company does not wait for the sale.\n\n**The operating loss, $40,000.** This is what the division lost by running during the year.\n\n**The tax effect, $30,000.** Together the losses are $120,000 before tax. They lower the company's tax by 25% of that amount, so the cost to the company is $90,000. Discontinued operations are the only section shown net of tax, so that saving is taken off here. It must not appear in income tax expense, which covers continuing operations only.\n\n**If the facts were different.**\n\n- If fair value less costs to sell were *above* $500,000, there would be no write-down and no gain. The lower amount is still the carrying amount.\n- If the value rises in a later period, a gain is recorded, but only up to the $80,000 already recognized.\n- If the division had operating income, it would offset part of the write-down before tax is applied.\n\n**Reading the question.** \"Fair value less costs to sell\" may be given as one figure, as here, or as a fair value and a separate selling cost. In the second case, subtract the cost first.",
           "followups": [
-            "What if fair value less costs to sell later rises?",
-            "Why isn't the tax in the regular tax line?",
-            "What if the division had earned a profit?"
+            "What if the division had earned $40,000 instead?",
+            "Why does continuing tax expense leave out the $30,000?",
+            "Which overhead costs stay out of the $40,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.discontinued-operations-net-of-tax.card-steps.v1",
+          "id": "far-income-statement.discontinued-operations-net-of-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the write-down.** A division held for sale is carried at the lower of its carrying amount or fair value less costs to sell: $500,000 - $420,000 = $80,000 loss.\n2. **Add the operating loss.** $80,000 + $40,000 = $120,000 before tax.\n3. **Take off the tax saving.** $120,000 × 25% = $30,000, so the loss is $120,000 - $30,000 = **$90,000**.\n\nThe slips are to report the $120,000 before tax, and to leave out the write-down because the division has not been sold yet, which gives only $40,000 × 75% = $30,000.",
+          "text": "1. **Find the write-down.** The division is carried at the lower of $500,000 or $420,000, so the impairment loss is $500,000 - $420,000 = $80,000.\n2. **Add the operating loss.** Both parts belong to discontinued operations: $80,000 + $40,000 = $120,000 before tax.\n3. **Find the tax saving.** $120,000 × 25% = $30,000.\n4. **Report the loss net of tax.** $120,000 - $30,000 = **$90,000**.\n5. **Check with the parts.** Operations: $40,000 × 75% = $30,000. Impairment: $80,000 × 75% = $60,000. Together they are $90,000.\n\nAn easy mistake is stopping at step 2 and reporting $120,000, because most lines on the statement are before tax. This section is not. Leaving out the write-down because the division has not been sold gives only $30,000. Taking tax off one part but not the other gives $100,000 or $110,000.",
           "followups": [
             "What if fair value less costs to sell were $510,000?",
-            "What entry records the write-down?",
-            "How would this look on the income statement?"
+            "What entry records the $80,000 write-down?",
+            "What is net income if continuing operations earned $300,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.discontinued-operations-net-of-tax.card-matters.v1",
+          "id": "far-income-statement.discontinued-operations-net-of-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "Report the loss before tax, and its $30,000 tax saving has to go somewhere, most likely into the tax on continuing operations. The part of the company being sold would look worse, and the part being kept would look better, by $30,000 each.\n\nWait for the sale to record the write-down, and the balance sheet shows a division at $500,000 that the company itself expects to bring $420,000. A lender would be told about that $80,000 only after it was too late to act on it.",
+          "text": "This figure tells readers what leaving the division has cost so far. Both the timing and the tax affect who is misled if it is wrong.\n\n**Reported before tax.** Suppose the section shows $120,000, and the $30,000 tax saving is left in the tax line for continuing operations. Net income is still right. But the business being kept looks $30,000 better than it is, and the division looks $30,000 worse. An investor who values the company at 10 times continuing income pays $300,000 too much for a tax saving that will not come again.\n\n**Write-down left until the sale.** Suppose the company reports only the operating loss, $30,000 after tax. The balance sheet shows the division at $500,000, though the company itself expects to get $420,000 for it. A lender that takes the division as security believes there is $80,000 more behind the loan than there is. If the sale closes next year, the loss lands in that year's results, long after the company knew about it.\n\nRecording the write-down as soon as the division is held for sale puts the loss in the year in which the decision was made. Showing it net of tax keeps the rest of the income statement about the rest of the company.",
           "followups": [
-            "What limits a later recovery gain?",
-            "Does depreciation continue while held for sale?",
-            "Which interest belongs in the operating loss?"
+            "Can the division later be written up above $500,000?",
+            "Does depreciation continue while the division is held for sale?",
+            "Which other items on the statement are shown net of tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.discontinued-operations-net-of-tax.card-plain": 1,
-        "far-income-statement.discontinued-operations-net-of-tax.card-steps": 1,
-        "far-income-statement.discontinued-operations-net-of-tax.card-matters": 1
+        "far-income-statement.discontinued-operations-net-of-tax.card-steps": 3,
+        "far-income-statement.discontinued-operations-net-of-tax.card-matters": 2,
+        "far-income-statement.discontinued-operations-net-of-tax.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "575d2382c4a3",
       "answers": [
         {
-          "id": "far-income-statement.depreciation-stops.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Depreciation spreads an asset's cost over the years in which it is used up. Once a company has decided to sell a division, it expects to get its money back from a buyer, not from using the assets. There is nothing left to spread.\n\nFrom then on, a different check takes over: the assets may not be carried at more than they would bring, less the cost of selling them.\n\nInterest is another story. A loan costs money for every day it is outstanding, whatever the plans for the division, so it keeps building up.",
+          "id": "far-income-statement.depreciation-stops.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Depreciation ends on the day the assets are classified as held for sale, because from then on the company expects to recover their cost by selling them and not by using them.\n\n**Before the date.** The division is held and used. Its assets are depreciated as usual, so January through August carries 8 ÷ 12 of the annual $120,000, which is $80,000.\n\n**After the date.** No depreciation or amortization is recorded, even if the division keeps operating and the machines run every day. A different check replaces it. The assets are carried at the lower of carrying amount or fair value less costs to sell. If that value falls, a loss is recorded at once.\n\n**What does not stop.** Interest and other expenses on the liabilities of the disposal group continue to accrue. A loan costs money for as long as it is outstanding. So do wages, rent, and the division's other running costs.\n\n**What sets the date.** Classification requires all the held-for-sale criteria to be met. A board discussion or a rumor of a sale is not enough, and neither is a slow year. If the criteria are first met after year-end, the full year is depreciated.\n\n**Where the $80,000 goes.** If the division qualifies as a discontinued operation, it is part of the division's income or loss from operations, net of tax.\n\nAn exam question may give the annual figure and a date in the middle of the year. Count the months before the date. A question may also ask about interest in the same division to see whether you stop that too.",
           "followups": [
-            "What if fair value drops while held for sale?",
-            "What if the assets are still being used?",
-            "Where does the eight months' depreciation go?"
+            "What if the criteria are met on January 15 of next year?",
+            "Which interest is reported in discontinued operations?",
+            "What happens if fair value rises after a write-down?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.depreciation-stops.card-steps.v1",
+          "id": "far-income-statement.depreciation-stops.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly amount.** $120,000 ÷ 12 = $10,000.\n2. **Count the months before September 1.** January through August is 8.\n3. **Multiply.** 8 × $10,000 = **$80,000**.\n4. **Stop.** Nothing is recorded for September through December, even if the division goes on operating.\n\nThe slips are to take the full $120,000 because the division was still owned all year, and to count the four months from September on, which gives $40,000. Those are the months with no depreciation.",
+          "text": "1. **Find the monthly amount.** $120,000 ÷ 12 = $10,000.\n2. **Count the months before the classification.** The division was held and used from January 1 through August 31, which is 8 months.\n3. **Multiply.** 8 × $10,000 = **$80,000**.\n4. **Record nothing for the rest of the year.** From September 1 the assets are held for sale, so September through December adds $0, even if the division keeps operating.\n5. **Check with the part left out.** 4 × $10,000 = $40,000 is not recorded, and $120,000 - $40,000 = $80,000.\n\nAn easy mistake is taking the full $120,000, because the company still owned the division on December 31. Owning it is not the test. Another is counting the months from September on, which gives $40,000. Those are the months *without* depreciation.",
           "followups": [
             "What if the date were March 1?",
-            "How are the assets measured from September 1?",
-            "Does the division's loan interest stop too?"
+            "What is the after-tax effect of the $80,000 at 25%?",
+            "What if the division also had $30,000 of annual amortization?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.depreciation-stops.card-matters.v1",
+          "id": "far-income-statement.depreciation-stops.card-matters.v2",
           "preset": "card-matters",
-          "text": "Keep depreciating through December, and the division's loss is $40,000 too high, while its assets are $40,000 too low. When the sale closes, that $40,000 comes back as a larger gain or a smaller loss. Investors would see a division that did badly and was then sold brilliantly, and neither would be true.\n\nStopping too early is the more tempting error. A company that halts depreciation before the held-for-sale criteria are met reports expense that is too low on assets it is still using up.",
+          "text": "Depreciation for the wrong months moves a loss between running the division and selling it, and changes what readers think of both.\n\n**Continued too long.** Suppose the company records all $120,000. The division's operating loss is $40,000 too high, and its assets are carried $40,000 too low. When it is sold, the gain is $40,000 too high or the loss $40,000 too low. Across the two years the total is right. But shareholders see a division that ran badly and was then sold cleverly, and neither is true. Management may be praised for a price that was ordinary.\n\n**Stopped too early.** This error is more tempting, because it raises income. Suppose Sloth Bear Co. starts *talking* about selling a group of stores in January and stops its $600,000 of annual depreciation at once. The criteria are not met until the next year. This year's pretax income is $600,000 too high, on buildings and fixtures that are wearing out every day. A lender that sets a loan by that income lends too much. If the sale never happens, the missing depreciation has to be recorded after all.\n\nThat is why the date depends on specific criteria and not on management's intentions. The day they are met, the assets stop being tools and become something for sale.",
           "followups": [
-            "What if the criteria are met after year-end?",
-            "What makes an asset held for sale?",
-            "Is amortization of intangibles stopped too?"
+            "How are held-for-sale assets measured?",
+            "Why does interest keep accruing on the division's loans?",
+            "Where is a write-down of the division reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.depreciation-stops.card-plain": 1,
-        "far-income-statement.depreciation-stops.card-steps": 1,
-        "far-income-statement.depreciation-stops.card-matters": 1
+        "far-income-statement.depreciation-stops.card-steps": 3,
+        "far-income-statement.depreciation-stops.card-matters": 2,
+        "far-income-statement.depreciation-stops.card-detail": 1
       }
     },
     {
@@ -711,37 +726,37 @@
       "hash": "cff0c0189107",
       "answers": [
         {
-          "id": "far-income-statement.interest-allocated.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Which interest will go away with the division? If the buyer takes over a loan, or the loan has to be paid off because of the sale, its interest ends when the division leaves. So it belongs with the division's results.\n\nInterest on the company's other debt goes on after the sale. A company may still assign part of it to the division, but it does not have to. So two companies in the same position can report this differently, and a careful reader checks which way they went.",
+          "id": "far-income-statement.interest-allocated.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule asks whether the interest will leave with the component. If it will, it belongs with the component's results.\n\n**Must be allocated:**\n\n- **Interest on debt the buyer will assume.** After the sale, someone else pays it.\n- **Interest on debt that must be repaid because of the sale.** For example, a loan agreement says that the loan falls due if the division is sold. The debt and its interest end when the division goes.\n\n**May be allocated.** Other interest, such as interest on general bonds that stay with the company. GAAP permits a company to assign part of it to discontinued operations but does not require it. So two companies with the same facts can report different figures.\n\n**How this differs from overhead.** General corporate overhead may *never* go to discontinued operations. Many candidates mix up the two rules. For interest, the answer is required, or optional, depending on the debt. For general overhead it is always no.\n\n**How this differs from depreciation.** Depreciation stops when the component is classified as held for sale. Interest on its liabilities does not. It keeps accruing until the debt is assumed or repaid.\n\n**Where it appears.** In the component's income or loss from operations, net of tax.\n\n**Reading the question.** Look for the words \"assumed by the buyer\" and \"required to be repaid.\" A loan that the company simply *plans* to pay off with the proceeds does not meet the second condition, because nothing requires it.",
           "followups": [
-            "Is corporate overhead treated the same way?",
-            "Does interest stop when the division is held for sale?",
-            "Is the allocated interest shown net of tax?"
+            "What happens to interest after held-for-sale classification?",
+            "Which other costs belong in the division's operating results?",
+            "Where is interest on continuing debt reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.interest-allocated.card-example.v1",
+          "id": "far-income-statement.interest-allocated.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries is selling its dairy division, a discontinued operation. This year it had interest of:\n\n- **$10,000** on an equipment loan that the buyer will take over\n- **$25,000** on a bank loan that must be repaid when the dairy is sold\n- **$60,000** on general bonds that stay with Panda\n\nThe first two **must** go to discontinued operations: $35,000 before tax. The $60,000 may stay in continuing operations. Panda is allowed to assign part of it to the dairy, but nothing requires that.",
+          "text": "Panda Industries is selling its dairy division, a discontinued operation. This year it had interest of:\n\n- $10,000 on an equipment loan that the buyer will take over\n- $25,000 on a bank loan that must be repaid when the dairy is sold\n- $60,000 on general bonds that stay with Panda\n\n1. **Equipment loan.** The buyer assumes it, so its $10,000 must go to discontinued operations.\n2. **Bank loan.** The sale forces repayment, so its $25,000 must go there too.\n3. **General bonds.** Nothing about the sale affects them. Panda may leave the whole $60,000 in continuing operations.\n4. **Result.** Discontinued operations carry at least $10,000 + $25,000 = **$35,000** before tax.\n\n**Change one fact.** The bank loan does not have to be repaid. Panda simply intends to use some of the sale money to pay it off. Now its $25,000 is no longer required to move. Only the $10,000 must go to discontinued operations, and allocating any of the rest is Panda's choice.",
           "followups": [
-            "What if Panda chose to repay the bank loan early?",
             "What is the $35,000 after 25% tax?",
-            "What other costs would go with the dairy?"
+            "What if the dairy was also charged for head office costs?",
+            "Where does the $60,000 appear on the income statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.interest-allocated.card-matters.v2",
+          "id": "far-income-statement.interest-allocated.card-matters.v3",
           "preset": "card-matters",
-          "text": "Leave required interest in continuing operations, and the business that remains is charged for a debt it is about to be rid of. An investor would carry that cost into next year's forecast and value the company too low.\n\nFor the division, the error flatters. Without its own interest, it looks like a better business than it was, and shareholders might ask why the company gave it up. Interest that leaves with the division has to be reported with the division.",
+          "text": "Someone forecasting next year wants to know which interest will still be there. Putting each loan's interest with the business that will bear it answers the question.\n\nSuppose Bear Co. sells its shipping division. The buyer takes over a $5,000,000 loan that costs $400,000 a year. The rest of Bear earns $1,000,000 before this interest.\n\n**Left in continuing operations.** Bear shows $600,000 before tax for the business it is keeping. An investor values the company at 8 times pretax income and offers $4,800,000. The right figure is $1,000,000, worth $8,000,000. If the owners sell their shares at the lower price, they lose $3,200,000 over an expense that ended with the sale.\n\n**The division looks too good.** Without its own $400,000 of interest, the shipping division seems to have earned $400,000 more than it did. Shareholders may accuse management of selling a winner.\n\nThe optional part of the rule calls for care from the reader. A company may move some of its *general* interest to discontinued operations, which makes the remaining business look better, though that interest will continue. A careful analyst checks whether this was done before comparing two companies.",
           "followups": [
-            "Where does interest on continuing debt appear?",
-            "What else counts in the division's operating results?",
-            "How is general corporate overhead treated instead?"
+            "Why can general overhead not be allocated in the same way?",
+            "Is interest an operating expense for the continuing business?",
+            "What are the two parts of discontinued operations?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -749,8 +764,9 @@
       ],
       "versions": {
         "far-income-statement.interest-allocated.card-plain": 1,
-        "far-income-statement.interest-allocated.card-example": 1,
-        "far-income-statement.interest-allocated.card-matters": 2
+        "far-income-statement.interest-allocated.card-example": 2,
+        "far-income-statement.interest-allocated.card-matters": 3,
+        "far-income-statement.interest-allocated.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "a865a8980e92",
       "answers": [
         {
-          "id": "far-income-statement.corporate-overhead.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Sell a division, and the head office still has the same chief executive, the same building, and the same auditors. The buyer does not take those costs along. The divisions that are left simply have to carry them.\n\nSo a share of head office cost was never really the division's own, even if the company used to charge it for one. What does go with the division are its own costs, such as its factory, its staff, and its deliveries.",
+          "id": "far-income-statement.corporate-overhead.card-detail.v1",
+          "preset": "card-detail",
+          "text": "General corporate overhead is the cost of running the company as a whole: the chief executive, the head office building, the annual audit, the legal department. It is not caused by one division, so it does not disappear when one is sold.\n\n**What the rule does.** Even if the company used to charge the division a share of these costs in its internal reports, that share stays in continuing operations. The buyer will not pay it. The divisions that remain will.\n\n**What does go with the division.** Costs of its own: its cost of goods sold, its staff, its deliveries, its depreciation up to the held-for-sale date, and the interest that must be allocated to it. A test for each cost is whether it would still be there the day after the sale. If so, it is not the division's.\n\n**The effect on the figures.** A division that showed a loss inside the company may show a profit in discontinued operations, because the overhead share is taken out. Income from continuing operations is lower by the same amount. Net income is unchanged.\n\n**How it compares with interest.** Interest on debt that stays with the company *may* be allocated to discontinued operations. General overhead may not, ever. If a question asks which costs are \"never\" allocated, this is the one.\n\n**Watch the wording.** \"Head office costs charged to the division\" is general overhead under another name. \"The salary of the division's own manager\" is a direct cost and goes with the division.",
           "followups": [
-            "How does this differ from the interest rule?",
-            "What if a cost will end with the division?",
-            "Were earlier years' overhead charges wrong?"
+            "Which interest must go to discontinued operations?",
+            "Is overhead in prior years' columns treated the same way?",
+            "Does this rule change the gain or loss on disposal?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.corporate-overhead.card-example.v1",
+          "id": "far-income-statement.corporate-overhead.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is selling its toy division, a discontinued operation. Inside the company, the division has always shown a loss:\n\n- Revenue: $900,000\n- Its own costs: $850,000\n- Share of head office costs: $100,000\n- Loss as Cub used to measure it: $50,000\n\nIn discontinued operations, the head office share is left out, so the division shows income of $900,000 - $850,000 = **$50,000** before tax. The $100,000 stays in continuing operations, where someone will still have to pay it next year.",
+          "text": "Koala Co. is selling its toy division, a discontinued operation. Inside the company, the division has always shown a loss:\n\n| | Amount |\n|---|---:|\n| Revenue | $900,000 |\n| Its own costs | (850,000) |\n| Share of head office costs | (100,000) |\n| Loss as measured internally | ($50,000) |\n\n1. **Take out the head office share.** It is general corporate overhead, so it cannot go to discontinued operations.\n2. **Discontinued operations.** $900,000 - $850,000 = **$50,000 of income** before tax.\n3. **Continuing operations.** They bear the $100,000, because Koala will still have to pay it next year.\n\n**Change one fact.** The $100,000 is the salary of accountants who work only for the toy division and will move to the buyer. Now it is a cost of the division itself. Discontinued operations show $900,000 - $850,000 - $100,000 = a $50,000 loss before tax, and continuing operations bear none of it. The amount is the same. Whether it leaves with the division is what changed.",
           "followups": [
-            "What is the $50,000 after 25% tax?",
-            "Does this change Cub's total net income?",
-            "Would the division's own accountant's salary count?"
+            "What is the $50,000 of income after 25% tax?",
+            "What if the division also had a loan the buyer assumes?",
+            "Does the reporting change Koala's total net income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.corporate-overhead.card-matters.v1",
+          "id": "far-income-statement.corporate-overhead.card-matters.v2",
           "preset": "card-matters",
-          "text": "Moving overhead out with a division is a tempting way to improve the picture. Send $100,000 of head office cost to discontinued operations, and continuing income rises by $100,000 before tax, just as investors are deciding what the remaining business is worth.\n\nNext year, the cost would be back, because it never left. Anyone who had paid a price based on the higher income would have paid too much. Keeping overhead in continuing operations warns them in time.",
+          "text": "Overhead is the easiest cost to slip out with a division, because nobody can say exactly which division caused it. The rule removes the temptation.\n\nSuppose Grizzly Inc. has two divisions and $800,000 a year of head office costs. The one it is keeping earns $2,000,000 before overhead. Grizzly sells the other and sends half of the overhead, $400,000, to discontinued operations.\n\n- **Reported continuing income:** $2,000,000 - $400,000 = $1,600,000 before tax.\n- **What it will really be next year:** $2,000,000 - $800,000 = $1,200,000, because the head office is still there.\n\nAn investor who pays 10 times pretax income offers $16,000,000 for a business worth $12,000,000. When next year's report arrives, income seems to have dropped by a quarter, though nothing went wrong.\n\nShareholders are also misled about the division that was sold. Its results look $400,000 worse than they were, so its sale seems wiser.\n\nThere is a message here for management as well. With all $800,000 left in continuing operations, everyone can see that the head office is now too big for a company half the size. That may be the push needed to cut it.",
           "followups": [
-            "Which costs belong to the discontinued division?",
-            "Are prior years adjusted for this as well?",
-            "Which interest must go to discontinued operations?"
+            "Which of the division's own costs do move with it?",
+            "How does this rule differ from the one for interest?",
+            "Where does overhead appear on a multiple-step statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.corporate-overhead.card-plain": 1,
-        "far-income-statement.corporate-overhead.card-example": 1,
-        "far-income-statement.corporate-overhead.card-matters": 1
+        "far-income-statement.corporate-overhead.card-example": 2,
+        "far-income-statement.corporate-overhead.card-matters": 2,
+        "far-income-statement.corporate-overhead.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "c2c305553672",
       "answers": [
         {
-          "id": "far-income-statement.expense-disaggregation-scope.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A line such as \"cost of sales\" says what the money was **for**, but not what it was **spent on**. It could be wages, materials, or worn-out machines. Investors in public companies have long asked what is inside. This rule opens up those lines in a table in the notes, while the income statement itself looks the same as before.\n\nPrivate companies are left out. Their lenders and owners can often ask for the detail directly, so requiring a table from everyone would cost a lot and tell few people anything new.",
+          "id": "far-income-statement.expense-disaggregation-scope.card-detail.v1",
+          "preset": "card-detail",
+          "text": "ASU 2024-03 applies only to public business entities, and it changes the notes, not the statements.\n\n**What it asks for.** Most companies present expenses by function, such as cost of sales or selling, general, and administrative. For each relevant caption, a table in the notes shows how much of it is:\n\n1. Purchases of inventory\n2. Employee compensation\n3. Depreciation\n4. Intangible asset amortization\n5. Depreciation, depletion, and amortization from oil and gas production, or other depletion\n\nA caption is *relevant* if it is on the face of the statement, within continuing operations, and contains at least one of the five. Whatever is left over is described in words. The company also discloses its total selling expenses and, once a year, how it defines them.\n\n**What it does not do.** It does not add lines to the income statement, and it does not change how any expense is recognized or measured. Net income is not affected.\n\n**Who is out.** Private companies and not-for-profit entities, however large.\n\n**When it starts.** Annual periods beginning after December 15, 2026, and interim periods within annual periods beginning after December 15, 2027. A calendar-year company first gives the table in its 2027 annual statements.\n\n**Likely wrong answers.** That the breakdown goes on the face of the statement, that all entities must provide it, or that a short paragraph is enough. The amounts must be in a table.",
           "followups": [
-            "Which expenses must be broken out?",
-            "What is a relevant expense caption?",
-            "Must selling expenses be disclosed as well?"
+            "Which cost would \"other, described in words\" typically include?",
+            "Are discontinued operations included in the table?",
+            "Which format presents cost of sales as a separate step?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.expense-disaggregation-scope.card-example.v1",
+          "id": "far-income-statement.expense-disaggregation-scope.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, reports one line on its income statement: \"Selling, general, and administrative, $500,000.\" Its note shows what that line includes:\n\n| Included in the caption | Amount |\n|---|--:|\n| Employee compensation | $320,000 |\n| Depreciation | 40,000 |\n| Intangible asset amortization | 15,000 |\n| Other, described in words | 125,000 |\n| Total | $500,000 |\n\nThe income statement still shows just the $500,000. Koala Co., a private company with exactly the same costs, does not have to provide the table.",
+          "text": "Polar Inc., a public company, reports one line on its income statement: \"Selling, general, and administrative, $500,000.\" Its note breaks that caption down:\n\n| Included in the caption | Amount |\n|---|---:|\n| Employee compensation | $320,000 |\n| Depreciation | 40,000 |\n| Intangible asset amortization | 15,000 |\n| Other, described in words | 125,000 |\n| **Total** | **$500,000** |\n\n1. **The caption is relevant.** It is on the face of the statement and contains three of the five categories.\n2. **The table ties to the statement.** $320,000 + $40,000 + $15,000 + $125,000 = $500,000.\n3. **The face does not change.** It still shows a single $500,000.\n\n**Change one fact.** Polar is a private company with exactly the same costs. It does not have to prepare the table or disclose its total selling expenses under this rule. Its income statement looks the same either way, so the only difference a reader would see is in the notes. If Polar later becomes a public business entity, the requirement will apply.",
           "followups": [
-            "What would the table show for cost of sales?",
-            "What must Polar say about selling expenses?",
-            "What if Koala sold its shares to the public?"
+            "What might the table for cost of sales show?",
+            "What must Polar disclose about its selling expenses?",
+            "When does a calendar-year company first give this table?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.expense-disaggregation-scope.card-matters.v1",
+          "id": "far-income-statement.expense-disaggregation-scope.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two manufacturers can report the same cost of sales, one spending it mostly on wages and the other on materials. When wages rise, one is hurt far more than the other, and without the table an investor cannot tell which.\n\nGetting the scope wrong costs something either way. A public company that skips the note leaves out a required disclosure its shareholders are counting on. A private company or a charity that prepares it spends time and fees on a table that nobody asked it for.",
+          "text": "An expense caption says what money was spent for. It does not say what would happen if wages or materials became more expensive, and that is what investors want to know.\n\nSuppose Panda Industries and Kodiak Co. are public manufacturers, and each reports cost of sales of $10,000,000. Panda spends $7,000,000 of it on wages. Kodiak spends $2,000,000 on wages and most of the rest on materials. Wages in their region rise by 10%.\n\n- **Panda's** costs go up by $700,000.\n- **Kodiak's** go up by $200,000.\n\nIf each earns $900,000 before tax, Panda's income falls to $200,000 and Kodiak's only to $700,000. Without the table, an investor holding both sees two identical lines and has no reason to expect different results. With it, the risk can be seen before the news arrives.\n\nThe scope matters too. A public company that leaves out the note fails to give a required disclosure, and its many shareholders have no other way to get the numbers. A private company's owners and bank can usually ask for them directly. Making every small company and charity prepare the table would cost them time and fees for little new information. That is why the line is drawn at public business entities.",
           "followups": [
-            "Does the rule change net income?",
             "What are the five expense categories?",
-            "Are discontinued operations covered by the table?"
+            "Does the disclosure change net income?",
+            "What makes an expense caption \"relevant\"?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.expense-disaggregation-scope.card-plain": 1,
-        "far-income-statement.expense-disaggregation-scope.card-example": 1,
-        "far-income-statement.expense-disaggregation-scope.card-matters": 1
+        "far-income-statement.expense-disaggregation-scope.card-example": 2,
+        "far-income-statement.expense-disaggregation-scope.card-matters": 2,
+        "far-income-statement.expense-disaggregation-scope.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "a65d3aa3f14c",
       "answers": [
         {
-          "id": "far-income-statement.payable-across-year-end.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company owes euros, not dollars. When euros become more expensive, the same debt takes more dollars to pay, and that is a loss, even before anyone pays it. So at year-end the debt is restated at that day's rate, and the $3,000 is this year's bad news.\n\nThen the euro slips from $1.16 to $1.14. Paying costs a little less than the year-end figure, so Year 2 gets a small gain. Overall the company still lost, because the euro never came back down to $1.10.",
+          "id": "far-income-statement.payable-across-year-end.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The company owes a fixed number of euros, so the number of dollars needed to pay moves with the exchange rate. Each change is reported in net income in the year it happens.\n\n**At purchase.** The payable and the inventory are both recorded at the spot rate that day: €50,000 × $1.10 = $55,000.\n\n**At year-end.** The payable is a monetary item in a foreign currency, so it is remeasured at the current spot rate: €50,000 × $1.16 = $58,000. The company owes $3,000 more, which is a loss. The inventory is nonmonetary and stays at $55,000.\n\n**At settlement.** The starting point is now $58,000, the amount on the books. Paying takes €50,000 × $1.14 = $57,000, so there is a $1,000 gain. The Year 1 loss has already been reported and is not counted again.\n\n**Which way it goes.** If the euro becomes more expensive, a company that *owes* euros loses and one that is *owed* euros gains. If the euro becomes cheaper, both reverse.\n\n**Where it is reported.** In net income, within continuing operations. It is not part of revenue or of cost of goods sold, and it does not change what the inventory cost. It does not go in other comprehensive income.\n\n**Two traps.** The first is measuring the second year from the purchase rate. The second is assuming that a foreign supplier always creates a gain or loss. If the bill had been in U.S. dollars, there would be none for this company, whatever the euro did.",
           "followups": [
-            "What if this had been a receivable?",
-            "Does the inventory's cost change with the rate?",
-            "What if the supplier had billed in dollars?"
+            "What if the company had sold goods for €50,000 instead?",
+            "Which party bears the risk when the bill is in dollars?",
+            "What entry is made at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.payable-across-year-end.card-steps.v1",
+          "id": "far-income-statement.payable-across-year-end.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **At purchase.** €50,000 × $1.10 = $55,000.\n2. **At Year 1 year-end.** €50,000 × $1.16 = $58,000. The debt grew by $3,000: a **Year 1 loss of $3,000**.\n3. **At settlement.** €50,000 × $1.14 = $57,000. That is $1,000 less than the $58,000 on the books: a **Year 2 gain of $1,000**.\n4. **Check the whole deal.** Paid $57,000 against $55,000 recorded, a net loss of $2,000, which equals $3,000 - $1,000.\n\nThe slip is to measure Year 2 from the purchase rate, which gives a $2,000 loss in Year 2 and counts part of the Year 1 loss again.",
+          "text": "1. **Purchase date.** €50,000 × $1.10 = $55,000. This is the amount recorded for the inventory and the payable.\n2. **Year 1 year-end.** €50,000 × $1.16 = $58,000. The payable grew by $58,000 - $55,000, a **Year 1 loss of $3,000**.\n3. **Year 2 settlement.** €50,000 × $1.14 = $57,000. The company pays $1,000 less than the $58,000 on its books, a **Year 2 gain of $1,000**.\n4. **Check the whole transaction.** It paid $57,000 for goods recorded at $55,000, a net loss of $2,000. That equals $3,000 - $1,000.\n\nAn easy mistake is measuring Year 2 from the purchase rate: €50,000 × ($1.14 - $1.10) = a $2,000 loss. Together with the Year 1 loss, that would total $5,000, when the company really lost $2,000. Start each period from the rate at the last balance sheet date.",
           "followups": [
             "What entry records the settlement?",
-            "What if the rate had not changed after year-end?",
-            "Where on the income statement does the loss go?"
+            "What if the rate had stayed at $1.16?",
+            "What if the payable had been settled at $1.08?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.payable-across-year-end.card-matters.v1",
+          "id": "far-income-statement.payable-across-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Wait until the bill is paid, and the Year 1 balance sheet shows a debt of $55,000 when settling it that day would take $58,000. Pretax income is $3,000 too high, and a lender does not see that the company is exposed to the euro. Year 2 then reports a $2,000 loss, though the euro actually moved in the company's favor that year.\n\nAdding the change to the cost of the goods is the other error. It would mix a bet on currencies with what the company paid for its inventory, and distort its gross profit.",
+          "text": "A foreign debt changes in size while the company waits to pay it. Reporting the change at year-end shows readers a cost that already exists.\n\nSuppose Koala Co. owes €2,000,000 for equipment. The euro goes from $1.10 to $1.20 by year-end, and Koala decides to wait until payment to record anything.\n\n- **Year 1 balance sheet:** it shows a debt of $2,200,000, though paying that day would take $2,400,000.\n- **Year 1 income:** it is $200,000 too high before tax.\n- **The bank,** which has set a limit on Koala's debt, sees no problem and extends more credit.\n\nNow the euro slips to $1.18 before Koala pays. Year 2 reports a loss of $160,000, although the euro moved in Koala's favor that year. Anyone judging the Year 2 managers would blame them for something that happened before.\n\n**Putting the change in the cost of the goods** is the other error. If a currency loss on inventory purchases were added to cost of goods sold, a retailer's gross margin would rise and fall with the euro. Its owner might drop a good supplier or raise prices, when the real issue was how long the company takes to pay. Reported separately, the loss points to the decision that caused it.",
           "followups": [
-            "Which items are remeasured at year-end?",
-            "Does a weaker dollar help or hurt a payable?",
-            "What if the company's functional currency were the euro?"
+            "Why does the inventory stay at the original rate?",
+            "Is a transaction loss part of continuing operations?",
+            "How could the company avoid this risk altogether?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-income-statement.payable-across-year-end.card-plain": 1,
-        "far-income-statement.payable-across-year-end.card-steps": 1,
-        "far-income-statement.payable-across-year-end.card-matters": 1
+        "far-income-statement.payable-across-year-end.card-steps": 3,
+        "far-income-statement.payable-across-year-end.card-matters": 2,
+        "far-income-statement.payable-across-year-end.card-detail": 1
       }
     }
   ]

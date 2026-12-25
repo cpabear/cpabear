@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01701.mcq-concept.v2",
+      "id": "MCQ-BAR-01701.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fiduciary funds get their own two statements, separate from the government's own funds:\n\n- **Statement of fiduciary net position:** assets, deferred outflows, liabilities, deferred inflows, and net position.\n- **Statement of changes in fiduciary net position:** additions and deductions, not revenues and expenses.\n\nEach has a column for each fiduciary fund type: pension (and other employee benefit) trust, investment trust, private-purpose trust, and custodial. Fiduciary component units are included too.\n\nBear City's pension and OPEB trusts share one type, and its two private-purpose trusts share another.\n\nSee [Required Financial Statements](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements).",
+      "text": "The question tests the format of the fiduciary fund financial statements. The idea: fiduciary resources belong to beneficiaries, so they get their own statements, with their own vocabulary, apart from the government's governmental and proprietary funds.\n\nThe rule:\n\n- Fiduciary funds present exactly two statements: the **statement of fiduciary net position** (assets, deferred outflows, liabilities, deferred inflows, and net position at the end of the period) and the **statement of changes in fiduciary net position** (additions and deductions during the period).\n- Each statement has a column for each fiduciary fund type: pension (and other employee benefit) trust funds, investment trust funds, private-purpose trust funds, and custodial funds.\n- Fiduciary component units are reported in the same statements, with the primary government's own fiduciary funds.\n- Inflows are additions and outflows are deductions, not revenues and expenses.\n\nApplied here, Bear City presents two statements. Its pension and OPEB trust funds fall in the pension (and other employee benefit) trust funds type, its two private-purpose trust funds in the private-purpose type, and its custodial fund in the custodial type. There is no statement of cash flows and no column for each major fund.\n\nSee [Required Financial Statements](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements) for the typical line items in each statement.",
       "followups": [
         "How does the statement of changes reach ending net position?",
         "What is net position called in a pension trust fund?",
         "What are typical deductions in a pension trust fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01701.mcq-explain-choices": 1,
-    "MCQ-BAR-01701.mcq-concept": 2
+    "MCQ-BAR-01701.mcq-concept": 3
   }
 }

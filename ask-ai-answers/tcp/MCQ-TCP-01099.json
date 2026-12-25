@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01099.mcq-steps.v2",
+      "id": "MCQ-TCP-01099.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Total loss.** Basis $80,000 + $60,000 = $140,000. The stock is worthless, so the loss is $140,000.\n2. **Check each block.** The 2022 shares were issued to Alex at formation; the 2024 shares were newly issued for money while Panda was under the $1,000,000 limit. Both are §1244 stock.\n3. **Apply the annual limit.** On a joint return the ordinary loss limit is $100,000.\n4. **Split the loss.** Ordinary: $100,000. Capital: $140,000 - $100,000 = $40,000.\n\nThe answer is $100,000. On the exam, ask how each dollar of basis went in: newly issued stock, a contribution to capital, or a loan.",
+      "text": "1. **Total loss.** Worthless stock is treated as sold for nothing, so Alex loses his whole basis: $80,000 + $60,000 = $140,000.\n2. **The 2022 shares.** Panda issued them directly to him for money at its formation, so they are §1244 stock.\n3. **The 2024 shares.** Section 1244 looks at each issue on its own. These were also newly issued for money, while Panda was still under $1,000,000, so they qualify too.\n4. **Yearly limit.** The ordinary loss is capped at $50,000, or $100,000 on a joint return. Alex and his spouse file jointly, so they deduct **$100,000**. It does not matter that only Alex owned the stock.\n5. **The rest.** $140,000 - $100,000 = $40,000 is a capital loss.\n\nThe most common slip is to qualify only the shares issued at formation, which gives $80,000. Using the limit for a single taxpayer gives $50,000, and forgetting the limit gives $140,000.",
       "followups": [
         "How much of the $40,000 capital loss is deductible now?",
-        "Do the couple's wages affect the §1244 limit?",
+        "What if Alex had added the $60,000 without taking shares?",
         "What if the stock were sold for $20,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01099.mcq-explain-choices": 2,
     "MCQ-TCP-01099.mcq-concept": 2,
-    "MCQ-TCP-01099.mcq-steps": 2
+    "MCQ-TCP-01099.mcq-steps": 3
   }
 }

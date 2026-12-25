@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01477.mcq-concept.v2",
+      "id": "MCQ-BAR-01477.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Goodwill impairment losses get their own line within continuing operations. The exception is goodwill tied to a discontinued operation, whose loss is reported with that operation's results.\n\nLosses on other intangibles, such as a trade name, are also in continuing operations, but not on the goodwill line.\n\nSo of Bear's three losses, only the retail unit's $400,000 counts. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
+      "text": "The question tests where goodwill and other intangible impairment losses appear in the income statement.\n\nReaders should be able to see a goodwill write-off on its own line, and they should see it beside the business it came from. When that business is reported as a discontinued operation, its goodwill loss goes with the rest of its results, so continuing operations show only what the company keeps.\n\nThe rules:\n\n| Item | Presentation |\n|---|---|\n| Goodwill | A separate line item on the balance sheet |\n| Goodwill impairment losses | A separate line item within continuing operations, unless associated with a discontinued operation |\n| Other intangible assets | Impairment losses within continuing operations |\n| Notes | Changes in goodwill by reportable segment, the facts and amounts of any impairment, indefinite-lived intangibles by major class |\n\nApplied to Bear: the retail unit continues, so its $400,000 goodwill loss is the goodwill impairment line in continuing operations. The furniture unit is a discontinued operation, so its $250,000 goodwill loss is reported within the results of discontinued operations. The $150,000 trade name loss is in continuing operations too, but as an impairment of another intangible, not on the goodwill line. The answer is $400,000.\n\nSee [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure) in the chapter.",
       "followups": [
         "Can goodwill be combined with other intangibles on the balance sheet?",
         "What do the notes disclose about changes in goodwill?",
         "Is a goodwill impairment ever reported as an extraordinary item?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01477.mcq-steps.v1",
+      "id": "MCQ-BAR-01477.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the goodwill losses by operation.** Retail continues: $400,000. Furniture is a discontinued operation: $250,000.\n2. **Move the discontinued one out.** The $250,000 is reported within the results of discontinued operations.\n3. **Separate the trade name loss.** The $150,000 is an impairment of another intangible: continuing operations, but not the goodwill line.\n4. **Read off the goodwill line.** $400,000.\n\nGoodwill impairment loss within continuing operations is $400,000. On the exam, ask two things of each loss: what asset is it on, and which operation does it belong to?",
+      "text": "1. **What the line holds.** The question sets two conditions: the loss must be on goodwill, and it must belong to continuing operations. Test each loss against both.\n2. **Retail goodwill.** Bear still operates the unit, so the loss meets both conditions: $400,000.\n3. **Furniture goodwill.** It is a goodwill loss, but the unit is a discontinued operation. Its $250,000 goes with that unit's other results, so that income from continuing operations shows only what Bear will go on doing.\n4. **Trade name.** The retail unit continues, but a trade name is another intangible asset. Goodwill losses have their own line, so the $150,000 is reported elsewhere within continuing operations.\n5. **Amount on the line.** Only the retail loss is left: **$400,000**.\n\nThe most common slip is to add the trade name, because the same unit uses it, which gives $550,000. Adding the furniture unit because its loss is on goodwill gives $650,000. Adding all three gives $800,000.",
       "followups": [
-        "What total impairment appears within continuing operations?",
+        "Would goodwill losses of two continuing units share one line?",
         "How would the notes describe these losses?",
         "Where does the goodwill itself appear on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01477.mcq-explain-choices": 1,
-    "MCQ-BAR-01477.mcq-concept": 2,
-    "MCQ-BAR-01477.mcq-steps": 1
+    "MCQ-BAR-01477.mcq-concept": 3,
+    "MCQ-BAR-01477.mcq-steps": 2
   }
 }

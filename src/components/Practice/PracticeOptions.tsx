@@ -14,6 +14,7 @@ import {
 import clsx from "clsx";
 import { number } from "@site/src/components/ChapterPicker/picks";
 import InfoTip from "@site/src/components/InfoTip";
+import Switch from "@site/src/components/Switch";
 import { BookThumbnail, ExamThumbnail } from "./thumbnails";
 import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "./session";
 import {
@@ -113,8 +114,8 @@ export default function PracticeOptions({
           onChange={setPracticeKind}
         />
         <Length available={available} unit={unit} />
-        <Switch icon={Shuffle} label="Random order" on={useRandomOrder()} onChange={setRandomOrder} />
-        <Switch
+        <SwitchSetting icon={Shuffle} label="Shuffle" on={useRandomOrder()} onChange={setRandomOrder} />
+        <SwitchSetting
           icon={BookOpen}
           label="Include questions from the textbook"
           info="The textbook has multiple-choice questions of its own, at the end of its sections and chapters. While this is on, they join the practice questions, which are not in the textbook. Turn it off to skip questions you may have seen while reading."
@@ -257,7 +258,7 @@ function Length({ available, unit }: { available: number; unit: string }) {
   );
 }
 
-function Switch({
+function SwitchSetting({
   icon,
   label,
   info,
@@ -286,15 +287,7 @@ function Switch({
           </InfoTip>
         ) : null}
       </span>
-      <button
-        type="button"
-        role="switch"
-        id={id}
-        className={clsx(styles.switch, "cpab-tap")}
-        aria-checked={on}
-        disabled={disabled}
-        onClick={() => onChange(!on)}
-      />
+      <Switch id={id} on={on} onChange={onChange} disabled={disabled} />
     </div>
   );
 }

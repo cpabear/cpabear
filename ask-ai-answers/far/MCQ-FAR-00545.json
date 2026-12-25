@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00545.mcq-concept.v2",
+      "id": "MCQ-FAR-00545.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Gift card cash is a **contract liability**. What happens to **breakage**, the amount never redeemed, depends on who keeps it:\n\n| Situation | Breakage |\n|---|---|\n| Entity expects to be entitled to breakage | Revenue in proportion to the pattern of redemptions |\n| Entity does not expect to be entitled to it | Revenue only when the chance of redemption becomes remote |\n| Entity must remit unredeemed amounts to a state under unclaimed property laws | Never revenue: a liability |\n\nBreakage is revenue only if the company keeps the money. Cub must send it to the state, so its Year 1 revenue is just the $45,000 redeemed. See [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards).",
+      "text": "A **gift card** is a prepayment for future goods or services, so the cash Cub receives is a **contract liability**, and revenue is recognized when Cub transfers goods or services in exchange for the cards. Some cards are never redeemed; that amount is **breakage**. What happens to breakage depends on who ends up with it:\n\n| Situation | Breakage |\n|---|---|\n| Entity expects to be entitled to breakage | Revenue in proportion to the pattern of redemptions |\n| Entity does not expect to be entitled to it | Revenue only when the chance of redemption becomes remote |\n| Entity must remit unredeemed amounts to a state under unclaimed property laws | Never revenue: a liability |\n\nThe idea: breakage is revenue only if the entity keeps the money. If a law sends unredeemed balances to the state, the money was never Cub's to keep.\n\nCub sold $100,000 of cards, and customers redeemed $45,000 in Year 1. That $45,000 is revenue. The $10,000 Cub expects to go unredeemed must be remitted to the state, so none of it is revenue, now or later. At December 31, Year 1, Cub reports $55,000 of liabilities for the unredeemed cards. See [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards).",
       "followups": [
         "How would breakage work without the unclaimed property law?",
         "Why is gift card cash a contract liability?",
         "What journal entry records the gift card sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00545.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00545.mcq-explain-choices": 1,
-    "MCQ-FAR-00545.mcq-concept": 2,
+    "MCQ-FAR-00545.mcq-concept": 3,
     "MCQ-FAR-00545.mcq-steps": 1
   }
 }

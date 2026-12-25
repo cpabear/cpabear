@@ -3,33 +3,33 @@
   "hash": "7ebb7c41e25d",
   "answers": [
     {
-      "id": "MCQ-AUD-00482.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00482.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether a data problem, such as miscoded store numbers, explains the result. Some stores are too low and others too high, yet the total agrees.\n\n**Whether a data problem, such as miscoded store numbers, explains the result.** This is the answer. Miscoding or a flawed extract would produce exactly this pattern.\n\n**Whether managers at the 14 stores are concealing cash sales from Cub.** Concealment would not raise the other 46 stores' sales. Rule out a data problem first.\n\n**Whether March merchandise revenue is understated by the missing stores' sales.** The total agrees with the ledger. The sales look moved, not missing.\n\n**Whether to propose an adjustment for the 14 stores' estimated March sales.** The cause is unknown, and an adjustment could record revenue twice.",
+      "text": "The answer is whether a data problem, such as miscoded store numbers, explains the result. When an analytic produces odd results, the auditor first considers whether the data, rather than the business, is the cause. Sales missing at some stores and too high at others, with the year's total intact, point to how sales were coded to stores.\n\n**Whether a data problem, such as miscoded store numbers, explains the result.** This is the answer. All 60 stores were open in March, yet 14 show nothing and the other 46 show unusually high sales, while the extract's total agrees with merchandise revenue in the ledger. That is what sales assigned to the wrong stores, or a flaw in the extraction, would look like. The auditor resolves that before treating the pattern as anything else.\n\n**Whether managers at the 14 stores are concealing cash sales from Cub.** Concealment would reduce the 14 stores' sales, but it would not make the other 46 stores' sales unusually high. The pattern points elsewhere, and the auditor rules out a data problem before treating it as a sign of fraud.\n\n**Whether March merchandise revenue is understated by the missing stores' sales.** Total revenue agrees with the ledger, and the other stores show extra March sales, so the pattern does not by itself suggest revenue is understated. The sales look moved, not missing.\n\n**Whether to propose an adjustment for the 14 stores' estimated March sales.** Proposing an adjustment before understanding the cause would treat a possible data problem as a misstatement, and could even add revenue that is already recorded under other stores.\n\nThe total's agreement with the ledger is the most telling fact: when the whole is right and the parts are wrong, look at how the parts were assigned.",
       "followups": [
         "How would the auditor check for miscoded store numbers?",
         "What if the total had not agreed with the ledger?",
         "Which validation steps should have come before the analytic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00482.mcq-concept.v2",
+      "id": "MCQ-AUD-00482.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An analytic is only as good as its data. Unreliable data can create false exceptions or hide real misstatements. So the auditor validates the data first, and when results look odd, asks whether a data problem explains them before treating them as a possible misstatement.\n\nFor Cub, 14 open stores show no March sales while the other 46 show unusually high sales, and the year's total agrees with the ledger. Sales missing in one place and extra in another is the typical sign of a coding or extraction problem. Concealed cash sales would not raise the other stores' sales.\n\nSee [Relationship to Audit Data Analytics](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#relationship-to-audit-data-analytics).",
+      "text": "This question tests the link between data reliability and **audit data analytics**.\n\nThe idea in plain English: an analytic is a lens, and a smudged lens makes the world look strange. Validating the data is a prerequisite to any analytic, because unreliable data can create false exceptions or hide real misstatements. And when an analysis produces odd results, the auditor should consider whether a data problem, rather than a misstatement, is the cause.\n\nThe rule in practice:\n\n1. Validate the data before running the analytic.\n2. When results look odd, first ask whether the data explain them.\n3. Treat as possible misstatements only the results that survive that check.\n\nCub Entertainment's analytic shows 14 of 60 stores with no March sales, though all were open, and the other 46 with unusually high March sales. The year's total agrees with merchandise revenue in the general ledger. Missing sales in some places and extra sales in others, with the total unchanged, is the signature of a coding problem: sales assigned to the wrong stores, or a flaw in how the extract was built. Concealed cash sales would not inflate the other stores, and an understatement does not fit a total that agrees.\n\nSo the auditor first considers whether a data problem explains the result. See [Relationship to Audit Data Analytics](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#relationship-to-audit-data-analytics).",
       "followups": [
         "Why is validating data a prerequisite to analytics?",
         "How can bad data hide a real misstatement?",
         "What would the auditor do once the coding is fixed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00482.mcq-explain-choices": 2,
-    "MCQ-AUD-00482.mcq-concept": 2,
+    "MCQ-AUD-00482.mcq-explain-choices": 3,
+    "MCQ-AUD-00482.mcq-concept": 3,
     "MCQ-AUD-00482.mcq-remember": 1
   }
 }

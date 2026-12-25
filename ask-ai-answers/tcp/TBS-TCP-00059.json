@@ -3,45 +3,45 @@
   "hash": "b1e632ad9a41",
   "answers": [
     {
-      "id": "TBS-TCP-00059.tbs-concept.v2",
+      "id": "TBS-TCP-00059.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A loss on closely held stock is usually a capital loss, but §1244 can make part of it ordinary.\n\n- **Section 1244.** The holder must be the one who got the stock from the corporation, for money or property. The corporation must be domestic, must have received no more than $1,000,000 for its stock, and must draw most of its receipts from an operating business. The ordinary loss is capped at $100,000 a year on a joint return.\n- **Worthless stock.** Shares must be completely worthless. They are treated as sold on the last day of the year in which that happens.\n- **Capital netting.** Net each holding period, then deduct up to $3,000 of net loss.\n\nEach Rautio stock is tested for how it was acquired and whether it is gone. See [Section 1244 Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1244-small-business-stock).",
+      "text": "A loss on an investment in a small corporation is normally a capital loss, which is worth little without capital gains to absorb it. §1244 makes an exception, to encourage people to put money into new companies: part of the loss can be ordinary, and it offsets salary and other income right away.\n\n- **Who qualifies.** The holder must be an individual (or a partnership) who got the stock directly from the corporation, in exchange for money or other property.\n- **Which corporations qualify.** It must be domestic, must have received no more than $1,000,000 for its stock when the shares were issued, and must have drawn more than half of its gross receipts from an active business in the five years before the loss.\n- **The annual limit.** Up to $50,000 of loss is ordinary, or $100,000 on a joint return. Anything above that is a capital loss.\n- **Worthless stock.** A loss can be claimed without a sale only if the shares are completely worthless. They are then treated as sold for nothing on the last day of the tax year, and that date also ends the holding period. A fall in value alone is not a loss yet.\n- **Netting capital items.** Net short-term items and long-term items separately, then net the two results. An individual may deduct up to $3,000 of a net loss against ordinary income. The rest carries forward and keeps its character.\n\nFor each of the Rautios' four stocks, ask how it was acquired, whether the shares are gone, and only then how much of the loss fits under the limit. See [Section 1244 Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1244-small-business-stock).",
       "followups": [
-        "What is the §1244 limit on a separate return?",
-        "When is stock treated as worthless?",
-        "What happens to an unused capital loss?"
+        "Does §1244 cover stock in an S corporation?",
+        "How long can someone wait to claim a worthless stock loss?",
+        "What if a corporation owned the stock that became worthless?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00059.tbs-steps.v2",
+      "id": "TBS-TCP-00059.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Tidepool (first table, B2, C2).** Oskar bought the shares from the corporation for cash. Tidepool had received $750,000 for its stock, not over $1,000,000, and most of its receipts came from selling robots, so §1244 applies. A joint return may treat up to $100,000 of the $120,000 loss as ordinary. The other $20,000 is capital.\n2. **Brightfern (B3, C3).** Shares for services don't qualify. The capital loss is $15,000 - $2,000 = $13,000.\n3. **Cobble Hill (B4, C4).** Oskar bought from the founder, not the corporation, so there is no ordinary loss. The worthless stock gives a $30,000 capital loss.\n4. **Gullwing (B5, C5).** It still has value and is unsold, so both are 0.\n5. **Cobble Hill's period (second table).** Worthless stock is deemed sold December 31, over a year after purchase, so it is long-term.\n6. **Short-term net (third table, B2).** The listed stock was held about five months. Subtract the 2025 short-term carryover from its gain: $12,000 - $2,000 = $10,000.\n7. **Long-term net (B3).** The fund gain and capital gain distributions total $9,000 + $4,000 = $13,000. The Tidepool excess, Brightfern, and Cobble Hill losses total $20,000 + $13,000 + $30,000 = $63,000. The net is -$50,000.\n8. **Deduction (B4).** Netting the two groups leaves $10,000 - $50,000 = -$40,000. Only $3,000 of that loss can be deducted against ordinary income.\n9. **Carryover (B5).** The whole $40,000 net loss is long-term. After the $3,000 deduction, $37,000 carries to 2027.",
+      "text": "1. **Tidepool (first table, B2 and C2).** The notes meet every §1244 test. Oskar paid cash to the corporation itself, Tidepool had received $750,000 for its stock, and most of its receipts came from selling robots. The whole $120,000 is lost. On a joint return **$100,000** is ordinary, and $120,000 - $100,000 = **$20,000** is a capital loss.\n2. **Brightfern (B3 and C3).** Sunniva's shares were issued for services, not for money or property, so the ordinary loss is **0** even though the company met the other requirements. Basis is the $15,000 included in income, so the capital loss is $15,000 - $2,000 = **$13,000**.\n3. **Cobble Hill (B4 and C4).** Oskar bought from the founder, not from the corporation, so the ordinary loss is **0**. The shares are completely worthless, so the full **$30,000** basis is a capital loss.\n4. **Gullwing (B5 and C5).** Enter **0** and **0**. The shares fell by $22,000, but they still have value and Oskar still owns them.\n5. **Holding period (second table, B2).** Choose **long-term**, because worthless stock is treated as sold on the last day of the year. From November 10, 2025, to December 31, 2026, is more than a year. Counting only to February 2026 uses the wrong date, and a buyer for cash does not add the founder's holding period.\n6. **Net short-term result (third table, B2).** From the other exhibit, the listed stock was held about five months. Subtract the 2025 carryover: $12,000 - $2,000 = **$10,000**.\n7. **Net long-term result (B3).** Gains are $9,000 + $4,000 = $13,000, since capital gain distributions are always long-term. Losses are $20,000 + $13,000 + $30,000 = $63,000. The net is $13,000 - $63,000 = **-$50,000**. Tidepool's $100,000 is ordinary, so it stays out.\n8. **Deduction (B4).** The two groups net to $10,000 - $50,000 = -$40,000. Only **$3,000** of it reduces ordinary income. The $100,000 ordinary loss is deducted in full on top of that.\n9. **Carryover (B5).** $40,000 - $3,000 = **$37,000**. All of it is long-term, because the short-term group ended with a gain.",
       "followups": [
-        "Why are capital gain distributions long-term?",
-        "How is the ordinary §1244 loss treated on the return?",
-        "Why is the carryover all long-term?"
+        "What if the Rautios had filed separate returns?",
+        "What if Tidepool had already received $1,200,000 for its stock?",
+        "What if Oskar had sold the Tidepool shares at a gain?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00059.tbs-exhibits.v1",
+      "id": "TBS-TCP-00059.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Closely Held Stock.** For each company, decide how Oskar or Sunniva got the shares, what they paid or reported, and what happened to them. Note dates for holding periods, plus Tidepool's $750,000 received and gross receipts. Check whether Gullwing's shares still have value.\n\n**Other 2026 Capital Items.** These feed the netting in the third table. Sort each by holding period, using the purchase and sale dates, and apply the carryover to the right group. The note that there are no §1231 items or other transactions means nothing else enters.",
+      "text": "**Closely Held Stock.** This is for the first two tables, and its capital losses go on to the third. Read each note for the same facts: how the shares were acquired, what the basis is, and what happened to them in 2026.\n\n- **Tidepool Robotics.** Check the $750,000 and the source of the gross receipts against the §1244 tests, then compare Oskar's cost with the annual limit for the couple's filing status.\n- **Brightfern Analytics.** Look at what Sunniva gave for the shares, and at what was included in income. The first matters for the character of the loss and the second for basis.\n- **Cobble Hill Ceramics.** Look at who sold the shares to Oskar. For the holding period, decide which date counts as the date of sale.\n- **Gullwing Marine.** Ask whether anything has happened yet that lets a loss be recognized. The year-end price is there to test that.\n\n**Other 2026 Capital Items.** This is for the third table only.\n\n- **The two gains.** Use the purchase and sale dates to put each in its group.\n- **Capital gain distributions.** Decide which group they belong to. How long the couple held the fund shares does not matter.\n- **The carryover.** It keeps the character it had in 2025.\n- **The paragraph below the table.** Nothing else enters the netting, and the joint return settles which limits apply.\n\nBefore you net, add the capital part of each loss from the first table to its group, and leave out any part that is ordinary.",
       "followups": [
-        "How are capital gains and losses netted?",
-        "Which holding period applies to worthless stock?",
-        "What are the requirements for §1244 stock?"
+        "Which receipts count as passive in the §1244 test?",
+        "When can gain on small business stock be excluded?",
+        "When can gain on small business stock be rolled over?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00059.tbs-concept": 2,
-    "TBS-TCP-00059.tbs-steps": 2,
-    "TBS-TCP-00059.tbs-exhibits": 1
+    "TBS-TCP-00059.tbs-concept": 3,
+    "TBS-TCP-00059.tbs-steps": 3,
+    "TBS-TCP-00059.tbs-exhibits": 2
   }
 }

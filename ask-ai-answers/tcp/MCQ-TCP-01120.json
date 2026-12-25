@@ -3,16 +3,16 @@
   "hash": "cd8bd660133f",
   "answers": [
     {
-      "id": "MCQ-TCP-01120.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01120.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000. A curative allocation shifts just enough of other tax items to cover the shortfall the ceiling rule leaves the noncontributing partner.\n\n**$5,000.** This is the answer. Sam's book depreciation is half of $120,000 ÷ 3 = $40,000, or $20,000. Tax depreciation is $45,000 ÷ 3 = $15,000, all to Sam. The $5,000 gap is cured.\n\n**$12,500.** This splits the $15,000 of tax depreciation 50/50. Under §704(c) it goes first to Sam.\n\n**$20,000.** This is Sam's whole book share, ignoring the $15,000 of tax depreciation Sam already gets.\n\n**$25,000.** This is the whole book-tax difference, $40,000 - $15,000. Of that, $20,000 is Riley's gap, which Riley should bear.",
+      "text": "The answer is $5,000. A curative allocation shifts just enough of the partnership's other tax items to make up what the ceiling rule leaves the noncontributing partner short of his book share.\n\n**$5,000.** This is the answer. Book depreciation is $120,000 ÷ 3 = $40,000, so Sam's book share is $20,000. Tax depreciation is $45,000 ÷ 3 = $15,000, and the traditional method gives all of it to Sam. He is $20,000 - $15,000 = $5,000 short, and the curative allocation shifts $5,000 of other ordinary deductions from Riley to him.\n\n**$12,500.** This splits the $15,000 of tax depreciation 50/50, giving Sam $7,500 and a $12,500 shortfall. Under §704(c), the tax depreciation goes first to the noncontributing partner, so Sam gets all $15,000 before any curative allocation is needed.\n\n**$20,000.** This is Sam's whole book share, as if he received no tax depreciation at all. The curative allocation only fills the gap between his book share and the real tax depreciation he already gets.\n\n**$25,000.** This is the entire book-tax difference, $40,000 - $15,000. Half of that difference relates to Riley's own book depreciation, and she is the partner who is supposed to bear the built-in gain. Only Sam's $5,000 shortfall needs curing.\n\nRiley ends up with no tax depreciation on the equipment and $5,000 less of the other deductions each year. Over the 3 years, that is $25,000 a year less in tax deductions than her book deductions, or $75,000 in all, which is exactly her built-in gain.",
       "followups": [
         "What would the traditional method alone give Sam?",
         "What happens if Bruin has no other deductions to shift?",
         "Why must curative items have the same character?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01120.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01120.mcq-steps.v2",
+      "id": "MCQ-TCP-01120.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Book depreciation.** Based on FMV: $120,000 ÷ 3 = $40,000 a year.\n2. **Sam's book share.** 50% × $40,000 = $20,000.\n3. **Tax depreciation.** Based on the carryover basis: $45,000 ÷ 3 = $15,000.\n4. **Allocate tax depreciation under the traditional method.** All $15,000 goes to Sam, the noncontributing partner; Riley gets none.\n5. **Measure the ceiling rule shortfall.** $20,000 - $15,000 = $5,000.\n6. **Cure it.** Shift $5,000 of Bruin's other ordinary deductions from Riley to Sam.\n\nThe curative allocation is $5,000. Ignore Bruin's $200,000 of income; on the exam, compare the noncontributing partner's book share with the tax depreciation that actually exists.",
+      "text": "1. **Sam's book depreciation.** Sam paid full value for a half interest, so his fair share is based on the equipment's FMV: $120,000 ÷ 3 = $40,000 a year, and 50% × $40,000 = $20,000.\n2. **Tax depreciation available.** The tax return uses Riley's carryover basis: $45,000 ÷ 3 = $15,000.\n3. **Traditional method.** Riley's low basis caused the shortage, so all $15,000 goes to Sam and none to her.\n4. **Shortfall.** Sam should have $20,000, but the ceiling rule cannot give him depreciation that does not exist: $20,000 - $15,000 = $5,000.\n5. **Curative allocation.** Bruin makes up the gap with real deductions of the same kind, moving **$5,000** of them from Riley to Sam.\n6. **What stays out.** The $200,000 of income is shared as usual and does not affect the shortfall.\n\nThe most common slip is to split the $15,000 equally first, which gives $20,000 - $7,500 = $12,500. Curing the whole gap between book and tax depreciation gives $25,000.",
       "followups": [
         "What if the equipment's tax basis were $60,000?",
-        "Does the shortfall change in later years?",
-        "What if Bruin used only the traditional method?"
+        "What would the remedial method do instead?",
+        "What is Riley's share of the tax deductions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01120.mcq-explain-choices": 3,
+    "MCQ-TCP-01120.mcq-explain-choices": 4,
     "MCQ-TCP-01120.mcq-concept": 2,
-    "MCQ-TCP-01120.mcq-steps": 2
+    "MCQ-TCP-01120.mcq-steps": 3
   }
 }

@@ -3,45 +3,45 @@
   "hash": "2e6f5ec4e579",
   "answers": [
     {
-      "id": "MCQ-REG-01183.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01183.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,330. The tax is 3.8% of the lesser of net investment income or MAGI above the threshold, which is $125,000 for married filing separately.\n\n**$0.** This uses the $200,000 threshold for single filers. Against her $125,000 threshold, Nora's $170,000 of MAGI is $45,000 over.\n\n**$570.** This leaves out the $20,000 stock gain and taxes only the $9,000 of royalties and $6,000 of interest, $15,000 together: $15,000 × 3.8% = $570. Capital gains on investments are net investment income, even though they also get capital gain rates.\n\n**$1,330.** This is the answer. Net investment income is $20,000 + $9,000 + $6,000 = $35,000. That is less than the $45,000 excess, so the tax is $35,000 × 3.8% = $1,330.\n\n**$1,710.** This is 3.8% of the $45,000 excess. You get it by counting the S corporation income as investment income, or by skipping the lesser-of test. Income from a business you materially participate in is not net investment income.",
+      "text": "The answer is $1,330. The net investment income tax is 3.8% of the lesser of net investment income or MAGI above the threshold, and the threshold for married filing separately is $125,000.\n\n**$0.** This uses the $200,000 threshold for single filers, which Nora's $170,000 of MAGI does not reach. A married person filing separately has a $125,000 threshold, so her MAGI exceeds it by $45,000.\n\n**$570.** This leaves out the $20,000 capital gain and taxes only the royalties and interest: $15,000 × 3.8% = $570. Net capital gains from stocks, bonds, and investment property are net investment income, even though they are also taxed at capital gain rates.\n\n**$1,330.** This is the answer. Net investment income is $20,000 + $9,000 + $6,000 = $35,000. MAGI exceeds $125,000 by $45,000. The lesser amount is $35,000, and $35,000 × 3.8% = $1,330.\n\n**$1,710.** This is 3.8% of the $45,000 excess. It comes from counting the S corporation income as net investment income, which raises it to $55,000 and makes the excess the lesser amount, or from skipping the lesser-of comparison. Income from a business in which the taxpayer materially participates is not net investment income.\n\n| Item | Net investment income? |\n|---|---|\n| Wages, $115,000 | No |\n| S corporation income (material participation), $20,000 | No |\n| Capital gain on stock, $20,000 | Yes |\n| Royalties, $9,000 | Yes |\n| Savings interest, $6,000 | Yes |\n\nEvery item is in MAGI, but only the last three are net investment income.",
       "followups": [
         "What if Nora did not materially participate in the S corporation?",
         "Does Nora owe the additional Medicare tax too?",
         "Would tax-exempt interest change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01183.mcq-concept.v2",
+      "id": "MCQ-REG-01183.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The net investment income tax reaches investment income only when the taxpayer's income is high. It is 3.8% × the lesser of net investment income or MAGI above a threshold: $250,000 for joint filers and qualifying surviving spouses, $125,000 for married filing separately, and $200,000 for others.\n\nNet investment income includes interest, dividends, annuities, royalties, rents, net capital gains, and income from businesses in which the taxpayer does not materially participate. It excludes wages, self-employment income, tax-exempt interest, retirement distributions, and Social Security.\n\nNora's S corporation income is in MAGI, but she materially participates, so it is not investment income. See [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit).",
+      "text": "The question tests the net investment income tax, a 3.8% tax that reaches investment income only for taxpayers whose income is high. The idea is that two things must both be present: income above a threshold and investment income. The tax falls on whichever is smaller.\n\nThe rule: NIIT = 3.8% × the lesser of (1) net investment income or (2) MAGI above the threshold. The thresholds are fixed by statute: $250,000 for married filing jointly and a qualifying surviving spouse, $125,000 for married filing separately, and $200,000 for everyone else.\n\nNet investment income includes interest, dividends, annuities, royalties, rents, net capital gains, and income from businesses in which the taxpayer does not materially participate. It excludes wages, self-employment income, tax-exempt interest, retirement plan and IRA distributions, Social Security benefits, and income from a business in which the taxpayer materially participates.\n\nFor Nora:\n\n- Net investment income: the $20,000 gain, $9,000 of royalties, and $6,000 of interest, or $35,000.\n- MAGI above the threshold: $170,000 - $125,000 = $45,000.\n- Tax: 3.8% × $35,000 = $1,330.\n\nHer S corporation income is in MAGI, but because she materially participates, it is not net investment income. The chapter's [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit) section lists the inclusions and exclusions.",
       "followups": [
         "Why is the qualifying surviving spouse threshold different here?",
         "Are IRA distributions net investment income?",
         "Where is the NIIT reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01183.mcq-steps.v1",
+      "id": "MCQ-REG-01183.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the threshold.** Married filing separately: $125,000.\n2. **Find MAGI above it.** $170,000 - $125,000 = $45,000.\n3. **Sort the income.** Wages and the S corporation income (she materially participates) are not net investment income. The capital gain, royalties, and interest are.\n4. **Total net investment income.** $20,000 + $9,000 + $6,000 = $35,000.\n5. **Take the lesser.** $35,000 is less than $45,000.\n6. **Apply the rate.** $35,000 × 3.8% = $1,330.\n\nThe tax is $1,330. On the exam, compute both amounts every time and tax only the smaller one.",
+      "text": "1. **Income that counts.** Capital gains, royalties, and interest are net investment income: $20,000 + $9,000 + $6,000 = $35,000.\n2. **Income that does not.** Wages are pay for work. The S corporation income is left out too, because Nora materially participates, so it comes from her own business and not from an investment.\n3. **Excess over the threshold.** For married filing separately, the threshold is $125,000: $170,000 - $125,000 = $45,000. All of her modified AGI counts here.\n4. **Amount taxed.** The tax applies to the lesser of the two amounts, so that it never reaches past her investment income: $35,000.\n5. **Tax.** $35,000 × 3.8% = **$1,330**.\n\nThe most common slip is to count the S corporation income. That raises investment income to $55,000, makes the $45,000 excess the lesser amount, and gives $1,710. Leaving out the capital gain, because it has its own rate, gives $570. Using the single filer's $200,000 threshold gives $0.",
       "followups": [
         "What if Nora's MAGI were $150,000?",
-        "What if the S corporation income were passive?",
+        "What if the stock had been sold at a loss?",
         "Does Nora owe tax on Form 8959 as well?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-01183.mcq-explain-choices": 2,
-    "MCQ-REG-01183.mcq-concept": 2,
-    "MCQ-REG-01183.mcq-steps": 1
+    "MCQ-REG-01183.mcq-explain-choices": 3,
+    "MCQ-REG-01183.mcq-concept": 3,
+    "MCQ-REG-01183.mcq-steps": 2
   }
 }

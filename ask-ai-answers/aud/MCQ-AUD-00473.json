@@ -3,33 +3,33 @@
   "hash": "1b2656871015",
   "answers": [
     {
-      "id": "MCQ-AUD-00473.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00473.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is scanning the invoice numbers in the extract for gaps and duplicates. With prenumbered invoices, a gap reveals a missing, voided, or deleted one.\n\n**Agreeing a sample of invoices in the extract to shipping documents and contracts.** This tests only invoices in the extract, so missing ones are never picked.\n\n**Scanning the invoice numbers in the extract for gaps and duplicates.** This is the answer. Each gap is an invoice number issued but not in the data, which the auditor investigates.\n\n**Reperforming the footing of the extract and agreeing it to the ledger again.** Invoices missing from both still leave the totals agreeing.\n\n**Sorting the extract for invoices with unusual amounts, dates, or customers.** Looking for outliers can flag suspicious recorded invoices. It cannot reveal ones that are missing.",
+      "text": "The answer is scanning the invoice numbers in the extract for gaps and duplicates. The concern is invoices missing from both the extract and the ledger, and prenumbered documents make that kind of omission visible: a gap in the sequence points to an invoice that is missing, voided, or deleted.\n\n**Agreeing a sample of invoices in the extract to shipping documents and contracts.** This tests the accuracy and occurrence of invoices that are in the extract. An invoice missing from the extract can never be selected.\n\n**Scanning the invoice numbers in the extract for gaps and duplicates.** This is the answer. Sloth's billing system issues prenumbered invoices, so a complete year should run without breaks. Each gap is an invoice number the system issued that is not in the extract, and the auditor investigates each one: an unrecorded sale, a voided invoice that was not documented, or an extraction error.\n\n**Reperforming the footing of the extract and agreeing it to the ledger again.** The totals already agree. When the same invoices are missing from both the extract and the ledger, the two still agree, so repeating the comparison adds nothing.\n\n**Sorting the extract for invoices with unusual amounts, dates, or customers.** Looking for outliers can find suspicious recorded invoices, but it cannot reveal invoices that are not in the extract at all.\n\nThe agreement with the general ledger is the fact that makes this question work. It shows that the extraction did not drop records relative to the ledger, but the worry is that the ledger itself is incomplete, and a comparison with the ledger cannot test that.",
       "followups": [
         "What could explain a gap in the invoice sequence?",
         "What other finer completeness tests are there?",
         "Why can't agreeing the extract to the ledger show completeness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00473.mcq-concept.v2",
+      "id": "MCQ-AUD-00473.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Agreeing an extract to the general ledger shows the extraction copied the ledger. It cannot show the ledger is complete. An invoice never recorded is missing from both, and the totals still agree. So the auditor needs something outside both.\n\nFiner tests include record counts, date range coverage, sequence gap analysis, and cross-referencing to an independent source. Sloth's prenumbered invoices make gap analysis fit: the numbers are a record of every invoice issued. See [Testing Completeness in More Detail](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#testing-completeness-in-more-detail).",
+      "text": "This question tests **finer completeness tests**, the ones that can find items missing from the records themselves.\n\nThe idea in plain English: reconciling an extract to the general ledger shows that the extraction copied the ledger faithfully. It cannot show that the ledger is complete. If an invoice was issued but never recorded, it is missing from the ledger and the extract alike, and the two totals still agree. To find it, the auditor needs something outside both.\n\nThe chapter lists four finer tests:\n\n| Test | Procedure | What it detects |\n|---|---|---|\n| Record counts | Compare the number of records with the source system's log | Missing or duplicated records |\n| Date range coverage | Check the earliest and latest dates against the audit period | Truncated periods |\n| Sequence gap analysis | Check document numbers for gaps and duplicates | Missing or renumbered documents |\n| Cross-referencing | Compare the population with an independent source, such as bank statements | Items in one system but missing from another |\n\nSloth's billing system issues prenumbered invoices, so the numbers themselves are an independent record of every invoice issued. A gap in the extract's sequence is an invoice issued but not recorded, or voided, or deleted, and each one is investigated. Vouching recorded invoices and looking for outliers start from what is in the extract, and refooting it repeats a test that cannot see the problem.\n\nSo the best procedure is scanning the invoice numbers for gaps and duplicates. See [Testing Completeness in More Detail](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#testing-completeness-in-more-detail).",
       "followups": [
         "How would cross-referencing to shipping records help here?",
         "What does a duplicate invoice number suggest?",
         "How does date range coverage catch a truncated extract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00473.mcq-explain-choices": 2,
-    "MCQ-AUD-00473.mcq-concept": 2,
+    "MCQ-AUD-00473.mcq-explain-choices": 3,
+    "MCQ-AUD-00473.mcq-concept": 3,
     "MCQ-AUD-00473.mcq-remember": 1
   }
 }

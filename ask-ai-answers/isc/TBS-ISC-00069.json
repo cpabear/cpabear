@@ -3,45 +3,45 @@
   "hash": "1b980f44a2fb",
   "answers": [
     {
-      "id": "TBS-ISC-00069.tbs-concept.v2",
+      "id": "TBS-ISC-00069.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The system description is management's account of the system. It must match what really exists and happens, and cover what the description criteria ask for.\n\n- **Boundaries.** Include what delivers the services and commitments, and say clearly what is left out.\n- **Subservice organizations.** These are providers whose controls the company relies on to meet its commitments. The inclusive method describes their controls, identified as theirs, and the service auditor tests them. The carve-out method gives their services, the types of controls assumed there, and the criteria those controls should meet. They are not tested.\n- **User controls.** List only customer controls the system's design depends on, not mere contract terms.\n- **Monitoring.** Under either method, describe how the company watches the provider.\n\nLarchwood's draft should be checked against the engagement team's notes and these criteria, passage by passage.\n\nSee [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
+      "text": "The system description is management's account of its system. It has to match what really exists and happens, and it has to cover each description criterion that applies. The service auditor compares it, sentence by sentence, with its own understanding of the system.\n\n- **Boundaries.** The system is everything needed to provide the services and keep the commitments. When confidentiality is in scope, that covers the information's whole life, from collection to disposal. If readers could wrongly assume that some function is included, the description must say plainly that it is not.\n- **Subservice organizations.** These are vendors whose controls are needed to keep the commitments. The **inclusive method** describes the vendor's own controls and marks them as the vendor's. The **carve-out method** gives the nature of its services, the criteria its controls are meant to meet, and the types of controls assumed there.\n- **Monitoring.** Under either method, the description says how the company checks on the vendor. Like any control, it needs a person, an action, and a time.\n- **Shared responsibility.** With rented infrastructure, some work stays with the customer. A control belongs to whoever performs it, wherever the servers are.\n- **Complementary user entity controls.** List only controls at customers that the system's design depends on. Other duties in the contract are not CUECs.\n\nFor Larchwood, ask three things about each passage. Is it true, according to the engagement team's notes? Does it give what the criterion asks for? Does it belong in management's description at all? Some passages may be fine as they stand. See [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
       "followups": [
-        "What does the inclusive method require of the provider?",
-        "What is a complementary user entity control?",
-        "What happens if the description omits something the criteria require?"
+        "When is a vendor a subservice organization?",
+        "Which system incidents must the description disclose?",
+        "When can a criterion be called not relevant?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00069.tbs-steps.v2",
+      "id": "TBS-ISC-00069.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"The system consists.\"** With confidentiality in scope, the data's whole life counts. Include the Vaultline backups and deletion after subscriptions end.\n2. **\"Larchwood's onboarding team sets up.\"** Management excluded onboarding, so say plainly that it is outside the system.\n3. **\"Sterncliff Cloud provides.\"** It gives the services, assumed controls, and criteria that carve-out requires. Keep the original text.\n4. **\"Because Sterncliff Cloud provides.\"** Larchwood's own team patches the operating systems, so state that as Larchwood's control.\n5. **\"Vaultline Backup stores.\"** Vaultline gave an assertion and is being tested. Use the inclusive method, with its controls identified as its own.\n6. **\"Larchwood's contract.\"** A contract clause is not monitoring. Instead, say that each year, within 30 days after receiving Sterncliff's SOC 2 Type 2 report, the security manager reviews it. The manager evaluates deviations, confirms the listed user controls, and records a memo the CIO approves.\n7. **\"Hadley Voss LLP tested.\"** Carved-out controls are not tested, and auditor tests do not belong in management's description. Delete the text.\n8. **\"Each customer's TenantDesk administrator.\"** Larchwood relies on this control over users. Keep the original text.\n9. **\"Customers pay.\"** Payment terms are not controls the system depends on. Delete the text.",
+      "text": "1. **\"The system consists of\".** Note 1 says Larchwood commits to delete a customer's data, backups included, within 60 days after the subscription ends. Confidentiality is in scope, so the boundaries follow the data to its end. **Add the nightly backups held by Vaultline and the deletion of customer data.** Customers never use the backups, but the backups hold their data. The version with Sterncliff's data centers is wrong because Larchwood does not run or secure them.\n2. **\"Larchwood's onboarding team sets up\".** Note 4 says management left onboarding out of the system. Customers see this work first and could assume it is covered, so **say that onboarding is outside the boundaries**. It is not carved out, because Larchwood's own staff do it. The tool holds no tenant data, so the life of the data does not pull it in.\n3. **\"Sterncliff Cloud provides the virtual servers\".** For a carved-out vendor, DC7 asks for its services, the criteria its controls are meant to meet, and the types of controls assumed. The passage gives all three and agrees with note 2: **[Original text]**.\n4. **\"Because Sterncliff Cloud provides the infrastructure\".** Note 2 says Larchwood's infrastructure team patches the operating systems each month. The control is Larchwood's own, even though the servers are at Sterncliff: **Larchwood's infrastructure team applies operating system patches to its virtual servers each month**.\n5. **\"Vaultline Backup stores\".** Note 3 says Vaultline takes part, has given its assertion, and is having its controls tested. That is the **inclusive method, with its controls described below and identified as Vaultline's**. Describing them with Larchwood's own controls hides who performs them, and an assertion does not replace a description.\n6. **\"Larchwood's contract with Sterncliff Cloud\".** DC7 asks how Larchwood monitors Sterncliff. A contract clause is only Sterncliff's promise, and keeping a report on file is not a review. Note 5 has the real control: **the security manager's yearly review, within 30 days after Sterncliff's report arrives, recorded in a memo the CIO approves**.\n7. **\"Hadley Voss LLP tested\".** Sterncliff is carved out, so its controls were not tested. The service auditor's tests also have no place in management's description. No version of the sentence is true: **[Delete Text]**.\n8. **\"Each customer's TenantDesk administrator\".** Note 6 says only this administrator adds and removes users, and Larchwood's access controls rely on it. DC6 calls for exactly that: **[Original text]**. The version in which Larchwood's staff manage users contradicts the note.\n9. **\"Customers pay Larchwood's invoices\".** Note 7 shows that payment is a contract term. No security or confidentiality commitment depends on it, so it is not a CUEC. Accurate rent amounts are a customer responsibility under the contract, not a CUEC either: **[Delete Text]**.",
       "followups": [
-        "Why can't the description report the auditor's tests?",
-        "Which layers does the customer secure under infrastructure as a service?",
-        "What must be disclosed about a carved-out provider?"
+        "What if onboarding staff could see tenant data?",
+        "What would change if Vaultline had refused to take part?",
+        "Who tests the controls that Sterncliff performs?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00069.tbs-exhibits.v1",
+      "id": "TBS-ISC-00069.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Understanding of the System.** Check the boundary passages against notes 1, 3, and 4, including what Larchwood commits to delete. Check the Sterncliff passages against notes 2 and 5, asking who does each task. Check the Vaultline passage against note 3, and the user controls against notes 6 and 7. The customer count changes no answer.\n\n**Description Criteria (Excerpt).** Use DC3 for the system's boundaries and DC5 for Larchwood's own controls. DC6 tells you which customer items belong. DC7 says what to include for each provider under each method, including monitoring.",
+      "text": "**Understanding of the System.** This is what the engagement team found, so it is the yardstick for whether each passage is true. Match each note with the passages it covers.\n\n- **Note 1.** Read the three commitments, and ask which data and which tasks are needed to keep them. Hold that against the sentence that says what the system consists of.\n- **Note 2.** List what Sterncliff does and what Larchwood does. Check every passage about Sterncliff against that split and against the method named here.\n- **Note 3.** Look at whether Vaultline takes part and what it has provided. That settles the method, and the method settles how its controls should appear.\n- **Note 4.** Note who does the onboarding, what data the tool holds, and what management decided.\n- **Note 5.** Look for who acts, what they do, and when. Compare it with what the draft offers on Larchwood's dealings with Sterncliff.\n- **Notes 6 and 7.** For each customer duty, ask whether Larchwood's controls would fail without it.\n- **The number of customers.** It changes no answer.\n\n**Description Criteria (Excerpt).** This tells you what the description must include, so use it to judge whether a true passage is also complete and in the right place.\n\n- **DC3.** Use it for the paragraph on boundaries.\n- **DC5.** Use it for a control that Larchwood performs itself.\n- **DC6.** Use it for the list of customer controls. The words \"contemplated in the design\" are the test.\n- **DC7.** Use it for the passages on Sterncliff and Vaultline. It asks for different content under each method, and for one more item under either method.\n- **What is not there.** If no criterion asks for a sentence, ask why it is in management's description.",
       "followups": [
-        "What goes in a SOC 2 system description?",
-        "Who prepares the system description?",
-        "How do the inclusive and carve-out methods differ?"
+        "What signs suggest that a description was prepared carelessly?",
+        "How does a service auditor learn about a system?",
+        "What must a Type 2 description say about changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00069.tbs-concept": 2,
-    "TBS-ISC-00069.tbs-steps": 2,
-    "TBS-ISC-00069.tbs-exhibits": 1
+    "TBS-ISC-00069.tbs-concept": 3,
+    "TBS-ISC-00069.tbs-steps": 3,
+    "TBS-ISC-00069.tbs-exhibits": 2
   }
 }

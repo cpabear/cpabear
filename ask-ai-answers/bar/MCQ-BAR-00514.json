@@ -3,33 +3,33 @@
   "hash": "c5a075184430",
   "answers": [
     {
-      "id": "MCQ-BAR-00514.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00514.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Making a custom machine, paid for work to date if canceled.\" Work stays in Bear's plant, so only the no alternative use criterion can apply. It needs both no alternative use and an enforceable right to payment for work to date.\n\n**Making a custom machine, paid for work to date if canceled.** This is the answer. Both conditions are met.\n\n**Making a custom machine, paid only when it is delivered.** No alternative use, but no right to payment for work so far. Revenue waits until control passes.\n\n**Making standard desks that Bear could sell to any of its customers.** The desks have an alternative use, so revenue is recognized at a point in time.\n\n**Shipping finished goods from stock to a distributor.** Nothing is built for this customer, so revenue is recognized at a point in time.",
+      "text": "The answer is \"Making a custom machine, paid for work to date if canceled.\" Everything is built in Bear's own plant, so the customer neither consumes the work as it happens nor controls it as it is created. Only the third over-time criterion can apply, and only this contract meets both of its conditions.\n\n**Making a custom machine, paid for work to date if canceled.** This is the answer. A machine built to one customer's specifications has no alternative use to Bear, and Bear has an enforceable right to payment for its performance to date. Both conditions of the third criterion are met, so Bear recognizes revenue over time.\n\n**Making a custom machine, paid only when it is delivered.** The machine has no alternative use, but Bear has no enforceable right to payment for the work done so far. The third criterion needs both, so no over-time criterion is met, and revenue is recognized when control passes at delivery.\n\n**Making standard desks that Bear could sell to any of its customers.** Bear could redirect the desks to another customer, so they have an alternative use. The third criterion fails on its first condition, and revenue is recognized at the point in time control passes.\n\n**Shipping finished goods from stock to a distributor.** Nothing is being created for this customer. Goods shipped from stock transfer at a point in time, when indicators such as title, possession, and a present right to payment show that control has passed.\n\nThe two custom machines differ in one fact, the payment terms, and that fact alone decides the timing.",
       "followups": [
         "What if the desk contract paid Bear for work to date?",
         "Which indicators show control has passed at delivery?",
         "How is progress measured on the custom machine?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00514.mcq-concept.v2",
+      "id": "MCQ-BAR-00514.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An obligation is satisfied over time if any one of three criteria is met:\n\n| Criterion | Bear's plant-built contracts |\n|---|---|\n| The customer simultaneously receives and consumes the benefits as the entity performs | No: nothing reaches the customer before delivery |\n| Performance creates or enhances an asset the customer controls | No: the work stays in Bear's plant |\n| No alternative use to the entity, and an enforceable right to payment for performance to date | Depends on the contract |\n\nIf none is met, revenue is recognized when control passes, judged by signs such as right to payment, title, possession, risks and rewards, and acceptance.\n\nSee [Over Time or at a Point in Time](/bar/technical-accounting-assets-and-revenue/revenue-recognition#over-time-or-at-a-point-in-time).",
+      "text": "This question tests when a performance obligation is satisfied over time rather than at a point in time.\n\nThe idea: revenue follows control. When the customer gets the benefit as the work happens, owns the work in progress, or is effectively paying for an asset being built for it alone, control passes bit by bit and revenue follows the work. Otherwise control passes at one moment.\n\nThe rule: an obligation is satisfied over time if any one of three criteria is met:\n\n| Criterion | Bear's plant-built contracts |\n|---|---|\n| The customer simultaneously receives and consumes the benefits as the entity performs | No: nothing reaches the customer before delivery |\n| Performance creates or enhances an asset the customer controls | No: the work stays in Bear's plant |\n| No alternative use to the entity, and an enforceable right to payment for performance to date | Depends on the contract |\n\nIf none is met, revenue is recognized at the point control passes, judged by indicators such as a present right to payment, legal title, physical possession, the significant risks and rewards of ownership, and acceptance.\n\nThe third criterion has two conditions, and both are needed. Standard desks have an alternative use, so they fail. A custom machine paid for only on delivery fails the right-to-payment condition. Goods from stock are not being created for anyone. Only the custom machine with payment for work to date if canceled meets both conditions, which is why it is the contract recognized over time. See [Over Time or at a Point in Time](/bar/technical-accounting-assets-and-revenue/revenue-recognition#over-time-or-at-a-point-in-time).",
       "followups": [
         "Why must the right to payment be enforceable?",
         "What does \"no alternative use\" mean in practice?",
         "Which criterion covers construction on the customer's land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00514.mcq-explain-choices": 2,
-    "MCQ-BAR-00514.mcq-concept": 2,
+    "MCQ-BAR-00514.mcq-explain-choices": 3,
+    "MCQ-BAR-00514.mcq-concept": 3,
     "MCQ-BAR-00514.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "c773296f8760",
   "answers": [
     {
-      "id": "MCQ-AUD-01062.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01062.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an other-matter paragraph on the earlier qualified opinion and the change. A continuing auditor updates the prior opinion, and when it differs from the original, explains the difference.\n\n**No mention of the earlier opinion, since the updated opinion is unmodified.** Readers saw a qualified opinion last year and need to know why it no longer applies.\n\n**An other-matter paragraph on the earlier qualified opinion and the change.** This is the answer. It gives the earlier report's date, the qualified opinion, the reasons (no sufficient evidence about the investment), and that the updated opinion differs.\n\n**An emphasis-of-matter paragraph about the Year 1 investment balance.** That points to a matter in the statements. Nothing was changed there; only the auditor's opinion changed.\n\n**The qualified opinion on Year 1, repeated as it was originally issued.** The missing evidence is now available, so repeating it would mislead.",
+      "text": "The answer is an other-matter paragraph on the earlier qualified opinion and the change. A continuing auditor updates its opinion on the prior period, and when the updated opinion differs from the one originally issued, it explains the difference in an other-matter paragraph.\n\n**No mention of the earlier opinion, since the updated opinion is unmodified.** Readers of last year's report saw a qualified opinion on Year 1. If the new report simply expressed an unmodified opinion with no explanation, those readers would not know that the qualification no longer applies or why. When the updated opinion differs, the auditor must explain the change.\n\n**An other-matter paragraph on the earlier qualified opinion and the change.** This is the answer. The paragraph gives the date of the earlier report, the type of opinion expressed (qualified), the substantive reasons for it (the auditor could not obtain sufficient appropriate evidence about the equity method investment), and states that the updated opinion on Year 1 differs from the earlier one.\n\n**An emphasis-of-matter paragraph about the Year 1 investment balance.** An emphasis-of-matter paragraph points to a matter presented or disclosed in the financial statements. Nothing in Grizzly's statements was restated or changed; the investee's audited statements support the original carrying amount. What changed is the auditor's opinion, a matter about the audit and the report, which belongs in an other-matter paragraph.\n\n**The qualified opinion on Year 1, repeated as it was originally issued.** A continuing auditor updates its opinion on the prior period in light of what it learned in the current audit. The missing evidence is now available, so repeating a qualification the auditor no longer holds would mislead readers.",
       "followups": [
         "What if Grizzly had restated Year 1 instead?",
         "When does a continuing auditor use an emphasis-of-matter paragraph?",
         "Would the answer change if a predecessor audited Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01062.mcq-concept.v2",
+      "id": "MCQ-AUD-01062.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A continuing auditor **updates** the prior-year opinion for what it learns.\n\n| Situation | What the auditor does |\n|---|---|\n| Nothing has changed | Expresses the same opinion on the prior period |\n| The prior period was restated to correct a material misstatement | Expresses an opinion on the restated prior period, with an emphasis-of-matter paragraph about the restatement |\n| The opinion on the prior period now differs from the one originally issued | Expresses the new opinion and adds an other-matter paragraph giving the date and type of the earlier opinion, the substantive reasons for it, and that the updated opinion differs |\n\nGrizzly is the third case: The investee's audited statements now support the carrying amount, so an other-matter paragraph explains why the Year 1 opinion is now unmodified. See [The Continuing Auditor Updates the Prior-Period Opinion](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-continuing-auditor-updates-the-prior-period-opinion).",
+      "text": "This question tests how a continuing auditor reports on the prior period in comparative statements.\n\nWhen the same auditor audited both years presented, the current report expresses an opinion on both. The auditor does not simply repeat last year's opinion: it **updates** the opinion on the prior period, taking into account what it learned in the current audit. What the report says about the prior period depends on what changed:\n\n| Situation | What the auditor does |\n|---|---|\n| Nothing has changed | Expresses the same opinion on the prior period |\n| The prior period was restated to correct a material misstatement | Expresses an opinion on the restated prior period, with an emphasis-of-matter paragraph about the restatement |\n| The opinion on the prior period now differs from the one originally issued | Expresses the new opinion and adds an other-matter paragraph giving the date and type of the earlier opinion, the substantive reasons for it, and that the updated opinion differs |\n\nGrizzly is in the third row. Last year, Honeycomb & Hollow qualified its opinion on Year 1 because it could not obtain sufficient appropriate evidence about the equity method investment. The investee's audited Year 1 statements now support Grizzly's carrying amount, so the updated opinion on Year 1 is unmodified. That differs from the opinion originally issued, so the report adds an other-matter paragraph explaining the earlier qualification and the change. No restatement occurred, so there is nothing for an emphasis-of-matter paragraph to point to. See [The Continuing Auditor Updates the Prior-Period Opinion](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-continuing-auditor-updates-the-prior-period-opinion).",
       "followups": [
         "What if the investee's statements showed the balance was wrong?",
         "Does the Year 2 opinion on Grizzly stay unmodified?",
         "What goes in the other-matter paragraph, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01062.mcq-explain-choices": 2,
-    "MCQ-AUD-01062.mcq-concept": 2,
+    "MCQ-AUD-01062.mcq-explain-choices": 3,
+    "MCQ-AUD-01062.mcq-concept": 3,
     "MCQ-AUD-01062.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00759.mcq-concept.v2",
+      "id": "MCQ-BAR-00759.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A finance lease is treated like buying the right to use the machine with borrowed money. It produces two expenses:\n\n- **Interest:** the rate times the liability's balance at the start of the period.\n- **Amortization:** the right-of-use asset, straight-line over the lease term. If ownership transfers or a purchase option is reasonably certain to be exercised, use the asset's useful life.\n\nThe lease term includes renewals reasonably certain to be exercised. So Grizzly uses eight years, and neither exception applies.\n\nSee [Example: Bear Co. Leases a Milling Machine](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-leases-a-milling-machine).",
+      "text": "This question tests how a lessee reports a finance lease after commencement, and over what period it amortizes the right-of-use asset.\n\nThe idea: a finance lease is treated like buying the right to use the machine with borrowed money. The borrowing produces interest expense, and the right of use is used up over the time Grizzly will have it, producing amortization.\n\nThe rules:\n\n- Interest is the rate times the lease liability's balance at the start of the period; the rest of the payment reduces the liability.\n- The right-of-use asset is amortized straight-line over the lease term when ownership does not transfer and there is no purchase option the lessee is reasonably certain to exercise. When one of those applies, it is amortized over the asset's useful life instead.\n- The lease term includes renewal periods the lessee is reasonably certain to exercise.\n\n| Year 1 expense | Calculation | Amount |\n|---|---|--:|\n| Interest | $400,000 × 7% | $28,000 |\n| Amortization | $400,000 ÷ 8 | 50,000 |\n| Total | | $78,000 |\n\n```journal\nDec 31, Year 1\nDr. Interest Expense[x] 28,000\nDr. Lease Liability[l] 38,987\nCr. Cash[a] 66,987\n```\n\n```journal\nDec 31, Year 1\nDr. Amortization Expense (Right-of-Use Asset)[x] 50,000\nCr. Right-of-Use Asset[a] 50,000\n```\n\nTotal expense is $78,000. See [Example: Bear Co. Leases a Milling Machine](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-leases-a-milling-machine).",
       "followups": [
         "How would an operating lease report the same payments?",
         "Why is the renewal part of the lease term?",
         "What if Grizzly had a reasonably certain purchase option?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00759.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00759.mcq-explain-choices": 1,
-    "MCQ-BAR-00759.mcq-concept": 2,
+    "MCQ-BAR-00759.mcq-concept": 3,
     "MCQ-BAR-00759.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00020.mcq-concept.v3",
+      "id": "MCQ-REG-00020.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The §6694 penalties reach only tax return preparers. Section 6701 reaches anyone who knowingly helps produce a false tax document.\n\n| | §6694 penalties | §6701 penalty |\n|---|---|---|\n| Who | Tax return preparers only | Anyone who helps prepare a return or other document |\n| What triggers it | An unreasonable position, or willful or reckless conduct | Knowing the document will be used to understate tax |\n| Amount | Unreasonable: greater of $1,000 or 50% of the preparer's income from the return. Willful or reckless: greater of $5,000 or 75% | $1,000 per document; $10,000 if it relates to a corporation's tax |\n\nSomeone who prepares a return for a regular employer is not a tax return preparer. So Lee, Polar's bookkeeper, is outside §6694 but inside §6701, and the higher amount applies because Polar is a corporation. See [Other Penalties](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#other-penalties).",
+      "text": "This question tests the penalty for aiding and abetting an understatement, and how it differs from the preparer penalties.\n\nIn plain English, the preparer penalties in §6694 reach only tax return preparers, people who prepare a return for compensation. But the tax system also needs a way to reach anyone else who knowingly helps produce a false document, such as an employee preparing the employer's return. Section 6701 does that.\n\n| | §6694 penalties | §6701 penalty |\n|---|---|---|\n| Who | Tax return preparers only | Anyone who helps prepare a return or other document |\n| What triggers it | An understatement from an unreasonable position, or willful or reckless conduct | Knowing the document will be used to understate tax |\n| Amount | Greater of $1,000 or 50% of the preparer's income from the return, or of $5,000 or 75% | $1,000 per document; $10,000 if it relates to a corporation's tax |\n\nA person who prepares a return for a regular employer is excluded from the definition of a tax return preparer. Lee is Polar's salaried bookkeeper and prepares its return as part of her job, so §6694 does not apply to her. But she added fictitious expenses knowing the return would understate Polar's tax, which is exactly what §6701 covers. Polar is a corporation, so the penalty for the one return is $10,000. See [Other Penalties](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#other-penalties).",
       "followups": [
         "Who else is excluded from being a tax return preparer?",
         "Do the §6695 penalties apply to Lee?",
         "What penalty applies for disclosing return information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00020.mcq-steps.v3",
+      "id": "MCQ-REG-00020.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Check whether Lee is a tax return preparer.** She prepared the return for her regular employer, so she is not, and §6694 does not apply.\n2. **Check whether §6701 reaches her.** It applies to anyone who helps prepare a document knowing it will be used to understate tax. Lee did.\n3. **Pick the rate.** The return relates to a corporation's tax, so the penalty is $10,000 per document, not $1,000.\n4. **Count the documents.** One return: 1 × $10,000 = **$10,000**.",
+      "text": "1. **Check whether Lee is a tax return preparer.** She prepared the return for her regular employer, Polar, which the definition excludes. So the §6694 penalties, including the $5,000 minimum under §6694(b), do not apply.\n2. **Check whether §6701 reaches her.** Section 6701 applies to anyone who helps prepare a return or other document knowing it will be used to understate tax. Lee added the fictitious expenses knowing the return would understate Polar's income tax, so it applies.\n3. **Pick the rate.** The document relates to the tax of Polar, a corporation, so the penalty is $10,000 per document rather than $1,000.\n4. **Count the documents.** One return: 1 × $10,000 = $10,000.\n\nOn the exam, when a stem goes out of its way to show that someone is not a tax return preparer, check whether §6701, which reaches anyone, still applies.",
       "followups": [
         "What if Lee had prepared three false corporate returns?",
         "What if Lee were an outside paid preparer instead?",
         "Would the penalty be $1,000 for the owner's personal return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00020.mcq-explain-choices": 2,
-    "MCQ-REG-00020.mcq-concept": 3,
-    "MCQ-REG-00020.mcq-steps": 3
+    "MCQ-REG-00020.mcq-concept": 4,
+    "MCQ-REG-00020.mcq-steps": 4
   }
 }

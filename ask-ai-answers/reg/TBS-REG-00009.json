@@ -3,45 +3,45 @@
   "hash": "1748d7ded224",
   "answers": [
     {
-      "id": "TBS-REG-00009.tbs-concept.v2",
+      "id": "TBS-REG-00009.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A depreciation review checks each asset's convention, elections, and eligibility before the arithmetic.\n\n- **Mid-quarter.** It applies when more than 40% of the year's additions, other than buildings, go into service in the last quarter. Basis is measured after Section 179, before bonus.\n- **Same-year disposals.** They get no depreciation and do not count in that test.\n- **Year of sale.** An older asset keeps its convention. Under the half-year convention, it gets half of that year's depreciation.\n- **Bonus.** It covers property with a recovery period of 20 years or less. An election out covers a whole property class.\n- **Related parties.** Property bought from a parent gets neither Section 179 nor bonus.\n\nSettle the convention first, since the rates depend on it. See [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
+      "text": "Tax software computes correctly from whatever it is given, so the mistakes that survive in a depreciation schedule are wrong inputs. A review tests the facts behind each asset, not the multiplication. The order matters, because an early error, such as the wrong convention, carries into every line that depends on it.\n\n- **Convention.** The mid-quarter convention replaces the half-year convention when more than 40% of the year's additions, other than buildings, go into service in the last quarter. Measure their basis after Section 179 but before bonus depreciation, and leave out assets sold in the same year.\n- **Bonus depreciation.** It applies automatically to property with a recovery period of 20 years or less. An election out covers a whole class of property, such as all 7-year assets, and no other class.\n- **Section 179.** It is chosen asset by asset, and the asset must have been purchased. Property bought from a spouse, a parent, or a child does not count as purchased. Used property has to meet the same test for bonus depreciation.\n- **Year of sale.** An asset from an earlier year keeps the convention it went into service under. The half-year convention allows half of a full year's depreciation in the year of sale. An asset bought and sold in the same year gets none.\n\nFor Teresa's schedule, check four facts about each asset: the quarter it went into service, its class, who sold it to her, and whether she still owns it. Settle the convention before any amount, since the rates depend on it. See [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
       "followups": [
-        "Why is the 40% test measured before bonus depreciation?",
-        "How is depreciation figured in the year of sale?",
-        "What counts as a related party purchase?"
+        "How do I fix depreciation that was wrong in earlier years?",
+        "How does the mid-quarter convention treat a sale?",
+        "What income counts toward the Section 179 business limit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00009.tbs-steps.v2",
+      "id": "TBS-REG-00009.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Convention (C2).** Count the year's additions at basis after Section 179: mowers $20,000, pickup $36,000, loader $80,000, and paving $90,000, or $226,000. Leave out the trailer, which was bought and sold in 2026. The loader and paving, $170,000 or 75.2%, went into service in the fourth quarter. That exceeds 40%, so choose Mid-quarter.\n2. **Excavator (C3).** It keeps the half-year convention from 2024. Use the third-year rate, and take half because she sold it this year: $52,000 × 17.49% × 50% = $4,547.\n3. **Mowers (C4).** She elected out of bonus for 7-year property. Apply the first-quarter rate to the $20,000 left after Section 179: $20,000 × 25% = $5,000.\n4. **Pickup (C5).** She bought it from her father, a related party, so it gets no Section 179 or bonus. Regular MACRS applies at the second-quarter rate: $36,000 × 25% = $9,000.\n5. **Trailer (C6).** Property placed in service and sold in the same year gets no depreciation, not even bonus. Enter 0.\n6. **Loader (C7).** She elected out of bonus for 7-year property, so use the fourth-quarter rate: $80,000 × 3.57% = $2,856.\n7. **Paving (C8).** It is a 15-year land improvement, which the election does not cover. Take 100% bonus: $90,000.\n8. **Section 179 (C9).** Only the mowers qualify, because the pickup came from a related party. Enter their $40,000 election.",
+      "text": "1. **Convention (C2).** Use basis after Section 179. The mowers count at $60,000 - $40,000 = $20,000, the pickup at $36,000 (step 4 shows why), the loader at $80,000, and the paving at $90,000, for $226,000 in all. The trailer is left out, because it was bought and sold in 2026. The loader and the paving went into service in the last quarter: $170,000 ÷ $226,000 × 100 = 75.2%. That is more than 40%, so choose **Mid-quarter**.\n2. **Excavator (C3).** It keeps the half-year convention from 2024, whatever this year's additions use. 2026 is its third year: $52,000 × 17.49% = $9,094.80. She sold it in August, so she gets half: $9,094.80 × 50% = **$4,547**. The draft took the full year.\n3. **Riding mowers (C4).** Teresa elected out of bonus depreciation for 7-year property. Apply the mid-quarter rate for the first quarter to what is left after Section 179: $20,000 × 25.00% = **$5,000**. The draft used the half-year rate of 14.29%.\n4. **Pickup truck (C5).** The meeting notes say that she bought it from her father. Property from a parent gets neither Section 179 nor bonus depreciation, only regular MACRS at the second-quarter rate for 5-year property: $36,000 × 25.00% = **$9,000**. At 8,200 pounds, it is too heavy for the caps on passenger automobiles.\n5. **Equipment trailer (C6).** She bought it in February and sold it in October, so it gets no depreciation of any kind: **$0**. Its $12,000 cost is used to figure gain or loss on the sale instead.\n6. **Skid-steer loader (C7).** The draft took bonus depreciation, but this is 7-year property and she elected out for the whole class. Use the fourth-quarter rate: $80,000 × 3.57% = **$2,856**.\n7. **Yard paving (C8).** A land improvement is 15-year property, which her election does not cover. It was acquired after January 19, 2025, and she wants bonus depreciation wherever it is available, so the whole cost is deducted: **$90,000**. The draft missed it and used a half-year rate.\n8. **Total Section 179 (C9).** Only the mowers remain, because the pickup was not eligible: $76,000 - $36,000 = **$40,000**.",
       "followups": [
-        "What happens to the trailer's $12,000 cost?",
-        "What if the pickup had come from an unrelated seller?",
-        "Could Teresa have claimed Section 179 on the loader?"
+        "What if Teresa had bought the pickup from her brother?",
+        "What if the loader had gone into service in September?",
+        "Can Teresa change a Section 179 election after filing?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00009.tbs-exhibits.v1",
+      "id": "TBS-REG-00009.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Depreciation Schedule.** This gives each asset's date, cost, and class, and the draft figures you are checking. Use it as your starting list, but test the draft's convention and each deduction against the other two exhibits.\n\n**Notes from Client Meeting.** This decides almost every row. Check each asset for when it went into service, any sale, who sold it to Teresa, and her bonus and Section 179 choices. The business-income and dollar limits do not restrict anything.\n\n**MACRS Rates (Excerpt).** Pick the rate by the convention, the class, the recovery year, and for mid-quarter the quarter placed in service. Note that rates apply after Section 179 and bonus.",
+      "text": "**Draft Depreciation Schedule.** This is the document under review, so treat its dates, costs, and classes as claims to check and its deductions as answers to test.\n\n- **Placed-in-service dates and costs.** You need them for the 40% test. Before you add anything up, decide which assets count and at what basis.\n- **The Section 179 and Bonus columns.** For each entry, look for a fact in the notes that allows it or rules it out. Ask the same question of a zero.\n- **The line below the table.** The draft names one convention for all of the 2026 additions. Test it first.\n\n**Notes from Client Meeting.** Almost every correction comes from here.\n\n- **Limits.** The first bullet tells you that neither Section 179 limit restricts anything, so you can leave them alone.\n- **Excavator.** Two facts matter: the convention used in 2024 and the month it was sold.\n- **Elections.** Note exactly which class the election out of bonus depreciation covers. Then compare it with the class of each addition.\n- **Pickup.** Look at who sold it to Teresa. Its weight and the mileage log answer two other questions a reviewer would ask about a vehicle.\n- **Trailer.** Compare the month she bought it with the month she sold it.\n- **Loader and paving.** Note the month of each and what kind of property it is.\n- **The last bullet.** It confirms when the property was acquired and that nothing is missing from your 40% test.\n\n**MACRS Rates (Excerpt).** Use this last. To pick a rate you need the convention, the recovery year, the class, and, under the mid-quarter convention, the quarter the asset went into service. One row is for recovery year 3, so check which asset is that old. The note says what basis the rates apply to.",
       "followups": [
-        "When does the mid-quarter convention apply?",
-        "Which property can take bonus depreciation?",
-        "What does an election out of bonus cover?"
+        "When is an asset treated as placed in service?",
+        "Does an idle machine still get depreciation?",
+        "How is off-the-shelf software depreciated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00009.tbs-concept": 2,
-    "TBS-REG-00009.tbs-steps": 2,
-    "TBS-REG-00009.tbs-exhibits": 1
+    "TBS-REG-00009.tbs-concept": 3,
+    "TBS-REG-00009.tbs-steps": 3,
+    "TBS-REG-00009.tbs-exhibits": 2
   }
 }

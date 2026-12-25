@@ -3,33 +3,33 @@
   "hash": "bbccdc2f9eed",
   "answers": [
     {
-      "id": "MCQ-FAR-00826.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00826.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Within four business days after May 6.\" The clock starts when Polar determines the incident is material, not when it discovers it.\n\n**Within four business days after April 20.** This starts at discovery. Polar first assesses materiality, without unreasonable delay.\n\n**In the 10-Q for the quarter ending June 30.** A material cybersecurity incident triggers a Form 8-K. It cannot wait for the next periodic report.\n\n**Within four business days after May 6.** This is the answer: May 6 is when management concluded the incident was material.\n\n**In the cybersecurity item of its next 10-K.** That item describes how the company manages and oversees cybersecurity risk. It is not where a specific incident is first reported.",
+      "text": "The answer is \"Within four business days after May 6.\" Under Item 1.05 of Form 8-K, the clock for a material cybersecurity incident starts when the company determines that the incident is material, not when it discovers the incident.\n\n**Within four business days after April 20.** This starts the clock at discovery. Polar must first assess whether the incident is material, and it must do so without unreasonable delay. The four business days run from the conclusion that it is material, May 6.\n\n**In the 10-Q for the quarter ending June 30.** This waits for the next periodic report. A material cybersecurity incident is a triggering event for Form 8-K, which exists so that investors do not have to wait for the next 10-Q or 10-K.\n\n**Within four business days after May 6.** This is the answer. Polar's management investigated without unreasonable delay and concluded on May 6, Year 2, that the incident was material, so its 8-K is due four business days after that date.\n\n**In the cybersecurity item of its next 10-K.** The 10-K's cybersecurity section describes the company's processes for managing cybersecurity risk and the roles of the board and management in overseeing it. It is not where a specific material incident is first reported; that goes on Form 8-K.\n\nThe June 30 quarter-end is there to distract. The 8-K deadline runs from the event, here the materiality determination, whatever the date of the next periodic report.",
       "followups": [
         "What if management took months to assess materiality?",
         "What else does the 10-K say about cybersecurity?",
         "What other events require a Form 8-K?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00826.mcq-concept.v2",
+      "id": "MCQ-FAR-00826.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 8-K is the current report. It tells investors about material events between the 10-Q and 10-K, generally within **four business days**.\n\nA material cybersecurity incident is one such event, under Item 1.05. The trigger is the company's **determination that the incident is material**, not its discovery. The company must make that determination without unreasonable delay.\n\nSo Polar's four days start May 6, not April 20. The June 30 quarter-end has no effect. See [Form 8-K (Current Report)](/far/specialized-reporting/public-company-reporting#form-8-k-current-report).",
+      "text": "This question tests how Form 8-K handles a material cybersecurity incident.\n\n**The 8-K in plain English.** Form 8-K is the current report. It tells investors about material events as they happen, between the quarterly 10-Q and the annual 10-K, so they do not have to wait months to learn of them. It must generally be filed within **four business days** of the triggering event.\n\n**The cybersecurity rule.** Item 1.05 of Form 8-K makes a material cybersecurity incident a triggering event, with one twist: the triggering event is the company's **determination that the incident is material**, not its discovery. The company must make that determination without unreasonable delay after discovering the incident, then file within four business days.\n\n| Date | Event | Effect |\n|---|---|---|\n| April 20, Year 2 | Staff discover the ransomware attack | Polar must assess materiality without unreasonable delay |\n| May 6, Year 2 | Management concludes the incident is material | The four business days begin |\n\n**Two places cybersecurity appears.** The 8-K reports a specific material incident. The 10-K has a cybersecurity section that describes the company's processes for managing cybersecurity risk and the board's and management's oversight. One is event-driven, the other annual.\n\nSo Polar files its 8-K within four business days after May 6. See [Form 8-K (Current Report)](/far/specialized-reporting/public-company-reporting#form-8-k-current-report).",
       "followups": [
         "Does an 8-K for an incident include financial statements?",
         "Does every cybersecurity incident require an 8-K?",
         "How soon must most other 8-K events be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00826.mcq-explain-choices": 2,
-    "MCQ-FAR-00826.mcq-concept": 2,
+    "MCQ-FAR-00826.mcq-explain-choices": 3,
+    "MCQ-FAR-00826.mcq-concept": 3,
     "MCQ-FAR-00826.mcq-remember": 1
   }
 }

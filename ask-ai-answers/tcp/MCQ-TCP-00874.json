@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00874.mcq-steps.v1",
+      "id": "MCQ-TCP-00874.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Taxable part of the conversion.** Ainsley has no basis, so all $10,000 is ordinary income.\n2. **New MAGI.** $145,000 + $10,000 = $155,000.\n3. **Excess over the threshold.** $155,000 - $150,000 = $5,000. The first $5,000 of the conversion stays below the phase-out.\n4. **Lost senior deduction.** 6% × $5,000 = $300, leaving Ainsley $5,700.\n5. **Added taxable income.** $10,000 + $300 = $10,300.\n6. **Added tax.** 22% × $10,300 = $2,266.\n\nThe conversion adds $2,266. On the exam, measure a phase-out only on the MAGI above its threshold, and add the lost deduction to taxable income.",
+      "text": "1. **Direct effect.** Ainsley has no basis in the IRA, so all $10,000 is ordinary income.\n2. **Effect on MAGI.** The conversion also raises the figure that the senior deduction depends on: $145,000 + $10,000 = $155,000.\n3. **Part over the threshold.** $155,000 - $150,000 = $5,000. The first $5,000 of the conversion only fills the room below $150,000 and costs no deduction.\n4. **Lost deduction.** 6% × $5,000 = $300, so the senior deduction falls from $6,000 to $5,700.\n5. **Added taxable income.** A smaller deduction is taxed like more income: $10,000 + $300 = $10,300.\n6. **Added tax.** 22% × $10,300 = **$2,266**. Corey is under 65 and has no senior deduction to lose.\n\nThe most common slip is to use the bracket alone, which gives $2,200. Applying the 6% to the whole $10,000 gives $2,332. Treating the $6,000 as lost once MAGI passes $150,000 gives $3,520.",
       "followups": [
         "What if MAGI started at $160,000 instead?",
         "How much would a $5,000 conversion add?",
-        "Does the conversion change Corey's deductions?"
+        "What if Corey were 65 too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00874.mcq-explain-choices": 1,
     "MCQ-TCP-00874.mcq-concept": 1,
-    "MCQ-TCP-00874.mcq-steps": 1
+    "MCQ-TCP-00874.mcq-steps": 2
   }
 }

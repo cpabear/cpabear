@@ -3,33 +3,33 @@
   "hash": "6da7edcf6dcc",
   "answers": [
     {
-      "id": "MCQ-AUD-01202.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01202.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to make the peer review report publicly available. GAGAS requires an external audit organization, such as a CPA firm, to make its most recent report public, usually on a website.\n\n**Make the peer review report publicly available.** This is the answer. The rule applies whether or not anyone asks for the report, and whatever its rating.\n\n**Post both the report and the letter on its website.** The separate letter of findings and recommendations does not have to be made public. Only the report does.\n\n**Give the report only to clients that request it.** A firm seeking a GAGAS contract must give the report to the contracting party when asked. That duty is in addition to making it public, not instead of it.\n\n**Send the report only to its own management committee.** This resembles the rule for an internal audit organization, which gives its report to those charged with governance. A CPA firm is external.",
+      "text": "The answer is to make the peer review report publicly available. GAGAS requires an external audit organization, such as a CPA firm, to make its most recent peer review report public, usually by posting it on a website.\n\n**Make the peer review report publicly available.** This is the answer. Honeycomb & Hollow is a CPA firm, so it is an external audit organization, and the public-availability rule applies whether or not anyone has asked for the report.\n\n**Post both the report and the letter on its website.** The separate letter detailing findings and recommendations does not have to be made public. Only the peer review report does.\n\n**Give the report only to clients that request it.** A firm seeking a contract for GAGAS work must give the contracting party its most recent peer review report, and any later ones received during the contract, when asked. But that duty is in addition to making the report public, not instead of it. Bear City can have the report whenever it asks.\n\n**Send the report only to its own management committee.** Giving the report to those charged with governance is the rule for an internal audit organization, one that is part of the entity it audits. A CPA firm is an external audit organization, so its report goes public.\n\nThe pass with deficiencies rating is there to distract. The disclosure rules are the same whatever the rating.",
       "followups": [
         "What does a pass with deficiencies rating mean?",
         "How often must a GAGAS audit organization have a peer review?",
         "What must auditors request when using another firm's work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01202.mcq-concept.v2",
+      "id": "MCQ-AUD-01202.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GAGAS wants the public and those who hire auditors to be able to judge an audit organization's quality. Every GAGAS audit organization must obtain an external peer review at least once every three years.\n\n| Who | What happens to the report |\n|---|---|\n| External audit organization, such as a CPA firm | Makes its most recent report publicly available, usually on a website |\n| Internal audit organization | Gives its report to those charged with governance |\n\nThe separate letter of findings and recommendations does not have to be public, and the rating does not change the rule. So Honeycomb & Hollow must publish the report even though Bear City has not asked. See [Peer Review Ratings and Reports](/aud/attestation-and-review-engagements/governmental-auditing#peer-review-ratings-and-reports).",
+      "text": "This question tests who must see a GAGAS peer review report. Because GAGAS audits serve the public, GAGAS wants the public, and the governments hiring auditors, to be able to judge an audit organization's quality. So it sets rules for where the peer review report goes, not just for how the review is done.\n\nEvery GAGAS audit organization must obtain an external peer review at least once every three years. Then:\n\n| Who | What happens to the report |\n|---|---|\n| External audit organization, such as a CPA firm | Makes its most recent report publicly available, usually on a website |\n| Internal audit organization | Gives its report to those charged with governance |\n| Firm seeking a contract for GAGAS work | Gives the contracting party its most recent report, and later ones during the contract, when asked |\n| Auditors using another audit organization's work | Request that organization's most recent report |\n\nA separate letter detailing findings and recommendations does not have to be made public; only the report does. The rating, whether pass, pass with deficiencies, or fail, does not change any of these rules.\n\nHoneycomb & Hollow is a CPA firm, so it must make its peer review report publicly available, whether or not Bear City asks. The letter can stay private, and Bear City can get the report on request at any time. See [Peer Review Ratings and Reports](/aud/attestation-and-review-engagements/governmental-auditing#peer-review-ratings-and-reports).",
       "followups": [
         "What makes a peer review rating a fail?",
         "Must the firm also give Bear City later reports?",
         "How did the 2024 revision change quality management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01202.mcq-explain-choices": 2,
-    "MCQ-AUD-01202.mcq-concept": 2,
+    "MCQ-AUD-01202.mcq-explain-choices": 3,
+    "MCQ-AUD-01202.mcq-concept": 3,
     "MCQ-AUD-01202.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00463.mcq-steps.v1",
+      "id": "MCQ-REG-00463.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the basic amount.** Joint return: $32,200.\n2. **Count the conditions, spouse by spouse.** Ken: 65 or older, 1. Lia: 65 or older and blind, 2. Total: 3.\n3. **Use the married rate.** They are married filing jointly, so $1,650 per condition, not the $2,050 unmarried rate.\n4. **Compute the additional amount.** 3 × $1,650 = $4,950.\n5. **Add.** $32,200 + $4,950 = $37,150.\n\nThe answer is $37,150. On the exam, make a small grid of spouses and conditions and count the boxes; it keeps you from missing a spouse who is both 65 and blind.",
+      "text": "1. **Basic amount.** Ken and Lia file jointly, so they start with $32,200.\n2. **Ken's conditions.** The law adds an extra amount for being 65 or older and another for being blind. Ken is 67, so he has one.\n3. **Lia's conditions.** Age and blindness count separately, even for one person. Lia is 66 and legally blind, so she has two.\n4. **Rate.** Married taxpayers use $1,650 for each condition. The $2,050 stays out, because it is for unmarried taxpayers.\n5. **Additional amount.** Three conditions in all: 3 × $1,650 = $4,950.\n6. **Standard deduction.** $32,200 + $4,950 = **$37,150**. The senior deduction for 2025 through 2028 is a separate deduction and is not part of this amount.\n\nThe most common slip is to give each spouse one additional amount and overlook Lia's blindness, which gives $35,500. Another is to add one amount for the whole return, which gives $33,850. Count conditions, not people and not returns.",
       "followups": [
         "What if only Ken were 65 or older?",
         "What would their standard deduction be for 2027?",
         "Does blindness alone qualify for the additional amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00463.mcq-explain-choices": 1,
     "MCQ-REG-00463.mcq-concept": 1,
-    "MCQ-REG-00463.mcq-steps": 1
+    "MCQ-REG-00463.mcq-steps": 2
   }
 }

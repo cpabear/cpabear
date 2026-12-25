@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01088.mcq-steps.v1",
+      "id": "MCQ-FAR-01088.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the holding gain or loss.** Unrealized holding losses arose during the year: -$8,000 before tax.\n2. **Find the reclassification.** The $6,000 realized gain is now in net income, so it comes out of OCI: -$6,000.\n3. **Total OCI before tax.** -$8,000 - $6,000 = -$14,000.\n4. **Apply the tax.** -$14,000 × (1 - 25%) = -$10,500.\n5. **Add to net income.** $400,000 - $10,500 = $389,500.\n6. **Set aside the extra fact.** The $20,000 beginning AOCI balance is not needed.\n\nComprehensive income is $389,500. On the exam, treat a realized gain as a subtraction from OCI and tax every OCI line before you total.",
+      "text": "1. **What to find.** Comprehensive income is net income plus the year's other comprehensive income (OCI), so work out OCI first.\n2. **Holding loss.** The $8,000 loss is unrealized, so it bypasses net income and goes in OCI.\n3. **Reclassification.** The $6,000 gain passed through OCI before Year 2 and is now in net income as well. Take it out of OCI, or it would count twice in comprehensive income.\n4. **OCI.** Both items reduce it: $8,000 + $6,000 = $14,000 before tax. OCI is reported net of tax: $14,000 × (1 - 25%) = $10,500 loss.\n5. **Comprehensive income.** $400,000 - $10,500 = **$389,500**.\n6. **Beginning balance.** The $20,000 stays out, because it built up in earlier years.\n\nThe most common slip is to leave out the reclassification, which gives $394,000. Adding it because it is a gain gives $398,500. Forgetting the tax on OCI gives $386,000.",
       "followups": [
         "What would OCI be if the sale produced a loss?",
         "How would Panda's AOCI roll forward for Year 2?",
         "How does the tax on OCI affect deferred taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01088.mcq-explain-choices": 1,
     "MCQ-FAR-01088.mcq-concept": 1,
-    "MCQ-FAR-01088.mcq-steps": 1
+    "MCQ-FAR-01088.mcq-steps": 2
   }
 }

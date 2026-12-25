@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00559.mcq-concept.v2",
+      "id": "MCQ-AUD-00559.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each category of analytics answers a different question:\n\n| Category | Question | Looks |\n|---|---|---|\n| Descriptive | What happened? | Back |\n| Diagnostic | Why did it happen? | Back |\n| Predictive | What is likely to happen? | Forward |\n| Prescriptive | What should we do about it? | Forward |\n\nA refund liability estimates refunds still to come on goods not yet returned. With a 90-day window, recent sales can come back after year-end. Forecasting those returns from past patterns is predictive. The historical data may make descriptive tempting, but the output is a forecast. The auditor compares it with Panda's recorded liability.\n\nSee [Four Categories of Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics).",
+      "text": "This question tests the four categories of data analytics, applied to an accounting estimate.\n\nThe idea: each category answers a different question, and two of them look back while two look forward.\n\n| Category | Question | Looks |\n|---|---|---|\n| Descriptive | What happened? | Back |\n| Diagnostic | Why did it happen? | Back |\n| Predictive | What is likely to happen? | Forward |\n| Prescriptive | What should we do about it? | Forward |\n\nA refund liability is an estimate of something still to come: the refunds Panda will owe on goods customers have not yet returned. With a 90-day return window, units sold in the last 90 days of Year 2 can still come back after year-end. To test the estimate, the auditor builds its own forecast from three years of sales and return data. Using past patterns to estimate a future outcome is predictive analytics, like the chapter's example of modeling expected bad debts from historical collections and the current aging.\n\nHistorical data appear in the procedure, which is why descriptive is tempting, but the output is a forecast, not a summary. Nothing in the procedure explains a past event (diagnostic) or chooses a course of action (prescriptive).\n\nThe auditor then compares its estimate with Panda's recorded refund liability, as it would any expectation. See [Four Categories of Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics).",
       "followups": [
         "Which category would explain a spike in last year's returns?",
         "Why does the auditor build its own estimate here?",
         "Is a predictive model a kind of substantive analytical procedure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00559.mcq-explain-choices": 1,
-    "MCQ-AUD-00559.mcq-concept": 2,
+    "MCQ-AUD-00559.mcq-concept": 3,
     "MCQ-AUD-00559.mcq-remember": 1
   }
 }

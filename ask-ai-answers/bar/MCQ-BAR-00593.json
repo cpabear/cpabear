@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00593.mcq-concept.v2",
+      "id": "MCQ-BAR-00593.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Who owns the results decides the treatment:\n\n| Arrangement | Results owned by | Bear reports |\n|---|---|---|\n| University researches Bear's project | Bear | R&D expense (contract services) |\n| Bear researches for Polar | Polar | Cost of contract services, matched with contract revenue |\n\nSo the university's fees are Bear's R&D, but the $200,000 spent for Polar is not. It goes against Polar's fee. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
+      "text": "This question tests the two directions contract research can run, and why ownership of the results decides each one.\n\nThe idea: R&D expense measures a company's investment in its own future products and processes. When Bear pays a university to research Bear's project, the knowledge belongs to Bear, so it is Bear's R&D, even though Bear's staff did not do the work. When Bear does research that Polar owns, the knowledge belongs to Polar, so for Bear it is a service sold for a fee.\n\nThe rule:\n\n| Arrangement | Who owns the results | Bear reports |\n|---|---|---|\n| University researches Bear's project | Bear | R&D expense (contract services) |\n| Bear researches for Polar | Polar | Cost of contract services, matched with the contract revenue |\n\nR&D expense includes contract services that outside parties perform for the entity's own R&D. Work a company performs under contract for another party that owns the results is not its R&D; its costs are matched with the contract revenue under the revenue guidance.\n\nFor Bear, R&D expense is $400,000 + $150,000 = $550,000. The $200,000 spent on Polar's research is cost of contract services, matched against the $250,000 fee. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
       "followups": [
         "Does Polar's fee reduce Bear's R&D expense?",
         "How does a funding arrangement differ from this contract?",
         "Would equipment bought only for the Polar work be R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00593.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00593.mcq-explain-choices": 1,
-    "MCQ-BAR-00593.mcq-concept": 2,
+    "MCQ-BAR-00593.mcq-concept": 3,
     "MCQ-BAR-00593.mcq-steps": 1
   }
 }

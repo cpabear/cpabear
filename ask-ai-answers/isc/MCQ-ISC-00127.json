@@ -3,33 +3,33 @@
   "hash": "da6a11d986d4",
   "answers": [
     {
-      "id": "MCQ-ISC-00127.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00127.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the contract is kept until the legal hold is released. Once litigation is pending or reasonably anticipated, the duty to preserve suspends scheduled deletion.\n\n**It is kept until the legal hold is released.** This is the answer. The hold covers this customer's records, so the monthly job must skip the contract. Deleting it could bring court sanctions, even though it was on schedule.\n\n**It is deleted in April, as the retention schedule requires.** The schedule covers routine destruction. A legal hold overrides it.\n\n**It is deleted in April unless a court orders it kept.** No court order is needed. The company's own hold applies.\n\n**It is kept for seven more years under a new retention period.** A hold only suspends destruction. When released, the normal schedule applies, and the overdue contract can be destroyed.",
+      "text": "The answer is that the contract is kept until the legal hold is released. A retention schedule governs routine destruction, but once litigation is pending or reasonably anticipated, Polar must preserve the relevant records, and the general counsel's hold suspends the scheduled deletion of the data it covers.\n\n**It is kept until the legal hold is released.** This is the answer. The lawsuit was filed in March, the hold covers the former customer's records, and the contract is one of them. The monthly deletion job must skip it in April, and for as long as the hold lasts. Deleting it on schedule could bring court sanctions for destroying evidence, even though the deletion followed the normal schedule.\n\n**It is deleted in April, as the retention schedule requires.** The schedule says when data is destroyed in the ordinary course. A legal hold overrides it for the data it covers while the lawsuit is pending.\n\n**It is deleted in April unless a court orders it kept.** This waits for the wrong trigger. The duty to preserve arises when litigation is pending or reasonably anticipated, and the company's own hold puts it into effect. No court order is needed.\n\n**It is kept for seven more years under a new retention period.** A hold suspends destruction only while it lasts; it does not start a new retention period. Once the hold is released, the normal schedule applies again, and the contract, by then past its destruction date, can be destroyed.\n\nThe \"six years and eleven months\" sets up the timing: the hold arrives one month before the schedule would have deleted the contract.",
       "followups": [
         "Could a government investigation trigger a hold too?",
         "Who issues the hold notice, and what does it name?",
         "What happens to the contract once the case ends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00127.mcq-concept.v2",
+      "id": "MCQ-ISC-00127.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A retention schedule is the routine plan for destroying data. A legal hold outranks it.\n\nWhen litigation, a government investigation, or an audit is pending or reasonably anticipated, the company must preserve the relevant data whatever the schedule says. The legal function issues a hold notice naming the data and who holds it, and scheduled deletion stops until release. Destroying held data can bring sanctions. The hold does not start a new retention period.\n\nSo Polar's April deletion is suspended. See [Archives, Backups, and Legal Holds](/isc/data-management/#archives-backups-and-legal-holds).",
+      "text": "This question tests how a **legal hold** interacts with a retention schedule.\n\nThe idea: a retention schedule is the company's routine plan for when each class of data is destroyed. But a company must preserve evidence once a dispute is in view, and that duty outranks the routine plan.\n\nThe rule, as the chapter states it: when litigation, a government investigation, or an audit is pending or reasonably anticipated, the company must preserve the relevant data whatever the schedule says. The legal function issues a hold notice that names the data and the people who hold it, and scheduled deletion of that data is suspended until the hold is released. Destroying data under a hold can bring court sanctions for destroying evidence, even if the destruction followed the normal schedule. The hold does not start a new retention period; when it is released, the schedule applies again.\n\nApplied to Polar's timeline:\n\n| When | Event | Effect on the contract |\n|---|---|---|\n| March | Former customer sues; general counsel issues a hold | Scheduled deletion suspended |\n| April | Contract reaches its destruction date | The monthly job must skip it |\n| When the hold is released | Normal schedule applies again | Contract, past its date, can be destroyed |\n\nSo the contract is kept until the legal hold is released: not deleted in April, not left waiting for a court order, and not given a fresh seven years. See [Archives, Backups, and Legal Holds](/isc/data-management/#archives-backups-and-legal-holds).",
       "followups": [
         "What does \"reasonably anticipated\" mean for when a hold starts?",
         "How should Polar's monthly job handle records on hold?",
         "What sanctions can follow destroying data under a hold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00127.mcq-explain-choices": 2,
-    "MCQ-ISC-00127.mcq-concept": 2,
+    "MCQ-ISC-00127.mcq-explain-choices": 3,
+    "MCQ-ISC-00127.mcq-concept": 3,
     "MCQ-ISC-00127.mcq-remember": 1
   }
 }

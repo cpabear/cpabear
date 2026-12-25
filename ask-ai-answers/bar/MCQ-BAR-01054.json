@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01054.mcq-steps.v1",
+      "id": "MCQ-BAR-01054.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the fund amount.** Interest expenditures for interest that came due: $900,000. Leave out the $1,500,000 of principal, which is not interest.\n2. **Accrue the interest not yet due.** Accrued interest rose by $40,000: $900,000 + $40,000 = $940,000.\n3. **Amortize the discount.** Discount amortization increases interest expense: $940,000 + $60,000 = $1,000,000.\n\nThe answer is $1,000,000.\n\nOn the exam, keep the signs straight: an increase in accrued interest and discount amortization add to interest expense, while a decrease in accrued interest and premium amortization reduce it.",
+      "text": "1. **Interest that came due.** The funds report interest when it is due, so the $900,000 of expenditures is the starting point.\n2. **Interest owed but not yet due.** The accrual basis counts interest as it builds up. More was unpaid at the end of the year than at the start, so this year's cost was higher by the increase: $900,000 + $40,000 = $940,000.\n3. **Discount amortization.** The city received less than face value but will repay face value. That gap is extra interest, spread over the life of the bonds: $940,000 + $60,000 = **$1,000,000**.\n4. **Principal.** The $1,500,000 stays out. Repaying principal reduces the liability, so it is not an expense.\n\nThe most common slip is to subtract the discount amortization, which gives $880,000. That is how a premium works: it brings in extra cash at issuance and so lowers interest expense. Leaving out the discount gives $940,000, and leaving out the accrual gives $960,000.",
       "followups": [
-        "Why does a discount increase interest expense?",
+        "What if accrued interest had fallen by $40,000 instead?",
         "How did the funds report the discount when the bonds were issued?",
         "Does the $1,500,000 of principal appear in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01054.mcq-explain-choices": 1,
     "MCQ-BAR-01054.mcq-concept": 1,
-    "MCQ-BAR-01054.mcq-steps": 1
+    "MCQ-BAR-01054.mcq-steps": 2
   }
 }

@@ -3,16 +3,16 @@
   "hash": "accbd69faf5b",
   "answers": [
     {
-      "id": "MCQ-ISC-00268.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00268.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no rows. Adding PaymentDate to `GROUP BY` means a duplicate must be paid on the same date, and each duplicate pair was paid on two dates.\n\n**No rows.** This is the answer. H-1001 was paid October 5 and November 23, and invoice 552 October 12 and November 2. Each payment is now its own group of 1, so `HAVING COUNT(*) > 1` drops all.\n\n**One row, for vendor 302's invoice 552.** This is the original query, which compared invoice numbers exactly. The date column still splits this pair.\n\n**Two rows, for invoices H-1001 and 552.** This is the improved query without PaymentDate. Adding the date changes what counts as a duplicate.\n\n**Four rows, one for each payment of a duplicated invoice.** Adding a column does not list the payments behind a group. It makes more, smaller groups.",
+      "text": "The answer is no rows. Adding PaymentDate to `GROUP BY` makes the date part of the definition of a duplicate, and each duplicate pair was paid on two different dates.\n\n**No rows.** This is the answer. H-1001 was paid on October 5 (9001) and November 23 (9006); invoice 552 on October 12 (9002) and November 2 (9004). Grouping by date as well puts every payment in a group of its own, each with a count of 1, and `HAVING COUNT(*) > 1` drops them all.\n\n**One row, for vendor 302's invoice 552.** This is the result of the original query, which compared invoice numbers exactly and so missed payment 9006. The cleaned key would catch H-1001 too, but the dates split both pairs.\n\n**Two rows, for invoices H-1001 and 552.** This is the result of the improved query without PaymentDate. Adding the date to `GROUP BY` changes what counts as a duplicate.\n\n**Four rows, one for each payment of a duplicated invoice.** `GROUP BY` still collapses rows into groups; adding a column does not list the payments behind each group. And with the date added, no group has more than one row.\n\nThe test now reports nothing and looks clean, which is worse than an error. To show the dates, keep the grouping as it was and add `MIN(PaymentDate)` and `MAX(PaymentDate)`, or join the duplicate keys back to Payments to list each payment.",
       "followups": [
         "How would MIN and MAX of PaymentDate look in the query?",
         "How do I join the duplicate keys back to Payments?",
         "Would a self-join find the same pairs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00268.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00268.mcq-explain-choices": 2,
+    "MCQ-ISC-00268.mcq-explain-choices": 3,
     "MCQ-ISC-00268.mcq-concept": 1,
     "MCQ-ISC-00268.mcq-remember": 1
   }

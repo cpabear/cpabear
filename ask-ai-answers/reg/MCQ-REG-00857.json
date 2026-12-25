@@ -3,28 +3,28 @@
   "hash": "0dbb63158243",
   "answers": [
     {
-      "id": "MCQ-REG-00857.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00857.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. Under §527(f), a §501(c) organization that spends money on candidate elections includes in income the lesser of that spending or its net investment income.\n\n**$0.** Keeping the exemption does not avoid this tax. A §501(c)(4) group may do some campaigning if it is not its primary activity, but the spending is taxed under §527(f).\n\n**$30,000.** This is the answer. The candidate ads cost $30,000, less than the $50,000 of net investment income. The tax is 21% × $30,000 = $6,300.\n\n**$45,000.** This adds the $15,000 of lobbying: $30,000 + $15,000 = $45,000. Lobbying seeks to affect a law, not an election.\n\n**$50,000.** This uses the net investment income. The rule takes the lesser figure, which is the political spending.",
+      "text": "The answer is $30,000. Under §527(f), a §501(c) organization that spends money to influence the selection or election of candidates includes in income the lesser of its political expenditures or its net investment income. The association's political expenditures are the $30,000 of advertisements, less than its $50,000 of net investment income.\n\n**$0.** This treats the political spending as untaxed because the association keeps its exemption. The two go together: a §501(c)(4) organization may spend some money on campaigns without losing its exemption, as long as that is not its primary activity, but the spending carries the §527(f) tax.\n\n**$30,000.** This is the answer. The advertisements supporting a candidate for governor are political expenditures. The lesser of $30,000 and $50,000 is $30,000, taxed at 21%: 21% × $30,000 = $6,300 of tax.\n\n**$45,000.** This counts the $15,000 spent lobbying for a state tax bill as a political expenditure: $30,000 + $15,000 = $45,000. Lobbying for or against legislation tries to influence a law, not the election of a candidate, so it is not part of the base.\n\n**$50,000.** This uses the net investment income. That would be the amount only if the political expenditures were $50,000 or more; the rule takes the lesser of the two.\n\nThe $200,000 of membership dues is there to distract. Dues are not investment income, so they enter neither side of the comparison.",
       "followups": [
         "Why does the tax use net investment income at all?",
         "Would a §501(c)(3) charity face this same tax?",
         "What if the association's campaign spending became its main activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00857.mcq-concept.v3",
+      "id": "MCQ-REG-00857.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A §501(c) organization other than a charity, such as a social welfare group, union, or business league, may spend some money on candidate campaigns. It keeps its exemption if that is not its primary activity. But it may be taxed on investment income.\n\nIt includes in income the lesser of:\n\n- its political expenditures, meaning spending to influence who is selected or elected to public office, or\n- its net investment income.\n\nThat amount is taxed at 21%. Lobbying on legislation does not count, and membership dues are not investment income. Here the lesser is the $30,000 of ads.\n\nSee [Political spending by other exempt organizations](/reg/taxation-of-entities/tax-exempt-organizations#political-spending-by-other-exempt-organizations).",
+      "text": "This question tests the §527(f) tax on political spending by §501(c) organizations other than charities.\n\nIn plain English, a social welfare organization, a labor union, or a business league may spend some money supporting or opposing candidates without losing its exemption, as long as that is not its primary activity. But the Code does not want it paying for campaigns with investment income that would have been taxed had a §527 political organization earned it. So it taxes some of that investment income.\n\nThe rule: the organization includes in income the lesser of:\n\n- its political expenditures for the year, meaning money spent to influence the selection or election of candidates for public office, or\n- its net investment income for the year.\n\nThat amount is taxed at the highest corporate rate, 21%. Lobbying for or against legislation is not a political expenditure.\n\n| Item | Amount | Role |\n|---|---:|---|\n| Ads supporting a candidate for governor | $30,000 | Political expenditure |\n| Lobbying for a state tax bill | 15,000 | Not counted |\n| Net investment income | 50,000 | The cap |\n| Membership dues | 200,000 | Not investment income |\n\nThe lesser of $30,000 and $50,000 is $30,000. The association includes $30,000 in income and keeps its exemption, because promoting social welfare remains its primary activity. See [Political spending by other exempt organizations](/reg/taxation-of-entities/tax-exempt-organizations#political-spending-by-other-exempt-organizations).",
       "followups": [
         "How is a §527 political organization taxed on investment income?",
         "Can a social welfare organization lobby without limit?",
         "What if its net investment income were only $10,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00857.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00857.mcq-explain-choices": 3,
-    "MCQ-REG-00857.mcq-concept": 3,
+    "MCQ-REG-00857.mcq-explain-choices": 4,
+    "MCQ-REG-00857.mcq-concept": 4,
     "MCQ-REG-00857.mcq-steps": 2
   }
 }

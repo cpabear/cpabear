@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00738.mcq-concept.v3",
+      "id": "MCQ-TCP-00738.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A loss on stock is normally capital. Section 1244 makes it ordinary, up to $50,000 a year ($100,000 on a joint return), if:\n\n1. The corporation raised $1,000,000 or less for its stock.\n2. The stock was issued for money or property, not services.\n3. The taxpayer is the original holder.\n\nOnly Casey's 6,000 cash shares pass. Casey's service shares and Robin's shares, bought from a founder, give long-term capital losses. Worthless stock counts as sold on the last day of the year. So $60,000 is ordinary, within the joint limit. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "This question tests who can take an ordinary loss on small business stock under §1244.\n\nA loss on stock is normally a capital loss, which offsets capital gains and only $3,000 a year of other income. Section 1244 makes the loss ordinary, up to $50,000 a year ($100,000 on a joint return), but only when every test is met:\n\n1. The corporation was a small business corporation, one that raised $1,000,000 or less for its stock.\n2. The stock was issued for money or property, not services.\n3. The taxpayer is the original holder, the person to whom the corporation issued it.\n\n| Shares | Loss | Qualifies? | Treatment |\n|---|---:|---|---|\n| Casey's 6,000, issued for cash | $60,000 | Yes | Ordinary, Form 4797, Part II |\n| Casey's 2,000, issued for services | 20,000 | No: services | Long-term capital loss |\n| Robin's 1,000, bought from a founder | 10,000 | No: not the original holder | Long-term capital loss |\n\nWorthless stock is treated as sold on the last day of the year, and §1244 applies to that loss as it would to a sale. The $60,000 of qualifying loss is within the $100,000 joint limit, so all of it is ordinary. The answer is $60,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
         "Why don't shares issued for services qualify?",
         "Where does the capital loss part go on the return?",
         "Does the $1,000,000 test use the stock's value today?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00738.mcq-steps.v3",
+      "id": "MCQ-TCP-00738.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Check the corporation.** $800,000 raised is within $1,000,000.\n2. **Test each block.** The $60,000 cash shares qualify. The $20,000 service shares and Robin's $10,000 purchased shares do not.\n3. **Apply the limit.** $60,000 is within $100,000, so **$60,000** is ordinary, on Form 4797, Part II.\n4. **Treat the rest.** $30,000 is long-term capital loss on Form 8949.",
+      "text": "1. **Check the corporation.** It raised $800,000 for its stock, within the $1,000,000 limit, so it is a small business corporation.\n2. **Test Casey's cash shares.** Issued by the corporation to Casey for $60,000 of money: they qualify. Loss: $60,000.\n3. **Test Casey's shares for services.** Services are not money or property, so they do not qualify. The $20,000 loss is capital.\n4. **Test Robin's shares.** Bought from another founder, so Robin is not the original holder. The $10,000 loss is capital.\n5. **Apply the annual limit.** Joint return: $100,000. The $60,000 of qualifying loss is within it.\n6. **Total the ordinary loss.** $60,000, in Form 4797, Part II. The other $30,000 is long-term capital loss on Form 8949.\n\nAnswer: $60,000.\n\nTest each block of shares on its own. Section 1244 questions often mix a qualifying block with shares bought from another holder or issued for services.",
       "followups": [
         "What if the qualifying loss had been $130,000?",
         "Why is worthless stock treated as sold on December 31?",
         "Is Robin's capital loss long-term or short-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00738.mcq-explain-choices": 2,
-    "MCQ-TCP-00738.mcq-concept": 3,
-    "MCQ-TCP-00738.mcq-steps": 3
+    "MCQ-TCP-00738.mcq-concept": 4,
+    "MCQ-TCP-00738.mcq-steps": 4
   }
 }

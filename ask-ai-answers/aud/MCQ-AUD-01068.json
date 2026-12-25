@@ -3,33 +3,33 @@
   "hash": "f432e244bd5e",
   "answers": [
     {
-      "id": "MCQ-AUD-01068.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01068.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the predecessor's audit documentation for the Year 1 audit. The January 1, Year 2, balances are the December 31, Year 1, balances the predecessor audited, and reviewing its work costs far less than redoing it.\n\n**The predecessor's audit report on the Year 1 financial statements.** It states a conclusion but gives no evidence about the balances. The successor may not base its opinion in part on it.\n\n**Management's written representation about the opening balances.** Representations support other evidence but are not enough alone.\n\n**The predecessor's audit documentation for the Year 1 audit.** This is the answer. It shows the procedures and evidence behind the balances. The successor adds current-year procedures, such as testing collection of opening receivables.\n\n**A reaudit of every Year 1 balance sheet account.** This works but costs much more. The question asks for the most efficient.",
+      "text": "The answer is the predecessor's audit documentation for the Year 1 audit. Polar's January 1, Year 2, opening balances are its December 31, Year 1, closing balances, which the predecessor audited. Reviewing the predecessor's documentation shows what evidence it obtained about them, at far less cost than repeating the work.\n\n**The predecessor's audit report on the Year 1 financial statements.** The report states the predecessor's conclusion, but it gives no evidence about the balances themselves. The successor may not base its own opinion in part on the predecessor's report.\n\n**Management's written representation about the opening balances.** Written representations support other evidence, but they cannot by themselves provide sufficient appropriate evidence about opening balances.\n\n**The predecessor's audit documentation for the Year 1 audit.** This is the answer. The working papers show the procedures and evidence behind the Year 1 balances, and the predecessor has agreed, with Polar's consent, to give access. The successor supplements that review with procedures in the current year, such as testing the collection of opening receivables or the use of opening inventory.\n\n**A reaudit of every Year 1 balance sheet account.** A reaudit would provide evidence, but at much greater cost than reviewing work already done. The question asks for the most efficient source. The successor adds specific procedures on opening balances only where the predecessor's work and current-year procedures are not enough.",
       "followups": [
         "What if the predecessor refused access to its working papers?",
         "Which current-year procedures support opening balances?",
         "What if the opening balances could not be supported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01068.mcq-concept.v2",
+      "id": "MCQ-AUD-01068.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Opening balances flow into the current year: beginning inventory feeds cost of goods sold, for example. So in a first audit, the auditor needs sufficient appropriate evidence that they contain no misstatements that materially affect the current period, and that policies are applied consistently.\n\n| Source | Evidence about opening balances? |\n|---|---|\n| Predecessor's audit report | No: a conclusion only, and the successor may not base its opinion on it |\n| Management's written representation | Supporting only, never enough on its own |\n| Predecessor's audit documentation | Yes, and usually the most efficient source |\n| Reaudit of the prior year | Yes, but at far greater cost |\n\nReviewing the working papers, plus current-year procedures, is usually most efficient. The successor gathers its own evidence this way; it does not adopt the predecessor's conclusion. See [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
+      "text": "This question tests how a successor obtains evidence about opening balances in an initial audit.\n\nOpening balances matter because they flow into the current year. Beginning inventory feeds cost of goods sold, and beginning receivables feed collections and the allowance. An error in them can misstate the current year's results even if the year-end balances are right. So in the first year a firm audits an entity, it must obtain sufficient appropriate evidence that the opening balances do not contain misstatements that materially affect the current period, and that accounting policies have been applied consistently.\n\nWhen a predecessor audited the prior year, the sources compare like this:\n\n| Source | Evidence about opening balances? |\n|---|---|\n| Predecessor's audit report | No: a conclusion only, and the successor may not base its opinion on it |\n| Management's written representation | Supporting only, never enough on its own |\n| Predecessor's audit documentation | Yes, and usually the most efficient source |\n| Reaudit of the prior year | Yes, but at far greater cost |\n\nReviewing the predecessor's working papers is usually the most efficient source, supplemented by procedures in the current year, such as testing the collection of opening receivables.\n\nThe successor reviews the predecessor's work to gather its own evidence; it does not adopt the predecessor's conclusion. For Polar, the predecessor issued an unmodified opinion and will give access to its documentation with Polar's consent. Reviewing that documentation, plus current-year procedures, is the most efficient way to support the January 1, Year 2, balances. See [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
       "followups": [
         "What opinion results if opening balances can't be supported?",
         "Must Polar consent before the predecessor shares documentation?",
         "What if the predecessor's opinion on Year 1 was modified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01068.mcq-explain-choices": 2,
-    "MCQ-AUD-01068.mcq-concept": 2,
+    "MCQ-AUD-01068.mcq-explain-choices": 3,
+    "MCQ-AUD-01068.mcq-concept": 3,
     "MCQ-AUD-01068.mcq-remember": 1
   }
 }

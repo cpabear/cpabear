@@ -3,33 +3,33 @@
   "hash": "c0e561d52848",
   "answers": [
     {
-      "id": "MCQ-AUD-00125.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00125.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to write up a cutoff test done and agreed with the manager on February 27. During assembly, the team may document evidence obtained, discussed, and agreed with relevant members before the report date, March 1.\n\n**Write up a cutoff test done and agreed with the manager on February 27.** This is the answer. The work and agreement came before the report date.\n\n**Perform an additional test of accrued liabilities to support the opinion.** Assembly is administrative. New procedures cannot support a report already dated.\n\n**Revise the conclusion in the inventory memo after a new analysis.** Assembly is not a time to reach new conclusions.\n\n**Add a memo on a new analysis, dated as of the March 1 report date.** This passes new work off as old. A memo must show its actual date.",
+      "text": "The answer is writing up a cutoff test done and agreed with the manager on February 27. During assembly, the team may document audit evidence that it obtained, discussed, and agreed with the relevant team members before the report date. The cutoff test meets that description, because Kodiak's report is dated March 1.\n\n**Write up a cutoff test done and agreed with the manager on February 27.** This is the answer. The work and the agreement on it both came before the March 1 report date, so the evidence already supported the report. Putting it in writing is part of completing the file, which for Kodiak must be done by May 5, Year 2, 60 days after the March 6 release.\n\n**Perform an additional test of accrued liabilities to support the opinion.** Assembly is an administrative process, not a time to perform new procedures. A test performed after March 1 could not have supported a report dated March 1. If the firm ever does perform new procedures after the report date, their documentation is an addition that shows when it was made, by whom, and why.\n\n**Revise the conclusion in the inventory memo after a new analysis.** Assembly is not a time to reach new conclusions either. The file records the conclusions that supported the report, and changing one now would make the file say something the auditor did not conclude when it dated the report.\n\n**Add a memo on a new analysis, dated as of the March 1 report date.** This is new work presented as old work. A memo on new analysis must show the date it was actually prepared. Dating it as of the report date would misrepresent when the work was done.\n\nThe test throughout is timing: evidence obtained and agreed before the report date may be written up; anything new may not be passed off as part of the original audit.",
       "followups": [
         "What other tasks belong to the assembly period?",
         "What if Kodiak's auditor found a subsequently discovered fact?",
         "When must Kodiak's final audit file be complete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00125.mcq-concept.v2",
+      "id": "MCQ-AUD-00125.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Assembly is cleanup. The team finishes paperwork for an audit that is over. It may:\n\n- delete superseded drafts;\n- sort, collate, and cross-reference the workpapers;\n- sign off on completion checklists; and\n- document audit evidence that it obtained, discussed, and agreed with the relevant members of the engagement team **before the report date**.\n\nIt may not perform new procedures or reach new conclusions and file them as though they supported the report. If new procedures are needed after the report date, for example for a subsequently discovered fact, the documentation is marked as an addition showing when, by whom, and why.\n\nThe February 27 cutoff test predates the March 1 report, so it may be written up.\n\nSee [The Report Date and the Assembly Period](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period).",
+      "text": "This question tests what the assembly period is for. In plain English, assembly is cleanup: the team finishes the paperwork for an audit that is already over, but it does not keep auditing.\n\nAfter the report date, the assembly of the final file is an administrative process. The team may:\n\n- delete superseded drafts;\n- sort, collate, and cross-reference the workpapers;\n- sign off on completion checklists; and\n- document audit evidence that it obtained, discussed, and agreed with the relevant members of the engagement team **before the report date**.\n\nIt may not perform new procedures or reach new conclusions and file them as if they had supported the report. If new procedures are needed after the report date, for example because of a subsequently discovered fact, the new documentation is identified as an addition showing when it was made, by whom, and why.\n\nThe dividing line is the report date, because that is the date the auditor says it had enough evidence for the opinion. Evidence that existed and was agreed on by then can be written up later without changing the story; anything created afterward would change it.\n\nFor Kodiak, the report is dated March 1, Year 2. The cutoff test was done and agreed with the manager on February 27, so the senior may write it up during assembly, which ends May 5, Year 2. The accrued liabilities test, the revised inventory conclusion, and the backdated memo all involve new work. See [The Report Date and the Assembly Period](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period).",
       "followups": [
         "Why does the report date, not the release date, draw the line?",
         "Can superseded drafts be discarded after May 5?",
         "How would this differ for an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00125.mcq-explain-choices": 2,
-    "MCQ-AUD-00125.mcq-concept": 2,
+    "MCQ-AUD-00125.mcq-explain-choices": 3,
+    "MCQ-AUD-00125.mcq-concept": 3,
     "MCQ-AUD-00125.mcq-remember": 1
   }
 }

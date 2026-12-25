@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00146.mcq-steps.v2",
+      "id": "MCQ-REG-00146.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount paid.** $200,000 borrowed - $80,000 repaid = $120,000, all paid by Surety A.\n2. **Add the maximums.** $200,000 + $100,000 + $100,000 = $400,000.\n3. **Find Surety B's share.** $100,000 ÷ $400,000 = 25%.\n4. **Apply it to the amount paid.** 25% × $120,000 = **$30,000**.\n\nDo not apply the share to the $200,000 original loan.",
+      "text": "1. **Find the amount paid.** Polar borrowed $200,000, repaid $80,000, and defaulted on $200,000 - $80,000 = $120,000. Surety A paid all of it.\n2. **Add up the maximums.** $200,000 + $100,000 + $100,000 = $400,000.\n3. **Find Surety B's share.** $100,000 / $400,000 = 25%.\n4. **Apply the share to the amount paid.** 25% × $120,000 = $30,000.\n5. **Check the whole split.** Surety A bears 50% × $120,000 = $60,000, and Surety B and Surety C bear $30,000 each, which adds back to $120,000. Surety A recovers its $60,000 excess, $30,000 from each of the others.\n\nThe answer is $30,000.\n\nOn the exam, apply the percentage to the loss actually paid, not to the original loan. The $80,000 repayment is in the question to catch anyone who uses $200,000.",
       "followups": [
         "What if Polar had repaid nothing before defaulting?",
         "What if all three had guaranteed $200,000 each?",
         "Does Surety A also keep a claim against Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00146.mcq-explain-choices": 1,
     "MCQ-REG-00146.mcq-concept": 1,
-    "MCQ-REG-00146.mcq-steps": 2
+    "MCQ-REG-00146.mcq-steps": 3
   }
 }

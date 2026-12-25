@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00008.mcq-concept.v2",
+      "id": "MCQ-BAR-00008.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Days in inventory is how long, on average, goods sit before they are sold.\n\n- **Inventory turnover = Cost of goods sold ÷ Average inventory**\n- **Days in inventory = 365 ÷ Inventory turnover**\n\nInventory is carried at cost, so the top of the turnover must be at cost too: cost of goods sold, not sales, which include the markup. Cost of goods sold covers a whole year, so average the beginning and ending inventory.",
+      "text": "This question tests inventory turnover and days in inventory, the activity ratios that show how long goods sit before they are sold.\n\nThe idea: inventory turnover counts how many times a year a company sells through and replaces its average stock. Days in inventory turns that count into an average holding period. Both sides of the turnover must be measured the same way. Inventory sits on the balance sheet at cost, so the numerator is cost of goods sold, not sales, which include the markup. And because cost of goods sold covers the whole year while inventory is a snapshot, the denominator averages the beginning and ending balances.\n\nThe rules: Inventory turnover = Cost of goods sold ÷ Average inventory, and Days in inventory = 365 ÷ Inventory turnover.\n\n| Step | Polar |\n|---|---:|\n| Average inventory: ($170,000 + $230,000) ÷ 2 | $200,000 |\n| Inventory turnover: $1,460,000 ÷ $200,000 | 7.3 times |\n| Days in inventory: 365 ÷ 7.3 | 50.0 days |\n\nSo Polar holds its goods for 50.0 days on average, the answer. Whether that is good depends on its industry and its own trend; a grocer and a jeweler would show very different numbers. And if Polar used LIFO, an analyst comparing it with a FIFO competitor would first restate it with the LIFO reserve.",
       "followups": [
         "Why does receivables turnover use sales but inventory turnover COGS?",
         "How does a growing inventory balance affect days in inventory?",
         "What would days in inventory be using ending inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00008.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00008.mcq-explain-choices": 1,
-    "MCQ-BAR-00008.mcq-concept": 2,
+    "MCQ-BAR-00008.mcq-concept": 3,
     "MCQ-BAR-00008.mcq-steps": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "98a471749169",
   "answers": [
     {
-      "id": "TBS-AUD-00073.tbs-concept.v1",
+      "id": "TBS-AUD-00073.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor studies how an entity is owned, governed, run, and paid in order to find where its financial statements could be materially misstated.\n\n- **Governance.** The Sarbanes-Oxley Act makes an issuer's audit committee responsible for the auditor, has the CEO and the CFO certify each periodic report, and generally bans personal loans to executive officers.\n- **Business risks.** These are threats to the entity's goals. Many never reach the financial statements, so the auditor asks which account or disclosure, if any, a given risk could misstate.\n- **Performance measures.** Bonus targets and debt covenants show where management feels pressure. A result close to a limit gives a reason to misstate earnings.\n\nWolverden's new sales terms, products, and tools each deserve that question. See [Business Risks and Risks of Material Misstatement](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement).",
+      "text": "The auditor learns how a company is governed, run, and measured in order to find where its financial statements could be materially wrong. That leads to three different questions.\n\n- **Does governance work as the law requires?** The Sarbanes-Oxley Act sets rules for issuers. The audit committee is made up of independent directors and is directly responsible for appointing, paying, and overseeing the auditor. The CEO and the CFO each certify every annual and quarterly report. Personal loans to directors and executive officers are generally prohibited. Some provisions require only disclosure: a company says whether it has a financial expert on the committee or a code of ethics, and if not, why not. Management reports on internal control every year, but the auditor attests to it only for larger public companies.\n- **Which business risks reach the statements?** A business risk is anything that could keep the company from its goals. It matters to this audit only if it could make an amount or a disclosure materially wrong. New sales terms, new products, new technology, and dealings with insiders often do, because they need new estimates or are easy to leave out. Some serious risks change nothing in this year's statements.\n- **Where is the pressure?** Bonus targets and loan covenants show which numbers management needs. The closer the forecast is to the line, the stronger the reason to push it over.\n\nFor Wolverden, check its filer status before you apply the internal control rules. For each item in its profile, name the account or note that could be wrong. For the targets, measure the distance to the limit. See [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
       "followups": [
-        "What is the difference between Section 404(a) and 404(b)?",
-        "Does every business risk need an audit response?",
-        "How do incentives lead to fraud risk?"
+        "What do the CEO and CFO actually certify?",
+        "What does the Act require for whistleblower complaints?",
+        "Is the auditor responsible for finding every business risk?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00073.tbs-steps.v1",
+      "id": "TBS-AUD-00073.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Choice of the audit firm (first table, B2).** The CFO chose the firm and agreed the fee. This is not consistent, because the audit committee must appoint, compensate, and oversee the auditor.\n2. **Financial expert (B3).** The Act requires disclosure, not an expert. Wolverden disclosed that it has none and why, so this is consistent.\n3. **Loan and certification (B4, B5).** The loan to the CEO is not consistent, because personal loans to executive officers are generally prohibited. The second-quarter report is not consistent, because both the CEO and the CFO must certify it.\n4. **Report on internal control (B6).** Wolverden is a non-accelerated filer, so it needs management's report but not the auditor's. This is consistent.\n5. **Dealer program and move to electric (second table, B2, B3).** Dealers may return engines, but sales are recorded in full, so revenue may be overstated for expected returns. Gasoline engines now sell at a discount, so inventory may be above net realizable value.\n6. **Volta line and castings (B4, B5).** A five-year warranty on a new product has little claims history, so the warranty liability may be misstated. Fossgate belongs to the CEO's daughter, so related party transactions may go undisclosed.\n7. **Dealer credit and people (B6, B7).** No one has checked the model's data or results, so the allowance for credit losses may be unreliable. The chief engineer's retirement in Year 5 is a business risk only.\n8. **Bonus shortfall (third table, B2).** The target is $15,000 thousand and the forecast is $14,550 thousand: $15,000 - $14,550 = $450.\n9. **EBITDA cushion (B3).** At the limit of 3.0, debt of $61,200 thousand needs EBITDA of $61,200 ÷ 3.0 = $20,400. The forecast is $20,700, so the cushion is $20,700 - $20,400 = $300.",
+      "text": "1. **Choice of the audit firm (the first table, B2).** The CFO chose the firm, agreed the fee, and signed the letter. Choose **Not consistent: the audit committee must appoint, compensate and oversee the auditor**. Its members are independent, so its makeup is not the problem.\n2. **No financial expert (B3).** The Act asks a company to disclose whether it has one and, if not, why. The Year 1 report did both: **Consistent with the Act**.\n3. **Loan to the CEO (B4).** **Not consistent: personal loans to executive officers are generally prohibited**. Board approval, a market rate, and current payments do not cure it.\n4. **Second-quarter certification (B5).** The CFO certified alone. **Not consistent: both the CEO and the CFO must certify the report**, and travel is no exception.\n5. **No auditor's report on internal control (B6).** The Company Profile says Wolverden is a non-accelerated filer, so management's report is enough: **Consistent with the Act**.\n6. **Dealer program (the second table, B2).** Dealers may return engines through April, but every shipment is booked at the full price with no entry for returns: **Revenue may be overstated because expected returns are not reflected**.\n7. **Move to electric (B3).** Orders for gasoline engines are falling, and they now sell at a discount, while $6,200,000 of them sit in inventory at cost: **Inventory may be carried above its net realizable value**.\n8. **Volta line (B4).** A new kind of engine carries a five-year warranty, and claims on two-year gasoline engines are a poor guide: **The warranty liability may be misstated because there is little claims history**.\n9. **Castings (B5).** Fossgate belongs to the daughter of the CEO, who owns 38% of Wolverden, and the Year 1 notes do not mention it: **Related party transactions may not be identified or disclosed**.\n10. **Dealer credit (B6).** No one has compared the model's results with actual losses or checked its data: **The allowance for credit losses may rest on unreliable data or logic**.\n11. **People (B7).** The chief engineer plans to leave in Year 5. That could hurt the business, but no Year 2 amount depends on it: **No risk of material misstatement this year; a business risk only**.\n12. **Bonus shortfall (the third table, B2).** The amounts are in thousands: $15,000 - $14,550 = **$450**, entered as 450. A gap that small is tempting to close.\n13. **EBITDA cushion (B3).** At the 3.0 limit, debt of $61,200 needs EBITDA of $61,200 ÷ 3.0 = $20,400. The forecast is $20,700, so the cushion is $20,700 - $20,400 = **$300**, about 1.4% of the forecast. The distance between the ratios, 3.0 - 2.96 = 0.04, is not a dollar amount.",
       "followups": [
-        "Why is a missing financial expert not a violation?",
-        "What makes Fossgate a related party?",
-        "How should the auditor respond to the covenant pressure?"
+        "What if Wolverden became an accelerated filer?",
+        "What audit work should the earnings pressure lead to?",
+        "What does the Act say about a code of ethics?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00073.tbs-exhibits.v1",
+      "id": "TBS-AUD-00073.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Company Profile.** Use this for the second table. For each item, ask which account or disclosure in the Year 2 statements it could make wrong. Look at how the controller records dealer shipments, what the gasoline engines sell for now, and how long Wolverden has offered the Volta warranty. Look also at who owns Fossgate, and whether anyone has checked the model. For the chief engineer, look at when the change happens. The first item also gives Wolverden's filer status, which the first table needs.\n\n**Governance Notes.** Each numbered note is one row of the first table. Compare who acted with who should act under the Sarbanes-Oxley Act. For the notes on the financial expert and the internal control report, decide whether the Act requires the thing itself, only a disclosure, or nothing for a company of this kind.\n\n**Performance Measures.** The third table needs the bonus target and forecast, the total debt, the EBITDA forecast, and the 3.0 limit. The paragraph below shows what a breach would mean. Capital spending is not used.",
+      "text": "**Company Profile.** This is for the second table, with one fact for the first. For each item, ask which account or note would be wrong if nobody dealt with the change.\n\n- **Business.** The filer status decides which internal control rules apply. The number of dealers changes no answer.\n- **Dealer program.** Compare the new terms with how the controller records a shipment.\n- **Move to electric.** Compare the basis on which the engines are carried with what is happening to their orders and prices.\n- **Volta line.** Compare its warranty with the older one, and ask what experience the estimate can rest on.\n- **Castings.** Trace who owns the supplier, and check what last year's notes said.\n- **Dealer credit.** Find which estimate the model produces, and what has been done to check it.\n- **People.** Note the year of the retirement, and ask what in the Year 2 statements depends on it.\n\n**Governance Notes.** This is for the first table, one row for each note.\n\n- **Notes 1 and 4.** Compare who acted with who has to act under the Act.\n- **Notes 2 and 5.** Decide whether the Act requires the thing itself, only a disclosure about it, or nothing for a company with this filer status.\n- **Note 3.** Ask whether good terms and board approval make any difference to the rule.\n\n**Performance Measures.** This is for the third table. Amounts are in thousands.\n\n- **Adjusted operating income.** Use the target and the forecast.\n- **Debt, EBITDA, and the ratio.** Work backward: use the debt and the limit to find the lowest EBITDA that would still comply, and compare it with the forecast.\n- **The paragraph below.** It explains why a breach would hurt, and no amount depends on it.\n- **Capital spending.** It changes no answer.",
       "followups": [
-        "What does Section 302 require?",
-        "Which filers need an auditor's report on internal control?",
-        "What internal factors does an auditor study?"
+        "Which outside measures put pressure on management?",
+        "What new risks does using an AI model create?",
+        "What does Section 404(a) ask of management?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00073.tbs-concept": 1,
-    "TBS-AUD-00073.tbs-steps": 1,
-    "TBS-AUD-00073.tbs-exhibits": 1
+    "TBS-AUD-00073.tbs-concept": 2,
+    "TBS-AUD-00073.tbs-steps": 2,
+    "TBS-AUD-00073.tbs-exhibits": 2
   }
 }

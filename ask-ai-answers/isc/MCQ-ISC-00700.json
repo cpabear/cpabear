@@ -3,33 +3,33 @@
   "hash": "5629ac51737c",
   "answers": [
     {
-      "id": "MCQ-ISC-00700.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00700.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether the controls stated in the description were implemented. Following one payroll run and observing each control is a walkthrough, which shows that controls are in place.\n\n**Whether the controls operated effectively throughout the period.** One run cannot show that. Type 2 tests of controls across the period do.\n\n**Whether the control objectives are reasonable in the circumstances.** That is a judgment about the objectives, not something watching a run answers.\n\n**Whether the controls stated in the description were implemented.** This is the answer. AT-C section 320 directs the service auditor to consider this in judging fair presentation.\n\n**Whether the CUECs are complete and adequately described.** CUECs are performed by user entities, not by Bear Co.'s staff.",
+      "text": "The answer is whether the controls stated in the description were implemented. Following one payroll run through the same people, systems, and documents Bear Co.'s staff use, and observing each control along the way, is a walkthrough, and a walkthrough shows that controls are in place.\n\n**Whether the controls operated effectively throughout the period.** A walkthrough follows one run, so it shows that controls exist, not that they operated throughout the period. In a Type 2 examination, tests of operating effectiveness across the period answer that question.\n\n**Whether the control objectives are reasonable in the circumstances.** Whether the objectives are reasonable depends on whether they cover the services that affect user entities' financial reporting. That is a judgment about the objectives themselves, which watching a payroll run does not answer.\n\n**Whether the controls stated in the description were implemented.** This is the answer. AT-C section 320 directs the service auditor, in evaluating whether a SOC 1® description is fairly presented, to consider whether the controls the description states were implemented. Following a run from the upload of hours to the posting of registers and observing each control shows that those controls exist and are in place.\n\n**Whether the CUECs are complete and adequately described.** CUECs are controls that user entities perform. Watching Bear Co.'s own staff process a payroll run does not show whether the list of CUECs is complete.\n\nThe 15,000 payroll runs are there to distract. A single walkthrough shows the same thing whether there were 150 runs or 15,000.",
       "followups": [
         "How would the service auditor test operating effectiveness?",
         "Which four matters does AT-C 320 direct auditors to evaluate?",
         "Can inquiry alone show a control was implemented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00700.mcq-concept.v2",
+      "id": "MCQ-ISC-00700.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough follows one transaction from start to finish through the same people, systems, and documents staff use. It shows that a control exists, not that it operated all period.\n\nIn a SOC 1® examination, AT-C section 320 has the service auditor evaluate whether objectives are reasonable, stated controls were implemented, CUECs and complementary subservice organization controls (CSOCs) are adequately described, and subservice organizations and the method are adequately described. A walkthrough mainly helps with implementation.\n\nOperating effectiveness throughout the period comes from tests of controls in a Type 2 examination.\n\nSee [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
+      "text": "This question tests what a walkthrough proves, and which part of the evaluation of a description it supports.\n\nThe idea: a walkthrough is like following one letter through a post office. Watching it go from the counter to the sorting room to the truck shows that the process and its checks exist. It does not show that every letter for a year went through the same way.\n\nThe rule: a walkthrough follows one transaction or event from origination to final disposition through the same people, systems, and documents the staff use, asking at each step what happens and inspecting the evidence. It shows that a control exists, not that it operated all period. In a SOC 1® examination, AT-C section 320 directs the service auditor to evaluate four matters in deciding whether the description is fairly presented:\n\n| Matter | Does a walkthrough give the evidence? |\n|---|---|\n| The control objectives are reasonable | No: it is a judgment about the objectives |\n| The controls stated in the description were implemented | Yes |\n| CUECs and CSOCs are adequately described | No: CUECs operate at user entities |\n| Subservice organizations and the method are adequately described | No |\n\nOperating effectiveness throughout the period is a separate matter for a Type 2 opinion, answered by tests of controls across the period.\n\nBear Co.'s service auditor followed one employer's payroll run and observed each control along the way, which mainly shows whether the controls stated in the description were implemented. See [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
       "followups": [
         "What other procedures build the service auditor's understanding?",
         "Why is a walkthrough not a test of operating effectiveness?",
         "What if a control was missing during the walkthrough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00700.mcq-explain-choices": 2,
-    "MCQ-ISC-00700.mcq-concept": 2,
+    "MCQ-ISC-00700.mcq-explain-choices": 3,
+    "MCQ-ISC-00700.mcq-concept": 3,
     "MCQ-ISC-00700.mcq-remember": 1
   }
 }

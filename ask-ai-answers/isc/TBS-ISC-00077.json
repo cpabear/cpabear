@@ -3,9 +3,9 @@
   "hash": "cb1ca724ea14",
   "answers": [
     {
-      "id": "TBS-ISC-00077.tbs-concept.v1",
+      "id": "TBS-ISC-00077.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A privacy walkthrough traces each request from the day it arrives to its last required step and compares every step with the company's procedure.\n\n- **The clock** starts when the company receives the request, not when someone logs it.\n- **Identity** must be confirmed first. Sending data to an impostor is itself a breach.\n- **Vendors** that hold the data must be told when it is corrected or deleted.\n- **Retention.** A deletion need not reach records that the company must keep, if the person is told.\n\nSharing data with a vendor needs its own test. The privacy notice says why data may be shared, and the contract says what the vendor may receive. Kelloway's own procedure supplies the deadlines here. See [Walking Through a Data Subject Request](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walking-through-a-data-subject-request).",
+      "text": "A privacy walkthrough takes one request at a time, follows it from the day it arrived to its last required step, and compares each step with the company's own procedure. A request can go wrong in more than one way, so being on time is only one of the tests.\n\n- **The clock.** Time runs from the day the company first hears from the person, not from the day the right team logs it. Otherwise a company could give itself more time by passing a request around slowly.\n- **The finish.** A request is complete when its last required step is done. Which step is last depends on the type of request, so read the procedure for that type before you count.\n- **Identity.** Before data is sent, corrected, or deleted, the company must know who is asking. Sending one person's data to someone who poses as that person is itself a breach.\n- **Vendors.** Copies of the data sit with other companies. A correction or deletion that stops at the company's own records leaves the old data in use.\n- **Retention.** Some records must be kept even when the person asks for deletion. That is allowed when the procedure provides for it and the person is told.\n\nFiles sent to vendors need two separate tests. The **privacy notice** is the promise to customers: it says why data is shared and with whose agreement. The **contract** is the limit on the vendor: it says what data it may have. A file has to pass both, because a promise to one party does not bind the other.\n\nFor Kelloway, the answers turn on the dates in each case, on the proof of identity, on who was told, and on each file's purpose, contents, and people. See [Walking Through a Data Subject Request](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walking-through-a-data-subject-request).",
       "followups": [
         "How long does the GDPR allow for a reply?",
         "Which privacy criterion covers access and correction?",
@@ -15,33 +15,33 @@
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00077.tbs-steps.v1",
+      "id": "TBS-ISC-00077.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **R-101 (B2; second table, B2).** The clock starts on March 2, when customer care got the email. April 20 is 31 + 18 = 49 days later. The limit is 45, and no one asked for more time, so it was completed after the deadline.\n2. **R-102 (B3; second table, B3).** The last step was the reply on April 3, which is 20 + 3 = 23 days after March 11. The order records may be kept for 7 years, and the reply said so. It followed the procedure.\n3. **R-103 (second table, B4).** Kelloway fixed its own records but never told Fenwarden Freight. A vendor that holds the data was not told.\n4. **R-104 (B4; second table, B5).** From March 5 to May 22 is 26 + 30 + 22 = 78 days. On day 36, Kelloway told the person that it needed more time, and why, so the limit became 45 + 45 = 90. It followed the procedure.\n5. **R-105 (second table, B6).** The caller gave only a name and contact details, and the procedure asks for two other facts. Identity was not confirmed as required.\n6. **R-106 (B5; second table, B7).** Vendors' emails must stop too, and Loftmark stopped on April 27, which is 14 days after April 13. The limit is 10, so it was completed after the deadline.\n7. **F-1 (third table, B2).** The data was used for deliveries and is all named in the contract. It is allowed by the notice and the contract.\n8. **F-2 (third table, B3).** The contract allows names and email addresses only. The file also held dates of birth, which is data that the contract does not allow.\n9. **F-3 (third table, B4).** The contract covers this data, but the notice never mentions building shopper profiles. It was sent for a purpose that the notice does not state.\n10. **F-4 (third table, B5).** The file included 1,310 people who had turned marketing emails off, so it included people who had not agreed to the emails.",
+      "text": "1. **R-101 (first and second tables, B2): 49 days, completed after the deadline.** Point 1 of the procedure starts the clock when any employee gets the request, which was March 2 at customer care. March 2 to April 2 is 31 days, and April 20 is 18 more: 31 + 18 = **49**. The limit is 45, and nobody asked for more time. Counting from the log date, March 9, gives 42 and hides the delay.\n2. **R-102 (both tables, B3): 23 days, followed the procedure.** The last step of a deletion is the reply, sent on April 3. That is 20 days to the end of March and 3 in April: 20 + 3 = **23**. The vendors had been told on March 24. Keeping the order records is allowed for tax purposes, and the reply explained it.\n3. **R-103 (second table, B4): a vendor that holds the data was not told.** The correction took two days, but point 4 also requires telling each vendor with the old data. Fenwarden Freight got the old address in February, and the file shows no message to it.\n4. **R-104 (first table, B4; second table, B5): 78 days, followed the procedure.** From March 5 to May 22 is 26 + 30 + 22 = **78**. On April 10, which is day 26 + 10 = 36, Kelloway said that it needed more time and why. That was within the first 45 days, so the limit became 45 + 45 = 90.\n5. **R-105 (second table, B6): identity not confirmed as required.** The caller gave a name, an address, and a phone number, and point 2 does not accept a name or contact details as proof. The copy went out in one day, perhaps to a stranger.\n6. **R-106 (first table, B5; second table, B7): 14 days, completed after the deadline.** Point 6 covers messages that vendors send. Loftmark stopped on April 27: 27 - 13 = **14** days, over the limit of 10. Kelloway's own list, changed after one day, was only part of the job.\n7. **F-1 (third table, B2): allowed by the notice and the contract.** The purpose is delivery, and the contract names every item in the file.\n8. **F-2 (B3): held data that the contract does not allow.** These customers had agreed to the emails, but Loftmark's contract covers only names and email addresses, not dates of birth.\n9. **F-3 (B4): sent for a purpose that the notice does not state.** Gristwood's contract allows the data, but the notice lists only deliveries, payments, and marketing emails. Shopper profiles for sale are none of these, and agreeing to emails is not agreeing to that.\n10. **F-4 (B5): included people who had not agreed to the emails.** The contents fit the contract, but 1,310 of the 6,050 customers had turned the emails off.",
       "followups": [
-        "Why does the clock start before the request is logged?",
-        "Why isn't a signed vendor contract enough?",
-        "What could go wrong with the copy sent for R-105?"
+        "When does the GDPR allow a two-month extension?",
+        "Would the GDPR also require telling vendors about a correction?",
+        "What does privacy criterion P6 say about vendors?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00077.tbs-exhibits.v1",
+      "id": "TBS-ISC-00077.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Privacy Request Procedure.** This is the standard for the first two tables. Point 1 says which day is day 0, and the line under the list says when a request is complete. Points 3 to 6 give the deadline and the steps for each type of request. Point 2 says what proves identity, and point 7 says when more time is allowed.\n\n**Request Case Notes.** For each request, find the day it first reached Kelloway and the day of its last required step. Then check the proof of identity, whether vendors were told, what the reply said, and any message about more time. The date in the privacy team's log is not always the date you need.\n\n**Vendor File Review.** This is for the third table. Test each file twice. Compare its purpose and the people in it with the privacy notice. Then compare its contents with the data that the vendor's contract allows. The number of names in a file does not matter by itself.",
+      "text": "**Privacy Request Procedure.** This is the standard for the first two tables.\n\n- **Point 1 and the last line.** These set the two ends of the count: which day is day 0, and when a request is complete.\n- **Point 2.** Note what counts as proof of identity and what does not. One type of request needs no check.\n- **Points 3 to 6.** Each type of request has its own limit and its own list of steps. Tick off every step, including the ones that involve vendors, before you call a request complete.\n- **Point 7.** Note the three conditions for more time: the type of request, when the person is told, and what the person is told.\n\n**Request Case Notes.** This gives the facts for each request.\n\n- Several dates appear in each note, and only two of them set the number of days. Pick them with the procedure in hand, and write down why each one counts.\n- After the dates, check the proof of identity, the vendors, the content of the reply, and any message about more time. A request can be on time and still fail one of these.\n- R-103 and R-105 have no row in the first table, so for them the steps matter more than the count.\n\n**Vendor File Review.** This decides the third table, and its parts do different jobs.\n\n- **The privacy notice.** Compare each file's purpose with the three purposes it lists, and note the condition attached to one of them.\n- **The contracts.** Compare the contents of each file with the data allowed, item by item. All three contracts were in force in April.\n- **The files.** For each, note the purpose, the data, and who is on the list. The number of names matters only if part of the list should not be there.",
       "followups": [
-        "What should a privacy notice tell people?",
-        "How can a company confirm who is asking?",
-        "What should a contract with a data vendor say?"
+        "What does the GDPR say about confirming identity?",
+        "What should a contract with a data vendor include?",
+        "Which records does a data subject request leave behind?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00077.tbs-concept": 1,
-    "TBS-ISC-00077.tbs-steps": 1,
-    "TBS-ISC-00077.tbs-exhibits": 1
+    "TBS-ISC-00077.tbs-concept": 2,
+    "TBS-ISC-00077.tbs-steps": 2,
+    "TBS-ISC-00077.tbs-exhibits": 2
   }
 }

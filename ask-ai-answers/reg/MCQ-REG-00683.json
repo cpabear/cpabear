@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00683.mcq-concept.v2",
+      "id": "MCQ-REG-00683.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Qualified business income (QBI) starts with Schedule C net profit, then subtracts business-related adjustments: half of SE tax, self-employed health insurance, and the SEP contribution. Personal interest and a spouse's wages are not QBI.\n\nBelow the threshold, the deduction is the lesser of 20% of QBI, or 20% of taxable income before the deduction minus net capital gain.\n\nLee's QBI is $80,000 - $5,652 - $6,348 - $8,000 = $60,000. 20% is $12,000, less than 20% × $75,000 = $15,000.\n\nSee [Figuring QBI from Schedule C](/reg/taxation-of-entities/sole-proprietorship#figuring-qbi-from-schedule-c).",
+      "text": "This question tests how a sole proprietor figures qualified business income (QBI) and the §199A deduction below the threshold where the SSTB and W-2 wage limits begin.\n\nThe idea: QBI should measure the business's own net income. Schedule C net profit is the start, but some costs of the business are deducted elsewhere on the return, as adjustments to income. Those reduce QBI too:\n\n| Item | Effect on QBI | Lee |\n|---|---|---:|\n| Schedule C net profit | Starting point | $80,000 |\n| Deductible half of SE tax | Subtract | (5,652) |\n| Self-employed health insurance | Subtract | (6,348) |\n| SEP contribution | Subtract | (8,000) |\n| Interest on a personal savings account | Not QBI | 0 |\n| Spouse's wages | Not QBI | 0 |\n| QBI | | $60,000 |\n\nBelow the threshold, the deduction is the lesser of:\n\n- 20% of QBI: 20% × $60,000 = $12,000, or\n- 20% of taxable income before the QBI deduction, minus net capital gain: 20% × ($75,000 - $0) = $15,000.\n\nThe lesser is $12,000. The deduction reduces taxable income but not AGI, and it does not reduce self-employment tax. See [Figuring QBI from Schedule C](/reg/taxation-of-entities/sole-proprietorship#figuring-qbi-from-schedule-c).",
       "followups": [
         "Are wages from a second job ever QBI?",
         "Do capital gains ever count as QBI?",
         "Does the QBI deduction lower self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00683.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00683.mcq-explain-choices": 1,
-    "MCQ-REG-00683.mcq-concept": 2,
+    "MCQ-REG-00683.mcq-concept": 3,
     "MCQ-REG-00683.mcq-steps": 1
   }
 }

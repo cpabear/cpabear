@@ -3,33 +3,33 @@
   "hash": "d61f9a3df36d",
   "answers": [
     {
-      "id": "MCQ-ISC-00107.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00107.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a rollback procedure for restoring the earlier version. It provides the steps to reverse the change if it fails.\n\n**A baseline configuration showing the server's approved settings.** A baseline helps detect drift. It does not say how to undo a database change.\n\n**A system component inventory listing the affected hardware.** It tells what exists, not how to reverse a change.\n\n**A change request describing the change's purpose and risk.** It describes the change to support approval, which Grizzly already has. It does not say how to back the change out.\n\n**A rollback procedure for restoring the earlier version.** This is the answer. It might include a backup taken just before the change and steps to restore the old table structure.",
+      "text": "The answer is a rollback procedure for restoring the earlier version. Grizzly's policy requires every change to be reversible, and reversibility comes from a rollback procedure prepared before deployment: the steps for reversing a change that causes problems after it goes live.\n\n**A baseline configuration showing the server's approved settings.** A baseline records a system's approved configuration at a point in time, so that later changes can be measured against it. It is a yardstick for detecting drift, not a set of steps for undoing a database restructuring.\n\n**A system component inventory listing the affected hardware.** The inventory is a complete list of the hardware, software, and configuration items in the environment. It tells Grizzly what exists, not how to reverse a change to the customer table.\n\n**A change request describing the change's purpose and risk.** The change request supports approval: it describes the proposed change, its reason, its risk, and the approvals needed. Grizzly already has its approval. The request describes the change, not how to back it out.\n\n**A rollback procedure for restoring the earlier version.** This is the answer. Rollback procedures set out the steps for reversing a change that causes problems after deployment, which is what makes a change reversible. For a database change like this one, the procedure would typically include a backup taken just before the change and the steps for restoring the earlier table structure if the change fails. Preparing it before Saturday night matters: a rollback plan written after the order processing system breaks comes too late.\n\nEach of the four documents is part of a sound change process; only one serves the reversibility requirement.",
       "followups": [
         "What should a rollback procedure for a database change include?",
         "How does version control support reversing a code change?",
         "What does a baseline configuration help an auditor detect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00107.mcq-concept.v2",
+      "id": "MCQ-ISC-00107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sound change process makes changes authorized, tested, documented, segregated, and reversible. Reversible means you can return to the earlier state if the change fails.\n\n| Document | Job |\n|---|---|\n| System component inventory | Lists hardware, software, and configuration items |\n| Baseline configuration | Records approved settings |\n| Change request | Describes the change, risk, and approvals |\n| Ticketing records | Track the change to closure |\n| Rollback procedure | Reverses a failed change |\n\nOnly the last meets reversibility. Write it before deployment, not during an outage.\n\nSee [Tools and Documentation](/isc/information-systems/change-management#tools-and-documentation).",
+      "text": "This question tests the purpose of change management and the documents that support each part of it.\n\nThe idea in plain English: a sound change process makes every change authorized, tested, documented, segregated, and reversible. Reversible means that if a change fails after it goes live, the organization can get back to the way things were, quickly and in an orderly way, instead of improvising during an outage.\n\nThe rule: the chapter lists the documentation that keeps the process accountable, and each document does one job.\n\n| Document | Purpose |\n|---|---|\n| System component inventory | A complete list of the hardware, software, and configuration items |\n| Baseline configuration | The approved configuration at a point in time; later changes are measured against it |\n| Change request | Describes a proposed change, its reason, its risk, and the approvals needed |\n| Ticketing records | The history of each change from request through closure |\n| Rollback procedures | The steps for reversing a change that causes problems after deployment |\n\nApplied to Grizzly, the customer table restructuring is approved and tested, so authorization and testing are already met. The policy's remaining requirement for this change is reversibility. The only document whose purpose is reversing a change is a rollback procedure. For a database restructuring, that typically means a backup taken just before the change and the steps for restoring the earlier structure if the deployment fails. Prepared before Saturday night, it lets the team back out cleanly if orders stop flowing on Sunday. See [Tools and Documentation](/isc/information-systems/change-management#tools-and-documentation).",
       "followups": [
         "Why must a rollback plan be ready before deployment?",
         "What makes a change \"segregated\" under the five properties?",
         "How do ticketing records differ from change requests?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00107.mcq-explain-choices": 2,
-    "MCQ-ISC-00107.mcq-concept": 2,
+    "MCQ-ISC-00107.mcq-explain-choices": 3,
+    "MCQ-ISC-00107.mcq-concept": 3,
     "MCQ-ISC-00107.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "d65c93edd8fa",
   "answers": [
     {
-      "id": "MCQ-TCP-00636.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00636.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a rental apartment building, for vacant land held for investment. Since 2018, §1031 covers only real property held for business or investment, and \"like kind\" is very broad for real property.\n\n**A rental apartment building, for vacant land held for investment.** This is the answer. Both are real property held for business or investment. Improved and unimproved real property are like kind.\n\n**Delivery trucks, for newer delivery trucks.** Trucks are personal property, which §1031 no longer covers, so the trade-in is taxable.\n\n**Lots held for sale to customers, for farmland held for investment.** The lots are inventory to Bear. Property held primarily for sale is excluded.\n\n**A warehouse in Ohio, for a warehouse in Mexico.** U.S. and foreign real property are not like kind.",
+      "text": "The answer is a rental apartment building, for vacant land held for investment. Since 2018, §1031 covers only real property held for productive use in a business or for investment, and for real property \"like kind\" is very broad.\n\n**A rental apartment building, for vacant land held for investment.** This is the answer. Both properties are real property, and both are held for business or investment: the building is rented out and the land is held for investment. Improved and unimproved real property are like kind to each other, because \"like kind\" looks at the nature of the property, not its grade or quality.\n\n**Delivery trucks, for newer delivery trucks.** Trucks are personal property. Since the Tax Cuts and Jobs Act of 2017, §1031 applies only to real property, so trading in the old trucks is a taxable sale of them, even though the new trucks do the same job.\n\n**Lots held for sale to customers, for farmland held for investment.** The lots are real property, but Bear holds them primarily for sale, so they are inventory (dealer property) in its hands. Property held primarily for sale is excluded, and it does not matter that the farmland on the other side would qualify.\n\n**A warehouse in Ohio, for a warehouse in Mexico.** The buildings are used the same way, but U.S. real property and foreign real property are not like kind. Location is one of the few things that can disqualify an exchange of real property for real property.",
       "followups": [
         "Does a long lease of real property ever qualify?",
         "Is trading one cryptocurrency for another a like-kind exchange?",
         "Can a personal residence be part of a §1031 exchange?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00636.mcq-concept.v3",
+      "id": "MCQ-TCP-00636.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Swapping one business or investment property for another changes the form of the investment without ending it, so gain is deferred. Since 2018, this covers only real property.\n\n| Test | Qualifies | Does not |\n|---|---|---|\n| Kind | Real property, improved or not | Personal property, stocks, bonds, partnership interests, digital assets |\n| Use | Business or investment | Held primarily for sale; personal use |\n| Location | U.S. for U.S. | U.S. for foreign |\n\n\"Like kind\" refers to the nature of the property, not its quality. So only the apartment building and land pass all three tests. See [Qualifying Property](/tcp/property-transactions/nontaxable-disposition-of-assets#qualifying-property).",
+      "text": "This question tests which exchanges qualify for §1031 at all, before any gain is computed.\n\nThe idea is that when a taxpayer swaps one business or investment property for another, its investment has changed form rather than ended, so the Code defers the gain. Since the Tax Cuts and Jobs Act of 2017, that relief is limited to real property.\n\nEach property in the exchange has to pass three tests:\n\n| Test | Qualifies | Does not qualify |\n|---|---|---|\n| Kind of property | Real property, improved or unimproved | Personal property (trucks, machinery), stocks, bonds, partnership interests, digital assets |\n| How it is held | For productive use in a business or for investment | Inventory or property held primarily for sale; personal use |\n| Location | U.S. real property for U.S. real property | U.S. real property for foreign real property |\n\nWithin those limits, \"like kind\" refers to the nature of the property, not its grade or quality. An apartment building, a warehouse, farmland, and vacant land are all like kind to one another.\n\nHere the trucks fail the first test, the lots fail the second because Bear holds them for sale to customers, and the Mexican warehouse fails the third. The apartment building and the vacant land pass all three: both are real property held for business or investment, and nothing places either outside the United States. So the rental apartment building for vacant land held for investment is the exchange that qualifies. See [Qualifying Property](/tcp/property-transactions/nontaxable-disposition-of-assets#qualifying-property).",
       "followups": [
         "What if Bear held the lots for investment instead?",
         "Are stocks or partnership interests ever like kind?",
         "Can rental housing be exchanged for a retail store?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00636.mcq-explain-choices": 3,
-    "MCQ-TCP-00636.mcq-concept": 3,
+    "MCQ-TCP-00636.mcq-explain-choices": 4,
+    "MCQ-TCP-00636.mcq-concept": 4,
     "MCQ-TCP-00636.mcq-remember": 1
   }
 }

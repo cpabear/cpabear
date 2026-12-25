@@ -60,7 +60,7 @@ Restricted cash: balance sheet vs. cash flow statement
 
 ???
 
-**Balance sheet:** separately from unrestricted cash, as a current or noncurrent asset depending on when the cash will be used.
+**Balance sheet:** separately from unrestricted cash, as a current or noncurrent asset, depending on its purpose and when it will be used. Cash to buy or build a long-term asset is noncurrent.
 
 **Statement of cash flows:** together with cash and cash equivalents, in the beginning and ending balances.
 

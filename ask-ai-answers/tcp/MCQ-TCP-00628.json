@@ -3,16 +3,16 @@
   "hash": "7182e85b8e75",
   "answers": [
     {
-      "id": "MCQ-TCP-00628.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00628.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $140,000. Outside basis starts with the warehouse's basis, drops by the debt Bruin takes over, and rises by Riley's share of that debt.\n\n**$60,000.** This subtracts Riley's share of the debt, 40% × $100,000 = $40,000, instead of adding it: $200,000 - $100,000 - $40,000. The share of new debt is a deemed contribution of money.\n\n**$100,000.** This subtracts the whole mortgage and stops. Riley keeps a 40% × $100,000 = $40,000 share as a partner.\n\n**$140,000.** This is the answer. Net relief is $100,000 - $40,000 = $60,000, within the $200,000 basis, so there is no gain. Basis is $200,000 - $100,000 + $40,000 = $140,000.\n\n**$200,000.** This ignores the mortgage. Debt relief is a deemed distribution of money.",
+      "text": "The answer is $140,000. Riley's outside basis starts with her basis in the warehouse, goes down by the debt Bruin takes over, and goes back up by her share of that debt as a partner.\n\n**$60,000.** This subtracts Riley's 40% share of the mortgage instead of adding it: $200,000 - $100,000 - $40,000 = $60,000. Her share of Bruin's new liability is treated as a contribution of money, so it increases her basis.\n\n**$100,000.** This subtracts the whole mortgage, $200,000 - $100,000 = $100,000, and stops. Riley does not shed all of the debt. As a 40% partner she keeps a 40% × $100,000 = $40,000 share of it, which goes back into her basis.\n\n**$140,000.** This is the answer. The $100,000 of debt Bruin assumes is a deemed distribution of money, and her $40,000 share of Bruin's new liability is a deemed contribution of money. Her net relief is $100,000 - $40,000 = $60,000, less than her $200,000 basis, so she recognizes no gain. Her outside basis is $200,000 - $100,000 + $40,000 = $140,000.\n\n**$200,000.** This ignores the mortgage. Relief from the debt is a deemed distribution of money, offset only in part by Riley's share of it as a partner.\n\nThe warehouse's $500,000 FMV is there to distract. Outside basis is built from tax basis and the debt, not from value.",
       "followups": [
         "When would Riley recognize gain on this contribution?",
         "What is Bruin's basis in the warehouse?",
         "What if Riley's share of liabilities were 10%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00628.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00628.mcq-steps.v1",
+      "id": "MCQ-TCP-00628.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with Riley's basis in the warehouse.** $200,000.\n2. **Subtract the debt Bruin assumes.** $200,000 - $100,000 = $100,000.\n3. **Add Riley's share of Bruin's new liability.** 40% × $100,000 = $40,000: $100,000 + $40,000 = $140,000.\n4. **Check for gain.** Net relief is $100,000 - $40,000 = $60,000, less than her $200,000 basis, so no gain.\n5. **Ignore the FMV.** The $500,000 value does not enter the computation.\n\nAnswer: $140,000.\n\nFor a mortgaged contribution, write the three lines in this order: basis contributed, minus the whole debt, plus the partner's share. If the total is negative, that amount is gain and basis is zero.",
+      "text": "1. **Starting basis.** A contribution is not a taxable sale, so Riley's interest begins with her basis in the warehouse, $200,000. The $500,000 FMV plays no part in outside basis.\n2. **Relief from the debt.** Bruin now owes the mortgage. Being freed of a debt is like receiving money, so it reduces basis: $200,000 - $100,000 = $100,000.\n3. **Share of the new partnership debt.** As a partner, Riley still carries part of it, which is like putting money in: 40% × $100,000 = $40,000.\n4. **Outside basis.** $100,000 + $40,000 = **$140,000**.\n5. **Gain check.** Only net relief can produce gain: $100,000 - $40,000 = $60,000. That is less than her $200,000 basis, so none is recognized.\n\nThe most common slip is to stop after step 2, which gives $100,000 and forgets that she is still responsible for a share of the loan. Subtracting her $40,000 share instead of adding it gives $60,000.",
       "followups": [
         "What if Riley's basis in the warehouse were $50,000?",
         "What if Bruin had other liabilities of $50,000?",
         "What if Riley later sells her interest for $300,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00628.mcq-explain-choices": 2,
+    "MCQ-TCP-00628.mcq-explain-choices": 3,
     "MCQ-TCP-00628.mcq-concept": 1,
-    "MCQ-TCP-00628.mcq-steps": 1
+    "MCQ-TCP-00628.mcq-steps": 2
   }
 }

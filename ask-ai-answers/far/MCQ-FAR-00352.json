@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00352.mcq-concept.v2",
+      "id": "MCQ-FAR-00352.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When the estimated cost of an asset retirement obligation (ARO) changes, the ARO and the asset retirement cost are adjusted together. An **increase** is discounted at the **current** credit-adjusted risk-free rate, like a new liability. A **decrease** uses the **original** rate.\n\nExit cost liabilities under ASC 420 differ: they keep the original rate for both.\n\nBear's estimate went up, so it uses 6% for the 7 years left. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "text": "This review question tests how a revised estimate changes an asset retirement obligation (ARO), and how that rule differs from the one for exit costs.\n\nIn plain English: Bear recorded its reclamation duty at the present value of the expected cost. New regulations make the job more expensive. The extra cost is a new piece of the obligation that Bear takes on now, so it is valued the way a new liability would be: at today's credit-adjusted risk-free rate, for the time left until reclamation.\n\nThe rule (ASC 410-20): the ARO and the asset retirement cost are adjusted together when the estimate changes. An **increase** is discounted at the **current** credit-adjusted risk-free rate. A **decrease** is discounted at the **original** rate used when the obligation was first recognized.\n\n| Revision | ARO (ASC 410-20) | Exit cost liability (ASC 420) |\n|---|---|---|\n| Increase | Current rate | Original rate |\n| Decrease | Original rate | Original rate |\n\nApplied to Bear: an increase, so 6%. Reclamation is due at the end of Year 10, and the revision comes at the beginning of Year 4, leaving 7 periods. $120,000 × 0.665057 = $79,807.\n\n```journal\nJan 1, Year 4\nDr. Mine (asset retirement cost)[a] 79,807\nCr. Asset retirement obligation[l] 79,807\n```\n\nBear depreciates the added cost over the remaining 7 years. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
       "followups": [
         "Why do increases and decreases use different rates?",
         "How is accretion computed after the new layer?",
         "Is the increase ever recognized as an immediate expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00352.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00352.mcq-explain-choices": 1,
-    "MCQ-FAR-00352.mcq-concept": 2,
+    "MCQ-FAR-00352.mcq-concept": 3,
     "MCQ-FAR-00352.mcq-steps": 1
   }
 }

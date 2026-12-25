@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00325.mcq-concept.v2",
+      "id": "MCQ-FAR-00325.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A long-term loan is not all long-term. Payments due within one year of the balance sheet date (or the operating cycle, if longer) will use current assets.\n\nThose are a current liability. The rest is long-term debt, net of current portion. Accrued interest at year-end is a separate current liability, interest payable, not part of principal.\n\nSee [Current Portion of Long-Term Debt](/far/liabilities/current-liabilities-and-contingencies#current-portion-of-long-term-debt).",
+      "text": "This question tests the current portion of long-term debt.\n\nIn plain English: a long-term loan is not all long-term. Each payment due in the coming year will use current assets, so that part belongs with current liabilities, even though the loan as a whole runs for years.\n\nThe rule: the part of a long-term obligation due within one year of the balance sheet date (or the operating cycle, if longer) is classified as a current liability. The rest is reported as long-term debt, net of current portion. Interest accrued at year-end is a separate current liability, interest payable, not part of the principal.\n\nApplied to Bear at December 31, Year 1:\n\n| Item | Due | Classification | Amount |\n|---|---|---|---:|\n| Term loan installment | June 30, Year 2 | Current portion of long-term debt | $100,000 |\n| Remaining term loan installments | Years 3 through 6 | Long-term debt | 400,000 |\n| Note payable | April 1, Year 3 | Long-term debt | 250,000 |\n| Accrued interest | With the June 30 installment | Interest payable (current) | 20,000 |\n\nThe current portion of long-term debt is $100,000. The $20,000 is also current, but it is reported as interest payable. See [Current Portion of Long-Term Debt](/far/liabilities/current-liabilities-and-contingencies#current-portion-of-long-term-debt).",
       "followups": [
         "How would refinancing the next installment change this?",
         "How is the $20,000 of interest computed?",
         "Does the operating cycle ever extend the one-year test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00325.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00325.mcq-explain-choices": 1,
-    "MCQ-FAR-00325.mcq-concept": 2,
+    "MCQ-FAR-00325.mcq-concept": 3,
     "MCQ-FAR-00325.mcq-steps": 1
   }
 }

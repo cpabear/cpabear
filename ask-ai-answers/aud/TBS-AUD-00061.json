@@ -3,45 +3,45 @@
   "hash": "1dabd90344ac",
   "answers": [
     {
-      "id": "TBS-AUD-00061.tbs-concept.v2",
+      "id": "TBS-AUD-00061.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Independence depends on who holds the interest or relationship, and what kind it is.\n\n- **Covered members.** These include the engagement team and partners in the lead engagement partner's office. Their immediate family's interests count as theirs.\n- **Financial interests.** A direct interest impairs independence at any amount. An indirect one, such as through an undirected fund, impairs only if material.\n- **Close relatives.** These include a parent who is not a dependent. A relative's interest impairs independence if a team member knows that it is material to the relative.\n- **Loans.** A covered member may keep certain loans, called grandfathered loans, made before the lender became a client or the borrower became covered. A few other kinds are permitted. Others impair independence.\n- **Nonattest services.** The firm may never take on a management responsibility.\n\nFor each matter here, first ask whether the person is covered, then apply the matching test. See [Independence](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#independence).",
+      "text": "Whether a relationship impairs independence depends first on whose it is and then on what kind it is. The same share of stock can be fatal in one person's hands and harmless in another's. Work in that order: the person, the specific rule, and only then the conceptual framework.\n\n- **The person.** Covered members include everyone on the engagement team and every partner in the office where the lead partner primarily practices. Immediate family (a spouse or a dependent) stands in the covered member's place. Close relatives (parents, siblings, and nondependent children) have a narrower rule. Friends have no rule of their own.\n- **Direct or indirect.** Stock you own is a direct interest, and it impairs independence at any amount. Stock held through a fund that you do not direct is an indirect interest, and it impairs only if it is material to you. Measure your share of what the fund holds in the client.\n- **A close relative's holding.** For someone on the team, it impairs independence if it is material to the relative and the team member knows that. It also does if it gives the relative significant influence over the client. A key position is a separate test.\n- **Loans.** A loan from a client impairs independence unless it fits an exception. A secured loan made before the lender became an attest client may be kept while it stays current on its original terms. A few low-risk kinds are allowed at any time.\n- **Nonattest services.** The firm may help if management makes the decisions, a qualified person oversees the work, and the understanding is in writing. It may never decide for management.\n\nFor Tollgate, check each person's office and role, each loan's date and collateral, and who decides in each service. See [Independence](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#independence).",
       "followups": [
-        "Who counts as a covered member?",
-        "What is the difference between immediate family and close relatives?",
-        "When is a financial interest indirect?"
+        "How long does the period of the professional engagement last?",
+        "How long may a partner keep inherited client stock?",
+        "Must a network firm be independent of Tollgate too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00061.tbs-steps.v2",
+      "id": "TBS-AUD-00061.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Ostwald (B2).** A partner in the lead partner's Omaha office is a covered member, even without working on Tollgate. A direct interest impairs at any amount: Impaired, direct financial interest.\n2. **Feltham (B3).** This Lincoln partner has no tie to the engagement, so she is not a covered member. Her 0.2% is also under the 5% limit on what partners who are not covered members may own. Not impaired, not a covered member.\n3. **Moorcroft's husband (B4).** Moorcroft is on the team, and her husband is immediate family, so his interest counts as hers. The diversified, undirected fund is indirect. The look-through amount, $48,000 × 1.5% = $720, is immaterial to their $1.2 million. Not impaired, immaterial indirect interest.\n4. **Boughton's fund (B5).** It is also indirect, but $96,000 is about 15% of net worth. Impaired, material indirect interest.\n5. **Tremont's father (B6).** The stock is material to this close relative, over half of net worth, and Caleb knows. Impaired, close relative's material, known interest.\n6. **Cardona's car loan (B7).** A normal-terms auto loan secured by the car is permitted. Not impaired, permitted loan.\n7. **Boughton's mortgage (B8).** It predates Tollgate becoming a client, is current, unchanged, and well secured. Not impaired, grandfathered loan.\n8. **Ivey's credit line (B9).** Ivey opened it while already on the team, and it is not a permitted loan type. Its $40,000 balance exceeds the $10,000 consumer loan limit. Impaired, loan neither grandfathered nor permitted.\n9. **Drafting statements (B10).** The CFO will make every decision and accept responsibility, and the firm will document that understanding. Not impaired, nonattest requirements are met.\n10. **Charge-off approval (B11).** Approving charge-offs authorizes transactions, even for only three months. Impaired, management responsibility.\n11. **Rowntree's friend (B12).** A former roommate is not family, so no specific rule applies. Evaluate the familiarity threat under the conceptual framework.",
+      "text": "1. **Ostwald's shares (B2).** Engagement Information puts the lead partner in Omaha, so every Omaha partner is a covered member, whether or not he works on Tollgate. A direct interest impairs at any amount, even $6,000: **Impaired: a direct financial interest held by a covered member or immediate family**.\n2. **Feltham's shares (B3).** She is in Lincoln and has no link to the engagement: **Not impaired: the individual is not a covered member**. Her 0.2% is also far below the 5% limit for other partners.\n3. **Moorcroft's husband's fund (B4).** He is immediate family, so his interest counts as hers. The fund is diversified and they do not direct it, so the interest is indirect. It amounts to $48,000 × 1.5% = $720 against about $1.2 million: **Not impaired: an indirect financial interest that is not material to the covered member**.\n4. **Boughton's fund (B5).** This is indirect too, but her share of the Tollgate holding is $96,000, about 15% of her net worth: **Impaired: an indirect financial interest that is material to the covered member**.\n5. **Tremont's father's stock (B6).** A nondependent parent is a close relative. The $220,000 is more than half of his net worth, and Caleb has known of it for years: **Impaired: a close relative's interest that is material to the relative and known to the team member**. That he has no job at Tollgate does not help, because the key position test is separate.\n6. **Cardona's car loan (B7).** A loan secured by the car, made on normal terms and current, is allowed at any time: **Not impaired: a grandfathered loan or a permitted loan**.\n7. **Boughton's mortgage (B8).** It dates from June, Year 0, before the first engagement letter on March 4, Year 1. It is current, its terms have not changed, and the house covers the balance. Same choice: **Not impaired: a grandfathered loan or a permitted loan**.\n8. **Ivey's credit line (B9).** He opened it in October, Year 2, when Tollgate was already a client and he was on the team, so it is not grandfathered. A home equity line is not one of the permitted kinds either: **Impaired: a loan from the client that is neither grandfathered nor a permitted loan**.\n9. **Drafting the statements (B10).** The CFO, a CPA, will decide everything, review the draft, and accept responsibility, and the understanding will be in writing: **Not impaired: the general requirements for nonattest services are met**.\n10. **Approving charge-offs (B11).** This is a decision made on Tollgate's behalf, and three months is no exception: **Impaired: the firm would assume a management responsibility**.\n11. **Rowntree's roommate (B12).** A friend is neither immediate family nor a close relative: **Evaluate the threat under the conceptual framework; no specific rule addresses it**. The threat is familiarity.",
       "followups": [
-        "Would selling the shares cure Ostwald's problem?",
-        "What makes a loan grandfathered?",
+        "Would moving Tremont off the team solve his problem?",
+        "What if Feltham transferred to the Omaha office?",
         "What safeguards could address Rowntree's friendship?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00061.tbs-exhibits.v1",
+      "id": "TBS-AUD-00061.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Information.** Use the offices and the team list to decide who is a covered member, for every matter about a person. Use the March 4, Year 1, engagement letter to date the start of the client relationship, which matters for the loans. Note that Tollgate is a nonissuer bank. You can skip the audit fees.\n\n**Independence Coordinator's Memo.** Each numbered matter matches a row. For investments, note who holds them, whether the holding is direct or through a fund, who directs it, and its size against net worth. For loans, note the date, collateral, amount, and terms. For the two services, note who decides and who approves. For Dana Rowntree, note the exact relationship. You can skip the checking accounts, which are not one of the rows.",
+      "text": "**Engagement Information.** This tells you who is covered and when the relationship began. Read it before the memo, and keep it open.\n\n- **Offices and engagement team.** For every person in the memo, ask whether they are on the team, and if not, which office they work in. The answer decides whether you go on to the next test at all.\n- **Engagement.** The date of the first engagement letter is the line that loans are measured against. No notice of ending means that the relationship has run without a break.\n- **Client.** Tollgate is a nonissuer, so the AICPA Code applies. It is also a bank, which matters because the loan exceptions are for lenders.\n- **Fees.** These change no answer.\n\n**Independence Coordinator's Memo.** Each numbered matter is one row.\n\n- **Matters 1 to 5, investments.** Note who holds the interest and how that person is related to a covered member. Then ask whether it is held directly or through a fund, who directs the fund, and how large it is beside the net worth given. For matter 3, compute the share of the fund that is Tollgate stock. For matter 5, note what Caleb knows.\n- **Matters 6 to 8, loans.** For each one, compare its date with the start of the client relationship and with the borrower's time on the team. Then check the collateral and whether the terms have changed. The opening paragraph gives facts that apply to all three.\n- **Matters 9 and 10, services.** Ask one question: who decides?\n- **Matter 11.** Name the relationship exactly, and look for a rule that covers it.\n- **The checking accounts.** No row asks about them, so they change no answer.",
       "followups": [
-        "Why does it matter whether a fund is diversified?",
-        "Which loans may a covered member get from a client?",
-        "What conditions apply to nonattest services?"
+        "What counts as a key position at a client?",
+        "When is a holding in a mutual fund a direct interest?",
+        "What if an employee receives a job offer from the client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00061.tbs-concept": 2,
-    "TBS-AUD-00061.tbs-steps": 2,
-    "TBS-AUD-00061.tbs-exhibits": 1
+    "TBS-AUD-00061.tbs-concept": 3,
+    "TBS-AUD-00061.tbs-steps": 3,
+    "TBS-AUD-00061.tbs-exhibits": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01035.mcq-concept.v2",
+      "id": "MCQ-BAR-01035.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A participating government reports its equity interest in a joint venture as an investment in its government-wide statement of net position, and in a proprietary fund if one holds the interest. It works like the equity method:\n\n- Start at cost.\n- Add the government's share of each year's increase in net position (subtract its share of a decrease), whether or not distributed.\n- Subtract distributions received.\n\nIt is not remeasured to fair value, so the $7,000,000 appraisal changes nothing.\n\nSee [Reporting an Equity Interest in a Joint Venture](/bar/governmental-financial-statements/financial-reporting-entity#reporting-an-equity-interest-in-a-joint-venture).",
+      "text": "This question tests how a government measures its **equity interest in a joint venture**.\n\nThe idea: the county owns a share of the authority's net resources. As the authority's net position grows, the county's share grows with it, and when the authority pays the county cash, part of that share has been taken out. The investment tracks the county's share, not what someone would pay for it.\n\nThe rule: a participating government reports its equity interest as an investment, an asset, in its government-wide statement of net position, and in a proprietary fund if one holds the interest. The measurement works like the equity method:\n\n- record the initial investment at cost,\n- increase it each year by the government's share of the joint venture's increase in net position (or decrease it by its share of a decrease), whether or not that share is distributed, and\n- reduce it by the distributions received.\n\nThe investment is not remeasured to fair value.\n\n| | Amount |\n|---|--:|\n| Cost, January 1, Year 1 | $6,000,000 |\n| Share of Year 1 increase: 30% × $2,000,000 | 600,000 |\n| Year 1 distribution | (300,000) |\n| Share of Year 2 increase: 30% × $1,000,000 | 300,000 |\n| Year 2 distribution | (150,000) |\n| Investment, December 31, Year 2 | $6,450,000 |\n\nThe $7,000,000 appraisal does not change the reported amount. See [Reporting an Equity Interest in a Joint Venture](/bar/governmental-financial-statements/financial-reporting-entity#reporting-an-equity-interest-in-a-joint-venture).",
       "followups": [
         "What is an equity interest, exactly?",
         "Why do distributions reduce the investment?",
         "Does the county report its share of the authority's debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01035.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01035.mcq-explain-choices": 1,
-    "MCQ-BAR-01035.mcq-concept": 2,
+    "MCQ-BAR-01035.mcq-concept": 3,
     "MCQ-BAR-01035.mcq-steps": 1
   }
 }

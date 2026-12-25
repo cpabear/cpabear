@@ -3,33 +3,33 @@
   "hash": "e532fc648719",
   "answers": [
     {
-      "id": "MCQ-REG-00071.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00071.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Jordan, who owns 60% of a U.S. corporation that holds the account and cannot sign on it. Owning more than 50% of a corporation gives a financial interest in its foreign accounts, which is enough to file.\n\n**Jordan, who owns 60% of a U.S. corporation that holds the account.** This is the answer. The corporation files its own FBAR, and Jordan must file too.\n\n**Kai, who owns 40% of a U.S. corporation that holds the account.** At 50% or less there is no financial interest, and Kai has no signature authority.\n\n**Lee, whose wife holds the account in her own name alone.** A spouse's separate account is not his. He has no interest in it and cannot sign on it.\n\n**Morgan, whose only foreign account holds nothing but virtual currency.** Under FinCEN's current position, such an account is not reportable. FinCEN has said it intends to propose a change.",
+      "text": "The answer is Jordan, who owns 60% of a U.S. corporation that holds the account and cannot sign on it. A person has a financial interest in the foreign accounts of a corporation in which the person owns, directly or indirectly, more than 50% of the vote or value. The account's value exceeded $10,000, so Jordan must file, with or without signature authority.\n\n**Jordan, who owns 60% of a U.S. corporation that holds the account.** This is the answer. Owning more than 50% makes the corporation's foreign account count as Jordan's for the FBAR. The corporation files its own FBAR for the account it owns, and Jordan must file too, because of the financial interest.\n\n**Kai, who owns 40% of a U.S. corporation that holds the account.** An owner of 50% or less of a corporation has no financial interest in its accounts. Kai also cannot sign on the account, so neither connection applies.\n\n**Lee, whose wife holds the account in her own name alone.** A spouse's separately owned account is not the other spouse's. Lee is not the owner of record, does not own the account through an entity, and has no authority to sign on it. His wife may have to file, but Lee does not.\n\n**Morgan, whose only foreign account holds nothing but virtual currency.** Under FinCEN's current position, a foreign account that holds only virtual currency is not reportable on the FBAR. FinCEN has said it intends to propose changing this, but for now Morgan has nothing to report.",
       "followups": [
         "Would Kai have to file with signature authority?",
         "How does the rule work for a partnership interest?",
         "How long must FBAR records be kept?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00071.mcq-concept.v2",
+      "id": "MCQ-REG-00071.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A U.S. person must count a foreign account for the FBAR if the person has either:\n\n- **A financial interest.** Being the owner of record or holder of legal title, or having an agent or nominee hold it. Owning **more than 50%** of a corporation (vote or value) or partnership (profits or capital) counts too.\n- **Signature authority.** Being able, alone or with others, to control the money by dealing directly with the institution.\n\nEither one is enough. So Jordan, with a 60% stake, files without any signature authority. See [Financial Interest and Signature Authority](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#financial-interest-and-signature-authority).",
+      "text": "This question tests which foreign accounts count as a person's own for the FBAR.\n\nIn plain English, the FBAR reaches more than accounts held in a person's own name. A U.S. person counts every foreign financial account in which the person has either of two connections:\n\n- **Financial interest.** The person is the owner of record or holds legal title, even for someone else's benefit, or an agent or nominee holds the account for the person. A person also has a financial interest in the accounts of a corporation in which the person owns, directly or indirectly, **more than 50%** of the vote or value, and of a partnership in which the person owns more than 50% of the profits or capital.\n- **Signature authority.** The person can control the disposition of money or other assets in the account by direct communication with the financial institution, alone or with someone else.\n\n| Person | Financial interest? | Signature authority? | Must file? |\n|---|---|---|---|\n| Jordan, 60% owner | Yes, over 50% | No | Yes |\n| Kai, 40% owner | No, 50% or less | No | No |\n| Lee, spouse of the owner | No | No | No |\n| Morgan, virtual currency only | Yes, but the account is not reportable | No | No |\n\nJordan's 60% stake is enough on its own. Signature authority is a second, independent route to filing, so Jordan does not need it. See [Financial Interest and Signature Authority](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#financial-interest-and-signature-authority).",
       "followups": [
         "Must an employee with signature authority file?",
         "Who is exempt from the signature authority rule?",
         "Do accounts held by a nominee count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00071.mcq-explain-choices": 2,
-    "MCQ-REG-00071.mcq-concept": 2,
+    "MCQ-REG-00071.mcq-explain-choices": 3,
+    "MCQ-REG-00071.mcq-concept": 3,
     "MCQ-REG-00071.mcq-remember": 1
   }
 }

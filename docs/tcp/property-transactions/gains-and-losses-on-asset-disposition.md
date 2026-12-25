@@ -1136,7 +1136,13 @@ The gain an installment sale defers rides on the buyer's note, so a seller who p
 
 Two transfers carry the deferral over instead. A note that passes at the holder's death goes to the heir, who reports the gain as the payments arrive. The deferred gain is income in respect of a decedent, so the note gets no step-up in basis. A transfer to a spouse, or to a former spouse incident to a divorce, also leaves the deferral in place, with the spouse treated as the seller would have been.
 
-> **Example:** Alex sold investment land with a basis of \$200,000 for \$500,000, taking \$100,000 at closing and a \$400,000 note. The gross profit percentage is 60%, so the note's basis is \$400,000 - 60% × \$400,000 = \$160,000. Before collecting any principal, Alex sells the note to a bank for \$370,000 and recognizes \$370,000 - \$160,000 = \$210,000 of gain, a long-term capital gain because Alex held the land for years. Had Alex given the note to a niece when it was worth \$370,000, the gain would be the same.
+> **Example:** Alex sold investment land with a basis of \$200,000 for \$500,000, taking \$100,000 at closing and a \$400,000 note. Before collecting any principal, Alex sells the note to a bank for \$370,000.
+>
+> 1. **Gross profit percentage:** \$300,000 ÷ \$500,000 = 60%
+> 2. **Basis of the note:** \$400,000 - 60% × \$400,000 = \$160,000
+> 3. **Gain recognized:** \$370,000 - \$160,000 = **\$210,000**, a long-term capital gain because Alex held the land for years
+>
+> Had Alex given the note to a niece when it was worth \$370,000, the gain would be the same.
 
 <MultipleChoice id="MCQ-TCP-00713">
 

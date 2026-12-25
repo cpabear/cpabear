@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00978",
-  "hash": "496ae19cbcbb",
+  "hash": "c69f8dc7f4ca",
   "answers": [
     {
-      "id": "MCQ-AUD-00978.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00978.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reliance on another firm's audit of a subsidiary, dividing responsibility. PCAOB standards separate explanatory language the auditor must include from emphasis paragraphs it may add, and dividing responsibility with a referred-to auditor is on the required list.\n\n**Significant transactions with entities that Grizzly's chief executive controls.** Significant related party transactions are a typical subject for an emphasis paragraph. The auditor may add one at its discretion, since the matter is disclosed, but nothing requires it.\n\n**Reliance on another firm's audit of a subsidiary, dividing responsibility.** This is the answer. When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so and state the magnitude of the portion that firm audited. That is required explanatory language.\n\n**An unusually important subsequent event that occurred after year-end.** This is another matter the auditor may emphasize by choice. It does not require explanatory language.\n\n**An uncertainty about the outcome of a significant pending lawsuit.** A properly disclosed litigation uncertainty may be emphasized, but no paragraph is required. Among uncertainties, only substantial doubt about going concern requires explanatory language.\n\nThe opinion is unqualified in every case. Neither explanatory language nor an emphasis paragraph changes it.",
+      "text": "The answer is reliance on another firm's audit of a subsidiary, dividing responsibility. PCAOB standards separate explanatory language the auditor must include from emphasis paragraphs it may add, and dividing responsibility with a referred-to auditor is on the required list.\n\n**Significant transactions with entities that Grizzly's chief executive controls.** Significant related party transactions are a typical subject for an emphasis paragraph. The auditor may add one at its discretion, since the matter is disclosed, but nothing requires it.\n\n**Reliance on another firm's audit of a subsidiary, dividing responsibility.** This is the answer. When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so, name that firm, and state the magnitude of the portion it audited. That is required explanatory language.\n\n**An unusually important subsequent event that occurred after year-end.** This is another matter the auditor may emphasize by choice. It does not require explanatory language.\n\n**An uncertainty about the outcome of a significant pending lawsuit.** A properly disclosed litigation uncertainty may be emphasized, but no paragraph is required. Among uncertainties, only substantial doubt about going concern requires explanatory language.\n\nThe opinion is unqualified in every case. Neither explanatory language nor an emphasis paragraph changes it.",
       "followups": [
         "How does a nonissuer report substantial doubt about going concern?",
         "What must the report say about the other firm's portion?",
         "Would adopting a new credit loss standard require explanatory language?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00978.mcq-concept.v1",
+      "id": "MCQ-AUD-00978.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the PCAOB's version of the extra paragraphs. Issuer reports do not use the terms \"emphasis of matter\" or \"other matter.\" Instead, AS 3101 and related standards sort extra paragraphs into two groups:\n\n| Group | When | Examples |\n|---|---|---|\n| Explanatory paragraphs | Required in specific situations | Substantial doubt about going concern (AS 2415); a change in accounting principle or correction of a material misstatement that materially affects comparability (AS 2820); dividing responsibility with a referred-to auditor (AS 1206) |\n| Emphasis paragraphs | The auditor's choice, for a matter disclosed in the statements | Significant related party transactions, an unusually important subsequent event, an uncertainty |\n\nNeither group changes the opinion.\n\nGrizzly's four matters sort cleanly. The related party transactions, the subsequent event, and the pending lawsuit are all disclosed matters the auditor may emphasize, so none of them requires anything. Relying on another firm's audit of a subsidiary and dividing responsibility with it is on the required list: the report says so and states the magnitude of the portion the other firm audited.\n\nSo the division of responsibility is the matter that requires explanatory language. See [Explanatory and Emphasis Paragraphs (Issuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#explanatory-and-emphasis-paragraphs-issuers).",
+      "text": "This question tests the PCAOB's version of the extra paragraphs. Issuer reports do not use the terms \"emphasis of matter\" or \"other matter.\" Instead, AS 3101 and related standards sort extra paragraphs into two groups:\n\n| Group | When | Examples |\n|---|---|---|\n| Explanatory paragraphs | Required in specific situations | Substantial doubt about going concern (AS 2415); a change in accounting principle or correction of a material misstatement that materially affects comparability (AS 2820); dividing responsibility with a referred-to auditor (AS 1206) |\n| Emphasis paragraphs | The auditor's choice, for a matter disclosed in the statements | Significant related party transactions, an unusually important subsequent event, an uncertainty |\n\nNeither group changes the opinion.\n\nGrizzly's four matters sort cleanly. The related party transactions, the subsequent event, and the pending lawsuit are all disclosed matters the auditor may emphasize, so none of them requires anything. Relying on another firm's audit of a subsidiary and dividing responsibility with it is on the required list: the report says so, names the other firm, and states the magnitude of the portion it audited.\n\nSo the division of responsibility is the matter that requires explanatory language. See [Explanatory and Emphasis Paragraphs (Issuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#explanatory-and-emphasis-paragraphs-issuers).",
       "followups": [
         "How is a predecessor's audit shown in an issuer's filing?",
         "Does an emphasis paragraph need a disclosure in the statements?",
         "Does a restatement require explanatory language for an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00978.mcq-explain-choices": 1,
-    "MCQ-AUD-00978.mcq-concept": 1,
+    "MCQ-AUD-00978.mcq-explain-choices": 2,
+    "MCQ-AUD-00978.mcq-concept": 2,
     "MCQ-AUD-00978.mcq-remember": 1
   }
 }

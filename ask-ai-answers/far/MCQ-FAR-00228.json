@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00228.mcq-steps.v1",
+      "id": "MCQ-FAR-00228.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Back into purchases from the LIFO numbers.** Purchases = cost of goods sold + ending inventory - beginning inventory = $900,000 + $230,000 - $200,000 = $930,000.\n2. **Restate inventory at FIFO.** Add the reserve: January 1, $200,000 + $40,000 = $240,000; December 31, $230,000 + $55,000 = $285,000.\n3. **Compute FIFO cost of goods sold.** $240,000 + $930,000 - $285,000 = $885,000.\n4. **Check with the shortcut.** The reserve rose $55,000 - $40,000 = $15,000, and $900,000 - $15,000 = $885,000.\n\nOn the exam, only the change in the reserve during the year touches that year's cost of goods sold; the balance is cumulative.",
+      "text": "1. **Purchases.** What Bear bought does not depend on the inventory method, so find it from the LIFO figures: $900,000 + $230,000 - $200,000 = $930,000.\n2. **Beginning inventory at FIFO.** The reserve is the amount by which FIFO exceeds LIFO, so add it: $200,000 + $40,000 = $240,000.\n3. **Ending inventory at FIFO.** $230,000 + $55,000 = $285,000.\n4. **FIFO cost of goods sold.** $240,000 + $930,000 - $285,000 = **$885,000**.\n5. **Shortcut.** Only the change in the reserve matters: $55,000 - $40,000 = $15,000. FIFO kept that much more cost in inventory during Year 2, so it charged that much less to expense: $900,000 - $15,000 = $885,000.\n6. **Sales.** The $1,400,000 stays out, because the cost flow method does not change it.\n\nThe most common slip is to subtract the whole ending reserve, which has built up over many years, and get $845,000. Adding the $15,000 instead of subtracting it gives $915,000.",
       "followups": [
         "What is the cumulative effect of LIFO on pretax income?",
         "What if the ending reserve were $30,000?",
         "What does a growing LIFO reserve say about prices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00228.mcq-explain-choices": 1,
     "MCQ-FAR-00228.mcq-concept": 1,
-    "MCQ-FAR-00228.mcq-steps": 1
+    "MCQ-FAR-00228.mcq-steps": 2
   }
 }

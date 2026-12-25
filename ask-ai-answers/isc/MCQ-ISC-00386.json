@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00386.mcq-concept.v2",
+      "id": "MCQ-ISC-00386.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The CSF Tiers describe how rigorous an organization's cybersecurity risk governance and management practices are.\n\n| Tier | Name | Characteristics |\n|---|---|---|\n| 1 | Partial | Ad hoc and reactive; limited awareness of cybersecurity risk |\n| 2 | Risk Informed | Approved by management but may not be organization-wide policy |\n| 3 | Repeatable | Formally approved, expressed as policy, and updated regularly |\n| 4 | Adaptive | Adapt from lessons learned and predictive indicators; continuous improvement |\n\nKodiak's approved, organization-wide policy is past Tier 2, and its yearly updates fit Tier 3. Reaching Tier 4 is the board's target, not a description of today. See [Tiers](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#tiers).",
+      "text": "This question tests the CSF Tiers: four levels that describe how rigorous an organization's cybersecurity risk governance and management practices are.\n\nThe idea is a maturity scale. Low on the scale, an organization reacts to problems as they come. Higher up, its practices are approved, written down as policy, and kept current. At the top, they adapt continuously, using what the organization learns and what it can predict.\n\n| Tier | Name | Characteristics |\n|---|---|---|\n| 1 | Partial | Ad hoc and reactive; limited awareness of cybersecurity risk |\n| 2 | Risk Informed | Approved by management but may not be organization-wide policy |\n| 3 | Repeatable | Formally approved, expressed as policy, and updated regularly |\n| 4 | Adaptive | Adapt based on lessons learned and predictive indicators; continuous improvement |\n\nTwo facts place Kodiak. Its practices are formally approved and expressed as organization-wide policy, which takes it past Tier 2. And it reviews and updates them each year to reflect changes in its business, threats, and technology, which is the regular updating Tier 3 describes. Nothing suggests the continuous, predictive adaptation of Tier 4.\n\nTiers are also not a score to maximize: an organization picks the Tier that fits its risks and resources. So the board's wish to reach Tier 4 is a target, not a description, and Kodiak's current practices are Tier 3, Repeatable. See [Tiers](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#tiers).",
       "followups": [
         "How do the Tiers treat supplier risk differently?",
         "What separates Tier 2 from Tier 3 in practice?",
         "Do Tiers say which Core outcomes Kodiak achieves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00386.mcq-explain-choices": 1,
-    "MCQ-ISC-00386.mcq-concept": 2,
+    "MCQ-ISC-00386.mcq-concept": 3,
     "MCQ-ISC-00386.mcq-remember": 1
   }
 }

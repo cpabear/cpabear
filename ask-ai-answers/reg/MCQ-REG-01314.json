@@ -3,16 +3,16 @@
   "hash": "24279655b574",
   "answers": [
     {
-      "id": "MCQ-REG-01314.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01314.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is No return. Churches are exempt from filing an annual information return, whatever their size.\n\n**Form 990.** A public charity of this size, with $400,000 of receipts and $2,000,000 of assets, would file it. But the size rules apply only to organizations that must file, and churches need not.\n\n**Form 990-PF.** Every private foundation files this. A church is a public charity by the nature of its activity, not a private foundation.\n\n**Form 990-T.** This reports unrelated business taxable income and is not the annual information return. The church has no such income.\n\n**No return.** This is the answer. Bruin Hill is a church, so it is excused from the annual filing.",
+      "text": "The answer is No return. Churches are exempt from the requirement to file an annual information return, whatever their size, and a church with no unrelated business income has nothing else to file.\n\n**Form 990.** This is the return a public charity of Bruin Hill's size would file. Its receipts of about $400,000 and assets of about $2,000,000 are too large for Form 990-EZ or the Form 990-N e-postcard. The size rules, though, apply only to organizations that must file, and churches are excused from filing altogether.\n\n**Form 990-PF.** Every private foundation files Form 990-PF, whatever its size. A church is not a private foundation: churches qualify as public charities by the nature of their activity, whatever their sources of support.\n\n**Form 990-T.** Form 990-T reports unrelated business taxable income. It is not the annual information return, and Bruin Hill has no unrelated business income, so it has no reason to file one.\n\n**No return.** This is the answer. Bruin Hill is a §501(c)(3) public charity, and churches are the one group of public charities exempt from the annual filing requirement.\n\n| Organization | Annual return |\n|---|---|\n| Larger public charity | Form 990 |\n| Smaller public charity | Form 990-EZ or Form 990-N |\n| Church | None required |\n| Private foundation, any size | Form 990-PF |\n| Any exempt organization with UBTI | Form 990-T, in addition |",
       "followups": [
         "What if the church ran an unrelated business?",
         "Which return does a small private foundation file?",
         "Can a church lose its exemption by endorsing a candidate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01314.mcq-concept.v2",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01314.mcq-explain-choices": 3,
+    "MCQ-REG-01314.mcq-explain-choices": 4,
     "MCQ-REG-01314.mcq-concept": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "f73686be7157",
   "answers": [
     {
-      "id": "TBS-FAR-00038.tbs-concept.v1",
+      "id": "TBS-FAR-00038.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "First decide whether a debt is gone, changed, or neither. Then measure any gain or loss.\n\n- **Extinguishment.** The debtor pays the creditor or is legally released. Setting securities aside in a trust is not enough.\n- **Troubled debt restructuring.** The debtor is in financial difficulty and the creditor grants a concession.\n- **Other amendments.** Compare cash flows, including lender fees, discounted at the original rate. A difference of 10% or more is an extinguishment. Less than 10% is a modification.\n\nAshcombe is healthy and Thistledown is in default, so their changes follow different paths. See [Changing the Terms of Debt](/far/liabilities/long-term-liabilities-and-bonds#changing-the-terms-of-debt).",
+      "text": "When a company settles or changes its debt, the first question is whether the old debt still exists. If it is gone, the company removes it and measures a gain or loss. If it only changed, the old balance usually carries on. The rules come in order.\n\n- **Extinguishment.** Debt ends when the debtor pays the creditor or is legally released as the primary obligor. Buying back its own bonds counts as paying. Setting assets aside to cover future payments does not, however safe they are.\n- **Partial retirement.** Remove only the retired part's share of the face value, premium or discount, and issue costs. The gain or loss is that net carrying amount less the price paid.\n- **Troubled debt restructuring.** It takes two things: the debtor is in financial difficulty, and the creditor grants a concession because of it. A lower rate for a healthy borrower is not one. The debtor first takes off the fair value of any asset it hands over. It then compares the balance left with the total future payments, not discounted, and has a gain only if the balance is larger.\n- **Other changes in terms.** Discount the old and new cash flows at the original effective rate, counting fees paid to the lender. A difference of 10% or more is an extinguishment, and the new debt is recorded at fair value. A smaller one is a modification, with no gain or loss.\n\nFor each transaction, check the borrower's condition first, then whether the creditor was paid or gave a release, then the size of the change. See [Changing the Terms of Debt](/far/liabilities/long-term-liabilities-and-bonds#changing-the-terms-of-debt).",
       "followups": [
-        "What makes a restructuring troubled?",
-        "How are lender fees treated in a modification?",
-        "What is in-substance defeasance?"
+        "How are third-party costs treated when debt terms change?",
+        "What if a debtor settles by issuing its own shares?",
+        "Do creditors still apply troubled debt restructuring accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00038.tbs-steps.v2",
+      "id": "TBS-FAR-00038.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Bond repurchase (B2 in both tables).** Buying bonds back extinguishes them. The issue carries $1,000,000 + $25,000 - $10,000 = $1,015,000, and 40% is $406,000. Paying $388,000 gives an $18,000 gain.\n2. **Calder loan (B3 in both tables).** Ashcombe is not in difficulty, so use the 10% test. At the old 8% rate, the new payments and the fee are worth $140,000 × 3.992710 + $2,000,000 × 0.680583 + $40,000 = $1,960,145. That is only 2.0% below $2,000,000, so this is a modification. The $40,000 fee reduces the carrying amount to $1,960,000.\n3. **Ellery loan (B4 in both tables).** At the old 9% rate, the new payments and the fee are worth $75,000 × 3.239720 + $1,500,000 × 0.708425 + $30,000 = $1,335,617. That is 11.0% below $1,500,000, so it is an extinguishment. The new note, at the market rate, is worth $1,500,000. The $30,000 fee makes a $30,000 loss, entered as -30,000.\n4. **Trust (B5 in the first table).** Ashcombe is still the primary obligor, so the debt stays unchanged.\n5. **Thistledown (B6 in the first table).** Default and concessions make this a troubled debt restructuring.\n6. **Gain (B5 in the second table).** Principal plus interest is $1,296,000, less the equipment's $250,000 fair value, or $1,046,000. The new payments, not discounted, total $800,000 + 3 × $24,000 = $872,000. That is less than the debt still carried, so the $174,000 difference is a gain.\n7. **New carrying amount (B6 in the second table).** Carry the note at the $872,000 of future payments, and record no further interest expense.",
+      "text": "1. **6% bonds (first table, B2).** Buying bonds back pays the creditor, so choose **Extinguishment: remove the old debt and recognize a gain or loss**.\n2. **Gain on the bonds (second table, B2).** The Ashcombe Debt Activity memo gives a net carrying amount of $1,000,000 + $25,000 - $10,000 = $1,015,000. Ashcombe retired 40%, or $406,000, and paid $400,000 × 97% = $388,000. The gain is $406,000 - $388,000 = **$18,000**. Comparing the price with face value would give $12,000 and leave out the premium and issue costs.\n3. **Calder loan (first table, B3).** Ashcombe is profitable and can borrow at market rates, so this is no troubled debt restructuring. Run the 10% test at the original 8%. New interest is $2,000,000 × 7% = $140,000 for five years, and the fee counts too: $140,000 × 3.992710 + $2,000,000 × 0.680583 + $40,000 = $1,960,145. That is 2.0% below the old cash flows' $2,000,000. Choose **Modification: keep the debt and apply a new effective interest rate**.\n4. **Calder carrying amount (second table, B3).** The old balance carries on, and the lender's fee works like a discount: $2,000,000 - $40,000 = **$1,960,000**.\n5. **Ellery loan (first table, B4).** Use the original 9% and four years. New interest is $1,500,000 × 5% = $75,000: $75,000 × 3.239720 + $1,500,000 × 0.708425 + $30,000 = $1,335,617. That is 11.0% below $1,500,000, so choose **Extinguishment: remove the old debt and recognize a gain or loss**.\n6. **Loss on the Ellery loan (second table, B4).** The new note pays 5%, the market rate, so its fair value is its $1,500,000 face. The fee is part of the result: $1,500,000 - ($1,500,000 + $30,000) = **-$30,000**.\n7. **Series B debentures (first table, B5).** The trust will cover every payment, but the holders have not been paid, and they have not released Ashcombe. Choose **Not extinguished: the debt stays on the balance sheet unchanged**, at $495,000.\n8. **Thistledown (first table, B6).** Default and going concern doubt show financial difficulty. Forgiven interest, a smaller principal, and a 3% rate are concessions. Choose **Troubled debt restructuring by the debtor**.\n9. **Thistledown's gain (second table, B5).** The debt is $1,200,000 + $96,000 = $1,296,000. Take off the equipment at fair value: $1,296,000 - $250,000 = $1,046,000. The new payments, not discounted, are $800,000 + 3 × $24,000 = $872,000. The gain is $1,046,000 - $872,000 = **$174,000**. The $50,000 loss on the equipment is a separate item.\n10. **Restructured note (second table, B6).** Carry it at the total of the future payments, **$872,000**. Later payments all reduce that balance, so there is no more interest expense. The 10% market rate is not used.",
       "followups": [
-        "Why is the equipment loss recorded separately?",
-        "Why isn't Thistledown's note discounted at 10%?",
-        "Why does the fee count in the 10% test?"
+        "What if Thistledown's new payments had exceeded $1,046,000?",
+        "Where is the $18,000 gain reported?",
+        "How are the Treasury securities in the trust reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00038.tbs-exhibits.v1",
+      "id": "TBS-FAR-00038.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Ashcombe Debt Activity.** Read the facts about Ashcombe's profitability and borrowing, which matter for every Ashcombe loan. For the bond repurchase, use the face, premium, issue costs, and price. For the Series B debentures, note whether the holders released Ashcombe.\n\n**Loan Amendment Summary.** This drives the Calder and Ellery rows. Use the principal, old and new rates, remaining years, and fee. The market rate matters only if an old note is removed and a new one recorded.\n\n**Thistledown Restructuring Agreement.** Use the default facts to classify it. For the gain and new carrying amount, use principal, accrued interest, the equipment's carrying amount and fair value, and the new terms. Decide which of these figures belong.\n\n**Present Value Factors.** Use these for the 10% test on the amended loans. Pick each loan's original rate and the years left.",
+      "text": "**Ashcombe Debt Activity.** This covers the bonds and the debentures, and it sets the scene for the loans.\n\n- **Opening sentence.** It describes Ashcombe's financial condition. Use it to decide whether any of Ashcombe's changes could be a troubled debt restructuring.\n- **6% bonds.** Use the face amount outstanding, the unamortized premium and issue costs, the part bought back, and the price as a percentage of face. Interest and amortization are already up to date, so there is nothing to add for them.\n- **Series B debentures.** Ask whether the creditors have been paid or have released Ashcombe. The amount placed in the trust and the quality of the securities do not answer that question.\n\n**Loan Amendment Summary.** This drives the two loan rows in both tables. The loans look alike, so test each on its own numbers.\n\n- **Principal, new rate, and maturity.** They give the new cash flows. Count the years from the amendment to maturity, not from the issue date.\n- **Rate before the amendment.** The loans were issued at par, so this is each loan's original effective rate. Consider which rate the 10% test calls for.\n- **Fee to the lender.** Decide where it goes in the test, and then in the amount you report. The treatment depends on the result of the test.\n- **Market rate.** It matters only if a new note has to be recorded at fair value.\n\n**Thistledown Restructuring Agreement.** Use the first sentence to judge the debtor's condition, and the list to find what the bank gave up. For the amounts, start with everything owed, including interest. The equipment has two values, so decide which one settles debt. Then total the payments required under the new terms. Consider whether the 10% market rate has a place in a debtor's calculation.\n\n**Present Value Factors.** Use these for the two loans. For each, take the row that matches the rate and the number of payments left, with the annuity factor for interest and the single-sum factor for principal and any amount due once. Not every row is needed.",
       "followups": [
-        "How is the 10% cash flow test applied?",
-        "How does a debtor measure a restructuring gain?",
-        "When is a liability considered extinguished?"
+        "What counts as a sign of financial difficulty?",
+        "How is accrued interest handled when bonds are bought back?",
+        "What happens to interest expense after a modification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00038.tbs-concept": 1,
-    "TBS-FAR-00038.tbs-steps": 2,
-    "TBS-FAR-00038.tbs-exhibits": 1
+    "TBS-FAR-00038.tbs-concept": 2,
+    "TBS-FAR-00038.tbs-steps": 3,
+    "TBS-FAR-00038.tbs-exhibits": 2
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00766.mcq-concept.v2",
+      "id": "MCQ-BAR-00766.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The net investment in a sales-type lease has two parts: the lease receivable and the unguaranteed residual asset. Both are present values, so both earn interest.\n\nThe lessor applies the implicit rate to the whole net investment, using the effective interest method. Payments reduce the receivable. The residual asset grows until it reaches the $25,000 expected back.\n\nSee [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "text": "This question tests how interest income works when a sales-type lease includes an unguaranteed residual.\n\nThe idea: Kodiak's net investment is two claims, one on Panda's payments and one on the machine that comes back. Both are measured at present value, so both grow with the passage of time. The lease receivable grows by interest and shrinks by each payment; the residual asset just grows, until it reaches the $25,000 Kodiak expects to recover.\n\nThe rule: the net investment in a sales-type lease is the lease receivable plus the unguaranteed residual asset, and the lessor earns interest income on the whole net investment with the effective interest method.\n\n| Part | Calculation | Amount |\n|---|---|--:|\n| Lease receivable | $40,000 × 3.312127 | $132,485 |\n| Unguaranteed residual asset | $25,000 × 0.735030 | 18,376 |\n| Net investment | | $150,861 |\n| Year 1 interest at 8% | $150,861 × 8% | $12,069 |\n\nThe Year 1 entry:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 40,000\nCr. Interest Income[r] 12,069\nCr. Net Investment in Lease[a] 27,931\n```\n\nOver the four years, the residual's share of interest is what carries it from $18,376 to $25,000. See [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
       "followups": [
         "What happens to the residual asset when the machine returns?",
         "Would a guaranteed residual earn interest the same way?",
         "What is Year 2 interest income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00766.mcq-steps.v1",
+      "id": "MCQ-BAR-00766.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the lease receivable.** $40,000 × 3.312127 = $132,485.\n2. **Compute the unguaranteed residual asset.** $25,000 × 0.735030 = $18,376.\n3. **Add for the net investment.** $132,485 + $18,376 = $150,861.\n4. **Check the payment timing.** Payments are at year-end, so nothing reduces the balance before Year 1 interest accrues.\n5. **Compute Year 1 interest.** $150,861 × 8% = $12,069.\n\nThe answer is $12,069.\n\nOn the exam, earn interest on the whole net investment. A residual left out of the base is the most common slip in these questions.",
+      "text": "1. **Lease receivable.** Kodiak has a right to four year-end payments, so measure them at present value: $40,000 × 3.312127 = $132,485.\n2. **Unguaranteed residual asset.** Kodiak also expects the machine back, worth $25,000 in four years: $25,000 × 0.735030 = $18,376.\n3. **Net investment.** Both parts are what Kodiak has tied up in the lease: $132,485 + $18,376 = $150,861.\n4. **Year 1 interest.** The first payment comes at year-end, so the whole balance earns interest all year: $150,861 × 8% = **$12,069**.\n5. **Machine cost.** The $120,000 stays out. It affected only the selling profit at commencement.\n\nThe most common slip is to apply 8% to the lease receivable alone, which gives $10,599. The residual earns interest too, which is how it grows from $18,376 to $25,000. Another slip is to subtract the first payment before computing interest, which gives $8,869.",
       "followups": [
         "What is the net investment at the end of Year 1?",
-        "How would payments in advance change Year 1 interest?",
+        "What selling profit does Kodiak recognize at commencement?",
         "Why is cost of goods sold reduced by the residual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00766.mcq-explain-choices": 1,
-    "MCQ-BAR-00766.mcq-concept": 2,
-    "MCQ-BAR-00766.mcq-steps": 1
+    "MCQ-BAR-00766.mcq-concept": 3,
+    "MCQ-BAR-00766.mcq-steps": 2
   }
 }

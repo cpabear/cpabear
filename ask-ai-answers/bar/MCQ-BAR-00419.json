@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00419.mcq-steps.v1",
+      "id": "MCQ-BAR-00419.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Purchases a day.** $18,250,000 ÷ 365 = $50,000.\n2. **Added days.** Day 50 - day 30 = 20 days.\n3. **Financing provided.** 20 × $50,000 = $1,000,000.\n4. **Annual cost.** 0.8% × $18,250,000 = $146,000.\n5. **Cost per dollar.** $146,000 ÷ $1,000,000 = 14.60%.\n6. **Compare.** 14.60% is about twice the 7% bank line, so Grizzly should borrow and pay on time.\n\nThe answer is 14.60%.\n\nOn the exam, measure payables days with purchases or cost of goods sold, never with sales.",
+      "text": "1. **Purchases a day.** Payables come from purchases, so use them and not sales: $18,250,000 ÷ 365 = $50,000.\n2. **Added days.** The first 30 days are free credit that Grizzly already has. Stretching adds 50 - 30 = 20 days.\n3. **Financing provided.** 20 × $50,000 = $1,000,000 stays in Grizzly's hands.\n4. **Annual cost.** Late fees, higher prices, and lost goodwill are estimated on all purchases: 0.8% × $18,250,000 = $146,000.\n5. **Cost per dollar.** Divide the cost by the financing it buys: $146,000 ÷ $1,000,000 = **14.60%**.\n6. **Bank line.** The 7% does not enter the computation. It is the comparison: the line costs about half as much, so Grizzly should borrow and pay on time.\n\nThe most common slip is to count all 50 days of payables, $2,500,000, which gives 5.84% and makes stretching look cheaper than the line. Another is to use sales of $70,000 a day, which gives 10.43%.",
       "followups": [
         "What if the costs were 0.5% of purchases?",
         "At what cost would stretching match the 7% line?",
-        "How does this compare with skipping a trade discount?"
+        "What costs of paying late are hard to estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00419.mcq-explain-choices": 1,
     "MCQ-BAR-00419.mcq-concept": 1,
-    "MCQ-BAR-00419.mcq-steps": 1
+    "MCQ-BAR-00419.mcq-steps": 2
   }
 }

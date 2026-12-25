@@ -3,33 +3,33 @@
   "hash": "dafc374f21df",
   "answers": [
     {
-      "id": "MCQ-ISC-00484.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00484.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is buying a cyber insurance policy that covers breach costs. Insurance shifts part of the financial impact of an incident to the insurer, which is sharing a risk.\n\n**Requiring multi-factor authentication for all remote access.** MFA lowers the likelihood that a stolen password leads to a breach. Lowering likelihood or impact is reducing the risk.\n\n**Buying a cyber insurance policy that covers breach costs.** This is the answer. The policy does not make a breach less likely. It moves part of the cost to the insurer, while Panda stays responsible to the people whose data it holds.\n\n**Canceling a planned customer portal whose risk exceeds appetite.** Not going ahead with an activity removes the risk. That is avoiding it.\n\n**Leaving a low-rated weakness on a test server as it is.** Taking no action to change a risk's severity is accepting it, which is reasonable when the risk is within appetite.",
+      "text": "The answer is buying a cyber insurance policy that covers breach costs. Insurance transfers part of the financial impact of an incident to the insurer, and transferring or sharing part of a risk with another party is how COSO's framework describes sharing.\n\n**Requiring multi-factor authentication for all remote access.** MFA lowers the likelihood that a stolen password leads to a breach. Acting to lower a risk's likelihood or impact is reducing the risk, the response most of the controls in this chapter represent.\n\n**Buying a cyber insurance policy that covers breach costs.** This is the answer. The policy does not make a breach any less likely; it moves part of the cost of one to the insurer. Panda keeps its responsibility to the people whose data it holds, because sharing moves part of the financial consequences, not the responsibility.\n\n**Canceling a planned customer portal whose risk exceeds appetite.** Not going ahead with an activity removes the risk altogether. That is avoiding the risk, the usual response when the risk is beyond what the organization will accept and cannot be brought within it.\n\n**Leaving a low-rated weakness on a test server as it is.** Taking no action to change a risk's severity is accepting it, which is reasonable when the risk is already within the appetite.\n\nThe four choices line up with four of COSO's five responses: reduce, share, avoid, and accept. The fifth, pursue, is taking on more risk for better performance.",
       "followups": [
         "Does outsourcing a function also count as sharing?",
         "When should Panda accept a risk instead of reducing it?",
         "Why doesn't insurance move Panda's responsibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00484.mcq-concept.v2",
+      "id": "MCQ-ISC-00484.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "After assessing a cyber risk, management chooses a response. COSO names five:\n\n| Response | What the organization does | Cyber example |\n|---|---|---|\n| Accept | Takes no action to change the risk's severity | Leaving a low-rated weakness on a test server |\n| Avoid | Removes the risk, usually by exiting or not starting the activity | Dropping a planned online store whose risk exceeds the appetite |\n| Pursue | Takes on more risk to achieve better performance | Launching a mobile app that holds customer data, to grow sales |\n| Reduce | Acts to lower the risk's likelihood or impact | MFA, encryption, backups |\n| Share | Transfers or shares part of the risk with another party | Cyber insurance, or outsourcing to a specialist provider |\n\nThe choice depends on risk appetite, the amount of risk the organization will accept. A risk within it may simply be accepted. One beyond it must be reduced, shared, or avoided.\n\nSharing moves part of the financial consequences, not the responsibility. Panda's insurance pays some breach costs, but Panda still answers to its customers. See [Choosing a Risk Response](/isc/security/mitigation#choosing-a-risk-response).",
+      "text": "This question tests the five risk responses in COSO's enterprise risk management framework.\n\nOnce a cyber risk has been assessed, the performance component has management choose a response to it. The framework names five:\n\n| Response | What the organization does | Cyber example |\n|---|---|---|\n| Accept | Takes no action to change the risk's severity | Leaving a low-rated weakness on a test server |\n| Avoid | Removes the risk, usually by exiting or not starting the activity | Dropping a planned online store whose risk exceeds the appetite |\n| Pursue | Takes on more risk to achieve better performance | Launching a mobile app that holds customer data, to grow sales |\n| Reduce | Acts to lower the risk's likelihood or impact | MFA, encryption, backups |\n| Share | Transfers or shares part of the risk with another party | Cyber insurance, or outsourcing to a specialist provider |\n\nMany IT risk policies use only four responses and call reduce and share \"mitigate\" and \"transfer.\" The choice depends on the risk appetite: a risk within it may simply be accepted; one beyond it must be reduced, shared, or avoided.\n\nOne point about sharing is easy to miss: it moves part of the financial consequences, not the responsibility. An organization that outsources its card processing still answers to its customers if their data is exposed.\n\nPanda's four actions map neatly: MFA reduces, canceling the portal avoids, leaving the test server alone accepts, and the cyber insurance policy, which moves part of the breach costs to an insurer, shares. See [Choosing a Risk Response](/isc/security/mitigation#choosing-a-risk-response).",
       "followups": [
         "How does pursue differ from accept?",
         "What does Kingfisher's ransomware example combine?",
         "Which ERM component covers choosing a response?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00484.mcq-explain-choices": 2,
-    "MCQ-ISC-00484.mcq-concept": 2,
+    "MCQ-ISC-00484.mcq-explain-choices": 3,
+    "MCQ-ISC-00484.mcq-concept": 3,
     "MCQ-ISC-00484.mcq-remember": 1
   }
 }

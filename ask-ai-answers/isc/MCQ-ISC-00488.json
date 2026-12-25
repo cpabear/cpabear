@@ -3,33 +3,33 @@
   "hash": "c36f1b6e92d3",
   "answers": [
     {
-      "id": "MCQ-ISC-00488.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00488.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is forwarding the logs at once to a store the administrators cannot alter. A log is evidence only if the people it records cannot change it.\n\n**Forwarding the logs at once to a store the administrators cannot alter.** This is the answer. Each entry is copied as written to a store someone else controls, such as a write-once log server.\n\n**Having each administrator review the audit log of his or her own work weekly.** Reviewing your own work is not independent. A dishonest administrator could also alter the log before reviewing it.\n\n**Increasing the level of detail the database records in its audit log.** A more detailed log is still on the server, where administrators can change or delete it.\n\n**Synchronizing the database server's clock with a central time source.** This helps put events from different systems in order. It does not stop anyone from editing a log.",
+      "text": "The answer is forwarding the logs at once to a store the administrators cannot alter. A log is evidence only if the people whose actions it records cannot change it, and a copy outside the administrators' control survives whatever they do to the server.\n\n**Forwarding the logs at once to a store the administrators cannot alter.** This is the answer. Each entry is copied as it is written to a central store under someone else's control, such as a SIEM or a write-once log server. Even with full rights on the database server, an administrator who misuses those rights cannot erase the copy that has already left.\n\n**Having each administrator review the audit log of his or her own work weekly.** A review of one's own work is not independent. And an administrator hiding misuse could alter the log before reviewing it, so the review would find nothing.\n\n**Increasing the level of detail the database records in its audit log.** More detail makes the log more useful, but it still sits on the server, where the administrators can change or delete it. A more detailed record of misuse is just as easy to erase.\n\n**Synchronizing the database server's clock with a central time source.** Synchronized clocks let events from different systems be put in order, which matters for investigations. They do nothing to stop anyone from editing the log.\n\nAll four choices relate to sound logging. The question is narrower: which one keeps the log out of reach of the people it records? Only moving it out of their control does.",
       "followups": [
         "What is a write-once log server?",
         "How long should Polar keep the forwarded logs?",
         "Who should review the administrators' activity instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00488.mcq-concept.v2",
+      "id": "MCQ-ISC-00488.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Logs are useful evidence only if they can be believed. Three things matter:\n\n| Requirement | What it ensures |\n|---|---|\n| Synchronized time | Events from different systems can be put in order |\n| Protection from change | The people whose actions the logs record cannot alter or delete them |\n| Retention | Logs exist long enough to investigate an incident found months later |\n\nProtection from change is the issue here. Logs should be sent, as written, to a central store that the people they record cannot alter. Anyone hiding misuse goes for local logs first.\n\nPolar's administrators can delete the only copy. More detail, synchronized clocks, and self-review all leave it in their hands. Forwarding it elsewhere takes it out of their reach. See [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).",
+      "text": "This question tests what makes logs trustworthy as evidence.\n\nLogs record sign-ins, changes to accounts and permissions, administrators' actions, and traffic. They are only useful if they can be believed, and the chapter names three requirements:\n\n| Requirement | What it ensures |\n|---|---|\n| Synchronized time | Events from different systems can be put in order |\n| Protection from change | The people whose actions the logs record cannot alter or delete them |\n| Retention | Logs exist long enough to investigate an incident found months later |\n\nProtection from change is the one at stake here. Logs should be sent, as they are written, to a central store that the people whose actions they record cannot alter or delete. The chapter names the two people who go after local logs: an attacker covering their tracks goes for the local logs first, and so would an administrator hiding a misuse of rights.\n\nPolar's database administrators have full rights on the server, including the right to change and delete its audit logs. As long as the only copy of the log sits on that server, they can erase the record of their own misuse. More detail, synchronized clocks, and self-review all leave the log in their hands. Forwarding each entry at once to a store the administrators cannot alter, such as a SIEM or a write-once log server, takes it out of their reach. See [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).",
       "followups": [
         "Should administrators also use separate privileged accounts?",
         "Why does an attacker go for local logs first?",
         "How does a SIEM help with log retention?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00488.mcq-explain-choices": 2,
-    "MCQ-ISC-00488.mcq-concept": 2,
+    "MCQ-ISC-00488.mcq-explain-choices": 3,
+    "MCQ-ISC-00488.mcq-concept": 3,
     "MCQ-ISC-00488.mcq-remember": 1
   }
 }

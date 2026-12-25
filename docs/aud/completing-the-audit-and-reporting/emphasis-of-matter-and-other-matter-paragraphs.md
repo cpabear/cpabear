@@ -139,28 +139,29 @@ An **other-matter paragraph** refers to a matter **other than** those presented 
 | The prior period was audited by a **predecessor** whose report is not reissued | The prior period was audited by other auditors, with the date and type of their opinion (and the reasons, if it was modified) and the nature of any emphasis-of-matter or other-matter paragraph in their report |
 | The prior period was **reviewed or compiled** rather than audited | The level of service, the date of that report, and any material modifications noted in it. For a review, that a review is substantially less in scope than an audit and provides no basis for an opinion; for a compilation, that the accountant did not provide any assurance |
 | The auditor's **updated opinion on a prior period differs** from the one originally issued | The date and type of the earlier opinion, the reasons for it, and that the updated opinion differs |
-| **Supplementary information** accompanies the statements and the auditor reports on it in the auditor's report | Whether the information is fairly stated in relation to the financial statements as a whole |
-| **Required supplementary information** (such as a government's MD&A) accompanies the statements | That the auditor applied limited procedures and does not express an opinion on it |
 | Use of the report must be **restricted** to specified parties (for example, some contractual or regulatory basis statements) | An alert restricting use of the report |
 
-Other information in an annual report, such as a letter to shareholders, is **not** reported in an other-matter paragraph. It has its own "Other Information" section under AU-C 720 (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)).
+Information that accompanies the statements is **not** reported in an other-matter paragraph. Each kind has its own section of the report instead:
+
+- **required supplementary information**, such as a government's MD&A, under AU-C 730, and **supplementary information** that the auditor reports on, such as a consolidating schedule, under AU-C 725 (see [Supplementary Information](./supplementary-information.md)); and
+- **other information** in an annual report, such as a letter to shareholders, under AU-C 720 (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)).
 
 **Example.** Cub Entertainment changed auditors this year. The predecessor issued an unmodified opinion on the 20X3 statements dated March 10, 20X4, and is not reissuing it. The successor's 20X4 report includes an other-matter paragraph: "The financial statements of Cub Entertainment as of and for the year ended December 31, 20X3, were audited by other auditors, whose report dated March 10, 20X4, expressed an unmodified opinion on those statements."
 
-<MultipleChoice id="MCQ-AUD-00974">
+<MultipleChoice id="MCQ-AUD-01893">
 
-Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following clients, all audited under GAAS. Which matter is reported in an other-matter paragraph rather than an emphasis-of-matter paragraph?
+Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following clients, all audited under GAAS. Which client's matter does the auditor report in an other-matter paragraph?
 
 - Polar Inc. changed its inventory method, with a material effect
   > A change in accounting principle is disclosed in the notes, and AU-C 708 requires an emphasis-of-matter paragraph that points to that note.
 - Kodiak Corp. prepares its statements on the cash basis of accounting
   > AU-C 800 requires an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework, because the basis is disclosed in the statements.
-- [o] Bear City presents MD&A as required supplementary information
-  > Required supplementary information is not part of the basic financial statements. AU-C 730 calls for an other-matter paragraph stating that the auditor applied limited procedures to it and does not express an opinion or provide any assurance on it.
-- Grizzly Industries discloses a fire after year-end that shut its main plant
-  > A properly disclosed subsequent event is in the financial statements, so a paragraph pointing to it is an emphasis-of-matter paragraph, which the auditor may add at its discretion.
+- Bear City presents MD&A as required supplementary information
+  > The auditor's limited procedures on RSI are described in a section of the report headed "Required Supplementary Information," as AU-C 730 requires, not in an other-matter paragraph.
+- [o] Grizzly Industries presents a prior year that was only reviewed
+  > The level of service on the prior period is not disclosed in the statements, but readers need it to understand the auditor's report. The paragraph gives the date of the review report and says that a review is substantially less in scope than an audit.
 
-The test is where the matter lives. An emphasis-of-matter paragraph points to something presented or disclosed in the financial statements, such as a change in accounting principle, a special-purpose framework, or a significant subsequent event. An other-matter paragraph tells readers about something that is not in the statements but bears on the audit, the auditor's responsibilities, or the report. Required supplementary information, such as a city's MD&A, accompanies the basic financial statements but is not part of them, and the auditor's report describes the limited procedures applied to it in an other-matter paragraph.
+The test is where the matter lives. An emphasis-of-matter paragraph points to something presented or disclosed in the financial statements, such as a change in accounting principle or a special-purpose framework. An other-matter paragraph tells readers about something that is not in the statements but bears on the audit, the auditor's responsibilities, or the report, such as a comparative period that was reviewed rather than audited. Required supplementary information is not in the statements either, but current standards give it a section of its own, as they do supplementary information and other information in an annual report.
 
 </MultipleChoice>
 
@@ -216,7 +217,7 @@ When comparative prior-period statements were not audited, reviewed, or compiled
 | **Purpose** | Point readers to a properly disclosed matter that is fundamental to understanding the statements | Explain something about the audit, the auditor's responsibilities, or the report |
 | **Heading** | Includes "Emphasis of Matter" | Includes "Other Matter" |
 | **Modifies the opinion?** | No | No |
-| **Typical examples** | Change in accounting principle, restatement, special-purpose framework | Predecessor auditor, prior period reviewed, supplementary information, restricted use |
+| **Typical examples** | Change in accounting principle, restatement, special-purpose framework | Predecessor auditor, prior period reviewed, restricted use |
 
 ### Communicating the Paragraph in Advance {/* #communicating-the-paragraph-in-advance */}
 
@@ -276,7 +277,7 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and expresses an un
 - Significant transactions with entities that Grizzly's chief executive controls
   > Significant related party transactions are a typical subject for an emphasis paragraph, which the auditor may add at its discretion. Nothing requires it.
 - [o] Reliance on another firm's audit of a subsidiary, dividing responsibility
-  > When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so and state the magnitude of the portion that firm audited. That is required explanatory language.
+  > When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so, name that firm, and state the magnitude of the portion it audited. That is required explanatory language.
 - An unusually important subsequent event that occurred after year-end
   > An unusually important subsequent event is a matter the auditor may emphasize at its discretion. It does not require an explanatory paragraph.
 - An uncertainty about the outcome of a significant pending lawsuit
@@ -309,7 +310,7 @@ Under AU-C 706, an emphasis-of-matter paragraph appears in a separate section of
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-00980">
+<MultipleChoice id="MCQ-AUD-01894">
 
 Kodiak Corp., a nonissuer, includes a consolidating schedule with its audited consolidated financial statements, and its lender asks for the auditor's opinion on whether the schedule is fairly stated in relation to the consolidated statements as a whole. Honeycomb & Hollow LLP will report on the schedule in its auditor's report rather than in a separate report. Where in the auditor's report does that opinion appear?
 
@@ -319,10 +320,10 @@ Kodiak Corp., a nonissuer, includes a consolidating schedule with its audited co
   > The opinion on the schedule is separate from the opinion on the financial statements, because supplementary information is not part of the basic financial statements.
 - In the Other Information section, with the letter to shareholders
   > The Other Information section covers other information in an annual report, which the auditor reads but gives no opinion on. Supplementary information that the auditor reports on is a different category.
-- [o] In an other-matter paragraph on the supplementary information
-  > When the auditor reports on supplementary information in the auditor's report, an other-matter paragraph states whether the information is fairly stated, in all material respects, in relation to the financial statements as a whole.
+- [o] In a separate section headed "Supplementary Information"
+  > When the auditor reports on supplementary information in its report on the statements, AU-C 725 calls for a separate section, which states whether the information is fairly stated, in all material respects, in relation to the statements as a whole.
 
-Supplementary information, such as a consolidating schedule, accompanies the basic financial statements but is not part of them. When the auditor is engaged to report on it in relation to the financial statements as a whole and does so in the auditor's report rather than in a separate report, the report includes an other-matter paragraph with that opinion. The matter concerns the auditor's report rather than anything disclosed in the statements, which is why it is an other-matter paragraph.
+Supplementary information, such as a consolidating schedule, accompanies the basic financial statements but is not part of them. When the auditor is engaged to report on it in relation to the financial statements as a whole and does so in the auditor's report rather than in a separate report, the opinion goes in a separate section of the report with the heading "Supplementary Information" or another appropriate heading. The section also says that the schedule is presented for additional analysis and is not a required part of the statements.
 
 </MultipleChoice>
 

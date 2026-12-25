@@ -3,33 +3,33 @@
   "hash": "294e4b650442",
   "answers": [
     {
-      "id": "MCQ-AUD-00772.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00772.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to resolve the conflict with the growth assumption before accepting it. The minutes say the largest customer will stop buying, which contradicts 8% growth. The auditor weighs all the evidence.\n\n**Accept the growth assumption, since it comes from the approved budget.** Approval is not evidence that it is reasonable when the same board's minutes contradict it.\n\n**Rely on management's written representation that the assumption is reasonable.** A representation supports other evidence but cannot resolve a conflict.\n\n**Add an emphasis-of-matter paragraph about the loss of the customer.** That highlights a properly presented matter. It does not show the estimate is reasonable.\n\n**Resolve the conflict with the growth assumption before accepting it.** This is the answer. The auditor typically asks management to revise projections for the lost customer and tests the revision. If management refuses to fix an unreasonable assumption, the auditor evaluates the misstatement.",
+      "text": "The answer is to resolve the conflict with the growth assumption before accepting it. The board minutes say the factory's largest customer will stop buying, which contradicts an 8% growth assumption, and the auditor evaluates all the evidence, not only the evidence that supports management.\n\n**Accept the growth assumption, since it comes from the approved budget.** An approved budget is a source for the assumption, but it is not evidence that the assumption is reasonable when other evidence contradicts it. Here the contradicting evidence comes from the same board that approved the budget.\n\n**Rely on management's written representation that the assumption is reasonable.** Written representations support other evidence but do not replace it. A representation cannot resolve a conflict with the board's own minutes; it would simply restate management's position.\n\n**Add an emphasis-of-matter paragraph about the loss of the customer.** An emphasis-of-matter paragraph draws attention to a matter already properly presented in the statements. It does not settle whether the estimate is reasonable, and the impairment estimate may not be properly presented at all.\n\n**Resolve the conflict with the growth assumption before accepting it.** This is the answer. The auditor typically asks management to revise its projections to reflect the lost customer and then tests the revised model. If management will not revise an unreasonable assumption, the auditor evaluates the resulting misstatement.\n\nThe fact that Kodiak's other factories run at full capacity is there to distract. It says nothing about demand for this factory's products, which is what the growth assumption depends on.",
       "followups": [
         "What if management refuses to revise the projections?",
         "How would the auditor test a revised growth assumption?",
         "Is an inconsistent assumption also an indicator of bias?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00772.mcq-concept.v2",
+      "id": "MCQ-AUD-00772.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor weighs all evidence, not just what supports management. An estimate traced to approved sources can still be wrong if other knowledge points the other way, so the conflict must be resolved first.\n\nKodiak's budget assumes 8% growth, yet its board minutes show the largest customer leaving. An assumption inconsistent with management's own plans can also signal bias. The budget's approval and a representation only repeat management's position. So the auditor asks management to revise, then tests the revision. See [Contradictory Evidence and Specialists](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists).",
+      "text": "This question tests how the auditor handles evidence that contradicts management's assumptions.\n\nThe principle is simple: the auditor evaluates all the evidence, not just the evidence that supports management. An estimate can be well documented, with each assumption traced to an approved source, and still be wrong if something else the auditor knows points the other way. When that happens, the auditor must resolve the conflict before accepting the estimate, often by asking management to revise the model and then testing the revision.\n\nKodiak's impairment test shows the pattern:\n\n| Evidence | What it says |\n|---|---|\n| Board-approved budget | Sales of the factory's products grow 8% a year |\n| Minutes of the board's December meeting | The largest customer for those products will stop buying next year |\n\nThe two cannot both be right. A significant assumption that is inconsistent with management's own plans is also one of the chapter's indicators of possible management bias, which makes the conflict harder to set aside. Neither the budget's approval nor a written representation resolves it, because both simply repeat management's position, and an emphasis-of-matter paragraph speaks to how the auditor's report highlights a matter, not to whether the estimate is right.\n\nSo the auditor resolves the conflict with the growth assumption before accepting the impairment estimate. If management will not revise an unreasonable assumption, the auditor evaluates the resulting misstatement. See [Contradictory Evidence and Specialists](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#contradictory-evidence-and-specialists).",
       "followups": [
         "Why read board minutes when auditing estimates?",
         "Who should revise the model, management or the auditor?",
         "Could the impairment test be a significant risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00772.mcq-explain-choices": 2,
-    "MCQ-AUD-00772.mcq-concept": 2,
+    "MCQ-AUD-00772.mcq-explain-choices": 3,
+    "MCQ-AUD-00772.mcq-concept": 3,
     "MCQ-AUD-00772.mcq-remember": 1
   }
 }

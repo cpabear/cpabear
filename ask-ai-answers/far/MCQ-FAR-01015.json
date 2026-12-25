@@ -3,33 +3,33 @@
   "hash": "787e470aa61c",
   "answers": [
     {
-      "id": "MCQ-FAR-01015.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-01015.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that substantial doubt does not exist, because an inability to pay is not probable. Under ASC 205-40, the threshold is probable, meaning likely to occur.\n\n**Substantial doubt exists, because an inability to pay is reasonably possible.** This sets the bar too low. Reasonably possible falls short of probable.\n\n**Substantial doubt does not exist, because an inability to pay is not probable.** This is the answer. Management considered the losses, the loan, and other conditions together.\n\n**Substantial doubt exists, because the loan matures within one year after issuance.** A loan coming due is a condition to weigh. It does not decide the result by itself.\n\n**Substantial doubt does not exist, because the loan matures after the balance sheet date.** The right conclusion has the wrong reason. Management looks ahead to March 5, Year 4, so this loan must be considered.",
+      "text": "The answer is that substantial doubt does not exist, because an inability to pay is not probable. Under ASC 205-40, substantial doubt exists only when it is probable that the entity will be unable to meet its obligations as they become due within one year after the statements are issued.\n\n**Substantial doubt exists, because an inability to pay is reasonably possible.** This uses the wrong threshold. Reasonably possible is a lower bar, familiar from the contingencies guidance. The going concern standard uses probable, meaning likely to occur.\n\n**Substantial doubt does not exist, because an inability to pay is not probable.** This is the answer. Management weighed the losses, the loan, and other conditions in the aggregate and concluded that an inability to pay is reasonably possible but not probable. That falls short of the threshold.\n\n**Substantial doubt exists, because the loan matures within one year after issuance.** A $3,000,000 maturity inside the look-ahead period is a condition management must evaluate, not a conclusion. Whether substantial doubt exists depends on whether Kodiak will probably be unable to pay its obligations, and management has concluded that it will not.\n\n**Substantial doubt does not exist, because the loan matures after the balance sheet date.** This misreads the horizon. The evaluation runs one year from the issuance date, March 5, Year 3, through March 5, Year 4, so a loan maturing on October 31, Year 3, is squarely inside it. Debts due after the balance sheet date are exactly what the evaluation looks at.\n\nBecause the threshold is not met, the disclosures ASC 205-40 requires when substantial doubt exists do not apply, and the statements are prepared on the going concern basis as usual.",
       "followups": [
         "What must the notes say if substantial doubt exists?",
         "When do management's plans alleviate substantial doubt?",
         "Does substantial doubt change the basis of accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01015.mcq-concept.v3",
+      "id": "MCQ-FAR-01015.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Under ASC 205-40, substantial doubt exists when conditions and events, taken together, make it probable that the entity cannot meet its obligations as they come due within one year after the statements are issued (or available to be issued). Probable means likely to occur.\n\nKodiak's window runs to March 5, Year 4. The losses and loan must be weighed, but \"reasonably possible\" is short of probable.\n\nSee [Evaluating Substantial Doubt](/far/introduction-and-conceptual-framework/conceptual-framework#evaluating-substantial-doubt).",
+      "text": "Every set of statements assumes the business will keep going. Management has to test that assumption each period, and the test has a defined threshold and a defined time window.\n\nThe rule: under ASC 205-40, substantial doubt about an entity's ability to continue as a going concern exists when conditions and events, considered in the aggregate, indicate that it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period. If substantial doubt exists, management considers whether its plans alleviate it, and disclosure is required either way.\n\nApplied here: Kodiak's statements are issued on March 5, Year 3, so the window runs through March 5, Year 4. The two years of losses and the $3,000,000 loan due October 31, Year 3, fall inside it, and management must weigh them. But management concluded that an inability to pay is reasonably possible, not probable. The threshold is not met, so substantial doubt does not exist, and the question of whether management's plans alleviate it never arises.\n\nSee [Evaluating Substantial Doubt](/far/introduction-and-conceptual-framework/conceptual-framework#evaluating-substantial-doubt).",
       "followups": [
         "Why does the horizon start at the issuance date?",
         "Do interim statements need a going concern evaluation?",
         "When does an entity switch to the liquidation basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01015.mcq-explain-choices": 3,
-    "MCQ-FAR-01015.mcq-concept": 3,
+    "MCQ-FAR-01015.mcq-explain-choices": 4,
+    "MCQ-FAR-01015.mcq-concept": 4,
     "MCQ-FAR-01015.mcq-remember": 1
   }
 }

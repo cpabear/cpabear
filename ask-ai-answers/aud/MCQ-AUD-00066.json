@@ -3,33 +3,33 @@
   "hash": "3aa6b6b6a59e",
   "answers": [
     {
-      "id": "MCQ-AUD-00066.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00066.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an engagement signed and begun in March and completed in July. A new hire into an oversight role may still be served only under an engagement in process before the hire and completed on or before 180 days after it.\n\n**An engagement signed and begun in May and completed in August.** Starting after April 1 means the engagement was not in process before the hire, so the exception cannot apply.\n\n**An engagement signed and begun in March and completed in November.** It was in process, but 180 days from April 1 end September 28.\n\n**An engagement signed and begun in March and completed in July.** This is the answer. It passes both tests.\n\n**An engagement discussed in March, signed in mid-April, and completed in July.** Talks do not count. In process means a signed engagement letter and substantive work begun, and signing came after the hire.",
+      "text": "The answer is an engagement signed and begun in March and completed in July. Rule 3523 makes an exception for a person newly hired into a financial reporting oversight role only if the tax services are provided under an engagement that was in process before the hire and are completed on or before 180 days after it.\n\n**An engagement signed and begun in May and completed in August.** The engagement was not in process before April 1; it started after she became controller. Once she holds the oversight role, the firm may not take on new tax work for her.\n\n**An engagement signed and begun in March and completed in November.** This engagement was in process before the hire, but the exception also requires completion within 180 days of April 1. That window ends September 28, and November is too late.\n\n**An engagement signed and begun in March and completed in July.** This is the answer. The engagement letter was signed and work had begun in March, so the engagement was in process before April 1. Completing it in July is within 180 days, which run through September 28.\n\n**An engagement discussed in March, signed in mid-April, and completed in July.** Discussions about scope and fee do not make an engagement in process. The PCAOB requires a signed engagement letter and substantive work begun, and here the letter was signed after the hire.\n\nCounting the 180 days from April 1: day 30 is May 1, day 61 is June 1, day 91 is July 1, day 122 is August 1, day 153 is September 1, and day 180 is September 28.",
       "followups": [
         "Could the firm prepare her return for next year?",
         "What makes an engagement \"in process\" for Rule 3523?",
         "What if she were promoted rather than hired?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00066.mcq-concept.v2",
+      "id": "MCQ-AUD-00066.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Rule 3523 bars tax services to a person in a financial reporting oversight role at an issuer client, and to immediate family. A hiring or promotion can make an ordinary tax client prohibited overnight.\n\nSo there is an exception for someone not in such a role before the change. The tax services must be:\n\n1. provided under an engagement that was **in process** before the hiring or promotion; and\n2. **completed on or before 180 days** after it.\n\nIn process means the **engagement letter is signed and substantive work has begun**. The exception covers only that engagement. No new tax work may start.\n\nHere the hire was April 1, so the deadline is September 28.\n\nSee [When Someone Moves Into an Oversight Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-someone-moves-into-an-oversight-role).",
+      "text": "This question tests the transition exception in PCAOB Rule 3523.\n\nRule 3523 makes the firm not independent if it provides tax services to a person in a financial reporting oversight role at an issuer audit client, or to that person's immediate family. Because the rule turns on the person's role, a hiring or promotion can turn an ordinary tax client into a prohibited one overnight. So that work already underway does not end abruptly, the rule makes an exception for a person who was not in such a role before a hiring, promotion, or other change in employment, if the tax services are:\n\n1. provided under an engagement that was **in process** before the hiring or promotion; and\n2. **completed on or before 180 days** after it.\n\nAn engagement is in process only if the **engagement letter has been signed and substantive work has begun**. An engagement still being negotiated over scope and fee does not count. And the exception covers only that engagement: once the person holds the oversight role, the firm may not take on new tax work for him or her.\n\n| Engagement | In process before April 1? | Done by September 28? | Allowed? |\n|---|---|---|---|\n| Begun May, done August | No | Yes | No |\n| Begun March, done November | Yes | No | No |\n| Begun March, done July | Yes | Yes | Yes |\n| Discussed March, signed mid-April, done July | No | Yes | No |\n\nKodiak hired her as controller on April 1, a financial reporting oversight role. The 180 days run through September 28. Only the engagement signed and begun in March and completed in July passes both tests. See [When Someone Moves Into an Oversight Role](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-someone-moves-into-an-oversight-role).",
       "followups": [
         "What other exceptions does Rule 3523 have?",
         "Why does the PCAOB let in-process engagements finish?",
         "How does Rule 3523 treat a plant manager?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00066.mcq-explain-choices": 2,
-    "MCQ-AUD-00066.mcq-concept": 2,
+    "MCQ-AUD-00066.mcq-explain-choices": 3,
+    "MCQ-AUD-00066.mcq-concept": 3,
     "MCQ-AUD-00066.mcq-remember": 1
   }
 }

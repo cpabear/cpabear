@@ -3,45 +3,45 @@
   "hash": "b4955c92896a",
   "answers": [
     {
-      "id": "TBS-FAR-00032.tbs-concept.v1",
+      "id": "TBS-FAR-00032.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under the equity method, the investment rises and falls with the investor's share of the investee, not with market value.\n\n- **Earnings.** Record your percentage of the investee's net income as income and add it to the investment. Your share of other comprehensive income also adds to it, through your own OCI.\n- **Excess cost.** Cost above your share of book value goes to specific assets, then goodwill. Amounts for depreciable assets and inventory reduce earnings as those assets are used or sold. Land is not amortized, and a public business entity does not amortize goodwill.\n- **Intra-entity profit.** Defer your share of profit still sitting in unsold goods.\n- **Dividends.** They reduce the investment and are not income.\n\nOstrander's draft needs each rule checked. See [Core Mechanics](/far/assets/investments#core-mechanics).",
+      "text": "An investor with significant influence helps to shape what the investee earns, so it records its share of those earnings as they arise, not when cash is paid out. The investment account starts at cost and then follows the investor's share of the investee's results. It is not remeasured to market value each year, unless the investor elects the fair value option.\n\n- **Share of net income.** It increases the investment and is reported as equity in earnings.\n- **Dividends.** The investor has already recorded the earnings that the dividend pays out. Receiving the cash turns part of the investment into cash.\n- **Excess of cost over book value.** Assign it first to the assets worth more than their carrying amounts, using the investor's percentage. What is left is goodwill. The investee's books do not show these amounts, so the investor reduces its own share of earnings. For buildings it does so over their useful life, and for inventory when the investee sells the goods. Land is not amortized, and neither is goodwill held by a public business entity. All of it stays inside the one investment account.\n- **Intra-entity profit.** When one company sells to the other, the investor leaves out its percentage of the profit on goods the buyer still holds. The rule works the same in both directions.\n- **Other comprehensive income (OCI).** The investor records its share in its own OCI, and the investment changes by the same amount.\n\nFor Ostrander, the fair value table and the useful lives decide how the excess cost is treated. The packaging materials bring in the intra-entity rule. The draft schedule should then be tested against each rule, for what it leaves out as well as for what it shows. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
       "followups": [
-        "How is equity method goodwill different from other goodwill?",
-        "When does significant influence exist?",
-        "Can an investor elect fair value instead?"
+        "What happens when the investee's losses exceed the investment?",
+        "How does the investee's cumulative preferred stock change the computation?",
+        "How is part of an equity method investment sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00032.tbs-steps.v2",
+      "id": "TBS-FAR-00032.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Goodwill (B2).** The Acquisition Memo gives a $2,400,000 price for 30% of $6,000,000 book value, or $1,800,000. The $600,000 excess covers 30% of each fair value step-up: $240,000 buildings, $45,000 inventory, and $90,000 land. Goodwill is the remaining $225,000.\n2. **Year 1 earnings (B3).** Start with 30% × $900,000 = $270,000. Subtract building amortization, $240,000 ÷ 20 = $12,000, and the $45,000 inventory excess, since that inventory was sold. Ostrander is a public business entity, so its goodwill is not amortized. The result is $213,000.\n3. **End of Year 1 (B4).** Add earnings to cost and subtract dividends of 30% × $300,000: $2,400,000 + $213,000 - $90,000 = $2,523,000.\n4. **Year 2 earnings (B5).** Start with 30% × $1,100,000 = $330,000 and subtract another $12,000 of building amortization. Wexcombe's profit on the packaging materials was $200,000 - $140,000 = $60,000, and 40% of them are unsold, so $24,000 of it is unrealized. Subtract Ostrander's 30% share, $7,200. The result is $310,800.\n5. **OCI (B6).** Ostrander's share of the other comprehensive income is 30% × $50,000 = $15,000. It goes to Ostrander's own OCI, not to equity in earnings.\n6. **Dividend income (B7).** Enter 0, because the dividends are a return of the investment.\n7. **End of Year 2 (B8).** Start with the Year 1 balance, add the Year 2 earnings and OCI share, and subtract dividends of 30% × $400,000: $2,523,000 + $310,800 + $15,000 - $120,000 = $2,728,800. The $2,950,000 valuation is ignored because the investment is not remeasured to fair value.",
+      "text": "1. **Goodwill (B2).** From the memo, Ostrander's share of book value is 30% × $6,000,000 = $1,800,000, so the excess of cost is $2,400,000 - $1,800,000 = $600,000. Give each asset 30% of the amount by which its fair value exceeds its carrying amount:\n   - Buildings: 30% × $800,000 = $240,000\n   - Inventory: 30% × $150,000 = $45,000\n   - Land: 30% × $300,000 = $90,000\n\n   Goodwill is $600,000 - $375,000 = **$225,000**. The draft has this amount right.\n2. **Year 1 equity in earnings (B3).** Start with 30% × $900,000 = $270,000. Subtract building amortization of $240,000 ÷ 20 = $12,000. Subtract the whole $45,000 for inventory, because Wexcombe sold those goods in Year 1. The result is **$213,000**. The draft leaves out the inventory and takes $22,500 for goodwill, which a public business entity does not amortize.\n3. **Investment, end of Year 1 (B4).** Add the earnings and subtract Ostrander's dividends, 30% × $300,000 = $90,000: $2,400,000 + $213,000 - $90,000 = **$2,523,000**. The draft never subtracts the dividends.\n4. **Year 2 equity in earnings (B5).** Start with 30% × $1,100,000 = $330,000 and subtract the same $12,000 for the buildings. Next, take the packaging materials from the financial data. Wexcombe's profit was $200,000 - $140,000 = $60,000, and 40% of the goods are still in Ostrander's inventory, so $24,000 of the profit is unrealized. Ostrander's share is 30% × $24,000 = $7,200. The result is $330,000 - $12,000 - $7,200 = **$310,800**. Removing all $24,000 would be wrong, because Ostrander recorded only its 30% share of that profit.\n5. **Share of OCI (B6).** 30% × $50,000 = **$15,000**. It goes to Ostrander's own OCI, not to equity in earnings.\n6. **Dividend income (B7).** Enter **0**. The $120,000 received (30% × $400,000) reduces the investment. Reporting it as income, as the draft does, would count Wexcombe's earnings twice.\n7. **Investment, end of Year 2 (B8).** Start from the corrected Year 1 balance: $2,523,000 + $310,800 + $15,000 - $120,000 = **$2,728,800**. The $2,950,000 valuation is not used, because an equity method investment is not remeasured to fair value.",
       "followups": [
-        "Which errors did the draft schedule make?",
-        "When is the deferred intra-entity profit recognized?",
-        "Why does OCI increase the investment account?"
+        "What happens to the $7,200 when Ostrander uses the materials?",
+        "What if Ostrander's influence over Wexcombe ended in Year 3?",
+        "What if Ostrander had sold the materials to Wexcombe instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00032.tbs-exhibits.v1",
+      "id": "TBS-FAR-00032.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Acquisition Memo.** Use the price, ownership percentage, book value, and fair value table to find how the excess of cost splits up. That sets the goodwill row and the yearly amortization. Note each asset's remaining life.\n\n**Wexcombe Financial Data.** Use net income, other comprehensive income, and dividends for both years. The paragraph about packaging materials affects Year 2 earnings. Decide whether the independent valuation belongs in any carrying amount.\n\n**Draft Investment Schedule.** This is the work you are reviewing, so do not treat its amounts as settled facts. Check each line against the memo and the data, especially the amortization lines and how the dividends were recorded.",
+      "text": "**Acquisition Memo.** This is for the goodwill row and the yearly adjustments to earnings.\n\n- **The price, the percentage, and the book value.** Together they give the excess of cost to divide up.\n- **The fair value table.** Use the difference between the two amounts for each asset, and only Ostrander's percentage of it.\n- **Remaining useful life.** Each asset has a different entry here. Decide when, if ever, its share of the excess reduces equity in earnings.\n- **The facts on influence and the fair value option.** They confirm the method. The two board seats change no amount.\n\n**Wexcombe Financial Data.** This is for the earnings, OCI, dividend, and carrying amount rows in both years.\n\n- **Net income, OCI, and dividends.** The table shows Wexcombe's totals, so take Ostrander's share of each. Decide which rows of the task each one affects.\n- **The fair value row.** Decide whether an equity method investment uses it.\n- **The packaging materials.** Work out the profit on the sale, then the part of it in goods that Ostrander still holds. The sale was in Year 2, so ask which years it can affect.\n\n**Draft Investment Schedule.** This is the work to review, so rely on none of its amounts until you have checked them.\n\n- **Lines that are shown.** Trace each one to the memo or the financial data, and ask whether the rule allows it for a public business entity.\n- **Lines that are missing.** List what should move an investment account in a year, and look for each item in the draft.\n- **The note under the table.** It says how the dividends were recorded. Compare that with what a dividend means under the equity method.\n- **The opening balance of Year 2.** It carries forward any error in Year 1, so correct the years in order.",
       "followups": [
-        "How is excess cost over book value allocated?",
-        "How do dividends affect an equity method investment?",
-        "How are intra-entity profits treated?"
+        "What evidence can overcome the 20% presumption of influence?",
+        "Is equity method goodwill tested for impairment?",
+        "Are earlier periods restated when an investor gains significant influence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00032.tbs-concept": 1,
-    "TBS-FAR-00032.tbs-steps": 2,
-    "TBS-FAR-00032.tbs-exhibits": 1
+    "TBS-FAR-00032.tbs-concept": 2,
+    "TBS-FAR-00032.tbs-steps": 3,
+    "TBS-FAR-00032.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ce1abad3792d",
   "answers": [
     {
-      "id": "MCQ-ISC-00518.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00518.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the new customer portal that went live in June without a separate risk assessment. Policy requires one before any new system that processes customer data goes live.\n\n**The annual risk assessment was completed in January, as scheduled.** The policy requires a yearly assessment, so practice matches it.\n\n**A new customer portal went live in June without a separate risk assessment.** This is the answer. The portal processes customer data, so the requirement applied and was missed.\n\n**A risk rated medium was accepted by its system owner without the CIO's approval.** The CIO's approval is required only for high risks, so this is allowed.\n\n**Each of the three high risks accepted during the year has the CIO's approval.** The policy requires that approval for high risks, so there is no difference.",
+      "text": "The answer is the new customer portal that went live in June without a separate risk assessment. Bear's policy requires a separate assessment before any new system that processes customer data goes live, and none was done.\n\n**The annual risk assessment was completed in January, as scheduled.** The policy requires an annual assessment, and it was done on schedule. Practice matches policy.\n\n**A new customer portal went live in June without a separate risk assessment.** This is the answer. A customer portal processes customer data, so the policy's trigger applied: an assessment was required before launch. Going live without one is a difference between practice and policy, and the CPA documents it.\n\n**A risk rated medium was accepted by its system owner without the CIO's approval.** This one looks like a lapse, but the policy requires the CIO's approval only to accept a risk rated high. A system owner accepting a medium risk is consistent with the policy as written.\n\n**Each of the three high risks accepted during the year has the CIO's approval.** This is exactly what the policy requires.\n\nHaving documented the difference, the CPA asks why it happened. The project team may not have known the requirement, the policy may be out of date, or no step in the launch process may call for the assessment. Each cause leads to a different recommendation.",
       "followups": [
         "What should the CPA recommend if launches skip the assessment?",
         "Would the portal's risks belong in the risk register?",
         "How should the CPA find other systems that skipped assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00518.mcq-concept.v2",
+      "id": "MCQ-ISC-00518.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A walkthrough compares what the entity did with each requirement in its policy. Some requirements run on a calendar, such as an annual assessment. Others are set off by events, such as a new system. An entity can meet every calendar date and still miss an event.\n\nBear did the annual assessment and got CIO approval for its high risks. The medium risk needed none. But the portal launched with no separate assessment, so that is the difference to document. See [Walking Through IT Risk Management](/isc/security/security-testing#walking-through-it-risk-management).",
+      "text": "This question tests a walkthrough of IT risk management: comparing each part of what the entity did with what its policy requires.\n\nThe idea: a risk management policy has two kinds of requirements. Some run on a calendar, such as an annual assessment. Others are set off by events, such as a new system or an acquisition. An entity can meet every calendar requirement and still miss an event, which is often where the real risk is.\n\nAn IT risk management policy usually requires a risk assessment on a set schedule and whenever a significant change occurs, a rating of each risk for likelihood and impact, an owner and a response for each risk with acceptance of the most serious risks approved at a stated level of management, and a risk register kept current. A walkthrough compares observed practice with each requirement.\n\nBear's observations against its policy:\n\n| Policy requirement | Observation | Matches? |\n|---|---|---|\n| Annual risk assessment | Completed in January, as scheduled | Yes |\n| Separate assessment before a new system processing customer data goes live | Customer portal went live in June with none | No |\n| CIO approval to accept a risk rated high | All three accepted high risks approved by the CIO; a medium risk accepted by its owner needed none | Yes |\n\nSo the difference to document is the portal launched without a separate assessment. An annual assessment completed on schedule can still miss the point if a major system that went live since then never reached the register. See [Walking Through IT Risk Management](/isc/security/security-testing#walking-through-it-risk-management).",
       "followups": [
         "How would the CPA select a significant change to trace?",
         "What responses can an owner choose for a risk?",
         "Who should the risk register be reported to?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00518.mcq-explain-choices": 2,
-    "MCQ-ISC-00518.mcq-concept": 2,
+    "MCQ-ISC-00518.mcq-explain-choices": 3,
+    "MCQ-ISC-00518.mcq-concept": 3,
     "MCQ-ISC-00518.mcq-remember": 1
   }
 }

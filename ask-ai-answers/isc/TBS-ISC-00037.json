@@ -3,45 +3,45 @@
   "hash": "999bfbe911fc",
   "answers": [
     {
-      "id": "TBS-ISC-00037.tbs-concept.v2",
+      "id": "TBS-ISC-00037.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A notification duty depends on whether personal information, as the law defines it, was acquired unencrypted by an unauthorized person. A security incident alone does not trigger it.\n\n- **Definition.** Under the law in this task, a name counts only together with a Social Security number, a driver's license or state ID number, or a financial account number with the code that opens it. A username or email address counts only together with its password.\n- **Encryption.** Encrypted data does not call for notice unless the key or credentials were also acquired.\n- **Misuse.** Notice does not wait for evidence of misuse.\n- **Cost.** Every incident is investigated, but notice and monitoring costs arise only when people are notified.\n\nHere you decide each incident first, then cost the results using the policy and estimates. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
+      "text": "A company owes breach notices when an outsider gets personal information that can be read. Not every security incident meets that test, so the law's definitions come first and the costs follow from them.\n\nThe reason is what the notice is for. It lets people protect themselves, by watching their accounts or freezing their credit. A warning about data that no one can read, or that cannot be used against them, would not help.\n\nThree questions decide each incident under the law counsel describes:\n\n- **Is it personal information?** A name counts only together with one of the listed identifiers, such as a Social Security or driver's license number, or an account number with the code that opens it. A username or email address counts only together with its password.\n- **Was it acquired by an unauthorized person?** An attack can do harm without anyone obtaining data.\n- **Was it unencrypted?** Encryption protects data only while the key is safe. If the key, or the credentials to use it, went too, the law treats the data as readable.\n\nA lack of evidence of misuse is not on the list. Stolen identities may be used years later, so the duty does not wait for harm to appear.\n\nThe costs then fall into two groups. Investigation and legal advice come with every incident, because each one must be investigated and documented. Notices and credit monitoring grow with the number of people notified, and Saltmarsh's policy offers monitoring only where a Social Security number was involved.\n\nFor each Saltmarsh incident, look at which data was involved, whether it left, and where the key was. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
       "followups": [
-        "Do all states define personal information the same way?",
-        "Who besides the affected individuals may need notice?",
-        "Is a denial-of-service attack a data breach?"
+        "How does HIPAA treat encrypted health information?",
+        "What costs does a breach bring besides the direct ones?",
+        "How is annualized loss expectancy calculated?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00037.tbs-steps.v2",
+      "id": "TBS-ISC-00037.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Stolen laptop (B2).** The drive was encrypted and neither the key nor the password went with it. Choose the encrypted answer, with no notice.\n2. **Copied file (B3).** Unencrypted names with Social Security or license numbers left the network. Notice is required.\n3. **Backup tape (B4).** The key was inside the tape's case, so the law treats the data as unencrypted. Notice is required.\n4. **Attack and shared link (B5, B6).** Choose no personal information acquired for both. The attack reached no data, and names with email addresses do not qualify.\n5. **People notified (second table, B2).** Only the copied file and the tape require notices, so add their people: 9,000 + 2,600 = 11,600.\n6. **Vendor cost (B3).** The vendor charges a $5,000 setup for each of the two notice incidents, 2 × $5,000 = $10,000, and $2.00 for each person, 11,600 × $2.00 = $23,200. That is $10,000 + $23,200 = $33,200.\n7. **Monitoring (B4).** Offer it only where Social Security numbers were involved: 5,500 + 2,600 = 8,100. With 20% enrolling, 1,620 people each cost $9.00 × 12 = $108, so 1,620 × $108 = $174,960.\n8. **Total cost (B5).** Forensic fees for all five are $6,000 + $85,000 + $12,000 + $18,000 + $9,000 = $130,000. Counsel is 170 hours × $400 = $68,000. Adding vendor and monitoring gives $33,200 + $174,960 + $130,000 + $68,000 = $406,160.\n9. **Cost avoided on the laptop (B6).** Without encryption, all 6,400 customers would have been notified and offered monitoring, since each had a Social Security number on the drive. The vendor would have cost $5,000 + 6,400 × $2.00 = $17,800. Monitoring would have cost 6,400 × 20% × $108 = $138,240. Together that is $156,040.",
+      "text": "1. **I-1, laptop (first table, B2): no notice, the data was encrypted and the key was not acquired.** Names with Social Security numbers are personal information, but the drive had full-disk encryption and was powered off. The recovery key was in the key management system, and the password was not with the laptop.\n2. **I-2, copied file (B3): notice required.** Each of the 9,000 unencrypted records pairs a name with a Social Security number or a driver's license number, and the forensic review confirmed that the file went out.\n3. **I-3, backup tape (B4): notice required.** The tape was encrypted, but the key was printed inside its case. Counsel's third point treats such data as unencrypted. That no misuse has been seen changes nothing.\n4. **I-4 and I-5 (B5, B6): no notice, no personal information as the law defines it was acquired.** The denial-of-service attack reached no data. The spreadsheet was downloaded, but a name with an email address is not personal information without a password, and purchase totals are not on the list.\n5. **People to notify (second table, B2).** Add the people in I-2 and I-3: 9,000 + 2,600 = **11,600**.\n6. **Notification vendor (B3).** Setup is charged for each incident that requires notices: 2 × $5,000 = $10,000. The letters cost 11,600 × $2.00 = $23,200. The total is **$33,200**. Paying setup for all five incidents would give $48,200, which is too much.\n7. **Credit monitoring (B4).** The policy offers it only where a Social Security number was involved, so leave out the 3,500 customers with only a license number: 5,500 + 2,600 = 8,100 people. Expected enrollment is 8,100 × 20% = 1,620, and each costs $9.00 × 12 = $108. So 1,620 × $108 = **$174,960**.\n8. **Total direct cost (B5).** Every incident is investigated, notice or not.\n   - Forensic fees: $6,000 + $85,000 + $12,000 + $18,000 + $9,000 = $130,000.\n   - Counsel: 10 + 120 + 30 + 4 + 6 = 170 hours, × $400 = $68,000.\n   - Total: $33,200 + $174,960 + $130,000 + $68,000 = **$406,160**.\n\n   The $250,000 insurance retention stays out, because the estimate is before any recovery.\n9. **Cost encryption avoided on I-1 (B6).** Without it, all 6,400 customers would have been notified and offered monitoring. The vendor would have cost $5,000 + 6,400 × $2.00 = $17,800, and monitoring 6,400 × 20% × $108 = $138,240. Together that is **$156,040**. The forensic and legal fees on I-1 were paid anyway, so they were not avoided.",
       "followups": [
-        "Why is no insurance recovery deducted?",
-        "When must the attorney general be notified?",
-        "Why do incidents without notices still cost money?"
+        "How much would the insurer pay above the retention?",
+        "Would I-4 be a personal data breach under the GDPR?",
+        "How could Saltmarsh have protected the backup tape's key?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00037.tbs-exhibits.v2",
+      "id": "TBS-ISC-00037.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Outside Counsel.** This decides the first table. Use its definition of personal information, the notice trigger and the encryption rule for each incident. The documentation item helps you decide which costs the second table includes. The policy sentence below the list says who is offered credit monitoring. The attorney general item changes no amount.\n\n**Incident Log.** For each incident, check what data was involved, whether it was encrypted, whether any key or password went with it, and whether anyone outside actually obtained it. The customer and employee counts feed the second table.\n\n**Cost Estimates.** Use these for the second table. Decide which costs apply to every incident and which only to incidents with notices. Note the enrollment rate and the 12 months. The insurance retention affects no amount, because the estimates are before recovery.",
+      "text": "**Memo from Outside Counsel.** This gives the test for the first table.\n\n- **Point 1.** Read the definition as a list of combinations. For each incident, find both halves of a combination before you call the data personal information.\n- **Point 2.** It says what triggers a notice, and also what a notice does not depend on.\n- **Point 3.** For each encrypted item, use it to ask where the key and the password were.\n- **Point 4.** The attorney general filing carries no fee, so it changes no amount.\n- **Point 5.** It tells you which incidents have to be investigated, which matters when you add up fees.\n- **The policy under the list.** It is narrower than the notice rule. Check which notified people it covers.\n\n**Incident Log.** This supplies the facts for the first table and the head counts for the second.\n\n- For each incident, note the data, whether it was encrypted, where the key was, and whether an outsider obtained anything.\n- Where one incident involves two groups of people, keep their counts apart, and check each group against the definition and against the monitoring policy.\n- Keep the count for the laptop too. The last row asks about it whatever you decide on notice.\n- The dates and the length of the outage change no answer.\n\n**Cost Estimates.** This prices the second table.\n\n- **Notification vendor.** One part is charged for each incident and the other for each person, so you need two different counts.\n- **Credit monitoring.** Take the people offered it, then the share who enroll, then 12 months of the fee.\n- **Forensic investigation and outside counsel.** Decide whether a fee depends on notices being required before you leave any of them out. Add the hours, then apply the rate.\n- **The insurance sentence.** Compare it with what the task asks: the cost before any recovery.",
       "followups": [
-        "Does a lack of misuse remove the duty to notify?",
-        "Which incidents still need to be documented?",
-        "What costs can a data breach cause?"
+        "What must a GDPR notice to the authority contain?",
+        "What does first-party cyber insurance pay for?",
+        "How does an incident differ from a data breach?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00037.tbs-concept": 2,
-    "TBS-ISC-00037.tbs-steps": 2,
-    "TBS-ISC-00037.tbs-exhibits": 2
+    "TBS-ISC-00037.tbs-concept": 3,
+    "TBS-ISC-00037.tbs-steps": 3,
+    "TBS-ISC-00037.tbs-exhibits": 3
   }
 }

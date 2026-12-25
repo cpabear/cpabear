@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00770.mcq-concept.v2",
+      "id": "MCQ-BAR-00770.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a sale and leaseback counts as a sale, two things happen.\n\n- The seller removes the asset and recognizes the full gain or loss. Depreciation stops.\n- The leaseback is accounted for like any other lease. An operating lease with level payments gives one straight-line lease expense.\n\nA transfer counts as a sale unless the leaseback is a finance lease or there is a disqualifying repurchase option. Panda has neither, so Year 1 shows the gain less the rent.\n\nSee [When the Transfer Is a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale).",
+      "text": "This question pulls a sale and leaseback through to the income statement.\n\nThe idea: when the transfer counts as a sale, Panda has two separate events. It sold equipment for more than its carrying amount, a gain recognized now. And it now rents the equipment, an operating lease that costs the same each year.\n\nThe rules:\n\n- The transfer is a sale unless the leaseback is a finance lease or there is a disqualifying repurchase option.\n- If it is a sale at fair value, the seller-lessee derecognizes the asset and recognizes the full gain or loss, then accounts for the leaseback like any other lease.\n- An operating lease with level payments produces straight-line lease expense equal to the payment. Behind that single expense, the liability accrues interest and the right-of-use asset is reduced by the difference.\n\n| Item | Calculation | Year 1 effect |\n|---|---|--:|\n| Gain on sale | $500,000 - $350,000 | $150,000 |\n| Lease expense | Level payment | (60,000) |\n| Net effect | | $90,000 |\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 500,000\nCr. Equipment[a] 350,000\nCr. Gain on Sale of Equipment[g] 150,000\n```\n\n```journal\nJan 1, Year 1\nDr. Right-of-Use Asset[a] 207,906\nCr. Lease Liability[l] 207,906\n```\n\n```journal\nDec 31, Year 1\nDr. Lease Expense[x] 60,000\nCr. Cash[a] 60,000\n```\n\nSee [When the Transfer Is a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale).",
       "followups": [
         "How is the $60,000 split behind the single expense?",
         "What if Panda had a fixed-price repurchase option?",
         "How would Kodiak report the purchase and leaseback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00770.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00770.mcq-explain-choices": 1,
-    "MCQ-BAR-00770.mcq-concept": 2,
+    "MCQ-BAR-00770.mcq-concept": 3,
     "MCQ-BAR-00770.mcq-steps": 1
   }
 }

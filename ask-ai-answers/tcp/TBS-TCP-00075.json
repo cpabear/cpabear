@@ -3,45 +3,45 @@
   "hash": "63828bdaba8d",
   "answers": [
     {
-      "id": "TBS-TCP-00075.tbs-concept.v1",
+      "id": "TBS-TCP-00075.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A distribution to a continuing partner is usually tax-free, because it uses up the partner's outside basis instead.\n\n- **Cash first.** Cash reduces outside basis, and only cash above that basis is gain. A drop in the partner's share of partnership debt counts as cash.\n- **Property next.** The partner takes the partnership's basis in the property, or the outside basis that is left, if that is less. Receivables and inventory come first.\n- **Too little basis.** When several other properties share a shortfall, it goes first to those worth less than their basis, down to value. The rest is spread by the reduced bases.\n\nRavensholt's three members received different mixes on the day a loan was repaid, so each one needs a separate basis computation.\n\nSee [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
+      "text": "A partner has already been taxed on the income that built up outside basis, so taking money or property out is usually tax-free until that basis is gone. The work is in applying the basis in the right order.\n\n- **Bring basis up to date first.** Add the year's income and tax-exempt interest before any distribution.\n- **Cash next.** Cash lowers outside basis, and only cash above it is gain. A drop in the partner's share of partnership debt counts as cash, even though no money reaches the partner.\n- **Then property.** Property never produces gain here, whatever it is worth. The partner takes the partnership's basis or, if less, the outside basis that is left.\n- **Order among properties.** Receivables and inventory take their basis before anything else. If too little is left for the other properties, the shortfall first lowers those worth less than their basis, down to value. Any more is spread in proportion to the bases as just reduced.\n- **The partnership's side.** With a §754 election in effect, the partnership adds to its remaining property the gain a partner recognized and any basis that was lost when property passed to a partner.\n- **Later sales by the partner.** Inventory stays ordinary income property for five years after the distribution. For other property, the partner's holding period includes the partnership's.\n\nAt Ravensholt, the three members received very different mixes on the day a loan was repaid. Work out one member completely before starting the next, and keep a running balance of basis. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
       "followups": [
-        "Can a partner ever have a loss on a current distribution?",
-        "What changes if the distribution ends the partner's interest?",
-        "Does the partnership itself recognize any gain?"
+        "Can a continuing partner ever have a loss on a distribution?",
+        "Where does a partnership assign a §734(b) increase?",
+        "What changes in a liquidating distribution?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00075.tbs-steps.v1",
+      "id": "TBS-TCP-00075.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Orsolya (B2, B3).** Basis before the distribution is $42,000 + $18,000 + $1,000 = $61,000. The loan repayment cuts Orsolya's share of debt by 25% × $24,000 = $6,000, which counts as cash. Cash of $69,000 is $8,000 above basis, so the gain is $8,000, and outside basis is 0.\n2. **Oswin (C2, C3).** Basis is $51,000 + $18,000 + $1,000 = $70,000. Cash of $10,000 + $6,000 = $16,000 is less, so the gain is 0. The other $54,000 all goes to the properties, which leaves outside basis of 0.\n3. **Wendeline (D2, D3).** Basis is $112,000 + $36,000 + $2,000 = $150,000. The $12,000 drop in debt causes no gain, so the gain is 0. The truck takes $22,000, which leaves $150,000 - $12,000 - $22,000 = $116,000.\n4. **Cider (second table, B2).** Inventory takes its basis before any land does, at Ravensholt's own figure of $14,000.\n5. **Parcels A and B (B3, B4).** Oswin has $40,000 left for parcels with a combined basis of $56,000, so $16,000 must come off. The first $6,000 brings Parcel A down to its $30,000 value. The other $10,000 is split 30:20. Parcel A ends at $30,000 - $6,000 = $24,000, and Parcel B at $20,000 - $4,000 = $16,000.\n6. **Truck (B5).** Wendeline has plenty of basis, so Ravensholt's $22,000 carries over.\n7. **Ravensholt's increase (third table, B2).** The election lets Ravensholt add Orsolya's gain and the basis lost on the parcels: $8,000 + $16,000 = $24,000.\n8. **Sale of Parcel B (B3).** The gain is $45,000 - $16,000 = $29,000. Ravensholt's holding period since 2012 carries over, so it is $29,000 of long-term capital gain.\n9. **Sale of the cider (B4).** Inventory sold within five years stays ordinary, so $21,000 - $14,000 = $7,000 of ordinary income.",
+      "text": "1. **Orsolya (first table, B2 and B3).** Basis before the distribution is $42,000 + $18,000 + $1,000 = $61,000. Repaying the loan cuts Orsolya's share of debt by 25% × $24,000 = $6,000, which counts as cash. Total cash is $63,000 + $6,000 = $69,000, so the gain is $69,000 - $61,000 = **$8,000**. Basis ends at **$0**. Leaving out the loan would show only $2,000 of gain.\n2. **Oswin (C2 and C3).** Basis is $51,000 + $18,000 + $1,000 = $70,000. Cash is $10,000 + $6,000 = $16,000, so the gain is **$0** and $54,000 is left. Ravensholt's basis in the three properties is $14,000 + $36,000 + $20,000 = $70,000. That is more than $54,000, so they absorb all of it, and basis ends at **$0**.\n3. **Wendeline (D2 and D3).** Basis is $112,000 + $36,000 + $2,000 = $150,000. The only cash is 50% × $24,000 = $12,000 of debt relief, so the gain is **$0**. The truck takes $22,000: $150,000 - $12,000 - $22,000 = **$116,000**.\n4. **Cider (second table, B2).** It is inventory, so it goes first and keeps Ravensholt's **$14,000**.\n5. **Parcels A and B (B3 and B4).** Oswin has $54,000 - $14,000 = $40,000 left for parcels with bases of $56,000, a shortfall of $16,000. Only Parcel A is worth less than its basis, so it takes the first $6,000 and falls to its $30,000 value. The other $10,000 is split $30,000 to $20,000, which is 60% and 40%.\n   - Parcel A: $30,000 - $6,000 = **$24,000**\n   - Parcel B: $20,000 - $4,000 = **$16,000**\n6. **Truck (B5).** Wendeline had $138,000 left after the cash, so Ravensholt's **$22,000** carries over. The $31,000 value is not used.\n7. **Ravensholt's increase (third table, B2).** The §754 election is in effect. Add Orsolya's $8,000 gain to the basis lost on the parcels, $56,000 - $40,000 = $16,000: **$24,000**. The cider and the truck kept their bases.\n8. **Sale of Parcel B (B3).** The gain is $45,000 - $16,000 = $29,000. Ravensholt held the land from 2012, and that time counts: **$29,000 of long-term capital gain**.\n9. **Sale of the cider (B4).** 2029 is within five years of the distribution, so holding it as an investment does not help: $21,000 - $14,000 = **$7,000 of ordinary income**.",
       "followups": [
-        "What would happen without a section 754 election?",
-        "When does distributed inventory stop being ordinary?",
-        "What if a member had contributed one of the parcels?"
+        "What if Oswin sold the cider in 2033?",
+        "What if Ravensholt had no §754 election?",
+        "What if the loan had been repaid in 2027 instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00075.tbs-exhibits.v1",
+      "id": "TBS-TCP-00075.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Members' Resolution.** List what each member received, and note that the loan was repaid on the same day. Decide whether that repayment gives the members anything that counts as cash. The members' interests do not change, so these are current distributions.\n\n**Property Distributed.** The adjusted basis is the starting point for each member's basis in the second table. For the two parcels, compare basis with value to see which one absorbs a shortfall first. The date Ravensholt acquired Parcel B and the kind of property the cider is are for the last two rows of the third table. The election is for its first row.\n\n**Member Basis Records.** Bring each member's basis from January 1 up to the distribution date with both 2026 items. The percentages give each member's share of the loan. You can skip the capital accounts at fair value, since they are not outside basis. The orchard mortgage did not change.",
+      "text": "**Members' Resolution.** This tells you who received what, and one thing that is easy to miss.\n\n- **Item 1.** The loan repayment looks like company business. Ask what it does to each member's share of debt, and what that change is treated as.\n- **Items 2 to 4.** List each member's cash and property separately. One member receives cash alone, one a mix, and one a single asset.\n- **Everyone stays in.** Nobody's interest ends, so use the rules for current distributions.\n- **The adjusted capital accounts.** They were reset for book purposes. Check whether any row asks for a book figure.\n\n**Property Distributed.** This is for the second and third tables.\n\n- **Adjusted basis.** It is the most a member can take in each property.\n- **Fair market value.** You need it for one purpose: to see which of Oswin's parcels is worth less than its basis.\n- **The descriptions.** The cider is held for sale to customers, and the parcels are investments. That sets the order in which they take basis, and it matters again for the cider's later sale.\n- **The dates acquired.** Parcel B's is for its later sale. Decide whether Ravensholt's years count.\n- **The notes.** No member contributed any of the property, so built-in gain rules drop out. The election in effect since 2023 is for the first row of the third table.\n\n**Member Basis Records.** This is where each computation starts.\n\n- **Basis on January 1.** It already includes each member's share of debt.\n- **The 2026 income and tax-exempt interest.** Decide whether both belong in basis, and whether they come before or after the distributions.\n- **The percentages.** Use them for each member's share of the repaid loan.\n- **Capital account at fair value.** It is not outside basis, so it changes no answer.\n- **The orchard mortgage.** It did not change, so there is nothing to adjust for it.",
       "followups": [
-        "Which items raise and lower outside basis each year?",
-        "Why does partnership debt affect a partner's basis?",
-        "In what order does distributed property take its basis?"
+        "Do marketable securities count as cash?",
+        "Does the partnership recognize gain when it distributes property?",
+        "How is a basis increase shared among properties in a liquidation?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00075.tbs-concept": 1,
-    "TBS-TCP-00075.tbs-steps": 1,
-    "TBS-TCP-00075.tbs-exhibits": 1
+    "TBS-TCP-00075.tbs-concept": 2,
+    "TBS-TCP-00075.tbs-steps": 2,
+    "TBS-TCP-00075.tbs-exhibits": 2
   }
 }

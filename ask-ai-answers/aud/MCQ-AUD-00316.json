@@ -3,33 +3,33 @@
   "hash": "55560a7e4fad",
   "answers": [
     {
-      "id": "MCQ-AUD-00316.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00316.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is override of the controls by the owner-manager. Every compensating control runs through the owner, and none can stop the owner.\n\n**Errors in the bank reconciliations the employees prepare.** The owner reviews every one, so this is addressed.\n\n**Theft of cash by one of the employees acting alone.** The reviews and approvals are aimed at exactly this.\n\n**Disbursements over $1,000 made without anyone's approval.** The owner approves every disbursement over $1,000, so this risk is directly covered.\n\n**Override of the controls by the owner-manager.** This is the answer. No one reviews the owner's own actions.",
+      "text": "The answer is override of the controls by the owner-manager. Every compensating control at Sloth runs through the owner, and no control the owner performs can stop the owner.\n\n**Errors in the bank reconciliations the employees prepare.** The owner reviews every reconciliation, which is aimed squarely at this risk. A review may not catch everything, but the risk is addressed.\n\n**Theft of cash by one of the employees acting alone.** This is the main risk the compensating controls exist to reduce. With the owner reviewing every reconciliation and approving every disbursement over $1,000, one employee would find it hard to take cash and hide the shortage.\n\n**Disbursements over $1,000 made without anyone's approval.** The owner approves every disbursement over $1,000, so this risk is addressed directly.\n\n**Override of the controls by the owner-manager.** This is the answer. Sloth is too small to separate authorization, recordkeeping, and custody, so it relies on the owner as the check on everyone else. But the owner is involved in so much that the owner is also in a position to override the controls. The person who reviews the reconciliations and approves the disbursements has no one reviewing their own actions. Concentrating control in one person reduces the employees' opportunity and increases the owner's.\n\nThat is one reason the auditor treats management override as a risk on every audit, including audits of small, owner-managed companies.",
       "followups": [
         "Why do small entities struggle to separate duties?",
         "How does the auditor address override risk at small companies?",
         "Does an owner-manager have more opportunity to override controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00316.mcq-concept.v2",
+      "id": "MCQ-AUD-00316.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A small entity that cannot separate authorization, recordkeeping, and custody uses compensating controls, such as owner review. These reduce employee error and theft but cannot catch everything.\n\nThey also create a new risk. An owner who is involved in everything is in a position to override the controls, and no one checks the owner. That is why auditors treat management override as a risk on every audit. See [Inherent Limitations of Internal Control](/aud/internal-control/limitations-of-controls-and-management-override#inherent-limitations-of-internal-control).",
+      "text": "This question tests a trade-off small entities face. Segregation of duties needs enough people to separate authorization, recordkeeping, and custody. With two accounting employees, Sloth cannot do that fully, so it uses compensating controls: the owner-manager reviews every bank reconciliation and approves every disbursement over $1,000.\n\nThe chapter treats small size as a practical constraint that makes the inherent limitations of internal control worse. A compensating control performed by the owner reduces the risk of employee error and theft, but it cannot catch everything, and it introduces a different risk: because the owner is involved in so much, the owner is also in a position to override the controls.\n\n| Risk | Addressed by the owner's controls? |\n|---|---|\n| Errors in the reconciliations | Yes, the owner reviews every one |\n| Theft by one employee acting alone | Yes, reviews and approvals make it hard to take cash and hide it |\n| Disbursements over $1,000 without approval | Yes, the owner approves every one |\n| Override by the owner | No, the controls depend on the owner |\n\nThe control's strength is also its weakness. Everything routes through one person whom no one checks, so nothing in the system reviews the owner's own actions. That is why the risk left unaddressed is override of the controls by the owner-manager, and why the auditor treats management override as a risk on every audit, small companies included. See [Inherent Limitations of Internal Control](/aud/internal-control/limitations-of-controls-and-management-override#inherent-limitations-of-internal-control).",
       "followups": [
         "What other constraint makes controls less effective over time?",
         "Can the auditor set aside override risk for a small company?",
         "Which three procedures respond to override risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00316.mcq-explain-choices": 2,
-    "MCQ-AUD-00316.mcq-concept": 2,
+    "MCQ-AUD-00316.mcq-explain-choices": 3,
+    "MCQ-AUD-00316.mcq-concept": 3,
     "MCQ-AUD-00316.mcq-remember": 1
   }
 }

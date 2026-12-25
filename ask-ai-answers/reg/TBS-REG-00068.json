@@ -3,45 +3,45 @@
   "hash": "dd70d7170aab",
   "answers": [
     {
-      "id": "TBS-REG-00068.tbs-concept.v2",
+      "id": "TBS-REG-00068.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Taxable income starts from book income, then reverses every item where the tax rules differ.\n\n- **Add back.** Federal income tax, a corporation's net capital loss, half of business meals, premiums on officers' policies that pay the company, and government fines.\n- **Subtract.** Municipal bond interest, excluded life insurance proceeds, and tax depreciation above book depreciation.\n- **Charity.** A corporation deducts contributions only above 1% and up to 10% of taxable income figured before the deduction. The part under 1% carries forward only from a year when contributions also exceed the 10% limit.\n\nHere, compare each account and controller's note with these rules before computing the charitable limit. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
+      "text": "Book income measures how a company performed. Taxable income follows rules written for other goals, such as not letting a penalty lower a tax bill, or not taxing money paid because someone died. The reconciliation starts from net income per books and undoes each place where the two part ways.\n\n- **Expense the return refuses.** Add it back. This covers federal income tax, fines paid to a government for breaking the law, half of business meals, and premiums on life insurance that pays the company.\n- **Income the return leaves out.** Subtract it. Municipal bond interest is one case. Life insurance proceeds paid on a death are another, but for policies on employees the full exclusion depends on conditions that include notice and consent before the policy was issued.\n- **Same item, different year.** Adjust for the difference between the two amounts, as with depreciation. A corporation's capital loss can offset only capital gains, so an unused loss moves to another year.\n- **Items that agree.** Not every tax or insurance cost is a difference. Ask what the return allows before you adjust anything.\n- **Charity comes last.** From 2026, a corporation deducts contributions only above 1% and up to 10% of taxable income figured before the deduction. So settle everything else first, and add back the contributions the books deducted. The part under 1% carries forward only from a year when contributions also exceed the 10% limit.\n\nFor Fernmoor, look at who benefits from the insurance, whether there were capital gains, which depreciation is larger, and where the contributions fall between the two limits. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
       "followups": [
-        "How do permanent and temporary differences differ?",
-        "Why is state income tax not an adjustment?",
-        "When are life insurance proceeds taxable to a company?"
+        "How do permanent and temporary differences affect deferred taxes?",
+        "How is an unrealized gain on stock adjusted?",
+        "What happens to contributions above the 10% limit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00068.tbs-steps.v2",
+      "id": "TBS-REG-00068.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Federal tax and capital loss (first table, B2, B3).** Federal income tax is never deductible, so add back all $167,878. Fernmoor has no capital gains to absorb the capital loss, so add back the $34,000.\n2. **Meals and insurance (B4, B5).** Only half of business meals is deductible, so add back $18,000. Add back the $14,000 of officer premiums too, because Fernmoor is the beneficiary.\n3. **Fine and state tax (B6, B7).** A government fine is not deductible, so add $12,000. State income tax is deductible, so enter 0.\n4. **Municipal interest and insurance proceeds (B8, B9).** Both are book income that is excluded from gross income, so enter -22,000 and -300,000.\n5. **Depreciation (B10).** Tax depreciation exceeds book depreciation by $260,000 - $180,000 = $80,000. That extra deduction means you enter -80,000.\n6. **Charity (second table, B2).** Apply the adjustments to book income, then add back the $30,000 of contributions: $868,122 + $167,878 + $34,000 + $18,000 + $14,000 + $12,000 - $22,000 - $300,000 - $80,000 + $30,000 = $742,000. The floor is 1%, or $7,420, and the ceiling is 10%, or $74,200. The deduction is $30,000 - $7,420 = $22,580.\n7. **Taxable income (B3).** Subtract the allowed charitable deduction from the income figured before it: $742,000 - $22,580 = $719,420.\n8. **Floor amount (third table, B2).** The $7,420 is disallowed permanently, never carried to another year, because contributions did not exceed the 10% limit.",
+      "text": "The first table:\n\n1. **Federal income tax (B2).** The return never deducts it, current or deferred, so add back all of it: **167,878**.\n2. **Loss on securities (B3).** Note 5 says it is a capital loss and there were no capital gains to absorb it. Add back **34,000**.\n3. **Meals (B4).** Note 4 confirms business meals with an employee present and no entertainment, so half is deductible. Add back $36,000 × 50% = **18,000**.\n4. **Insurance (B5).** Note 1 says $14,000 is for key-person policies that pay Fernmoor. Add back **14,000**. The rest of the $95,000 is an ordinary deduction.\n5. **Professional fees and other expenses (B6).** Note 3 finds a state fine inside this account. Add back **12,000**.\n6. **State income tax (B7).** It is deductible on the federal return, as it is on the books: **0**.\n7. **Municipal bond interest (B8).** It is book income that is not taxed: **-22,000**. The corporate bond interest is taxable and needs no adjustment.\n8. **Life insurance proceeds (B9).** Proceeds paid because of a death are excluded. Note 2 shows that the insured was still an employee and that notice and consent came before the policy was bought, so the exclusion is not limited to the premiums paid: **-300,000**.\n9. **Depreciation (B10).** Note 6 gives the tax figure. The return deducts $260,000 - $180,000 = $80,000 more than the books: **-80,000**.\n\nThe second table:\n\n10. **Charitable deduction (B2).** Find income before the deduction, adding back the $30,000 the books took:\n    - $868,122 + $167,878 + $34,000 + $18,000 + $14,000 + $12,000 = $1,114,000\n    - $1,114,000 - $22,000 - $300,000 - $80,000 + $30,000 = $742,000\n\n    The floor is 1%, $7,420, and the ceiling is 10%, $74,200. The $30,000 is under the ceiling, so the deduction is $30,000 - $7,420 = **$22,580**. Leaving the $30,000 out of the base gives the wrong floor.\n11. **Taxable income (B3).** $742,000 - $22,580 = **$719,420**. The $200,000 of dividends paid never reached net income, so there is nothing to adjust.\n\nThe third table:\n\n12. **The floored $7,420 (B2).** Choose **Disallowed permanently; never carried to another year**. It would carry forward only if contributions had also passed the $74,200 ceiling, and they did not.",
       "followups": [
-        "Why are all the life insurance proceeds excluded?",
-        "What happens to the capital loss in other years?",
-        "When would the floored contributions carry forward?"
+        "What if Fernmoor had not obtained the employee's consent?",
+        "What if contributions had been $90,000?",
+        "Which of these adjustments create a deferred tax liability?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00068.tbs-exhibits.v1",
+      "id": "TBS-REG-00068.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Income Statement Accounts.** This gives the net income per books and each account's amount. Use it for every row, and keep the contributions figure for the charitable limit.\n\n**Controller's Notes.** These decide the tax treatment. Check the beneficiary of the officer policies, the consent facts behind the proceeds, the fine, how the meals were provided, the capital gains position, tax depreciation, and the contributions. The gross receipts note matters only to interest expense, and dividends paid to shareholders change no adjustment.",
+      "text": "**Income Statement Accounts.** This gives every book amount, and the line below it gives the starting point.\n\n- **Income accounts.** For each one except sales, ask whether the return taxes it. The two kinds of bond interest are listed apart for a reason.\n- **Expense accounts.** Some accounts are all one thing, such as state income tax. Others, such as insurance and professional fees, hide an item that only the notes reveal.\n- **Charitable contributions.** There is no row for this account in the first table. Keep it for the second table, where you need income before any contributions are deducted.\n- **Accounts to pass over.** Sales, cost of goods sold, wages, and rent change no answer.\n\n**Controller's Notes.** These give the facts that decide each tax treatment.\n\n- **Notes 1 and 3.** Each finds a smaller amount inside an account. Use only that amount in your adjustment, once you have decided whether one is needed.\n- **Note 2.** Check why the proceeds were paid, whether the insured was still an employee, and what Fernmoor did before it bought the policy.\n- **Note 4.** It tells you which rule applies to the meals.\n- **Note 5.** Set the kind of loss beside the gains available to absorb it.\n- **Note 6.** Compare tax depreciation with the book expense to find the size and the sign of the adjustment.\n- **Note 7.** It confirms cash gifts to public charities with nothing carried in, so only this year's gifts go into the two limits.\n- **Note 8.** It settles interest expense, which has no row.\n- **Note 9.** Ask whether the dividends ever reduced net income.",
       "followups": [
-        "What makes a fine nondeductible?",
-        "How are business meals treated for tax?",
-        "What is the business interest limitation?"
+        "When does the business interest limitation apply?",
+        "How is a bad debt allowance treated on the return?",
+        "What is the difference between Schedules M-1 and M-3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00068.tbs-concept": 2,
-    "TBS-REG-00068.tbs-steps": 2,
-    "TBS-REG-00068.tbs-exhibits": 1
+    "TBS-REG-00068.tbs-concept": 3,
+    "TBS-REG-00068.tbs-steps": 3,
+    "TBS-REG-00068.tbs-exhibits": 2
   }
 }

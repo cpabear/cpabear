@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00979.mcq-concept.v2",
+      "id": "MCQ-ISC-00979.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A faster, better-controlled process saves money beyond clerk hours, often mostly through early-payment discounts. Terms of 2/10, net 30 give 2% off for paying within 10 days.\n\nCount a benefit only if it follows from the change and can be estimated reasonably. Count saved hours as cash only if the work or staff cost actually goes away.\n\nSo Panda counts discounts only on the extra 75% (90% less 15%): $4,800,000 × 75% × 2% = $72,000. Add the $6,000 of duplicates and subtract the $8,000 fee for $70,000. The freed 300 hours count for nothing, since both clerks stay.\n\nSee [Benefits Beyond Clerk Time](/isc/data-management/reconciling-and-improving-processes#benefits-beyond-clerk-time).",
+      "text": "The question tests which benefits belong in a cost-benefit comparison beyond clerk time. A faster, better-controlled process often saves money in ways that never show up in clerk hours, and the largest is often early-payment discounts. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so a slow approval process forfeits them. Other benefits include duplicate and erroneous payments avoided and late-payment fees no longer charged.\n\nThe rules for counting are strict:\n\n- Count a benefit only if it follows from the change and can be estimated reasonably.\n- Count it for every option that produces it.\n- Count saved hours as cash only if the work, or the cost of the staff, actually goes away.\n\nApplied to Panda: the module lifts discounted payments from 15% to 90%, but only the extra 75% follows from the change, so the discounts are $4,800,000 × 75% × 2% = $72,000. The $6,000 of unrecoverable duplicates rests on two years of actual losses, a reasonable estimate. The 300 freed hours count for nothing, because Panda keeps both clerks at the same pay. Less the $8,000 fee, the net annual benefit is $70,000.\n\nSee [Benefits Beyond Clerk Time](/isc/data-management/reconciling-and-improving-processes#benefits-beyond-clerk-time).",
       "followups": [
         "What if Panda could cut one clerk's position?",
         "Should late-payment fees avoided be counted too?",
         "Why count a benefit for every option that produces it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00979.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00979.mcq-explain-choices": 1,
-    "MCQ-ISC-00979.mcq-concept": 2,
+    "MCQ-ISC-00979.mcq-concept": 3,
     "MCQ-ISC-00979.mcq-steps": 1
   }
 }

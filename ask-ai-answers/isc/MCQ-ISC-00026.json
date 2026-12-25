@@ -3,33 +3,33 @@
   "hash": "a36a78eb6afc",
   "answers": [
     {
-      "id": "MCQ-ISC-00026.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00026.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is performance. Panda identified a risk, assessed it against its risk appetite, and responded to it. That is what the performance component covers.\n\n**Governance and culture.** This component covers board oversight of cloud use and the culture behind it, not work on one particular risk.\n\n**Strategy and objective-setting.** This component aligns cloud use with strategy and sets the risk appetite. Panda's appetite was already set; the team only measured against it.\n\n**Performance.** This is the answer. Estimating the outage's likelihood and cost, comparing it with the appetite, and adding a second region identify, assess, and respond to a risk.\n\n**Review and revision.** This component covers monitoring how risks change later and revising the approach. Panda's work is the first assessment and response.",
+      "text": "The answer is performance. Panda's risk team identified a risk (an outage at its provider), assessed it (its likelihood and cost, compared with the risk appetite), and responded to it (a second region). Identifying, assessing, and responding to cloud risks is the performance component.\n\n**Governance and culture.** This component covers board oversight of cloud use and the culture behind it. Panda's work is not about who oversees cloud use, but about assessing and responding to one particular risk.\n\n**Strategy and objective-setting.** This component aligns cloud adoption with the strategy and sets the risk appetite. Panda used its appetite as a yardstick, which makes this choice tempting, but the appetite was already set. Measuring a risk against it and responding belong to performance.\n\n**Performance.** This is the answer. Estimating how likely an outage is and what it would cost, concluding that the risk exceeds the appetite, and running the order system in a second region as a response are all steps of identifying, assessing, and responding to a cloud risk.\n\n**Review and revision.** This component covers monitoring how risks and performance change over time and revising the approach. Panda's work is the initial assessment and response, not a later review of whether the approach still works.\n\nThe fifth component, information, communication, and reporting, keeps decision makers informed. It is not among the choices, and it does not describe the risk team's analysis either.",
       "followups": [
         "What would review and revision look like for Panda?",
         "Who sets the risk appetite for cloud use?",
         "What does the information component cover for cloud use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00026.mcq-concept.v2",
+      "id": "MCQ-ISC-00026.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "COSO's *Enterprise Risk Management for Cloud Computing* applies the five components of the ERM framework to deciding on and overseeing cloud use.\n\n| Component | In cloud governance |\n|---|---|\n| Governance and culture | Board oversight of cloud use |\n| Strategy and objective-setting | Aligning cloud adoption with strategy and risk appetite |\n| Performance | Identifying, assessing, and responding to cloud risks |\n| Review and revision | Monitoring changes |\n| Information, communication, and reporting | Keeping decision makers informed |\n\nSetting direction or appetite is strategy. Watching change over time is review. Working a specific risk, from spotting it to responding, is performance.\n\nPanda's team worked on one risk, an outage at its provider, so this is performance. Using the appetite to judge the risk is part of the assessment. See [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).",
+      "text": "This question tests how COSO's *Enterprise Risk Management for Cloud Computing* organizes cloud governance by the five components of the ERM framework.\n\nThe guidance applies COSO's 2017 framework, *Enterprise Risk Management: Integrating with Strategy and Performance*, to the decision to use cloud services and to their ongoing oversight. Each component covers a different part of that work:\n\n| Component | In cloud governance |\n|---|---|\n| Governance and culture | Board oversight of cloud use |\n| Strategy and objective-setting | Aligning cloud adoption with strategy and risk appetite |\n| Performance | Identifying, assessing, and responding to cloud risks |\n| Review and revision | Monitoring changes |\n| Information, communication, and reporting | Keeping decision makers informed |\n\nTo place a fact pattern, ask what the people in it are doing. Setting direction or the appetite is strategy. Watching how things change over time is review. Working on a specific risk, from spotting it through responding to it, is performance.\n\nPanda's risk team did each step of that last kind of work. It identified a risk (an outage at its cloud provider), assessed it by estimating how likely and how costly an outage would be, compared the result with Panda's risk appetite, and responded by running the order system in a second region. The appetite came from strategy and objective-setting, but using it to judge a particular risk is part of the assessment.\n\nSo the work falls under performance. See [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).",
       "followups": [
         "How many principles does the ERM framework have?",
         "Which governance question covers provider outages?",
         "What does governance and culture cover for cloud use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00026.mcq-explain-choices": 2,
-    "MCQ-ISC-00026.mcq-concept": 2,
+    "MCQ-ISC-00026.mcq-explain-choices": 3,
+    "MCQ-ISC-00026.mcq-concept": 3,
     "MCQ-ISC-00026.mcq-remember": 1
   }
 }

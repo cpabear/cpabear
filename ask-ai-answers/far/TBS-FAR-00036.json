@@ -1,47 +1,47 @@
 {
   "question": "TBS-FAR-00036",
-  "hash": "0156c32059d0",
+  "hash": "42a7b277a054",
   "answers": [
     {
-      "id": "TBS-FAR-00036.tbs-concept.v1",
+      "id": "TBS-FAR-00036.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A liability is accrued at year-end only when a past event has created an obligation, not merely because a cost is expected.\n\n- **Pay.** Accrue wages earned. Vested vacation is accrued if payment is probable and estimable. Sick pay that does not vest need not be.\n- **Losses.** Self-insurers accrue claims already incurred, reported or not. Expected future storms create no liability.\n- **Exit costs.** A contract termination cost is recognized when the contract is terminated. One-time termination benefits that require service beyond the minimum retention period build up over that service.\n- **Bonus.** Follow the plan's base, here income after the bonus.\n\nEach draft line gets this test. See [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "text": "A liability is a present obligation that a past event created. That one idea settles most year-end accruals. An expected cost, however certain it looks, is not a liability if nothing has happened yet to oblige the company. A cost that will be paid next year is one if the event has already happened.\n\n- **Wages and bonuses.** The event is the employees' work. Accrue the days worked by year-end, and work out a bonus from the exact base in the plan.\n- **Paid time off.** Accrue it when it comes from work already done, the right vests or accumulates, payment is probable, and the amount can be estimated. Sick pay that accumulates but does not vest is an exception: accrual is allowed but not required, so the company's policy decides.\n- **Self-insurance.** Bearing a risk is not an obligation. Once a loss has occurred, it is accrued if it is probable and can be estimated, even if nobody has filed a claim yet.\n- **Closing a plant.** Approving a plan creates no liability, and each cost has its own trigger. One-time termination benefits are recognized when employees are told, unless they must work beyond the minimum retention period to earn them. Then the cost builds up evenly over that service. The cost of ending a contract is recognized when the contract is terminated. Moving costs are recognized when they are incurred.\n\nFor each line of Hollins Creek's draft, name the event and find its date. Then ask how much of the cost that event covers. Check whether the draft's basis column rests on that event or on something else, such as a payment date or past experience. See [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
       "followups": [
-        "When must compensated absences be accrued?",
-        "Why can't a company reserve for future storms?",
-        "What are incurred but not reported claims?"
+        "How is severance under an ongoing plan accounted for?",
+        "When is sabbatical leave accrued?",
+        "How are payroll withholdings different from payroll taxes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00036.tbs-steps.v1",
+      "id": "TBS-FAR-00036.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Accrued wages (C2).** The Payroll and Benefits Summary shows 6 of the 10 days fell in Year 2: $180,000 × 6/10 = $108,000.\n2. **Vacation pay (C3).** The days vest, so the draft is right: 2,400 × $210 = $504,000.\n3. **Sick pay (C4).** It does not vest and the policy is not to accrue it, so enter 0.\n4. **Management bonus (C5).** The bonus comes after deducting itself. B = 10% × ($2,420,000 - B), so 1.10B = $242,000 and B = $220,000.\n5. **Medical claims (C6).** A self-insurer also accrues care already received but not yet claimed. Add it to the unpaid claims: $85,000 + $40,000 = $125,000.\n6. **Storm reserve (C7).** No damage occurred, and choosing not to insure creates no obligation. Enter 0.\n7. **Termination benefits (C8).** The Memo on Dalton Plant Closure shows employees must stay past the 60-day minimum. So spread $360,000 over November 1 to April 30, and accrue 2 of 6 months: $360,000 × 2/6 = $120,000.\n8. **Supply contract (C9).** Notice was given December 15, so the $45,000 penalty is owed at year-end. The $70,000 moving cost is expensed when incurred in Year 3.",
+      "text": "1. **Accrued wages (C2).** The draft uses the whole payroll paid in January. The payroll summary says that 6 of its 10 working days fell in Year 2, so $180,000 × 6/10 = **$108,000**. The other $72,000 pays for work done in Year 3.\n2. **Vacation pay (C3).** The days were earned by past work, and they vest: an employee who leaves is paid for them. The amount is known, so the draft is right: 2,400 × $210 = **$504,000**.\n3. **Sick pay (C4).** Unused sick days accumulate but are not paid when an employee leaves, so they do not vest. Accrual is then optional, and the company's policy is not to accrue. Remove the $96,600 and enter **0**.\n4. **Management bonus (C5).** The draft takes 10% of income before the bonus. The plan takes 10% of income after deducting the bonus, so the bonus is on both sides: B = 10% × ($2,420,000 - B). That gives 1.10B = $242,000, and $242,000 ÷ 1.10 = **$220,000**. To check it, 10% × ($2,420,000 - $220,000) = $220,000. Payment in February does not matter, because the managers earned it in Year 2.\n5. **Self-insured medical claims (C6).** The obligation comes from the care, not from the paperwork. Employees had received another $40,000 of care by year-end without sending in claims, and claims history supports the estimate: $85,000 + $40,000 = **$125,000**.\n6. **Reserve for storm losses (C7).** No storm damage occurred in Year 2. Ten years of experience can predict a loss, but it cannot create an obligation. Enter **0**.\n7. **Termination benefits (C8).** The closure memo says that employees must stay until April 30 to be paid. That is about six months, well past the 60-day minimum retention period, so they earn the benefit as they work. Two of the six months, November and December, have passed: $360,000 × 2/6 = **$120,000**. The full $360,000 would be right only if they did not have to stay beyond that period.\n8. **Supply contract termination (C9).** Written notice on December 15 ended the contract, and that is the event. The draft waits for the payment on January 20, but the penalty is already owed: **$45,000**. Do not add the $70,000 for moving equipment, which is a cost of Year 3, when the move takes place.",
       "followups": [
-        "Why is the bonus less than 10% of income?",
-        "How would sick pay differ if it vested?",
-        "Why aren't relocation costs accrued now?"
+        "What if the bonus plan also deducted income taxes?",
+        "What if a storm had damaged a warehouse in December?",
+        "What entry corrects the draft's accrued wages?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00036.tbs-exhibits.v1",
+      "id": "TBS-FAR-00036.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Accrued Liabilities.** Use the balance and basis of each line as your starting point. The basis notes also give the vacation days, sick days, and daily pay. Test each basis against the other exhibits.\n\n**Payroll and Benefits Summary.** Use it for wages, vacation, sick days, the bonus formula, medical claims, and the property note. Note whether each benefit vests, and how much of the payroll period fell in Year 2.\n\n**Memo on Dalton Plant Closure.** This is for the last two rows. Note the dates of each notice and payment, and the minimum retention period. Decide whether the moving cost belongs in any row.",
+      "text": "**Draft Accrued Liabilities.** This is what you are checking, so treat each basis as a claim to test.\n\n- **The basis column.** For each line, ask whether the reason given is about something that had happened by December 31. Watch for bases that rest on when a payment is made.\n- **The day counts and the $210 rate.** They are for the vacation and sick pay lines, if those lines belong in the balance.\n- **The total.** The task asks only for the separate lines.\n\n**Payroll and Benefits Summary.** This covers the first six lines of the table.\n\n- **Payroll.** Find how much of the pay period belongs to Year 2.\n- **Vacation and sick days.** Compare the two on one point: what an employee receives on leaving. For sick days, read the company's policy as well.\n- **Management bonus.** Read the definition of the base word by word, and compare it with the one the draft used. A bonus that depends on itself needs an equation.\n- **Medical claims.** There are two amounts here. Ask what event each one rests on, and whether that event had occurred.\n- **Property.** Look for the event behind the storm reserve. The choice not to insure is a separate matter.\n\n**Memo on Dalton Plant Closure.** This covers the last two lines. Note the date of each event, not only the date of each payment.\n\n- **Employees.** Note when they were told, how long they must stay, and the minimum retention period. Compare the last two, and let the result decide whether the cost is recognized at once or over time.\n- **Supplier.** Find the date on which the contract was ended.\n- **Moving equipment.** Decide when this cost is incurred, and whether any line in the table is meant for it.\n- **Discounting.** The effect is immaterial, so use the stated amounts.",
       "followups": [
-        "When is a liability for termination benefits recognized?",
-        "Which sick pay must be accrued?",
-        "How is a bonus based on income computed?"
+        "How do vested rights differ from accumulated rights?",
+        "What if a company stops using a contract without ending it?",
+        "What limits the length of the minimum retention period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00036.tbs-concept": 1,
-    "TBS-FAR-00036.tbs-steps": 1,
-    "TBS-FAR-00036.tbs-exhibits": 1
+    "TBS-FAR-00036.tbs-concept": 2,
+    "TBS-FAR-00036.tbs-steps": 2,
+    "TBS-FAR-00036.tbs-exhibits": 2
   }
 }

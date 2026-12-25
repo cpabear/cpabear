@@ -3,33 +3,33 @@
   "hash": "a7e127bdc708",
   "answers": [
     {
-      "id": "MCQ-AUD-00386.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00386.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain evidence that the report is complete and accurate. It is information produced by the entity, and two tests will rest on it.\n\n**Nothing, because the report comes directly from the ERP system.** A system report is only as good as its data and logic.\n\n**Ask the credit manager whether the report is accurate.** Inquiry shows what the manager believes, not whether the report is right.\n\n**Compare the allowance with the prior year's allowance.** This tests the result, not the report. An incomplete report could still give a similar figure.\n\n**Obtain evidence that the report is complete and accurate.** This is the answer. The auditor might agree its total to the control account and test how it ages balances.",
+      "text": "The answer is to obtain evidence that the report is complete and accurate. The aging report is information produced by the entity, and the auditor plans to build two tests on it, so it needs evidence that the report itself can be trusted first.\n\n**Nothing, because the report comes directly from the ERP system.** A system report is only as reliable as the data in it and the logic that produces it. A report that leaves out some customers or ages balances wrongly would mislead both the recomputation and the selection of past-due balances.\n\n**Ask the credit manager whether the report is accurate.** Inquiry of the people who use the report shows what they believe about it. It does not show that the report is complete and accurate.\n\n**Compare the allowance with the prior year's allowance.** A comparison with last year tests the result for reasonableness. It does not validate the report the recomputation and the sample are drawn from, and an allowance built on an incomplete report could still look reasonable next to last year's.\n\n**Obtain evidence that the report is complete and accurate.** This is the answer. The auditor can get that evidence directly, for example by agreeing the report's total to the receivables control account, which addresses completeness, and testing how it ages balances, which addresses accuracy. Or it can get it through the controls that produce the report, such as management's own agreement of the aging to the receivables control account.",
       "followups": [
         "How would the auditor test the report's aging logic?",
         "What controls could give evidence about the report?",
         "What if the aging total doesn't agree to the ledger?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00386.mcq-concept.v2",
+      "id": "MCQ-AUD-00386.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The aging report is the **data** in Bear's allowance estimate, and the auditor plans to use it twice, to recompute the allowance and to pick past-due balances. Missing customers or wrong aging would spoil both.\n\nSo before using a report as evidence, or relying on a control that uses it, the auditor needs evidence that it is complete and accurate. It can test the report directly, such as agreeing the total to the ledger, or rely on the controls that produce it. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
+      "text": "This question combines two ideas from the chapter: the process behind an accounting estimate and information produced by the entity.\n\nFirst, the estimate. Bear's allowance, like any estimate, has a method, assumptions, and data, and the receivables aging report is the data. Data can be incomplete or inaccurate, and if they are, everything built on them is wrong.\n\nSecond, the report as evidence. The auditor plans to use the aging report twice: to recompute the allowance and to select past-due balances for further testing. If the report left out some customers, the recomputed allowance would be too low and those balances could never be selected. If it aged balances wrongly, both tests would rest on the wrong categories.\n\nThe rule: before the auditor uses a report as evidence, or relies on a control that uses one, it needs evidence that the report is complete and accurate. There are two routes:\n\n| Route | Example for the aging report |\n|---|---|\n| Test the report directly | Agree its total to the receivables control account; test how it ages balances |\n| Rely on the controls that produce it | Management's own agreement of the aging to the receivables control account |\n\nThe process controls that produce the data are part of the evidence for the report, which is how the auditor's understanding of a process feeds straight into its substantive tests. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
       "followups": [
         "Why does a WCGW also affect the entity's data?",
         "Which input to the estimate does the aging report represent?",
         "What if the report ages some balances incorrectly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00386.mcq-explain-choices": 2,
-    "MCQ-AUD-00386.mcq-concept": 2,
+    "MCQ-AUD-00386.mcq-explain-choices": 3,
+    "MCQ-AUD-00386.mcq-concept": 3,
     "MCQ-AUD-00386.mcq-remember": 1
   }
 }

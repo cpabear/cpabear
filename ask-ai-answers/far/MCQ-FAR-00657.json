@@ -3,28 +3,28 @@
   "hash": "8e5ccc23bf96",
   "answers": [
     {
-      "id": "MCQ-FAR-00657.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00657.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $48,000. The noncontrolling interest gets 20% of Polar's adjusted net income and 20% of Polar's other comprehensive income (OCI).\n\n**$40,000.** This is the share of net income only. It leaves out 20% × $40,000 = $8,000 of Polar's OCI.\n\n**$46,000.** This also deducts the $10,000 of profit on Bear's downstream sales. That falls only on Bear.\n\n**$48,000.** This is the answer. Adjusted income is $250,000 - $30,000 - $20,000 = $200,000. Then 20% × $200,000 + 20% × $40,000 = $48,000.\n\n**$52,000.** This does not deduct the $20,000 of profit on Polar's upstream sales, which the noncontrolling interest shares.",
+      "text": "The answer is $48,000. Comprehensive income is divided between Bear and the noncontrolling interest the same way as net income. The noncontrolling interest gets 20% of Polar's adjusted net income plus 20% of Polar's other comprehensive income: 20% × $200,000 + 20% × $40,000 = $40,000 + $8,000 = $48,000.\n\n**$40,000.** This is the noncontrolling interest's share of net income only: 20% × ($250,000 - $30,000 - $20,000). Comprehensive income also includes its 20% share of Polar's $40,000 of other comprehensive income, $8,000.\n\n**$46,000.** This also deducts the $10,000 of profit on Bear's downstream sales: 20% × ($200,000 - $10,000) + $8,000 = $38,000 + $8,000. Bear recorded that profit, so its elimination falls entirely on Bear's share.\n\n**$48,000.** This is the answer. Polar's adjusted net income is $250,000 - $30,000 of depreciation on the fair value adjustments - $20,000 of unrealized profit on its upstream sales = $200,000. The noncontrolling interest's share is $40,000, plus 20% × $40,000 = $8,000 of other comprehensive income.\n\n**$52,000.** This does not deduct the $20,000 of unrealized profit on Polar's upstream sales: 20% × ($250,000 - $30,000) + $8,000 = $44,000 + $8,000. Polar recorded that profit, so the noncontrolling interest shares in eliminating it.\n\nBear's $60,000 of other comprehensive income is there to distract. It is Bear's own, so it belongs entirely to Bear.",
       "followups": [
         "How is consolidated comprehensive income presented?",
         "Where does the noncontrolling interest's share of OCI accumulate?",
         "What if Polar's OCI had been a loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00657.mcq-concept.v2",
+      "id": "MCQ-FAR-00657.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Comprehensive income is net income plus OCI. It is divided between the parent and the noncontrolling interest like net income.\n\nSo the noncontrolling interest's share has two parts:\n\n1. its share of the subsidiary's net income, adjusted for fair value depreciation or amortization and for unrealized **upstream** profit, and\n2. its share of the subsidiary's OCI.\n\nDownstream profit and the parent's own OCI stay with the parent.\n\nSee [Presenting the Consolidated Statements](/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements).",
+      "text": "Comprehensive income is net income plus other comprehensive income. In consolidation, the parent's and subsidiary's OCI items are combined just like their revenues and expenses, and the total is divided between the parent and the noncontrolling interest in the same way as net income.\n\nSo the noncontrolling interest's share of comprehensive income has two parts:\n\n1. Its share of the subsidiary's net income, adjusted for depreciation or amortization of the acquisition-date fair value adjustments and for unrealized profit on **upstream** sales.\n2. Its share of the subsidiary's other comprehensive income.\n\n| Item | Amount |\n|---|---:|\n| Polar's reported net income | $250,000 |\n| Less: depreciation of fair value adjustments | (30,000) |\n| Less: unrealized profit on upstream sales | (20,000) |\n| Polar's adjusted net income | $200,000 |\n| Noncontrolling interest's share of net income (20%) | $40,000 |\n| Noncontrolling interest's share of Polar's OCI, 20% × $40,000 | 8,000 |\n| Comprehensive income attributable to the noncontrolling interest | $48,000 |\n\nTwo items stay with Bear alone. The $10,000 of downstream profit was recorded by Bear, so its elimination reduces only Bear's share. And Bear's own $60,000 of OCI is Bear's, so none of it goes to the noncontrolling interest. See [Presenting the Consolidated Statements](/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements).",
       "followups": [
         "How does the statement of changes in equity show this?",
         "What is consolidated other comprehensive income for Year 2?",
         "Why does downstream profit stay with Bear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00657.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00657.mcq-explain-choices": 2,
-    "MCQ-FAR-00657.mcq-concept": 2,
+    "MCQ-FAR-00657.mcq-explain-choices": 3,
+    "MCQ-FAR-00657.mcq-concept": 3,
     "MCQ-FAR-00657.mcq-steps": 1
   }
 }

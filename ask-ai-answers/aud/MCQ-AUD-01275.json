@@ -3,16 +3,16 @@
   "hash": "12a69ed41dfe",
   "answers": [
     {
-      "id": "MCQ-AUD-01275.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01275.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess critically whether the evidence supports the explanation. The cycle is: skepticism identifies the issue, judgment designs the response, skepticism evaluates the results, and judgment concludes. The procedures are done, so the third step is next.\n\n**Notice that the drop does not fit expectations.** This is step one. The auditor already did it on seeing the reserve fall 40% with steady sales.\n\n**Decide which records to examine and whom to ask.** This is step two, and it is done: the claim records and service department inquiry.\n\n**Assess critically whether the evidence supports the explanation.** This is the answer. Do the claim records show fewer failures with the new parts? Or does the explanation rest on management's word?\n\n**Decide whether the reserve is misstated and whether materially.** This is step four. Concluding now would skip the critical test of management's explanation.",
+      "text": "The answer is to assess critically whether the evidence supports the explanation. Skepticism and judgment work in a cycle: skepticism identifies the issue, judgment designs the response, skepticism evaluates the results, and judgment forms the conclusion. With the procedures complete, the third step comes next.\n\n**Notice that the drop does not fit expectations.** This is the first step, skepticism identifying the issue. The auditor already did it on noticing that the reserve fell 40% while sales were steady.\n\n**Decide which records to examine and whom to ask.** This is the second step, judgment designing the response. The auditor already chose to examine claim records and inquire of the service department, and both procedures are done.\n\n**Assess critically whether the evidence supports the explanation.** This is the third step, skepticism evaluating the results. Do the claim records actually show fewer failures since the new supplier's parts went in? Is the evidence sufficient, or does the explanation rest on management's word?\n\n**Decide whether the reserve is misstated and whether materially.** This is the fourth step, judgment forming the conclusion. It is tempting to jump here, but a conclusion reached before the evidence is critically assessed skips the step that tests management's explanation.\n\nThe unchanged headcount does not bear on the answer.\n\n| Step | Quality | At Ursa |\n|---|---|---|\n| 1. Identify the issue | Skepticism | Reserve down 40%, sales steady |\n| 2. Design the response | Judgment | Claim records, service department |\n| 3. Evaluate the results | Skepticism | Does the supplier explanation hold up? |\n| 4. Form the conclusion | Judgment | Misstated? Material? |",
       "followups": [
         "What happens when skepticism works without good judgment?",
         "What evidence would support the new supplier explanation?",
         "Is deciding materiality skepticism or judgment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01275.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01275.mcq-explain-choices": 2,
+    "MCQ-AUD-01275.mcq-explain-choices": 3,
     "MCQ-AUD-01275.mcq-concept": 1,
     "MCQ-AUD-01275.mcq-remember": 1
   }

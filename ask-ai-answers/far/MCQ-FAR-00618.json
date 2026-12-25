@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00618.mcq-concept.v2",
+      "id": "MCQ-FAR-00618.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An acquisition is a purchase, so what is bought is recorded at current prices.\n\nWhen Bear obtains control of Polar, Polar's identifiable assets and liabilities are measured at their acquisition-date fair values. Polar's old book values do not carry over. Bear, the acquirer, bought nothing of its own, so its assets stay at carrying amounts.\n\nSo Bear's land counts at $400,000 and Polar's at $350,000. The $150,000 step-up on Polar's land is recorded in the consolidation worksheet, not on Polar's own books unless Polar elects pushdown accounting.\n\nSee [The Acquisition Method](/far/special-topics-and-transactions/business-combinations#the-acquisition-method).",
+      "text": "This question tests the central idea of the acquisition method: an acquisition is a purchase, and a purchase is recorded at today's prices.\n\nWhen Bear obtains control of Polar, the consolidated statements treat Bear as having bought Polar's identifiable assets and assumed its liabilities. So the identifiable assets acquired and liabilities assumed are measured at their acquisition-date fair values, and Polar's old book values do not carry over. The acquirer, though, bought nothing of its own. Its assets stay at their carrying amounts, whatever they might be worth.\n\n| Land | Measured at | Amount |\n|---|---|---:|\n| Bear's (the acquirer's) | Carrying amount | $400,000 |\n| Polar's (the acquiree's) | Acquisition-date fair value | 350,000 |\n| Consolidated | | $750,000 |\n\nThe $150,000 by which Polar's land exceeds its book value is a step-up recorded in the consolidation worksheet; unless Polar elects pushdown accounting, its own books still show $200,000. How long Polar has held the land does not matter, because fair value is measured on the acquisition date. And Bear's $600,000 fair value is never recorded, because Bear's land was not part of any exchange.\n\nSo consolidated land is $400,000 + $350,000 = $750,000. See [The Acquisition Method](/far/special-topics-and-transactions/business-combinations#the-acquisition-method).",
       "followups": [
         "Are any acquired assets not measured at fair value?",
         "How is the acquirer identified in a business combination?",
         "What is pushdown accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00618.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00618.mcq-explain-choices": 1,
-    "MCQ-FAR-00618.mcq-concept": 2,
+    "MCQ-FAR-00618.mcq-concept": 3,
     "MCQ-FAR-00618.mcq-steps": 1
   }
 }

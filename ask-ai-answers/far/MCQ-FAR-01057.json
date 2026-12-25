@@ -3,16 +3,16 @@
   "hash": "94a2c00c5328",
   "answers": [
     {
-      "id": "MCQ-FAR-01057.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01057.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Decrease of $15,000; no effect.\" Depreciation is a noncash expense. It lowers net income, and the indirect method adds it back.\n\n**Decrease of $15,000; decrease of $15,000.** This treats depreciation as a payment. The cash left when the equipment was bought.\n\n**Decrease of $15,000; no effect.** This is the answer. Net income falls by $15,000, the add-back rises by $15,000, and the two cancel.\n\n**Decrease of $15,000; increase of $15,000.** This counts the add-back but not the lower net income. Depreciation never creates cash.\n\n**No effect; no effect.** Cash is unaffected, but depreciation is an expense, so it reduces net income.",
+      "text": "The answer is a decrease of $15,000 in net income and no effect on net cash provided by operating activities. Depreciation is a noncash expense: it lowers net income, and the indirect method adds it back, so cash from operations does not move.\n\n**Decrease of $15,000; decrease of $15,000.** This treats depreciation as a cash payment. Depreciation spreads the cost of equipment over the years it is used. The cash left when the equipment was bought, and recording another $15,000 of depreciation now moves no cash at all.\n\n**Decrease of $15,000; no effect.** This is the answer. Net income falls by $15,000. In the operating section, the indirect method starts from the lower net income and adds back $15,000 more depreciation, and the two changes cancel.\n\n**Decrease of $15,000; increase of $15,000.** This treats depreciation as a source of cash, counting the larger add-back but forgetting that net income fell by the same amount. The add-back only cancels the expense; it never creates cash.\n\n**No effect; no effect.** This gets the cash effect right but assumes a noncash expense leaves net income alone. Depreciation is an expense like any other in the income statement, so recording it reduces net income.\n\nA quick check for any depreciation error: the change in net income and the change in the add-back always offset, so net cash provided by operating activities never changes. The question sets income taxes aside so that this is the only effect to trace.",
       "followups": [
         "Does an amortization error work the same way?",
         "Would a missed accrual of wages change operating cash flows?",
         "Where does the cash paid for the equipment appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01057.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01057.mcq-explain-choices": 2,
+    "MCQ-FAR-01057.mcq-explain-choices": 3,
     "MCQ-FAR-01057.mcq-concept": 1,
     "MCQ-FAR-01057.mcq-remember": 1
   }

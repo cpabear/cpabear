@@ -84,14 +84,14 @@ The ISC References limit what can be tested: a task that names a framework is te
 | **COSO guidance** | *Enterprise Risk Management for Cloud Computing* and *Managing Cyber Risk in a Digital Age* |
 | **COBIT 2019** | ISACA's governance framework for enterprise information and technology (Introduction and Methodology, Chapters 1-5) |
 | **NIST Cybersecurity Framework (CSF)** | Framework for managing cybersecurity risk; version 2.0 (2024) is current |
-| **NIST Privacy Framework** | Framework for managing privacy risk (introduction, basics, and glossary); version 1.0 (2020) is current |
+| **NIST Privacy Framework** | Framework for managing privacy risk (introduction, basics, and glossary); version 1.0 (2020), which version 1.1 replaced in December 2026 |
 | **NIST SP 800-53 Rev. 5** | Catalog of security and privacy controls (Chapters 1 and 2) |
 | **CIS Controls v8.1** | Eighteen prioritized controls (overview of each control) |
 | **HIPAA** | Security, Breach Notification, and Privacy Rules for protected health information (45 CFR 164.103-164.530) |
 | **GDPR** | EU General Data Protection Regulation (Articles 4-34) |
 | **PCI DSS v4.x** | Requirements for protecting payment account data |
 
-Several of these sources are being revised. The AICPA exposed proposed 2027 Trust Services Criteria for comment in October 2026, ISACA released COBIT 7 in November 2026, NIST's Privacy Framework 1.1 is still a draft, and HHS has proposed, but not finalized, an overhaul of the HIPAA Security Rule. None of these changes is in the 2027 References. Where the References name a version, that version is the one tested, so study the sources as listed above. [HIPAA, GDPR, and PCI DSS](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md) says where the HIPAA changes stand, and [NIST, CIS, and COBIT Frameworks](./regulations-standards-and-frameworks/nist-cis-and-cobit.md) does the same for NIST and COBIT.
+Several of these sources are being revised. The AICPA exposed proposed 2027 Trust Services Criteria for comment in October 2026, ISACA released COBIT 7 in November 2026, NIST released Privacy Framework 1.1 in December 2026, and HHS has proposed, but not finalized, an overhaul of the HIPAA Security Rule. None of these changes is in the 2027 References. Where the References name a version, that version is the one tested, so study the sources as listed above. [HIPAA, GDPR, and PCI DSS](./regulations-standards-and-frameworks/regulations-standards-and-frameworks.md) says where the HIPAA changes stand, and [NIST, CIS, and COBIT Frameworks](./regulations-standards-and-frameworks/nist-cis-and-cobit.md) does the same for NIST and COBIT.
 
 ---
 

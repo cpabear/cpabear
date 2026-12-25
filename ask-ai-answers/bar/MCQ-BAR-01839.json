@@ -3,16 +3,16 @@
   "hash": "5eff03becdcc",
   "answers": [
     {
-      "id": "MCQ-BAR-01839.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01839.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the county forwards the money in amounts the state sets. Only a pure cash conduit keeps the money out of revenue.\n\n**Chooses which districts receive the money.** Choosing recipients is administrative involvement, so the county reports the grant as its own revenue.\n\n**Monitors the districts' compliance.** Checking that districts follow the grant terms is also administrative involvement, so it is county revenue.\n\n**Must repay costs the state disallows.** Bearing that risk is direct financial involvement, so it is county revenue.\n\n**Forwards the money in amounts the state sets.** This is the answer. The county picks no one, checks nothing, and risks nothing, so it uses a custodial fund.",
+      "text": "The answer is the case in which the county forwards the money in amounts the state sets. A government that receives a pass-through grant reports it as its own revenue unless it is only a cash conduit, with no administrative and no direct financial involvement.\n\n**Chooses which districts receive the money.** Choosing the secondary recipients is administrative involvement. The county is using judgment about who gets the grant, so it reports the grant as revenue when the eligibility requirements are met and its payments to the districts as expenditures (or expenses).\n\n**Monitors the districts' compliance.** Monitoring whether the secondary recipients meet the grant's terms is also administrative involvement, so the grant is the county's own revenue.\n\n**Must repay costs the state disallows.** Being liable for disallowed costs is direct financial involvement. The county bears financial risk on the grant, so it reports the grant as its own revenue, just as it would if it had to match the grant.\n\n**Forwards the money in amounts the state sets.** This is the answer. The county picks no one, monitors nothing, and bears no financial risk; it only transmits the state's money. That makes it a cash conduit, and it reports the money in a custodial fund, not as revenue.\n\n| County's role | Kind of involvement | Reporting |\n|---|---|---|\n| Chooses recipients | Administrative | Revenue and expenditures |\n| Monitors compliance | Administrative | Revenue and expenditures |\n| Liable for disallowed costs | Direct financial | Revenue and expenditures |\n| Only forwards the money | None | Custodial fund |",
       "followups": [
         "Does matching the grant make the county more than a conduit?",
         "How are on-behalf payments different from pass-through grants?",
         "How does the county report its payments to the districts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01839.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01839.mcq-explain-choices": 2,
+    "MCQ-BAR-01839.mcq-explain-choices": 3,
     "MCQ-BAR-01839.mcq-concept": 1
   }
 }

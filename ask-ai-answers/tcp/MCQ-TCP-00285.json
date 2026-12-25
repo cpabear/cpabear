@@ -3,33 +3,33 @@
   "hash": "533c96b1f914",
   "answers": [
     {
-      "id": "MCQ-TCP-00285.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00285.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Den Builders and Cub Supply. A group needs a common parent that is an includible corporation. An S corporation is not, but Den Builders is, and it owns all of Cub Supply.\n\n**Den Builders and Cub Supply.** This is the answer: Den Builders is the common parent.\n\n**Den Builders, Cub Supply, and Honey Supply.** Honey Supply is tied to the others only through Polar, which cannot be in the group.\n\n**All four corporations, with Polar as common parent.** An S corporation cannot be a member at all.\n\n**None of them, because their owner is an S corporation.** Polar's status keeps only Polar out. C corporations below it can still form a group.",
+      "text": "The answer is Den Builders and Cub Supply. An affiliated group needs a common parent that is itself an includible corporation. Polar, an S corporation, is not includible, but Den Builders, a C corporation that owns all of Cub Supply, can be the common parent of a group of its own.\n\n**Den Builders and Cub Supply.** This is the answer. Den Builders is an includible corporation that directly owns 100% of Cub Supply, which meets the parent's 80% vote and value test. The two may file a consolidated return with Den Builders as common parent.\n\n**Den Builders, Cub Supply, and Honey Supply.** This links Den Builders and Honey Supply through their common owner. Polar cannot be a member, so its ownership cannot tie them together. Without Polar, Den Builders and Honey Supply are like brother-sister corporations, and neither owns any of the other. Honey Supply has no includible corporation above it.\n\n**All four corporations, with Polar as common parent.** An S corporation is not an includible corporation, so Polar cannot be the common parent or any other member of an affiliated group.\n\n**None of them, because their owner is an S corporation.** Polar's status keeps Polar itself out, but it does not stop the C corporations below it from forming a group. What matters is whether one includible corporation directly owns 80% of another, and Den Builders does.\n\nPolar has not elected to treat either subsidiary as a qualified subchapter S subsidiary, so all three remain C corporations, and Honey Supply files its own return.",
       "followups": [
         "What if Polar revoked its S election?",
         "Can two corporations owned by one individual file together?",
         "Which other corporations are not includible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00285.mcq-concept.v2",
+      "id": "MCQ-TCP-00285.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An affiliated group is one or more chains of includible corporations linked by 80% vote and value ownership, with an includible common parent. S corporations are not includible, and neither are foreign corporations, tax-exempt organizations, life insurers (unless elected in), RICs, REITs, or DISCs.\n\nAn S corporation at the top cannot link its subsidiaries. But any includible corporation that owns 80% of another can head its own group.\n\nSo Den Builders and Cub Supply can consolidate, while Honey Supply files alone. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "text": "This question tests how the includible corporation rule shapes an affiliated group.\n\nThe idea: a consolidated return is a return of corporations taxed together as one, and only includible corporations can take part. A corporation that cannot be in the group, such as an S corporation, cannot hold the chain together either. But it does not spoil the corporations below it: wherever an includible corporation owns 80% of another includible corporation, a group can start.\n\nThe rules:\n\n- An affiliated group is one or more chains of includible corporations connected through stock ownership with a common parent that is itself an includible corporation.\n- The common parent directly owns at least 80% of the vote and value of at least one other includible corporation, and every other member is owned at that level by members.\n- S corporations are not includible, and neither are foreign corporations, tax-exempt organizations, life insurance companies (unless the group elects to include them), RICs, REITs, and DISCs.\n\n| Corporation | Includible? | Owned 80% by an includible corporation? | Result |\n|---|---|---|---|\n| Polar (S corporation) | No | | Out |\n| Den Builders | Yes | No: Polar is not includible | Common parent of its own group |\n| Cub Supply | Yes | Yes: Den Builders, 100% | Member of Den Builders' group |\n| Honey Supply | Yes | No | Files its own return |\n\nSo Den Builders and Cub Supply may file a consolidated return together. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
       "followups": [
         "Must the common parent own its subsidiary directly?",
         "Would a foreign parent block the group the same way?",
         "Does Cub Supply need to sign Form 1122?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00285.mcq-explain-choices": 2,
-    "MCQ-TCP-00285.mcq-concept": 2,
+    "MCQ-TCP-00285.mcq-explain-choices": 3,
+    "MCQ-TCP-00285.mcq-concept": 3,
     "MCQ-TCP-00285.mcq-remember": 1
   }
 }

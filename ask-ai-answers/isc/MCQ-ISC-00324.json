@@ -3,33 +3,33 @@
   "hash": "8773a9e41954",
   "answers": [
     {
-      "id": "MCQ-ISC-00324.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00324.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is step 1, under which only the vendor master team changes vendor details. Redirecting payments means changing a bank account in the vendor master file, and step 1 guards that file.\n\n**Step 1, under which only the vendor master team changes vendor details.** This is the answer. The team, in Purchasing, verifies the tax ID and calls the vendor back at a number already on file. AP staff have view-only access.\n\n**Step 4, under which the clerk matches every invoice to the PO and receipt.** The match checks quantities and prices, not where payment goes.\n\n**Step 5, under which the AP manager approves invoices over $10,000.** The manager approves invoices, not bank details, and smaller invoices need no approval.\n\n**Step 7, under which the AP subledger is reconciled to the general ledger.** Redirected payments are recorded in both ledgers, so they still agree.",
+      "text": "The answer is step 1, under which only the vendor master team changes vendor details. A clerk redirects payments by changing the bank account in the vendor master file, and step 1 is the control placed on that file.\n\n**Step 1, under which only the vendor master team changes vendor details.** This is the answer. Vendors' bank accounts are kept in the vendor master file. Step 1 leaves every change to the vendor master team in Purchasing, which verifies the vendor's tax ID and calls the vendor back at a number already on file, and it gives AP staff view-only access. An AP clerk therefore cannot change where a vendor's payments go, and the duty of deciding whom Polar pays stays apart from recording and releasing invoices.\n\n**Step 4, under which the clerk matches every invoice to the PO and receipt.** The three-way match compares the invoice's quantities and prices with what was ordered and received. It does not look at where the payment will be sent, so a genuine invoice paid to a changed bank account passes the match.\n\n**Step 5, under which the AP manager approves invoices over $10,000.** The manager approves the invoice, not the vendor's bank details. And invoices of $10,000 or less need no approval at all, so redirected payments on smaller invoices would never reach the manager.\n\n**Step 7, under which the AP subledger is reconciled to the general ledger.** Payments sent to a redirected account are still recorded in both ledgers, so the reconciliation agrees. It confirms the ledgers match each other, not where the cash went.\n\nThe question asks about the documented design. The walkthrough notes then test whether that design was actually put in place.",
       "followups": [
         "Why must the callback use a number already on file?",
         "What did the walkthrough find about AP's vendor access?",
         "What review would catch a redirected bank account later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00324.mcq-concept.v2",
+      "id": "MCQ-ISC-00324.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "To redirect payments, a clerk needs no invoice, only the vendor's bank account, which sits in the vendor master file. So the control must sit there. Controls on the invoice, its approval, or the ledgers would see a redirected payment as normal.\n\nThis is segregation of duties: whoever can change whom the company pays should not also record and release invoices. Step 1 prevents it: AP clerks cannot change vendor records, and each change is verified by a callback to a number on file.\n\nSee [The Documented Process](/isc/data-management/reconciling-and-improving-processes#the-documented-process).",
+      "text": "This question tests how to match a risk to the control that addresses it, by finding where the risk sits in the process.\n\nThe idea in plain English: to redirect a vendor's payments, a clerk does not need to touch any invoice. She changes the bank account in the vendor's record, and every later payment to that vendor goes to her. So the control has to sit where the bank account is kept, the vendor master file. Controls further down the process check the invoice, its approval, or the ledgers, and a redirected payment can look perfectly normal to all of them.\n\nThe rule at work is segregation of duties: the person who can change whom the company pays should not also record and release invoices. Polar's narrative builds that into step 1.\n\n| Step | What it checks | Stops a changed bank account? |\n|---|---|---|\n| 1. Vendor master team changes vendors; callback; AP view-only | Changes to vendor details, including bank accounts | Yes |\n| 4. Three-way match | Quantities and prices against the PO and receipt | No |\n| 5. Manager approves invoices over $10,000 | The invoice | No, and smaller invoices skip it |\n| 7. AP subledger reconciled to the general ledger | Agreement of two ledgers | No |\n\nStep 1 is preventive: AP clerks cannot change vendor records at all, and the team that can verifies each change by calling the vendor back at a number already on file. That is why it is the step designed to stop a clerk from redirecting payments. The walkthrough later tests whether the ERP roles actually enforce it. See [The Documented Process](/isc/data-management/reconciling-and-improving-processes#the-documented-process).",
       "followups": [
         "Why is step 1 preventive rather than detective?",
         "How could a clerk who adds vendors pay a fictitious one?",
         "What does a callback to the vendor confirm?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00324.mcq-explain-choices": 2,
-    "MCQ-ISC-00324.mcq-concept": 2,
+    "MCQ-ISC-00324.mcq-explain-choices": 3,
+    "MCQ-ISC-00324.mcq-concept": 3,
     "MCQ-ISC-00324.mcq-remember": 1
   }
 }

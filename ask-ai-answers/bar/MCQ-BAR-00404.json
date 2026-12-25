@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00404.mcq-concept.v2",
+      "id": "MCQ-BAR-00404.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under 3/10, net 60, paying by day 10 costs nothing. Waiting to day 60 means paying 3% more for 50 extra days, a costly loan.\n\n$$\\text{Simple annual cost} = \\frac{d}{1 - d} \\times \\frac{365}{N - D}$$\n\nHere d is the discount, N the net period, and D the discount period. Panda's bank line costs 6.67%, far below 22.58%, so borrow to take the discount. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "text": "This question tests the cost of skipping a trade discount, the price of using a supplier's credit after the discount period.\n\nUnder 3/10, net 60, paying within 10 days costs nothing extra. Paying on day 60 instead means paying 3% more for 50 more days of credit. That is a loan: Panda gives up $3 to keep $97 for 50 days, and as an annual rate it is expensive.\n\n$$\\text{Simple annual cost} = \\frac{d}{1 - d} \\times \\frac{365}{N - D}$$\n\nHere d is the discount rate, N the net period, and D the discount period. The first fraction is the cost per period, 3 ÷ 97 rather than 3%, because the money Panda keeps is the net amount. The second converts the period, N - D days, to a year.\n\n| Part | Panda |\n|---|---:|\n| Cost per period (0.03 ÷ 0.97) | 3.093% |\n| Periods a year (365 ÷ 50) | 7.3 |\n| Simple annual cost | 22.58% |\n| Compounded annual cost | 24.90% |\n\nBecause 22.58% is far above the 6.67% cost of its bank line, Panda should borrow to take the discount. The chapter's rule: borrow to take the discount whenever the borrowing rate is below the cost of skipping it. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
       "followups": [
         "What if Panda paid on day 80 instead?",
         "When should a company skip the discount?",
         "Should I use a 360-day or 365-day year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00404.mcq-steps.v1",
+      "id": "MCQ-BAR-00404.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cost per period.** 0.03 ÷ (1 - 0.03) = 0.03 ÷ 0.97 = 3.093%.\n2. **Extra days of credit.** 60 - 10 = 50 days.\n3. **Periods a year.** 365 ÷ 50 = 7.3.\n4. **Simple annual cost.** 3.093% × 7.3 = 22.58%.\n5. **Compare.** 22.58% is far above the bank line's 6.67%, so Panda should borrow to pay on day 10.\n\nThe answer is 22.58%.\n\nOn the exam, read whether the question asks for the simple or the compounded rate; both usually appear among the choices.",
+      "text": "1. **Cost per period.** By not paying on day 10, Panda gives up $3 to keep $97 longer. The cost is measured on the money it keeps: 0.03 ÷ 0.97 = 3.093%.\n2. **Extra days of credit.** The first 10 days are free either way, so skipping the discount buys 60 - 10 = 50 days.\n3. **Periods in a year.** 365 ÷ 50 = 7.3.\n4. **Simple annual cost.** The question asks for the simple rate, so multiply without compounding: 3.093% × 7.3 = **22.58%**.\n5. **Bank line.** The 6.67% does not enter the formula. It is what you compare the answer with: Panda can borrow for far less, so it should pay on day 10.\n\nThe most common slip is to count all 60 days, which gives 18.81%. Another is to use 3% as the cost per period, which gives 21.90%. Compounding the periods gives 24.90%, a correct rate but not the one asked for.",
       "followups": [
         "How do I compute the compounded rate on a calculator?",
         "What if the terms were 2/10, net 60?",
-        "How much interest would borrowing to pay early cost?"
+        "How much would Panda save by taking the discount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00404.mcq-explain-choices": 1,
-    "MCQ-BAR-00404.mcq-concept": 2,
-    "MCQ-BAR-00404.mcq-steps": 1
+    "MCQ-BAR-00404.mcq-concept": 3,
+    "MCQ-BAR-00404.mcq-steps": 2
   }
 }

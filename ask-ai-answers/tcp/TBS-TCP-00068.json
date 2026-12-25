@@ -3,45 +3,45 @@
   "hash": "cce8df03c5cf",
   "answers": [
     {
-      "id": "TBS-TCP-00068.tbs-concept.v1",
+      "id": "TBS-TCP-00068.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Forming a corporation can be tax-free, but liquidating one usually is not, unless the owner is a corporation holding at least 80%.\n\n- **§351.** Transferors in control recognize gain up to the boot received. Debt above basis is also gain, and debt with no business purpose is all boot.\n- **Liquidation under §331 and §336.** Both the corporation and the shareholder recognize gain. Some losses are disallowed on distributions to related owners.\n- **§332 and §337.** An 80% parent and its subsidiary recognize no gain on property going to the parent, which takes the old basis.\n\nHere, the ownership percentage separates the two plans. See [Comparing Liquidations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations).",
+      "text": "Putting property into a corporation is usually tax-free, because the owners have only changed the form of their investment. Taking it out in a liquidation is usually taxed to both the corporation and its owners, unless the owner is a parent corporation with a large enough stake.\n\n- **Forming a corporation (§351).** When those who transfer property own at least 80% of the stock right afterward, each recognizes gain only up to the cash or other property (boot) received. No loss is recognized.\n- **Debt the corporation takes over.** It is not boot if it had a business purpose, but any part above the property's basis is gain. If the borrowing had no business purpose, or was meant to avoid tax, the whole debt is treated as cash received.\n- **Character and basis.** Gain takes the character that a sale of the same property would have given it, so depreciation recapture comes first. The shareholder's stock basis is the property's basis, less boot and debt taken over, plus gain recognized. The corporation takes the shareholder's basis plus that gain.\n- **An ordinary liquidation (§331 and §336).** The corporation is taxed as if it sold its assets at value, and each shareholder as if the stock were sold. The corporation gets no loss on property that goes to a more-than-50% shareholder if the assets are not shared in proportion to stock.\n- **Liquidating into a parent (§332 and §337).** A corporation that owns at least 80% when the plan is adopted recognizes nothing and takes over the old basis of each asset. The subsidiary recognizes nothing on what the parent receives, but it still has gain on property given to anyone else.\n\nFor Merriwether, test Duquesne's percentage under each plan against both lines, more than 50% and at least 80%. See [Comparing Liquidations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations).",
       "followups": [
-        "When is a liability treated as boot?",
-        "What basis does a parent take under section 332?",
-        "Which liquidation losses are disallowed?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00068.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Corentin (B2, B3).** The transferors own all the stock, so §351 applies. He recognizes his $30,000 of cash, which is less than his $150,000 realized gain. His stock basis is $50,000 - $30,000 + $30,000 = $50,000.\n2. **Agathe (B4, B5).** Her mortgage exceeds her basis, so she has gain of $190,000 - $140,000 = $50,000. Tavish adds that gain to her basis: $140,000 + $50,000 = $190,000.\n3. **Plan A, Merriwether (B6).** It is taxed as if it sold the property: $120,000 on inventory plus $140,000 on equipment is $260,000. The land's $150,000 loss is disallowed, because the land goes to an owner of more than 50% in a distribution that is not pro rata.\n4. **Plan A, Duquesne (B7).** It owns only 75%, so §332 does not apply. It receives $300,000 of inventory, $280,000 of land, and $170,000 of cash, or $750,000. Its gain is $750,000 - $600,000 = $150,000.\n5. **Plan B (B8, B9).** Duquesne would own 80%, so §332 and §337 apply. Merriwether is taxed only on the equipment going to Wilhelmina: $200,000 - $60,000 = $140,000. Duquesne takes over the land's $430,000 basis.\n6. **Character (second table, B2).** Corentin's gain is ordinary §1245 recapture, because depreciation exceeds the $30,000 gain.\n7. **Borrowing for personal debts (B3).** With no business purpose, all $190,000 is boot. It is less than her $260,000 realized gain, so she recognizes $190,000.\n8. **Best plan (B4).** Choose Plan B, because Merriwether's gain is $120,000 less and Duquesne recognizes no gain.",
-      "followups": [
-        "What happens to the land's built-in loss under Plan B?",
-        "When could Merriwether deduct a loss on the land?",
-        "How does Plan B affect Wilhelmina?"
+        "What if one founder had received stock only for services?",
+        "What happens when contributed property has a built-in loss?",
+        "How would these liquidations differ for a partnership?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00068.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Formation of Tavish Fabrication.** For each transferor, compare basis, value, and what came back. Check the cash to Corentin and the mortgage on Agathe's building, and why it was borrowed. Corentin's cost and depreciation are for the character question. The last line tells you whether the transferors together control Tavish.\n\n**Merriwether Balance Sheet.** Each asset's basis and value drive gain or loss under both plans. Duquesne's and Wilhelmina's ownership percentages and stock bases matter. Note that they are unrelated and there are no liabilities. The separate tax reserve can be ignored.\n\n**Memo from Duquesne CFO.** Note exactly what goes to each shareholder under each plan, and when Duquesne buys more stock. Compare that timing with the date the plan is adopted.",
+      "id": "TBS-TCP-00068.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Corentin's gain and stock basis (first table, B2 and B3).** The three transferors own all of Tavish's stock, so §351 applies. The realized gain is $200,000 - $50,000 = $150,000, and it is recognized only up to the cash received: **$30,000**. Stock basis is $50,000 - $30,000 + $30,000 = **$50,000**. The stock's $170,000 value is not the basis, because most of the gain is still untaxed.\n2. **Agathe's gain (B4).** The mortgage paid for work on the building, so it is not boot. But it is more than the basis of the property, and the excess is gain: $190,000 - $140,000 = **$50,000**.\n3. **Tavish's basis in the building (B5).** Agathe's basis plus the gain recognized: $140,000 + $50,000 = **$190,000**.\n4. **Plan A, Merriwether's gain (B6).** Duquesne owns 75%, short of 80%, so this is an ordinary liquidation. From the balance sheet, inventory gains $300,000 - $180,000 = $120,000 and equipment gains $200,000 - $60,000 = $140,000, for **$260,000**. The land's loss, $280,000 - $430,000 = -$150,000, is disallowed: it goes to an owner of more than 50%, in a distribution that is not pro rata. Allowing it would give $110,000.\n5. **Plan A, Duquesne's gain (B7).** Duquesne receives $300,000 of inventory, $280,000 of land, and $170,000 of cash, or $750,000: $750,000 - $600,000 = **$150,000**.\n6. **Plan B, Merriwether's gain (B8).** The memo has Duquesne buy 5% before the plan is adopted, which brings it to 80%. Nothing is recognized on what it receives. The equipment goes to Wilhelmina, a minority shareholder: $200,000 - $60,000 = **$140,000**.\n7. **Plan B, basis in the land (B9).** A parent takes over the subsidiary's basis, **$430,000**, not the $280,000 value.\n8. **Character of Corentin's gain (second table, B2).** Depreciation of $210,000 is more than the $30,000 gain, so all of it is **ordinary income** under §1245. Taking stock in exchange does not turn recapture into capital gain.\n9. **Borrowing for personal debts (B3).** With no business purpose, the whole $190,000 is boot. It is less than the realized gain, $400,000 - $140,000 = $260,000, so the gain is **$190,000**.\n10. **Which plan (B4).** Choose **Plan B**. Merriwether's gain falls by $260,000 - $140,000 = $120,000, and Duquesne's $150,000 gain disappears. The land's loss is not wasted either: it stays in the $430,000 basis for a later sale.",
       "followups": [
-        "What ownership does section 332 require?",
-        "What makes transferors in control under section 351?",
-        "How is a shareholder taxed in a complete liquidation?"
+        "What if Duquesne bought the 5% after the plan was adopted?",
+        "Which of Merriwether's tax attributes would Duquesne inherit under Plan B?",
+        "When could Merriwether have recognized the loss on the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00068.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Formation of Tavish Fabrication.** This is for the first four rows of the first table and two of the questions. Take one transferor at a time.\n\n- **Corentin.** Compare the realized gain with the cash received. Keep the original cost and the depreciation for the question about character.\n- **Agathe.** Set the mortgage beside the basis of the building, not its value. The line below the table says when and why the money was borrowed, and one question changes exactly that fact.\n- **Duquesne.** A transfer of cash produces no gain, but it matters to who controls Tavish afterward. So does the statement that no one else holds stock.\n\n**Merriwether Balance Sheet.** This supplies the numbers for both plans.\n\n- **The asset table.** Find the gain or loss built into each asset, and mark the one whose value is below its basis. The note on the equipment changes no amount, because the task asks only for totals.\n- **Ownership.** Compare 75% with the two percentages that matter in a liquidation. The fact that the shareholders are unrelated means that neither one's stock is added to the other's.\n- **Stock basis.** Duquesne's is needed wherever its own gain counts. No response asks for Wilhelmina's gain.\n- **The reserve account.** Leave it and the final income tax out.\n\n**Memo from Duquesne CFO.** This says who gets what under each plan.\n\n- **Plan A.** List what goes to each shareholder. Ask whether the assets are being shared in proportion to stock, and what follows for an asset with a loss.\n- **Plan B.** Work out Duquesne's new percentage, and check that the purchase comes before the plan is adopted. Then trace each asset again.\n- **What they will do with the assets.** Duquesne means to keep the land, so the basis it takes matters for a later sale. The 21% rate confirms that Duquesne pays tax on any gain, but the task asks for gains, not tax.",
+      "followups": [
+        "Why is minority shareholders' property treated differently in a §332 liquidation?",
+        "What does an 80% stake have to be measured on?",
+        "How does boot affect a corporation's basis in property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00068.tbs-concept": 1,
-    "TBS-TCP-00068.tbs-steps": 2,
-    "TBS-TCP-00068.tbs-exhibits": 1
+    "TBS-TCP-00068.tbs-concept": 2,
+    "TBS-TCP-00068.tbs-steps": 3,
+    "TBS-TCP-00068.tbs-exhibits": 2
   }
 }

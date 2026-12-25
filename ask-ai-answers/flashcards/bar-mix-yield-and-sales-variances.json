@@ -6,46 +6,47 @@
       "hash": "19199bc74517",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.mix-vs-yield.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A cook makes stew with more potatoes and less beef than the recipe says. Each pound in the pot is now cheaper. That is the **mix** effect.\n\nBut the thinner stew boils down more, so it takes a fuller pot to serve the same number of bowls. That is the **yield** effect.\n\nSplitting the two shows whether the cheap swap really saved money. It makes sense only when one ingredient can stand in for another. A table needs four legs and one top, so there is no \"mix\" to talk about.",
+          "id": "bar-mix-yield-and-sales-variances.mix-vs-yield.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Mix asks **which** inputs went into the pot, and yield asks **how much** went in altogether. A single materials quantity variance blurs the two, because both change the pounds used of each input.\n\n**Mix.** Take the total input actually used as given, and ask what it would have been at the standard recipe. If the plant used more of a cheap input and less of a costly one, the blend cost less per pound, and the mix variance is favorable.\n\n**Yield.** Now take the standard recipe as given, and ask how many pounds this output should have needed. Any extra pounds are priced at the recipe's average standard price. Using more input than allowed is unfavorable.\n\nBoth use **standard** prices. What the company actually paid belongs to the materials price variance, so a supplier's price change cannot affect either one.\n\nThe two often pull in opposite directions, and that is the reason to split them. A cheaper blend may process badly, so that more input is needed for the same output. The mix variance shows the saving, and the yield variance shows what it cost.\n\nThe split makes sense only when one input can stand in for another, such as grains in a cereal, chemicals in a compound, or senior and junior staff on a job. A table needs one top and four legs. There is no recipe to vary, so only the ordinary quantity variance applies.\n\nIn a scenario question, \"replaced some honey with oats\" points to mix, and \"needed more pounds for the same output\" points to yield.",
           "followups": [
-            "How is each of the two computed?",
-            "Does the same split work for labor?",
-            "Can the two pull in opposite directions?"
+            "How do I compute each of the two?",
+            "How does the split work for staff hours?",
+            "Which department answers for a recipe change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.mix-vs-yield.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.mix-vs-yield.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. blends trail mix from half nuts at $6 a pound and half raisins at $2, an average of $4. This month's output should take 1,000 pounds. Polar uses 1,040: 480 of nuts and 560 of raisins. The standard mix of 1,040 pounds would be 520 of each.\n\n- **Mix:** 40 fewer pounds of nuts × $6 = $240 F, and 40 more of raisins × $2 = $80 U. Net **$160 F**.\n- **Yield:** 40 extra pounds × $4 = **$160 U**.\n\nThe quantity variance is zero, so it would report a perfect month. In fact, Polar changed its recipe and wasted input.",
+          "text": "Polar Inc. blends trail mix from half nuts at $6 a pound and half raisins at $2, an average of $4. This month's output should take 1,000 pounds of input. Polar used 1,040: 480 of nuts and 560 of raisins.\n\n1. **Actual total at the standard mix:** 1,040 × 50% = 520 pounds of each.\n2. **Mix variance.** Nuts: 40 fewer pounds × $6 = $240 F. Raisins: 40 more × $2 = $80 U. Net: **$160 F**.\n3. **Yield variance:** (1,040 - 1,000) × $4 = **$160 U**.\n4. **Check against the quantity variance.** Nuts: (500 - 480) × $6 = $120 F. Raisins: (560 - 500) × $2 = $120 U. Net: $0.\n\nThe quantity variance reports a perfect month. In fact, Polar changed its recipe and also used too much input.\n\n**Change one fact.** Polar uses 520 pounds of each. The proportions now match the recipe, so the mix variance is zero, and the $160 U yield variance shows in full.",
           "followups": [
-            "How do I check that the quantity variance is zero?",
             "What if Polar had used exactly 1,000 pounds?",
-            "Who should answer for the change in recipe?"
+            "Why is the $4 average used for yield?",
+            "What might cause the extra 40 pounds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.mix-vs-yield.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.mix-vs-yield.card-matters.v2",
           "preset": "card-matters",
-          "text": "A plant can report a small quantity variance while it quietly changes what customers eat. Using less of the costly ingredient hides the waste, and the total looks normal. Nobody asks until complaints arrive or a big buyer goes elsewhere.\n\nThe split also tests a bargain. A manager who swaps in a cheaper input will point to the favorable mix variance; the yield variance shows whether more input was needed to get the same output. Only the two together say whether the change paid, and even then they do not count a customer who noticed.",
+          "text": "Splitting the variance shows whether a cheaper recipe really saved money, and stops one effect from hiding the other.\n\nSuppose Koala Co. makes granola and its plant manager uses more oats and less honey. The month's mix variance is $9,000 favorable, and the manager asks for the new recipe to be made permanent. The drier blend crumbles, though, and more of it is lost in the oven. The yield variance is $11,000 unfavorable.\n\n- Reading only the mix variance, Koala adopts the recipe and expects to save $9,000 a month.\n- Together, the two come to $11,000 - $9,000 = $2,000 unfavorable. The recipe **costs** $2,000 a month, and cost of goods sold rises instead of falling.\n\nReading only the total is a problem as well. A net $2,000 looks like a little waste, so the supervisor is told to be more careful in the oven. Nobody mentions that the recipe was changed.\n\nThen there are the customers, whom no variance counts. If they notice less honey, sales fall, and the loss appears months later as an unfavorable sales variance that seems to have nothing to do with the plant.",
           "followups": [
-            "What other variances could a recipe change affect?",
-            "Who is responsible for the yield variance?",
-            "When is the split not worth doing?"
+            "When is this split not worth doing?",
+            "Which other variances could a recipe change affect?",
+            "How should Koala test a new recipe first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.mix-vs-yield.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.mix-vs-yield.card-example": 1,
-        "bar-mix-yield-and-sales-variances.mix-vs-yield.card-matters": 1
+        "bar-mix-yield-and-sales-variances.mix-vs-yield.card-example": 2,
+        "bar-mix-yield-and-sales-variances.mix-vs-yield.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.mix-vs-yield.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "916314e1f8d0",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.materials-mix-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The plant used 2,000 pounds in all. Following the recipe, half would have been A and half B. Instead, 200 pounds that should have been the $6 ingredient were the $4 one.\n\nEach swapped pound saved $2, so the blend was $400 cheaper than the recipe would have made it. That is the whole mix variance. It takes the 2,000 pounds as given and does not ask whether 2,000 was too many; the yield variance asks that.",
+          "id": "bar-mix-yield-and-sales-variances.materials-mix-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $400 is what the plant saved by blending in a cheaper proportion, and nothing else. The variance takes the 2,000 pounds used as given and asks what those same pounds would have cost at the recipe's 50-50 split.\n\nAt the standard mix, there would have been 1,000 pounds of each. Instead, 200 pounds that should have been B at $6 were A at $4. Extra pounds of the cheap input are unfavorable by themselves ($800), and missing pounds of the costly input are favorable ($1,200). The second effect is larger, so the total is favorable.\n\nThree choices in the formula keep other effects out:\n\n- **Actual total, not allowed total.** Comparing with the input this output should have needed would bring in the yield effect. Whether 2,000 pounds was too many is a separate question.\n- **Standard price, not actual price.** Paying more or less for A or B belongs to the materials price variance.\n- **Each input's own price.** The average price is right for the yield variance, but a mix variance exists only because the inputs cost different amounts. If A and B both cost $5, changing the mix would save nothing.\n\nOn signs, this is a cost variance, so a positive result is unfavorable. That is the reverse of the **sales** mix variance.\n\nThe pounds always net to zero: 200 more of one input means 200 less of the others. If your differences do not add to zero, the standard-mix column is wrong.",
           "followups": [
             "What do I need to compute the yield variance?",
             "What if the plant had used more of B?",
-            "Does a cheaper blend hurt the product?"
+            "How does the sales mix variance differ from this one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.materials-mix-computation.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.materials-mix-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the input used.** 1,200 + 800 = 2,000 pounds.\n2. **Put that total in the standard mix.** 2,000 × 50% = 1,000 of each.\n3. **Price the differences at standard.**\n   - A: (1,200 - 1,000) × $4 = $800 U\n   - B: (800 - 1,000) × $6 = -$1,200, or $1,200 F\n4. **Combine.** $1,200 F less $800 U is **$400 F**.\n\nTo check, 200 pounds moved from a $6 input to a $4 one: 200 × $2 = $400 saved.\n\nThe slip is to compare the pounds used with the input **allowed for the output**. That gives the full quantity variance, mix and yield together, not the mix alone.",
+          "text": "1. **Add up the input used.** 1,200 + 800 = 2,000 pounds.\n2. **Put that total in the standard mix.** 2,000 × 50% = 1,000 pounds of A and 1,000 of B. This is the fair comparison, because it changes only the proportions.\n3. **Price A's difference at standard.** (1,200 - 1,000) × $4 = $800 U. More was used than the recipe calls for.\n4. **Price B's difference at standard.** (1,000 - 800) × $6 = $1,200 F. Less was used.\n5. **Combine.** $1,200 F - $800 U = **$400 F**.\n6. **Check it a shorter way.** 200 pounds moved from a $6 input to a $4 one: 200 × $2 = $400 saved.\n\nAn easy mistake is to compare the pounds used with the input **allowed for the output**. If the output had called for 1,900 pounds, or 950 of each, that would give $1,000 U on A and $900 F on B, or $100 U. That figure is the whole quantity variance, mix and yield together.",
           "followups": [
             "What if the standard mix were 60% A?",
             "How does this work with three inputs?",
-            "Where would actual prices come in?"
+            "What would the yield variance be if 1,900 pounds were allowed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.materials-mix-computation.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.materials-mix-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The $400 is a saving only if nothing else changed. Suppose the cheaper blend loses more in processing and needs 80 extra pounds of input. At the average standard price of $5, those cost $400, and the saving is gone. A manager who reports the mix variance alone would be claiming credit for a change that earned nothing.\n\nIt can also point to a decision no one approved. If the recipe was changed because B ran short, purchasing has something to fix. If it was changed to hit a cost target, someone should ask whether customers are still getting what they pay for.",
+          "text": "A favorable mix variance is a claim that a cheaper blend saved money. The claim holds only if nothing else got worse, so the figure has to be read with the yield.\n\nSuppose the new blend loses more in processing and needs 80 extra pounds of input. At the average standard price of $5, that costs 80 × $5 = $400. The $400 saving is gone. A production manager who reports the mix variance alone takes credit, and perhaps a bonus, for a change that earned nothing.\n\nThe variance also shows a decision that may not have been approved. Two very different stories can lie behind the same $400:\n\n- **B ran short,** and the plant filled the gap with A. Then purchasing has a supply problem to solve.\n- **The plant was told to cut cost** and quietly used less of the better ingredient. Then someone should ask whether customers still get what the label says.\n\nIn the second case, the statements look better at first, with a lower cost of goods sold. If buyers notice and leave, revenue falls later, and the loss can be many times $400. The variance is small, but it is the first sign that the product has changed.",
           "followups": [
-            "How is the $5 average price computed?",
-            "Should the standard recipe be updated?",
+            "Should the standard recipe be updated after a lasting change?",
+            "Who should approve a change in the blend?",
             "What does an unfavorable mix variance suggest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.materials-mix-computation.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.materials-mix-computation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.materials-mix-computation.card-matters": 1
+        "bar-mix-yield-and-sales-variances.materials-mix-computation.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.materials-mix-computation.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.materials-mix-computation.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "34099bd0f9bc",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.materials-yield-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some input is always lost along the way: here, 10 pounds of every 100. So to end up with 1,800 pounds of product, the plant should have to start with 2,000.\n\nIt started with 2,100. The extra 100 pounds, at $5 each, cost $500 more than this output should have needed. The normal 10% loss is not held against anyone, because it is built into the standard. Only the loss beyond it is counted.",
+          "id": "bar-mix-yield-and-sales-variances.materials-yield-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The plant used 100 pounds more than its output should have needed, and at $5 a pound that cost $500.\n\nSome input is always lost in processing. It evaporates, sticks to the tank, or is trimmed away. A 90% yield means that the standard already accepts a loss of 10 pounds in every 100. So the plant is not charged for the normal loss, only for the loss beyond it.\n\n**Why divide.** Output is 90% of input, so input = output ÷ 90%. For 1,800 pounds of product, that is 2,000 pounds. Input must be larger than output when some is lost, and dividing by a number below 1 makes the figure larger. Multiplying makes it smaller, which cannot be right.\n\n**Which price to use.** With one input, use its standard price. With several, use the weighted-average standard price of the recipe. The yield variance assumes the standard mix, so that proportions stay out of it.\n\n**What it compares.** Total actual input against total input allowed for the **actual** output. The budgeted output plays no part. Making more or less than planned is not a waste of materials.\n\nAnother way to see it is to look at the actual yield: 1,800 ÷ 2,100 is about 85.7%, below the 90% standard. A yield below standard always gives an unfavorable variance.\n\nExam questions may give the standard as input per unit of output instead of a percentage. Then multiply. Ask which way the ratio runs before choosing.",
           "followups": [
-            "What yield did the plant actually get?",
-            "What might cause a low yield?",
-            "How does this relate to spoilage?"
+            "What could cause a yield below standard?",
+            "How is the weighted-average price worked out?",
+            "How does the yield variance work for labor hours?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.materials-yield-computation.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.materials-yield-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the input this output should have taken.** Each pound of input gives 0.90 pound of output, so 1,800 ÷ 0.90 = 2,000 pounds.\n2. **Find the extra input.** 2,100 - 2,000 = 100 pounds.\n3. **Price it at standard.** 100 × $5 = **$500 U**.\n\nCheck step 1 by going forward: 2,000 × 90% = 1,800.\n\nThe slip is to multiply: 1,800 × 90% = 1,620 pounds. That cannot be right, because it would mean getting 1,800 pounds out of 1,620. Input must be larger than output when some is lost.",
+          "text": "1. **Find the input this output should have taken.** Each pound of input gives 0.90 pound of output: 1,800 ÷ 0.90 = 2,000 pounds.\n2. **Check that figure by going forward.** 2,000 × 90% = 1,800 pounds, which matches the output.\n3. **Find the extra input.** 2,100 - 2,000 = 100 pounds. Only this loss is beyond the normal 10%.\n4. **Price it at standard.** 100 × $5 = **$500 U**. It is unfavorable because more input was used than allowed.\n\nThe mistake to avoid is multiplying in step 1. That gives 1,800 × 90% = 1,620 pounds allowed, an extra 2,100 - 1,620 = 480 pounds, and a variance of 480 × $5 = $2,400 U, almost five times too large. A quick test catches it: 1,620 pounds of input cannot turn into 1,800 pounds of product when some is lost.\n\nAnother slip is to compare input with output directly. The difference, 300 pounds or $1,500, counts the normal loss as waste.",
           "followups": [
             "What if output had been 1,935 pounds?",
-            "What does the $5 represent with several inputs?",
-            "How do I get the mix variance from here?"
+            "What if the standard yield were 80%?",
+            "What would I need to add a mix variance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.materials-yield-computation.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.materials-yield-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Yield loss is easy to miss, because lost input leaves no pile of scrap to look at. It evaporates, sticks to the tank, or goes down the drain. The plant buys and pays for 100 pounds that never reach a customer, and if that happens each month, it is $6,000 a year.\n\nWorking out the allowance the wrong way does harm too. An allowance of 1,620 pounds would show 480 pounds wasted, $2,400, and a crew doing nearly normal work would be blamed for losses that the process always has.",
+          "text": "Lost input leaves no pile of scrap to look at, so without this variance a company may not know that it is losing more than it should.\n\nAt $500 a month, the extra loss here costs $6,000 a year. The plant buys and pays for the material, and none of it reaches a customer. Cost of goods sold is higher and gross profit lower, and the total materials bill gives no clue, because it also moves with output and prices.\n\nAn error in the allowance does a different kind of harm. Suppose Grizzly Inc. multiplies instead of dividing and reports 480 pounds wasted, or $2,400.\n\n- The crew is blamed for $2,400, when $1,900 of that is input the output really needed.\n- Management may pay for new equipment to save $2,400 a month, when at most $500 can be saved by getting back to standard.\n- The real problem, 100 pounds of unusual loss, is buried in the larger figure.\n\nSo the yield variance is useful only if the standard is right and applied in the right direction. Then it separates the loss that comes with the process from the loss that somebody can fix.",
           "followups": [
-            "When is a yield loss worth investigating?",
-            "Can a cheaper input lower the yield?",
-            "Should the 90% standard ever change?"
+            "When is a yield variance worth investigating?",
+            "Could cheaper input explain a lower yield?",
+            "When should the 90% standard itself change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.materials-yield-computation.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.materials-yield-computation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.materials-yield-computation.card-matters": 1
+        "bar-mix-yield-and-sales-variances.materials-yield-computation.card-steps": 2,
+        "bar-mix-yield-and-sales-variances.materials-yield-computation.card-matters": 3,
+        "bar-mix-yield-and-sales-variances.materials-yield-computation.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "c1051c9d12f0",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-price-variance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company planned to charge $30 and charged $28. Every customer got the $2 off, all 6,000 of them, so $12,000 that the plan counted on did not come in.\n\nThe variance is about price alone, so it uses the units that were really sold and says nothing about whether the lower price brought in the extra 1,000. That part of the story is in the volume variance.",
+          "id": "bar-mix-yield-and-sales-variances.sales-price-variance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Charging $2 less than planned on every unit sold took $12,000 off revenue, and off contribution margin too.\n\n**Why actual units.** The lower price went to all 6,000 buyers, not only to the 5,000 in the budget. The question this variance answers is: given what was sold, how much did the price difference cost? Using the budgeted 5,000 would leave the price effect on the other 1,000 units unexplained.\n\n**Why it hits profit in full.** A change in price does not change what a unit costs to make. So each dollar of price, up or down, goes straight to contribution margin. That is not true of a change in volume, where each extra unit also brings its variable cost.\n\n**The sign.** For sales, more is better, so actual minus budget is favorable when it is positive. For costs, more is worse, so the same subtraction is unfavorable when it is positive. Using one rule for both puts the wrong label on half of these variances. It is safer to ask: did this raise or lower income?\n\n**What it does not say.** The variance is about price alone. It does not tell you whether the lower price caused the extra 1,000 sales, or whether they were worth it. That needs the sales volume variance beside it.\n\nIt is usually the responsibility of sales and marketing, who set discounts and respond to competitors. Still, an unfavorable figure is not proof of a poor decision. A price cut that wins enough volume can raise total profit.",
           "followups": [
-            "How do I tell whether the price cut worked?",
-            "Why use actual units and not budgeted ones?",
-            "What if variable cost changed too?"
+            "How do I tell whether the price cut paid off?",
+            "What if variable cost also differed from budget?",
+            "How is this done for a company with several products?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-price-variance.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-price-variance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the difference in price.** $28 - $30 = -$2 a unit.\n2. **Multiply by the units actually sold.** -$2 × 6,000 = -$12,000.\n3. **Read the sign.** Less revenue per unit lowers income, so it is **$12,000 U**.\n\nTwo slips are common. One is using the 5,000 budgeted units, which gives $10,000 and forgets that the extra 1,000 units were sold at the lower price too. The other is carrying over the sign rule for costs. There, a negative result is good news; for a selling price, it is bad.",
+          "text": "1. **Find the price difference.** $28 - $30 = -$2 a unit.\n2. **Multiply by the units actually sold.** -$2 × 6,000 = -$12,000. Every unit went out at the lower price.\n3. **Read the sign.** Less revenue lowers income, so it is **$12,000 U**.\n4. **Check it against revenue.** The 6,000 units would have brought in 6,000 × $30 = $180,000 at the budgeted price. They brought in 6,000 × $28 = $168,000. The gap is $12,000.\n\nAn easy mistake is to use the 5,000 budgeted units, which gives $10,000. That leaves out the $2 given up on each of the extra 1,000 units.\n\nDo not compare total revenues either. Actual revenue of $168,000 is above the budgeted 5,000 × $30 = $150,000, so the $18,000 difference looks favorable. It mixes the lower price with the higher volume, and this variance is meant to keep them apart.",
           "followups": [
-            "What is the sales volume variance here?",
-            "What if the actual price were $31?",
-            "How do the two add up to the change in revenue?"
+            "What is the sales volume variance in revenue here?",
+            "What if the actual price had been $31?",
+            "What does the volume variance need that this one does not?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-price-variance.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-price-variance.card-matters.v2",
           "preset": "card-matters",
-          "text": "A discount meant to win new customers also goes to the ones who would have paid full price. That is the expensive part, and a sales report that shows only units sold never mentions it. Here the $2 cost $12,000, and the company needs at least that much from the extra sales to come out even.\n\nThe figure is not proof of a mistake, though. If the lower price is what brought in the additional 1,000 units, the manager who made the decision should be judged on both effects together.",
+          "text": "A discount meant to win new customers also goes to people who would have paid full price. That is its real cost, and a report of units sold never mentions it.\n\nSuppose Bear Co. made this price cut and its variable cost is $20 a unit. The budgeted contribution margin was $10.\n\n- **Price:** $12,000 U on all 6,000 units.\n- **Volume:** 1,000 extra units × $10 = $10,000 F.\n- **Net:** $12,000 - $10,000 = $2,000 unfavorable.\n\nThe sales team points to 20% more units and higher revenue, and asks to extend the discount for a year. Without the price variance, management agrees. Contribution margin then runs $2,000 below plan in every period, with a busier plant and more to ship.\n\nThe figure can also be misused the other way. If the budgeted margin had been $15, the extra units would have earned $15,000, and the cut would have paid by $3,000. Blaming the sales manager for \"a $12,000 unfavorable variance\" would then punish a good decision. The price variance is one side of the account. It has to be measured so that it can be weighed, not so that someone can be blamed for it.",
           "followups": [
-            "How much must each extra unit earn to cover $12,000?",
-            "Who is responsible for the sales price variance?",
-            "What if competitors cut their prices first?"
+            "How many extra units would Bear need to break even?",
+            "What if competitors cut their prices first?",
+            "Can a price increase have a favorable variance and still hurt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.sales-price-variance.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.sales-price-variance.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.sales-price-variance.card-matters": 1
+        "bar-mix-yield-and-sales-variances.sales-price-variance.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.sales-price-variance.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.sales-price-variance.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "28baafbf721d",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-volume-variance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company sold 500 fewer units than it planned. What did that cost it? Not $50 each, because it also did not have to spend the $35 it takes to make each one. What it really lost is the $15 that each sale would have left over: 500 × $15 = $7,500.\n\nThe $25,000 version is true as well, but it answers another question: how much **revenue** is missing. For the effect on profit, use the margin.",
+          "id": "bar-mix-yield-and-sales-variances.sales-volume-variance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Selling 500 fewer units cost the company $15 each in contribution margin, not the full $50 price. When a unit is not sold, its revenue is lost, but its $35 of variable cost is not spent either. What is really missing is what that sale would have left over for fixed costs and profit.\n\n**Why budgeted margin.** This variance is meant to show the effect of the number of units and nothing else. Price and unit cost are held at budget. If the actual price differed, that goes to the sales price variance. If the $35 differed, that goes to the cost variances. Each cause then gets one place.\n\n**Why fixed costs are left out.** They were expected to be the same at 7,500 units as at 8,000. Dividing them over units and including them would make each lost sale look less costly than it was.\n\n**The revenue version.** Some questions ask for the volume variance in revenue, and then the budgeted price of $50 replaces the $15. Both figures are correct, but they answer different questions. One is how much revenue is missing, and the other is how much profit. Words such as \"effect on contribution margin\" or \"effect on operating income\" call for the $15.\n\nFor one product, the variance ends there. For several, it splits into a **sales mix variance** (which products were sold) and a **sales quantity variance** (how many units in total). With market data, the quantity part splits again into market size and market share.",
           "followups": [
-            "Why use the budgeted margin, not the actual one?",
-            "What if fixed costs were cut when sales fell?",
-            "How is this split when there are several products?"
+            "Why not use the actual contribution margin?",
+            "What if fixed costs were cut as sales fell?",
+            "How do I split this between two products?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-volume-variance.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-volume-variance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the budgeted contribution margin.** $50 - $35 = $15 a unit.\n2. **Find the change in units.** 7,500 - 8,000 = -500.\n3. **Multiply.** -500 × $15 = -$7,500, or **$7,500 U**.\n\nIf the question asks for the variance in revenue, use the budgeted price instead: -500 × $50 = $25,000 U.\n\nThe slip is to bring in an actual price or cost. This variance keeps both at budget, so that it measures volume and nothing else. Changes in price and cost have variances of their own.",
+          "text": "1. **Budgeted contribution margin per unit.** $50 - $35 = $15. This is what each sale adds after its own variable cost.\n2. **Difference in units.** 7,500 - 8,000 = -500.\n3. **Multiply.** -500 × $15 = -$7,500, or **$7,500 U**.\n4. **Check with totals.** The budget was 8,000 × $15 = $120,000. At budgeted margins, 7,500 units earn 7,500 × $15 = $112,500. The difference is $7,500.\n\nIf the question asks for the variance in revenue, use the price instead: -500 × $50 = -$25,000, or $25,000 U.\n\nAn easy mistake is to give the revenue figure when the question asks about profit. $25,000 is more than three times the true effect, because it ignores the 500 × $35 = $17,500 of variable cost that was never spent. A second mistake is to use an actual price or cost given in the question. Those numbers are there for other variances.",
           "followups": [
             "What if 8,600 units had been sold?",
-            "How do I know which version a question wants?",
-            "Where does a change in the $35 show up?"
+            "What if the actual price had been $48?",
+            "Which part of the income statement shows this effect?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-volume-variance.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-volume-variance.card-matters.v2",
           "preset": "card-matters",
-          "text": "This number tells a company how much winning the sales back is worth. An advertising campaign that would recover the 500 units for $10,000 looks like a bargain beside $25,000 of lost revenue. Beside the $7,500 of margin that those units would bring, it loses money.\n\nIt matters for blame as well. Quote the revenue figure to the board, and the sales team seems to have done more than three times the damage it did to profit. The $35 a unit that was never spent is a real saving, and it belongs in the reckoning.",
+          "text": "The volume variance tells a company what it would be worth to win the lost sales back, so the measure it uses can decide whether the next step makes or loses money.\n\nSuppose Koala Co. missed its budget by these 500 units. The marketing manager proposes a $10,000 campaign that should recover all of them.\n\n- **Beside the revenue figure,** spending $10,000 to recover $25,000 looks like a bargain.\n- **Beside the margin,** it means spending $10,000 to earn $7,500. Koala ends up $2,500 worse off.\n\nIf the board is shown only the revenue figure, it approves the campaign. Revenue recovers, operating income falls, and the next report has to explain why sales are on budget and profit is not.\n\nBlame is distorted too. Told that the sales team \"lost $25,000\", the board thinks of it as more than three times the damage actually done to profit. The team may answer with deep discounts to rebuild the count, which creates an unfavorable price variance on every unit.\n\nMeasured in contribution margin, the shortfall is $7,500. It is still worth fixing, but only by means that cost less than that.",
           "followups": [
-            "What if the plant's unused time could be sold?",
-            "How do I split volume into market size and share?",
-            "Is a drop in volume always the sales team's fault?"
+            "What if the campaign brought in 800 units?",
+            "Is a shortfall in volume always the sales team's fault?",
+            "How would market data help explain the lost units?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.sales-volume-variance.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.sales-volume-variance.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.sales-volume-variance.card-matters": 1
+        "bar-mix-yield-and-sales-variances.sales-volume-variance.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.sales-volume-variance.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.sales-volume-variance.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "75189e70334b",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Revenue came in $94,000 above plan for two reasons: customers paid more, and they bought more.\n\nPaying $4 more on each of the 11,000 units brought in $44,000. Buying 1,000 more units, at the $50 price that was planned, brought in $50,000. The extra $4 on those last 1,000 units has to go into one of the two piles, and by convention it goes with price. That way the volume figure is free of any price change.",
+          "id": "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Revenue rose by $94,000 for two reasons that need separate credit: customers paid $4 more a unit, and they bought 1,000 more units.\n\n**Price, $44,000.** The extra $4 was collected on every unit sold, so it is multiplied by the **actual** 11,000 units.\n\n**Volume, $50,000.** The extra 1,000 units are valued at the **budgeted** price of $50. That shows what the added volume would have brought in with no change in price.\n\nThe two effects overlap on the last 1,000 units, which are both extra and sold at the higher price. The overlap is 1,000 × $4 = $4,000. By convention, it goes to price. That is why price uses actual units and volume uses the budgeted price. Follow that pairing, and nothing is counted twice or left out.\n\nThe same method explains the change between two years. Use last year's price and units in place of the budget, and the question becomes how much growth came from price increases and how much from selling more.\n\nThis is a **revenue** analysis. It does not show the effect on profit, because the extra units also cost money to make. For profit, multiply the 1,000 units by budgeted contribution margin instead. The price variance stays the same, since a higher price brings no added variable cost.\n\nRead the requirement with care. \"In revenue\" or \"in sales dollars\" calls for the budgeted price, and \"effect on income\" calls for the margin.",
           "followups": [
-            "What would the volume variance be in contribution margin?",
-            "Did the higher price cost any sales?",
-            "What if the price rose but units fell?"
+            "How do I measure the effect on contribution margin?",
+            "What if the price rose but units fell?",
+            "How would two products change this analysis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Price variance.** ($54 - $50) × 11,000 units sold = **$44,000 F**.\n2. **Volume variance, in revenue.** (11,000 - 10,000) × $50 budgeted price = **$50,000 F**.\n3. **Check.** Actual revenue is 11,000 × $54 = $594,000, and budgeted revenue is 10,000 × $50 = $500,000. The $94,000 increase equals $44,000 + $50,000.\n\nThe tricky slip is swapping the pairs: $4 × 10,000 = $40,000 and 1,000 × $54 = $54,000. These also add up to $94,000, so the check does not catch it. Price goes with **actual** units, and volume goes with the **budgeted** price.",
+          "text": "1. **Price variance.** ($54 - $50) × 11,000 units sold = **$44,000 F**. The higher price was earned on every unit that went out.\n2. **Volume variance, in revenue.** (11,000 - 10,000) × $50 = **$50,000 F**. The budgeted price keeps the price change out of this figure.\n3. **Actual and budgeted revenue.** 11,000 × $54 = $594,000, and 10,000 × $50 = $500,000.\n4. **Check.** $594,000 - $500,000 = $94,000, which equals $44,000 + $50,000.\n\nThe tricky mistake is to swap the pairs: $4 × 10,000 = $40,000 for price and 1,000 × $54 = $54,000 for volume. These add up to $94,000 as well, so the check does not catch them. Learn the pairing: price goes with **actual** units, and volume goes with the **budgeted** price.\n\nA mistake that the check does catch is $4 × 11,000 with 1,000 × $54. That totals $98,000, because the $4,000 overlap is counted twice.",
           "followups": [
-            "What if the units had been 9,000?",
-            "How would two products change the computation?",
-            "Where would a rise in costs show up?"
+            "What if only 9,000 units had been sold?",
+            "What would volume be worth at a $20 margin?",
+            "How do I handle a price that changed mid-year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two companies can both report $94,000 of growth and have very different futures. Growth in units means more customers or more use. Growth in price may last, or it may be a passing shortage that ends when competitors catch up. An investor who does not ask which one it was may pay for growth that cannot be repeated.\n\nManagers have a further reason to split it. The 1,000 extra units also had to be made, so much of that $50,000 went out again in costs. The $44,000 from the higher price brought no added cost with it.",
+          "text": "Two companies can report the same growth in revenue and face very different futures. The split shows which kind of growth it was.\n\nSay that Polar Inc.'s variable cost is $30 a unit, so the budgeted margin is $20.\n\n- The **price** variance adds $44,000 to contribution margin, all of it.\n- The **volume** variance adds $50,000 to revenue but only 1,000 × $20 = $20,000 to contribution margin, since the units also had to be made.\n\nSo the smaller of the two revenue figures did more than twice as much for profit. If management credits the growth to volume, it hires salespeople and adds a production line, and pays for capacity that brings in $20 a unit. If the $4 increase was only possible because a competitor ran out of stock, it may vanish next year and take most of the gain with it.\n\nOutsiders face the same question. An investor who sees \"revenue up 18.8%\" and assumes that customers are flocking in may pay too much for the shares. A closer look shows that units grew 10% and prices 8%. Each needs its own judgment about whether it can be repeated.",
           "followups": [
-            "How do I measure the effect on profit instead?",
             "Which kind of growth is easier to sustain?",
-            "How does this apply to comparing two years?"
+            "Did Polar's higher price cost it any sales?",
+            "How do analysts split growth between two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-matters": 1
+        "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-steps": 2,
+        "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.revenue-price-and-volume.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "ecbf55686503",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A coffee shop's sales can miss the plan in two ways. Fewer people may come in; that is **quantity**. Or the usual number may come in and order plain coffee instead of lattes; that is **mix**.\n\nBoth change what the shop earns, but they call for different responses. For the first, bring in more people. For the second, find out why they stopped buying the better drink. Contribution margin is the yardstick for both, because what counts is how much each sale leaves after its own costs.",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company with several products can miss its sales volume plan in two ways: it sold the wrong **number** of units, or it sold the wrong **kinds**. The two variances separate them, and together they equal the sales volume variance.\n\n**Quantity: how many in total?** Compare total actual units with total budgeted units, and assume that the blend was exactly as planned. The result shows what more or fewer sales would have been worth if customers had bought in the usual proportions.\n\n**Mix: which ones?** Take the total actually sold as given, and ask what it cost or earned to have customers choose different products. If total units are on budget, any volume variance is all mix.\n\n**Why budgeted contribution margin.** Products are worth different amounts to the company, and contribution margin per unit measures that. Using selling price would give credit for a shift to an expensive product that leaves little after its costs. Using actual margins would bring price and cost changes into a variance that is meant to show only volume.\n\nThe two can point in opposite directions. Total units can be well above plan while the growth is all in the least profitable product. The volume variance alone would show a small number and hide both stories.\n\nExam questions may describe a sales team that beat its unit target while profit fell short. Look for the mix. With industry data, the quantity variance can be split again, into market size and market share.",
           "followups": [
-            "How do I compute the mix variance?",
-            "What can split the quantity variance further?",
-            "Why not price these at the selling price?"
+            "How do I compute the sales mix variance?",
+            "What can cause customers to buy a different mix?",
+            "Who is responsible for each of the two?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. plans to sell 100 items: 50 canoes with a $200 contribution margin and 50 paddles with $20, an average of $110. It sells 120: 48 canoes and 72 paddles.\n\n- **Quantity:** 20 extra items × $110 = **$2,200 F**.\n- **Mix:** at the planned mix, 120 items would be 60 of each. Canoes: -12 × $200 = $2,400 U. Paddles: +12 × $20 = $240 F. Net **$2,160 U**.\n\nTogether that is $40 F. Grizzly sold 20% more items than planned and earned almost nothing extra, because the growth was all in paddles.",
+          "text": "Grizzly Inc. plans to sell 100 items: 50 canoes with a $200 contribution margin and 50 paddles with $20. The budgeted average is $11,000 ÷ 100 = $110. It sells 120 items: 48 canoes and 72 paddles.\n\n1. **Quantity variance:** 20 extra items × $110 = **$2,200 F**.\n2. **Units at the planned mix:** 120 × 50% = 60 canoes and 60 paddles.\n3. **Mix variance.** Canoes: (60 - 48) × $200 = $2,400 U. Paddles: (72 - 60) × $20 = $240 F. Net: **$2,160 U**.\n4. **Total volume variance:** $2,200 - $2,160 = $40 F.\n\nGrizzly sold 20% more items than planned and earned almost nothing extra, because the growth was all in paddles.\n\n**Change one fact.** Grizzly sells 60 canoes and 60 paddles. The mix is exactly as planned, so the mix variance is zero. The whole $2,200 comes through, and contribution margin rises by the same 20% as units.",
           "followups": [
             "How do I check the $40 directly?",
-            "What if Grizzly had sold 60 canoes and 60 paddles?",
+            "What if Grizzly sold 100 items, all canoes?",
             "What should Grizzly ask its sales team?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Units are up 20%\" sounds like a reason to celebrate, hire, and expand. If the new units are the low-margin kind, the company is packing, shipping, and serving more for about the same profit. Without the split, managers may put more money into growth that does not pay.\n\nThe reverse happens too. Total units may slip while customers trade up, and profit holds. A sales team scolded for the lower count would be tempted to go back to pushing the cheap product. The two variances show which of the two stories is true.",
+          "text": "\"Units are up 20%\" sounds like a reason to hire and expand. Whether it is depends on which units they were, and only the split shows that.\n\nSuppose Panda Industries beats its unit plan by 5,000 units. The quantity variance is $75,000 favorable, and the mix variance is $70,000 unfavorable, because nearly all of the growth is in a thin-margin line. Contribution margin is up by $5,000.\n\nIf management sees only the unit count:\n\n- It pays a volume bonus of, say, $20,000 to the sales team.\n- It leases more warehouse space for the extra boxes.\n- Fixed costs rise on the strength of a $5,000 gain, and operating income falls.\n\nIf it sees only the $5,000 volume variance, it concludes that nothing much happened. Meanwhile, sales of its best product are slipping, and nobody is asking why.\n\nThe mistake can go against good people too. When customers trade up, total units may drop while profit holds. A sales team scolded for the lower count has a reason to go back to pushing the cheap product. Shown both variances, a manager can praise the mix, look into the count, and keep the two conversations apart.",
           "followups": [
-            "What might cause customers to trade down?",
-            "How should sales targets be set?",
+            "How should Panda set its sales targets?",
+            "What might be drawing customers to the thin-margin line?",
             "Does a price cut on one product change the mix?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-example": 1,
-        "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-matters": 1
+        "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-example": 2,
+        "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.sales-mix-vs-quantity.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "f34f8519f8ef",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company sold 10,000 units. According to the plan, 4,000 of them would have been Deluxe; only 3,000 were. So 1,000 sales that were supposed to earn $30 earned $10 instead, $20 less each. That is the $20,000.\n\nThe number of sales is not the issue. This variance takes the 10,000 as given and asks only what it cost to have customers choosing the cheaper model.",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $20,000 is what it cost to have 1,000 sales go to the $10 product instead of the $30 one. At the planned mix, 4,000 of the 10,000 units would have been Deluxe. Only 3,000 were. Each of the 1,000 that moved earned $20 less.\n\nThe formula reaches the same place one product at a time:\n\n- **The shift in mix.** Basic gained 10 points of the mix, and Deluxe lost 10. The shifts always add to zero, because one product's gain is another's loss.\n- **Total actual units.** This turns each shift into units, given what was really sold. Whether 10,000 was more or less than planned is left to the sales quantity variance.\n- **Budgeted contribution margin.** It prices each shift by what the product was expected to leave after its variable cost. Changes in price or cost have variances of their own.\n\nBecause the shifts add to zero, a mix variance exists only when the products have different margins. If both earned $10, customers could move freely between them, and the variance would be nothing.\n\nThe signs come out by themselves. More of any product is favorable on its own line, even the poorer one. So Basic shows $10,000 F, and it would be wrong to read that as good news. What matters is the total: the company gained units worth $10 and lost units worth $30.\n\nAn unfavorable total means that the mix moved toward products with **lower** contribution margins, whatever their selling prices.",
           "followups": [
             "What if total units also missed the plan?",
-            "Why might customers have moved to Basic?",
-            "Is Deluxe always the better product to sell?"
+            "Is Deluxe always the better product to sell?",
+            "How does this differ from a materials mix variance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find each product's shift in mix.** Basic: 70% - 60% = +10%. Deluxe: 30% - 40% = -10%.\n2. **Turn the shifts into units,** using total actual units: 10% × 10,000 = 1,000 more Basic and 1,000 fewer Deluxe.\n3. **Price them at budgeted contribution margin.**\n   - Basic: 1,000 × $10 = $10,000 F\n   - Deluxe: -1,000 × $30 = $30,000 U\n4. **Combine.** $30,000 U less $10,000 F is **$20,000 U**.\n\nTo check, the average margin went from $18 to $16 a unit, and $2 × 10,000 = $20,000.\n\nThe slip is to use selling prices, or the number of units in the budget. The formula takes **actual** total units and **budgeted** margins.",
+          "text": "1. **Find each product's shift in mix.** Basic: 70% - 60% = +10%. Deluxe: 30% - 40% = -10%.\n2. **Turn the shifts into units,** using the total actually sold. 10% × 10,000 = 1,000 more Basic and 1,000 fewer Deluxe.\n3. **Price Basic's shift.** 1,000 × $10 = $10,000 F.\n4. **Price Deluxe's shift.** 1,000 × $30 = $30,000 U.\n5. **Combine.** $30,000 U - $10,000 F = **$20,000 U**.\n6. **Check with averages.** The planned mix earns 60% × $10 + 40% × $30 = $18 a unit. The actual mix earns 70% × $10 + 30% × $30 = $16. The drop of $2 × 10,000 units = $20,000.\n\nAn easy mistake is to use the budgeted number of units in step 2. Had the budget been 9,000 units, that would give $18,000, and the mix and quantity variances would no longer add up to the volume variance. Selling prices are the other wrong turn: they measure revenue, and this variance asks about margin.",
           "followups": [
-            "How are the $18 and $16 averages computed?",
-            "What if actual margins differed from budget?",
-            "What is the sales quantity variance here?"
+            "What if the mix had been 50% of each?",
+            "What if a third product were added?",
+            "What is the quantity variance with a 9,000-unit budget?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters.v2",
+          "id": "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "On a report of units sold, nothing seems wrong. The $20,000 went missing because of **which** units they were, and that is easy to overlook until someone asks why profit is short.\n\nOnce it is measured, the company can decide how much a fix is worth. Perhaps Deluxe was out of stock, or its price crept too far above Basic, or the sales staff found Basic easier to sell and were paid the same for either. Each has a different cure, and none of them is \"sell more.\"",
+          "text": "On a report of units sold, nothing here looks wrong. The mix variance is the line that shows why profit is $20,000 short.\n\nSuppose Sloth Bear Co. gets this result and does not compute it. Management sees 10,000 units, as planned, and a contribution margin of $160,000 instead of $180,000. With the count on target, it assumes that costs have run over, and orders cuts in the plant. Costs were on budget, so the cuts take out something useful, and the shift to Basic goes on. The next quarter is $20,000 short again.\n\nWith the variance in hand, the question changes to **why** buyers moved. The usual answers need different cures:\n\n- Deluxe was out of stock, so production planning has to change.\n- Its price had crept too far above Basic, so pricing needs a look.\n- Salespeople earn the same for either and sell the easier one, so the bonus plan should follow margin.\n\n\"Sell more\" fixes none of these. It might even add to the problem, if the quickest way to more units is still more Basic. The figure also sets a limit on the cure: spending more than $20,000 to win the old mix back would not pay.",
           "followups": [
             "How could sales commissions correct the mix?",
-            "What if Basic and Deluxe share a scarce machine?",
-            "When is a shift toward the cheaper model welcome?"
+            "What if both models need the same scarce machine?",
+            "When would a shift toward Basic be welcome?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.sales-mix-computation.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters": 2
+        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-matters": 3,
+        "bar-mix-yield-and-sales-variances.sales-mix-computation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "8d2934a908dd",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-plain.v1",
-          "preset": "card-plain",
-          "text": "On average, the plan expected each unit to leave $18 after its own costs. Some products earn more and some less, but in the planned blend it comes to $18.\n\nThe company sold 1,000 more units than planned. If they came in that same blend, they were worth 1,000 × $18 = $18,000. If the blend changed, that is a separate matter, measured by the mix variance. So this figure needs no detail about the products at all.",
+          "id": "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The shortcut works because the quantity variance assumes that the extra units came in the planned blend, and the budgeted average margin already describes that blend.\n\nOn average, each planned unit leaves $18. Some products leave more and some less, but the average weights each by its share of the budget. So 1,000 extra units in the same proportions are worth 1,000 × $18.\n\n**The long way gives the same answer.** Suppose the budget was 6,000 units of one product at $10 and 4,000 of another at $30, which totals $180,000. The formula takes the 1,000 extra units and applies each product's budgeted mix:\n\n- 1,000 × 60% × $10 = $6,000\n- 1,000 × 40% × $30 = $12,000\n\nThe sum is $18,000. The shortcut does both lines at once.\n\n**Which average.** Use total budgeted contribution margin over total budgeted units. A plain average of the two margins, $20, ignores that the company sells more of the cheaper one. An average from the actual results is wrong too, because it moves with the actual mix.\n\n**What it leaves out.** The variance says nothing about which products were really sold. That is the sales mix variance, and it does need product detail. Nor does it say why total units rose. With industry data, it can be split into market size and market share, and the same $18 prices both parts.\n\nWhen a question gives only total budgeted margin and total units, that is the signal to use the shortcut.",
           "followups": [
-            "What would the long way look like?",
             "What do I need to compute the mix variance?",
-            "How do market size and share fit in?"
+            "How do I split this into market size and share?",
+            "Does the shortcut work with only one product?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the budgeted average contribution margin.** $180,000 ÷ 10,000 = $18 a unit.\n2. **Find the change in total units.** 11,000 - 10,000 = 1,000.\n3. **Multiply.** 1,000 × $18 = **$18,000 F**.\n\nThe slip is to use an average from the **actual** results. That average moves when the mix moves, so part of the mix variance would slip into the quantity variance and be counted twice. Keep the average at budget: total budgeted margin over total budgeted units, not a plain average of the products' margins.",
+          "text": "1. **Find the budgeted average contribution margin.** $180,000 ÷ 10,000 = $18 a unit. It carries the budgeted mix inside it.\n2. **Find the difference in total units.** 11,000 - 10,000 = 1,000 more than planned.\n3. **Multiply.** 1,000 × $18 = **$18,000 F**. More units raise contribution margin, so it is favorable.\n4. **Check for sense.** Units were 10% above budget, and 10% × $180,000 = $18,000. At the planned mix, margin grows in step with units.\n\nAn easy mistake is to use an average from the actual results. Say that actual units earned $187,000 at budgeted margins, or $17 each. Using $17 gives $17,000. The missing $1,000 belongs to the mix variance, so the two parts would no longer add up to the volume variance of $7,000: the quantity variance is $18,000 F, and the mix variance is 11,000 × ($18 - $17) = $11,000 U.",
           "followups": [
-            "Why is a plain average of margins wrong?",
-            "What if actual units were 9,500?",
-            "Can I use this with only one product?"
+            "What if only 9,500 units had been sold?",
+            "What if the products' margins were all the same?",
+            "How would I find each product's part of this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-matters.v2",
           "preset": "card-matters",
-          "text": "It gives a quick yardstick for growth: 10% more units, at the planned blend, should bring 10% more margin, or $18,000. If the actual gain at budgeted margins was only $6,000, then $12,000 was lost to a poorer mix, and someone should find out why.\n\nThat comparison protects an owner from paying for hollow growth. A sales team may truthfully say that it sold 1,000 extra units, and its bonus may be set by that count. The shortcut shows in one line what those units should have been worth.",
+          "text": "It gives owners a yardstick for growth. If units are up 10% and the blend holds, contribution margin should be up 10%, or $18,000. Anything less needs an explanation.\n\nSuppose Kodiak Co. gets this result, but its margin rose by only $6,000 at budgeted prices and costs. The gap, $18,000 - $6,000 = $12,000, is an unfavorable mix variance. The growth was in low-margin items, or it came partly at the expense of better ones.\n\nWithout the yardstick, the story told is a happy one. The sales team truthfully reports 10% growth and collects a bonus set by units. If the bonus is $8,000, it takes more than the whole $6,000 gain, and operating income is $2,000 lower after a \"record\" year. The owners pay for growth that added nothing.\n\nIt also improves the budget for the next year. If Kodiak plans on another 10% and assumes that it is worth another $18,000, it may commit to fixed costs that the actual blend cannot cover. Knowing that the last 1,000 units brought $6,000, it would plan for less, or first work out how to sell more of what pays.",
           "followups": [
-            "How would I explain the missing $12,000?",
-            "Is the extra volume from the market or the team?",
-            "Should bonuses be based on units or margin?"
+            "How would I explain the missing $12,000 to the owners?",
+            "Did the extra units come from the market or the team?",
+            "Should bonuses follow units or contribution margin?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-matters": 1
+        "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.sales-quantity-shortcut.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "cda2bb29679b",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A product with a high price is not always the one that earns the most. What matters is how much of the price is left after the costs that come with each unit. A $500 item that costs $480 to make leaves $20; a $100 item that costs $50 leaves $50.\n\nSo a favorable mix means that customers moved toward products that leave more behind. Revenue may even fall when that happens. The company collects less and keeps more.",
+          "id": "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A favorable sales mix variance means that customers moved toward products that leave more behind for each unit sold. Contribution margin per unit is the measure: selling price less variable cost per unit.\n\nPrice is only half of that. A $500 item with $480 of variable cost leaves $20. A $100 item with $50 of variable cost leaves $50. If a customer switches from the first to the second, the company collects $400 less and keeps $30 more. The mix variance is favorable, though revenue falls.\n\nThis is why the variance is computed with **budgeted contribution margin**. Priced at selling prices, it would reward a shift to whatever costs the most, even if it earned the least.\n\nFixed costs are left out, since they do not change when one product replaces another. Bringing them in would mean spreading them over units, and that would make the margins depend on a method of allocation.\n\nThree limits are worth knowing:\n\n- A favorable mix does not mean that profit rose. Total units may have dropped, so that an unfavorable quantity variance outweighs it.\n- Margin **percentage** can mislead. An item with a 60% margin on a $10 price earns $6, less than 20% on $100.\n- \"Per unit\" is the right measure while capacity is free. If products compete for a scarce machine, the better one earns more margin per hour of that machine.\n\nExam choices may offer \"higher selling price\" or \"higher sales volume\". Neither is the test.",
           "followups": [
-            "Can the mix be favorable while total profit falls?",
-            "Why are fixed costs left out of this?",
-            "How do I compute the variance itself?"
+            "How do I compute the variance itself?",
+            "Can a price change on one product shift the mix?",
+            "What does an unfavorable mix variance tell a manager?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. sells two strollers. The deluxe model sells for $300 and has a contribution margin of $40. The basic one sells for $120 and, being simple to make, has a margin of $50.\n\nThis year 100 customers who were expected to buy the deluxe model choose the basic one. Revenue falls by 100 × ($300 - $120) = $18,000. Contribution margin **rises** by 100 × ($50 - $40) = $1,000.\n\nThe sales mix variance is **$1,000 favorable**, though every one of those customers \"traded down.\"",
+          "text": "Koala Co. sells two strollers. The deluxe model sells for $300 and costs $260 in variable cost, a contribution margin of $40. The basic one sells for $120 and costs $70, a margin of $50.\n\nThis year, 100 customers who were expected to buy the deluxe model buy the basic one. Total units are as planned.\n\n1. **Revenue falls:** 100 × ($300 - $120) = $18,000.\n2. **Variable cost falls more:** 100 × ($260 - $70) = $19,000.\n3. **Contribution margin rises:** 100 × ($50 - $40) = $1,000.\n\nThe sales mix variance is **$1,000 favorable**, though every one of those customers \"traded down\".\n\n**Change one fact.** A cheaper supplier cuts the deluxe model's variable cost to $230 before the budget is set. Its margin is now $70. The same 100 customers moving to basic would cost Koala 100 × ($70 - $50) = $2,000, and the variance would be unfavorable. Prices did not change. The margins did.",
           "followups": [
-            "What would happen if the deluxe margin rose to $60?",
-            "Should Koala keep the deluxe stroller?",
-            "What if the plant can make only so many strollers?"
+            "Should Koala keep selling the deluxe stroller?",
+            "What if the plant can make only 1,000 strollers?",
+            "What if total stroller sales had also fallen?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-matters.v2",
           "preset": "card-matters",
-          "text": "Salespeople paid a percentage of revenue have a reason to push whatever costs the most. If the expensive product has the thinner margin, the company pays higher commissions to earn less, and revenue reports make it look like success.\n\nReading the mix by price gives managers the wrong picture of their customers too. A shift toward cheaper items might be reported as bad news and fought with discounts on the expensive line, which cuts its thin margin further. Judging by contribution margin points everyone toward the products that pay for the building.",
+          "text": "If managers read the mix by price, they push customers toward the wrong products and pay for the privilege.\n\nSuppose Polar Inc. pays its salespeople 5% of revenue. Its premium cooler sells for $300 with a $40 margin, and its plain cooler sells for $120 with a $50 margin. A salesperson earns $15 on the first and $6 on the second, so the premium cooler gets all the effort.\n\nOver the year, 1,000 sales move from plain to premium:\n\n- Revenue rises by 1,000 × $180 = $180,000, and everyone is pleased.\n- Contribution margin before commissions falls by 1,000 × $10 = $10,000.\n- Commissions rise by 1,000 × $9 = $9,000.\n\nOperating income is $19,000 lower in a year of record sales. The mix variance would have shown $10,000 unfavorable, pointing to the cause.\n\nA wrong reading can also produce a wrong cure. If customers drift to the plain cooler, a manager who thinks of that as bad news may discount the premium line to win them back. Its margin is already thin, and a $20 discount cuts it in half. Judged by contribution margin, the drift was good for Polar, and the best response was to let it go on.",
           "followups": [
-            "How should commissions be designed instead?",
-            "How do I find contribution margin per unit?",
-            "What if a low-margin product brings customers in?"
+            "How should Polar pay its salespeople instead?",
+            "What if premium buyers also buy other products?",
+            "How would a price cut on premium show up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-example": 1,
-        "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-matters": 1
+        "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-example": 2,
+        "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.favorable-mix-meaning.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "fa7cfa3b1a16",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.market-size-vs-share.card-plain.v1",
-          "preset": "card-plain",
-          "text": "If everyone in town suddenly takes up cycling, every bike shop sells more, even the bad ones. That is market **size**: the tide rose.\n\nMarket **share** asks how one shop did against the others. Did it sell its usual slice of all the bikes sold, or did customers walk past it to a competitor?\n\nA company can sell more than it planned and still be losing. If the market grew by half and its sales grew by a tenth, the tide did the work, and its rivals took most of it.",
+          "id": "bar-mix-yield-and-sales-variances.market-size-vs-share.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Market size asks how the industry did, and market share asks how the company did within it. Both start from the sales quantity variance, which says only that total units were above or below plan.\n\n**Market size variance.** Suppose the company had kept its budgeted share exactly. A bigger market would still have brought more sales, and a smaller one fewer. This part measures that:\n\n(actual market - budgeted market) × **budgeted share** × budgeted average contribution margin\n\nIt is largely outside management's control, because no single company decides how many people buy tents.\n\n**Market share variance.** Now take the actual market as given. At the budgeted share, how many units should the company have sold, and how many did it sell?\n\n(actual share - budgeted share) × **actual market** × budgeted average contribution margin\n\nThis part measures the company against its competitors. Price, product, service, and advertising all show up here.\n\nThe two add up to the sales quantity variance, provided that both use the same average margin, weighted by the budgeted mix.\n\nThey often have opposite signs. In a growing market, a company can beat its own plan and still lose share, because its rivals took more of the growth. In a shrinking one, it can miss its plan and still have done well.\n\nThe split needs industry data, so look for the size of the market in the question. \"Sales rose, but more slowly than the industry\" means a favorable size variance and an unfavorable share variance.",
           "followups": [
-            "What data does a company need for this split?",
-            "Which margin is used to price these variances?",
-            "Who answers for each of the two?"
+            "How are the two computed with numbers?",
+            "Which managers should answer for each of the two?",
+            "Where do these fit under the sales volume variance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.market-size-vs-share.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.market-size-vs-share.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. budgets a 10% share of a market of 20,000 tents, or 2,000, with an average contribution margin of $30. It sells exactly 2,000. But the market grew to 25,000.\n\n- **Market size:** 5,000 more tents × 10% × $30 = **$15,000 F**.\n- **Market share:** a 10% share would have been 2,500 tents. Kodiak sold 500 fewer: 500 × $30 = **$15,000 U**.\n\nThe sales quantity variance is zero, and the report says \"on plan.\" Yet Kodiak's share slid from 10% to 8%, and competitors sold the 500 tents that would have been its own.",
+          "text": "Kodiak Co. budgets a 10% share of a market of 20,000 tents, or 2,000 tents, with an average contribution margin of $30. It sells exactly 2,000. But the market grew to 25,000.\n\n1. **Market size:** (25,000 - 20,000) × 10% × $30 = **$15,000 F**.\n2. **Market share:** a 10% share of the actual market would have been 2,500 tents. Kodiak sold 500 fewer: 500 × $30 = **$15,000 U**.\n3. **Total:** zero, which matches a quantity variance of zero.\n\nThe sales report says \"on plan\". In fact, Kodiak's share fell from 10% to 2,000 ÷ 25,000 = 8%.\n\n**Change one fact.** The market shrinks to 16,000 tents, and Kodiak sells 1,800. Size is (20,000 - 16,000) × 10% × $30 = $12,000 U. Share is (1,800 - 1,600) × $30 = $6,000 F. Kodiak is 200 tents under plan, a $6,000 U quantity variance, yet it took business from its competitors.",
           "followups": [
-            "What if the market had shrunk instead?",
-            "What do the two add up to?",
-            "What might cause a loss of share?"
+            "What might have cost Kodiak its share?",
+            "What data would Kodiak need to do this?",
+            "What if Kodiak also changed its prices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.market-size-vs-share.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.market-size-vs-share.card-matters.v2",
           "preset": "card-matters",
-          "text": "In a growing market, almost everyone looks talented. A sales manager can collect a bonus for beating the budget while customers are drifting to a rival, and the drift becomes visible only when the market stops growing and the sales fall away.\n\nThe split is also fair in the other direction. When a whole industry shrinks, a team that holds or gains share has done well, though its unit sales are down. Judged on units alone, those people might be let go just when they were keeping the company ahead of its competitors.",
+          "text": "Total units reward or blame people for the weather in their industry. The split shows what they did themselves.\n\nSuppose Bear Co. beats its budget by 1,000 units at a $25 average margin, a $25,000 favorable quantity variance. The sales manager gets a bonus and the plan is left alone. But the market grew so fast that the usual share would have brought 3,000 extra units.\n\n- Market size: 3,000 × $25 = $75,000 F\n- Market share: 2,000 × $25 = $50,000 U\n\nTwo thirds of the growth that should have been Bear's went to rivals. While the market is rising, income still grows, and nothing in the statements gives a warning. When it levels off, the lost customers are gone, sales flatten or fall, and the plant built for \"our strong growth\" has spare capacity to pay for.\n\nThe harm runs the other way in a slump. A team that gains share while its industry shrinks has done good work with fewer units to show for it. Judged on units alone, those people may lose their jobs, and the company loses the ones who were keeping it ahead.",
           "followups": [
-            "Should a bonus depend on market share?",
-            "What can management do about market size?",
-            "How does this fit under the sales volume variance?"
+            "Should a sales bonus depend on market share?",
+            "What can management do about a shrinking market?",
+            "How might Bear win its share back?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.market-size-vs-share.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.market-size-vs-share.card-example": 1,
-        "bar-mix-yield-and-sales-variances.market-size-vs-share.card-matters": 1
+        "bar-mix-yield-and-sales-variances.market-size-vs-share.card-example": 2,
+        "bar-mix-yield-and-sales-variances.market-size-vs-share.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.market-size-vs-share.card-detail": 1
       }
     },
     {
@@ -523,37 +534,37 @@
       "hash": "07bdf4f158c8",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company beat its plan of 10,000 units by 1,400. Was that its own doing?\n\nThe market turned out bigger by 10,000 units, and the company's usual fifth of those is 2,000 more sales without doing anything special. So it should have reached 12,000. It reached 11,400. The market handed it 2,000 units, and it let 600 slip to competitors. At $10 a unit, that is $20,000 gained and $6,000 lost.",
+          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The company beat its plan by 1,400 units only because the market was larger. At its usual one fifth of the market, it should have done better still.\n\nFollow the units through three points:\n\n- **Planned:** 20% of 50,000 = 10,000 units.\n- **Expected in the actual market:** 20% of 60,000 = 12,000 units.\n- **Sold:** 11,400 units.\n\nThe step from 10,000 to 12,000 is market size: 2,000 units that came from growth alone. The step from 12,000 down to 11,400 is market share: 600 units that went to competitors. At a $10 average margin, those are the two variances.\n\nSeen this way, the middle point is the key. It uses the **budgeted share** and the **actual market**, so size changes only the market and share changes only the share.\n\nTwo details decide exam answers:\n\n- **The margin** is the budgeted average contribution margin, weighted by the budgeted mix. It is the same one the quantity variance uses, so the parts add up to the whole.\n- **The actual share** is 11,400 ÷ 60,000 = 19%. You do not need it if you work in units, as above, but some questions give the share and not the units.\n\nDo not stop at the net figure. A $14,000 favorable quantity variance is true, and it hides a one-point loss of share. Only the split tells management that its competitors grew faster than it did.",
           "followups": [
-            "What was its actual market share?",
-            "What if the market had stayed at 50,000?",
-            "Which figure should the sales team explain?"
+            "What if the company's share had risen to 21%?",
+            "How would a shrinking market change the signs?",
+            "What if the mix of products also changed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Budgeted sales.** 20% × 50,000 = 10,000 units.\n2. **Market size.** The market grew by 10,000 units, at the budgeted share: 10,000 × 20% × $10 = **$20,000 F**.\n3. **Market share.** At 20%, the actual market would have given 60,000 × 20% = 12,000 units. (11,400 - 12,000) × $10 = **$6,000 U**.\n4. **Check.** $20,000 F less $6,000 U is $14,000 F, and 1,400 extra units × $10 = $14,000.\n\nThe slip is to mix up the bases. Size uses the **budgeted** share (20%, not the 19% achieved), and share uses the **actual** market (60,000, not 50,000). Swap them, and the two no longer add up.",
+          "text": "1. **Budgeted sales.** 20% × 50,000 = 10,000 units.\n2. **Market size variance.** (60,000 - 50,000) × 20% × $10 = **$20,000 F**. It gives the company its usual share of the market's growth.\n3. **Units expected in the actual market.** 20% × 60,000 = 12,000.\n4. **Market share variance.** It sold 11,400, which is 12,000 - 11,400 = 600 fewer: 600 × $10 = **$6,000 U**.\n5. **Check.** $20,000 F - $6,000 U = $14,000 F. The quantity variance is (11,400 - 10,000) × $10 = $14,000 F, so the two agree.\n\nAn easy mistake is to use the wrong base. Pricing size at the 19% share achieved gives 10,000 × 19% × $10 = $19,000. Pricing share on the budgeted market gives 1% × 50,000 × $10 = $5,000. Make both mistakes together, and they still net to $14,000, so the check in step 5 will not catch them. Learn the pairing: size takes the **budgeted** share, and share takes the **actual** market.",
           "followups": [
-            "What if share had risen to 21%?",
-            "Where does the $10 average come from?",
-            "What if the mix of products changed too?"
+            "What if the market had stayed at 50,000 units?",
+            "How is the $10 average margin worked out?",
+            "What if the company had sold 12,600 units?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters.v2",
+          "id": "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters.v4",
           "preset": "card-matters",
-          "text": "A report that stops at \"$14,000 above plan\" ends the discussion. The split keeps it going: this company is being outsold. Its share fell from 20% to 19%, and at 60,000 units each point of share is worth 600 × $10 = $6,000.\n\nThat changes what managers do next. If they think that their own efforts brought the growth, they will keep the same prices, products, and sales force, and be surprised when the market levels off. If they see the 600 lost sales, they can ask while times are good what the competitors are offering that they are not.",
+          "text": "A report that stops at \"$14,000 above plan\" ends the discussion, when it should start one. This company is being outsold, and the market's growth is covering it up.\n\nSuppose Grizzly Inc. has these figures and reads only the total. It credits its own efforts, keeps the same prices and products, and plans for another good year. Then the market stops growing at 60,000 units, and its share slips another two points, to 17%.\n\n- Units sold: 17% × 60,000 = 10,200, down from 11,400\n- Contribution margin lost: 1,200 × $10 = $12,000 a year\n\nThe slide in share was not new. What changed is that the cover was gone. The hiring and the inventory planned for growth are now too large, so costs stay up while margin falls.\n\nAt this market size, each point of share is worth 600 units, or $6,000. That gives management a way to judge a response. Spending $4,000 a year to win back the lost point would pay. Spending $10,000 would not. It could also ask while times are good what competitors are offering that Grizzly is not. Without the split, nobody knows that there is a question.",
           "followups": [
-            "What would the quantity variance be at a 20% share?",
             "Could a price increase explain the lost share?",
-            "What if capacity limited sales to 11,400?"
+            "What if Grizzly could make only 11,400 units?",
+            "Who at Grizzly should explain the $6,000?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -561,8 +572,9 @@
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.market-variances-computation.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.market-variances-computation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters": 2
+        "bar-mix-yield-and-sales-variances.market-variances-computation.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.market-variances-computation.card-matters": 4,
+        "bar-mix-yield-and-sales-variances.market-variances-computation.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "c0669a99df90",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company expected 4,000 customers at $50. By charging $45, it gave each of them $5 they had not asked for: $20,000 gone. In return, 1,000 more customers bought tents. Each of them left $15 after the $30 it costs to make a tent: $15,000 gained.\n\nIt gave up $20,000 to get $15,000, so it is $5,000 worse off. More tents went out the door, and more money came in at the till, but less was left at the end.",
+          "id": "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The cut did not pay, because the margin given up on every tent was more than the margin earned on the extra ones.\n\nA price cut always does two things at once, and each has its own variance:\n\n- **It costs $5 on every tent sold.** That includes the 4,000 tents the company expected to sell anyway at $50. The sales price variance uses all 5,000 units, so it is $25,000 unfavorable.\n- **It may win extra sales.** The 1,000 additional tents are valued at the **budgeted** margin of $20, since the $5 cut on them is already in the price variance. That is $20,000 favorable.\n\nRead either one alone and you get a wrong answer. The price variance would condemn any price cut, and the volume variance would approve any cut that sells more.\n\n**Why revenue misleads.** Revenue rose, but a tent costs $30 to make. The extra revenue has to cover the extra tents' variable cost before it adds anything.\n\n**How much volume is enough?** The new margin is $15 a tent. To match the $80,000 the budget would have earned, the company needs $80,000 ÷ $15 = 5,333.3, so 5,334 tents. That is a third more than planned, for a cut of only 10% in price. The thinner the margin, the more volume a cut has to bring in.\n\nTwo things can still change the verdict. New fixed costs to serve the extra volume would make it worse. Customers who come back later at full price would make it better, though no variance shows that yet.",
           "followups": [
-            "How many tents would have made it worthwhile?",
-            "Why does revenue give the wrong answer?",
-            "What if the cut wins customers who come back?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **What the lower price cost.** ($45 - $50) × 5,000 sold = $25,000 U.\n2. **What the extra volume earned.** Budgeted margin is $50 - $30 = $20, so (5,000 - 4,000) × $20 = $20,000 F.\n3. **Net them.** $25,000 U and $20,000 F leave **$5,000 U**. The cut did not pay.\n4. **Check with totals.** Before: 4,000 × $20 = $80,000. After: 5,000 × $15 = $75,000.\n\nThe slip is to judge by revenue, which rose from $200,000 to $225,000. That $25,000 ignores the 1,000 × $30 = $30,000 it cost to make the extra tents.",
-          "followups": [
-            "What volume would break even at $45?",
-            "What if a tent cost $25 to make?",
-            "What if the cut also added fixed costs?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Price cuts are popular inside a company because the good news arrives first: more orders, more revenue, a busy plant. The loss is spread thinly, $5 at a time, over every customer, and it does not show unless someone sets the two variances side by side.\n\nHere the sales manager could honestly report revenue up 12.5% while the company had $5,000 less to pay its rent. The decision is also hard to undo. Customers get used to $45, and competitors may match it, which takes away the extra volume and leaves only the lower price.",
-          "followups": [
-            "How large can a price cut be before it hurts?",
+            "What if competitors match the lower price?",
             "When does cutting the price make sense?",
-            "Would a price increase have done better?"
+            "How would a price increase be judged?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Budgeted contribution margin.** $50 - $30 = $20 a tent.\n2. **Sales price variance.** ($50 - $45) × 5,000 = $25,000 U. The cut applies to every tent sold.\n3. **Sales volume variance.** (5,000 - 4,000) × $20 = $20,000 F.\n4. **Net them.** $25,000 U - $20,000 F = **$5,000 U**. The cut did not pay off.\n5. **Check with totals.** Budget: 4,000 × $20 = $80,000. Actual: 5,000 × ($45 - $30) = $75,000. The difference is $5,000.\n\nAn easy mistake is to judge by revenue, which rose from $200,000 to 5,000 × $45 = $225,000. That gain of $25,000 leaves out the 1,000 × $30 = $30,000 it cost to make the extra tents.\n\nA quieter mistake is to value the extra tents at the new $15 margin **and** use all 5,000 in step 2. That gives $25,000 - $15,000 = $10,000 U and counts the $5 cut on those 1,000 tents twice.",
+          "followups": [
+            "What if a tent cost only $25 to make?",
+            "What if 6,000 tents had been sold?",
+            "What if the cut had been only $2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Price cuts are popular inside a company because the good news comes first: more orders, a busy plant, and higher revenue. The loss is spread thinly over every customer, and it shows only when the two variances are set side by side.\n\nSuppose Moon Bear Outdoors made this cut. The sales manager reports that revenue is up 12.5% and units are up 25%, and the board extends the $45 price for the whole year. At the same pace each quarter:\n\n- Contribution margin is 4 × $5,000 = $20,000 a year below the budget.\n- If making and shipping 1,000 more tents a quarter needs an extra worker at $12,000 a quarter, fixed cost adds $48,000 more.\n- Operating income falls by $68,000 while the sales charts climb.\n\nThe decision is also hard to undo. Customers get used to $45 and resist a return to $50. Competitors may match the price, which takes away the extra volume and leaves the company with the lower price alone. Then all 4,000 tents earn $15 instead of $20, and the shortfall is $20,000 a quarter.\n\nA test in one region, judged by contribution margin, would have cost far less than finding out this way.",
+          "followups": [
+            "How deep a cut could Moon Bear afford?",
+            "What if the extra buyers return at full price?",
+            "Which other figures should the board have asked for?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-matters": 1
+        "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.price-cut-evaluation.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "65890e838682",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company sold 600 fewer tents and 2,600 more backpacks than planned. A tent leaves $40, and a backpack leaves $10, so it takes four backpacks to replace one tent.\n\nThe missing tents cost $24,000. The extra backpacks brought in $26,000. After all that movement, the company is ahead by just $2,000, even though it sold 2,000 more items than it planned to.",
+          "id": "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The company sold 2,000 more items than planned and gained only $2,000, because the growth was in the product that earns the least.\n\nFor each product, the sales volume variance is the change in units times **that product's** budgeted contribution margin. The totals are then added.\n\n- **Tents:** 600 fewer, each worth $40. That is $24,000 lost.\n- **Backpacks:** 2,600 more, each worth $10. That is $26,000 gained.\n\nOne tent is worth four backpacks. So 600 lost tents take 2,400 backpacks just to break even, and only the last 200 backpacks add anything: 200 × $10 = $2,000.\n\nThis is why each product must be priced on its own. A single average for all units would hide the exchange between them.\n\nThe volume variance is the sum of two others, and in this case they nearly cancel. The **sales quantity variance** measures the 2,000 extra units at the planned mix. The **sales mix variance** measures the move from tents to backpacks. A small volume variance can therefore mean that nothing happened, or that two large things happened in opposite directions. When the products moved by very different amounts, as here, split it before drawing a conclusion.\n\nKeep to budgeted margins throughout. If tents were sold at a lower price than planned, that is a sales price variance. And if the question asks for revenue, use the budgeted prices instead of the margins.",
           "followups": [
-            "How does this split into mix and quantity?",
-            "Why doesn't 20% more volume mean 20% more margin?",
-            "What if tents had been on target?"
+            "How does this $2,000 split into mix and quantity?",
+            "What if tents had been exactly on target?",
+            "What if the question asks for the variance in revenue?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Tents.** (2,400 - 3,000) × $40 = -$24,000, or $24,000 U.\n2. **Backpacks.** (9,600 - 7,000) × $10 = $26,000 F.\n3. **Combine.** $26,000 - $24,000 = **$2,000 F**.\n4. **Check with totals.** Budget: 3,000 × $40 + 7,000 × $10 = $190,000. Sold: 2,400 × $40 + 9,600 × $10 = $192,000.\n\nThe slip is to work with total units: 2,000 extra × the average budgeted margin of $19 = $38,000. That is only the sales **quantity** variance. The volume variance also includes the mix, which here takes back $36,000.",
+          "text": "1. **Tents.** 3,000 - 2,400 = 600 fewer, and 600 × $40 = $24,000 U.\n2. **Backpacks.** 9,600 - 7,000 = 2,600 more, and 2,600 × $10 = $26,000 F.\n3. **Combine.** $26,000 F - $24,000 U = **$2,000 F**.\n4. **Check with totals.** The budget was 3,000 × $40 + 7,000 × $10 = $190,000. The units sold earn 2,400 × $40 + 9,600 × $10 = $192,000. The difference is $2,000.\n\nAn easy mistake is to work with total units. There were 12,000 - 10,000 = 2,000 more, and the budgeted average margin is $190,000 ÷ 10,000 = $19, which gives $38,000 F. That is only the sales **quantity** variance. It assumes that the extra units came in the planned mix. The rest of the volume variance is the mix effect: $38,000 - $2,000 = $36,000 U.\n\nAnother slip is to use a plain average margin of $25 for all items. That gives $50,000, which matches no variance.",
           "followups": [
-            "How do I compute the $36,000 mix variance?",
-            "What if the question asks for it in revenue?",
-            "What if actual prices differed from budget?"
+            "How would I compute the $36,000 directly?",
+            "What if actual prices differed from budget?",
+            "How many backpacks replace one lost tent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-matters.v2",
           "preset": "card-matters",
-          "text": "Packing and shipping 12,000 items instead of 10,000 is real work, and this company did it for $2,000. If handling the extra 2,000 items cost more than that in overtime or freight that the margins do not include, the \"favorable\" variance left it worse off.\n\nThe total also hides the thing to worry about: tents, the product that pays the bills, sold 20% below plan. If backpacks are a passing fashion, next year could have weak tents and no backpack boom to cover for them. Looking at each product shows this; the $2,000 does not.",
+          "text": "A small favorable total can sit on top of a serious problem, and a manager who reads only the total will miss it.\n\nSuppose Moon Bear Outdoors has these results. The report shows \"sales volume variance: $2,000 favorable\", so the meeting moves on. Under that line, tents sold 20% below plan. They were budgeted to bring in $120,000 of the $190,000 of margin, and they brought in $96,000.\n\nTwo things then go wrong:\n\n- **Next year's plan.** Management assumes that sales are healthy. If the backpacks were a passing fashion and drop back to 7,000 while tents stay at 2,400, contribution margin is 2,400 × $40 + 7,000 × $10 = $166,000. That is $24,000 below this year's budget.\n- **This year's costs.** Packing and shipping 12,000 items instead of 10,000 may take overtime that the margins do not include. If that costs more than $2,000, operating income is already down in spite of the \"favorable\" variance.\n\nLenders and owners who were told that volume was fine are surprised by the fall. Looking at each product costs one more line on the report. It would have raised the right question a year earlier: why are fewer people buying tents?",
           "followups": [
-            "What should management ask about tents?",
             "Could customers be buying backpacks instead of tents?",
-            "Which target would have warned them earlier?"
+            "Which sales target would have given an earlier warning?",
+            "How would market data help explain the tents?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-matters": 1
+        "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.volume-variance-two-products.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "96d25afdfb68",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.variance-responsibility.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask who could have done something about it. The buyer picks the supplier and the price, so the price variance is theirs. The production floor decides how carefully material is used, so the quantity variance goes there.\n\nProduction volume is the odd one. It has \"production\" in its name, but the floor makes what it is asked to make. If orders are weak, or the plant was built too big, the people to ask are the ones who bring in orders and the ones who decided on the plant.",
+          "id": "bar-mix-yield-and-sales-variances.variance-responsibility.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Each variance goes to whoever could have influenced its cause. That is why the same factory report can send three lines to three different people.\n\n- **Materials price: purchasing.** Buyers choose the supplier, bargain over the price, pick the quality grade, and decide how much to order at once.\n- **Materials quantity: production.** The plant floor controls waste, spoilage, and how well machines are set up. The variance is priced at **standard**, so a supplier's price increase cannot leak into production's result.\n- **Production volume: sales and senior management.** The name misleads. This variance shows how far output fell below or rose above the level assumed in the fixed overhead rate. The floor makes what it is told to make. Weak orders are a matter for sales, and a plant that is too large is a matter for whoever planned it.\n\nThese are starting points, not fixed rules, and the facts can change them. If purchasing bought poor material, the extra scrap belongs to purchasing. If production needed a rush order, the express price belongs to production. If machines broke down because the floor neglected them, part of the lost volume is its own doing.\n\nOn the exam, \"who is most likely responsible\" wants the usual owner. If the question gives a cause, follow the cause instead. A trap to watch for is to charge the production volume variance to the production manager because of its name.",
           "followups": [
-            "Who answers for labor variances?",
-            "What if a machine breakdown cut production?",
-            "Can two departments share one variance?"
+            "Who answers for labor rate and efficiency variances?",
+            "Who answers for sales price and mix variances?",
+            "What if nobody inside the company could control the cause?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.variance-responsibility.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.variance-responsibility.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' June report shows three unfavorable variances: $900 for materials price, $600 for materials quantity, and $4,000 for production volume, after a large customer canceled its order.\n\nThe production manager is called in to explain $5,500. Sorted by who had control, it looks different. Purchasing agreed to the price: $900. Production used too much material: $600. The lost order is a matter for sales and senior management: $4,000.\n\nSo the production manager answers for **$600**, about a ninth of what was put to them.",
+          "text": "Panda Industries' June report shows three unfavorable variances after a large customer canceled its order: $900 for materials price, $600 for materials quantity, and $4,000 for production volume. The production manager is called in to explain all $5,500.\n\nSort them by who had control:\n\n1. **Materials price, $900: purchasing.** It agreed to the supplier's price.\n2. **Materials quantity, $600: production.** The floor used more material than the output allowed.\n3. **Production volume, $4,000: sales and senior management.** The order was canceled, so there was less to make.\n\nThe production manager answers for **$600**, about a ninth of what was put to them.\n\n**Change one fact.** The customer canceled because production had delivered its last three orders late. Now the lost volume traces back to production's scheduling, and much of the $4,000 belongs there too. The variance is the same number. Its cause is different, and responsibility follows the cause.",
           "followups": [
-            "What if production had delivered late and lost the customer?",
-            "Who would answer for a sales price variance?",
-            "What if poor material caused the extra usage?"
+            "What if poor material caused the extra usage?",
+            "What if purchasing bought early for a discount?",
+            "How would Panda find out why the customer left?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.variance-responsibility.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.variance-responsibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "Hold people to numbers they cannot move, and they learn to defend themselves instead of improving anything. A production manager charged with the volume variance has one way to fix it: make more, ordered or not. The report improves, and the warehouse fills with goods that may never sell.\n\nMeanwhile, whoever could have acted hears nothing. If purchasing is never asked about a price variance, nobody looks for a better supplier. Sending each variance to the right desk is what turns a report into a change.",
+          "text": "A variance changes something only if it reaches a person who can act on it. Sent to the wrong desk, it does nothing about the cause and teaches people to protect themselves.\n\nSuppose Sloth Bear Co. charges its production manager with the $30,000 unfavorable production volume variance from a slow quarter. The manager cannot bring in orders. The one thing within reach is to make more units, sold or not.\n\n- The next quarter, output goes back up, and the variance disappears.\n- The unsold units go into the warehouse, with cash tied up in them.\n- Under absorption costing, part of the fixed overhead goes into inventory instead of cost of goods sold, so reported income rises.\n\nThe report looks better and the business is worse. When the goods cannot be sold, they are written down, and income falls after all. Lenders who trusted the rising income and inventory were misled by a bonus rule.\n\nMeanwhile, sales never heard about the $30,000, so nobody asked why demand fell. The same thing happens on a smaller scale when purchasing is not asked about a price variance: no one looks for a better supplier, and next month's variance is the same.",
           "followups": [
-            "How do I handle a variance nobody controls?",
-            "What usually causes a materials price variance?",
-            "Should bonuses depend on single variances?"
+            "How can Sloth Bear judge its plant manager fairly?",
+            "Should a bonus depend on a single variance?",
+            "How do linked variances complicate responsibility?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.variance-responsibility.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.variance-responsibility.card-example": 1,
-        "bar-mix-yield-and-sales-variances.variance-responsibility.card-matters": 1
+        "bar-mix-yield-and-sales-variances.variance-responsibility.card-example": 2,
+        "bar-mix-yield-and-sales-variances.variance-responsibility.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.variance-responsibility.card-detail": 2
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "834ec0668ecb",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Purchasing signed the order and paid the high price, so the variance shows up on its report. But it had no real choice. Production needed the material at once, and speed costs extra.\n\nThe one who could have avoided it is whoever let the material run out or changed the schedule too late. So the cost goes to production. Where a variance appears tells you who handled the paperwork; who controlled the cause tells you who should answer for it.",
+          "id": "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Production owns the variance because it created the need for speed, and speed is what cost extra. Purchasing only carried out the request.\n\nA materials price variance normally belongs to purchasing, since buyers choose the supplier and bargain over the price. That reasoning depends on their having a choice. When the material is needed tomorrow, they do not. The rest of the market, the lower price, and the slower delivery are all out of reach.\n\nSo the test is not whose name is on the purchase order. Ask three questions:\n\n- **What caused the extra cost?** Here, it was express delivery, not a higher market price or a poor bargain.\n- **Who could have prevented it?** Whoever planned the schedule and let the material run out.\n- **Did the other department have any real choice?** Purchasing did not.\n\nThe answer follows the facts. If a customer's sudden order caused the rush, sales may have accepted it knowing the cost, and the extra price should be weighed against the profit on that order. If purchasing ignored a request made in good time, the variance is purchasing's after all.\n\nThe same idea runs through the whole topic. Poor material bought by purchasing can cause a quantity variance that shows up in production. Where a variance **appears** tells you who handled the transaction. Who **controlled the cause** tells you who should explain it.\n\nOn the exam, a question about a rush order is testing whether you will answer \"purchasing\" from habit.",
           "followups": [
             "What if a customer's sudden order caused the rush?",
-            "How would the company record this fairly?",
-            "What if purchasing had ignored an earlier request?"
+            "Which variances does purchasing usually answer for?",
+            "How could the two departments prevent this together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s production scheduler forgets to ask for varnish until the day it runs out. Purchasing finds 300 gallons for next-day delivery at $24. The standard is $20, and normal delivery takes a week.\n\nThe materials price variance is 300 × ($24 - $20) = **$1,200 U**, and it is charged to production.\n\nChange one fact: production asked in good time, and the supplier raised its price to $24 for everyone. Now the variance belongs to purchasing, which could look for another supplier. If the whole market has moved, the standard itself needs updating.",
+          "text": "Bear Co.'s production scheduler forgets to ask for varnish until the day it runs out. Purchasing finds 300 gallons for next-day delivery at $24. The standard price is $20, and normal delivery takes a week.\n\n1. **Measure the variance.** 300 × ($24 - $20) = **$1,200 U**, a materials price variance.\n2. **Find the cause.** The extra $4 is for next-day delivery. The ordinary price has not changed.\n3. **Find who controlled it.** A request one week earlier would have cost $20 a gallon. The scheduler could have made it, and purchasing could not.\n4. **Charge it to production.**\n\n**Change one fact.** Production asked in good time, but the supplier has raised its price to $24 for everyone. The variance is still $1,200 U, and now it is purchasing's to explain. Buyers can look for another supplier or bargain. If the whole market has moved to $24 and is staying there, nobody overspent, and the standard should be updated.",
           "followups": [
-            "What if the varnish ran out because of high waste?",
-            "How often should price standards be reviewed?",
-            "Would the quantity variance change here?"
+            "What if high waste made the varnish run out?",
+            "Would the materials quantity variance change here?",
+            "How often should Bear review its price standards?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "If purchasing takes the blame, two bad habits grow. Production goes on planning poorly, because its last-minute requests cost it nothing. And purchasing, tired of failing for other people's emergencies, starts to refuse rush orders or to hoard stock just in case, which ties up cash and storage.\n\nCharging the extra cost to the department that caused the rush puts a price on poor planning, in front of the people who can plan better. The next schedule tends to go out on time.",
+          "text": "Charging the variance to the wrong department removes the only pressure that would stop it from happening again.\n\nSuppose Grizzly Inc. charges every rush premium to purchasing. Production makes about two rush requests a month, at $1,500 each, or 24 × $1,500 = $36,000 a year.\n\n- **Production** sees no cost on its own report, so its planning does not improve.\n- **Purchasing** is marked down for prices it could not avoid. To protect itself, it starts to keep $200,000 of extra stock \"just in case\". At a 10% cost of holding it, that is another $20,000 a year.\n- **The company** now pays $56,000 a year for a scheduling problem. Cost of goods sold and holding costs are higher, cash is tied up, and nobody is working on the cause.\n\nCharged to production, the $1,500 appears each time beside the name of the person who can prevent it. Ordering a week earlier costs nothing, so the requests soon become rare.\n\nIt also makes the reports worth reading. When managers see that they are held to what they control, they spend their time fixing causes. When they are not, they spend it arguing about whose variance it is.",
           "followups": [
-            "How can a company track what caused each variance?",
             "When is paying express prices the right decision?",
+            "How can a company record what caused each variance?",
             "What other variances get charged to the wrong department?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-example": 1,
-        "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-matters": 1
+        "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-example": 2,
+        "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.rush-order-responsibility.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "8070845afd5b",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Buy the cheapest paint, and you may need three coats instead of two and a whole extra day. The can was a bargain; the wall was not.\n\nIn a factory the same thing happens across departments. Purchasing pays less, and its report turns green. Then the plant throws away more of the poor material, and the crew spends longer working around it, so two other reports turn red. One decision made all three numbers. Reading any of them alone gives the wrong answer about whether it was a good one.",
+          "id": "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One decision, buying cheaper material, sets off a chain of variances in different departments. Follow the material through the plant:\n\n1. **At purchase, the price variance is favorable.** The company pays less per unit than standard. Purchasing's report looks good.\n2. **On the machines, the quantity variance is unfavorable.** Poor material breaks, splits, or fails inspection. More of it is used to get the same good output.\n3. **At the workbench, the labor efficiency variance is unfavorable.** Workers slow down, sort out bad pieces, and redo work.\n4. **In overhead, variable overhead efficiency may turn unfavorable too.** If overhead is applied on labor hours, each extra hour brings power and supplies with it.\n\nThe labor **rate** variance is not part of the chain. Poor material does not change what the crew is paid per hour.\n\nBecause the variances share one cause, they should be added together before anyone is judged. A favorable total means that the bargain was real, even after the scrap. An unfavorable one means that the company lost money on it. The direction is not fixed: material that is slightly cheaper and nearly as good may well pay off.\n\nThen charge the net result to the decision. The extra scrap is reported by production, but purchasing caused it, unless production asked for the cheaper grade.\n\nOn the exam, one pattern to expect is a favorable price variance beside an unfavorable quantity variance, with a manager who wants credit for the first. The answer is to evaluate them together.",
           "followups": [
-            "Would variable overhead be affected too?",
             "What if the cheap material causes no extra scrap?",
-            "How do I add the variances together?"
+            "How does a cheaper crew set off a similar chain?",
+            "Could customers' returns be part of the chain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. switches to cheaper lumber, $7 a board instead of the standard $8. It buys and uses 5,000 boards where 4,600 are allowed, and splitting boards cost the crew 150 extra hours at $20.\n\n- Materials price: 5,000 × $1 = $5,000 F\n- Materials quantity: 400 × $8 = $3,200 U\n- Labor efficiency: 150 × $20 = $3,000 U\n\nNet: $6,200 U less $5,000 F = **$1,200 unfavorable**. The bargain lumber cost Grizzly money, even before counting any variable overhead that went with the extra hours.",
+          "text": "Grizzly Inc. switches to lumber at $7 a board instead of the standard $8. It buys and uses 5,000 boards where 4,600 are allowed for the output. Splitting boards also cost the crew 150 extra hours at a standard $20.\n\n1. **Materials price:** 5,000 × ($8 - $7) = $5,000 F.\n2. **Materials quantity:** (5,000 - 4,600) × $8 = $3,200 U.\n3. **Labor efficiency:** 150 × $20 = $3,000 U.\n4. **Net:** $3,200 + $3,000 - $5,000 = **$1,200 unfavorable**.\n\nThe bargain lumber cost Grizzly money, even before any variable overhead that went with the extra hours.\n\n**Change one fact.** The boards split less, so 4,700 are bought and used, and the extra time is 30 hours. Price is 4,700 × $1 = $4,700 F, quantity is 100 × $8 = $800 U, and labor is 30 × $20 = $600 U. The net is $4,700 - $1,400 = $3,300 favorable, and the cheaper lumber was a good decision.",
           "followups": [
-            "How cheap would the lumber have to be to pay off?",
-            "What if only 4,700 boards had been used?",
-            "Who should make the decision next time?"
+            "What price would make the first case break even?",
+            "Who should decide which lumber to buy next time?",
+            "What if overhead is applied at $6 a labor hour?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-matters.v2",
           "preset": "card-matters",
-          "text": "No single manager sees the whole chain. Purchasing sees a saving and perhaps a bonus. The plant supervisor sees scrap and a slow crew and is told to do better. So the cheap material is ordered again, the person who chose it is rewarded, and the people who struggled with it are criticized.\n\nThe company pays each time, and some of the cost reaches customers as goods that do not last. Looking at the three variances as one decision is the only way to see that the \"saving\" is a loss.",
+          "text": "No single manager sees the whole chain, so each one can act sensibly on their own report while the company loses money.\n\nSuppose Kodiak Co. buys low-grade resin all year. Its monthly variances are $10,000 favorable for price, $7,000 unfavorable for quantity, and $5,000 unfavorable for labor efficiency. The net is $12,000 - $10,000 = $2,000 unfavorable, or $24,000 a year.\n\nRead one at a time, the reports lead to this:\n\n- Purchasing earns a bonus for the $120,000 \"saved\" and orders the same resin again.\n- The production supervisor is told to cut waste and speed up the crew. The resin makes that impossible, and a good supervisor may leave.\n- The bonus adds to the $24,000 loss, and next year is planned on the same terms.\n\nPretax income is lower by the whole amount, and gross profit weakens for reasons the reports do not explain. Some of the cost reaches customers as goods that do not last. That comes back as returns and warranty claims, in another account and a later period.\n\nAdding three lines from the same report would have shown the loss in the first month, when changing the supplier was still easy.",
           "followups": [
             "How can purchasing be judged more fairly?",
             "Would quality specifications prevent this?",
-            "What other decisions set off linked variances?"
+            "Which other decisions set off linked variances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-example": 1,
-        "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-matters": 1
+        "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-example": 2,
+        "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.low-grade-materials-chain.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "eaaaa95ce8a6",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.favorable-but-bad.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Skip the dentist for two years, and your budget looks wonderful, for two years. \"Favorable\" says only that less was spent than planned. It does not say why, or what it will cost later.\n\nSome savings are real: a better supplier, a smarter method. Others are borrowed from the future or from another department. Cheap material becomes scrap, skipped maintenance becomes a breakdown, and rushed work comes back as returns. So a good-looking number deserves the same question as a bad one: what did we do to get this?",
+          "id": "bar-mix-yield-and-sales-variances.favorable-but-bad.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"Favorable\" means only that a cost came in below standard, or that a sales figure came in above budget. It says nothing about why, or about what comes next.\n\nThe three examples share a pattern. The saving is counted now, in one place, and the cost comes later or somewhere else.\n\n- **Materials price.** Lower-grade material turns into scrap and slow work, which show up as production's variances. Buying far ahead for a discount fills the warehouse, and the cost of carrying that stock does not appear in the price variance at all.\n- **Fixed overhead spending.** Skipped maintenance and canceled training save money at once. The breakdowns and mistakes arrive months later.\n- **Labor efficiency.** Rushed work takes fewer hours. Returns and warranty claims come back in a different account, often in another period.\n\nTwo sales and output variances follow the same logic. A favorable **production volume** variance can come from making goods nobody has ordered. A favorable **sales price** variance can come with a larger loss of volume, because the higher price drove customers away.\n\nSome favorable variances are truly good: a better supplier, a smarter method, a crew that has learned the job. So the point is not to distrust every one of them. Ask what was done to get the number, and who will pay for it later.\n\nIn exam questions, look for the second effect in the facts. A favorable variance described beside late deliveries, returns, or a full warehouse is a warning sign.",
           "followups": [
-            "Can a favorable volume variance be bad news?",
             "How do I tell a real saving from a borrowed one?",
+            "Why does overproduction raise reported income?",
             "Should large favorable variances be investigated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.favorable-but-bad.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.favorable-but-bad.card-example.v2",
           "preset": "card-example",
-          "text": "In June, Cub Co.'s plant manager skips the yearly service of a press, budgeted at $8,000. June's fixed overhead spending variance is **$8,000 favorable**, and the manager is praised for discipline.\n\nIn September the press fails. Repairs cost $15,000, and three days of production are lost. September's report is full of unfavorable variances, and nothing on it mentions June.\n\nOver the two months Cub is at least $7,000 worse off, before counting late orders. Each report was arithmetically right. Neither one told the story.",
+          "text": "In June, Koala Co.'s plant manager skips the yearly service of a press, budgeted at $8,000 in fixed overhead. Everything else is on budget.\n\n1. **June's report.** The fixed overhead spending variance is **$8,000 favorable**, and the manager is praised for discipline.\n2. **September.** The press fails. Repairs cost $15,000, and three days of production are lost.\n3. **September's report.** Fixed overhead spending is $15,000 unfavorable, and production volume is unfavorable too. Nothing on it mentions June.\n4. **Both months together.** $15,000 - $8,000 = $7,000 worse off, before counting any late orders.\n\nEach report was arithmetically right, and neither one told the story.\n\n**Change one fact.** The manager saves the $8,000 by finding another firm that does the same service for less, or by moving to a sensor that shows when service is needed. The press gets the care it needs, and nothing fails in September. The variance is the same $8,000, and this time it is good news.",
           "followups": [
             "How could June's report have raised a warning?",
-            "What if the press had not failed?",
-            "Which other costs are easy to postpone?"
+            "Which other costs are easy to postpone?",
+            "What if the press had not failed until next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.favorable-but-bad.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.favorable-but-bad.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that rewards every favorable variance is paying people to cut corners. The manager who cancels training looks better than the one who keeps it, and is often promoted before the results arrive, so the bill lands on a successor.\n\nCustomers and owners pay the rest. Rushed work shows up as returns and warranty claims, in a different account and a later month, and by then no one connects it to the fine efficiency number. Asking what lies behind good news costs a conversation. Finding out later costs much more.",
+          "text": "A company that rewards every favorable variance is paying its managers to move costs out of sight.\n\nSuppose Panda Industries pays plant managers 10% of their favorable spending variances. One of them cancels $60,000 of training for new operators and collects a $6,000 bonus. For two quarters, the plant looks like the best in the company.\n\nThen the untrained operators' work reaches customers. Returns and warranty claims come to $95,000 over the following year, charged to an account that the plant manager does not answer for.\n\n- The company is $95,000 - $60,000 = $35,000 worse off, plus the $6,000 bonus.\n- Income looks better than it should in the year of the \"saving\", and the next year takes the loss.\n- The manager may have been promoted by then, so a successor explains the bad year.\n\nOwners read the first year's results as skill and may copy the method in other plants. Buyers of the goods pay as well, with products that fail.\n\nAsking \"how did you save this?\" would have taken one conversation in the first month. Large favorable variances deserve the question as much as unfavorable ones do.",
           "followups": [
-            "How can a bonus plan discourage this?",
-            "Which measures should be read beside variances?",
+            "How could Panda's bonus plan discourage this?",
+            "Which measures should be read beside spending variances?",
             "Is buying ahead for a discount ever wise?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.favorable-but-bad.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.favorable-but-bad.card-example": 1,
-        "bar-mix-yield-and-sales-variances.favorable-but-bad.card-matters": 1
+        "bar-mix-yield-and-sales-variances.favorable-but-bad.card-example": 2,
+        "bar-mix-yield-and-sales-variances.favorable-but-bad.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.favorable-but-bad.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "5bca72cb3720",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.when-to-investigate.card-plain.v1",
-          "preset": "card-plain",
-          "text": "No budget is ever hit exactly, so chasing every difference would use up more time than it saves. The point is to pick out the few that mean something.\n\nIs it big enough to matter? Does it keep happening, or creep the same way each month, like a slow leak? Could anyone here do something about it? And would fixing it be worth more than the time spent finding the cause? A single small miss that no one could prevent fails nearly every test. A small leak that never stops may pass them all.",
+          "id": "bar-mix-yield-and-sales-variances.when-to-investigate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Actual results never match a standard exactly, so most variances are ordinary noise. The four features pick out the few that mean something, a practice called **management by exception**.\n\n1. **Material, in two ways.** A 40% overrun on a $50 supply item is not worth an hour, and 0.5% on a $4,000,000 material is $20,000. Setting both a percentage and a dollar limit catches what either one alone would miss.\n2. **Recurring or trending.** Random variances change sign from month to month. A small one that is always unfavorable, or grows a little each time, has a cause that is still at work.\n3. **Controllable.** An investigation is useful only if somebody can act on what it finds. A market-wide price increase calls for a new standard, not an inquiry.\n4. **Worth more than it costs.** Finding the cause takes time and money whether or not there is a problem. Compare the cost with the chance of a real problem times the net saving from fixing it.\n\nThe features work together. A large variance that nobody can control may need no inquiry, and a small one that keeps coming back may need one.\n\nSome companies set statistical control limits around a variance's normal range and look only at what falls outside.\n\nFavorable variances count because they carry news as well. The standard may be out of date, someone may be cutting corners, or a plant may have found a method that others could copy. The exam trap is a choice that investigates only unfavorable variances, or every variance.",
           "followups": [
-            "How do I weigh the cost against the benefit?",
-            "What are statistical control limits?",
-            "Why look into a favorable variance?"
+            "How do I compute the break-even chance of a problem?",
+            "Who should set the percentage and dollar limits?",
+            "What does an outdated standard do to variances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.when-to-investigate.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.when-to-investigate.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. looks at three variances for the month:\n\n- Cream usage is $300 over, half a percent, for the first time this year. **Leave it.** It is small and has no pattern.\n- Sugar usage is 2% over, for the sixth month in a row, and slightly worse each time. **Investigate.** No single month is large, but something is drifting, perhaps a scale.\n- The price of milk is $9,000 over because the whole market rose. It is the biggest of the three, but the plant cannot control it. **Update the standard** instead of looking for someone to blame.",
+          "text": "Polar Inc. looks at three unfavorable variances for the month. It investigates anything above 3% of standard and $2,000, or any clear trend.\n\n1. **Cream usage: $300, or 0.5%, for the first time this year.** Small on both measures, with no pattern. **Leave it.**\n2. **Sugar usage: 2%, or $900, for the sixth month in a row, and a little worse each time.** It is under both limits, but something is drifting, perhaps a scale. **Investigate.**\n3. **Milk price: 6%, or $9,000, because the whole market rose.** It is the largest of the three, but Polar cannot control it. **Update the standard** instead.\n\nFor the sugar, check cost against benefit. Testing the scale costs $400. If there is a 60% chance that it is faulty and fixing it saves $5,000 over the year, the expected benefit is 60% × $5,000 = $3,000, well above $400.\n\n**Change one fact.** The milk price rose only at Polar's supplier, while others kept theirs. Now it is controllable, and it goes to the top of the list.",
           "followups": [
             "What would make the cream variance worth a look?",
-            "What threshold should Polar set?",
-            "What if checking the scale cost $3,000?"
+            "What if testing the scale cost $4,000?",
+            "What if sugar usage had been favorable for six months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.when-to-investigate.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.when-to-investigate.card-matters.v2",
           "preset": "card-matters",
-          "text": "Managers' time is what a variance report spends. If every line needs an explanation, people write quick excuses for all of them, and the one that matters gets the same two sentences as the rest.\n\nLooking only at size is risky as well. A crew's waste that grows a little each month never crosses the limit, and a year later the company has paid for it twelve times. And if only bad news is studied, no one notices a large favorable variance that means the standard is out of date, or a good idea that other plants could copy.",
+          "text": "Managers' time is limited, and a rule for spending it keeps the important variance from being lost among the rest.\n\nSuppose Bear Co. has forty variances a month and asks for a written explanation of each. Supervisors write two quick sentences for all of them. One line is a crew's material waste: $1,000 unfavorable in January and $200 more each month. It gets the same two sentences as the others.\n\nBy December, it is running at $3,200 a month. The total for the year is 12 × ($1,000 + $3,200) ÷ 2 = $25,200. The cause was a worn cutting guide that costs $500 to replace. Cost of goods sold is $25,200 too high, and the money cannot be recovered.\n\nA rule based on size alone fails here as well. With a $5,000 limit, this variance never appears on anyone's list. The trend is what gives it away, and it was plain by April.\n\nThe other extreme is just as costly. Sending an engineer to study every $300 difference uses up more in salary than it could save, and people begin to hide small problems to avoid the questions. The four features put the effort where it can change a result.",
           "followups": [
-            "How do I find the break-even chance of a problem?",
-            "Who should set the thresholds?",
-            "How do attainable standards help here?"
+            "How would control limits have caught Bear's trend?",
+            "Why would people hide small variances?",
+            "Which of the four features matters most for one-time events?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.when-to-investigate.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.when-to-investigate.card-example": 1,
-        "bar-mix-yield-and-sales-variances.when-to-investigate.card-matters": 1
+        "bar-mix-yield-and-sales-variances.when-to-investigate.card-example": 2,
+        "bar-mix-yield-and-sales-variances.when-to-investigate.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.when-to-investigate.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "17171927629e",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The new crew costs $2 less an hour, and over 1,100 hours that saves $2,200. But it took 100 hours longer than the job should. Those hours cost $2,000 at the normal wage, and they also kept the lights and machines running, another $500.\n\nSo the company saved $2,200 and spent $2,500 to do it. The crew was a bargain by the hour and slightly expensive by the job.",
+          "id": "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The crew was cheaper by the hour and dearer by the job. Its lower wage saved $2,200, and its slower pace cost $2,500.\n\n**Rate and efficiency pull apart.** The rate variance uses the 1,100 hours actually worked, because the $2 was saved on every one. The efficiency variance uses the **standard** wage of $20, not the crew's $18, so that it measures time alone. Those are the usual labor formulas. The skill here is to see that one decision caused both.\n\n**Why overhead belongs in the answer.** Variable overhead is applied at $5 for each labor hour, because power, supplies, and similar costs follow the hours worked. When the crew takes 100 more hours, that cost follows. It is part of the price of being slow, even though it never appears on a payroll report.\n\n**What does not belong.** Fixed overhead does not rise because a crew is slow, so leave it out. Leave out the variable overhead **spending** variance too, since it concerns what was paid for power and supplies, not the crew.\n\nThis is a net effect against standard for the period. A new crew usually gets faster, so $300 unfavorable is a reason to watch the hours, not proof that hiring it was a mistake. Scrap from inexperienced work, if there is any, would add a materials quantity variance to the same decision.\n\nAn exam choice of \"$200 favorable\" is almost certain to be there. It is what you get from the labor variances alone.",
           "followups": [
-            "How much faster must the crew get to break even?",
-            "Would training change the decision?",
-            "What other costs might a slow crew add?"
+            "How fast must the crew work to break even?",
+            "What other costs might a slow crew add?",
+            "Who should answer for these three variances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-steps.v1",
+          "id": "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **What the lower wage saved.** 1,100 hours × ($18 - $20) = $2,200 F.\n2. **What the extra hours cost in wages.** (1,100 - 1,000) × $20 = $2,000 U.\n3. **What they cost in overhead.** 100 hours × $5 = $500 U.\n4. **Net them.** $2,000 + $500 - $2,200 = **$300 U**.\n\nA check on the labor part: actual wages are 1,100 × $18 = $19,800 against a standard of $20,000, or $200 F.\n\nThe slip is to stop at that $200 and declare the crew a success. Variable overhead follows labor hours, so the 100 extra hours bring $500 with them.",
+          "text": "1. **Saving from the lower wage.** 1,100 hours × ($20 - $18) = $2,200 F. It applies to every hour worked.\n2. **Extra hours.** 1,100 - 1,000 = 100 hours beyond what the output allowed.\n3. **Their cost in wages, at standard.** 100 × $20 = $2,000 U.\n4. **Their cost in variable overhead.** 100 × $5 = $500 U.\n5. **Net effect.** $2,000 + $500 - $2,200 = **$300 U**.\n6. **Check with totals.** The standard cost of the job is 1,000 × ($20 + $5) = $25,000. With overhead at its standard rate, the crew cost 1,100 × ($18 + $5) = $25,300. The difference is $300.\n\nAn easy mistake is to stop at labor: actual wages of 1,100 × $18 = $19,800 against $20,000 gives $200 favorable, and the crew looks like a success. Another is to price the extra hours at $18. That gives $1,800 of efficiency and a net of $2,300 - $2,200 = $100 U, and leaves $200 of the crew's cost unexplained.",
           "followups": [
             "What if the crew had taken 1,060 hours?",
-            "Would fixed overhead change with the extra hours?",
-            "What if the wage were $17 an hour?"
+            "What if the wage had been $17 an hour?",
+            "What if overhead followed machine hours instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-matters.v2",
           "preset": "card-matters",
-          "text": "On the payroll report this decision looks right: $200 under standard. A manager reading only that would hire the same way for the next contract and lose a little on each job without knowing.\n\nThe full figure also asks a better question than \"cheap or not?\" The $300 is small, and a new crew usually gets faster. With some training, the 100 extra hours may shrink, and the lower wage could begin to pay. If the hours do not come down in a few months, the company knows what the arrangement costs it.",
+          "text": "A payroll report would show this crew $200 under standard, and a manager who reads only that will hire the same way again.\n\nSuppose Bear Co. uses such crews on 40 similar jobs a year. Each one costs $300 more than standard, so the year's loss is 40 × $300 = $12,000. The payroll figures claim a saving of 40 × $200 = $8,000. The gap between the two, $20,000, sits in variable overhead, where it looks like a power bill that has crept up. Someone may be sent to find out why the plant uses so much electricity.\n\nPretax income is $12,000 lower, bids based on the \"cheaper\" crew are too low, and Bear wins work that earns less than it expects.\n\nThe full figure also asks a better question than \"cheap or not?\" At $23 an hour for wages and overhead, the crew matches the $25,000 standard if it finishes in about 1,087 hours. It needs to save only 13 hours, and a short training course might do that. Below 1,087, the lower wage starts to pay. Without the overhead in the sum, nobody at Bear would know that there was a target to reach.",
           "followups": [
-            "How would scrap or rework change the result?",
-            "Who is responsible for each of these variances?",
-            "How does this compare with buying cheap materials?"
+            "How much could Bear afford to spend on training?",
+            "How is this like buying cheap materials?",
+            "When should Bear go back to its experienced crew?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-steps": 1,
-        "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-matters": 1
+        "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-steps": 3,
+        "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.cheaper-crew-net-effect.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "eb2619615a9e",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Fixed overhead can be left uncovered in two very different ways. Either the bills were higher than planned, or there was too little output to spread them over.\n\nThe first is about **money spent**, so you compare the bills with the budget. The second is about **use of the plant**, so you compare the budget with what was charged to the units made. After a drop in demand, it is usually the second. The rent did not go up; there were just fewer products to share it.",
+          "id": "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Underapplied means only that the overhead charged to products was less than the overhead incurred. Two unrelated things can cause that, and each has its own variance.\n\n**Too much was spent.** The spending variance compares actual fixed overhead with the budget. Output plays no part in it, because fixed costs are not expected to change with output. If rent, salaries, or insurance came in above plan, it shows up here, and it goes to the managers who commit those costs.\n\n**Too little was made.** Fixed overhead is charged to products at a rate based on a planned level of activity. When output falls below that level, fewer hours carry the cost, and some of it is left over. The volume variance measures that part:\n\n(planned hours - standard hours allowed for actual output) × fixed overhead rate\n\nNo extra money was spent. The bills were the same, with fewer products to share them. So the question goes to those who bring in orders and those who decided how much capacity to have.\n\nThe two add up to the whole underapplied or overapplied amount. They can have opposite signs, so overhead may be underapplied even when the plant spent less than its budget.\n\nTwo cautions for the exam. Use **standard** hours allowed for the output, not the hours worked, in the volume variance. And do not call an unfavorable volume variance \"overspending\" or \"extra cash paid\". It is the cost of capacity that was not used.\n\nA question that opens with a drop in demand is pointing you to volume.",
           "followups": [
-            "How do I compute the production volume variance?",
-            "What if both happened at once?",
-            "Who should be asked about idle capacity?"
+            "What if both causes happened in the same quarter?",
+            "What happens when output is above the planned level?",
+            "How is variable overhead different here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. budgets $50,000 of fixed overhead for 10,000 machine hours, or $5 an hour. Orders fall, and its output allows only 8,000 hours. It spends $49,500.\n\nOverhead applied is 8,000 × $5 = $40,000, so $9,500 is underapplied. Why?\n\n- **Spending:** $49,500 - $50,000 = **$500 F**\n- **Production volume:** (10,000 - 8,000) × $5 = **$10,000 U**\n\nThe plant manager spent **less** than the budget, and overhead was still underapplied. All of the shortfall, and a little more, comes from hours that were never used.",
+          "text": "Bear Co. budgets $50,000 of fixed overhead for 10,000 machine hours, a rate of $5 an hour. Orders fall, and its output allows only 8,000 hours. It spends $49,500.\n\n1. **Overhead applied:** 8,000 × $5 = $40,000.\n2. **Underapplied:** $49,500 - $40,000 = $9,500.\n3. **Spending variance:** $50,000 budgeted - $49,500 spent = **$500 F**.\n4. **Production volume variance:** (10,000 - 8,000) × $5 = **$10,000 U**.\n5. **Check:** $10,000 U - $500 F = $9,500 underapplied.\n\nThe plant manager spent **less** than the budget, and overhead was still underapplied. The whole shortfall comes from hours that were never used.\n\n**Change one fact.** Orders hold up, output allows all 10,000 hours, and Bear spends $59,500. Overhead applied is $50,000, so $9,500 is underapplied, the same as before. Now the volume variance is zero, and the spending variance is $59,500 - $50,000 = $9,500 U. This time, the plant manager does have something to explain.",
           "followups": [
-            "What should Bear Co. ask its sales team?",
-            "What if output had stayed at 10,000 hours?",
+            "What should Bear ask its sales team?",
+            "What if output had allowed 11,000 hours?",
             "How is the $9,500 closed at year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-matters.v2",
           "preset": "card-matters",
-          "text": "A drop in orders is a bad moment to blame the wrong person. If the shortfall is read as overspending, the plant manager is told to cut costs that were under control. Skilled people leave, maintenance is put off, and when orders return, the plant is not ready.\n\nMeanwhile, nobody deals with the real question of why demand fell and what to do with the empty hours. The company might find other work for the plant, or accept that it is too large. Choosing the right variance decides which of these conversations takes place.",
+          "text": "A drop in orders is a bad time to blame the wrong person, and an underapplied balance invites exactly that.\n\nSuppose Kodiak Co.'s fixed overhead is $80,000 underapplied after a weak quarter. The CFO reads that as overspending and orders the plant to cut $80,000. The spending variance was only $2,000 unfavorable. The other $78,000 was idle capacity.\n\n- The plant manager cannot find $80,000 of waste, because it is not there. Maintenance is put off, and four skilled workers are let go.\n- Nobody asks why demand fell, or whether the empty hours could be used for other work.\n- When orders return, machines break down, and new workers have to be trained. Deliveries run late, and customers who had come back leave again.\n\nIncome is hurt twice: first by the lost sales, and then by a cure for a problem that Kodiak did not have.\n\nOutsiders can be misled as well. A lender told that \"the plant overspent\" expects next quarter to be better once costs are cut. A lender told that the plant is running well below capacity will ask about the market, which is where the risk really is.",
           "followups": [
             "When does cutting fixed costs make sense?",
-            "How does practical capacity show idle space better?",
-            "Can variable overhead be underapplied for similar reasons?"
+            "How might Kodiak use its empty hours?",
+            "Which other variances depend on demand?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-example": 1,
-        "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-matters": 1
+        "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-example": 2,
+        "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.choosing-overhead-variance.card-detail": 1
       }
     },
     {
@@ -993,46 +1014,47 @@
       "hash": "6e4ef7579e9e",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The team sold as many units as it promised, at the prices it promised, and profit still fell short. So the count was right and the prices were right. All that is left is **which** products were sold.\n\nCustomers, or the sales team, leaned toward items that leave less after their costs. A theater can sell every ticket it planned to, at the listed prices, and still come up short if most of them were for the balcony. The sales mix variance is the one that measures the difference.",
+          "id": "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only the mix is left, once the other explanations are ruled out one by one. A shortfall in contribution margin can come from four places:\n\n- **Prices.** They were on budget, so the sales price variance is zero.\n- **Total units.** They were on budget, so the sales quantity variance is zero.\n- **Variable costs.** The question has to say, or let you assume, that these were on budget too. If they were not, the answer lies in the cost variances instead.\n- **Which products were sold.** Nothing else remains. More of the total went to products that earn less.\n\nThis is a useful habit for any scenario question: name the driver that changed, and choose the variance that isolates it while holding the rest at budget.\n\nDo not answer \"sales volume variance\" and stop. It is true that the volume variance equals the shortfall, because with a zero quantity variance the two are the same number. But \"volume\" suggests that too few units were sold, and that is not what happened. The mix variance names the cause.\n\n**Why the target matters.** A target in units treats every sale as equal. If one product is easier to sell and earns less, a team paid by the unit will sell more of it and do exactly what it was asked to do. A target in contribution margin gives each sale credit for what it adds. A separate target for the better product does the same job more simply.\n\nThe variance shows a flaw in the target at least as much as in the team.",
           "followups": [
-            "What if costs, not prices, were off budget?",
             "How do I compute the mix variance?",
-            "How would market share enter into this?"
+            "What if variable costs were off budget too?",
+            "What are the drawbacks of a margin-based target?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries plans to sell 500 robots with a $12 contribution margin and 500 puzzles with $4. It sells 300 robots and 700 puzzles, all at budgeted prices and costs.\n\n- **Price variance:** $0.\n- **Quantity variance:** 1,000 sold - 1,000 planned = 0 units, so $0.\n- **Mix variance:** robots, -200 × $12 = $2,400 U; puzzles, +200 × $4 = $800 F. Net **$1,600 U**.\n\nThe team hit its target of 1,000 toys exactly. Panda earned $6,400 of margin instead of $8,000.",
+          "text": "Panda Industries plans to sell 500 robots with a $12 contribution margin and 500 puzzles with $4. It sells 300 robots and 700 puzzles, all at budgeted prices and costs. Margin is short. Why?\n\n1. **Shortfall.** Planned: 500 × $12 + 500 × $4 = $8,000. Earned: 300 × $12 + 700 × $4 = $6,400. That is $1,600 short.\n2. **Price variance:** $0, since prices were on budget.\n3. **Quantity variance:** 1,000 sold against 1,000 planned, so $0.\n4. **Mix variance.** Robots: 200 fewer × $12 = $2,400 U. Puzzles: 200 more × $4 = $800 F. Net: **$1,600 U**, the whole shortfall.\n\nThe team hit its target of 1,000 toys exactly.\n\n**Change one fact.** It sells 300 robots and 1,300 puzzles. Contribution margin is $3,600 + $5,200 = $8,800, above plan. The quantity variance is 600 × $8 = $4,800 F, and the mix variance is $4,000 U. Mix is still a problem, but the extra units cover it.",
           "followups": [
             "Why might the team have sold fewer robots?",
-            "What target would you give the team instead?",
-            "What if robots were out of stock?"
+            "What target would suit Panda's team better?",
+            "What if robots had been out of stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-matters.v2",
           "preset": "card-matters",
-          "text": "Pay a sales team by the unit, and it will sell whatever is easiest to sell. That is often the cheap, simple product with the thin margin. The team earns its full bonus, the company misses its profit, and both sides think that the other is being unreasonable.\n\nPicking the wrong variance makes it worse. A manager who does not look at mix may conclude that costs have run away and start cutting in the plant, where nothing went wrong. The fix is in the target: reward contribution margin, and the team has a reason to sell what pays.",
+          "text": "Picking the right variance decides whether the company fixes the target or attacks something that was working.\n\nSuppose Moon Bear Outdoors pays its sales team $5 for every item sold and has a target of 20,000 items. The team hits the target and collects $100,000. Contribution margin is $90,000 below budget, because buyers were steered to a small camp stool that is easy to sell.\n\nIf management does not compute the mix variance, it looks for a cause it can recognize:\n\n- **Costs.** It orders cuts at the plant, where costs were on budget.\n- **Effort.** It raises the unit target to 24,000. The team answers with still more stools.\n\nNext year, units reach a record, the bonus is $120,000, and contribution margin may fall again. Operating income is squeezed from both sides, and the team thinks it has done an excellent job.\n\nThe $90,000 unfavorable mix variance points to the real cause, the $5 paid for any item at all. Paying a share of contribution margin instead makes a tent worth more effort than a stool. The company's owners and its salespeople then want the same thing. Nobody has to be blamed, because the people did what the plan rewarded.",
           "followups": [
-            "What are the drawbacks of a margin-based target?",
-            "Should salespeople be told product margins?",
-            "When is a low-margin product worth pushing?"
+            "Should salespeople be told each product's margin?",
+            "When is a low-margin product worth pushing?",
+            "How would a price cut on stools change the analysis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-example": 1,
-        "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-matters": 1
+        "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-example": 2,
+        "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.choosing-sales-variance.card-detail": 1
       }
     },
     {
@@ -1040,46 +1062,47 @@
       "hash": "2ea6f277416d",
       "answers": [
         {
-          "id": "bar-mix-yield-and-sales-variances.matching-cost-variances.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Sort each question by what it is about: a price, an amount used, or a plant left idle.\n\n**(a)** The rate paid for electricity is a price, and electricity is part of variable overhead, so it lands in the spending variance. **(b)** A slow crew used too many hours, which is an amount of labor. **(c)** Fixed cost that no product absorbed is about how full the plant was, which is volume.\n\nEach variance holds everything else still, so it can point at one cause and not three.",
+          "id": "bar-mix-yield-and-sales-variances.matching-cost-variances.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Sort each question by what it is really about: a price, an amount used, or capacity left idle. Every cost variance measures one of those and holds the others at standard.\n\n**(a) Electricity rate: a price.** Power is part of variable overhead. Paying more than planned for each machine hour is a **spending** variance, the overhead version of a price or rate variance.\n\n**(b) Slow crew: an amount used.** The crew took more hours than its output allowed. That is **labor efficiency**, priced at the standard wage. If variable overhead is applied on labor hours, the same extra hours also create a variable overhead efficiency variance.\n\n**(c) Idle fixed overhead: capacity.** Fixed cost was charged to too few units because the plant ran below its planned level. That is the **production volume** variance. No price rose, and nothing was used up faster.\n\nThe names cause trouble because each cost type has its own words for the same idea:\n\n| Cost | Price paid | Amount used |\n|---|---|---|\n| Materials | Price | Quantity |\n| Labor | Rate | Efficiency |\n| Variable overhead | Spending | Efficiency |\n\nFixed overhead breaks the pattern. It has a spending variance, for paying more or less than budget, and a volume variance. It has no efficiency variance in this sense, because working faster does not lower the rent.\n\nOn the exam, underline the driver in the question first. Then look for the variance that isolates it. The wrong pairing to watch for is a volume question answered with \"fixed overhead spending\".",
           "followups": [
-            "What does a slow crew do to variable overhead?",
-            "Which variance shows an increase in factory rent?",
-            "Which sales variances match which questions?"
+            "Which variance would show a rise in factory rent?",
+            "Which sales variances match which questions?",
+            "Where would overtime pay show up?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.matching-cost-variances.card-example.v1",
+          "id": "bar-mix-yield-and-sales-variances.matching-cost-variances.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s owner asks four questions about a bad month. Each has its own variance:\n\n- \"The resin supplier raised its price. What did that cost us?\" **Materials price.**\n- \"We had bins full of scrap. How much was that?\" **Materials quantity.**\n- \"The insurance bill came in above budget.\" **Fixed overhead spending.**\n- \"We paid the crew more per hour than we planned.\" **Labor rate.**\n\nNow combine two: resin costs more **and** more of it is scrapped. The price variance and the quantity variance each take their own part, because the scrapped pounds are valued at the standard price.",
+          "text": "Kodiak Co.'s owner asks four questions about a bad month. Each has its own variance:\n\n1. \"The resin supplier raised its price. What did that cost us?\" It is about a price paid for material: **materials price**.\n2. \"We had bins full of scrap. How much was that?\" It is about material used beyond the standard: **materials quantity**.\n3. \"The insurance bill came in above budget.\" It is a fixed cost compared with plan: **fixed overhead spending**.\n4. \"We paid the crew more per hour than planned.\" It is the price of labor: **labor rate**.\n\nNow two at once. Resin cost $5.50 a pound instead of $5, and 2,000 pounds were bought and used where 1,800 were allowed. Price is 2,000 × $0.50 = $1,000 U. Quantity is 200 × $5 = $1,000 U. The scrap is valued at the standard $5, so the supplier's increase stays out of it.\n\n**Change one fact.** The scrap came from a slow, untrained crew. The quantity variance is the same, and a labor efficiency variance joins it.",
           "followups": [
+            "Which variance covers a canceled order?",
             "What if low-grade resin caused the scrap?",
-            "Where would overtime pay show up?",
-            "Which variance covers a canceled order?"
+            "Who should answer each of the four questions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "bar-mix-yield-and-sales-variances.matching-cost-variances.card-matters.v1",
+          "id": "bar-mix-yield-and-sales-variances.matching-cost-variances.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each variance leads to a different remedy, so choosing the wrong one means fixing the wrong thing. A higher electricity rate calls for a new contract or lower use. Treat it as an efficiency problem, and the company will retrain a crew that is already working at standard speed while the bill keeps coming.\n\nIdle capacity is the costliest one to misread. It looks like high overhead per unit, so the instinct is to cut. The real choices are to find more work for the plant or to need less plant, and no saving on supplies will replace either of them.",
+          "text": "Each variance leads to a different remedy, so choosing the wrong one means paying to fix something that was not broken.\n\nSuppose Grizzly Inc.'s variable overhead is $18,000 over what its output should have cost. The power company raised its rate, and machine hours were exactly at standard. That is a spending variance.\n\n- **Read correctly,** it leads to a new power contract, or to running some machines at off-peak hours.\n- **Read as an efficiency problem,** it sends the crew to a $10,000 training course. The crew was already working at standard speed, so nothing improves. The next bill is $18,000 over again.\n\nAfter a year of monthly bills, Grizzly has paid 12 × $18,000 = $216,000 above standard, plus the training. Product costs are higher than its price list assumes, so orders that looked profitable were not.\n\nIdle capacity is the easiest to misread. Overhead per unit goes up, which feels like overspending, so managers cut supplies and hours. But no saving on supplies fills an empty plant. The real choices are to find more work or to need less plant, and a report that names the wrong variance keeps both off the table.",
           "followups": [
             "Can one event cause several of these variances?",
-            "Who answers for each of the three?",
-            "How do I tell a price effect from a usage effect?"
+            "How do I tell a price effect from a usage effect?",
+            "When does a rate increase call for a new standard?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "bar-mix-yield-and-sales-variances.matching-cost-variances.card-plain": 1,
-        "bar-mix-yield-and-sales-variances.matching-cost-variances.card-example": 1,
-        "bar-mix-yield-and-sales-variances.matching-cost-variances.card-matters": 1
+        "bar-mix-yield-and-sales-variances.matching-cost-variances.card-example": 2,
+        "bar-mix-yield-and-sales-variances.matching-cost-variances.card-matters": 2,
+        "bar-mix-yield-and-sales-variances.matching-cost-variances.card-detail": 2
       }
     }
   ]

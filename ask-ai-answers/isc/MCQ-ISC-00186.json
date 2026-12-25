@@ -3,28 +3,28 @@
   "hash": "a23e7c5f60b2",
   "answers": [
     {
-      "id": "MCQ-ISC-00186.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00186.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 4: PaymentDate and Amount are required but allow NULL, ApprovedBy is not in the dictionary, and Memo is not in the catalog.\n\n**2.** This counts only the two nullable required fields. It skips the field lists, which show ApprovedBy and Memo.\n\n**3.** This compares only fields the catalog lists, so it misses Memo. Compare in both directions.\n\n**4.** This is the answer. PaymentDate and Amount (2), ApprovedBy (1), and Memo (1) make 2 + 1 + 1 = 4. PaymentID, VendorID, and CheckNumber agree.\n\n**5.** This also counts CheckNumber. The dictionary makes it optional, so allowing NULL is correct.",
+      "text": "The answer is 4: PaymentDate and Amount are required but allow NULL, ApprovedBy is in the catalog but not the dictionary, and Memo is in the dictionary but not the catalog.\n\n**2.** This counts only the two required fields that allow NULL, PaymentDate and Amount. It checks nullability for the fields in both lists but never compares the lists of fields themselves, which is what finds ApprovedBy and Memo.\n\n**3.** This compares only the fields the catalog lists: PaymentDate, Amount, and the undocumented ApprovedBy. It misses Memo, which the dictionary describes and the table does not have. A comparison has to run in both directions.\n\n**4.** This is the answer. Field by field: PaymentID and VendorID are required and show NO, which agrees. PaymentDate and Amount are required but show YES: two required fields the database does not enforce. CheckNumber is optional and shows YES, which agrees. ApprovedBy is in the catalog only, a field whose meaning nobody has written down. Memo is in the dictionary only, a documented field the database does not have. 2 + 1 + 1 = 4.\n\n**5.** This also counts CheckNumber because it allows NULL. But the dictionary makes CheckNumber optional, so IS_NULLABLE of YES agrees with its definition.\n\nApprovedBy deserves the closest look: it sounds like evidence of approval, and nobody has documented it. The two nullable required fields also call for a data test for payments already saved with no date or amount, since the catalog shows what is declared, not what the rows obey.",
       "followups": [
         "What query finds payments saved with no date or amount?",
         "Why is an undocumented ApprovedBy field a serious gap?",
         "How would SQLite show the same facts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00186.mcq-concept.v2",
+      "id": "MCQ-ISC-00186.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The system catalog is the database's own record of its structure, showing each field's type and whether it allows NULL. An examiner matches it against the data dictionary in **both directions**.\n\nExceptions include a required field that allows NULL, a catalog field the dictionary lacks, a documented field missing from the table, and a different data type. A field that agrees, such as an optional field allowing NULL, is not an exception. The catalog shows what is declared, not what the rows obey, so data tests still follow. See [Querying the System Catalog](/isc/data-management/relational-databases#querying-the-system-catalog).",
+      "text": "This question tests how an examiner compares a data dictionary with the system catalog, and the kinds of exception that comparison produces.\n\nThe catalog is the database's own record of its structure. A query on `INFORMATION_SCHEMA.COLUMNS` lists every field a table actually has, with its type and whether it may be NULL (IS_NULLABLE reads YES or NO). Matched against the dictionary field by field, and in both directions, the result becomes a list of exceptions:\n\n| Catalog shows | Dictionary says | Finding | Grizzly |\n|---|---|---|---|\n| IS_NULLABLE is YES | Required | A required field the database does not enforce | PaymentDate, Amount |\n| A field | Nothing | A field whose meaning nobody has written down | ApprovedBy |\n| Nothing | A field | A documented field the database does not have | Memo |\n| One data type | Another | A field stored differently from its definition | Not tested here |\n\n\"Both directions\" is the key. Starting from the catalog's list finds fields the dictionary lacks; starting from the dictionary's list finds fields the table lacks. Do only one and an exception is missed.\n\nA field that agrees is not an exception: CheckNumber is optional and nullable, and PaymentID and VendorID are required and not nullable. That leaves 4 exceptions, each a different finding. Because the catalog shows what is declared, not what the existing rows obey, data tests still follow. See [Querying the System Catalog](/isc/data-management/relational-databases#querying-the-system-catalog).",
       "followups": [
         "Which catalog view lists declared keys and constraints?",
         "Why doesn't a catalog query replace data tests?",
         "What would a data type mismatch look like?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00186.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00186.mcq-explain-choices": 2,
-    "MCQ-ISC-00186.mcq-concept": 2,
+    "MCQ-ISC-00186.mcq-explain-choices": 3,
+    "MCQ-ISC-00186.mcq-concept": 3,
     "MCQ-ISC-00186.mcq-steps": 1
   }
 }

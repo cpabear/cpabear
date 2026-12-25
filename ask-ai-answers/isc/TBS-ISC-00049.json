@@ -3,45 +3,45 @@
   "hash": "2efbb27b49e2",
   "answers": [
     {
-      "id": "TBS-ISC-00049.tbs-concept.v2",
+      "id": "TBS-ISC-00049.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A system description is judged against the description criteria, not on how good it sounds. It must be accurate, must not overstate controls, and must not omit what users need.\n\n- **Commitments and boundaries.** State the principal commitments, and include every component used to deliver the service.\n- **Incidents and changes.** Disclose incidents that caused a significant failure to meet the commitments. In a Type 2, also give the date of each significant change and how the system worked before and after it.\n- **Controls.** Describe only controls actually implemented. Also list the complementary user entity controls, which are those the design assumes customers perform.\n- **Carved-out vendors.** Disclose their services, assumed controls, and the monitoring of them.\n\nTest each passage in Larkmoor's draft against the engagement team's notes. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
+      "text": "A system description tells customers and their auditors what the examined system is, and the opinion covers only what the description says. So it is judged against the description criteria and the facts, not on how well it presents the company. A misleading description quietly changes what the reader thinks was examined.\n\nA statement can fail in three main ways: it is untrue, it leaves out something a criterion requires, or it cannot be measured at all. The rules that decide Larkmoor's passages are these:\n\n- **Commitments (DC2).** State the principal ones, meaning those that matter to customers in general. A pointer to another document is not a statement.\n- **Boundaries (DC3).** Include every component used to provide the service or to meet the commitments, wherever it runs and whoever owns the hardware. A system that plays no part in either may stay out.\n- **Incidents (DC4).** Disclose an incident that came from a failed control or that caused a significant failure to meet a commitment. An outside attacker is not needed. Give its nature, timing, extent, and outcome, without details that would identify customers or help an attacker.\n- **Controls (DC5).** Describe only controls that were actually in place, and say truthfully what they do and who performs them.\n- **What others must do (DC6 and DC7).** User entity controls are those the design assumes customers perform. For a carved-out vendor, give its services, the criteria and controls assumed there, and how the company monitors it.\n- **Changes (DC9).** In a Type 2 description, give the date of each significant change and how things worked before and after, whether the change helped or hurt.\n\nFor Larkmoor, find the engagement team's note on the subject of each passage and see whether the two agree. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
       "followups": [
-        "How much detail should an incident disclosure give?",
-        "Why can't a description include marketing claims?",
-        "What is inside a system's boundaries?"
+        "What are the four kinds of description misstatement?",
+        "When is a misstatement in a description material?",
+        "How does a scope limitation differ from a misstatement?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00049.tbs-steps.v1",
+      "id": "TBS-ISC-00049.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "Each passage is checked against the Engagement Team Notes and the Description Criteria (Summary).\n\n1. **\", giving Larkmoor's customers\".** A \"most secure\" claim cannot be measured against any criterion, so delete the text.\n2. **\"Larkmoor's service commitments are\".** DC2 needs them stated. List the three that apply to every customer: encryption in transit and at rest, authorized access, and deletion within 30 days.\n3. **\"Larkmoor's document conversion service is\".** Every board book passes through it, so say it is part of the system.\n4. **\"Larkmoor's subscription billing system\".** It never holds board materials, so keep the original text.\n5. **\"No system incidents occurred\".** On August 14, a release's sharing-permission error let users at three customers open one board book of another customer for about six hours. Say so, and that Larkmoor disabled sharing, notified the affected customer, and added an automated permissions test.\n6. **\"An independent firm performs\".** The notes confirm that an independent firm tests the portal yearly and the security manager tracks findings, so keep the original text.\n7. **\"A data loss prevention tool\".** It was never installed, so delete the text.\n8. **\"No complementary user entity controls\".** Each customer's administrator manages users. Say Larkmoor's controls assume they grant access only to authorized individuals and remove users promptly.\n9. **\"Pinnacrest Cloud hosts\".** The passage already gives the hosting services, carve-out method, assumed controls, criteria, and yearly monitoring, so keep the original text.\n10. **\"There were no significant changes\".** The July 1 move to a new identity provider changed sign-in from a password alone to multifactor authentication. Describe it with the date and before and after.",
+      "text": "1. **\", giving Larkmoor's customers\": delete it.** No criterion can measure \"the most secure board portal on the market.\" Crediting the claim to the examination or to customers does not make it measurable.\n2. **\"Larkmoor's service commitments are\": replace it.** DC2 wants the commitments stated. The first of the engagement team's notes gives three that every customer has: encryption in transit and at rest, access only for authorized users, and deletion within 30 days. Storage in Canada is in one customer's agreement, so it is not a principal commitment.\n3. **\"Larkmoor's document conversion service\": replace it.** The second note says that every board book goes through the service, which Larkmoor's engineers built and run. It is part of the system. Running on Pinnacrest's servers does not make it Pinnacrest's service.\n4. **\"Larkmoor's subscription billing system\": keep the original text.** It has no access to board books and is not needed to deliver the portal. Holding customer names does not bring it inside, and the carve-out method is for vendors, not for Larkmoor's own systems.\n5. **\"No system incidents occurred\": replace it.** On August 14, users at three customers could open another customer's board book for about six hours, a significant failure of the access commitment. Choose the version with the nature, timing, extent, and response. The version with an appendix gives out customers' names and code details and leaves out how the matter was resolved.\n6. **\"An independent firm performs\": keep the original text.** The fourth note confirms the March test by Ravensby and that all 7 findings were closed.\n7. **\"A data loss prevention tool\": delete it.** The tool was approved but never installed, so it cannot be described as a control. \"Most attempts\" is as untrue as \"any attempt.\"\n8. **\"No complementary user entity controls\": replace it.** The sixth note says that customers' administrators add and remove users and that Larkmoor's controls rely on them. That is a complementary user entity control. The choice about Pinnacrest describes a vendor's control, and the accuracy of uploaded materials is not something Larkmoor's controls depend on.\n9. **\"Pinnacrest Cloud hosts\": keep the original text.** It has the four things DC7 asks for: the services, the criteria (CC6.4 and CC6.5), the assumed controls, and Larkmoor's yearly monitoring.\n10. **\"There were no significant changes\": replace it.** On July 1, sign-in moved from a password alone to multifactor authentication. DC9 requires the date and both methods. Describing only today's method hides the first half of the year.",
       "followups": [
-        "Why leave the Canada storage promise out?",
-        "Should a description name affected customers?",
-        "Why keep the billing system outside the boundaries?"
+        "What if Larkmoor refused to disclose the August incident?",
+        "Does the report mention errors corrected in the draft?",
+        "What if the description had left out Pinnacrest altogether?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00049.tbs-exhibits.v1",
+      "id": "TBS-ISC-00049.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Team Notes.** Check each passage against the matching note: commitments, data flow and billing, incidents, penetration testing, data loss prevention, user access, Pinnacrest, and sign-in changes. Decide what applies to every customer, what was actually in place, and what happened during the year.\n\n**Description Criteria (Summary).** Match each passage's heading to its criterion, then see what that criterion requires. DC2, DC3, DC4, DC5, DC6, DC7, and DC9 are the ones to use.",
+      "text": "**Engagement Team Notes.** These are the facts, gathered independently of the marketing director's draft. Each note covers one subject, so match it to the passage on that subject.\n\n- **Notes 1 and 2.** Separate what applies to every customer from what applies to one. For each system named, ask whether customers' board books pass through it and whether the service could be delivered without it.\n- **Note 3.** Compare what happened with the commitments in the first note. Mark the facts a reader would need: what, when, how far it reached, and what was done about it.\n- **Notes 4 and 5.** Both are about controls. For each, ask what was in place during Year 2 and who performed it, and compare that with the draft's exact claim.\n- **Note 6.** Ask who does the work, and what happens to Larkmoor's controls if that person does not do it.\n- **Note 7.** Compare it with the draft's passage on Pinnacrest, item by item.\n- **Note 8.** Compare its date with the period of the examination.\n\n**Description Criteria (Summary).** This says what the description must include.\n\n- Most headings in the draft point to one criterion: commitments to DC2, boundaries to DC3, incidents to DC4, controls to DC5, user entity controls to DC6, the vendor to DC7, and changes to DC9.\n- Use each criterion as a list of required parts. A choice may be true and still leave out one of them, so check every part before you accept a sentence.\n- DC1 is about the types of services. Ask whether every word in the overview helps to say what the service is.\n- DC8 has no passage in these excerpts and changes no answer.",
       "followups": [
-        "What does DC9 require in a Type 2 description?",
-        "Who is responsible for preparing the description?",
-        "How does the service auditor check the description?"
+        "When can a trust services criterion be called not relevant?",
+        "How does a SOC 1 description differ from a SOC 2 description?",
+        "Who is responsible for preparing the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00049.tbs-concept": 2,
-    "TBS-ISC-00049.tbs-steps": 1,
-    "TBS-ISC-00049.tbs-exhibits": 1
+    "TBS-ISC-00049.tbs-concept": 3,
+    "TBS-ISC-00049.tbs-steps": 2,
+    "TBS-ISC-00049.tbs-exhibits": 2
   }
 }

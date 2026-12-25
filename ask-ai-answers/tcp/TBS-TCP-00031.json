@@ -3,45 +3,45 @@
   "hash": "c921df43ac92",
   "answers": [
     {
-      "id": "TBS-TCP-00031.tbs-concept.v1",
+      "id": "TBS-TCP-00031.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partnership splits its results into ordinary business income and separately stated items. An item is stated separately when its tax effect can differ from partner to partner.\n\n- **Separately stated.** Portfolio income, capital and §1231 gains, the §179 deduction, contributions, tax-exempt interest, and nondeductible expenses.\n- **Guaranteed payments.** Pay for a partner's services, fixed without regard to income, is deducted on page 1.\n- **Capital and outside basis.** Both rise with income and contributions (property at adjusted basis) and fall with distributions, losses, deductions, and nondeductible expenses. Outside basis also includes the partner's share of liabilities.\n\nFernbrook's statement mixes all of these, so each line has to be sorted first. See [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "text": "A partnership pays no income tax. It reports its results so that each partner can, and that is why its return has two parts. Everything that would be treated the same way for every partner goes into one figure, ordinary business income. Anything whose effect depends on the partner's own return is stated separately.\n\n- **Separately stated items.** Portfolio income, capital gains, and net §1231 gains go on Schedule K, because each partner nets them with other gains and losses. So do deductions whose limits apply again to each partner, such as contributions. Tax-exempt interest and nondeductible expenses go there because they change basis but not taxable income.\n- **Gains on business property.** Section 1245 recapture is ordinary income and stays in the business figure. Gain on business property held more than a year that is not recapture is §1231 gain. Land is never depreciated.\n- **Payments to a partner.** An amount fixed without regard to income, for the partner's services, is a guaranteed payment, and so is a benefit provided for those services. A partner is not an employee, however much the partner works. The partnership deducts a guaranteed payment, and the partner reports it.\n- **Tax-basis capital account.** It rises with the partner's share of all income, taxable or not, and with contributions, counting property at adjusted basis. It falls with distributions, deductions, and nondeductible expenses.\n- **Outside basis.** It moves with the same items and also includes the partner's share of partnership debt.\n\nFernbrook's income statement mixes all of these, so sort every line before you add anything. The notes on the van, the parking lot, and the health premiums hold the facts that decide the harder ones. See [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
       "followups": [
-        "Why is the section 179 deduction separately stated?",
-        "How does a guaranteed payment differ from a distribution?",
-        "Why do partnership liabilities add to outside basis?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00031.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Delivery van (B2).** The Bookkeeper's Notes give an adjusted basis of $38,000 - $30,000 = $8,000, so the gain is $19,000 - $8,000 = $11,000. The gain is less than the depreciation taken, so all of it is §1245 recapture, which is ordinary business income.\n2. **Parking lot (B3).** The Bookkeeper's Notes show unimproved business land held more than one year. It gives §1231 gain with no recapture. Each partner nets that gain personally, so it is separately stated.\n3. **Section 179 (B4).** The section 179 limits apply again to each partner, so the deduction is separately stated.\n4. **Vega's premiums (B5).** The Bookkeeper's Notes say $8,000 covers Vega, a partner. Such premiums are a guaranteed payment, deducted on page 1 and reported to Vega.\n5. **Ordinary business income (second table, B2).** From the Statement of Income, start with $510,000 gross profit and add the $11,000 van gain. Subtract wages $142,000, guaranteed payments $74,000 ($66,000 salary plus $8,000 premiums), employee insurance $20,000, rent $48,000, depreciation $37,000, interest $9,000, half the meals $3,000, and other expenses $29,500. The result is $158,500.\n6. **Nondeductible expenses (B3).** Half the customer meals, $3,000, and the $1,500 government fine cannot be deducted. Together they are $4,500.\n7. **Vega's capital (B4).** Tax-basis net income is the Statement of Income's $165,000. Using Partner Data, start with $130,000, add 60% × $165,000 = $99,000, and subtract $70,000 distributed: $159,000. Guaranteed payments do not change capital here.\n8. **Anand's capital (B5).** Partner Data shows a contributed lot. Count its $18,000 basis, not its $30,000 value. Anand's income share is 40% × $165,000 = $66,000: $88,000 + $18,000 + $66,000 - $45,000 = $127,000.\n9. **Vega's outside basis (B6).** Outside basis also includes a partner's share of partnership debt. Add the $114,000 from Partner Data to Vega's capital: $159,000 + $114,000 = $273,000.",
-      "followups": [
-        "Does Vega owe self-employment tax on guaranteed payments?",
-        "Why does Anand's lot count at adjusted basis?",
-        "Do nondeductible expenses reduce a partner's basis?"
+        "When does a partner report a guaranteed payment?",
+        "How is a payment to a partner acting as an outsider taxed?",
+        "What happens to a loss larger than a partner's basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00031.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Statement of Income.** It feeds ordinary business income. Sort each line: page 1, separately stated, or nondeductible. The net income line also helps with the capital accounts, since the books follow the income tax basis.\n\n**Bookkeeper's Notes.** Use the van's cost, depreciation, and price, and the nature of the parking lot. Split the health premiums between employees and Vega. The partner salary's terms tell you what kind of payment it is. The equipment note separates depreciation from section 179.\n\n**Partner Data.** Use it for both capital accounts and Vega's outside basis: profit share, beginning capital, contributions, distributions, and liability share. Decide which figure for Anand's lot to use. Anand's liability share affects no answer.",
+      "id": "TBS-TCP-00031.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Delivery van (first table, B2).** The notes give an adjusted basis of $38,000 - $30,000 = $8,000, so the gain is $19,000 - $8,000 = $11,000. That is less than the $30,000 of depreciation, so all of it is §1245 recapture. Choose **Included in ordinary business income (page 1)**.\n2. **Parking lot (B3).** It is bare land used in the business since 2020, so there is no depreciation to recapture and the $24,000 is §1231 gain. Each partner nets it on a separate return: **Separately stated item on Schedule K**.\n3. **Section 179 expense (B4).** The limits apply again to each partner: **Separately stated item on Schedule K**. Bonus depreciation has no such limit, so it stays on page 1.\n4. **Vega's health premiums (B5).** She is a partner, not an employee: **Guaranteed payment, deducted on page 1 and reported to the partner**.\n5. **Ordinary business income (second table, B2).** Start with gross profit and add the van gain: $510,000 + $11,000 = $521,000. Then subtract the page 1 deductions:\n   - wages $142,000 and employee health insurance $20,000\n   - guaranteed payments $66,000 + $8,000 = $74,000\n   - rent $48,000, depreciation $37,000, and interest $9,000\n   - half of the meals, $3,000, and other expenses $29,500\n\n   These total $362,500, so the answer is $521,000 - $362,500 = **$158,500**.\n6. **Nondeductible expenses (B3).** The other half of the meals and the fine paid to the county: $3,000 + $1,500 = **$4,500**.\n7. **Vega's capital account (B4).** The books are on the tax basis, so the statement's $165,000 net income already holds every item, separately stated or not. Her share is 60% × $165,000 = $99,000: $130,000 + $99,000 - $70,000 = **$159,000**. The guaranteed payments were deducted in reaching $165,000. Do not subtract them again as distributions.\n8. **Anand's capital account (B5).** The lot counts at its $18,000 adjusted basis, not its $30,000 value. His share of income is 40% × $165,000 = $66,000: $88,000 + $18,000 + $66,000 - $45,000 = **$127,000**.\n9. **Vega's outside basis (B6).** Add her share of the liabilities from item K1: $159,000 + $114,000 = **$273,000**. This shortcut works because she contributed for her interest and has no suspended losses.",
       "followups": [
-        "Which partnership items are separately stated?",
-        "What goes into a partner's tax-basis capital account?",
-        "How does capital differ from outside basis?"
+        "What if the van had sold for more than $38,000?",
+        "What if Anand's lot had carried a mortgage?",
+        "What if Vega had bought her interest from another partner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00031.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Statement of Income.** This is the list to sort for ordinary business income, and its last line does a second job.\n\n- **Each income and expense line.** Mark it as page 1, separately stated, or nondeductible. Two lines need to be split before you can mark them: health insurance and meals.\n- **The three gains.** Decide each one from what was sold: a business vehicle, land, or stock held as an investment.\n- **Interest and dividends.** Ask whether each comes from the business or from investing.\n- **Net income.** The books follow the income tax basis, so compare this figure with what a capital account should pick up.\n\n**Bookkeeper's Notes.** This gives the facts behind the lines that are hard to sort.\n\n- **Delivery van.** Compare the gain with the depreciation taken.\n- **Parking lot.** The missing improvements and the purchase year both matter.\n- **Health insurance.** Separate the employees' part from Vega's, and note her status.\n- **Partner salary.** Ask whether the amount depends on what Fernbrook earns.\n- **Equipment.** Depreciation and the §179 expense are different deductions, so treat them one at a time.\n- **Contribution.** The charity is public and the gift was in cash, so there is no question of value.\n\n**Partner Data.** This is for the last three rows.\n\n- **Shares and beginning capital.** Use them for both partners' capital accounts.\n- **Anand's lot.** Two figures are given. Decide which one a tax-basis account uses. What Fernbrook plans to do with the lot changes no answer.\n- **Cash distributions.** They do not include Vega's salary, so ask whether the salary affects capital in any other way.\n- **Share of liabilities.** Decide which of the last three rows it belongs in. Only Vega's share is needed.\n- **The note below the table.** How the partners acquired their interests tells you whether capital plus liabilities is a safe way to find outside basis.",
+      "followups": [
+        "What did Anand's contribution do to Fernbrook's basis in the lot?",
+        "Who is taxed on the lot's built-in gain?",
+        "When does item L differ from outside basis less debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00031.tbs-concept": 1,
-    "TBS-TCP-00031.tbs-steps": 2,
-    "TBS-TCP-00031.tbs-exhibits": 1
+    "TBS-TCP-00031.tbs-concept": 2,
+    "TBS-TCP-00031.tbs-steps": 3,
+    "TBS-TCP-00031.tbs-exhibits": 2
   }
 }

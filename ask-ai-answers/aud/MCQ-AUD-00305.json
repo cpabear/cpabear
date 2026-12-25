@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00305.mcq-concept.v2",
+      "id": "MCQ-AUD-00305.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **preventive** control stops an error or fraud before it occurs or is recorded, such as an approval or a blocked mismatched invoice. A **detective** control finds it afterward, in time to correct it, such as a bank reconciliation.\n\nTiming decides. A review of a payment before release is preventive. A review of last month's payments is detective. COSO expects a mix of both, chosen to fit the risks.\n\nSee [Preventive and Detective Controls](/aud/internal-control/coso-framework#preventive-and-detective-controls).",
+      "text": "This question tests the difference between preventive and detective controls, which sorts controls by when they act.\n\nA **preventive** control is designed to stop an error or fraud before it occurs or is recorded: an approval before a purchase order is sent, a system that refuses to pay an invoice that does not match, or segregation of duties that keeps the person handling cash from recording it. A **detective** control is designed to find an error or fraud after it has occurred, in time to correct it: a monthly bank reconciliation, a comparison of a physical count with the records, or a review of an exception report.\n\nNeither kind is enough alone. Preventive controls cannot anticipate every error, and people can get around them. Detective controls catch what gets through, but only after the fact, and only if someone follows up. So COSO expects a mix chosen to fit the risks (Principle 10). The same activity can fall on either side depending on timing: a review of a vendor payment before it is released is preventive, and a review of last month's payments is detective.\n\n| Panda's control | Acts | Type |\n|---|---|---|\n| System blocks invoices with no receiving report | Before payment | Preventive |\n| Controller reviews last month's payments for duplicates | After payment | Detective |\n| Manager approves check requests over $5,000 | Before the check is issued | Preventive |\n| Two signatures on checks over $10,000 | Before the check is valid | Preventive |\n\nSo the controller's review of last month's payments is the detective control. See [Preventive and Detective Controls](/aud/internal-control/coso-framework#preventive-and-detective-controls).",
       "followups": [
         "What makes a detective control actually work?",
         "Can a control be both manual and detective?",
         "How does Principle 10 guide the mix of controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00305.mcq-explain-choices": 1,
-    "MCQ-AUD-00305.mcq-concept": 2,
+    "MCQ-AUD-00305.mcq-concept": 3,
     "MCQ-AUD-00305.mcq-remember": 1
   }
 }

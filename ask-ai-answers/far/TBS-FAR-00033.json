@@ -3,45 +3,45 @@
   "hash": "2ab0059b24c7",
   "answers": [
     {
-      "id": "TBS-FAR-00033.tbs-concept.v1",
+      "id": "TBS-FAR-00033.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A debt security that the company intends and is able to hold to maturity is carried at amortized cost, not fair value. The effective interest method moves that cost toward face value.\n\n- **Interest income.** Multiply the amortized cost at the start of each period by the yield for that period.\n- **Premium.** When cash interest exceeds income, the difference reduces the amortized cost. A premium arises when the bond's rate is above the market yield.\n- **Credit losses.** An allowance for lifetime expected losses is deducted from amortized cost. Each change in it goes to net income.\n\nBrantley bought these notes above face, so expect the cost to fall each period. See [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
+      "text": "If a company will hold a bond until it is repaid, changes in its market price do not change what the company collects: the interest and the face amount. Held-to-maturity securities are therefore carried at amortized cost, which moves from the price paid to the face amount over the bond's life.\n\n- **When the class applies.** The company must have both the positive intent and the ability to hold the security to maturity.\n- **Cash interest.** It is the face amount times the stated rate for the period. It never changes.\n- **Interest income.** It is the amortized cost at the start of the period times the yield for the period. This keeps the return at a constant rate on the amount invested.\n- **Premium or discount.** If the stated rate is above the market yield, the buyer pays more than face, and part of each cash payment returns that premium. If the stated rate is below the yield, the bond costs less than face, and income is more than the cash received. In both cases, the difference between cash and income adjusts amortized cost.\n- **Expected credit losses.** From the start, the company keeps an allowance for the losses it expects over the bond's whole life, even if every payment has arrived on time. Only the change in the allowance goes to net income. The balance sheet shows amortized cost less the allowance.\n\nFor Brantley, compare the price with the face amount to see which way amortized cost will move. Interest is paid twice a year, so each rate must be cut to a half-year rate. The committee's estimates then set the allowance at each year-end. See [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
       "followups": [
-        "Why does a premium lower interest income?",
-        "How does available-for-sale accounting differ?",
-        "When can held-to-maturity securities be reclassified?"
+        "What happens if some of the notes are sold early?",
+        "How is a held-to-maturity bond moved to another category?",
+        "How are credit losses limited for available-for-sale bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00033.tbs-steps.v1",
+      "id": "TBS-FAR-00033.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **June 30, Year 1 (C3, D3 in the first table).** The Trade Confirmation shows a 3% half-year yield. Income is amortized cost times the yield: $517,549 × 3% = $15,526. Cash received is $17,500, so $1,974 of premium is amortized, leaving $515,575.\n2. **December 31, Year 1 (C4, D4).** Income on the new cost is $515,575 × 3% = $15,467. Cash exceeds it by $2,033, so the cost falls to $513,542.\n3. **June 30, Year 2 (C5, D5).** Income is $513,542 × 3% = $15,406, and the cost falls by $2,094 to $511,448.\n4. **December 31, Year 2 (C6, D6).** Income is $511,448 × 3% = $15,343, and the cost falls by $2,157 to $509,291.\n5. **Credit loss expense (B2 in the second table).** The allowance must rise to the $4,800 estimate in the Investment Committee Minutes. Since $3,000 is already recorded, the expense is $1,800.\n6. **Balance sheet amount (B3).** Subtract the allowance from amortized cost: $509,291 - $4,800 = $504,491. The $512,000 fair value is not used for held-to-maturity notes.",
+      "text": "1. **The amounts to start from.** The trade confirmation gives a principal amount of $517,549, which is the opening amortized cost, and a yield of 3.00% each half-year. Cash interest is $500,000 × 7% × 6/12 = $17,500, as the table shows. No interest had accrued and there was no commission, so nothing else enters the cost.\n2. **June 30, Year 1 (first table, C3 and D3).** Interest income is $517,549 × 3% = **$15,526**. The cash is higher by $17,500 - $15,526 = $1,974. That much of the premium has come back, so amortized cost falls to $517,549 - $1,974 = **$515,575**. Using the 3.5% stated rate would give an income of $18,114, which ignores the premium.\n3. **December 31, Year 1 (C4 and D4).** Start from the new balance: $515,575 × 3% = **$15,467**. The premium amortized is $17,500 - $15,467 = $2,033, which leaves **$513,542**. The $514,000 fair value is not recorded, because these notes are held to maturity.\n4. **June 30, Year 2 (C5 and D5).** Income is $513,542 × 3% = **$15,406**. The premium amortized is $2,094, which leaves **$511,448**.\n5. **December 31, Year 2 (C6 and D6).** Income is $511,448 × 3% = **$15,343**. The premium amortized is $2,157, which leaves **$509,291**. Income gets smaller each time because the same 3% is applied to a smaller balance. Amortized cost will reach $500,000 at the end of Year 4, when the notes mature.\n6. **Credit loss expense (second table, B2).** The committee minutes estimate lifetime expected losses of $4,800 at the end of Year 2, and $3,000 was already recorded at the end of Year 1. The expense is the increase: $4,800 - $3,000 = **$1,800**. Entering $4,800 would charge the first $3,000 to income twice.\n7. **Balance sheet amount (B3).** Subtract the whole allowance, not only this year's increase, from amortized cost: $509,291 - $4,800 = **$504,491**. The $512,000 fair value is not used. The allowance is kept apart from amortized cost, so it does not change the interest computations above.",
       "followups": [
-        "Why does interest income fall each period?",
-        "What happens to the premium by maturity?",
-        "Why isn't the fair value recorded?"
+        "What entry records the first interest receipt?",
+        "What is amortized cost after the June 30, Year 3, payment?",
+        "What if Brantley classified the notes as available for sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00033.tbs-exhibits.v1",
+      "id": "TBS-FAR-00033.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Trade Confirmation.** Use the principal amount as the starting amortized cost. The face amount and 7% rate give the cash interest, and the 3% half-year yield gives the interest income. The table already fills in the cash column.\n\n**Investment Committee Minutes.** The January entry tells you how the notes are classified, which sets the measurement. The December table gives the credit loss estimates and fair values for each year. Use it for the second table, noting what allowance was already recorded. Decide whether the fair values and the rating downgrade change anything beyond those estimates.",
+      "text": "**Trade Confirmation.** This gives everything you need for the first table.\n\n- **Principal amount.** It is the opening balance already shown in the first row. The accrued interest and the commission are both zero, so nothing has to be separated from the price.\n- **Interest rate and face amount.** Together they explain the cash column, which is filled in for you. Check that you can reach the $17,500 yourself.\n- **Yield to maturity.** Decide which of its two forms fits a period of six months. Then apply it to the balance at the start of each period, not to the face amount.\n- **Price against face.** Compare the two before you begin. The comparison tells you whether amortized cost should rise or fall, which is a quick test of every line.\n- **Maturity date.** It tells you when amortized cost must equal the face amount. It changes no answer for Years 1 and 2.\n\n**Investment Committee Minutes.** This is mainly for the second table.\n\n- **The January entry.** Read how the notes are classified and why. The class decides whether fair value is recorded.\n- **Lifetime expected credit losses.** There is an estimate for each year-end. One row of the second table needs a balance, and the other needs a change, so decide which is which.\n- **The sentence about the $3,000.** It tells you what was in the allowance before the Year 2 adjustment.\n- **The fair value column.** Decide whether any row uses it.\n- **The lower credit rating and the interest payments.** They are background to the committee's estimate. They give you no further amount to record.",
       "followups": [
-        "How is amortized cost calculated?",
-        "How are credit losses on held-to-maturity securities recorded?",
-        "What classifications exist for debt securities?"
+        "Why do debt securities have three categories?",
+        "What is the difference between intent and ability to hold?",
+        "When would a bond be bought at a discount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00033.tbs-concept": 1,
-    "TBS-FAR-00033.tbs-steps": 1,
-    "TBS-FAR-00033.tbs-exhibits": 1
+    "TBS-FAR-00033.tbs-concept": 2,
+    "TBS-FAR-00033.tbs-steps": 2,
+    "TBS-FAR-00033.tbs-exhibits": 2
   }
 }

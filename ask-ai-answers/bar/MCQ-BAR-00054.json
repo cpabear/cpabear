@@ -3,33 +3,33 @@
   "hash": "8d6c19be5632",
   "answers": [
     {
-      "id": "MCQ-BAR-00054.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00054.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is not sustainable, since free cash flow of $250,000 falls short. A lasting dividend must be covered by the cash left after capital spending.\n\n**Sustainable, because net income of $500,000 exceeds it.** Net income is not cash. It includes noncash items and ignores the fleet spending.\n\n**Sustainable, because operating cash flow of $900,000 exceeds it.** Bear still has to spend $650,000 on its fleet. Only what remains can pay dividends.\n\n**Not sustainable, because the payout exceeds 50% of net income.** The verdict is right, but the reason is not. No rule limits a dividend to half of net income.\n\n**Not sustainable, since free cash flow of $250,000 falls short.** This is the answer. Free cash flow is $900,000 - $650,000 = $250,000, below the $300,000 dividend every year.",
+      "text": "The answer is not sustainable, since free cash flow of $250,000 falls short. Dividends are paid in cash, so they are judged against the cash left after the capital spending the business needs.\n\n**Sustainable, because net income of $500,000 exceeds it.** Net income includes noncash revenues and expenses and ignores capital spending. A dividend is paid in cash, so covering it with earnings says little about whether the cash is there.\n\n**Sustainable, because operating cash flow of $900,000 exceeds it.** This is closer, but it ignores the $650,000 Bear spends each year to maintain and expand its delivery fleet. That spending comes first, because the business cannot run without it. Dividends come out of what is left.\n\n**Not sustainable, because the payout exceeds 50% of net income.** The payout ratio is $300,000 ÷ $500,000 = 60%, but no rule caps a dividend at half of net income. The verdict is right for the wrong reason: what matters is whether the cash left after capital spending covers the dividend.\n\n**Not sustainable, since free cash flow of $250,000 falls short.** This is the answer. Free cash flow is $900,000 - $650,000 = $250,000, which is $50,000 less than the $300,000 dividend. Because Bear has reported similar amounts for three years, the shortfall repeats, and Bear must borrow or draw down cash to keep paying.\n\nThe three-year history matters: one year's shortfall could be timing, but a recurring one means the dividend cannot last at this level unless free cash flow rises.",
       "followups": [
         "Would cutting capital spending make the dividend sustainable?",
         "How does net leverage change when Bear borrows to pay dividends?",
         "What dividend could Bear's free cash flow support?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00054.mcq-concept.v2",
+      "id": "MCQ-BAR-00054.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Free cash flow = Cash flow from operations - Capital expenditures**\n\nIt is the cash left for lenders and owners after spending to keep up and grow the assets. If it covers the dividend year after year, the dividend can continue. If not, the gap must come from borrowing or existing cash.\n\nBear's figures have been similar for three years, so its shortfall is a pattern, not a timing blip.\n\nSee [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
+      "text": "This question tests how free cash flow is used to judge whether a dividend can be sustained.\n\nFree cash flow is cash flow from operations less capital expenditures: the cash left for lenders and owners after the business pays for the spending needed to maintain or expand its asset base. A dividend is a payment to owners, so it comes out of free cash flow. If free cash flow covers the dividend year after year, the dividend can continue without new borrowing. If it does not, the gap has to be funded from somewhere else.\n\n| Bear Co., each year | Amount |\n|---|---:|\n| Cash flow from operations | $900,000 |\n| Less: capital expenditures | (650,000) |\n| Free cash flow | $250,000 |\n| Less: dividends | (300,000) |\n| Shortfall | ($50,000) |\n\nNet income of $500,000 and operating cash flow of $900,000 both exceed the dividend, which is what makes the wrong choices tempting. But neither reflects the fleet spending Bear must make every year. And because Bear has reported similar amounts for three years, the shortfall is a pattern, funded by borrowing or by running down cash.\n\nThe chapter lists FCF relative to dividend payments as the measure for evaluating dividend sustainability. That is why the answer is that the dividend is not sustainable, since free cash flow of $250,000 falls short. See [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
       "followups": [
         "Should maintenance and expansion spending be treated differently?",
         "Why isn't net income the right test for dividends?",
         "How would a lender view Bear's shortfall?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00054.mcq-explain-choices": 2,
-    "MCQ-BAR-00054.mcq-concept": 2,
+    "MCQ-BAR-00054.mcq-explain-choices": 3,
+    "MCQ-BAR-00054.mcq-concept": 3,
     "MCQ-BAR-00054.mcq-remember": 1
   }
 }

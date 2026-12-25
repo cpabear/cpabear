@@ -3,33 +3,33 @@
   "hash": "63954cc0e242",
   "answers": [
     {
-      "id": "MCQ-AUD-01227.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01227.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion on that program and unmodified opinions on the other four. Compliance materiality is judged against each major program, and each gets its own opinion.\n\n**Unmodified on every program, since $60,000 is immaterial to the statements.** This uses the wrong yardstick. Against the program, $60,000 ÷ $500,000 = 12%, and the auditor judged it material.\n\n**Qualified on that program, unmodified on the other four.** This is the answer. The noncompliance is material but not pervasive, and the other programs have none that is material.\n\n**Qualified for all five major programs.** A problem in one program does not modify the other programs' opinions.\n\n**Adverse on that program, unmodified on the other four.** An adverse opinion is for noncompliance that is material and pervasive. This was judged not pervasive.",
+      "text": "The answer is a qualified opinion on that program and unmodified opinions on the other four. Compliance materiality is judged against each major program, and each major program gets its own opinion.\n\n**Unmodified on every program, since $60,000 is immaterial to the statements.** This uses the wrong yardstick. Materiality for compliance is judged against each major program separately, not against the financial statements. $60,000 is far below the $3,000,000 materiality for the financial statements, but it is $60,000 ÷ $500,000 = 12% of the program, and the auditor judged it material to that program.\n\n**Qualified on that program, unmodified on the other four.** This is the answer. Material noncompliance that is not pervasive to the program leads to a qualified opinion on the program affected. The other four programs have no material noncompliance, so they keep unmodified opinions, and the opinion on the financial statements is unaffected.\n\n**Qualified for all five major programs.** The report on compliance gives a separate opinion on each major program, so noncompliance in one program does not modify the opinions on the others.\n\n**Adverse on that program, unmodified on the other four.** An adverse opinion is for noncompliance that is material and pervasive to the program. The auditor judged this noncompliance not pervasive, so the opinion is qualified.\n\nThe $40,000,000 of total federal awards expended is not needed to answer. The $60,000 would also be reported as a federal award finding, with the unallowable costs as questioned costs.",
       "followups": [
         "What would make the noncompliance pervasive to the program?",
         "Where does the $60,000 appear in the schedule of findings?",
         "Does this finding affect the financial statement opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01227.mcq-concept.v2",
+      "id": "MCQ-AUD-01227.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a single audit, noncompliance is judged against **each major program** separately, not against the financial statements. So an amount that is tiny for the statements can be material to one program, without affecting the other programs' opinions.\n\n| Cause | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Noncompliance with a direct and material requirement | Qualified | Adverse |\n| Inability to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nBear County's $60,000 of unallowable costs is material to the $500,000 program but not pervasive, so that program gets a qualified opinion and the other four stay unmodified. See [Materiality and Modified Compliance Opinions](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#materiality-and-modified-compliance-opinions).",
+      "text": "This question tests how materiality works in the compliance half of a single audit, and how a modified compliance opinion is chosen. For the financial statements, the auditor judges misstatements against the statements as a whole. For compliance, it judges noncompliance against **each major program** separately, and the report gives a separate opinion on each. So an amount too small to matter to the financial statements can be material to one program, and a problem in one program does not change the opinions on the others.\n\nWhen the opinion on a program is modified, the type follows the same logic as an audit report:\n\n| Cause | Material, not pervasive to the program | Material and pervasive to the program |\n|---|---|---|\n| Noncompliance with a direct and material requirement | Qualified | Adverse |\n| Inability to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nAt Bear County, $60,000 of unallowable costs is small next to $3,000,000 of financial statement materiality, but the auditor judged it material to the $500,000 program. It is noncompliance, and it is not pervasive, which puts it in the top-left cell: a qualified opinion on that program. The other four programs, with no material noncompliance, get unmodified opinions.\n\nThe answer is a qualified opinion on that program and unmodified opinions on the other four. See [Materiality and Modified Compliance Opinions](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#materiality-and-modified-compliance-opinions).",
       "followups": [
         "What if the auditor could not get evidence instead?",
         "Could this qualified opinion affect low-risk status later?",
         "Why is compliance materiality set for each program?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01227.mcq-explain-choices": 2,
-    "MCQ-AUD-01227.mcq-concept": 2,
+    "MCQ-AUD-01227.mcq-explain-choices": 3,
+    "MCQ-AUD-01227.mcq-concept": 3,
     "MCQ-AUD-01227.mcq-remember": 1
   }
 }

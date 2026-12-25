@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00620.mcq-concept.v2",
+      "id": "MCQ-REG-00620.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Form 1099-S shows only gross proceeds, so the reviewer builds the gain from the closing statement and records. Subtract selling expenses to get the amount realized, then subtract adjusted basis (price plus improvements). The exclusion comes off that gain.\n\nThe exclusion is up to $250,000, or $500,000 on a joint return, for a main home owned and lived in for at least 2 of the last 5 years, if not used in the past 2 years.\n\nThe excess goes on Form 8949 and Schedule D. A sale with a Form 1099-S is reported even if fully excluded. See [Home Sales on Form 1099-S](/reg/taxation-of-individuals/how-to-review-form-1040#home-sales-on-form-1099-s).",
+      "text": "This question tests how a reviewer works out the gain on a home sale reported on Form 1099-S. The form shows only the gross proceeds, so the reviewer builds the gain from the closing statement and the taxpayer's records:\n\n| Step | Ron and Sue |\n|---|---:|\n| Gross proceeds (Form 1099-S) | $900,000 |\n| Less selling expenses (commissions and seller's closing costs) | (50,000) |\n| Amount realized | $850,000 |\n| Less adjusted basis: purchase price $250,000 + kitchen $60,000 | (310,000) |\n| Gain | $540,000 |\n| Less exclusion on a joint return | (500,000) |\n| Taxable gain | $40,000 |\n\nThe exclusion is up to $250,000, or $500,000 on a joint return, for gain on a principal residence the taxpayer owned and lived in as a main home for at least 2 of the 5 years before the sale, if the exclusion has not been used in the past 2 years. Ron and Sue have lived there since 2014, and neither has excluded gain on another home, so they get the full $500,000.\n\nGain above the exclusion is long-term capital gain if the home was owned more than a year, so the $40,000 goes on Form 8949 and Schedule D. The draft left the sale off entirely, which is wrong twice over: there is taxable gain, and a taxpayer who received a Form 1099-S reports the sale even when all of the gain is excluded. See [Home Sales on Form 1099-S](/reg/taxation-of-individuals/how-to-review-form-1040#home-sales-on-form-1099-s).",
       "followups": [
         "Is a loss on a personal residence deductible?",
         "Which closing costs add to basis instead?",
         "Why report a sale whose gain is fully excluded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00620.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00620.mcq-explain-choices": 1,
-    "MCQ-REG-00620.mcq-concept": 2,
+    "MCQ-REG-00620.mcq-concept": 3,
     "MCQ-REG-00620.mcq-steps": 1
   }
 }

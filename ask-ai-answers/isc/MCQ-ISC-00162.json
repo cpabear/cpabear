@@ -3,33 +3,33 @@
   "hash": "01ae430602e3",
   "answers": [
     {
-      "id": "MCQ-ISC-00162.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00162.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is setting a buyer's ManagerID to her own EmployeeID. The `CHECK` compares those two fields in one row, and this makes them equal.\n\n**Setting the chief executive's ManagerID to NULL.** This is allowed. The top person has no manager, and with a NULL the `CHECK` is unknown, not false, so the row passes.\n\n**Setting two buyers' ManagerID to the same manager.** This is allowed. A foreign key may repeat, since one manager has many reports.\n\n**Setting a manager's ManagerID to one of her own direct reports.** This makes a two-person loop, but each row alone names someone else, so both constraints pass. Only a self-join would find it.\n\n**Setting a buyer's ManagerID to her own EmployeeID.** This is the answer. The `CHECK` condition is false, so the change is refused, which blocks self-approval of expenses.",
+      "text": "The answer is setting a buyer's ManagerID to her own EmployeeID. `CHECK (ManagerID <> EmployeeID)` compares two fields of the same row, and that change makes them equal, so the condition is false and the database refuses it.\n\n**Setting the chief executive's ManagerID to NULL.** A foreign key may be NULL, and this one must allow it, because the person at the top of the hierarchy has no manager. For a NULL the `CHECK` condition is unknown, not false, so the row passes.\n\n**Setting two buyers' ManagerID to the same manager.** A foreign key need not be unique. One manager with many direct reports is the one-to-many relationship working as designed, and each row names someone else as manager.\n\n**Setting a manager's ManagerID to one of her own direct reports.** This creates a loop of two people, each the other's manager, which would let each approve the other's expense reports. But the `CHECK` compares fields of one row at a time, and each row, taken alone, names someone else. The direct report exists, so the foreign key passes too. Finding a loop like this takes a query that joins the table to itself.\n\n**Setting a buyer's ManagerID to her own EmployeeID.** This is the answer. ManagerID would equal EmployeeID in the same row, so the `CHECK` condition is false and the change is refused. That is the point of the constraint: wherever the system routes approvals to the manager, it keeps anyone from approving her own expense reports.\n\nThe lesson for an examiner is the limit of a row-level check. It blocks the self-approval it was written for, but not the two-person loop, so an auditor reviewing how approvals are routed would still run the self-join.",
       "followups": [
         "What query would find a two-person manager loop?",
         "Why does NULL make the CHECK condition unknown?",
         "Does a CHECK ever compare values across two rows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00162.mcq-concept.v2",
+      "id": "MCQ-ISC-00162.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A `CHECK` constraint tests one row at a time and rejects it only when the condition is false. It can compare two fields in that row, but it cannot look at other rows. If a field in the condition is NULL, the result is unknown, so the row passes.\n\nSo `CHECK (ManagerID <> EmployeeID)` stops anyone from being their own manager. It cannot catch two people who manage each other, because each row looks fine alone. An auditor finds that loop with a query that joins the table to itself.",
+      "text": "This question tests what a `CHECK` constraint can and cannot see.\n\nA `CHECK` constraint tests each row on its own against a condition, and it rejects the row only when the condition is false. Because it looks at one row at a time, it can compare two fields of that row, but it cannot look at other rows. And when a field in the condition is NULL, the condition is unknown rather than false, so the row passes.\n\nIn a self-referencing Employees table, ManagerID refers to Employees.EmployeeID, so the field and the key it refers to sit in the same row. That lets `CHECK (ManagerID <> EmployeeID)` stop anyone from being recorded as her own manager, which matters wherever approvals are routed to the manager. Testing each change:\n\n| Change | Foreign key | `CHECK` | Result |\n|---|---|---|---|\n| CEO's ManagerID to NULL | NULL allowed | Unknown | Accepted |\n| Two buyers share a manager | Manager exists | True for each row | Accepted |\n| Manager reports to her own report | Report exists | True for each row | Accepted |\n| Buyer's ManagerID to her own ID | Buyer exists | False | Refused |\n\nSo the database refuses setting a buyer's ManagerID to her own EmployeeID. The two-person loop is the instructive miss: each row, taken alone, names someone else, so no row-level rule catches it. It shows up only in a query that joins the table to itself, which an auditor reviewing approval routing would run.",
       "followups": [
         "Why must ManagerID allow NULL at all?",
         "What other hierarchies use self-referencing keys?",
         "Can a CHECK stop both a negative amount and a NULL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00162.mcq-explain-choices": 2,
-    "MCQ-ISC-00162.mcq-concept": 2,
+    "MCQ-ISC-00162.mcq-explain-choices": 3,
+    "MCQ-ISC-00162.mcq-concept": 3,
     "MCQ-ISC-00162.mcq-remember": 1
   }
 }

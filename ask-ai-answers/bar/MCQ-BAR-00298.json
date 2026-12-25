@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00298.mcq-concept.v2",
+      "id": "MCQ-BAR-00298.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An ordinary annuity pays at the end of each period. An annuity due pays at the beginning, so every payment arrives one period sooner.\n\nTables are for ordinary annuities. For an annuity due, multiply the ordinary value by (1 + r). Or add the first payment at face value to an ordinary annuity one period shorter.\n\nPolar's first payment is today, so it is an annuity due. See [Annuities](/bar/business-analysis-prospective/investment-alternatives#annuities).",
+      "text": "This question tests the difference between an ordinary annuity and an annuity due.\n\nBoth are equal payments at regular intervals. What differs is timing. In an **ordinary annuity**, payments come at the end of each period, so the first one is a full period away. In an **annuity due**, they come at the beginning, so the first is received right away and every payment arrives one period sooner.\n\nAnnuity tables are built for ordinary annuities. To value an annuity due, multiply the ordinary annuity's present value by (1 + r), because each payment is discounted one period less. Or value the first payment at face and treat the rest as an ordinary annuity one period shorter. Both routes give the same answer.\n\n| Payment timing | Type | Present value of Polar's payments |\n|---|---|---:|\n| End of each year | Ordinary annuity | $40,000 × 3.992710 = $159,708 |\n| Start of each year | Annuity due | $159,708 × 1.08 = $172,485 |\n\nPolar receives the first $40,000 today and the rest at the start of each of the next four years. That is an annuity due, so the payments are worth $172,485, more than the ordinary annuity value because every dollar arrives a year sooner. See [Annuities](/bar/business-analysis-prospective/investment-alternatives#annuities).",
       "followups": [
         "How would a lease paid in advance be valued?",
         "Is an annuity due always worth more than an ordinary annuity?",
         "What is the future value of these five payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00298.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00298.mcq-explain-choices": 1,
-    "MCQ-BAR-00298.mcq-concept": 2,
+    "MCQ-BAR-00298.mcq-concept": 3,
     "MCQ-BAR-00298.mcq-steps": 1
   }
 }

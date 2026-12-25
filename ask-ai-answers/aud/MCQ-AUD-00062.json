@@ -3,33 +3,33 @@
   "hash": "ac746ee5d92a",
   "answers": [
     {
-      "id": "MCQ-AUD-00062.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00062.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the Kodiak audit only, because Kodiak is an issuer. Mandatory rotation is an SEC rule for issuer audits. The AICPA has none for nonissuers.\n\n**The Kodiak audit only, because Kodiak is an issuer.** This is the answer. An issuer's lead partner rotates off after five consecutive years and stays off for five.\n\n**Both audits, because each has five years of service.** This wrongly applies the SEC rule to Panda, a nonissuer.\n\n**Neither audit, until the partner reaches seven years.** Seven years applies to other audit partners with significant responsibility, not the lead.\n\n**Neither audit, because rotation is a firm policy choice.** For an issuer, the SEC requires rotation. Firm quality management policies cannot replace that.",
+      "text": "The answer is the Kodiak audit only, because Kodiak is an issuer. Mandatory partner rotation is an SEC rule for issuer audits. The AICPA has no mandatory rotation for nonissuer engagements, so the partner may continue on Panda's audit.\n\n**The Kodiak audit only, because Kodiak is an issuer.** This is the answer. The SEC requires the lead engagement partner on an issuer audit to rotate off after five consecutive years and stay off for five. The partner has reached that limit on Kodiak. Panda is a nonissuer, so no rotation rule applies to it.\n\n**Both audits, because each has five years of service.** This applies the SEC's rule to Panda. Five years of service triggers rotation only on an issuer audit. For a nonissuer, the AICPA has no fixed term.\n\n**Neither audit, until the partner reaches seven years.** Seven years is the limit for other audit partners with significant responsibility for the engagement. The lead engagement partner of an issuer audit rotates off after five.\n\n**Neither audit, because rotation is a firm policy choice.** For an issuer, rotation is not optional; the SEC requires it. The firm's own quality management system must address the familiarity threat from long association, which matters for Panda, but those policies add to the SEC's rule for Kodiak. They cannot replace it.\n\nThe firm's quality management system is mentioned to make the last choice tempting. It is real and it applies, but it does not turn the SEC's requirement into a matter of choice.",
       "followups": [
         "How long must the partner stay off Kodiak's audit?",
         "How should the firm address long association on Panda?",
         "Does the engagement quality review partner also rotate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00062.mcq-concept.v2",
+      "id": "MCQ-AUD-00062.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both the SEC and the AICPA recognize that long association creates a familiarity threat, but they handle it differently.\n\n| | Issuer (SEC) | Nonissuer (AICPA) |\n|---|---|---|\n| Mandatory rotation? | Yes | No |\n| Lead and engagement quality review partners | 5 years on, 5 years off | No fixed term |\n| Other audit partners with significant responsibility | 7 years on, 2 years off | No fixed term |\n| How the familiarity threat is addressed | Rotation required by rule | The firm's system of quality management must address it |\n\nSo the partner leaves Kodiak for five years. The partner may stay on Panda, with the firm's quality management system addressing the threat.\n\nSee [Partner Rotation](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation).",
+      "text": "This question tests where mandatory partner rotation applies, and where it does not.\n\nThe idea: long association with a client creates a familiarity threat. Both the SEC and the AICPA recognize the threat, but they handle it differently.\n\n| | Issuer (SEC) | Nonissuer (AICPA) |\n|---|---|---|\n| Mandatory rotation? | Yes | No |\n| Lead and engagement quality review partners | 5 years on, 5 years off | No fixed term |\n| Other audit partners with significant responsibility | 7 years on, 2 years off | No fixed term |\n| How the familiarity threat is addressed | Rotation required by rule | The firm's system of quality management must address it |\n\nThe SEC simply prohibits serving beyond the limit. The AICPA leaves it to the firm: there is no required rotation, but the firm's quality management system must deal with the familiarity threat that long association creates, for example through its own policies.\n\nApplied to this partner: five consecutive years as lead engagement partner on Kodiak, an issuer, is the SEC maximum, so the partner rotates off Kodiak for five years. Five years as lead partner on Panda, a nonissuer, triggers no rule, so the partner may stay on, with the firm's quality management system addressing the familiarity threat. That makes the answer the Kodiak audit only. See [Partner Rotation](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation).",
       "followups": [
         "What is the time-out for other audit partners?",
         "Which threat does partner rotation address?",
         "What other SEC rules differ from the AICPA Code?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00062.mcq-explain-choices": 2,
-    "MCQ-AUD-00062.mcq-concept": 2,
+    "MCQ-AUD-00062.mcq-explain-choices": 3,
+    "MCQ-AUD-00062.mcq-concept": 3,
     "MCQ-AUD-00062.mcq-remember": 1
   }
 }

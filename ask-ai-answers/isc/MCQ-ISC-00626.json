@@ -3,33 +3,33 @@
   "hash": "67e8b2d76c71",
   "answers": [
     {
-      "id": "MCQ-ISC-00626.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00626.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar's Year 1 report listed several deviations in the same controls. Past deviations signal higher risk, so the auditor tests more.\n\n**Internal audit tested the controls during Year 2 and found no deviations.** Good internal audit work can help plan testing, but it does not raise risk.\n\n**The controls are unchanged since the Year 1 examination.** Stability points to lower risk. Significant changes raise it.\n\n**The controls are automated, with effective general IT controls over them.** Automated controls behind effective general IT controls operate consistently, which lowers the risk of deviations.\n\n**Polar's Year 1 report listed several deviations in the same controls.** This is the answer. The same controls failed last year, so they are more likely to have failed again.",
+      "text": "The answer is that Polar's Year 1 SOC 2® report listed several deviations in the same controls. Deviations reported in a prior SOC report signal a higher risk that the controls did not operate effectively, and the service auditor responds with more extensive testing.\n\n**Internal audit tested the controls during Year 2 and found no deviations.** Competent, objective work by internal audit can help the service auditor plan its own procedures and may bear on how extensive its tests need to be. It does not replace those tests, and it does not raise the risk that the controls failed.\n\n**The controls are unchanged since the Year 1 examination.** Stable controls point to lower risk, not higher. Significant changes to the system or controls during the period are what raise risk. The controls still need testing for the whole period, but stability is no reason to expand that testing.\n\n**The controls are automated, with effective general IT controls over them.** Automated controls protected by effective general IT controls operate consistently, which lowers the risk of deviations.\n\n**Polar's Year 1 report listed several deviations in the same controls.** This is the answer. Deviations and other problems reported in prior SOC reports are among the factors the service auditor considers in assessing risk. Several deviations in these very change management controls last year make it more likely that they failed again in Year 2, so the service auditor plans more extensive tests.\n\nThe service auditor's risk assessment drives the nature, timing, and extent of its tests, so the finding that raises risk is the one that leads to more testing.",
       "followups": [
         "What else raises the risk that controls failed?",
         "How does fraud risk affect the service auditor's plan?",
         "Can evidence from the Year 1 examination reduce Year 2 testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00626.mcq-concept.v2",
+      "id": "MCQ-ISC-00626.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The service auditor assesses the risk that the description is not presented as required and that controls were not suitably designed or did not operate effectively. Higher risk means more extensive testing.\n\n| Raises the risk that controls failed | Points to lower risk |\n|---|---|\n| A complex system that relies heavily on IT | Automated controls with effective general IT controls |\n| Significant changes to the system or controls during the period | Controls that have not changed |\n| Deviations and other problems reported in prior SOC reports | Competent, objective internal audit work, which the service auditor may consider |\n\nFraud risk, such as management misstating the description or personnel overriding controls, also raises risk. A deviation found last year is a clear sign it may have continued. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
+      "text": "This question tests the service auditor's own risk assessment and how it drives testing.\n\nThe service auditor obtains an understanding of the service organization's system and its environment, then assesses the risks that the description is not presented as required and that controls were not suitably designed or did not operate effectively. Those risks drive the nature, timing, and extent of testing: a higher risk calls for more extensive tests.\n\nThe factors the chapter lists point in both directions:\n\n| Raises the risk that controls failed | Points to lower risk |\n|---|---|\n| A complex system that relies heavily on IT | Automated controls with effective general IT controls |\n| Significant changes to the system or controls during the period | Controls that have not changed |\n| Deviations and other problems reported in prior SOC reports | Competent, objective internal audit work, which the service auditor may consider |\n\nFraud risk, such as the risk that management misstates the description or that personnel override controls, also raises the assessed risk.\n\nPolar's change management controls are the subject here. Internal audit's clean results, unchanged controls, and automated controls with effective general IT controls all point toward lower risk. Several deviations in the same controls in the Year 1 SOC 2® report point the other way: a problem found last year is the clearest signal that it may have continued. That finding would lead Honeycomb & Hollow to increase its testing of those controls. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
       "followups": [
         "How did Polar's database move change testing in the chapter's example?",
         "Does internal audit's work replace the service auditor's tests?",
         "How is a deviation investigated once it is found?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00626.mcq-explain-choices": 2,
-    "MCQ-ISC-00626.mcq-concept": 2,
+    "MCQ-ISC-00626.mcq-explain-choices": 3,
+    "MCQ-ISC-00626.mcq-concept": 3,
     "MCQ-ISC-00626.mcq-remember": 1
   }
 }

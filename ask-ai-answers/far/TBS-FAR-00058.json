@@ -3,45 +3,45 @@
   "hash": "ef5bffcc5b20",
   "answers": [
     {
-      "id": "TBS-FAR-00058.tbs-concept.v2",
+      "id": "TBS-FAR-00058.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The transaction price reflects the time value of money and the fair value of what is exchanged, not just the stated amounts.\n\n- **Financing component.** If timing gives the customer or the seller significant financing, adjust the price and record interest. If a year or less separates the transfer from the payment, the seller may elect a practical expedient and make no adjustment.\n- **Noncash consideration.** Measure it at fair value when the contract begins.\n- **Payments to customers.** They reduce revenue, unless they buy a distinct good or service. Then only the excess over its fair value reduces revenue.\n\nFor Ravensworth, decide first who is financing whom in each contract. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
+      "text": "The transaction price is what the seller is really entitled to for its goods or services, and that is not always the number in the contract. The timing of payment, the form of payment, and money flowing back to the customer can each change it.\n\n- **Significant financing.** When payment and transfer are far apart, one party is lending to the other. If the seller delivers first, revenue is the cash price today, and the rest of the payment is interest income. If the customer pays first, the seller is the borrower. It adds interest to its contract liability, and the larger balance becomes revenue on delivery. The discount or accrual uses the rate of whoever is borrowing. It does not matter that the contract names no rate.\n- **The one-year expedient.** A seller may elect to make no adjustment when a year or less separates the transfer from the payment.\n- **Noncash consideration.** Measure shares or other property at fair value when the contract begins. Later changes in a share price are not revenue. The seller's own selling price is only a fallback, for when fair value cannot be reasonably estimated.\n- **Payments to a customer.** They reduce revenue, because in effect the seller is giving back part of the price. The exception is a payment for a distinct good or service. That is an ordinary purchase up to its fair value, and any excess still reduces revenue.\n\nFor Ravensworth, work out for each contract who had the use of the other's money, for how long, and whose rate applies. For Kesterson and Harlan, find the date and the fair value that count. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
       "followups": [
-        "Which interest rate discounts a financing component?",
-        "What happens when a customer pays years before delivery?",
-        "How are slotting fees reported?"
+        "How does an implicit price concession differ from a credit loss?",
+        "Are sales taxes collected part of the transaction price?",
+        "How are warrants given to a customer treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00058.tbs-steps.v2",
+      "id": "TBS-FAR-00058.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Quinlan terms (B2, B3).** Quinlan pays two years after delivery, so choose Adjust the price: Ravensworth is financing the customer and recognizes interest income. Discount at Quinlan's 8% rate: $583,200 × 0.857339 = $500,000.\n2. **Quinlan interest (B4).** Interest income for Year 1 is the $500,000 receivable times the 8% rate: $500,000 × 8% = $40,000.\n3. **Bellweather terms (B5, B6).** The advance funds construction, so the customer is financing Ravensworth, which records interest expense. At Ravensworth's 6% rate, the liability is $250,000 × 1.06 = $265,000.\n4. **Bellweather delivery (B7).** At delivery, all of the contract liability becomes revenue. It has grown for two years: $250,000 × 1.1236 = $280,900.\n5. **Tamsin (B8, B9).** Payment comes ten months after delivery and the expedient is elected. Choose No adjustment: the transfer and the payment are one year or less apart. Revenue is $180,000.\n6. **Kesterson (second table, B2).** Value the shares at April 1: 8,000 × $24.00 = $192,000. Nine months of service fell in Year 1: $192,000 × 9/12 = $144,000.\n7. **Harlan revenue (second table, B3).** The $45,000 slotting fee buys nothing distinct. Advertising is distinct, but the $30,000 paid exceeds its $18,000 fair value by $12,000. Revenue is $900,000 - $45,000 - $12,000 = $843,000.\n8. **Harlan expense (second table, B4).** Ravensworth records as expense only what the advertising is worth, which is its fair value of $18,000.",
+      "text": "1. **Quinlan's terms (first table, B2).** Quinlan got the system on January 1, Year 1, and pays two years later. Choose **Adjust the price: Ravensworth is financing the customer and recognizes interest income**. The contract states no interest, but the delay has value all the same.\n2. **Quinlan's revenue (B3).** Discount the payment for two periods at 8%, the rate that reflects Quinlan's credit: $583,200 × 0.857339 = **$500,000**. Ravensworth's own 6% rate would give $519,046, but Ravensworth is the lender here.\n3. **Quinlan's interest (B4).** The receivable was outstanding for all of Year 1: $500,000 × 8% = **$40,000**.\n4. **Bellweather's terms (B5).** Bellweather paid two years before it gets the turbine, and the timing serves only to fund construction. Choose **Adjust the price: the customer is financing Ravensworth, which recognizes interest expense**.\n5. **Bellweather's liability (B6).** Ravensworth is the borrower, so use its 6% rate for one year: $250,000 × 1.06 = **$265,000**.\n6. **Bellweather's revenue (B7).** After a second year the liability is $250,000 × 1.1236 = **$280,900**, and all of it becomes revenue on delivery. Recognizing only the $250,000 received would leave out the value of having the cash for two years.\n7. **Tamsin (B8 and B9).** Payment comes ten months after delivery, and Ravensworth has elected the expedient. Choose **No adjustment: the transfer and the payment are one year or less apart**. Tamsin obtained control on October 1, so revenue is the full **$180,000**. The 8% rate is not needed.\n8. **Kesterson (second table, B2).** Value the shares on April 1, when the contract began: 8,000 × $24.00 = $192,000. Nine of the 12 months of service fell in Year 1: $192,000 × 9/12 = **$144,000**. The rise to $27.00 is not revenue, and the $210,000 selling price is not used because listed shares have a reliable value.\n9. **Harlan's net revenue (B3).** The slotting fee buys nothing distinct, so all $45,000 reduces revenue. The advertising is distinct, but Ravensworth paid more than it is worth: $30,000 - $18,000 = $12,000 of excess, which reduces revenue too. $900,000 - $45,000 - $12,000 = **$843,000**.\n10. **Advertising expense (B4).** Only the fair value of the service is an expense: **$18,000**.",
       "followups": [
-        "Why is the later share price ignored?",
-        "Why do Quinlan and Bellweather use different rates?",
-        "What entry records Bellweather's Year 1 interest?"
+        "What entry records Bellweather's Year 1 interest?",
+        "What if Tamsin were to pay in 15 months?",
+        "What if comparable advertisements cost $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00058.tbs-exhibits.v1",
+      "id": "TBS-FAR-00058.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Contracts with Unusual Payment Terms.** Use this for the first table. For each customer, note when control passes, when cash moves, why the timing was set, and whose rate applies. Also note any elected expedient.\n\n**Other Customer Arrangements.** This is for the second table. For Kesterson, decide which date's share price counts and how much service fell in Year 1. For Harlan, decide whether each payment buys something distinct, and at what fair value.\n\n**Present and Future Value Factors.** Pick the column by rate and by whether you are discounting a later payment or compounding an advance. Match the periods to the years between cash and delivery.",
+      "text": "**Contracts with Unusual Payment Terms.** This is for the first table. For each customer, put two dates side by side: when it obtains control and when it pays.\n\n- **Quinlan.** Look at the gap between the dates, the price, and whose credit the 8% rate reflects. Decide whether it matters that the contract states no interest.\n- **Bellweather.** The dates run in the opposite order, so ask who is lending to whom. The sentence on why the payment was made early tells you whether the timing is about financing. The rate given here is Ravensworth's own, so ask when a seller's own rate is the right one.\n- **Tamsin.** Count the months between delivery and payment before you use any rate, and read the last sentence about the election.\n\n**Other Customer Arrangements.** This is for the second table.\n\n- **Kesterson.** There are two share prices and a standalone selling price. Decide which one measures payment made in shares and on what date. Then count the months of service that fell in Year 1. The number of shares is given once.\n- **Harlan.** Take the two payments one at a time and ask what Ravensworth received for each. If it received a distinct service, compare the amount paid with what others charge. That comparison is needed for two rows, so keep both parts of the $30,000.\n\n**Present and Future Value Factors.** This helps with the first table only.\n\n- **Direction.** Decide whether you are bringing a later payment back to today or growing an early payment forward.\n- **Rate.** Choose the column for the party that is borrowing, not always the same company.\n- **Periods.** Count the years between the two dates. For a balance partway through, count only the years that have passed.\n\nNot every column is needed. A factor for the wrong rate gives an amount that looks reasonable, so settle who is borrowing first.",
       "followups": [
-        "What is a significant financing component?",
-        "When is noncash consideration measured?",
-        "What makes a service distinct?"
+        "When is variable consideration left out of the transaction price?",
+        "How is cooperative advertising paid to a retailer reported?",
+        "When does the company treat shares received as an investment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00058.tbs-concept": 2,
-    "TBS-FAR-00058.tbs-steps": 2,
-    "TBS-FAR-00058.tbs-exhibits": 1
+    "TBS-FAR-00058.tbs-concept": 3,
+    "TBS-FAR-00058.tbs-steps": 3,
+    "TBS-FAR-00058.tbs-exhibits": 2
   }
 }

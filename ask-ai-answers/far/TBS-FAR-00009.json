@@ -3,45 +3,45 @@
   "hash": "a3694a9fa1ac",
   "answers": [
     {
-      "id": "TBS-FAR-00009.tbs-concept.v1",
+      "id": "TBS-FAR-00009.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Transactions in a company's own shares move amounts within stockholders' equity and never create income or loss.\n\n- **Stock dividends.** A small one (under 20-25% of shares outstanding) moves fair value from retained earnings to common stock and additional paid-in capital. Treasury shares receive none.\n- **Treasury stock reissued below cost.** Under the cost method, charge the shortfall first to paid-in capital from treasury stock, then to retained earnings.\n- **Cash dividends.** Retained earnings falls when they are declared, not when paid.\n\nTamsin's activity is dated, so track the shares outstanding in order. See [What Changes Each Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-changes-each-column).",
+      "text": "The statement of changes in stockholders' equity shows why each part of equity moved during the year. When a company deals in its own shares, it is dealing with its owners. Such events can change total equity or move amounts between columns, but they never create income or a loss.\n\n- **Common stock.** This column holds the par value of every share issued. It moves only when an event creates new shares or cancels old ones.\n- **Stock dividends.** No assets leave the company. An amount moves from retained earnings to paid-in capital. A small dividend, under about 20% to 25% of the shares outstanding, is measured at the fair value of the new shares, because it is thought too small to change the market price. A large one is measured at par. Treasury shares receive nothing.\n- **Treasury stock.** Under the cost method, shares enter this column at what the company paid and leave it at the same cost. A reissue price above cost adds to additional paid-in capital. A shortfall first uses up the paid-in capital from earlier treasury stock transactions, and only the rest is charged to retained earnings.\n- **Cash dividends.** They reduce retained earnings on the day they are declared, because the company owes them from then on. The common dividend is paid on the shares outstanding, not on all the shares issued.\n\nTamsin's events are dated, so update the count of shares outstanding after each one. Note which block of treasury shares was reissued each time and what that block cost. See [What Changes Each Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-changes-each-column).",
       "followups": [
-        "How is a large stock dividend recorded?",
-        "Why are no gains or losses recorded on treasury stock?",
-        "What is the difference between issued and outstanding shares?"
+        "How does a stock split affect the columns?",
+        "Does converting bonds into stock change total equity?",
+        "Where does a prior period adjustment appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00009.tbs-steps.v2",
+      "id": "TBS-FAR-00009.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Stock dividend shares.** Stockholders' Equity at January 1 shows 200,000 shares issued less 10,000 in treasury, so 190,000 were outstanding. Add the shares reissued in February and issued in April to get the shares outstanding on June 30: 190,000 + 4,000 + 20,000 = 214,000. A 10% dividend therefore issues 21,400 new shares.\n2. **Stock dividend (B5, C5, D5, E5).** This is a small stock dividend, so it is recorded at the $40 market price. Common stock gets the par value, 21,400 × $2 = 42,800 (B5). Additional paid-in capital gets the excess over par, 21,400 × ($40 - $2) = 813,200 (C5). Retained earnings gives up 21,400 × $40, entered as -856,000 (D5). Treasury shares are not involved, so E5 is 0.\n3. **Reissue below cost (B7, C7, D7, E7).** Reissuing changes no issued shares, so B7 is 0. Treasury stock comes off at its cost, 3,000 × $42 = 126,000 (E7). The shortfall below cost is 3,000 × ($42 - $32) = $30,000. Paid-in capital from treasury stock holds only the $24,000 credited in the February 15 reissue, so C7 is -24,000. Retained earnings absorbs the other $6,000, so D7 is -6,000.\n4. **Shares outstanding (second table, B2).** Start with the shares after the stock dividend. Subtract the shares bought back and add those reissued: 214,000 + 21,400 - 6,000 + 3,000 = 232,400.\n5. **Cash dividends (D9).** The preferred dividend is $500,000 × 6% = $30,000. The common dividend is paid on the shares then outstanding, 232,400 × $0.50 = $116,200. Declaring both reduces retained earnings by $146,200, entered as -146,200.",
+      "text": "1. **Shares that receive the stock dividend.** The January balances show 200,000 shares issued and 10,000 in treasury. By June 30, 4,000 had been reissued and 20,000 newly issued: 200,000 - 10,000 + 4,000 + 20,000 = 214,000 outstanding. The dividend is 214,000 × 10% = 21,400 shares. Treasury shares get none, so do not use the 220,000 issued.\n2. **Stock dividend, paid-in capital (first table, B5 and C5).** At 10% this is a small dividend, measured at the $40 price on June 30. Common stock takes par: 21,400 × $2 = **$42,800**. Additional paid-in capital takes the rest: 21,400 × ($40 - $2) = **$813,200**.\n3. **Stock dividend, the other two columns (D5 and E5).** Retained earnings gives up the full fair value: 21,400 × $40 = $856,000, entered as **-$856,000**. Charging only the $42,800 of par is the rule for a large dividend. The new shares did not come from the treasury, so E5 is **0**.\n4. **November reissue, par and cost (B7 and E7).** These shares were already issued, so common stock does not change: **0**. They were bought on September 1 at $42, and they leave treasury stock at that cost: 3,000 × $42 = **$126,000**. Do not use the $28 cost of the January 1 shares, because Tamsin identifies which shares it reissues.\n5. **November reissue, the shortfall (C7 and D7).** The price was below cost by 3,000 × ($42 - $32) = $30,000. The February reissue had credited 4,000 × ($34 - $28) = $24,000 to paid-in capital from treasury stock, and that is all there is to use: **-$24,000**. Retained earnings absorbs $30,000 - $24,000 = $6,000, entered as **-$6,000**.\n6. **Shares outstanding (second table, B2).** Carry the count forward from June: 214,000 + 21,400 - 6,000 + 3,000 = **232,400**. As a check, 241,400 shares are issued and 9,000 are in treasury.\n7. **Cash dividends (first table, D9).** The preferred dividend is $500,000 × 6% = $30,000. The common dividend is 232,400 × $0.50 = $116,200, since no shares moved after November 15. The total is $30,000 + $116,200 = $146,200, entered as **-$146,200**. The dividends count in Year 2, when they were declared, although they are paid in January.",
       "followups": [
-        "Why did the February reissue add $24,000 to paid-in capital?",
-        "What if preferred dividends had been in arrears?",
-        "How does a stock dividend affect total equity?"
+        "What if Tamsin retired its 9,000 treasury shares?",
+        "Where does the January dividend payment appear?",
+        "What if June's event had been a stock split?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00009.tbs-exhibits.v1",
+      "id": "TBS-FAR-00009.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Stockholders' Equity at January 1.** Use the common stock's par value, the treasury shares and their cost, and the preferred stock's rate and par. The note below says which treasury method applies and that no treasury paid-in capital existed at the start.\n\n**Equity Activity for Year 2.** Go through it in date order. The share counts feed the stock dividend and the cash dividend. Each reissuance uses the cost of the specific shares sold. Check which market price applies to the stock dividend. You can skip the December 31 price and other comprehensive income.",
+      "text": "**Stockholders' Equity at January 1.** This gives the opening balances and the terms of each class of stock.\n\n- **Preferred stock.** Take its total par value and its rate for the December dividend. The note says that nothing is in arrears.\n- **Common stock.** Take the par value per share and the number issued.\n- **Treasury stock.** Take the number of shares, to find how many were outstanding, and the cost of $28 per share, which belongs to this block only.\n- **The note.** It names the cost method, says that reissued shares are identified specifically, and tells you what paid-in capital from treasury stock stood at when the year began. Follow that balance through the year.\n- **Accumulated other comprehensive income.** Its column is not in the draft.\n\n**Equity Activity for Year 2.** Every empty cell comes from this list. Work through it in date order, and keep a running count of shares outstanding.\n\n- **February 15 and April 1.** Both rows are already filled in, but they still matter. Each changes the share count, and February also changes a balance that a later row needs.\n- **June 30.** Compare the 10% with the line between small and large stock dividends. Then decide which price applies, and on how many shares.\n- **September 1 and November 15.** Compare the reissue price with what those shares cost. If there is a shortfall, ask what is available to absorb it.\n- **December 15.** This covers two dividends. The common one needs your share count on that date. Ask whether the January payment date matters.\n- **Net income, other comprehensive income, and the December 31 price.** Net income is already entered. The other two change no answer.",
       "followups": [
-        "How is a small stock dividend measured?",
-        "How does the cost method record treasury stock?",
-        "When do cash dividends reduce retained earnings?"
+        "Is a statement of retained earnings alone enough?",
+        "What does the accumulated other comprehensive income column show?",
+        "How is noncontrolling interest shown in this statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00009.tbs-concept": 1,
-    "TBS-FAR-00009.tbs-steps": 2,
-    "TBS-FAR-00009.tbs-exhibits": 1
+    "TBS-FAR-00009.tbs-concept": 2,
+    "TBS-FAR-00009.tbs-steps": 3,
+    "TBS-FAR-00009.tbs-exhibits": 2
   }
 }

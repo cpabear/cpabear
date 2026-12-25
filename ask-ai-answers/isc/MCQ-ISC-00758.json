@@ -3,33 +3,33 @@
   "hash": "148240554308",
   "answers": [
     {
-      "id": "MCQ-ISC-00758.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00758.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it reports to the CIO, who manages the controls it tested. That lack of objectivity sharply limits, and may rule out, use of its work for those controls.\n\n**Its staff are employees of Polar rather than outside contractors.** Internal auditors are normally employees. Objectivity comes from the function's place in the organization.\n\n**It is not independent of Polar as the AICPA Code defines independence.** No internal audit function is independent of its employer in that sense, so this cannot set it apart.\n\n**It documents its tests in its own working paper format.** Format does not matter if the auditor can evaluate and reperform the work.\n\n**It reports to the CIO, who manages the controls it tested.** This is the answer. Staff reporting to the manager of change management (CC8.1) cannot report freely on it, so \"no deviations\" carries little weight.",
+      "text": "The answer is that it reports to the CIO, who manages the controls it tested. A function that reports to the manager responsible for the controls it tests lacks objectivity, which sharply limits, and may rule out, use of its work for those controls.\n\n**Its staff are employees of Polar rather than outside contractors.** Internal auditors are normally employees. Objectivity comes from the function's place in the organization and the policies that keep it apart from the operations it tests, not from who employs the staff.\n\n**It is not independent of Polar as the AICPA Code defines independence.** Internal auditors are never independent of their employer in that sense, so this is true of every internal audit function and cannot be what limits this one. The test for using their work is objectivity and competence, plus a systematic and disciplined approach, not independence.\n\n**It documents its tests in its own working paper format.** The format of internal audit's documentation does not affect whether its work can be used, as long as the service auditor can evaluate and reperform it.\n\n**It reports to the CIO, who manages the controls it tested.** This is the answer. The CIO is responsible for the change management controls (CC8.1) that internal audit tested. An internal audit function answering to that person is in no position to report freely on those controls, so its finding of no deviations carries little weight. Reporting to the audit committee, rather than to the managers whose controls it tests, is what supports objectivity.\n\nEven with an objective, competent function, the service auditor tests internal audit's work before using it and makes all significant judgments itself.",
       "followups": [
         "What else besides objectivity must the auditor evaluate?",
         "How does risk affect reliance on internal audit's work?",
         "Where is internal audit's work described in the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00758.mcq-concept.v2",
+      "id": "MCQ-ISC-00758.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Internal audit's tests are useful only if done by people free to report what they found and able to do the work well.\n\nSo before using the work, the service auditor evaluates:\n\n1. **Objectivity**, such as reporting to the audit committee rather than to managers whose controls it tests.\n2. **Competence.**\n3. **A systematic and disciplined approach**, including quality control.\n\nThe auditor also tests the work, and uses less of it the higher the risk or judgment involved. Polar's function reports to the CIO who runs the change controls it tested, which undermines objectivity most.\n\nSee [Using Internal Audit's Work](/isc/soc-engagements/evaluating-soc-2-controls#using-internal-audits-work).",
+      "text": "This question tests what the service auditor evaluates before using internal audit's work, and which finding undermines it most.\n\nThe idea: internal audit's tests can save the service auditor work, but only if the tests were done by people free to report what they found and able to do the work well. The biggest threat to that freedom is reporting to the very person whose controls are being tested.\n\nThe rule: before using internal audit's work, the service auditor evaluates three things:\n\n1. **Objectivity:** the function's place in the organization and the policies that keep it apart from the operations it tests, such as reporting to the audit committee rather than to the managers whose controls it tests.\n2. **Competence.**\n3. **A systematic and disciplined approach**, including quality control.\n\nThe more judgment a test calls for, or the higher the risk, the less the service auditor uses internal audit's work. Before using it, the service auditor tests it, for example by reperforming some items. Internal auditors are not independent of the service organization in any case, which is why the test is objectivity rather than independence.\n\nApplied to Polar:\n\n| Finding | Effect on use of the work |\n|---|---|\n| Staff are Polar employees | None: normal for internal audit |\n| Not independent under the AICPA Code | None: true of every internal audit function |\n| Its own working paper format | None, if the work can be evaluated and reperformed |\n| Reports to the CIO, who manages the tested controls | Undermines objectivity; sharply limits or rules out use |\n\nSo the finding that most limits use of internal audit's work is that it reports to the CIO who manages the controls it tested. See [Using Internal Audit's Work](/isc/soc-engagements/evaluating-soc-2-controls#using-internal-audits-work).",
       "followups": [
         "Why is independence not the test for internal audit?",
         "How does the auditor test internal audit's work before using it?",
         "Would reporting to the CFO raise the same concern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00758.mcq-explain-choices": 2,
-    "MCQ-ISC-00758.mcq-concept": 2,
+    "MCQ-ISC-00758.mcq-explain-choices": 3,
+    "MCQ-ISC-00758.mcq-concept": 3,
     "MCQ-ISC-00758.mcq-remember": 1
   }
 }

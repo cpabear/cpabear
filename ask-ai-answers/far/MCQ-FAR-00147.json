@@ -3,33 +3,33 @@
   "hash": "1a0bb63bd204",
   "answers": [
     {
-      "id": "MCQ-FAR-00147.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00147.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The cost flow method used to measure inventory.\" The policy summary describes methods, especially where GAAP permits a choice, not amounts.\n\n**The maturities of long-term debt for each of the next five years.** These are amounts, so they belong in the long-term debt note.\n\n**The composition of inventory by raw materials, work in process, and finished goods.** This goes in the inventory note. The policy note should not repeat it.\n\n**The amount of depreciation expense recognized for the year.** This is an amount. The policy note describes the depreciation method and useful lives.\n\n**The cost flow method used to measure inventory.** This is the answer. GAAP allows FIFO, LIFO, or weighted average, and readers need to know which was chosen.",
+      "text": "The answer is \"The cost flow method used to measure inventory.\" The summary of significant accounting policies describes methods, not amounts, and its main job is to disclose the methods an entity chose where GAAP permits alternatives.\n\n**The maturities of long-term debt for each of the next five years.** This is an amount, not a method. The five-year maturity schedule is a detailed disclosure that belongs in the long-term debt note.\n\n**The composition of inventory by raw materials, work in process, and finished goods.** This breakdown belongs in the inventory note. The policies note should not repeat details presented elsewhere in the notes, and the composition of inventories is the example the rule names.\n\n**The amount of depreciation expense recognized for the year.** The year's depreciation expense is an amount disclosed in the property, plant, and equipment note. The policies note would describe the depreciation method and useful lives instead, such as \"straight-line over 5 to 40 years.\"\n\n**The cost flow method used to measure inventory.** This is the answer. GAAP lets Bear choose among FIFO, LIFO, and weighted average, and a reader cannot compare Bear's inventory and cost of goods sold with another company's without knowing which one Bear chose. A typical policy reads: \"Inventory is valued at the lower of cost and net realizable value. Cost is determined using the first-in, first-out (FIFO) method.\"\n\nThe three wrong choices share one mistake: each is a number or a breakdown of a balance. Those go in the note for the related account, while Note 1 tells readers how the numbers were prepared.",
       "followups": [
         "Why should Note 1 usually come first?",
         "Does Note 1 cover policies where GAAP allows no choice?",
         "What does the revenue recognition policy describe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00147.mcq-concept.v2",
+      "id": "MCQ-FAR-00147.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The summary of significant accounting policies, usually Note 1, tells readers **how** the numbers were prepared, so they can compare companies. Under ASC 235:\n\n- It discloses methods chosen where GAAP allows alternatives, such as inventory cost flow or depreciation, and unusual or industry-specific applications.\n- It should preferably be the first note, or a separate summary just before the notes.\n- It describes methods, not amounts, and does not repeat details such as inventory composition.\n\nSee [Note 1: Summary of Significant Accounting Policies](/far/financial-statement-presentation/notes-to-financial-statements#note-1-summary-of-significant-accounting-policies).",
+      "text": "This question tests what belongs in the summary of significant accounting policies, usually Note 1.\n\nIn plain English, Note 1 tells readers how the numbers were prepared, so they can compare one company's statements with another's. Two companies with identical inventory can report different cost of goods sold if one uses FIFO and the other LIFO, and the reader needs to know which method each chose.\n\nThe rule, under ASC 235:\n\n- The note discloses the **methods chosen when GAAP permits alternatives**, such as the inventory cost flow method or the depreciation method, along with unusual or industry-specific applications of GAAP.\n- It should preferably be the first note, or a separate summary just before the notes.\n- It describes **methods rather than amounts**, and it should not repeat details presented elsewhere in the notes, such as the composition of inventories or of plant assets.\n\n| Belongs in Note 1 | Belongs in the account's own note |\n|---|---|\n| Inventory cost flow method (FIFO, LIFO, weighted average) | Raw materials, work in process, and finished goods |\n| Depreciation methods and useful lives | Depreciation expense for the year |\n\nApplied to Bear, the debt maturities, the inventory components, and the year's depreciation expense are all amounts or breakdowns, so each goes in the note for its account. The cost flow method is a choice among alternatives, which is exactly what Note 1 exists to disclose. See [Note 1: Summary of Significant Accounting Policies](/far/financial-statement-presentation/notes-to-financial-statements#note-1-summary-of-significant-accounting-policies).",
       "followups": [
         "Which policy areas does Note 1 commonly cover?",
         "What does the inventory note show besides the components?",
         "Where is the cash equivalents definition disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00147.mcq-explain-choices": 2,
-    "MCQ-FAR-00147.mcq-concept": 2,
+    "MCQ-FAR-00147.mcq-explain-choices": 3,
+    "MCQ-FAR-00147.mcq-concept": 3,
     "MCQ-FAR-00147.mcq-remember": 1
   }
 }

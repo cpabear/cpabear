@@ -6,37 +6,37 @@
       "hash": "ad5b573f0588",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.three-compliance-settings.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Did they follow the rules?\" can be asked in three ways, and how hard the CPA looks depends on which.\n\nIt can be a side question. The CPA has just audited the statements, and a lender asks whether anything turned up about the loan covenants. The CPA answers from what it already knows: nothing that we noticed.\n\nIt can be the main question. Someone hires a CPA to look at the rules and nothing else, and gets an opinion or a list of findings.\n\nOr it can be part of an audit of government money, where the law requires an opinion on every major program.",
+          "id": "aud-reporting-on-compliance.three-compliance-settings.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The setting depends on whether compliance is a side question or the main one. That decides how much work the CPA plans, and so how strong the report can be.\n\n- **With an audit (AU-C 806).** Compliance is **incidental**. The CPA has just audited the financial statements, and a lender asks whether anything suggests a broken covenant. The CPA answers from evidence already in the audit file and plans no separate compliance tests. That supports only negative assurance: nothing came to the auditor's attention.\n- **Attestation (AT-C 315).** Compliance is the **principal** objective. Someone, often a regulator, wants a CPA to look at specified rules. An examination aims procedures at those rules and supports an opinion. Agreed-upon procedures lead to a list of findings with no opinion or conclusion.\n- **Government programs (AU-C 935).** Compliance is again a principal objective, but a governmental audit requirement calls for the work. The usual case is a single audit of an entity that spends federal awards. The auditor also follows Government Auditing Standards (GAGAS) and the Uniform Guidance, and gives a separate opinion on each major program.\n\nOn the exam, look for what the CPA was hired to do. \"After completing the audit, the lender asks\" points to AU-C 806. \"A regulator requires an examination of compliance\" points to AT-C 315. \"The nonprofit expended federal awards\" points to AU-C 935. The wrong choices may pair a setting with another setting's result, such as an opinion on covenants under AU-C 806.",
           "followups": [
-            "What makes compliance incidental or principal?",
-            "Which setting gives the most assurance?",
-            "How is negative assurance different from an opinion?"
+            "When is a single audit required?",
+            "What conditions apply before negative assurance can be given?",
+            "Why is a review not one of the choices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.three-compliance-settings.card-example.v2",
+          "id": "aud-reporting-on-compliance.three-compliance-settings.card-example.v3",
           "preset": "card-example",
-          "text": "All three clients here are nonissuers. Bear Co.'s audit is done, and it needs a letter on its net worth covenant: **AU-C 806**, negative assurance.\n\nA regulator wants Kodiak Co.'s data rule compliance examined: **AT-C 315**, an opinion. Koala Clinic spent $2 million of federal grants and has a single audit: **AU-C 935**, an opinion on each major program.",
+          "text": "Three nonissuer clients each ask the CPA about compliance, and each lands in a different setting.\n\n1. **Bear Co.** has just been audited. Its bank wants to know whether anything suggests that Bear broke the net worth covenant. The answer comes from the audit already done: **AU-C 806**, negative assurance.\n2. **Kodiak Co.** must show a regulator that it follows data protection rules, and the regulator requires an examination. The CPA plans tests of those rules: **AT-C 315**, an opinion.\n3. **Grizzly Foundation**, a nonprofit, spent $2,000,000 of federal awards this year, above the $1,000,000 threshold. It needs a single audit: **AU-C 935**, an opinion on each major program.\n\n**Change one fact.** Bear's bank says that negative assurance is not enough and wants an opinion on whether Bear complied with the covenant. Compliance is now the main objective. The CPA needs a separate examination engagement under AT-C 315, with procedures aimed at the covenant and a written assertion requested from Bear's management.",
           "followups": [
-            "Could Bear's bank ask for an examination instead?",
-            "What else applies to Koala's audit besides AU-C 935?",
-            "Could Kodiak ask for agreed-upon procedures?"
+            "What if the regulator accepted agreed-upon procedures?",
+            "What does the auditor test in Grizzly's single audit?",
+            "Who may use the report to Bear's bank?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.three-compliance-settings.card-matters.v2",
+          "id": "aud-reporting-on-compliance.three-compliance-settings.card-matters.v3",
           "preset": "card-matters",
-          "text": "The three answers sound alike to someone outside the profession, and they rest on very different amounts of work. A bank that receives \"nothing came to our attention\" and treats it like an opinion is leaning on tests that nobody ran. It may renew a $5 million loan when one more question would have shown a broken loan term.\n\nThe CPA can stumble too. Taking on an examination and doing only the work behind negative assurance leaves a regulator with an opinion on too little evidence. Settling the setting first tells everyone how much looking is being paid for.",
+          "text": "The three reports can sound alike to someone outside the profession, yet very different amounts of work stand behind them. Keeping the settings apart tells the reader how far to lean on each.\n\nSuppose Panda Industries' bank receives an AU-C 806 report saying that nothing came to the auditor's attention about the debt covenants. The loan officer files it as \"auditor confirms compliance\" and renews a $5,000,000 loan.\n\n- The auditor ran no tests aimed at the covenants. The report rests on what the audit happened to show.\n- The agreement also requires Panda to insure its plant. The report covers accounting matters only, so it is silent on that.\n- Panda let the insurance lapse in the spring, and nobody at the bank asks.\n\nIf the plant burns, the bank's security is gone, and it relied on an assurance that nobody gave.\n\nA mix-up can also start with the CPA. One who accepts a regulator's examination but does only the work behind negative assurance has issued an opinion on too little evidence. The regulator may let an unsafe practice go on. Settling the setting at the start tells everyone how much looking is being paid for, and what the report will be able to say.",
           "followups": [
-            "What work stands behind each kind of report?",
-            "Which of these reports are restricted in use?",
-            "When is a compliance audit required by law?"
+            "Which standard would let the bank get an opinion?",
+            "How does negative assurance differ from an opinion?",
+            "What does the report say about the audit's purpose?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.three-compliance-settings.card-plain": 1,
-        "aud-reporting-on-compliance.three-compliance-settings.card-example": 2,
-        "aud-reporting-on-compliance.three-compliance-settings.card-matters": 2
+        "aud-reporting-on-compliance.three-compliance-settings.card-example": 3,
+        "aud-reporting-on-compliance.three-compliance-settings.card-matters": 3,
+        "aud-reporting-on-compliance.three-compliance-settings.card-detail": 2
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "0287004ac68a",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.negative-assurance-conditions.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The auditor may add that it saw no sign of a broken covenant, but only under two conditions.\n\nFirst, its opinion on the statements is unmodified or qualified, so the figures can be trusted. Second, the covenant concerns accounting matters it actually audited, such as debt ratios, not whether the factory was repainted.",
+          "id": "aud-reporting-on-compliance.negative-assurance-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Negative assurance here is borrowed from the financial statement audit, so it can be no better than that audit. Each condition protects a different part of the loan.\n\n**1. An unmodified or qualified opinion.** Covenants such as minimum net worth are measured from the statements. After an unmodified opinion, the figures can be trusted. After a qualified opinion, they can be trusted except for the matter described, so the assurance is still available. An **adverse opinion** says that the statements as a whole are misstated, and a **disclaimer** says that the auditor could not form an opinion. Neither leaves anything to build on.\n\n**2. Accounting matters that were subjected to audit procedures.** Equity, debt, and working capital were audited. Whether the borrower keeps its insurance or its chief executive was not. The auditor stays silent on those, even when asked.\n\nBoth conditions must hold. A clean opinion does not open the door to a nonaccounting covenant, and an accounting covenant does not help after an adverse opinion.\n\nThere is one further point. If the audit found a broken covenant, the auditor cannot say that nothing came to its attention about it, whatever the opinion. After an adverse opinion or a disclaimer, the auditor may still issue a report under AU-C 806, but only to **describe** noncompliance that it found.\n\nAn exam question may offer \"unmodified opinion only\" as the condition. A qualified opinion is enough.",
           "followups": [
-            "Why is a qualified opinion good enough?",
-            "What does the wording of negative assurance look like?",
-            "What if a covenant was broken?"
+            "Where can the auditor report negative assurance?",
+            "Which covenants are not accounting matters?",
+            "What else is considered when a covenant is broken?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.negative-assurance-conditions.card-example.v1",
+          "id": "aud-reporting-on-compliance.negative-assurance-conditions.card-example.v2",
           "preset": "card-example",
-          "text": "First National Bank wants negative assurance about three borrowers' covenant to keep a current ratio of 2 to 1. All are private.\n\n- **Cub Co.:** unmodified opinion. The ratio comes from audited figures. **Available.**\n- **Panda Industries:** qualified opinion, because of one lease. **Available**, though the auditor thinks about whether the lease affects the ratio.\n- **Grizzly Inc.:** adverse opinion, since it left out a large subsidiary. **Not available**, for any covenant.\n\nThe bank then asks about Cub's promise to keep its CEO for three years. Cub's opinion is clean, but the promise is not an accounting matter, so the auditor **cannot** cover it.",
+          "text": "First National Bank asks the auditors of three private borrowers for negative assurance on the same covenant, a current ratio of at least 2 to 1.\n\n- **Bear Co.** received an unmodified opinion. The ratio comes from audited figures, and nothing suggests a breach. Negative assurance is **available**.\n- **Panda Industries** received a qualified opinion because of how it reports one lease. It is **available** here too, though the auditor considers whether the lease changes the ratio.\n- **Grizzly Inc.** received an adverse opinion because it did not consolidate a large subsidiary. It is **not available**, for this or any other covenant.\n\n**Change one fact.** The bank asks Bear's auditor about a different promise: that Bear will keep its chief executive for three years. Bear's opinion is still unmodified, so the first condition holds. The second fails, because the promise is not an accounting matter that the audit tested. The auditor says nothing about it. The bank can ask Bear for proof or arrange a separate engagement.",
           "followups": [
-            "What if the lease did push the ratio below 2 to 1?",
-            "What could the bank ask for about the CEO promise?",
-            "Is a disclaimer treated like Grizzly's adverse opinion?"
+            "What if Bear's ratio had fallen below 2 to 1?",
+            "Would a disclaimer have the same effect as Grizzly's opinion?",
+            "What separate engagement could cover other promises?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.negative-assurance-conditions.card-matters.v1",
+          "id": "aud-reporting-on-compliance.negative-assurance-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose that an auditor gave an adverse opinion and then wrote to the bank that nothing suggested a breach of the debt covenant. The bank would hold two papers from the same firm, one saying that the balance sheet is wrong and the other taking comfort from it. It might well act on the friendlier one.\n\nThe second condition protects the bank from a different surprise. If the letter seemed to cover insurance and the plant burned down uninsured, the bank would have relied on the auditor for something that the auditor had never opened a file on.",
+          "text": "The conditions keep a lender from getting comfort that the audit cannot support.\n\nSuppose Polar Inc. receives an adverse opinion because it left $3,000,000 of liabilities off its balance sheet. Its reported net worth is $5,500,000, against a covenant minimum of $4,000,000. If its auditor also gave negative assurance on the covenant, the bank would hold two papers from the same firm.\n\n- One says that the balance sheet is wrong.\n- The other says that nothing suggests a breach of a covenant measured from that balance sheet.\n\nCorrected net worth is $5,500,000 - $3,000,000 = $2,500,000, which is $1,500,000 below the minimum. A loan officer in a hurry reads the friendlier paper and does not act, while the bank's chance of being repaid gets worse.\n\nThe second condition prevents a different surprise. If the report seemed to cover the insurance covenant, the bank would stop asking Polar for proof. The auditor never opened a file on it. After a fire, the bank would find that it had relied on an answer nobody had looked for.\n\nThe conditions protect the auditor as well. Each sentence in the report can be traced to work that was done.",
           "followups": [
-            "Which covenants relate to accounting matters?",
-            "Can the auditor still describe noncompliance after an adverse opinion?",
-            "Who may use the letter?"
+            "What could the auditor report about Polar's breach?",
+            "How would the breach affect the classification of Polar's debt?",
+            "Why is a qualified opinion treated differently from an adverse one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.negative-assurance-conditions.card-plain": 2,
-        "aud-reporting-on-compliance.negative-assurance-conditions.card-example": 1,
-        "aud-reporting-on-compliance.negative-assurance-conditions.card-matters": 1
+        "aud-reporting-on-compliance.negative-assurance-conditions.card-example": 2,
+        "aud-reporting-on-compliance.negative-assurance-conditions.card-matters": 2,
+        "aud-reporting-on-compliance.negative-assurance-conditions.card-detail": 1
       }
     },
     {
@@ -100,37 +102,37 @@
       "hash": "29432153cfa9",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The auditor can comment only on what its audit tested. Debt and equity were audited, so it can check the debt-to-equity ratio.\n\nInsurance is different. The auditor may see a premium expense, but did not check the policy's coverage or whether it lapsed. So it says nothing about that covenant.",
+          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor may speak only about covenants that the audit already covered. A debt-to-equity ratio is built from two audited amounts, so the auditor has evidence about it without any extra work. An insurance requirement is a promise about conduct. The audit may have touched an insurance expense, but that does not show whether the policy is in force, covers the right property, or meets the loan's terms.\n\nA simple question sorts most covenants: **can compliance be measured from the audited financial statements?**\n\n- **Yes:** minimum net worth, a maximum debt-to-equity ratio, a minimum current ratio, a limit on dividends.\n- **No:** maintaining insurance, keeping key managers, sending the bank reports by a certain day.\n\nThe report shows this limit in its own words. It says that nothing came to the auditor's attention that caused it to believe the entity failed to comply with the terms **insofar as they relate to accounting matters**. It also says that the audit was not directed primarily toward obtaining knowledge of compliance.\n\nA mixed loan agreement does not block the report. The auditor gives negative assurance on the accounting covenants and leaves the others alone.\n\nThe exam's trap is a covenant that sounds financial. Insurance costs money and appears in expense, so it may seem to be an accounting matter. What counts is whether the **covenant itself** was tested, not whether the topic involves a payment. A lender who wants more can ask for agreed-upon procedures.",
           "followups": [
-            "What other covenants are nonaccounting?",
-            "Could the auditor be hired separately to check insurance?",
-            "Is a dividend limit an accounting matter?"
+            "What opinion on the statements is needed first?",
+            "How could agreed-upon procedures help the lender?",
+            "Who may use the auditor's covenant report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-example.v2",
+          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co.'s loan requires a minimum net worth, limits dividends, requires monthly reports by the 10th, and requires fire insurance.\n\nThe auditor tested equity and dividends, so it can give negative assurance on those two. Report timing and insurance are not audited accounting matters, so it says nothing about them. The bank could ask for specific procedures on those.",
+          "text": "Koala Co.'s loan agreement has four covenants, and its auditor, which has issued an unmodified opinion, sorts them one at a time.\n\n1. **Net worth of at least $3,000,000.** Equity was audited. The auditor can give negative assurance.\n2. **Dividends of no more than $200,000 a year.** Dividends were tested as part of equity. The auditor can cover this one too.\n3. **Monthly reports to the bank by the 10th.** When the reports were sent was never audited, so it is left out.\n4. **Fire insurance on the warehouse.** The policy's terms were not tested, so it is left out.\n\nThe report addresses the first two only.\n\n**Change one fact.** The bank decides that it must know about the insurance and the monthly reports. It engages the CPA for agreed-upon procedures: read the policy, compare its limits with the loan terms, and compare the date of each report with the 10th. The CPA reports what each procedure found, with no opinion or conclusion. The covenants did not become accounting matters. The CPA was hired to look at them directly.",
           "followups": [
-            "What would those specific procedures look like?",
-            "What if the auditor happens to know the insurance lapsed?",
-            "How should the report describe what it covers?"
+            "What if Koala had paid $250,000 of dividends?",
+            "Could the bank ask for an examination instead?",
+            "Where would the auditor report on the first two covenants?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-matters.v2",
+          "id": "aud-reporting-on-compliance.nonaccounting-covenant.card-matters.v3",
           "preset": "card-matters",
-          "text": "A letter that says \"nothing came to our attention about compliance with the loan agreement\", with no limit, sounds as if it covers everything. If the insurance had lapsed in June and the warehouse burned in August, the bank would point to that sentence and to the auditor.\n\nKeeping to accounting matters also helps the bank do its own job. When the report says plainly that it addresses only the debt-to-equity ratio, somebody at the bank will notice that insurance is missing and ask for proof. An open-ended letter would have put that question to sleep.",
+          "text": "A report that seems to cover everything can put a lender's own questions to sleep. The limit to accounting matters shows the lender what is still open.\n\nSuppose Kodiak Co.'s auditor writes that nothing suggests that Kodiak failed to comply \"with the loan agreement\", with no limit. The bank takes the sentence at its word.\n\n- Kodiak's debt-to-equity ratio is fine, and the auditor had good evidence for that.\n- Kodiak's insurance on a $4,000,000 warehouse lapsed in June to save cash. The auditor noticed a smaller insurance expense and thought no more about it.\n- In August the warehouse burns down.\n\nThe building that secured the loan is gone, and no insurer will pay. The bank faces a loss of up to $4,000,000 and points to the auditor's sentence. The auditor had never read the policy.\n\nHad the report said that it addressed accounting matters only, someone at the bank would have noticed that insurance was missing from it and asked Kodiak for the policy. A silence that readers can see is useful. A broad statement with nothing behind it does harm, both to the lender who trusts it and to the auditor who has to explain it.",
           "followups": [
-            "What phrase limits the assurance to accounting matters?",
-            "Does the report say what the audit was aimed at?",
-            "What opinion is needed before this letter?"
+            "What wording limits the report to accounting matters?",
+            "Does the auditor plan extra work for this report?",
+            "What if the auditor knows that a covenant was broken?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -138,8 +140,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.nonaccounting-covenant.card-plain": 2,
-        "aud-reporting-on-compliance.nonaccounting-covenant.card-example": 2,
-        "aud-reporting-on-compliance.nonaccounting-covenant.card-matters": 2
+        "aud-reporting-on-compliance.nonaccounting-covenant.card-example": 3,
+        "aud-reporting-on-compliance.nonaccounting-covenant.card-matters": 3,
+        "aud-reporting-on-compliance.nonaccounting-covenant.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "33ed4fdd6fb8",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.covenant-report-form-and-use.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor has a choice of envelopes. It can write a separate letter about the covenants, or it can add a paragraph to the audit report. The words are much the same.\n\nEither way they are marked \"for these people only\". The bank and the borrower wrote the loan agreement and know what its terms mean. Someone who has never seen it could read \"complied with Section 6\" and imagine all kinds of things.\n\nMany clients prefer the separate letter. Their audit report can then go to everybody, and only the bank gets the page that is about the bank.",
+          "id": "aud-reporting-on-compliance.covenant-report-form-and-use.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both forms carry the same message, so the client can choose the one that suits it. A **separate report** goes only to the people concerned with the loan. An **other-matter paragraph** puts the message inside the auditor's report on the financial statements.\n\nIt is an *other-matter* paragraph because it concerns something not presented in the financial statements. An emphasis-of-matter paragraph would point to something the statements already show. Neither kind changes the opinion.\n\nWhichever form is used, the content includes:\n\n- the negative assurance, limited to covenants that relate to accounting matters\n- a statement that the audit was not directed primarily toward obtaining knowledge of compliance\n- a description of any noncompliance found\n- the alert that restricts use\n\n**Why use is restricted.** The covenants come from an agreement whose terms only its parties know. An outsider could read \"complied with the net worth covenant\" without knowing that the minimum is very low, or that other covenants were left out. The people named in the alert either run the entity, oversee it, or are parties to the agreement or the regulator involved.\n\nThe restriction applies to the compliance message, not to the audit opinion. That is a practical reason to choose the separate report: the audit report can then go to anyone, with no restricted paragraph inside it.\n\nAn exam question may test the restriction, the choice of an other-matter paragraph, or a report with no alert.",
           "followups": [
-            "What does the alert say?",
-            "What else goes into the report?",
-            "Does the paragraph change the audit opinion?"
+            "What conditions must hold before this assurance is given?",
+            "Which covenants can the report address?",
+            "What changes when the auditor finds a breach?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.covenant-report-form-and-use.card-example.v1",
+          "id": "aud-reporting-on-compliance.covenant-report-form-and-use.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co., a private company, has a loan with First National Bank. Its auditor has issued an unmodified opinion and is ready to give negative assurance on the net worth covenant.\n\n**Option 1:** a separate report, addressed to Bear's board, whose use is restricted to the board, management, and First National.\n\n**Option 2:** an **other-matter paragraph** in the audit report itself, with the same restriction.\n\nBear also sends its audit report to suppliers and to a landlord. With option 2, they would find a paragraph about a loan that does not concern them, marked as not for their use. So Bear asks for **option 1**. Both would have been allowed.",
+          "text": "Bear Co., a private company, has a loan from First National Bank with a minimum net worth of $5,000,000. Bear's audited net worth is $6,200,000, and its auditor has issued an unmodified opinion. The auditor can report in either of two ways.\n\n1. **A separate report.** It gives the negative assurance on net worth, and its use is restricted to Bear's management, its board, and First National.\n2. **An other-matter paragraph** in the audit report, with the same message and the same restriction.\n\nBear also sends its audited statements to suppliers and to a landlord. With the second form, they would all find a paragraph about a loan that is not meant for them. Bear chooses the first.\n\n**Change one fact.** Bear's only outside reader is First National. Keeping the message in one document is now simpler, and an other-matter paragraph works just as well. The auditor's evidence, the assurance, and the restriction are the same in both cases. Only the location changes.",
           "followups": [
-            "Could Bear send the separate report to its landlord?",
-            "Why is it an other-matter paragraph, not emphasis-of-matter?",
-            "What if two banks are parties to the agreement?"
+            "Could the separate report be given to Bear's landlord?",
+            "Does the paragraph change the opinion on the statements?",
+            "What would an examination of the covenant require?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.covenant-report-form-and-use.card-matters.v1",
+          "id": "aud-reporting-on-compliance.covenant-report-form-and-use.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the restriction, a covenant letter can wander. A second lender might read \"nothing came to our attention that Bear failed to comply\" as a general statement of good health and lend on the strength of it. It has never seen the agreement, so it does not know that the covenant asks for only $1 million of net worth.\n\nPutting the message in the wrong kind of paragraph confuses in another way. A comment about a loan agreement placed in the basis for the opinion looks as if it had something to do with the opinion. Readers may wonder whether it is a warning.",
+          "text": "A message written for people who know an agreement can mislead people who do not. The restriction tells outsiders that the report was not meant for them.\n\nSuppose Grizzly Inc. owes money to First National, and the covenant asks for net worth of only $1,000,000. Grizzly's net worth is $1,200,000. The auditor's report gives negative assurance and forgets the alert.\n\n- Grizzly hands the report to a second lender, Second State Bank, with a request for $3,000,000.\n- The loan officer reads that nothing suggests a failure to comply with the net worth covenant and takes it as a sign of strength.\n- The officer has never seen the agreement and does not know how low the bar is.\n\nA company with $1,200,000 of equity gets a $3,000,000 loan it may not be able to repay. The second lender is hurt by a sentence that was accurate and meant for someone else.\n\nPutting the message in the wrong place confuses readers in another way. In the basis for opinion section, a remark about a loan would look as if it explained the opinion. A supplier might take it for a warning and stop shipping on credit, although the opinion is clean.",
           "followups": [
-            "Can the auditor stop others from using it?",
-            "When is negative assurance not available?",
-            "How does this compare with an examination report's use?"
+            "Who counts as a party to the agreement?",
+            "What does the report say the audit was not aimed at?",
+            "Why is negative assurance weaker than an opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-reporting-on-compliance.covenant-report-form-and-use.card-plain": 1,
-        "aud-reporting-on-compliance.covenant-report-form-and-use.card-example": 1,
-        "aud-reporting-on-compliance.covenant-report-form-and-use.card-matters": 1
+        "aud-reporting-on-compliance.covenant-report-form-and-use.card-example": 2,
+        "aud-reporting-on-compliance.covenant-report-form-and-use.card-matters": 2,
+        "aud-reporting-on-compliance.covenant-report-form-and-use.card-detail": 1
       }
     },
     {
@@ -194,37 +198,37 @@
       "hash": "81a794261a8b",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.covenant-broken-report.card-plain.v2",
-          "preset": "card-plain",
-          "text": "If the audit shows a loan promise was broken, the report cannot say nothing came to the auditor's attention. It describes the breach.\n\nThe effects can spread. If the lender can now demand payment, the debt may become current. That can raise doubt about whether the company survives.",
+          "id": "aud-reporting-on-compliance.covenant-broken-report.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Negative assurance is true only when nothing has come to the auditor's attention. Once the audit shows a broken covenant, that sentence would be false for the covenant in question, so the report describes what happened instead. The auditor does not soften this because the client expects the bank to forgive the breach.\n\nThe breach also reaches the financial statements themselves:\n\n- **Debt classification.** If the violation makes long-term debt callable at the balance sheet date, the debt is a **current liability**. It stays noncurrent if the lender waives or loses its right to demand repayment for more than one year from the balance sheet date. It can also stay noncurrent if the agreement gives a grace period and a cure within it is probable.\n- **Disclosure.** Readers need to know about the violation and any waiver.\n- **Going concern.** Debt that can be called at once may be more than the company can pay, so the auditor considers whether there is substantial doubt.\n\nIf the client will not correct the classification, the audit opinion is modified. If it becomes **adverse**, negative assurance is lost for every covenant, and an AU-C 806 report can only describe the noncompliance.\n\nWatch for two traps. A banker's remark that the bank does not plan to call the loan is not a waiver. And a waiver fixes the classification, not the compliance report: the covenant was still broken, so the report still describes it.",
           "followups": [
-            "When does the debt stay noncurrent?",
-            "Does a promise not to call the loan count as a waiver?",
-            "Can other covenants still get negative assurance?"
+            "What if the lender waives the right for only six months?",
+            "Which covenants can still get negative assurance?",
+            "How much of the debt is current after a valid waiver?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.covenant-broken-report.card-example.v2",
+          "id": "aud-reporting-on-compliance.covenant-broken-report.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc., a private company, owes $4 million due in six years. It breaches a debt-to-equity limit of 2.0, at 2.6, so the bank may call the loan.\n\nThe compliance report describes the breach. With no waiver, the **$4 million is current**, and the auditor evaluates going concern. A banker saying \"we don't plan to call it\" is not a waiver.",
+          "text": "Polar Inc., a private company, owes $4,000,000 due in six years. Its loan limits debt-to-equity to 2.0, and at December 31, Year 2, the ratio is 2.6. The breach lets the bank call the whole loan.\n\n1. **Compliance report.** The auditor describes the violation of the ratio. It cannot say that nothing came to its attention about that term.\n2. **Balance sheet.** No waiver has been given, so all $4,000,000 is current.\n3. **Going concern.** Polar has $700,000 of cash. It could not repay $4,000,000 on demand, so the auditor evaluates whether there is substantial doubt.\n\nA banker's email that \"we don't plan to call it\" changes none of this.\n\n**Change one fact.** Before the statements are issued, the bank waives its right to call the loan through March 31, Year 4, more than a year after the balance sheet date. The debt goes back to noncurrent, except for any principal due within the year. The compliance report still describes the violation, because Polar did break the covenant.",
           "followups": [
-            "What if Polar refuses to reclassify the debt?",
-            "What would the going concern disclosure say?",
-            "What is the effect of a grace period?"
+            "What if Polar refuses to show the debt as current?",
+            "Would a waiver through June of Year 3 be enough?",
+            "How does a probable cure within a grace period matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.covenant-broken-report.card-matters.v2",
+          "id": "aud-reporting-on-compliance.covenant-broken-report.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that Polar broke a covenant on a $4 million loan, so the bank may demand it all. A supplier who sees the loan still listed as long-term thinks that Polar has years to pay, and extends credit that it would never have given.\n\nFor the bank, a vague report is a lost chance. If the auditor wrote that nothing came to its attention, the bank would not learn that it may call the loan until things were worse. And an auditor who found the breach but forgot its effect on the statements has signed a clean opinion on a balance sheet that is $4 million wrong.",
+          "text": "A broken covenant shifts power to the lender, and both the lender and everyone else who deals with the company need to know it.\n\nSuppose Koala Co. breaches a covenant on a $4,000,000 loan. The auditor finds the breach but thinks of it only as a matter for the bank's report. The loan stays in long-term debt.\n\n- Koala reports $2,000,000 of current assets and $1,000,000 of current liabilities, a current ratio of 2.0.\n- With the callable loan classified correctly, current liabilities are $5,000,000 and the ratio is 0.4.\n\nCurrent liabilities are understated by $4,000,000. A supplier who sees a ratio of 2.0 ships goods on 90-day credit that it would have refused at 0.4. The auditor has given a clean opinion on a balance sheet that is materially wrong.\n\nThe bank is hurt by the opposite omission. If the compliance report said that nothing came to the auditor's attention, the bank would not learn that it may call the loan or ask for more security. By the time it found out, Koala might have less left to pay with.\n\nSo one finding has to go to two places: a plain description in the compliance report, and the right classification and disclosure in the statements.",
           "followups": [
-            "How does an uncorrected classification change the opinion?",
-            "Who must be told about the breach?",
-            "How long must a waiver last to keep the debt long-term?"
+            "When would the loan still be reported as noncurrent?",
+            "How would the opinion change if Koala will not reclassify?",
+            "Does a waiver remove the breach from the report?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -232,8 +236,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.covenant-broken-report.card-plain": 2,
-        "aud-reporting-on-compliance.covenant-broken-report.card-example": 2,
-        "aud-reporting-on-compliance.covenant-broken-report.card-matters": 2
+        "aud-reporting-on-compliance.covenant-broken-report.card-example": 3,
+        "aud-reporting-on-compliance.covenant-broken-report.card-matters": 3,
+        "aud-reporting-on-compliance.covenant-broken-report.card-detail": 2
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "9c5368aa42d4",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-plain.v2",
-          "preset": "card-plain",
-          "text": "A CPA can give an opinion after an examination, or do agreed procedures and report the findings. It cannot do a lighter review that says nothing seemed wrong.\n\nQuestions and comparisons rarely reveal whether rules were followed. Agreed-upon procedures can also test controls over compliance.",
+          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-detail.v1",
+          "preset": "card-detail",
+          "text": "AT-C 315 offers two services, and they differ in who draws the conclusion.\n\n- **Examination.** The practitioner obtains reasonable assurance and gives an **opinion** on whether the entity complied, in all material respects, with the specified requirements. The practitioner decides what to test and requests a written assertion from the responsible party.\n- **Agreed-upon procedures.** The practitioner performs only the procedures that the engaging party has agreed to and reports the **findings**. There is no opinion or conclusion. The reader decides what the findings mean.\n\n**Why no review?** A review rests mainly on inquiry and analytical procedures. Those work for financial statements, where amounts relate to one another in predictable ways. They say little about whether a rule was followed. Asking a manager whether the hiring rules were met, or comparing this year's payroll with last year's, would not reveal a missing background check. A reader could take more comfort from the report than the work supports.\n\nInternal control over compliance needs care. Agreed-upon procedures on it fall under AT-C 315. An **examination** of its effectiveness is also possible, but it follows the general examination standard, AT-C 205.\n\nWhichever service is chosen, the responsible party must first accept responsibility for compliance and for the related controls, and must evaluate whether the entity complied.\n\nOn the exam, \"limited assurance on compliance with a contract\" is the wrong choice, and so is an agreed-upon procedures report that ends with an opinion.",
           "followups": [
-            "What does the examination report say?",
-            "Can the controls over compliance be examined?",
-            "Why might a customer choose agreed-upon procedures?"
+            "What if management refuses to give a written assertion?",
+            "What does GAGAS add to a compliance examination?",
+            "How do these services differ from negative assurance on covenants?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-example.v2",
+          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-example.v3",
           "preset": "card-example",
-          "text": "A state agency asks a CPA to \"review\" whether Cub Center followed a grant's hiring rules. Reviews of compliance are not allowed.\n\nThe CPA can instead examine compliance and give an opinion, or perform agreed procedures, such as checking 30 employee files for rule compliance and supervisor approval. The second option reports findings without an opinion.",
+          "text": "A state agency gives Koala Co. a grant and asks a CPA to \"review\" whether Koala followed the grant's hiring rules. The CPA cannot accept that, because AT-C 315 does not permit a review of compliance. It offers the two services that are allowed.\n\n1. **An examination.** The CPA plans tests of the hiring rules, requests a written assertion from Koala, and gives an opinion on whether Koala complied in all material respects.\n2. **Agreed-upon procedures.** The agency agrees to a list: for 30 new employees, check the file for a background check and a supervisor's approval, and report each exception. The CPA reports, for example, that 2 of the 30 files had no background check, and says nothing about compliance overall.\n\nThe agency wants details at a lower cost and chooses the second.\n\n**Change one fact.** The agency must certify to the legislature that Koala complied. A list of findings leaves that judgment to the agency. An opinion gives it a CPA's conclusion, so the examination now fits better, even though it needs more work.",
           "followups": [
-            "Must Cub sign an assertion for these procedures?",
-            "What would the examination have added?",
-            "Who decides that 30 files are enough?"
+            "Who decides that 30 files are enough?",
+            "What would two missing checks mean in an examination?",
+            "What must Koala accept before the work begins?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-matters.v2",
+          "id": "aud-reporting-on-compliance.compliance-attestation-services.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that an agency could get a \"review\" of whether a charity follows its hiring rules. The CPA would ask the charity's director whether the rules were followed, compare this year's payroll with last year's, and report no known problem. The agency would send another $500,000, never learning that six of those hired had not been checked for a criminal record.\n\nA CPA who agrees to such a job breaks the attestation standards, whatever the fee and however kindly it was meant. The safer course is to explain the two services and let the agency choose how much certainty it needs.",
+          "text": "The ban on reviews protects readers from a report that sounds like more than it is.\n\nSuppose an agency could get a \"review\" of whether Panda Industries follows the safety rules of a $500,000 contract. The CPA asks Panda's plant manager whether the rules were followed, compares this year's safety spending with last year's, and reports that nothing suggests a problem.\n\n- The plant manager had skipped the monthly equipment inspections since April.\n- Nobody asked for the inspection logs, because inquiry and comparison do not require it.\n- The agency reads the report as a pass and renews the contract for another $500,000.\n\nWorkers go on using machines that no one has inspected, and the agency pays for safety it is not getting. The report was not false, but it left an impression that the work could not support.\n\nEither permitted service avoids this. An examination would have included tests of the inspections. Agreed-upon procedures would have told the agency exactly what was checked, so it could see that the logs were or were not on the list.\n\nThe CPA is protected as well. One who agreed to the review would have broken the attestation standards, however willing the client was.",
           "followups": [
-            "What other subjects cannot be reviewed?",
-            "How does GAGAS affect these engagements?",
-            "What must management accept before the work starts?"
+            "What evidence would an examination of the inspections need?",
+            "Can the CPA report on Panda's controls over safety rules?",
+            "What opinion would follow from missing most inspections?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.compliance-attestation-services.card-plain": 2,
-        "aud-reporting-on-compliance.compliance-attestation-services.card-example": 2,
-        "aud-reporting-on-compliance.compliance-attestation-services.card-matters": 2
+        "aud-reporting-on-compliance.compliance-attestation-services.card-example": 3,
+        "aud-reporting-on-compliance.compliance-attestation-services.card-matters": 3,
+        "aud-reporting-on-compliance.compliance-attestation-services.card-detail": 1
       }
     },
     {
@@ -288,37 +294,37 @@
       "hash": "c459a39aab1b",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The CPA asks management to state in writing whether it complied. Management is the one responsible for following the rules.\n\nIf it refuses, it may know it did not comply, or want to avoid being held to an answer. Either way, the CPA should not vouch for what management will not, so it ordinarily withdraws.",
+          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Compliance is management's job, and the written assertion is where management owns it. The practitioner examines whether the entity complied. It does not take over the duty to comply, or the duty to know.\n\nThe assertion does two things. It **acknowledges responsibility** for compliance, and it **states whether** the entity complied. The date or period matters: \"as of June 30, Year 1\" covers one moment, while \"during the year ended December 31, Year 1\" covers all twelve months.\n\n**Why refusal is so serious.** Management knows more about the entity's conduct than the practitioner ever will. If it will not say in writing whether the entity complied, it may know of a violation, may not have checked, or may not want to be held to an answer. Each of these casts doubt on everything else that management says during the work. That is why the practitioner ordinarily withdraws, and does not simply carry on and gather more evidence.\n\nRefusing is different from admitting a problem. If management states in writing that the entity did **not** comply, it has given an assertion. The examination can go on, and the practitioner reports the noncompliance.\n\nWhen material noncompliance exists, the practitioner reports directly on **compliance**, not on the assertion. An opinion that management's admission of failure is \"fairly stated\" would sound like good news.\n\nThe exam's wrong choices may keep the engagement alive: issue a qualified opinion, or switch to a review, which is not permitted for compliance.",
           "followups": [
-            "What does a proper assertion say?",
-            "Is an assertion needed for agreed-upon procedures?",
-            "Can the CPA give a qualified opinion instead?"
+            "What must management do before the engagement is accepted?",
+            "What opinion applies when the evidence is not available?",
+            "What does an unmodified compliance opinion say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-example.v1",
+          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. holds a state contract with rules on how it disposes of chemicals. The state wants an examination for Year 1. The CPA asks for a statement such as: \"Grizzly complied, in all material respects, with the disposal requirements of the contract during the year ended December 31, Year 1.\"\n\nGrizzly's president says, \"You're the expert. You tell us.\" The CPA explains that management has to evaluate its own compliance and take responsibility for it. He still refuses.\n\nThe CPA **withdraws**. Had he signed, and had the CPA then found two illegal shipments, the engagement would have gone on, with an opinion that describes them.",
+          "text": "Grizzly Inc. holds a state contract with rules on how it disposes of chemicals, and the state requires an examination for Year 1. The CPA asks management for a written statement such as \"Grizzly complied, in all material respects, with the disposal requirements of the contract during the year ended December 31, Year 1.\"\n\n1. **The refusal.** Grizzly's president answers, \"You're the expert. You tell us.\"\n2. **The explanation.** The CPA says that management has to evaluate its own compliance and take responsibility for it. An outside opinion does not replace that.\n3. **The result.** The president still refuses, so the CPA **withdraws**.\n\nThe CPA's own skill does not solve the problem. It could test every shipment it knows of and still not know about one that Grizzly chose not to mention.\n\n**Change one fact.** The president signs a statement that Grizzly complied except for two shipments sent to an unlicensed site. That is an assertion, so the engagement goes on. The CPA tests compliance, decides how serious the two shipments are, and reports directly on compliance.",
           "followups": [
-            "What if management asserts that it did not comply?",
-            "What time period can the assertion cover?",
-            "Does it matter if the CPA's tests found no exceptions?"
+            "What opinion might the two illegal shipments lead to?",
+            "Can the assertion cover a single date?",
+            "Who is the responsible party in this engagement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-matters.v2",
+          "id": "aud-reporting-on-compliance.compliance-assertion-refused.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that Grizzly must show the state that it followed its waste rules, but will not say so in writing. If the CPA carries on, the state reads an opinion that Grizzly complied, with no sign that Grizzly itself would not say so. If chemicals turn up in a river, only the CPA ever claimed anything.\n\nThe request has a use even when nobody refuses. To sign, management has to check, and may find a missed deadline. A CPA who treats the assertion as a form to be collected at the end gives up that early warning.",
+          "text": "The assertion keeps responsibility where it belongs. Without it, the CPA would be the only one who ever said that the entity followed the rules.\n\nSuppose Polar Inc. must show a regulator that it treated its waste water all year. Management will not put anything in writing, and the CPA decides to go ahead. Its tests of 25 days find no exceptions, and it gives a clean opinion.\n\n- Polar's plant had bypassed the treatment system on 40 other days, and management knew.\n- The regulator reads an opinion that Polar complied and closes its file. Nothing tells it that Polar had refused to say so itself.\n- The dumping continues, and a town downstream drinks the water.\n\nWhen it comes to light, Polar can say truthfully that it never claimed to have complied. The CPA is left alone with the claim, and the refusal, the strongest warning it had, is sitting in its own working papers.\n\nThe request is useful even when nobody refuses. To sign, management has to check first, and checking may turn up a missed filing while there is still time to deal with it. Asking early in the work gives that a chance to happen.",
           "followups": [
-            "What must management do before it can assert?",
-            "Does the CPA report on the assertion or on compliance?",
-            "How does this compare with a representation letter?"
+            "What should Polar's management evaluate before signing?",
+            "Could agreed-upon procedures have been used here?",
+            "What opinion fits 40 days of bypassed treatment?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -326,8 +332,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.compliance-assertion-refused.card-plain": 2,
-        "aud-reporting-on-compliance.compliance-assertion-refused.card-example": 1,
-        "aud-reporting-on-compliance.compliance-assertion-refused.card-matters": 2
+        "aud-reporting-on-compliance.compliance-assertion-refused.card-example": 2,
+        "aud-reporting-on-compliance.compliance-assertion-refused.card-matters": 3,
+        "aud-reporting-on-compliance.compliance-assertion-refused.card-detail": 1
       }
     },
     {
@@ -335,37 +342,37 @@
       "hash": "816c66adeb7a",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three questions, in order. Was a rule broken? If only in small ways that no reader would care about, the opinion is clean, because it promises compliance \"in all material respects\" and not perfection.\n\nWas it broken in a way that matters, but in one spot? Then the opinion says \"except for\" that spot.\n\nDid the failure run through the whole thing? Then \"except for\" would be misleading, because so little is left. The opinion says flatly that the company did not comply.\n\nThese are the same three steps that an auditor uses for financial statements. Only the yardstick is different.",
+          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions decide the opinion. Does the noncompliance matter to someone relying on the report? If it does, is it confined to one part, or does it run through the whole?\n\n- **Immaterial: unmodified.** The opinion says that the entity complied \"in all material respects\". It never promised perfection, so a few small slips do not make it false.\n- **Material but not pervasive: qualified.** One requirement or one stretch of time failed, and the rest held. \"Except for the noncompliance described\" tells the reader exactly where to look and that the rest can be relied on.\n- **Material and pervasive: adverse.** The failure is so broad that \"except for\" would mislead, because little would be left once the exception was taken out. The opinion says plainly that the entity did not comply.\n\nThese are the steps used for a misstatement in financial statements. The yardstick is different: the rules of a contract or regulation in place of GAAP.\n\n**Missing evidence is a separate branch.** If the practitioner cannot get enough evidence, the choice is between a qualified opinion and a **disclaimer**. An adverse opinion requires proof that the entity did not comply, not just a gap in the file.\n\nWhen there is material noncompliance, the opinion is on compliance itself, not on management's assertion.\n\nOn the exam, look at how much of the requirement was missed. One late filing out of many suggests an unmodified or qualified opinion. Missing half of the required filings, with most of the amounts unreported, suggests an adverse one.",
           "followups": [
-            "What if the evidence is missing instead?",
-            "How does a CPA judge that something is pervasive?",
-            "Are immaterial exceptions reported anywhere?"
+            "When would the practitioner disclaim an opinion?",
+            "How is materiality set in a single audit?",
+            "What goes into a GAGAS compliance examination report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-example.v2",
+          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-example.v3",
           "preset": "card-example",
-          "text": "A CPA examines Panda Industries' contract to deliver 1,000 meals on each of 250 days.\n\nTwo deliveries 20 minutes late: **unmodified**. No meals during a three-week strike, which is material but contained: **qualified**, \"except for\" the failure. About 600 meals delivered on most days while billing 1,000: pervasive, so **adverse**.",
+          "text": "Panda Industries has a contract with a city to deliver 1,000 meals on each of 250 days, or 250,000 meals a year. A CPA examines its compliance. Three versions of the facts give three opinions.\n\n1. **Two deliveries were 20 minutes late.** No meals were missed, so this is immaterial. The opinion is **unmodified**.\n2. **A strike stopped all deliveries for 15 days.** That is 15 × 1,000 = 15,000 meals, or 6% of the contract, on days when nobody was served. It matters, but it is contained. The opinion is **qualified**, \"except for\" the strike.\n3. **Panda delivered about 600 meals on most days and billed for 1,000.** The shortfall is 40% on those days and runs through the year. The opinion is **adverse**.\n\n**Change one fact.** In the third version, Panda has lost its delivery records, and the CPA cannot tell how many meals were served. The CPA has no proof of noncompliance, only a lack of evidence. If the possible effect is material and pervasive, the opinion becomes a **disclaimer**, not an adverse opinion.",
           "followups": [
-            "What if Panda lost its delivery records?",
             "What if the city had agreed to pause deliveries?",
-            "What does the report say about the short deliveries?"
+            "Would Panda's admission of the shortfall stop the engagement?",
+            "How does the CPA judge whether a failure is pervasive?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters.v2",
+          "id": "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that a company delivering a city's school lunches fell short during a strike. If the opinion says \"except for the strike weeks\", the city withholds payment for those days and keeps its supplier. If it says \"did not comply\", it ends the contract. An adverse opinion where a qualified one was due could put a decent company out of business.\n\nThe softer error costs the public. If the CPA wrote \"except for\" about a company that shorted most of its deliveries, the city would renew, and children would miss lunch for another year.",
+          "text": "People act on the difference between \"except for\" and \"did not comply\", so the wrong level of opinion leads to the wrong decision.\n\nSuppose Kodiak Co. runs buses for a school district and must inspect each of its 20 buses every month. It skipped all inspections in one month, when its only mechanic was ill, and did the other 11 months.\n\n- A **qualified** opinion lets the district see one bad month. It asks for a backup mechanic and keeps the contract.\n- An **adverse** opinion says that Kodiak did not comply. The district may cancel, and a company that met the rule for 11 of 12 months loses its largest customer.\n\nNow suppose that Kodiak inspected only 4 of the 20 buses all year. If the CPA still writes \"except for\", the district reads it as a company with one weak spot and renews. In fact, 16 of 20 buses, or 80%, carried children without a check.\n\nThe first error punishes the entity for more than it did. The second leaves the public at risk. The three levels exist so that the words in the report match the size of the failure, and a reader who sees only the opinion paragraph still reacts in proportion.",
           "followups": [
-            "Do major program opinions work the same way?",
-            "How is materiality set for compliance?",
-            "When is a disclaimer the right answer?"
+            "What if the inspection logs could not be found?",
+            "Does the CPA report on management's assertion here?",
+            "Would two late inspections change the opinion?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -373,8 +380,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-plain": 1,
-        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-example": 2,
-        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters": 2
+        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-example": 3,
+        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-matters": 3,
+        "aud-reporting-on-compliance.qualified-vs-adverse-compliance.card-detail": 1
       }
     },
     {
@@ -382,37 +390,37 @@
       "hash": "9deade77c9ef",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two reports in the same package both have \"compliance\" in the title, and they look through different windows.\n\nThe GAGAS report comes from the audit of the financial statements. It asks whether any broken law or contract could make the statements wrong. The auditor tells what it saw on the way and gives no verdict.\n\nThe major program report comes from work aimed at the programs themselves. For each big federal program, it asks whether the rules that matter to that program were followed. The auditor tested enough to answer, so it gives an opinion, one for each.",
+          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two reports come from different audits done side by side, so they answer different questions.\n\n**The GAGAS report** comes from the financial statement audit. The auditor looks at laws, regulations, contracts, and grant agreements because breaking them could have a direct and material effect on the **statements**. It reports what its tests turned up, along with internal control matters. Compliance was not the objective, so there is no opinion on it.\n\n**The major program report** comes from the compliance audit. The auditor picks out the requirements that apply to each major program, assesses the risk of material noncompliance, and tests both controls and compliance. That is enough work to support an **opinion**, and each program gets its own.\n\nMateriality follows the same split. For the first report, it is set for the statements as a whole. For the second, it is set for **each major program**. So $100,000 of improper costs might be trivial to a city's statements and serious for a $900,000 program.\n\n| | GAGAS report | Major program report |\n|---|---|---|\n| Needed for | Every Yellow Book financial audit | A single audit |\n| Measured against | The financial statements | Each major program |\n\nA failure in one program affects only that program's opinion. Another program can still have an unmodified opinion in the same package.\n\nA trap to watch for is an \"opinion on compliance\" in the GAGAS report. Ask which report the question describes before you decide whether it has an opinion.",
           "followups": [
-            "Which report exists without a single audit?",
-            "What does each report say about internal control?",
-            "Can the same problem appear in both?"
+            "When does an entity need a single audit?",
+            "How does the auditor assess risk for each requirement?",
+            "Can one problem appear in both reports?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-example.v2",
+          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-example.v3",
           "preset": "card-example",
-          "text": "Bear City's single audit finds two problems.\n\nIt mishandled $3 million in a restricted fund, affecting its financial statements. That goes in the **GAGAS report**, with no compliance opinion. In its housing program, $90,000 of a $900,000 grant went to ineligible families. That is material to the program, so the **major program report** gives a qualified opinion on housing.",
+          "text": "Bear City has a single audit with two major programs, housing ($900,000 of federal awards) and transit ($6,000,000). The auditor finds two problems.\n\n1. **Bear City spent $3,000,000 of bond money on purposes the bond agreement forbids.** That could have a direct and material effect on the city's financial statements, so it goes in the **GAGAS report**. The report describes it and gives no opinion on compliance.\n2. **The housing program paid $90,000 to families who did not qualify.** That is 10% of the program and material to it. The **major program report** gives a qualified opinion on housing and an unmodified opinion on transit.\n\n**Change one fact.** The $90,000 of ineligible payments was in the transit program instead. It is now $90,000 ÷ $6,000,000 = 1.5% of the program. The auditor may well judge that it is not material to transit, so the opinion on that program could stay unmodified. The same dollars lead to a different result because materiality is set program by program.",
           "followups": [
-            "What if the $3 million had come from a major program?",
-            "Where are the $90,000 of questioned costs listed?",
-            "Does either problem change the statement opinion?"
+            "Would the $90,000 matter to the city's financial statements?",
+            "What makes a program a major program?",
+            "What does the GAGAS report say about internal control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters.v2",
+          "id": "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppose that a city's housing program paid $90,000 to families who did not qualify. A housing agency that picks up the GAGAS report sees \"no instances of noncompliance required to be reported\" and may think that the program passed. The $90,000 is in the major program report.\n\nThe city can fall into the same trap when it speaks to the public. If it announces that \"auditors gave an opinion that we follow all laws\", it has mixed the two. There is an opinion only on each major program. On the rest, there is only a description of what the auditor's tests turned up.",
+          "text": "Both reports say \"compliance\" in their titles and arrive in the same package, so it is easy to read one as if it were the other.\n\nSuppose Grizzly Foundation spends $5,000,000 of federal awards, including a $700,000 research grant that required matching funds. Grizzly did not provide $180,000 of the match. The agency that funds the research opens the package and reads only the GAGAS report.\n\n- That report describes no compliance finding, because $180,000 is not material to Grizzly's statements.\n- The agency concludes that its grant was well run and sends another $700,000.\n- The qualified opinion on the research grant, with the $180,000 of questioned costs, sits a few pages later, unread.\n\nThe agency loses the chance to recover the money or fix the problem, and taxpayers cover a share that Grizzly had promised to pay.\n\nThe recipient can misread the package too. If Grizzly tells donors that \"the auditors gave an opinion that we follow all laws\", it is wrong. There is an opinion on each major program only. For everything else, there is a description of what the auditor's tests happened to show, and donors may lean on a promise that nobody made.",
           "followups": [
-            "Who reads each of these reports?",
-            "How is materiality different in the two?",
-            "What other reports are in a single audit?"
+            "Why is $180,000 material to one report only?",
+            "Who sets the compliance requirements that are tested?",
+            "What standards apply to a single audit?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -420,8 +428,9 @@
       ],
       "versions": {
         "aud-reporting-on-compliance.gagas-vs-major-program-report.card-plain": 1,
-        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-example": 2,
-        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters": 2
+        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-example": 3,
+        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-matters": 3,
+        "aud-reporting-on-compliance.gagas-vs-major-program-report.card-detail": 1
       }
     }
   ]

@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00655.mcq-concept.v3",
+      "id": "MCQ-TCP-00655.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When converted property has a mortgage, the insurer or condemning authority usually pays the lender first. That payment is still part of your proceeds, because it pays off your own debt.\n\nSection 1033 then compares the total proceeds with the total cost of the replacement. Gain is recognized on the proceeds not reinvested, up to the realized gain. Unlike a like-kind exchange, mortgage relief is not treated as boot, and you need not trace the insurance money into the new property.\n\nSo Panda's proceeds are the full $420,000, including the lender's $100,000. It spent only $350,000 on the replacement, so $70,000 is taxed. See [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
+      "text": "This question tests how a mortgage on converted property fits into §1033.\n\nWhen converted property is subject to a mortgage, the insurer or condemning authority usually pays the lender first. That payment is still part of the proceeds, because it pays off the owner's own debt. The amount realized is everything paid for the property, including the part that went to the lender.\n\nOn the other side, §1033 compares those total proceeds with the total cost of the replacement. There is no netting of liabilities, as there would be in a like-kind exchange, and the owner does not have to trace the insurance money into the new property.\n\n| Mortgage on the old property | Like-kind exchange (§1031) | Involuntary conversion (§1033) |\n|---|---|---|\n| Treated as | Liability relief, which is boot received | Part of the proceeds |\n| Gain recognized to the extent of | Net boot received | Proceeds not reinvested |\n\nFor Panda:\n\n- Proceeds: $100,000 to the lender + $320,000 to Panda = $420,000.\n- Realized gain: $420,000 - $180,000 = $240,000.\n- Proceeds not reinvested: $420,000 - $350,000 = $70,000.\n- Recognized gain: the lesser, $70,000.\n\nHad Panda borrowed another $70,000 and bought a $420,000 building, it would have recognized nothing. See [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
       "followups": [
         "Does Panda have to trace the insurance money?",
         "What if the insurer had paid the lender $200,000?",
         "How is Panda's basis in the new building computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00655.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00655.mcq-explain-choices": 2,
-    "MCQ-TCP-00655.mcq-concept": 3,
+    "MCQ-TCP-00655.mcq-concept": 4,
     "MCQ-TCP-00655.mcq-steps": 2
   }
 }

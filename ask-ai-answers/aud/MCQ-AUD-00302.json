@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00302.mcq-concept.v2",
+      "id": "MCQ-AUD-00302.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Physical controls** protect tangible assets and places: locks, badge readers, cameras, safes. **Logical access controls** protect systems and data: passwords, multi-factor authentication, role-based permissions, encryption.\n\nOne cannot stand in for the other. Because financial data now lives in systems, weak logical access can undo strong physical security. Polar's server room is secure, but its shared password lets anyone who knows it reach the data.\n\nSee [Control Activities](/aud/internal-control/coso-framework#control-activities).",
+      "text": "This question tests the difference between physical and logical access controls, two of the common types of control activities.\n\n**Physical controls** protect tangible assets and locations: locks, badge readers, cameras, safes, and periodic counts compared with the records. **Logical access controls** protect systems and data: user authentication (passwords and multi-factor authentication), role-based permissions that match access to the job, and encryption.\n\nBoth matter, but they guard different things, and one cannot stand in for the other. Because most financial data now lives in systems, weak logical access can undo strong physical security. As the chapter puts it, a locked office does not help if anyone can log into the accounting system from home.\n\n| Polar's control | Type | What it protects | Strength |\n|---|---|---|---|\n| Locked server room, badge entry, cameras | Physical | The servers and the room | Strong |\n| One user name and password shared by the accounting staff, usable from any computer | Logical | The accounting system and its data | Weak |\n\nPolar's servers are well protected, but its data is not. Anyone who knows the shared password can reach the accounting system from anywhere, and because everyone uses the same login, no one can tell who made a given change. So weak logical access can undo the protection the locked server room provides. See [Control Activities](/aud/internal-control/coso-framework#control-activities).",
       "followups": [
         "What would role-based permissions look like at Polar?",
         "Is multi-factor authentication a logical access control?",
         "Which other control activity types does the chapter list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00302.mcq-explain-choices": 1,
-    "MCQ-AUD-00302.mcq-concept": 2,
+    "MCQ-AUD-00302.mcq-concept": 3,
     "MCQ-AUD-00302.mcq-remember": 1
   }
 }

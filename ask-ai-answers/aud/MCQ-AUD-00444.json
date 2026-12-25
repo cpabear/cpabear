@@ -3,33 +3,33 @@
   "hash": "6d89f9b49877",
   "answers": [
     {
-      "id": "MCQ-AUD-00444.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00444.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion that makes no reference to the service organization. The missing SOC 1 report did not limit the audit, because the auditor vouched the additions to invoices and recalculated depreciation, and found no misstatements.\n\n**A disclaimer of opinion, because no controls could be tested.** A disclaimer needs a scope limitation that is material and pervasive. Substantive procedures gave enough evidence here.\n\n**A qualified opinion, because no SOC 1 report was available.** A missing report limits scope only when the auditor cannot get evidence another way. Here it could.\n\n**An unmodified opinion with an other-matter paragraph about the service organization.** Nothing about the service organization needs to be reported, and that kind of paragraph is not used to describe how evidence was obtained.\n\n**An unmodified opinion that makes no reference to the service organization.** This is the answer. Ursa's own records allowed the substantive testing, and an unmodified report does not mention the service organization.",
+      "text": "The answer is an unmodified opinion that makes no reference to the service organization. The lack of a SOC 1 report did not limit the scope of the audit, because the auditor obtained sufficient appropriate evidence another way: it vouched the additions to Ursa's invoices and recalculated depreciation. With no misstatements found, the opinion is unmodified.\n\n**A disclaimer of opinion, because no controls could be tested.** A disclaimer is for a scope limitation whose possible effects are material and pervasive. There is no scope limitation here, because substantive procedures gave the auditor the evidence it needed.\n\n**A qualified opinion, because no SOC 1 report was available.** A missing SOC report limits the scope only when the auditor cannot obtain sufficient appropriate evidence in other ways. Here it could, and did.\n\n**An unmodified opinion with an other-matter paragraph about the service organization.** Nothing about the service organization needs to be communicated in the report, and an other-matter paragraph is not used to describe how the auditor obtained its evidence.\n\n**An unmodified opinion that makes no reference to the service organization.** This is the answer. When no suitable report is available, one way to obtain evidence is more substantive procedures on the records the user entity keeps. Ursa kept copies of every purchase invoice and of the depreciation schedules the service organization sends, which made those procedures possible. And a report with an unmodified opinion does not refer to the service organization or its work.\n\nThe deciding fact is that Ursa kept its own records. Without them, and with no way to perform procedures at the service organization, the same missing report could have become a scope limitation.",
       "followups": [
         "What other ways can an auditor get evidence without a SOC report?",
         "What if Ursa had kept no copies of the invoices?",
         "When would a missing SOC report lead to a qualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00444.mcq-concept.v2",
+      "id": "MCQ-AUD-00444.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "No SOC report does not mean no evidence. The user auditor can perform procedures at the service organization, have another auditor do so, or do more substantive work on the user entity's records.\n\nA scope limitation arises only if the auditor still cannot get sufficient appropriate evidence about significant services. Separately, an unmodified report does not refer to a service auditor's work unless law or regulation requires it.\n\nUrsa kept invoices and depreciation schedules, so the auditor's testing was enough. The opinion is unmodified and silent about the service organization. See [Effect on the Auditor's Report](/aud/internal-control/soc-reports#effect-on-the-auditors-report).",
+      "text": "This question combines two rules from the chapter: what to do when no SOC report is available, and how the auditor's report treats a service organization.\n\n**No SOC report is not the same as no evidence.** If no suitable report is available, the user auditor can obtain evidence in other ways:\n\n- performing procedures at the service organization,\n- having another auditor perform them, or\n- performing more substantive procedures on the records the user entity keeps.\n\nA scope limitation arises only when the auditor cannot obtain sufficient appropriate evidence about services that are significant to the financial statements. Then the opinion is qualified or disclaimed, depending on how material and pervasive the possible effects are.\n\n**The report stays silent about the service organization.** The user auditor does not refer to the work of a service auditor in a report containing an unmodified opinion, unless law or regulation requires it. A reference could be misread as dividing responsibility or as a qualification.\n\nApplied to Ursa: the service organization has no SOC 1 report, but Ursa keeps every purchase invoice and the depreciation schedules the service organization sends. The auditor vouches the additions and recalculates depreciation, the third route above, and obtains sufficient appropriate evidence. With no scope limitation and no misstatements, the opinion is unmodified, and it makes no reference to the service organization. See [Effect on the Auditor's Report](/aud/internal-control/soc-reports#effect-on-the-auditors-report).",
       "followups": [
         "What if the service organization had refused access and Ursa kept nothing?",
         "Could the auditor have performed procedures at the service organization instead?",
         "Must the auditor still understand the service organization's controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00444.mcq-explain-choices": 2,
-    "MCQ-AUD-00444.mcq-concept": 2,
+    "MCQ-AUD-00444.mcq-explain-choices": 3,
+    "MCQ-AUD-00444.mcq-concept": 3,
     "MCQ-AUD-00444.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "d2bf2304bf2a",
   "answers": [
     {
-      "id": "TBS-REG-00015.tbs-concept.v2",
+      "id": "TBS-REG-00015.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Whether a party must still perform, or has breached, depends on the kind of contract and what happened.\n\n- **Conditions.** A condition precedent is an event that must happen before a duty arises. If it fails despite good faith, the duty never arises.\n- **Standard of performance.** Services need substantial performance in good faith. Goods must conform in every respect (perfect tender), with a right to cure while delivery time remains.\n- **Discharge.** Death ends a personal services contract. Higher costs alone excuse nobody.\n- **Substitutes.** An accord is an agreement to accept something different in payment, and until it is performed, the old debt stays enforceable. A party that delegates its duties stays liable unless the other side releases it in a novation.\n- **Repudiation.** A clear refusal in advance can be treated as a breach at once.\n\nMatch each of Ardent's disputes to one of these. See [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
+      "text": "A contract dispute comes down to two questions: did the duty to perform ever arise, and if it did, what ended it? A party who still owes performance and does not give it is in breach. One whose duty never arose, or was discharged, owes nothing.\n\n- **Conditions.** A condition precedent must happen before a duty arises. A condition subsequent ends a duty that already exists.\n- **How good performance must be.** Under common law, which covers services and real estate, substantial performance in good faith earns the price, less damages for minor defects. For goods, the UCC lets a buyer reject goods that fail to conform in any respect, but a seller whose time for delivery has not run out may cure.\n- **Excuses.** Performance is excused when it becomes objectively impossible, or when an unforeseen event makes it extremely and unreasonably costly. A fixed price exists to place ordinary price risk on the seller. Frustration is about losing the purpose of the deal, not its profit.\n- **Substitute deals.** An accord is a promise to accept something different, and it only suspends the old debt until it is carried out. A novation replaces an old party or duty at once, but needs everyone's agreement. Delegating duties alone does not release the party who delegates.\n- **Refusing early.** A clear statement that a party will not perform can be treated as a breach at once.\n- **Remedies.** Contract damages compensate. They generally do not punish.\n\nFor each matter in Ardent's memo, first decide whether it concerns goods or services. Then look for the event that the memo relies on, and ask whether it really has the effect the memo claims. See [Performance and Discharge](/reg/business-law/contracts#performance-and-discharge).",
       "followups": [
-        "How does an accord differ from a novation?",
-        "What is substantial performance?",
-        "When is performance commercially impracticable?"
+        "What are concurrent conditions?",
+        "What happens when a contract right is assigned without notice?",
+        "When may an unlicensed contractor collect payment?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00015.tbs-steps.v2",
+      "id": "TBS-REG-00015.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "The Contract Status Notes give the facts for each passage.\n\n1. **Linden Street.** The loan was a condition precedent. No bank made the loan by June 30 despite good faith, so the financing condition did not occur and Ardent need not close. Keep the original text.\n2. **Hall B.** Equal-quality fixtures are a minor deviation in a services contract. Brookfield substantially performed, so Ardent owes $600,000 less any damages.\n3. **Chairs.** Chairs are goods, which must conform to the contract in every respect, so Ardent may reject all of them for the wrong color. Delivery is not due until August 15, so Midland may still cure with charcoal gray chairs by then.\n4. **Speaker.** Her death made performance impossible. The contract is discharged, and neither side owes anything.\n5. **Punitive damages.** A discharged contract supports no claim, and contract breaches carry no punitive damages. Delete the text.\n6. **Tablecloths.** A cost increase is a normal market risk, not impracticability. Coastline must deliver at the contract price.\n7. **Harlow.** The accord was never performed, so Ardent may sue on the $40,000 debt or on the accord.\n8. **Security.** Ardent never agreed to a novation, so Pinecrest remains liable for Sentinel's poor work.\n9. **Audiovisual.** A flat refusal is an anticipatory repudiation. Ardent may act now, so keep the original text.",
+      "text": "Every fact comes from the Contract Status Notes.\n\n1. **\"Because no bank made the loan\".** **Keep** it. The contract conditions Ardent's duty on a loan by June 30. Ardent applied in good faith, all three banks declined, and so the duty never arose.\n2. **\"Because Brookfield did not install\".** Choose **substantially performed in good faith**. A renovation is a service. Fixtures of the same quality, brightness, and value are a minor departure, so Ardent owes the $600,000 less any damages. Perfect tender is a rule for goods.\n3. **\"Because the chairs are otherwise as ordered\".** Choose **may reject all of them, but Midland may still cure**. Chairs are goods, and the wrong color is a failure to conform. Delivery is not due until August 15, so Midland has time to bring charcoal gray ones.\n4. **\"Dr. Ostrova's estate must either\".** Choose **the contract is discharged, and neither party owes the other anything**. Only she could give her address, so her death made performance impossible. Her fee was payable only after the address, so none is due.\n5. **\"In addition, Ardent may recover punitive damages\".** **Delete** it. A discharged contract supports no claim at all, so the version that asks for the $8,000 of advertising is wrong too.\n6. **\"The 20% increase\".** Choose **an increase in cost alone does not make performance commercially impracticable**. Rising cotton prices are the ordinary risk of selling at a fixed price, so Coastline must deliver.\n7. **\"The May 1 agreement replaced\".** Choose **Ardent may sue either on the original $40,000 debt or on the accord**. Harlow delivered nothing by June 15, so the accord was never satisfied and the debt was only suspended. Equipment worth $35,000 could have settled the debt, because it was a different form of payment.\n8. **\"Because Pinecrest delegated\".** Choose **Pinecrest remains liable**. It moved its duties to Sentinel without asking, and Ardent never agreed to a novation. Silence is not a release.\n9. **\"Brightside's email\".** **Keep** it. \"Will not supply any equipment\" is a clear refusal before October, so Ardent may act now. A demand for assurance is for doubt, not for a flat refusal.",
       "followups": [
-        "What if Midland had delivered the wrong chairs on August 15?",
-        "What if Ardent had not applied to any bank?",
-        "When may a party demand adequate assurance?"
+        "What if Brookfield's fixtures had been far inferior?",
+        "What if another caterer had agreed to take over Harlow's debt?",
+        "Could rising costs ever excuse a seller like Coastline?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00015.tbs-exhibits.v1",
+      "id": "TBS-REG-00015.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Contract Status Notes.** Check each passage of the memo against the row with the same matter. For Linden Street, note the condition's wording and Ardent's efforts. For Hall B, compare quality and value. For the chairs, note the delivery and due dates. For the speaker, note when payment was due. For the tablecloths, note why costs rose. For Harlow, note what was agreed and delivered. For security, note what Ardent consented to. For audiovisual, read Brightside's exact words. The line under the table says which contracts are goods.",
+      "text": "**Contract Status Notes.** Each row of this table supports one heading of the memo, so read the passage beside its row. The sentence below the table is worth reading first: it tells you which contracts are for goods and which follow the common law.\n\n- **Linden Street building.** Read the exact words of the financing clause, and check what Ardent did to get the loan. Ask whether the clause comes before the duty to buy or after it.\n- **Hall B renovation.** Compare the two brands of fixture. The question is how serious the difference is, not whether there is one. The cost of replacement tempts you toward a different measure.\n- **Banquet chairs.** Set the date of delivery beside the date it was due, and note that Ardent has not yet decided what to do.\n- **Keynote speaker.** Ask whether anyone else could have performed her contract, and when her fee was payable. This row serves two passages. Decide who bears the advertising cost once you know what happened to the contract.\n- **Tablecloths.** Note why the cost rose, and by how much.\n- **Harlow Catering.** Separate three things: what was owed, what Ardent agreed to take, and what Harlow delivered.\n- **Security services.** Look for anything Ardent agreed to. The theft shows that the work was done badly, so the question is who answers for it.\n- **Audiovisual equipment.** Weigh Brightside's exact words. Decide whether they express doubt or refusal, and compare the date of the email with the date of the conference.",
       "followups": [
-        "Which contracts follow the UCC instead of common law?",
-        "What is a condition precedent?",
-        "What can a party do after an anticipatory repudiation?"
+        "Which duties cannot be delegated?",
+        "What is a material breach?",
+        "How can both parties agree to end a contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00015.tbs-concept": 2,
-    "TBS-REG-00015.tbs-steps": 2,
-    "TBS-REG-00015.tbs-exhibits": 1
+    "TBS-REG-00015.tbs-concept": 3,
+    "TBS-REG-00015.tbs-steps": 3,
+    "TBS-REG-00015.tbs-exhibits": 2
   }
 }

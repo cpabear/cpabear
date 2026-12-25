@@ -3,33 +3,33 @@
   "hash": "a086ea439655",
   "answers": [
     {
-      "id": "MCQ-REG-00387.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00387.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Cal. Cal's gross income is far below the standard deduction, but anyone with $400 or more of net earnings from self-employment must file.\n\n**Cal, with $900 of lawn-mowing profit.** This is the answer: $900 × 92.35% = $831 of net earnings.\n\n**Avi, single, with $14,000 of wages and $1,500 withheld.** $14,000 is below the $16,100 single threshold. Filing would recover the withholding but is not required.\n\n**Bea, head of household, with $22,000 of wages.** A head of household's threshold is $24,150, and $22,000 is below it.\n\n**Dee, single, with $12,000 of interest and a $20,000 gift.** Gifts are excluded, so gross income is $12,000, below $16,100.",
+      "text": "The answer is Cal, single, with $900 of net profit from a lawn-mowing business. Cal's gross income is far below the standard deduction, but anyone with $400 or more of net earnings from self-employment must file, because self-employment tax is owed.\n\n**Cal, with $900 of lawn-mowing profit.** This is the answer. Net earnings from self-employment are $900 × 92.35% = $831, which is $400 or more. The general threshold does not matter for Cal: the self-employment rule requires a return on its own.\n\n**Avi, single, with $14,000 of wages and $1,500 withheld.** Avi's gross income of $14,000 is below the $16,100 standard deduction for a single filer, so he is not required to file. The withholding is there to distract: it is a reason to file, to get the $1,500 refunded, not a requirement to.\n\n**Bea, head of household, with $22,000 of wages.** This applies the single filer's $16,100 threshold to Bea. Her threshold is the $24,150 standard deduction for a head of household, and $22,000 is below it.\n\n**Dee, single, with $12,000 of interest and a $20,000 gift.** This counts the gift toward gross income, which would make it $32,000. Gifts are excluded, so Dee's gross income is only the $12,000 of interest, below $16,100.\n\nThe filing test compares gross income, after exclusions, with the standard deduction for the filing status, and the $400 rule for self-employment earnings stands beside it as a separate test.",
       "followups": [
         "What if Avi were married filing separately?",
         "Why does the computation use 92.35% of Cal's profit?",
         "Should Avi file anyway to get his refund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00387.mcq-concept.v2",
+      "id": "MCQ-REG-00387.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An individual must file when **gross income** reaches the standard deduction for the filing status (including the extra amount for age 65 or older, but not for blindness). Excluded items, such as gifts, do not count. Special cases override this:\n\n| Taxpayer | Must file when |\n|---|---|\n| Most taxpayers | Gross income reaches the standard deduction for the filing status |\n| Married filing separately | Gross income is $5 or more |\n| Self-employed | Net earnings from self-employment are $400 or more |\n| Dependent | Threshold based on the dependent's limited standard deduction |\n\nThe self-employment rule exists because that tax is owed even when income tax is not.\n\nSee [Who Must File](/reg/taxation-of-individuals/gross-income#who-must-file).",
+      "text": "This question tests who must file a return. The general rule ties the filing requirement to the standard deduction: an individual must file when gross income reaches the standard deduction for his or her filing status (including the additional amount for age 65 or older, but not the one for blindness). Below that, taxable income would generally be zero anyway.\n\nTwo points sharpen the rule. It is measured with **gross income**, so excluded items, such as a gift, do not count toward it. And special cases override it:\n\n| Taxpayer | Must file when |\n|---|---|\n| Most taxpayers | Gross income reaches the standard deduction for the filing status |\n| Married filing separately | Gross income is $5 or more |\n| Self-employed | Net earnings from self-employment are $400 or more |\n| Dependent | Threshold based on the dependent's limited standard deduction |\n\nThe self-employment rule exists because self-employment tax is owed even when no income tax is. That is Cal's case: $900 × 92.35% = $831 of net earnings from self-employment, so he must file although his gross income is nowhere near $16,100.\n\nThe other three fall below their thresholds: Avi at $14,000 against $16,100, Bea at $22,000 against the $24,150 head of household amount, and Dee at $12,000, because her aunt's gift is excluded. Avi should still file to recover his withholding, but he is not required to. See [Who Must File](/reg/taxation-of-individuals/gross-income#who-must-file).",
       "followups": [
         "How does being 65 or older change the threshold?",
         "How is a dependent's filing threshold figured?",
         "Does blindness raise the filing threshold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00387.mcq-explain-choices": 2,
-    "MCQ-REG-00387.mcq-concept": 2,
+    "MCQ-REG-00387.mcq-explain-choices": 3,
+    "MCQ-REG-00387.mcq-concept": 3,
     "MCQ-REG-00387.mcq-remember": 1
   }
 }

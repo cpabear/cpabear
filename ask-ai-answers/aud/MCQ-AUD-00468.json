@@ -3,33 +3,33 @@
   "hash": "76e2847d17ab",
   "answers": [
     {
-      "id": "MCQ-AUD-00468.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00468.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the market study that Panda commissioned and reviewed in draft. A source the entity could influence is less independent.\n\n**Futures prices published by a regulated commodities exchange.** These are observed prices from a regulated, authoritative source that Panda cannot shape.\n\n**A market study that Panda commissioned and reviewed in draft.** This is the answer. Panda paid for it and saw it early, so it may reflect what management wanted. A rosier price outlook means a smaller inventory write-down.\n\n**Producer price indexes published by a government statistics agency.** This is an authoritative, widely used source independent of Panda.\n\n**Price data from a trade publication used across the steel industry.** Industry-wide use shows market acceptance, and nothing suggests Panda can influence it.",
+      "text": "The answer is the market study that Panda commissioned and reviewed in draft. External information is not reliable just because it comes from outside the entity, and a source the entity could influence is less independent.\n\n**Futures prices published by a regulated commodities exchange.** An exchange is an authoritative source under regulatory oversight, its prices are observed rather than modeled, others rely on them, and Panda cannot shape them. They need little evaluation.\n\n**A market study that Panda commissioned and reviewed in draft.** This is the answer. Panda paid for the study and saw it before it was final, so the study could reflect what management wanted to hear. That matters because it would feed an estimate of net realizable value, where a rosier price outlook means a smaller write-down. The auditor evaluates the study's methods and conclusions, for example by comparing them with independent data, before relying on it.\n\n**Producer price indexes published by a government statistics agency.** A government statistics agency is an authoritative source, independent of Panda, and its data are widely used. Little evaluation is needed.\n\n**Price data from a trade publication used across the steel industry.** Information that others in the industry use for the same purpose has market acceptance, and nothing suggests Panda can influence it.\n\nAll four sources are external. What separates the study is not where it came from but who could shape it.",
       "followups": [
         "What does the auditor check in a commissioned study?",
         "Why do observed prices need less evaluation than models?",
         "Would the study be fine if Panda never saw the draft?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00468.mcq-concept.v2",
+      "id": "MCQ-AUD-00468.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "External information is not reliable just because it comes from outside. The auditor weighs:\n\n- **Independence:** could the entity influence it?\n- **Authority and competence:** is the source recognized or regulated?\n- **Market acceptance:** do others use it?\n- **How it was developed:** observed fact or model output?\n\nPanda's commissioned study is the one source Panda could shape, and it feeds an estimate where management might prefer higher prices. So it needs the most evaluation, such as understanding its methods and comparing it with independent data. See [Evaluating an External Information Source](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#evaluating-an-external-information-source).",
+      "text": "This question tests how the auditor evaluates an **external information source**. Coming from outside the entity is a good start, but reliability still varies from source to source.\n\nThe chapter lists four factors to consider:\n\n- **Independence from the entity:** could the entity influence what the source says, for example because it commissioned, paid for, or reviewed the information?\n- **Authority and competence:** is the source recognized as authoritative, known for expertise, or subject to regulatory oversight?\n- **Market acceptance:** do others use the information for the same purpose?\n- **How the information was developed:** is it an observed fact or the output of a model whose assumptions require judgment?\n\n| Panda's source | Independence | Authority or acceptance |\n|---|---|---|\n| Futures prices, regulated exchange | High | Regulated, observed prices |\n| Market study Panda commissioned and reviewed in draft | Low: Panda paid for it and saw the draft | Unknown |\n| Producer price indexes, government agency | High | Authoritative |\n| Trade publication used across the industry | High | Market acceptance |\n\nThe commissioned study is the only source Panda could shape, and it bears on an estimate of net realizable value, where management might prefer a higher price outlook. So it needs the most evaluation: understanding its methods and comparing its conclusions with independent data. The chapter's Bear Co. example, a government outlook against one management commissioned and reviewed, makes the same point.\n\nSee [Evaluating an External Information Source](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#evaluating-an-external-information-source).",
       "followups": [
         "How does a pricing service's model affect reliability?",
         "What makes a source \"authoritative\" for audit purposes?",
         "Which of the four factors matters most for prices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00468.mcq-explain-choices": 2,
-    "MCQ-AUD-00468.mcq-concept": 2,
+    "MCQ-AUD-00468.mcq-explain-choices": 3,
+    "MCQ-AUD-00468.mcq-concept": 3,
     "MCQ-AUD-00468.mcq-remember": 1
   }
 }

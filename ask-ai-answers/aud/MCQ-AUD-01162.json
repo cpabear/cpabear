@@ -3,33 +3,33 @@
   "hash": "6b2991c417d0",
   "answers": [
     {
-      "id": "MCQ-AUD-01162.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01162.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is with a separate going concern section and an unmodified conclusion. Substantial doubt remains after management's plan, and the note discloses it adequately (AR-C 90).\n\n**With no mention, since the notes already disclose the matter.** Adequate disclosure keeps the conclusion unmodified, but remaining doubt also requires a section that draws attention to the note.\n\n**With a separate going concern section and an unmodified conclusion.** This is the answer. The section, headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\", refers to the note and states that the conclusion is not modified.\n\n**With a qualified conclusion and a basis for qualified conclusion paragraph.** A qualified conclusion answers a material departure, such as inadequate disclosure. Panda's note is adequate.\n\n**With a disclaimer of conclusion because of the uncertainty.** A review has no disclaimer, and a disclosed uncertainty does not prevent a conclusion.",
+      "text": "The answer is with a separate going concern section and an unmodified conclusion. Substantial doubt remains after management's plan, and the note discloses it adequately, so AR-C 90 keeps the conclusion unmodified and adds a section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" that refers to the note and states that the conclusion is not modified.\n\n**With no mention, since the notes already disclose the matter.** Adequate disclosure keeps the conclusion unmodified, but when substantial doubt remains, AR-C 90 also requires a separate section in the report that draws attention to the note.\n\n**With a separate going concern section and an unmodified conclusion.** This is the answer. Two years of losses and a $3,000,000 note due in eight months raise substantial doubt, the warehouse sale does not alleviate it, and the note describes the conditions, the plan, and the doubt.\n\n**With a qualified conclusion and a basis for qualified conclusion paragraph.** A qualified conclusion answers a material departure, such as inadequate disclosure. Panda's note discloses the conditions, the plan, and the doubt, so there is no departure.\n\n**With a disclaimer of conclusion because of the uncertainty.** A review has no disclaimer, and an uncertainty that is adequately disclosed does not keep the accountant from reaching a conclusion.\n\nThe going concern section may not use conditional language: it says that substantial doubt exists, not that it may exist.",
       "followups": [
         "What if management's plan alleviated the doubt?",
         "What if Panda's note left out the substantial doubt?",
         "Which going concern matters does the accountant review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01162.mcq-concept.v2",
+      "id": "MCQ-AUD-01162.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A review is not designed to find threats to survival. But when the framework requires management to evaluate going concern, the accountant reviews the basis of accounting, management's evaluation and plans, and the disclosures. The report then depends on two things:\n\n| Situation | Review report |\n|---|---|\n| Doubt remains, disclosure adequate | Unmodified conclusion, plus a section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" |\n| Doubt alleviated by management's plans, disclosure adequate | Unmodified conclusion; an emphasis-of-matter paragraph is optional |\n| Disclosure inadequate, whether or not the doubt remains | Qualified or adverse conclusion |\n\nPanda's plan does not remove the doubt, and the note is adequate. So the conclusion is unmodified, with a separate section. See [Going Concern in a Review](/aud/attestation-and-review-engagements/accounting-and-review-services#going-concern-in-a-review).",
+      "text": "This question tests how a review report handles substantial doubt about going concern. A review is not designed to find threats to an entity's survival, but when the framework requires management to evaluate going concern, as GAAP does, the accountant performs review procedures on four matters: whether the going concern basis of accounting is appropriate, management's evaluation of whether substantial doubt exists, management's plans to mitigate it, and the adequacy of the related disclosures.\n\nThe report then depends on whether the doubt remains and whether it is adequately disclosed:\n\n| Situation | Review report |\n|---|---|\n| Doubt remains, disclosure adequate | Unmodified conclusion, plus a section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" |\n| Doubt alleviated by management's plans, disclosure adequate | Unmodified conclusion; an emphasis-of-matter paragraph is optional |\n| Disclosure inadequate, whether or not the doubt remains | Qualified or adverse conclusion |\n\nPanda has lost money for two years, owes $3,000,000 in eight months, and its plan to sell a warehouse does not alleviate the doubt. The note describes the conditions, the plan, and the doubt, so the disclosure is adequate. That is the first row: an unmodified conclusion with a separate going concern section that refers to the note. See [Going Concern in a Review](/aud/attestation-and-review-engagements/accounting-and-review-services#going-concern-in-a-review).",
       "followups": [
         "How far ahead does GAAP require management to look?",
         "What happens if the review procedures cannot be completed?",
         "When is an emphasis-of-matter paragraph used instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01162.mcq-explain-choices": 2,
-    "MCQ-AUD-01162.mcq-concept": 2,
+    "MCQ-AUD-01162.mcq-explain-choices": 3,
+    "MCQ-AUD-01162.mcq-concept": 3,
     "MCQ-AUD-01162.mcq-remember": 1
   }
 }

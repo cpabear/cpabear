@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00048.mcq-concept.v2",
+      "id": "MCQ-BAR-00048.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "EBITDAR is EBITDA plus operating lease cost. It lets a company that rents be compared with one that owns its locations, whose EBITDA carries no rent.\n\n| Lease type | Cost appears as | Effect on EBITDA |\n|---|---|---|\n| Finance lease | Interest and amortization | None, both are added back |\n| Operating lease | Lease cost in operating expenses | Lowers EBITDA |\n\nSo for Sun Bear, the finance lease costs are already excluded. Only the $300,000 of operating lease cost still has to be added back.\n\nSee [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
+      "text": "This question tests why analysts add rent back to EBITDA in industries that lease heavily, and what is already excluded before they do.\n\nUnder ASC 842, a lessee reports the two kinds of lease differently:\n\n| Lease type | Where its cost appears | Effect on EBITDA |\n|---|---|---|\n| Finance lease | Interest on the lease liability and amortization of the right-of-use asset | Both added back, so no effect |\n| Operating lease | A single lease cost, generally straight-line, within operating expenses | Reduces EBITDA |\n\nSo two restaurant chains with identical locations and identical cash costs can report very different EBITDA if one rents under operating leases and the other owns its buildings or uses finance leases. EBITDAR fixes that by adding the operating lease cost back:\n\n$$\n\\text{EBITDAR} = \\text{EBITDA} + \\text{Operating Lease Cost}\n$$\n\nFor Sun Bear, EBITDA is $200,000 + $60,000 + $80,000 + $160,000 = $500,000. That figure already excludes the finance leases, because their $20,000 of interest and $40,000 of amortization sit inside the interest and depreciation and amortization lines. Only the $300,000 of operating lease cost is still inside, so EBITDAR is $800,000 and the margin is $800,000 ÷ $4,000,000 = 20.0%. That margin can be compared with a chain that owns its locations, whose EBITDA carries no rent. See [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
       "followups": [
         "Which industries rely most on EBITDAR?",
         "Could Sun Bear call EBITDAR \"EBITDA\" in a filing?",
         "What would Sun Bear's EBITDA margin be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00048.mcq-steps.v1",
+      "id": "MCQ-BAR-00048.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute EBITDA.** Net income plus interest, taxes, and depreciation and amortization: $200,000 + $60,000 + $80,000 + $160,000 = $500,000.\n2. **Check the finance lease amounts.** The $20,000 of interest and $40,000 of amortization are inside the $60,000 and $160,000 already added back. Do not add them again.\n3. **Add back operating lease cost.** $500,000 + $300,000 = $800,000 of EBITDAR.\n4. **Compute the margin.** $800,000 ÷ $4,000,000 = 20.0%.\n\nThe answer is 20.0%.\n\nOn the exam, when a table says \"including\" a sub-amount, treat the sub-amount as already counted in the line. The word is a signal against adding it twice.",
+      "text": "1. **Purpose.** EBITDAR removes the cost of paying for locations, so that a restaurant company that rents can be compared with one that owns.\n2. **EBITDA.** Add interest, taxes, and depreciation and amortization to net income: $200,000 + $60,000 + $80,000 + $160,000 = $500,000.\n3. **Finance leases.** The $20,000 of interest and $40,000 of amortization are already inside the $60,000 and $160,000 just added back, so add nothing more.\n4. **Operating leases.** Their cost is a single operating expense that EBITDA still includes, so add it back: $500,000 + $300,000 = $800,000.\n5. **Margin.** Divide by revenue: $800,000 ÷ $4,000,000 = **20.0%**.\n\nThe most common slip is to add the finance lease amounts a second time, which gives 21.5%. The word \"including\" in the table means that they are part of the line. Another is to stop at EBITDA, which gives 12.5%. Leaving out depreciation and amortization gives 16.0%.",
       "followups": [
         "What if all of Sun Bear's leases were finance leases?",
-        "How do finance leases affect EBIT?",
-        "Why add back rent but not other operating costs?"
+        "How does EBITDAR change for a company that owns its restaurants?",
+        "Which industries use EBITDAR most?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00048.mcq-explain-choices": 1,
-    "MCQ-BAR-00048.mcq-concept": 2,
-    "MCQ-BAR-00048.mcq-steps": 1
+    "MCQ-BAR-00048.mcq-concept": 3,
+    "MCQ-BAR-00048.mcq-steps": 2
   }
 }

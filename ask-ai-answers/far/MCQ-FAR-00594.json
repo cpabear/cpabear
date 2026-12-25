@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00594.mcq-concept.v2",
+      "id": "MCQ-FAR-00594.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a new rate is enacted, deferred balances are remeasured. The whole effect goes to tax expense from continuing operations in the period of enactment.\n\n| Rate change | Deferred tax liability | Deferred tax asset |\n|---|---|---|\n| Rate goes up | Grows: expense | Grows: benefit |\n| Rate goes down | Shrinks: benefit | Shrinks: expense |\n\nA deferred tax asset is tax the company expects to save later. A lower future rate makes it worth less. Here that costs $10,000 in Year 2, while current tax still uses 25%. See [Enacted Tax Rate Changes](/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes).",
+      "text": "This question tests an enacted rate change on a deferred tax asset, which works in the opposite direction from a deferred tax liability.\n\nDeferred taxes are measured at the enacted rate for the years the differences reverse. When a new rate is enacted, the balances are remeasured, and the whole effect goes to income tax expense from continuing operations in the period of enactment. A deferred tax asset is the tax a company expects to save later, so a lower future rate makes it worth less:\n\n| Rate change | Deferred tax liability | Deferred tax asset |\n|---|---|---|\n| Rate goes up | Grows: expense | Grows: benefit |\n| Rate goes down | Shrinks: benefit | Shrinks: expense |\n\nGrizzly's $200,000 of deductible differences will now save tax at 20% instead of 25%: $200,000 × (25% - 20%) = $10,000 less. So the deferred tax asset drops from $50,000 to $40,000, and that $10,000 is deferred tax expense in Year 2. The rate for Year 2 itself is unchanged, so current tax is $500,000 × 25% = $125,000, and total income tax expense is $125,000 + $10,000 = $135,000.\n\nKeep the two rates apart: the current year's rate drives current tax, and the rate for the reversal years drives the deferred balances. See [Enacted Tax Rate Changes](/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes).",
       "followups": [
         "Does a rate cut ever reduce income tax expense?",
         "What if the differences reversed partly in Year 2?",
         "How does a rate change show in the rate reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00594.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00594.mcq-explain-choices": 1,
-    "MCQ-FAR-00594.mcq-concept": 2,
+    "MCQ-FAR-00594.mcq-concept": 3,
     "MCQ-FAR-00594.mcq-steps": 1
   }
 }

@@ -1,47 +1,47 @@
 {
   "question": "TBS-AUD-00046",
-  "hash": "0543f9f58145",
+  "hash": "5c12fbaf33eb",
   "answers": [
     {
-      "id": "TBS-AUD-00046.tbs-concept.v2",
+      "id": "TBS-AUD-00046.tbs-concept.v4",
       "preset": "tbs-concept",
-      "text": "The auditor's responsibility for each part of an annual report depends on what kind of information it is.\n\n- **Basic financial statements.** The auditor audits them and expresses opinions on them.\n- **Supplementary information the firm was engaged to report on.** The auditor gives an opinion on it in relation to the basic statements as a whole.\n- **Required supplementary information (RSI).** The auditor applies limited procedures and gives no assurance.\n- **Other information.** The auditor reads it for material inconsistencies and gives no assurance.\n\nA problem in one part usually affects only the matching part of the report. Ashby Falls has all four kinds, so classify each section before judging each finding. See [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
+      "text": "What the auditor does with each part of an annual report depends on the kind of information it is, and a problem in one kind is reported in the place that belongs to that kind.\n\n- **Basic financial statements.** These are audited, and the opinions cover them. A government has several opinion units, such as governmental activities, and each gets its own opinion. A material misstatement changes the opinion on the unit it affects: qualified if it is not pervasive, adverse if it is.\n- **Required supplementary information (RSI).** The GASB requires it, but it sits outside the basic statements. The auditor applies limited procedures, such as inquiry and comparison, and gives no assurance. The report has a section on RSI, and that is where any problem with it goes.\n- **Supplementary information the firm was engaged to report on.** The auditor says whether it is fairly stated in relation to the basic statements as a whole. A material misstatement in it affects that opinion.\n- **Other information.** This is the rest of the annual report. The auditor reads it and considers whether it conflicts with the statements or with what the audit showed, and gives no assurance. If something is materially wrong, the auditor asks management to correct it, then goes to those charged with governance. What stays uncorrected is described in the report's Other Information section.\n\nThe same error can therefore have different effects, depending on where it sits. For Ashby Falls, classify each part first, using the contents page and what the GASB requires. Then, for each finding, ask which kind of information is wrong or missing, whether the matter is material, and whether it was resolved. See [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
       "followups": [
-        "How does RSI differ from other information?",
-        "What happens if other information is materially misstated?",
-        "What is an opinion unit?"
+        "Is a company's MD&A treated like a government's?",
+        "Which amounts does the auditor compare with the statements?",
+        "Does an issuer's audit report have an Other Information section?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00046.tbs-steps.v1",
+      "id": "TBS-AUD-00046.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Transmittal letter and statistics (B2, B7).** Both are other information, so read and consider them for material inconsistencies, with no opinion or assurance.\n2. **Budget and pension schedules (B3, B5).** These are RSI, so apply limited procedures and give no opinion or assurance.\n3. **Statement of net position (B4).** It is part of the basic financial statements, so audit it and express an opinion.\n4. **Combining statements (B6).** The engagement letter calls for an opinion in relation to the basic financial statements as a whole.\n5. **Transposed revenue (second table, B2).** The statistical schedule is materially wrong and stays uncorrected after the council was told. Describe it in the Other Information section.\n6. **Missing MD&A and refused inquiries (second table, B3, B4).** Both concern RSI, so expand the paragraph on required supplementary information. The opinions are unaffected.\n7. **Wrong fund column (second table, B5).** The city will not fix a material error, so modify the in-relation-to opinion on the combining statements and describe the misstatement.\n8. **Compensated absences (second table, B6).** The $3.4 million omission is material but not pervasive for governmental activities, so give a qualified opinion on that opinion unit.\n9. **Bond description (second table, B7).** It agrees with the subsequent events note and the audit, so it has no effect on the report.",
+      "text": "The first table uses the contents page and item 1 of the manager's memo.\n\n1. **Letter of transmittal and statistical section (B2, B7).** Both lie outside the financial section, and the GASB does not list either as required supplementary information (RSI). They are other information: Read and consider it for material inconsistencies; no opinion or assurance.\n2. **Budgetary comparison and pension schedules (B3, B5).** Item 1 says that the GASB requires both as RSI. They sit in the financial section, but they are not part of the basic statements: Apply limited procedures; no opinion or assurance.\n3. **Statement of net position (B4).** It is one of the government-wide statements, so choose Audit it and express an opinion on it as part of the basic financial statements.\n4. **Combining statements (B6).** The engagement letter calls for an opinion on them in relation to the basic financial statements as a whole. Choose that.\n\nThe second table uses items 3 to 8.\n\n5. **Property tax revenue (B2).** The schedule shows $48.6 million and the audited statement $46.8 million, so the schedule is wrong. The finance director and the council both left it. Choose Describe the uncorrected misstatement in the Other Information section. The opinions stay as they are, because the statements are correct.\n6. **MD&A not presented (B3).** Choose Expand the section on required supplementary information, to say that it was omitted. Leaving out something the GASB requires sounds like a reason to qualify, but MD&A is outside the basic statements.\n7. **Pension schedule (B4).** The refused inquiries stopped the limited procedures. Choose Expand the paragraph again. A disclaimer would be for missing evidence about the basic statements.\n8. **Combining statements (B5).** The $2.1 million is in the wrong fund's column, and the city will not fix it. Choose Modify the in-relation-to opinion and describe the misstatement. The totals are correct, so the opinions on the basic statements do not change.\n9. **Compensated absences (B6).** This is the one finding in the basic statements themselves. The $3.4 million is material to governmental activities but not pervasive: Qualified opinion on the affected opinion unit. An adverse opinion needs a pervasive effect.\n10. **Bond issue description (B7).** The letter agrees with the subsequent events note and with the audit: No effect on the report.",
       "followups": [
-        "Why don't RSI problems modify the opinions?",
-        "When is an opinion unit qualified rather than adverse?",
-        "Who is told about uncorrected other information?"
+        "What if the statement of activities had been the wrong one?",
+        "What if the city sent the statistical section after the report date?",
+        "What does management's refusal say about its other representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00046.tbs-exhibits.v2",
+      "id": "TBS-AUD-00046.tbs-exhibits.v4",
       "preset": "tbs-exhibits",
-      "text": "**Annual Report Contents.** The section and its contents tell you what kind of information each part is, which drives every row of the first table. Note where the basic financial statements, required supplementary information, and combining statements sit.\n\n**Engagement Facts and Findings.** Item 1 shows what the firm was engaged to opine on and what the GASB requires. Items 3 to 8 each match a row in the second table. For each, weigh what kind of information is affected, whether it is material, and whether it was corrected. Item 2 confirms that the firm had the whole draft before its report date. You can skip the residents and fund count in item 9.",
+      "text": "**Annual Report Contents.** This lists what the report holds, for the first table.\n\n- **The three sections.** Find each part of the first table in the list, and note which section it is in.\n- **The financial section.** It holds more than one kind of information, so being in this section does not settle the answer. The words before each group in the list name its kind.\n\n**Engagement Facts and Findings.** Item 1 completes the first table, and items 3 to 8 are the rows of the second.\n\n- **Item 1.** Read which opinions the firm was engaged to give, and which three things the GASB requires.\n- **Item 2.** It tells you that the firm had the other parts of the report before its report date. That decides whether the report has a section about them.\n- **Item 3.** Compare the two revenue figures, and decide which document is wrong. Then note who was asked to correct it.\n- **Items 4 and 5.** Go back to item 1 to see what kind of information each one is. One was left out, and the other could not be checked.\n- **Item 6.** Note what is wrong, what is still right, and what the firm concluded about its size. Look back to item 1 for the opinion the firm gives on these statements.\n- **Item 7.** Find which statements are affected. Then use the firm's own conclusions about how material and how widespread the error is.\n- **Item 8.** Compare what the letter says with the two things the memo checks it against.\n- **Item 9.** The number of residents and the number of funds change no answer.\n\nFor each finding, name the kind of information before you look at the choices. Several choices fit only one kind.",
       "followups": [
-        "Which parts of an ACFR are audited?",
-        "What procedures apply to required supplementary information?",
-        "What does an \"in relation to\" opinion mean?"
+        "What makes a document part of the annual report?",
+        "Must the auditor verify facts that are not in the statements?",
+        "When is the Other Information section left out of the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00046.tbs-concept": 2,
-    "TBS-AUD-00046.tbs-steps": 1,
-    "TBS-AUD-00046.tbs-exhibits": 2
+    "TBS-AUD-00046.tbs-concept": 4,
+    "TBS-AUD-00046.tbs-steps": 3,
+    "TBS-AUD-00046.tbs-exhibits": 4
   }
 }

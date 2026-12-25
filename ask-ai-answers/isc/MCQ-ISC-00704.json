@@ -3,33 +3,33 @@
   "hash": "70300617e57d",
   "answers": [
     {
-      "id": "MCQ-ISC-00704.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00704.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is DC5 and DC9, since the board operated for part of the period. A Type 2 description covers the whole period, so both controls belong.\n\n**DC5 only, since the board's approvals are missing from the controls.** DC5 is not met, but DC9 is not met either, since the August 1 change is missing.\n\n**DC5 and DC9, since the board operated for part of the period.** This is the answer. The board handled 210 of the year's 500 changes, so it is a control under DC5. DC9 requires the replacement's date and how approval worked before and after.\n\n**DC9 only, since the pipeline was in place at the end of the period.** A Type 2 description does not describe only the last day. Leaving out the board misstates the controls.\n\n**DC4 and DC9, since replacing the board was a system incident.** A planned change is not an incident: nothing failed and no commitment was missed.",
+      "text": "The answer is DC5 and DC9, since the board operated for part of the period. A Type 2 description presents the system throughout the period, so it must describe the change advisory board as a control (DC5) and disclose its replacement by the pipeline as a significant change (DC9).\n\n**DC5 only, since the board's approvals are missing from the controls.** DC5 is not met, but neither is DC9. Replacing the board with the pipeline on August 1 was a significant change to how changes were approved, and the description must give its date and how approval worked before and after.\n\n**DC5 and DC9, since the board operated for part of the period.** This is the answer. From January 1 to July 31, Year 2, the board approved changes at weekly meetings, and 210 of the year's 500 changes, 42%, went through it. DC5 requires the description to present the controls that operated during the period, so the board must be described along with the pipeline, and the service auditor tests both. DC9 requires the August 1 replacement to be disclosed with its date and the before and after.\n\n**DC9 only, since the pipeline was in place at the end of the period.** A Type 2 description does not describe only the last day. It must present the controls that operated throughout the period. Leaving out the board, which handled seven months of approvals, misstates the controls under DC5.\n\n**DC4 and DC9, since replacing the board was a system incident.** A planned change in how changes are approved is not an incident. Nothing failed and no commitment was missed, so DC4 is not involved.",
       "followups": [
         "How would the service auditor test the board's approvals?",
         "What if the pipeline went live before the period began?",
         "Why is 42% of the year's changes significant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00704.mcq-concept.v2",
+      "id": "MCQ-ISC-00704.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 2 description covers the whole period, not just its last day. When a control is replaced midway, the description shows both controls and the switch.\n\n**DC5** asks for the controls designed to meet the criteria, only those actually implemented, which means those that operated during the period. **DC9** asks for significant changes, including the date and how things differed before and after.\n\nSo Grizzly must describe the board (January 1 to July 31) and the pipeline (from August 1), and disclose the switch. Describing only the pipeline misses both. A deliberate change is not a DC4 incident.\n\nSee [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
+      "text": "This question tests how a mid-period change affects a Type 2 description, under two criteria at once.\n\nThe idea: a Type 2 description is not a picture of the system on its last day. It covers the whole period, because the service auditor's opinion on operating effectiveness covers the whole period. When a control is replaced partway through, the old control operated for part of the year and the new one for the rest, and the description must show both, along with when the switch happened.\n\nThe rules:\n\n- **DC5** asks for the controls designed to meet the applicable criteria, and only controls actually implemented. In a Type 2 description, that means the controls that operated during the period.\n- **DC9** asks for the relevant details of significant changes to the system and controls during the period, including the **date** and how the system differed **before and after**.\n\n| Part of Year 2 | Control that operated | Changes approved |\n|---|---|---|\n| January 1 to July 31 | Change advisory board at weekly meetings | 210 |\n| August 1 to December 31 | Second-engineer approval and the automated pipeline | 290 |\n\nGrizzly's draft describes only the pipeline, as if it had operated all year. So the board is missing from the controls (DC5), and the switch on August 1 is missing from the changes (DC9). A change made on purpose, with nothing failing, is not a DC4 incident. See [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
       "followups": [
         "Would a Type 1 description as of December 31 differ?",
         "Which records would reveal a change the log missed?",
         "What examples of significant changes does DC9 give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00704.mcq-explain-choices": 2,
-    "MCQ-ISC-00704.mcq-concept": 2,
+    "MCQ-ISC-00704.mcq-explain-choices": 3,
+    "MCQ-ISC-00704.mcq-concept": 3,
     "MCQ-ISC-00704.mcq-remember": 1
   }
 }

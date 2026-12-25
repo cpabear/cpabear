@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01436.mcq-steps.v1",
+      "id": "MCQ-FAR-01436.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find average liabilities.** 60% × $2,000,000 = $1,200,000.\n2. **Find average equity.** $2,000,000 - $1,200,000 = $800,000.\n3. **Divide assets by equity.** $2,000,000 ÷ $800,000 = 2.50.\n4. **Check.** Debt-to-equity is $1,200,000 ÷ $800,000 = 1.50, and 1 + 1.50 = 2.50.\n5. **Read the result.** Cub holds $2.50 of assets for each $1.00 of equity, and debt finances the other $1.50.\n\nThe equity multiplier is 2.50. On the exam, when a question gives leverage as a share of assets, convert it to equity's share first: 1 - 0.60 = 0.40, and 1 ÷ 0.40 = 2.50.",
+      "text": "1. **What the ratio measures.** The equity multiplier is average total assets divided by average total equity. The question gives liabilities, so find equity first.\n2. **Average liabilities.** $2,000,000 × 60% = $1,200,000.\n3. **Average equity.** Whatever creditors do not finance, the owners do: $2,000,000 - $1,200,000 = $800,000.\n4. **Equity multiplier.** $2,000,000 ÷ $800,000 = **2.50**. Each dollar of equity supports $2.50 of assets.\n5. **Check.** The multiplier is also 1 plus the debt-to-equity ratio: $1,200,000 ÷ $800,000 = 1.50, and 1 + 1.50 = 2.50.\n6. **Net income.** The $150,000 stays out. It belongs in return on assets and return on equity, not in a measure of leverage.\n\nThe most common slip is to stop at the debt-to-equity ratio, 1.50, and forget to add 1. Dividing assets by liabilities instead of equity gives 1.67, and turning the ratio upside down gives 0.40.",
       "followups": [
         "What is Cub's return on equity for Year 2?",
         "What if liabilities were 75% of assets?",
-        "How does the multiplier relate to debt-to-assets?"
+        "Why does a higher multiplier mean more risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01436.mcq-explain-choices": 1,
     "MCQ-FAR-01436.mcq-concept": 1,
-    "MCQ-FAR-01436.mcq-steps": 1
+    "MCQ-FAR-01436.mcq-steps": 2
   }
 }

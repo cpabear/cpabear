@@ -37,26 +37,26 @@ export const PRESETS: Preset[] = [
     id: "mcq-explain-choices",
     label: "Explain why each answer choice is right or wrong",
     prompt:
-      "Explain why each answer choice is right or wrong. Open with the answer and the reason that decides it, in one sentence. Then take the choices in the order they are listed, with one or two short sentences for each: why the correct one is right, or the mistake that leads to a wrong one and what is true instead. End there, without a summary. Keep it to about 120 words, or 160 at most.",
+      "Explain why each answer choice is right or wrong. Open with the answer and the reason that decides it, in one sentence. Then take the choices in the order they are listed, each under its wording in bold, with two or three sentences for each: why the correct one is right, or the mistake that leads to a wrong one, why it is tempting, and what is true instead. Keep it to about 230 words, or 300 at most.",
   },
   {
     id: "mcq-concept",
     label: "Explain the underlying concept",
     prompt:
-      "Explain the concept this question tests: the idea in plain English, the rule with its conditions, and in a sentence or two how it decides this question. Do not work the whole solution. Keep it to about 100 words, or 130 at most.",
+      "Explain the concept this question tests: the idea in plain English and the reason behind it, the rule with its conditions and exceptions, and how it decides this question. Keep it to about 200 words, or 260 at most.",
   },
   {
     id: "mcq-steps",
     label: "Walk me through the solution step by step",
     prompt:
-      "Walk me through solving this question step by step, the way I should work it on the exam. Use a numbered list of short steps and show every computation. Keep it to about 80 words, unless the computation is long.",
+      "Walk me through solving this question step by step, the way I should work it on the exam. Use a numbered list, say what each step finds and why, and show every computation. End with the slip that most often leads to a wrong choice. Keep it to about 130 words, or 200 for a long computation.",
     when: "calculation",
   },
   {
     id: "mcq-remember",
     label: "Help me remember this rule",
     prompt:
-      "Give me a short way to remember the rule this question tests: a memory aid, or a contrast with the rule it is most often confused with. Keep it brief.",
+      "Give me a short way to remember the rule this question tests: a memory aid, or a contrast with the rule it is most often confused with. Say what each part stands for and how it answers this question. Keep it to about 120 words.",
     when: "memory-aid",
   },
 ];
@@ -72,19 +72,19 @@ export const SIMULATION_PRESETS: SimulationPreset[] = [
     id: "tbs-concept",
     label: "Explain the underlying concept",
     prompt:
-      "Explain the concept this simulation tests: the idea in plain English, the rules it uses with their conditions, and in a sentence or two how they apply to these facts. Do not work the responses. Keep it to about 120 words, or 160 at most.",
+      "Explain the concept this simulation tests: the idea in plain English and the reason behind it, the rules it uses with their conditions and exceptions, and which of these facts each rule turns on. Do not work the responses. Keep it to about 240 words, or 320 at most.",
   },
   {
     id: "tbs-steps",
     label: "Walk me through the solution step by step",
     prompt:
-      "Walk me through solving this simulation step by step, the way I should work it on the exam. Use a numbered list, cover every response, say which exhibit each fact comes from, and show every computation. Keep each step to a sentence or two.",
+      "Walk me through solving this simulation step by step, the way I should work it on the exam. Use a numbered list, cover every response, say which exhibit each fact comes from, show every computation, and give the rule that decides each step. Give each step two or three sentences.",
   },
   {
     id: "tbs-exhibits",
     label: "Show me what matters in each exhibit",
     prompt:
-      "Show me what matters in each exhibit of this simulation. Take the exhibits in order, each under its title in bold: the facts to use, which part of the task each one is for, and anything that changes no answer, so I can ignore it. Do not give the answer to any response. Keep it to about 120 words, or 180 at most.",
+      "Show me what matters in each exhibit of this simulation. Take the exhibits in order, each under its title in bold with a list under it. Go through each part of the exhibit: the facts to use, which part of the task each one is for, what to compare it with or compute from it, and anything that changes no answer, so I can ignore it. Do not give the answer to any response. Keep it to about 100 words an exhibit, or 400 in all at most.",
   },
 ];
 
@@ -96,30 +96,30 @@ export type FlashcardPreset = Omit<Preset, "when"> & { when?: "calculation" | "w
 // the answer of a card that is still face up.
 export const FLASHCARD_PRESETS: FlashcardPreset[] = [
   {
-    id: "card-plain",
-    label: "Explain this in plain English",
+    id: "card-detail",
+    label: "Explain this in more detail",
     prompt:
-      "Explain this flashcard's answer in plain English, as you would to someone new to the topic: what it means, in everyday words, before any technical term. Add to what the card says rather than repeat it. Keep it to about 50 words, or 70 at most.",
+      "Explain this flashcard's answer in detail, in plain words: what it means, the reason the rule works that way, each part or condition of it, and what it is most often confused with on the exam. Add to what the card says rather than repeat it. Keep it to about 210 words, or 270 at most.",
   },
   {
     id: "card-example",
-    label: "Show me a short example",
+    label: "Show me an example",
     prompt:
-      "Show me one short example of what this flashcard tests: a small situation with one of the book's companies, with round numbers where it takes numbers, and how the card's answer applies to it. If the card already has an example, use different facts. Keep it to about 60 words, or 90 at most.",
+      "Show me an example of what this flashcard tests: a small situation with one of the book's companies, with round numbers where it takes numbers. Apply the card's answer to it step by step, then change one fact and say how the result changes. If the card already has an example, use different facts. Keep it to about 150 words, or 200 at most.",
     when: "words",
   },
   {
     id: "card-steps",
     label: "Walk me through the calculation",
     prompt:
-      "Walk me through this flashcard's calculation step by step, with the card's own numbers. Say what each step finds, and show every computation. Keep it to about 65 words, unless the computation is long.",
+      "Walk me through this flashcard's calculation step by step, with the card's own numbers. Say what each step finds and why it is needed, show every computation, and end with the mistake that most often gives a wrong amount. Keep it to about 150 words, or 200 at most, unless the computation is long.",
     when: "calculation",
   },
   {
     id: "card-matters",
     label: "Why does this matter?",
     prompt:
-      "Say why what this flashcard tests matters: the reason the rule or idea exists, and what goes wrong when it is missed, for the financial statements, the audit, the return, or whoever relies on them. Give the one consequence that matters most, in about 50 words, or 70 at most.",
+      "Say why what this flashcard tests matters: the reason the rule or idea exists, and what goes wrong when it is missed, for the financial statements, the audit, the return, or whoever relies on them. Follow one concrete case from the mistake to the harm it does. Keep it to about 170 words, or 220 at most.",
   },
 ];
 

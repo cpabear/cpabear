@@ -3,16 +3,16 @@
   "hash": "b4c04edd5303",
   "answers": [
     {
-      "id": "MCQ-BAR-00318.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00318.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is higher volatility of the stock price. It alone raises the value of both a call and a put.\n\n**Higher volatility of the stock price.** This is the answer. Big rises help the call and big falls help the put, while each holder's loss is capped at the premium.\n\n**A higher risk-free interest rate.** It lowers the present value of the exercise price. That helps the call, whose holder pays it, and hurts the put, whose holder receives it.\n\n**A higher current stock price.** This moves the call further into the money but the put further out, so only the call gains.\n\n**Higher expected dividends on the stock.** Dividends lower the share price. That hurts the call and helps the put.",
+      "text": "The answer is higher volatility of the stock price. It is the one input that raises the value of a call and a put alike, because either holder gains from a big move in the right direction and can lose no more than the premium if the move goes the wrong way.\n\n**Higher volatility of the stock price.** This is the answer. Bigger swings raise the chance that the stock ends far above the exercise price, which pays the call holder, and the chance that it ends far below, which pays the put holder. The losses on the other side are capped, so each option gains more from the wider range than it loses.\n\n**A higher risk-free interest rate.** This splits the two. A higher rate lowers the present value of the exercise price. The call holder pays the exercise price at expiration, so the call gains. The put holder receives it, so the put loses.\n\n**A higher current stock price.** This also splits them. A call pays off when the stock is above the exercise price, so a higher price moves it further into the money. A put pays off when the stock is below, so the same change moves it further out of the money.\n\n**Higher expected dividends on the stock.** This splits them too. Dividends lower the share price when they are paid, which hurts the call holder, who does not receive them, and helps the put holder, who profits from a lower price.",
       "followups": [
         "Why don't the losses on the other side offset the gains?",
         "Why does a higher stock price hurt a put?",
         "How does a higher exercise price affect each option?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00318.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00318.mcq-explain-choices": 2,
+    "MCQ-BAR-00318.mcq-explain-choices": 3,
     "MCQ-BAR-00318.mcq-concept": 1,
     "MCQ-BAR-00318.mcq-remember": 1
   }

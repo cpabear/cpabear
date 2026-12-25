@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00969.mcq-concept.v2",
+      "id": "MCQ-FAR-00969.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Routine maintenance does not extend an asset's life or add capacity, so it is an expense. Paying for it is an operating outflow. Paying for equipment is an investing outflow.\n\n| | As reported | Correct | Effect |\n|---|---|---|---|\n| Operating activities | No maintenance outflow | $40,000 outflow | Overstated by $40,000 |\n| Investing activities | $40,000 outflow for equipment | No outflow | Overstated by $40,000 |\n| Net change in cash | | | No effect |\n\nUnder the indirect method, net income is too high by $40,000 - $4,000 = $36,000. Adding back the $4,000 of depreciation that should not exist brings the operating overstatement to $40,000. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).",
+      "text": "This question combines a capitalization error from the PP&E testing with the statement of cash flows.\n\n**The capitalization error.** Routine maintenance keeps an asset in working order without extending its life or adding capacity, so it is an expense. Polar recorded it as an addition to equipment, and the register depreciated it, $4,000 for the year.\n\n**Where the cash goes.** The statement of cash flows classifies a payment by what it bought. A payment for maintenance is an operating outflow; a payment for equipment is an investing outflow. Polar's error moved $40,000 from one section to the other:\n\n| | As reported | Correct | Effect |\n|---|---|---|---|\n| Operating activities | No maintenance outflow | $40,000 outflow | Overstated by $40,000 |\n| Investing activities | $40,000 outflow for equipment | No outflow | Overstated by $40,000 |\n| Net change in cash | | | No effect |\n\n**Why the indirect method gets the full $40,000.** Net income is too high by $36,000 ($40,000 of expense missing, less $4,000 of depreciation that should not exist). The indirect method then adds back depreciation, including the $4,000, so net cash from operations is too high by $36,000 + $4,000 = $40,000.\n\nThe chapter notes that the additions line in a rollforward is not the cash paid; here the additions line also included a payment that was never an investment at all. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).",
       "followups": [
         "What entry corrects the capitalized maintenance?",
         "How does capitalizing a cost raise operating cash flow?",
         "What if the error had expensed a real equipment purchase?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00969.mcq-explain-choices": 1,
-    "MCQ-FAR-00969.mcq-concept": 2,
+    "MCQ-FAR-00969.mcq-concept": 3,
     "MCQ-FAR-00969.mcq-remember": 1
   }
 }

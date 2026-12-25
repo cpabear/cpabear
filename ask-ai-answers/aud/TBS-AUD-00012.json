@@ -3,45 +3,45 @@
   "hash": "a49a60a981bb",
   "answers": [
     {
-      "id": "TBS-AUD-00012.tbs-concept.v1",
+      "id": "TBS-AUD-00012.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Evaluating design and implementation asks two questions: could the control work, and has it actually been put into use?\n\n- **Design.** A control must be able to prevent, or detect and correct, a material misstatement. It can fail by missing transactions, lacking precision, leaving exceptions unresolved, or giving the work to someone with incompatible duties.\n- **Implementation.** A sound design must also be in use. Performing a poorly designed control does not fix its design.\n- **Not the same as effectiveness.** Whether a control worked all year is a question for tests of operating effectiveness.\n\nFor each Larchmere control, judge the documented design first, then what the walkthrough found. See [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
+      "text": "For each control there are two questions, in this order. Would it work if everyone followed it exactly? And is it really being used? The order matters, because using a control that could never work protects nobody.\n\n**Is it well designed?** The control has to be able to prevent a material misstatement, or to detect and correct one. Ask:\n\n- **Coverage.** Does every transaction that carries the risk pass through it, including unusual ones?\n- **Precision.** Would it notice an error that matters? Compare any threshold with materiality.\n- **Performer.** Is the person independent of the work being checked? Someone who can both cause a problem and hide it gives no protection.\n- **Information.** Is the report it relies on complete and accurate?\n- **Follow-up.** Does someone have to look into what it finds? Listing a difference corrects nothing.\n\nA \"no\" to any of these is a design deficiency, however faithfully the control is carried out.\n\n**Is it in use?** Look for evidence beyond inquiry that it exists and is being applied now. A sound design that nobody carries out is a different problem, with a different fix: the company has to perform the control, not redesign it.\n\n**What this conclusion does not say.** Whether a control worked all year is operating effectiveness, which needs tests across the period. A walkthrough usually looks at one transaction, or one occurrence of a periodic control.\n\nA control can have more than one weakness. When you give a reason, choose the one that the evidence shows and that explains the conclusion.\n\nFor Larchmere, imagine each control done exactly as written, then compare that with what the walkthrough found. See [Concluding on Design and Implementation](/aud/internal-control/controls-in-business-processes#concluding-on-design-and-implementation).",
       "followups": [
-        "What procedures test design and implementation?",
-        "What makes a review control precise enough?",
-        "Which duties are incompatible in cash disbursements?"
+        "What does the auditor do after finding a design deficiency?",
+        "How does the auditor document these conclusions?",
+        "When must operating effectiveness be tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00012.tbs-steps.v1",
+      "id": "TBS-AUD-00012.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **P-1 (B2, C2).** It is Effectively designed and placed in operation: it Addresses its risk for every transaction and is in use. The Walkthrough Notes show it in use, with restricted editing, a callback to the original number, and a second approval.\n2. **P-2 (B3, C3).** It is a Design deficiency, because it Does not reach all the transactions exposed to the risk. Non-PO invoices skip the match and total $5,940,000, far above materiality of $250,000.\n3. **P-3 (B4, C4).** It is a Design deficiency: it is Not precise enough to detect a material misstatement. The review only investigates variances over $400,000, which exceeds materiality of $250,000.\n4. **P-4 (B5, C5).** It is a Design deficiency, because Exceptions it finds are not investigated or resolved. Nobody is assigned to follow up the differences, including $184,300 in October.\n5. **P-5 (B6, C6).** It is a Design deficiency: it is Performed by someone with incompatible duties. The analyst who prepares and transmits payments also reconciles the account, with no review.\n6. **P-6 (B7, C7).** It is Effectively designed, but not placed in operation, because it is Designed adequately, but not being performed. The treasurer left in June, and 18 weekly runs have gone out without approval.",
+      "text": "1. **P-1, vendor bank changes (B2 and C2).** The people who edit vendor records cannot enter invoices or release payments. They call the number in the setup file, not one that came with the request, and a second person approves. The walkthrough saw this for vendor V-2291, and a test change stayed inactive until it was approved: **Effectively designed and placed in operation**, because it **Addresses its risk for every transaction and is in use**.\n2. **P-2, three-way match (B3 and C3).** The match works for invoices with a purchase order. But non-PO invoices bypass it and are scheduled for payment with no approval. There were 1,870 in ten months, for $5,940,000. $5,940,000 / $250,000 = 23.76, so they are almost 24 times materiality. **Design deficiency**: it **Does not reach all the transactions exposed to the risk**. The 2% limit makes the match precise, so precision is not the problem.\n3. **P-3, budget review (B4 and C4).** The controller does perform this review, but it investigates only variances over $400,000, and materiality is $250,000. An error of $300,000 could pass without a question. **Design deficiency**: it is **Not precise enough to detect a material misstatement**. Doing the review faithfully does not cure that.\n4. **P-4, vendor statement comparison (B5 and C5).** The clerk found six differences ($97,600) in September and nine ($184,300) in October. The supervisor filed the forms, and the procedures assign nobody to investigate. **Design deficiency**: the **Exceptions it finds are not investigated or resolved**. Covering only 25 vendors looks like the flaw, but they hold $3,230,000 / $3,400,000 = 0.95, and 0.95 × 100 = 95% of the balance. The remaining $170,000 is below materiality.\n5. **P-5, bank reconciliation (B6 and C6).** The treasury analyst prepares the payment proposals, sends the payment files, and then reconciles the same bank account, with no review. An improper payment could be made and hidden by one person. **Design deficiency**: it is **Performed by someone with incompatible duties**. That the reconciliation is done every month does not help.\n6. **P-6, payment run approval (B7 and C7).** Having the treasurer compare each proposal with the payables aging before release is a sound design. The approval log stops on June 26, because the treasurer left and the position is vacant. Since then, 18 weekly runs have gone out with no approval. **Effectively designed, but not placed in operation**, because it was **Designed adequately, but not being performed**. The controller's promise that approvals will resume does not put the control in use now.",
       "followups": [
-        "Why does a high review threshold weaken a control?",
-        "How could Larchmere fix the non-PO invoice gap?",
-        "Who should reconcile the bank account?"
+        "How should the audit respond to the non-PO invoices?",
+        "What if the controller reviewed the bank reconciliation each month?",
+        "Which of these deficiencies raise the risk of fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00012.tbs-exhibits.v2",
+      "id": "TBS-AUD-00012.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Disbursements Narrative.** This gives the design of each control. Check who performs it, which transactions it covers, what threshold it uses, and whether anything requires exceptions to be resolved.\n\n**Walkthrough Notes.** This shows whether each control is in use and what it misses. Compare each note with the narrative. Look for transactions that bypass a control, what happens to differences found, what other duties the person performing it has, and dates when a step stopped.\n\n**Planning Data.** Use the $250,000 materiality to judge precision and the size of any gap. The risk of misappropriation matters for the cash controls. The business description, purchases forecast, and warehouse move change no conclusion.",
+      "text": "**Disbursements Narrative.** This is management's description, so use it to judge design. For each control, underline four things.\n\n- **Who performs it,** and what else that person does. A name may come up in more than one row.\n- **What it covers.** Look for words that limit it to certain invoices, vendors, or amounts.\n- **Any threshold.** You will compare it with an amount in Planning Data.\n- **What happens next.** See where the control ends, and whether anyone has to act on the result.\n\nManagement's claim about what a control detects is only a claim. Test it.\n\n**Walkthrough Notes.** This shows what the audit senior saw. Read each row beside the same row in the narrative.\n\n- **Evidence that the control is in use.** Look for a current transaction that was inspected or a control that was observed, and for the date of the last one.\n- **Ways around it.** Watch for a group of transactions that is treated differently, and for its size.\n- **What became of the exceptions.** Follow them to the end.\n- **Percentages and totals.** They let you test whether a possible weakness is large enough to matter.\n- **Plans for the future.** Judge the control as it stands today.\n\n**Planning Data.** One line does most of the work here.\n\n- **Materiality.** Use it to judge thresholds, gaps, and balances left unchecked.\n- **Relevant assertions and the risk of misappropriation.** These remind you what the controls over payments are for.\n- **The nature of the business, forecast purchases, and the warehouse move.** They change no answer.",
       "followups": [
-        "How do walkthroughs differ from tests of controls?",
-        "Why does materiality matter when judging control precision?",
-        "What is a preventive control in disbursements?"
+        "What counts as evidence that a control is in use?",
+        "How do general IT controls support an automated match?",
+        "What is the difference between a preventive and a detective control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00012.tbs-concept": 1,
-    "TBS-AUD-00012.tbs-steps": 1,
-    "TBS-AUD-00012.tbs-exhibits": 2
+    "TBS-AUD-00012.tbs-concept": 2,
+    "TBS-AUD-00012.tbs-steps": 2,
+    "TBS-AUD-00012.tbs-exhibits": 3
   }
 }

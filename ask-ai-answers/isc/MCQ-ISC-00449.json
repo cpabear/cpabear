@@ -3,33 +3,33 @@
   "hash": "f6993d14b49b",
   "answers": [
     {
-      "id": "MCQ-ISC-00449.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00449.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is placing the sensors on an isolated network segment. The sensors cannot protect themselves, so the control must sit around them.\n\n**Installing endpoint detection and response software on each sensor.** The sensors lack the memory and processing power to run security software.\n\n**Requiring each sensor to encrypt the readings it sends.** They cannot encrypt, and encryption would not stop a compromised sensor from reaching other systems.\n\n**Scanning the sensors for vulnerabilities each month.** Firmware updates are rare, so many flaws would stay open. Finding a flaw does not contain an attack.\n\n**Placing the sensors on an isolated network segment.** This is the answer. The sensors reach only the monitoring server, so a compromised one cannot reach corporate systems.",
+      "text": "The answer is placing the sensors on an isolated network segment. The sensors cannot protect themselves, so the control has to sit around them: on their own segment, a compromised sensor can still send readings to the monitoring server but cannot reach Kingfisher's corporate systems.\n\n**Installing endpoint detection and response software on each sensor.** The stem says the sensors have too little memory and processing power to run security software. EDR cannot be installed on them.\n\n**Requiring each sensor to encrypt the readings it sends.** The sensors cannot run encryption either. And even if they could, encryption protects the readings in transit; it does not stop a compromised sensor from reaching other systems, which is what the question asks about.\n\n**Scanning the sensors for vulnerabilities each month.** Scanning could find weaknesses, but the manufacturer seldom releases firmware updates, so many weaknesses would stay open. And finding a weakness does not stop a compromised sensor from being used to attack anything.\n\n**Placing the sensors on an isolated network segment.** This is the answer. A segment that lets the sensors reach only the monitoring server limits the damage if one is taken over: the attacker cannot move from it to the corporate network.\n\nEach wrong choice fails against a fact in the stem: limited computing power rules out EDR and encryption, and rare firmware updates turn scanning into a list of problems that may never be fixed. Changing default credentials before the sensors go into service would close the most common way in, but the question asks what would contain a sensor once compromised.",
       "followups": [
         "Why are default credentials such a common IoT weakness?",
         "What did the Mirai botnet do with compromised devices?",
         "How does segmentation help against network exploitation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00449.mcq-concept.v2",
+      "id": "MCQ-ISC-00449.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "IoT devices, such as sensors and cameras, connect to the internet and widen the attack surface. Common weaknesses are default credentials, few or no firmware updates, limited computing power, and large numbers, which make them botnet recruits.\n\nMany cannot protect themselves, so the main controls sit outside them:\n\n- Change default credentials before use.\n- Apply firmware updates when they exist.\n- Put devices on their own network segment, reaching only what they need.\n\nSegmentation is what limits the harm once a sensor is compromised. Kingfisher's sensors still send readings, but an attacker is fenced in.\n\nSee [Internet of Things (IoT)](/isc/security/threats-and-attacks#internet-of-things-iot).",
+      "text": "This question tests IoT risks and why the controls for IoT devices sit around them rather than on them.\n\nThe Internet of Things is the network of physical devices, such as sensors, cameras, thermostats, and industrial equipment, that connect to the internet and exchange data. Each one widens the attack surface, and many share the same weaknesses:\n\n| Risk | Why it matters |\n|---|---|\n| Default credentials | Factory usernames and passwords are never changed |\n| No patching | Manufacturers may never release firmware updates |\n| Limited computing power | Devices cannot run encryption or security software |\n| Scale | Thousands of devices mean thousands of entry points |\n| Botnet recruitment | Compromised devices are drafted into botnets for DDoS attacks |\n\nBecause many devices cannot protect themselves, the chapter's main controls sit outside them: change default credentials before a device goes into service, apply firmware updates when they exist, and put the devices on their own network segment, allowed to reach only the systems they need. The last of these is what limits the harm when a device is compromised.\n\nKingfisher's 600 sensors show three of the risks at once: they cannot run security software or encrypt their traffic, and their manufacturer seldom releases firmware updates. That rules out anything installed on the sensors and makes scanning a list of flaws that may never be fixed. The question asks how to keep a compromised sensor from attacking corporate systems, and only isolation answers that. On their own segment, the sensors still reach the monitoring server, but an attacker who takes one over is fenced in. See [Internet of Things (IoT)](/isc/security/threats-and-attacks#internet-of-things-iot).",
       "followups": [
         "Why should default credentials be changed before installation?",
         "How did the Mirai botnet exploit IoT devices?",
         "What IoT risks come from physical exposure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00449.mcq-explain-choices": 2,
-    "MCQ-ISC-00449.mcq-concept": 2,
+    "MCQ-ISC-00449.mcq-explain-choices": 3,
+    "MCQ-ISC-00449.mcq-concept": 3,
     "MCQ-ISC-00449.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f98f8d337d4d",
   "answers": [
     {
-      "id": "MCQ-BAR-00977.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00977.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Whether its financial position improved or worsened, and why.\" That is MD&A's central purpose.\n\n**Whether the government's spending stayed within its legal budget.** The budgetary comparison schedules show this, and significant variances are explained in the notes to RSI.\n\n**Whether its financial position improved or worsened, and why.** This is the answer. MD&A compares the current year with the prior year and explains the causes of changes.\n\n**Whether its auditor found significant weaknesses in internal control.** Control findings appear in auditor's reports, such as those under Government Auditing Standards. MD&A is management's analysis, not the auditor's.\n\n**Whether the government will balance next year's budget.** This is a prediction. MD&A may describe next year's adopted budget, but it does not predict results.",
+      "text": "The answer is \"Whether its financial position improved or worsened, and why.\" MD&A is management's objective, easily readable analysis of the government's financial activities, and its central purpose is to help readers judge whether the government is better or worse off than a year ago, and the reasons.\n\n**Whether the government's spending stayed within its legal budget.** Budget compliance is shown by the budgetary comparison schedules, which are RSI presented after the notes. Explanations of significant variances are in the notes to RSI, not in MD&A, since GASB 103 moved them out.\n\n**Whether its financial position improved or worsened, and why.** This is the answer. Management, who know the transactions and conditions behind the numbers, explain them to readers who may know little about governmental accounting. MD&A compares the current year with the prior year and, in its detailed analyses, explains why balances and results changed, not just by how much.\n\n**Whether its auditor found significant weaknesses in internal control.** Control findings appear in the auditor's reports, such as those required by Government Auditing Standards. MD&A is management's analysis; the auditor does not write it, only applies limited procedures to it as RSI and expresses no opinion on it.\n\n**Whether the government will balance next year's budget.** This asks for a prediction. MD&A's final section may describe next year's adopted budget and the change in fund balance it plans, because those are decisions already made, but MD&A does not predict whether next year's results will match the plan. Its main purpose is to explain the year just ended.",
       "followups": [
         "How does MD&A differ from the statistical section?",
         "What procedures does the auditor apply to MD&A?",
         "How does MD&A differ from the letter of transmittal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00977.mcq-concept.v3",
+      "id": "MCQ-BAR-00977.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Government financial statements are long and technical. MD&A is management's objective, easily readable guide to them.\n\nIts purpose is to help readers judge whether the government's financial position improved or worsened during the year, and why. Management prepares it because it knows the transactions, policies, and conditions behind the numbers.\n\nMD&A is required supplementary information placed before the basic financial statements. It rests on currently known facts, decisions, or conditions, and compares the current year with the prior year. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
+      "text": "This question tests the purpose of MD&A.\n\nThe idea: a government's financial statements are long and technical, and most readers are not accountants. MD&A is management's plain-language guide to them. Management knows the transactions, policies, and conditions behind the numbers, so it is best placed to tell readers what happened and why.\n\nThe rule: MD&A should help a reader judge whether the government's financial position improved or worsened during the year, and why. Its main features:\n\n| Feature | MD&A |\n|---|---|\n| Prepared by | The government's management |\n| Classification | Required supplementary information, placed before the basic financial statements |\n| Basis | Currently known facts, decisions, or conditions |\n| Comparison | Current year with the prior year, emphasizing the current year |\n| Tone | Objective and factual, not promotional |\n\nThe other three questions are real questions a reader might ask, but other parts of the report answer them: budget compliance in the budgetary comparison schedules and the notes to RSI, control weaknesses in the auditor's reports, and next year's plans only as known decisions, never as predictions. So the question MD&A is primarily meant to answer is whether financial position improved or worsened, and why. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
       "followups": [
         "Does MD&A focus on component units too?",
         "What makes an MD&A explanation objective rather than promotional?",
         "What happens if a government leaves out MD&A?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00977.mcq-explain-choices": 3,
-    "MCQ-BAR-00977.mcq-concept": 3,
+    "MCQ-BAR-00977.mcq-explain-choices": 4,
+    "MCQ-BAR-00977.mcq-concept": 4,
     "MCQ-BAR-00977.mcq-remember": 2
   }
 }

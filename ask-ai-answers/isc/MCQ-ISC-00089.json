@@ -3,33 +3,33 @@
   "hash": "d47eb292e9fd",
   "answers": [
     {
-      "id": "MCQ-ISC-00089.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00089.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is regression testing. The QA team reruns tests the system already passed to make sure the change broke nothing else.\n\n**Unit testing.** This checks one component alone, such as the new tax calculation. The team is rerunning tests across the whole billing system.\n\n**Acceptance testing.** This confirms that the system meets users' requirements, usually last, and is done by users or the business owner.\n\n**Regression testing.** This is the answer. It reruns earlier tests after a change to confirm that features that worked before still work.\n\n**Integration testing.** This checks that components work together, such as a tax amount passing to the ledger. The goal here is different.",
+      "text": "The answer is regression testing. The QA team is rerunning tests the billing system already passed, on features the tax change did not touch, to confirm that the change did not break anything that used to work.\n\n**Unit testing.** Unit testing checks one component on its own, such as the new sales tax calculation by itself. Rerunning the whole set of earlier billing tests, across invoice numbering, discounts, and credit memos, goes well beyond one unit.\n\n**Acceptance testing.** Acceptance testing confirms that the system meets users' business requirements, usually as the last step before deployment, and it is run by the users or the business owner. Its purpose is to confirm the change does what the business asked for, not to look for unrelated features the change broke.\n\n**Regression testing.** This is the answer. Regression testing reruns earlier tests after a change to confirm that the change did not break something that used to work. Every clue in the stem points to it: the \"full set of billing test cases the system passed last quarter,\" features \"unrelated to the tax change,\" and the goal of confirming they \"still work.\" Test libraries keep exactly these test cases so they can be rerun after every change.\n\n**Integration testing.** Integration testing checks that components work correctly when they are combined, such as the tax amount passing from billing to the ledger. The purpose here is different: confirming that existing features still work after a change.\n\nThe key is the purpose of the test, not its size. Regression testing can be run at any level, but it always looks backward at what already worked.",
       "followups": [
         "Where are regression test cases kept?",
         "Can regression testing happen at the unit level?",
         "Who should run acceptance testing on the tax change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00089.mcq-concept.v2",
+      "id": "MCQ-ISC-00089.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Testing levels differ by **scope**: unit (one component), integration (components together), system (the whole system), and acceptance (the business's needs).\n\n**Regression testing** is defined by its **purpose** instead. It reruns tests the system has already passed, to make sure a change did not break something that used to work. It can be done at any level.\n\nChanges have side effects. An edit to the tax calculation might affect shared code used by invoice numbering, and testing only the new tax behavior would miss it.\n\nSee [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
+      "text": "This question tests the difference between the levels of testing and regression testing.\n\nThe levels of testing differ by **scope**, widening as a change moves toward production:\n\n| Test type | Scope | Purpose |\n|---|---|---|\n| Unit | One component or module | Each piece works on its own |\n| Integration | Components working together | The pieces work correctly when combined |\n| System | The entire system | The complete system meets its specifications |\n| Acceptance | The business requirements | The system meets users' needs |\n\nRegression testing is different in kind. It is defined by its **purpose**: rerunning tests the system has already passed, after a change, to confirm that the change did not break something that used to work. It can be run at any of the four levels.\n\nThe reason it matters is that changes have side effects. A developer who edits the sales tax calculation may also touch shared code that invoice numbering or credit memos rely on. Tests of the tax change itself would not notice, because they only check the new behavior.\n\nApplied to Polar, the QA team reruns the full set of billing test cases passed last quarter, covering features unrelated to the tax change, to confirm they still work. That is a look back at existing features after a change, which makes it regression testing. Test libraries keep these cases so they can be rerun after every change. See [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
       "followups": [
         "What tests should the tax change itself pass?",
         "Why does a test library matter for regression testing?",
         "Which testing level comes last before deployment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00089.mcq-explain-choices": 2,
-    "MCQ-ISC-00089.mcq-concept": 2,
+    "MCQ-ISC-00089.mcq-explain-choices": 3,
+    "MCQ-ISC-00089.mcq-concept": 3,
     "MCQ-ISC-00089.mcq-remember": 1
   }
 }

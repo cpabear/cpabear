@@ -126,7 +126,7 @@ Aggressive working capital: what its cost advantage depends on
 
 ???
 
-It depends on **short-term rates being below long-term rates**, which is normal. When the yield curve is inverted, short-term debt costs more, and the aggressive plan adds risk **without the saving**.
+It depends on **short-term rates being below long-term rates**, which is normal. When the yield curve is inverted, short-term debt costs **more**, so financing permanent assets with it adds both cost and risk.
 
 ## operating-vs-cash-conversion-cycle
 title: Operating cycle vs. cash conversion cycle

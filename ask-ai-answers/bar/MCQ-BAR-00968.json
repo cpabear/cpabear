@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00968.mcq-concept.v2",
+      "id": "MCQ-BAR-00968.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The statistical section gives long-run context in five GASB 44 categories:\n\n| Category | Examples |\n|---|---|\n| Financial trends | Net position, fund balances, and changes |\n| Revenue capacity | Property tax base and rates, levies, principal taxpayers |\n| Debt capacity | Debt ratios, legal debt margin, pledged-revenue coverage |\n| Demographic and economic | Population, income, unemployment, principal employers |\n| Operating | Employees, operating indicators, capital assets |\n\nEach taxpayer's share of assessed value shows how concentrated the tax base is, which is about raising revenue.\n\nSee [The Statistical Section](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-statistical-section).",
+      "text": "This question tests the five categories GASB 44 uses to organize the statistical section of the annual comprehensive financial report.\n\nThe idea: the statistical section gives readers long-run context, mostly ten-year trends, to assess a government's economic condition. Each category answers a different question a reader might ask.\n\n| Category | Question it answers | Examples |\n|---|---|---|\n| Financial trends | How has financial position changed? | Net position, fund balances, and changes in each |\n| Revenue capacity | How well can the government raise its main own-source revenue? | Property tax base and rates, levies and collections, principal property taxpayers |\n| Debt capacity | How heavy is the debt, and how much more can it carry? | Debt ratios, overlapping debt, legal debt margin, pledged-revenue coverage |\n| Demographic and economic information | What is the community like? | Population, personal income, unemployment, principal employers |\n| Operating information | What does the government do, and with what? | Employees by function, operating indicators, capital asset statistics |\n\nPanda City's schedule lists its ten largest property taxpayers and each one's share of taxable assessed value, for this year and nine years earlier. That tells readers how much of the property tax base rests on a few payers, and how that has shifted. It is about the city's ability to raise property taxes, so it is revenue capacity information. See [The Statistical Section](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-statistical-section).",
       "followups": [
         "How does the statistical section differ from MD&A?",
         "Is the statistical section RSI?",
         "Which category shows net position over ten years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00968.mcq-explain-choices": 1,
-    "MCQ-BAR-00968.mcq-concept": 2,
+    "MCQ-BAR-00968.mcq-concept": 3,
     "MCQ-BAR-00968.mcq-remember": 1
   }
 }

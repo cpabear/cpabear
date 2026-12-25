@@ -3,16 +3,16 @@
   "hash": "2d07673548b1",
   "answers": [
     {
-      "id": "MCQ-FAR-01038.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01038.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $663,000. Polar takes all of consolidated comprehensive income except the noncontrolling interest's 40% share of Kodiak's own results.\n\n**$649,000.** This also gives the noncontrolling interest 40% of Polar's $35,000 gain. That gain is all Polar's.\n\n**$655,000.** This gives the noncontrolling interest only 40% of Kodiak's net income. It must also bear 40% of Kodiak's $20,000 OCI loss.\n\n**$663,000.** This is the answer. Consolidated comprehensive income is $700,000 + $15,000 = $715,000. The noncontrolling share is 40% × ($150,000 - $20,000) = $52,000, leaving $663,000.\n\n**$715,000.** This is the consolidated total before any part is assigned to the noncontrolling interest.",
+      "text": "The answer is $663,000. Consolidated comprehensive income is divided between the parent and the noncontrolling interest (NCI), and the NCI shares only in the results of the subsidiary whose shares it holds: 40% of Kodiak's net income and of Kodiak's OCI.\n\n**$649,000.** This gives the NCI 40% of all $15,000 of consolidated OCI, $6,000, on top of its $60,000 share of net income: $715,000 - $66,000. Polar's own $35,000 gain arose in the parent, so it belongs entirely to Polar, and the NCI's share of OCI comes only from Kodiak's $20,000 loss.\n\n**$655,000.** This gives the NCI only its $60,000 share of Kodiak's net income: $715,000 - $60,000. Polar then absorbs all of Kodiak's $20,000 loss. The NCI also takes 40% of Kodiak's OCI, an $8,000 loss, which reduces the NCI's comprehensive income and raises Polar's.\n\n**$663,000.** This is the answer. The NCI's comprehensive income is 40% × ($150,000 - $20,000) = $52,000, and the rest of consolidated comprehensive income, $715,000 - $52,000, is Polar's.\n\n**$715,000.** This is consolidated comprehensive income, $700,000 + $15,000, before any attribution. The statement reports this total and then shows how much belongs to the parent and how much to the NCI.\n\n| Attributable to | Net income | OCI | Comprehensive income |\n|---|---:|---:|---:|\n| Polar Co. | $640,000 | $23,000 | $663,000 |\n| Noncontrolling interest | 60,000 | (8,000) | 52,000 |\n| Total | $700,000 | $15,000 | $715,000 |",
       "followups": [
         "Is the NCI's share of net income an expense?",
         "Do Kodiak's dividends change the NCI's comprehensive income?",
         "What if Polar owned 100% of Kodiak?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01038.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01038.mcq-steps.v1",
+      "id": "MCQ-FAR-01038.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute consolidated comprehensive income.** $700,000 + $15,000 = $715,000.\n2. **Find Kodiak's own results.** Net income of $150,000 and OCI of ($20,000), the loss on its AFS securities.\n3. **Compute the NCI's share.** 40% × ($150,000 - $20,000) = $52,000.\n4. **Subtract to get Polar's share.** $715,000 - $52,000 = $663,000.\n5. **Check by component.** Polar's net income is $700,000 - $60,000 = $640,000, and its OCI is $35,000 - $12,000 = $23,000; $640,000 + $23,000 = $663,000.\n6. **Ignore the dividends.** They are distributions to owners.\n\nComprehensive income attributable to Polar is $663,000. On the exam, apply the NCI percentage only to the subsidiary's own amounts.",
+      "text": "1. **Consolidated comprehensive income.** $700,000 + $15,000 = $715,000.\n2. **Kodiak's comprehensive income.** The noncontrolling interest (NCI) owns part of Kodiak only, so separate Kodiak's results: $150,000 - $20,000 = $130,000. Polar's own $35,000 gain is not shared.\n3. **NCI's share.** The other owners hold 40%, and they share in OCI as well as net income: 40% × $130,000 = $52,000.\n4. **Polar's share.** $715,000 - $52,000 = **$663,000**.\n5. **Check by component.** Polar's net income is $700,000 - $60,000 = $640,000, and its OCI is $35,000 - $12,000 = $23,000. Together, $640,000 + $23,000 = $663,000.\n6. **Dividends.** The $30,000 stays out, because dividends distribute income to owners and do not reduce it.\n\nThe most common slip is to give the NCI only its $60,000 of net income, so that Polar absorbs all of Kodiak's OCI loss. That gives $655,000. Giving the NCI 40% of all consolidated OCI gives $649,000.",
       "followups": [
         "What is the NCI's share of OCI alone?",
         "How would 75% ownership change the answer?",
         "Where does Polar's $23,000 of OCI accumulate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01038.mcq-explain-choices": 2,
+    "MCQ-FAR-01038.mcq-explain-choices": 3,
     "MCQ-FAR-01038.mcq-concept": 1,
-    "MCQ-FAR-01038.mcq-steps": 1
+    "MCQ-FAR-01038.mcq-steps": 2
   }
 }

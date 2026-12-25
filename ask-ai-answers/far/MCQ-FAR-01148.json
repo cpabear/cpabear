@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01148.mcq-steps.v1",
+      "id": "MCQ-FAR-01148.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the preferred stock.** Noncumulative, so deduct only the dividends declared: $20,000.\n2. **Find income for common stockholders.** $400,000 - $20,000 = $380,000.\n3. **Take Grizzly's share.** 30% × $380,000 = $114,000 equity in earnings.\n4. **Handle the OCI separately.** 30% × $30,000 = $9,000 loss in Grizzly's OCI, not in equity in earnings.\n5. **Check the investment.** It rises by $114,000 - $9,000 = $105,000, with no common dividends to subtract.\n\nThe answer is $114,000. On the exam, check whether preferred stock is cumulative before deciding which dividend to subtract.",
+      "text": "1. **Preferred stockholders' claim.** Grizzly owns common stock, so it shares only in what is left after the preferred stockholders. The preferred stock is noncumulative: a dividend that is not declared is never owed. Deduct only the $20,000 declared.\n2. **Income for common stockholders.** $400,000 - $20,000 = $380,000.\n3. **Equity in earnings.** $380,000 × 30% = **$114,000**.\n4. **Other comprehensive loss.** Grizzly's share, $30,000 × 30% = $9,000, stays out of earnings. It keeps the same character for the investor, so it goes to Grizzly's own other comprehensive income.\n5. **Common dividends.** None were declared. If there were some, they would reduce the investment, not the earnings.\n\nThe most common slip is to deduct the full $60,000 stated dividend, which is right only for cumulative preferred stock and gives $102,000. Ignoring the preferred stock gives $120,000, and netting the other comprehensive loss against earnings gives $105,000.",
       "followups": [
-        "What would the answer be with cumulative preferred stock?",
+        "What if Kodiak had also declared common dividends?",
         "How does Grizzly record the $9,000 OCI loss?",
-        "What if Kodiak had declared the full preferred dividend?"
+        "What if Kodiak had reported a net loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01148.mcq-explain-choices": 1,
     "MCQ-FAR-01148.mcq-concept": 1,
-    "MCQ-FAR-01148.mcq-steps": 1
+    "MCQ-FAR-01148.mcq-steps": 2
   }
 }

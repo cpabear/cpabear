@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00409.mcq-concept.v2",
+      "id": "MCQ-AUD-00409.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "One automated control can address several assertions, each through a different feature:\n\n| Feature | Assertion |\n|---|---|\n| Invoices only confirmed shipments | Occurrence |\n| Uses shipped quantities and order prices | Accuracy |\n| Dates invoices with the ship date | Cutoff |\n\nUnder FOB shipping point, control passes when goods leave the warehouse, so the ship date gives the right period. None of this covers completeness: a shipment missing from the ERP is never invoiced.\n\nSee [The Client's Process Narrative](/aud/internal-control/controls-in-business-processes#the-clients-process-narrative).",
+      "text": "This question tests how the features of one automated control map to different assertions.\n\nAn automated invoicing control does several things at once, and each addresses its own assertion:\n\n| Feature of the control | What could go wrong | Assertion |\n|---|---|---|\n| Invoices only confirmed shipments | Billing for goods not shipped | Occurrence |\n| Bills shipped quantities at sales order prices | Wrong quantities or prices | Accuracy |\n| Dates each invoice with the ship date | Sale recorded in the wrong period | Cutoff |\n\nThe cutoff feature depends on the sales terms. Under FOB shipping point terms, title and control pass to the customer when the goods leave the warehouse, so the sale belongs in the period in which they ship. A shipment on December 31 is a December sale, whenever the invoice reaches the ledger.\n\nThe control does not address completeness: a shipment that never reaches the ERP is never invoiced, however it would have been dated. That takes a separate control, such as a review of shipments with no matching invoice. Nor does the date affect classification, which is about recording the sale in the right account.\n\nFor Ursa, the feature in question is the ship date on each invoice, so it addresses cutoff. Control C4 in the Bear Co. case has the same design. See [The Client's Process Narrative](/aud/internal-control/controls-in-business-processes#the-clients-process-narrative).",
       "followups": [
         "Why can C4 bill only shipments that reach the ERP?",
         "How does a shipments-not-invoiced review address completeness?",
         "Which assertion does a credit check address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00409.mcq-explain-choices": 1,
-    "MCQ-AUD-00409.mcq-concept": 2,
+    "MCQ-AUD-00409.mcq-concept": 3,
     "MCQ-AUD-00409.mcq-remember": 1
   }
 }

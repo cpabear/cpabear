@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01188.mcq-concept.v2",
+      "id": "MCQ-BAR-01188.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Fines are imposed nonexchange revenues. Unlike property taxes, they have no time requirement. A government records them when it has an **enforceable legal claim**, which for a fine is when the court imposes it, net of estimated uncollectible amounts.\n\nA governmental fund also requires the money to be available.\n\nSo pending trials add nothing yet, and fines to be collected later still count government-wide. The general fund would report only $540,000.\n\nSee [Fines and Penalties](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#fines-and-penalties).",
+      "text": "This question tests when imposed nonexchange revenues other than property taxes become revenue.\n\nFines, penalties, and forfeitures are imposed nonexchange revenues: assessments on people, not tied to an exchange. Property taxes, also imposed, wait for the period for which they are levied. Fines have no such time requirement. They are recognized when the government has an **enforceable legal claim**, for a fine when the court imposes it, net of estimated uncollectible amounts. In the governmental funds, they must also be available.\n\n| Item | Government-wide | General fund |\n|---|---|---|\n| Collected in Year 2, $450,000 | Revenue | Revenue |\n| Expected within 60 days, $90,000 | Revenue | Revenue |\n| Expected later in Year 3, $60,000 | Revenue | Deferred inflow |\n| Estimated uncollectible, $200,000 | Allowance | Allowance |\n| Expected from trials still under way, $70,000 | Nothing yet | Nothing yet |\n\nWhen the court imposes the fines:\n\n```journal\nYear 2\nDr. Fines Receivable[a] 800,000\nCr. Allowance for Uncollectible Fines[ca] 200,000\nCr. Fines Revenue[r] 600,000\n```\n\nSo government-wide revenue is $600,000, and the general fund would report $540,000. The pending trials give the city no claim yet: until a court imposes a fine, there is nothing to enforce. See [Fines and Penalties](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#fines-and-penalties).",
       "followups": [
         "How would the general fund record the $60,000 at year-end?",
         "Are parking tickets treated the same way?",
         "When does the $70,000 become revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01188.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01188.mcq-explain-choices": 1,
-    "MCQ-BAR-01188.mcq-concept": 2,
+    "MCQ-BAR-01188.mcq-concept": 3,
     "MCQ-BAR-01188.mcq-steps": 1
   }
 }

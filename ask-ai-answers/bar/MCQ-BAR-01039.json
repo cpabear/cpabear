@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01039.mcq-concept.v2",
+      "id": "MCQ-BAR-01039.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A discretely presented component unit appears in the government-wide statements so readers see the whole reporting entity, but apart from the primary government.\n\n| Statement | Presentation |\n|---|---|\n| Statement of net position | Columns to the right of the primary government total, one for each major unit (or a total column supported by combining statements) |\n| Statement of activities | Separate rows for expenses and program revenues, and separate columns for net (expense) revenue and changes in net position |\n| Fund financial statements | Not included |\n\nOnly a blended unit is combined with the government's own activities.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "text": "This question tests the shape a discretely presented component unit takes in the government-wide **statement of activities**.\n\nThe idea: the statement of activities shows each function's expenses, program revenues, and net (expense) revenue. A discretely presented component unit is shown on the same statement so readers see the whole reporting entity, but it is kept apart from the primary government so they can tell the two apart.\n\nThe rule:\n\n| Statement | Presentation of a discretely presented component unit |\n|---|---|\n| Government-wide statement of net position | Columns to the right of the primary government total, one for each major component unit (or a total column supported by combining statements) |\n| Government-wide statement of activities | Separate rows for its expenses and program revenues, and separate columns for its net (expense) revenue and changes in net position |\n| Fund financial statements | Not included |\n\nApplied here: the hospital authority's expenses and program revenues go in their own rows below the primary government's governmental and business-type activities. They are never combined with a function of governmental activities, such as health and welfare, or with business-type activities, even though the hospital charges fees. Only a blended component unit is combined with the primary government's activities. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
       "followups": [
         "What if the hospital authority were nonmajor?",
         "How are subsidies from the city to the authority shown?",
         "Which statements show a fiduciary component unit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01039.mcq-explain-choices": 1,
-    "MCQ-BAR-01039.mcq-concept": 2,
+    "MCQ-BAR-01039.mcq-concept": 3,
     "MCQ-BAR-01039.mcq-remember": 1
   }
 }

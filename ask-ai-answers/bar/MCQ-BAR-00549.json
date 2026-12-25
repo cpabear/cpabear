@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00549.mcq-concept.v2",
+      "id": "MCQ-BAR-00549.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A restricted stock unit (RSU) is a promise to give an employee a share at vesting, for no payment. So its grant-date fair value is generally the share price on the grant date.\n\nBecause it is settled in shares, it is equity-classified, and the value is never remeasured. Cost builds up in APIC (RSUs) over the service period. At vesting, no cash changes hands: that balance just moves to common stock (par) and APIC (the rest).\n\nPanda's $150,000 splits into $3,000 and $147,000. The $65 price would matter for the tax deduction, not for this entry. See [Example: Bear Co. Restricted Stock Units](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-restricted-stock-units).",
+      "text": "This question tests how restricted stock units are measured, recognized, and settled.\n\nThe idea: an RSU is a promise to deliver a share when it vests, with nothing for the employee to pay. Since the employee simply receives a share, the award's grant-date fair value is generally the share price on the grant date. The award is settled in shares, so it is equity-classified, and that value is fixed for good.\n\nThe life of Panda's award:\n\n| Stage | What happens | Amount |\n|---|---|---|\n| Grant, Jan 1, Year 1 | Measure: 3,000 × $50 | $150,000 |\n| Years 1 to 4 | Dr. compensation expense, Cr. APIC (RSUs), each year | $37,500 a year |\n| Vesting, Dec 31, Year 4 | Close APIC (RSUs) to common stock and APIC | $3,000 and $147,000 |\n\nAt vesting no cash changes hands, so the settlement entry only reclassifies equity. The credits must add up to the $150,000 balance being closed: par value goes to common stock (3,000 × $1 = $3,000), and the rest, $147,000, goes to APIC. The $65 share price on the vesting date would matter for Panda's tax deduction, but not for the accounting entries. See [Example: Bear Co. Restricted Stock Units](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-restricted-stock-units).",
       "followups": [
         "What if the RSUs vested one-fourth each year?",
         "How does the $65 price affect income taxes?",
         "What happens if the executive leaves in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00549.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00549.mcq-explain-choices": 1,
-    "MCQ-BAR-00549.mcq-concept": 2,
+    "MCQ-BAR-00549.mcq-concept": 3,
     "MCQ-BAR-00549.mcq-steps": 1
   }
 }

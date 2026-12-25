@@ -3,33 +3,33 @@
   "hash": "9d7ed603fbd4",
   "answers": [
     {
-      "id": "MCQ-AUD-01113.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01113.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an allowance for expected credit losses on year-end receivables. It is the GAAP approach to bad debts, so it departs from the income tax basis.\n\n**Depreciation computed under MACRS, including bonus depreciation.** These are tax return methods, exactly what the tax basis calls for.\n\n**Bad debt expense recognized when specific accounts are written off.** The direct write-off method is generally the tax method.\n\n**No deferred tax assets or liabilities recorded at year-end.** Deferred taxes come from GAAP-tax differences. Tax-basis statements do not record them.\n\n**An allowance for expected credit losses on year-end receivables.** This is the answer. The auditor evaluates it as a misstatement under the tax basis.",
+      "text": "The answer is an allowance for expected credit losses on year-end receivables. It is the GAAP approach to bad debts, so it departs from the income tax basis Ursa says it follows.\n\n**Depreciation computed under MACRS, including bonus depreciation.** These are the methods Ursa uses on its tax return, so they are exactly what the tax basis calls for. GAAP would use a systematic method over the asset's useful life, but tax-basis statements are not measured against GAAP.\n\n**Bad debt expense recognized when specific accounts are written off.** The direct write-off method is generally the tax method for bad debts, so this is consistent with the tax basis.\n\n**No deferred tax assets or liabilities recorded at year-end.** Deferred taxes arise from differences between GAAP and tax amounts. Tax-basis statements do not record them, so leaving them out is correct.\n\n**An allowance for expected credit losses on year-end receivables.** This is the answer. The allowance is GAAP's expected-loss model (ASC 326). On the tax basis, bad debts are generally deducted only when specific accounts are written off, so an allowance brings a GAAP measurement into tax-basis statements. Special-purpose statements must follow their own framework consistently, and the auditor evaluates this departure like any other misstatement.\n\nNotice that three of the four practices differ from GAAP. That is the point of the question: a difference from GAAP is expected in tax-basis statements, and only a difference from the tax basis is a problem.",
       "followups": [
         "How would this departure affect the auditor's opinion?",
         "Why don't tax-basis statements record deferred taxes?",
         "Does Note 1 have to quantify the GAAP differences?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01113.mcq-concept.v2",
+      "id": "MCQ-AUD-01113.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Tax-basis statements are measured against the income tax return, not GAAP. Differing from GAAP is expected; differing from the tax return is a departure.\n\n| Item | Tax basis | GAAP |\n|---|---|---|\n| Depreciation | MACRS, bonus, Section 179 | Systematic over useful life |\n| Bad debts | Generally direct write-off | Allowance for expected credit losses |\n| Deferred taxes | Not recorded | Recorded |\n\nThe statements cannot switch frameworks item by item. So the allowance is a departure for Ursa, while the other three practices are proper. See [Tax Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#tax-basis).",
+      "text": "This question tests what it means for special-purpose statements to follow their framework. Tax-basis statements are measured against the rules of the entity's income tax return, not against GAAP. A practice that differs from GAAP is expected; a practice that differs from the tax return is a departure.\n\nThe chapter lists the common differences:\n\n| Item | Tax basis | GAAP |\n|---|---|---|\n| Depreciation | Tax methods such as MACRS, bonus depreciation, and Section 179 expensing | A systematic method over the asset's useful life |\n| Bad debts | Generally the direct write-off method | An allowance for expected credit losses (ASC 326) |\n| Deferred taxes | Not recorded | Recorded for temporary differences |\n\nNote 1 tells readers how the basis differs from GAAP, so those differences are disclosed, not hidden. What the statements cannot do is switch frameworks item by item.\n\nUrsa's MACRS and bonus depreciation, its direct write-off of bad debts, and its lack of deferred taxes all sit in the tax-basis column. The allowance for expected credit losses sits in the GAAP column. Recording it departs from the income tax basis, and the auditor evaluates it like any other misstatement, against the tax basis. See [Tax Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#tax-basis).",
       "followups": [
         "Can tax-basis statements use Section 179 expensing?",
         "What opinion follows a material but not pervasive departure?",
         "Does a tax-basis report need a restricted-use alert?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01113.mcq-explain-choices": 2,
-    "MCQ-AUD-01113.mcq-concept": 2,
+    "MCQ-AUD-01113.mcq-explain-choices": 3,
+    "MCQ-AUD-01113.mcq-concept": 3,
     "MCQ-AUD-01113.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "c854ea90c2f5",
   "answers": [
     {
-      "id": "MCQ-BAR-01530.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01530.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $570,000. R&D is work to find new knowledge or design a new product or process, before commercial production begins.\n\n**$570,000.** This is the answer. Process design and testing ($230,000) and the small pilot plant ($340,000) are R&D: $230,000 + $340,000 = $570,000.\n\n**$620,000.** This adds the $50,000 of legal fees. Legal work on patent applications or lawsuits is not R&D.\n\n**$645,000.** This adds the $75,000 of market testing. That is selling and marketing, not research.\n\n**$830,000.** This adds the $260,000 to start up the new production facility. That builds production capacity, so it is excluded. A pilot plant or a single-project research facility is different.",
+      "text": "The answer is $570,000. ASC 730 covers the search for new knowledge and the work of turning it into a design for a new product or process, up to the start of commercial production; production, marketing, and legal work around the product are not R&D.\n\n**$570,000.** This is the answer. Designing and testing alternative processes ($230,000) and building and operating a pilot plant too small for economical commercial production ($340,000) are both typical R&D activities: $230,000 + $340,000 = $570,000.\n\n**$620,000.** This adds the $50,000 of legal fees in the patent lawsuit. Legal work on patent applications or litigation is a legal cost, not R&D, even when the patent protects the product of the research.\n\n**$645,000.** This adds the $75,000 of market testing. Market research and market testing are selling and marketing activities, aimed at customers rather than at new knowledge.\n\n**$830,000.** This adds the $260,000 to start up the new production facility. Designing, building, relocating, or starting up production facilities builds production capacity, so it is excluded. Only a pilot plant, or a facility used for one R&D project, is R&D.\n\nThe contrast to remember is the two plants: the pilot plant comes before commercial production and is R&D, while starting up the production facility after approval is not. Kodiak still accounts for the excluded costs, but under other GAAP, not as R&D.",
       "followups": [
         "Is engineering follow-through in early production R&D?",
         "How are legal fees for a patent application treated?",
         "Is routine quality control testing ever R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01530.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01530.mcq-explain-choices": 2,
+    "MCQ-BAR-01530.mcq-explain-choices": 3,
     "MCQ-BAR-01530.mcq-concept": 1,
     "MCQ-BAR-01530.mcq-steps": 1
   }

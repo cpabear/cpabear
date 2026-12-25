@@ -3,33 +3,33 @@
   "hash": "a7f47307c618",
   "answers": [
     {
-      "id": "MCQ-AUD-00571.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00571.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluating the intermediary's controls, such as by using its SOC report. An electronic platform helps, but the auditor is still responsible for the evidence.\n\n**None beyond reading the responses.** Using an intermediary does not move responsibility to it. The auditor must be satisfied that its process produces reliable replies.\n\n**Mailing paper confirmations to each bank as well.** Nothing requires sending both. Paper is for respondents not on a platform, and a well-controlled platform already lowers the risk of interception.\n\n**Having Bear's management evaluate the platform.** Bear may authorize the requests, but judging the evidence is the auditor's job. Handing it to management would weaken the independence that makes a confirmation persuasive.\n\n**Evaluating the intermediary's controls.** This is the answer. A SOC report (an independent auditor's report on a service organization's controls) often helps. The auditor also considers how the platform verifies who is replying, and any ties between it and Bear.",
+      "text": "The answer is evaluating the intermediary's controls, such as by using its SOC report. An electronic platform is fast, leaves a complete audit trail, and reduces the risk of interception, but it does not remove the auditor's responsibility for the evidence.\n\n**None beyond reading the responses.** Using an intermediary does not shift responsibility for the evidence to it. The auditor still has to be satisfied that the process produces reliable responses, which means evaluating the process, not just reading the replies.\n\n**Mailing paper confirmations to each bank as well.** Paper requests are for respondents that are not on an electronic platform. Nothing requires sending both, and a well-controlled platform already reduces the risk of interception.\n\n**Having Bear's management evaluate the platform.** Bear may authorize the requests, as banks often require, but judging whether the evidence is reliable is the auditor's job. Handing that evaluation to management would undercut the independence that makes a confirmation persuasive.\n\n**Evaluating the intermediary's controls.** This is the answer. The auditor evaluates the intermediary's controls over the confirmation process, often using a SOC report on the intermediary, along with how it authenticates respondents and whether it has any relationship with Bear that could compromise the responses.\n\nThe platform's complete record of requests and responses is useful, but on its own it does not show that the responses came from the banks.",
       "followups": [
         "What does a SOC report tell the auditor about the platform?",
         "Why does authenticating respondents matter?",
         "What relationship with Bear would make the platform a concern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00571.mcq-concept.v2",
+      "id": "MCQ-AUD-00571.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a platform carries requests and replies, its process becomes part of the evidence. The auditor stays responsible and evaluates three things:\n\n- The intermediary's controls over the process, often using its SOC report\n- How it authenticates respondents, so a reply really comes from the bank\n- Whether it has any relationship with the client that could compromise the replies\n\nBear's platform keeps a full record, which helps but does not replace that evaluation. The auditor does it, not Bear's management. See [Electronic Confirmations and Intermediaries](/aud/audit-evidence-and-procedures/external-confirmations#electronic-confirmations-and-intermediaries).",
+      "text": "This question tests the auditor's responsibility when confirmations go through an electronic platform.\n\nMost bank confirmations, and many receivable confirmations, now travel through secure platforms run by intermediaries. The intermediary forwards the auditor's request to the bank and returns the bank's reply. That has real advantages: it is fast, it leaves a complete audit trail, and it reduces the risk that someone intercepts or changes a request on the way.\n\nBut the intermediary now sits between the auditor and the confirming party, so its process becomes part of the evidence. Using an intermediary does not remove the auditor's responsibility, and the auditor evaluates three things:\n\n- The intermediary's controls over the process, often using its SOC report\n- How the intermediary authenticates respondents, so that a reply really comes from the bank\n- Whether the intermediary has any relationship with the entity that could compromise the responses\n\nApplied to Bear: the platform's complete record of every request and response is a strength, but it is not a substitute for the auditor's evaluation. The auditor, not Bear's management, evaluates the intermediary's controls, and it need not send duplicate paper requests to banks that are on a well-controlled platform. See [Electronic Confirmations and Intermediaries](/aud/audit-evidence-and-procedures/external-confirmations#electronic-confirmations-and-intermediaries).",
       "followups": [
         "When does the auditor still send paper confirmations?",
         "Would an owner tied to Bear's management be a problem?",
         "How is direct access different from using a platform?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00571.mcq-explain-choices": 2,
-    "MCQ-AUD-00571.mcq-concept": 2,
+    "MCQ-AUD-00571.mcq-explain-choices": 3,
+    "MCQ-AUD-00571.mcq-concept": 3,
     "MCQ-AUD-00571.mcq-remember": 1
   }
 }

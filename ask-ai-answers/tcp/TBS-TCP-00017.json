@@ -3,45 +3,45 @@
   "hash": "173f1c6a6fa9",
   "answers": [
     {
-      "id": "TBS-TCP-00017.tbs-concept.v1",
+      "id": "TBS-TCP-00017.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A distribution is a dividend to the extent of earnings and profits (E&P). Any excess first reduces stock basis, then is capital gain.\n\n- **Current E&P.** Adjust taxable income toward economic income. It is shared pro rata among all the year's distributions.\n- **Accumulated E&P.** It goes to distributions in date order.\n- **Property.** The amount distributed and the shareholder's basis are fair market value.\n- **Corporate effect.** The corporation recognizes gain on appreciated property, but no loss. Distributions cannot create an E&P deficit.\n\nHere, compute current E&P first, then allocate it to each holder. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "text": "A distribution to shareholders is taxed as a dividend only as far as the corporation has earnings to pay it from. Tax law measures those earnings with earnings and profits (E&P), which is closer to the corporation's real ability to pay than taxable income is.\n\n- **Current E&P.** Start with taxable income. Add income that was excluded and deductions that cost nothing this year, such as the dividends-received deduction. Slow down fast depreciation. Then subtract real costs that were not deductible, including the federal income tax.\n- **Two pools.** Current E&P is shared among all of the year's distributions in proportion to their size, whatever their dates. Accumulated E&P from earlier years is then used in date order.\n- **Three layers for the shareholder.** First comes a dividend, up to the E&P. Then comes a tax-free return of capital that reduces stock basis, but not below zero. Anything more is capital gain.\n- **Property.** It counts at its fair market value, less any debt that the shareholder takes over. The corporation treats a distribution of property that has gained value as a sale, and a drop in value is handled differently.\n- **What is left.** Dividends use up E&P. A distribution can bring it down to zero, but no further.\n\nFor Linden, get current E&P right first, because every shareholder figure depends on it. Then compare it with the total distributed during the year, and follow each owner through the three layers with that owner's own basis. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
       "followups": [
-        "Why is E&P different from taxable income?",
-        "What happens when distributions exceed stock basis?",
-        "Why can't a corporation deduct a distribution loss?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00017.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Current E&P (B2).** Begin with taxable income of $280,000 and subtract $58,800 of tax. Add the $13,000 dividends-received deduction, the excess depreciation of $116,000 - $23,200 = $92,800, and $10,000 of municipal interest. Subtract the $4,000 fine and $3,000 of nondeductible meals. The result is $330,000.\n2. **Hollis's dividend (B3).** The year's distributions total $150,000 + $100,000 + $180,000 + $120,000 = $550,000, counting the parcel at its value. Current E&P covers $330,000 of that, or 60%. Hollis gets ($150,000 + $180,000) × 60% = $198,000, plus 60% of the $50,000 accumulated E&P, used in March: $30,000. Total $228,000.\n3. **Hollis's excess (B4, B5).** Of $330,000 received, $102,000 is not a dividend. $80,000 recovers basis, and $22,000 is capital gain.\n4. **Grace (B6, B7).** Grace received $220,000 of cash. The dividend is $220,000 × 60% = $132,000 of current E&P plus 40% of the accumulated E&P, $20,000, for $152,000. Of the remaining $68,000, $40,000 recovers basis, leaving $28,000 of gain.\n5. **Parcel basis (B8).** Hollis takes the parcel at its fair market value, $180,000, rather than Linden's lower basis.\n6. **Ending E&P (B9).** Add both E&P amounts and subtract the $380,000 of dividends: $50,000 + $330,000 - $380,000 leaves 0.\n7. **Loss (B10).** A corporation recognizes no loss on distributing property, so enter 0.",
-      "followups": [
-        "Why is accumulated E&P used in March first?",
-        "How would selling parcel B first change things?",
-        "Why is Hollis's gain long-term?"
+        "What is a constructive dividend?",
+        "What if current E&P is a deficit?",
+        "How is a liquidating distribution taxed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00017.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Shareholders and 2026 Distributions.** Use ownership, acquisition dates, and January 1 basis for each holder's results. Use each distribution's date and amount for allocating E&P. For parcel B, note its value, basis, and lack of debt; these drive Hollis's basis and the loss question.\n\n**2026 Tax and E&P Data.** Use it for current E&P, deciding for each item whether it changes economic income. The gain on parcel B is already inside taxable income. Use accumulated E&P for the dividend split and the ending balance. Net income per books is not where the calculation starts.",
+      "id": "TBS-TCP-00017.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Current E&P (B2).** All of the figures come from the tax and E&P data.\n   - Start with taxable income after tax: $280,000 - $58,800 = $221,200.\n   - Excess depreciation is $116,000 - $23,200 = $92,800. Add it with the $13,000 dividends-received deduction and the $10,000 of municipal interest: $221,200 + $13,000 + $92,800 + $10,000 = $337,000.\n   - Subtract the fine and the nondeductible meals: $337,000 - $4,000 - $3,000 = **$330,000**.\n\n   The gain on the parcel is already in taxable income, so do not add it again.\n2. **Hollis's dividend (B3).** The parcel counts at its value, so 2026 distributions are $150,000 + $100,000 + $180,000 + $120,000 = $550,000. Current E&P covers $330,000 ÷ $550,000 = 60% of each. Hollis received $150,000 + $180,000 = $330,000, and 60% × $330,000 = $198,000. The $50,000 of accumulated E&P all goes to the March distribution, and his share is 60% × $50,000 = $30,000. This second 60% is his part of the March cash, $150,000 ÷ $250,000. The total is $198,000 + $30,000 = **$228,000**.\n3. **Hollis's return of capital (B4).** $330,000 - $228,000 = $102,000 is not a dividend. It first uses up his whole stock basis, **$80,000**.\n4. **Hollis's capital gain (B5).** With no basis left, the rest is gain: $102,000 - $80,000 = **$22,000**. It is long-term, because he has held the stock since 2015.\n5. **Grace's dividend (B6).** She received $100,000 + $120,000 = $220,000. Her part of current E&P is 60% × $220,000 = $132,000, and her part of accumulated E&P is 40% × $50,000 = $20,000: $132,000 + $20,000 = **$152,000**.\n6. **Grace's capital gain (B7).** $220,000 - $152,000 = $68,000. Her basis takes $40,000, and $68,000 - $40,000 = **$28,000** is gain.\n7. **Hollis's basis in the parcel (B8).** It is the fair market value, **$180,000**, even though part of the distribution was not a dividend. Linden's $60,000 basis does not carry over.\n8. **Accumulated E&P in 2027 (B9).** Only the dividends reduce it: $50,000 + $330,000 - $380,000 = **0**. Subtracting all $550,000 would create a deficit, which a distribution cannot do.\n9. **If the parcel were worth $40,000 (B10).** A corporation recognizes gain, but never loss, on a distribution of this kind. Enter **0**, not $20,000. To deduct the loss, Linden would have to sell the parcel and distribute the cash.",
       "followups": [
-        "Which items adjust taxable income to reach E&P?",
-        "How is current E&P divided among distributions?",
-        "What basis does a shareholder take in distributed property?"
+        "What if parcel B had carried a $30,000 mortgage?",
+        "What if Linden had distributed only $300,000 in 2026?",
+        "What if Linden had also claimed Section 179 expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00017.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Shareholders and 2026 Distributions.** Use this to work out what each owner received, and what each owner's stock can absorb.\n\n- **Ownership.** You need the percentages for the part of E&P that is used in date order. For the other part, go by the dollars received.\n- **Acquired.** The dates tell you whether a capital gain is long-term or short-term.\n- **Stock basis at January 1.** It matters only for the part of a distribution that is not a dividend.\n- **The two distribution dates.** One of the two E&P pools ignores dates, and the other depends on them.\n- **Parcel B.** Its value, its adjusted basis, and the lack of debt each have a purpose. Ask which figure measures what Hollis received, and which one matters only to Linden. The last question changes the value and keeps the basis.\n\n**2026 Tax and E&P Data.** Sort each row into one of four groups: add, subtract, already counted, or not needed.\n\n- **Taxable income.** This is the starting point. Read its label closely, because it tells you what is already inside.\n- **Federal income tax, fine, and meals.** Ask of each whether money was spent that taxable income does not show. For the meals, only one part still needs an adjustment.\n- **Dividends and the dividends-received deduction.** One is in taxable income already. The other is a deduction with no spending behind it.\n- **The two depreciation rows.** Use the difference between them, not either amount alone.\n- **Municipal bond interest.** Think about whether it adds to what Linden could pay out.\n- **Net income per books.** This is a different measure, and it changes no answer.\n- **Accumulated E&P.** Leave it out of current E&P. Bring it in when you share out the March distribution, and again for the closing balance.",
+      "followups": [
+        "How do life insurance proceeds affect E&P?",
+        "What if distributed property has debt above its value?",
+        "Why might an owner's salary be taxed as a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00017.tbs-concept": 1,
-    "TBS-TCP-00017.tbs-steps": 2,
-    "TBS-TCP-00017.tbs-exhibits": 1
+    "TBS-TCP-00017.tbs-concept": 2,
+    "TBS-TCP-00017.tbs-steps": 3,
+    "TBS-TCP-00017.tbs-exhibits": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00534.mcq-concept.v2",
+      "id": "MCQ-ISC-00534.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A test report is evidence only about the systems tested. So the CPA checks coverage first, along with three other questions: was the test done as often as policy requires, were testers qualified and independent, and were findings fixed or accepted on time?\n\nBear's test was recent and done by qualified, independent testers. Its black-box design fits outside threats. But it did not cover the payroll portal, so it is weak evidence for the portal. The auditor would need a test that covered it.",
+      "text": "This question tests how a CPA evaluates an entity's penetration test as evidence.\n\nThe idea: a test report is evidence about the systems the test examined, and only those. A strong test of the wrong systems says little about the right ones. So before weighing anything else, the CPA checks what the test covered.\n\nThe rule: when a CPA uses an entity's scan or penetration test, four questions apply.\n\n| Question | Bear's test | Passes? |\n|---|---|---|\n| Did it cover the systems within the scope of the engagement? | Covered the website and email, not the payroll portal | No |\n| Was it performed as often as policy requires? | Annual, performed last month | Yes |\n| Were the testers qualified and independent? | Qualified testers from an independent firm | Yes |\n| Were findings fixed or formally accepted on time? | Not stated | Not at issue |\n\nThe test's black-box design, starting from nothing beyond public information, is not a weakness either. It simulates an outside attacker, which fits controls over outside threats.\n\nBear's examination covers the customer payroll portal and the systems that support it. The test passes the frequency and tester questions but fails the first, so it provides little evidence about the portal's controls. To rely on penetration testing for the portal, the service auditor would need a test that covered it.\n\nSo the report is weak evidence for the portal, because the test did not cover it.",
       "followups": [
         "How do black-box, gray-box, and white-box tests differ?",
         "Which Trust Services Criterion names penetration testing?",
         "Do vulnerability scans face the same four questions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00534.mcq-explain-choices": 1,
-    "MCQ-ISC-00534.mcq-concept": 2,
+    "MCQ-ISC-00534.mcq-concept": 3,
     "MCQ-ISC-00534.mcq-remember": 1
   }
 }

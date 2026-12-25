@@ -3,33 +3,33 @@
   "hash": "87d56d816cc8",
   "answers": [
     {
-      "id": "MCQ-REG-00865.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00865.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the gross receipts tax only. Polar's sales give State W nexus, but P.L. 86-272 bars a net income tax when the only in-state activity is soliciting orders for goods approved and filled outside the state. It does not limit gross receipts taxes.\n\n**Both the net income tax and the gross receipts tax.** Economic nexus gives State W power to tax, but it does not override P.L. 86-272's bar on the income tax.\n\n**The gross receipts tax only.** This is the answer. Nexus exists for both taxes, but the federal law blocks only the net income tax.\n\n**The net income tax only.** This reverses the protection, which covers only net income taxes.\n\n**Neither of the two taxes.** P.L. 86-272 does not reach gross receipts taxes, and lack of physical presence does not matter, since sales exceed the economic nexus threshold.",
+      "text": "The answer is the gross receipts tax only. Polar's sales give State W nexus, but P.L. 86-272 bars a net income tax when the only in-state activity is soliciting orders for tangible personal property approved and filled from outside the state. The statute does not limit taxes measured by gross receipts.\n\n**Both the net income tax and the gross receipts tax.** This lets economic nexus override P.L. 86-272. Polar's sales above the threshold do create nexus, but nexus only gives State W the power to tax in general. The federal statute still bars a net income tax on a company that only solicits orders for goods.\n\n**The gross receipts tax only.** This is the answer. Two questions decide each tax: does State W have nexus, and does P.L. 86-272 block the tax? Nexus exists for both taxes because of Polar's sales. P.L. 86-272 blocks only the net income tax, so the gross receipts tax applies.\n\n**The net income tax only.** This reverses the protection. P.L. 86-272 limits only net income taxes and says nothing about taxes measured by gross receipts.\n\n**Neither of the two taxes.** This extends P.L. 86-272 to every tax, or assumes a company with no physical presence has no nexus. The statute does not reach gross receipts taxes, and Polar's sales exceed the economic nexus threshold, so the gross receipts tax applies.\n\nThe facts that Polar has no property or employees in State W rule out physical presence, so economic nexus is the only source of State W's power here.",
       "followups": [
         "What if Polar's salespeople also installed equipment in State W?",
         "Does P.L. 86-272 protect sellers of services?",
         "Could State W make Polar collect its sales tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00865.mcq-concept.v2",
+      "id": "MCQ-REG-00865.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Nexus gives a state the power to tax. P.L. 86-272 takes back part of it: no net income tax on a company whose only in-state activity is soliciting orders for tangible personal property, approved and filled outside the state.\n\n| Tax | Economic nexus? | Blocked by P.L. 86-272? |\n|---|---|---|\n| Net income tax | Yes | Yes |\n| Gross receipts tax | Yes | No |\n\nThe law covers net income taxes only, not sales or gross receipts taxes. So State W may impose only the gross receipts tax.\n\nSee [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
+      "text": "This question tests how two separate rules fit together: nexus, which gives a state the power to tax, and P.L. 86-272, a federal statute that takes away part of that power.\n\nIn plain English, crossing a state's economic nexus threshold opens the door to that state's taxes. But Congress has closed one door for a narrow group of sellers: a state may not impose a net income tax on a company whose only in-state activity is soliciting orders for tangible personal property, with the orders approved and filled from outside the state. The statute covers net income taxes only; it does not limit sales taxes or taxes measured by gross receipts.\n\nWork each tax through both questions:\n\n| Tax | Nexus? | Blocked by P.L. 86-272? | May State W impose it? |\n|---|---|---|---|\n| Net income tax | Yes, economic nexus | Yes: only solicitation of orders for goods | No |\n| Gross receipts tax | Yes, economic nexus | No: the statute does not reach it | Yes |\n\nPolar's only activity in State W is soliciting orders for kitchen equipment, approved and shipped from Illinois, so the net income tax is barred. The gross receipts tax is outside the statute, and Polar's sales give State W nexus for it, so State W may impose the gross receipts tax only. See [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
       "followups": [
         "What activities besides sales create nexus?",
         "Would a sales office in State W change the answer?",
         "How would a throwback rule treat Polar's State W sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00865.mcq-explain-choices": 2,
-    "MCQ-REG-00865.mcq-concept": 2,
+    "MCQ-REG-00865.mcq-explain-choices": 3,
+    "MCQ-REG-00865.mcq-concept": 3,
     "MCQ-REG-00865.mcq-remember": 1
   }
 }

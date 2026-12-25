@@ -3,33 +3,33 @@
   "hash": "d7b80ebd834b",
   "answers": [
     {
-      "id": "MCQ-AUD-00456.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00456.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Ask sales staff about returns and inspect customer contracts.\" Inquiry alone rarely provides enough evidence, so the auditor corroborates the CFO's answer.\n\n**Ask the CFO to repeat the statement in the representation letter.** Putting it in writing repeats it. It does not test it.\n\n**Ask sales staff about returns and inspect customer contracts.** This is the answer. Sales staff see terms before they reach accounting, and contracts show the terms themselves.\n\n**Ask the controller, who reports to the CFO, the same question.** This is more inquiry from the same chain of command, so it adds little.\n\n**Note the answer, since inquiry of the CFO is sufficient evidence.** A senior title does not change that inquiry alone rarely suffices, especially where revenue is at stake.",
+      "text": "The answer is \"Ask sales staff about returns and inspect customer contracts.\" Inquiry alone rarely provides sufficient appropriate evidence, so the auditor corroborates the CFO's answer with other procedures, and these two either confirm or contradict it.\n\n**Ask the CFO to repeat the statement in the representation letter.** A written representation repeats management's answer in writing; it does not corroborate it. The CFO's claim is no more tested on paper than it was in conversation.\n\n**Ask sales staff about returns and inspect customer contracts.** This is the answer. Sales staff work outside the accounting function and see the terms of sales before they become accounting entries, so they know whether customers are told they can send goods back. The contracts show the terms themselves. Together they test the CFO's answer from two independent directions.\n\n**Ask the controller, who reports to the CFO, the same question.** A second answer from inside the accounting function, from someone who reports to the person being corroborated, adds little independent support. It is still inquiry of the same chain of command.\n\n**Note the answer, since inquiry of the CFO is sufficient evidence.** Inquiry of a senior officer is still inquiry. It rarely provides sufficient appropriate evidence by itself, especially on a matter that affects how much revenue Kodiak may recognize.\n\nThe CFO's seniority is what makes the last choice tempting. The standard does not change with the title of the person answering.",
       "followups": [
         "What makes a good follow-up question in an interview?",
         "Why are people outside accounting such useful sources?",
         "What if sales staff describe return rights the CFO denied?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00456.mcq-concept.v2",
+      "id": "MCQ-AUD-00456.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Inquiry alone rarely provides sufficient appropriate evidence.** People can be mistaken, uninformed, or motivated to give a certain answer, so the auditor corroborates.\n\nUseful answers often come from people **outside the accounting function**, such as sales staff, who see transactions before they become accounting entries. Documents, such as customer contracts, show the terms directly. So both test the CFO's claim that there are no return rights, which affects revenue. See [Inquiry and Interviews](/aud/audit-evidence-and-procedures/audit-evidence#inquiry-and-interviews).",
+      "text": "This question tests how the auditor uses **inquiry**, and why it needs corroboration.\n\nInquiry is used throughout the audit, from planning to the final representation letter, but **inquiry alone rarely provides sufficient appropriate evidence**. People can be mistaken, uninformed, or motivated to give a particular answer, so the auditor corroborates what it hears with other procedures.\n\nTwo ideas from the chapter decide this question:\n\n- **Ask the right people.** Some of the most useful answers come from people **outside the accounting function**, such as sales staff, warehouse supervisors, or in-house lawyers, because they see transactions before they become accounting entries. A sales team that offers informal return rights may know about them long before anyone in accounting does.\n- **Look at the source.** Inspecting documents, here the customer contracts, shows the terms directly rather than someone's description of them.\n\nAt Kodiak, the CFO says there are no return rights, so no allowance for returns is needed. Return rights affect how much revenue Kodiak may recognize, so the claim matters. Asking sales staff and reading the contracts tests it independently. A representation letter, a question to the CFO's own controller, or simply noting the answer all leave management's view untested.\n\nSo the best step is to ask sales staff about returns and inspect customer contracts. See [Inquiry and Interviews](/aud/audit-evidence-and-procedures/audit-evidence#inquiry-and-interviews).",
       "followups": [
         "How should the auditor follow up on a vague answer?",
         "Does a representation letter add any evidence at all?",
         "What should the auditor inspect after hearing about return rights?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00456.mcq-explain-choices": 2,
-    "MCQ-AUD-00456.mcq-concept": 2,
+    "MCQ-AUD-00456.mcq-explain-choices": 3,
+    "MCQ-AUD-00456.mcq-concept": 3,
     "MCQ-AUD-00456.mcq-remember": 1
   }
 }

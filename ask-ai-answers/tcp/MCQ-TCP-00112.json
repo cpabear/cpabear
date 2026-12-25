@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00112.mcq-concept.v2",
+      "id": "MCQ-TCP-00112.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A mutual fund passes its gains to whoever owns shares when it pays the distribution. The share price falls by the same amount. So a December buyer gets part of the price back as taxable gain.\n\nA capital gain distribution is long-term gain, whatever the buyer's holding period. It is also net investment income. Reinvesting it does not change the tax, but it adds to basis.\n\nTristan is no richer yet owes $752 more for 2026. Buying after the distribution would have avoided this. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "text": "This question tests the year-end trap of buying a mutual fund just before its annual capital gain distribution.\n\nThe idea: a mutual fund realizes gains during the year and passes them to whoever owns its shares when it makes the distribution. The share price falls by the amount paid out, so a December buyer gets back part of the purchase price as a taxable distribution, and is taxed on gains the fund earned before the purchase.\n\nThe rules that price it:\n\n- A capital gain distribution is long-term capital gain, regardless of how long the shareholder has held the shares.\n- It is net investment income for the NIIT.\n- Reinvesting it does not change the tax; the reinvested amount adds to basis.\n\n| Tristan's distribution | Amount |\n|---|---:|\n| Capital gain distribution | $4,000 |\n| Income tax at the 15% long-term rate | $600 |\n| NIIT at 3.8% | 152 |\n| Total added for 2026 | $752 |\n\nThe 32% ordinary rate never applies, because the distribution is long-term gain, and the NIIT reaches all of it because Tristan's MAGI exceeds $200,000 by more than net investment income. Tristan's holdings are worth the same right after the distribution as before, yet the 2026 tax rises $752. The basis increase means part of this comes back when Tristan sells, but the simple fix was timing: buy after the distribution. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
       "followups": [
         "Is the distribution taxed if Tristan takes cash instead?",
         "What if Tristan had bought on December 16?",
         "Could a harvested loss offset this distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00112.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00112.mcq-explain-choices": 1,
-    "MCQ-TCP-00112.mcq-concept": 2,
+    "MCQ-TCP-00112.mcq-concept": 3,
     "MCQ-TCP-00112.mcq-steps": 1
   }
 }

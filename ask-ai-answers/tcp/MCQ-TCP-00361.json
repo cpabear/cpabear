@@ -3,28 +3,28 @@
   "hash": "a7e620acc1eb",
   "answers": [
     {
-      "id": "MCQ-TCP-00361.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00361.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is ($100,000). Kodiak has no §754 election, but its built-in loss exceeds $250,000, so the §743(b) adjustment is mandatory.\n\n**($400,000).** This is Kodiak's whole built-in loss, $1,500,000 - $1,100,000. It makes the adjustment mandatory, but the adjustment covers only Pat's interest.\n\n**($100,000).** This is the answer. Pat's outside basis is the $275,000 paid, and Pat's share of inside basis is 25% × $1,500,000 = $375,000. The difference is a $100,000 decrease.\n\n**$0.** This assumes a §754 election is required. A substantial built-in loss makes the adjustment mandatory.\n\n**$100,000.** The amount is right but the direction is backward. Pat paid less than Pat's share of inside basis, so basis goes down.",
+      "text": "The answer is ($100,000). Kodiak has no §754 election, but its built-in loss is more than $250,000, so the §743(b) adjustment is mandatory.\n\n**($400,000).** This is Kodiak's whole built-in loss: $1,500,000 - $1,100,000 = $400,000. That figure decides whether the adjustment is mandatory, but the adjustment itself covers only Pat's interest: his outside basis less his share of inside basis.\n\n**($100,000).** This is the answer. The built-in loss of $400,000 exceeds $250,000, so the adjustment applies without an election. Pat's outside basis is the $275,000 he paid, and his share of inside basis is 25% × $1,500,000 = $375,000. $275,000 - $375,000 = ($100,000), a decrease in Pat's basis in Kodiak's assets.\n\n**$0.** This assumes no adjustment can be made without a §754 election. That is the general rule, but a substantial built-in loss at the time of the transfer makes the adjustment mandatory, and inside basis that exceeds FMV by more than $250,000 is one.\n\n**$100,000.** This gets the amount right but the direction backward. Pat paid less than his share of Kodiak's inside basis, so the adjustment reduces his share of the assets' basis. An increase arises when a buyer pays more than his share of inside basis.\n\nThe adjustment does what the rule intends: it keeps Pat from deducting his share of a $400,000 loss that built up before he bought in.",
       "followups": [
         "How is the $100,000 decrease spread among Kodiak's assets?",
         "Does the adjustment change the other partners' bases?",
         "What if Kodiak's built-in loss were $200,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00361.mcq-concept.v4",
+      "id": "MCQ-TCP-00361.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "A buyer's outside basis reflects the price paid, but the partnership's inside basis in its assets does not change. The §743(b) adjustment fixes the mismatch for the buyer alone:\n\n**§743(b) adjustment = buyer's outside basis - buyer's share of inside basis**\n\nIt normally requires a §754 election. It is **mandatory** without one when there is a **substantial built-in loss** at the transfer: inside basis exceeds FMV by more than $250,000, or the buyer would be allocated a loss over $250,000 on a sale at FMV.\n\nKodiak's inside basis exceeds FMV by $400,000, so Pat's share of asset basis drops to what Pat paid. See [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
+      "text": "This question tests the §743(b) basis adjustment for a buyer of a partnership interest, and when it is mandatory.\n\nWhen an interest changes hands, the buyer's outside basis reflects the price paid, but the partnership's inside basis in its assets stays where it was. Without an adjustment, the buyer would share in gains or losses built into the assets before he bought in. Section 743(b) fixes the mismatch for the buyer alone:\n\n**§743(b) adjustment = buyer's outside basis - buyer's share of inside basis**\n\nNormally the adjustment requires a §754 election. It is **mandatory** without one when the partnership has a **substantial built-in loss** at the time of the transfer: inside basis exceeds the FMV of its property by more than $250,000, or the buyer would be allocated a loss of more than $250,000 if the property were sold at FMV.\n\n| Step | Kodiak |\n|---|---:|\n| Inside basis | $1,500,000 |\n| FMV | 1,100,000 |\n| Built-in loss (more than $250,000, so mandatory) | $400,000 |\n| Pat's outside basis (price paid) | $275,000 |\n| Pat's share of inside basis (25% × $1,500,000) | 375,000 |\n| §743(b) adjustment | ($100,000) |\n\nThe negative adjustment means Pat's share of the assets' basis falls to $275,000, what he paid, so he cannot deduct loss that arose before he joined. See [Optional Basis Adjustment (§754)](/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754).",
       "followups": [
         "When is a §734(b) adjustment mandatory without an election?",
         "Can Kodiak revoke a §754 election once made?",
         "How does a positive §743(b) adjustment help a buyer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00361.mcq-steps.v3",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00361.mcq-explain-choices": 4,
-    "MCQ-TCP-00361.mcq-concept": 4,
+    "MCQ-TCP-00361.mcq-explain-choices": 5,
+    "MCQ-TCP-00361.mcq-concept": 5,
     "MCQ-TCP-00361.mcq-steps": 3
   }
 }

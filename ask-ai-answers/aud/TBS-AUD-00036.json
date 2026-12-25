@@ -3,45 +3,45 @@
   "hash": "0508731b3100",
   "answers": [
     {
-      "id": "TBS-AUD-00036.tbs-concept.v2",
+      "id": "TBS-AUD-00036.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A single audit picks major programs by risk, then makes sure they cover enough of the federal money spent.\n\n- **Type A or B.** Programs at or above a dollar threshold are Type A, and the rest are Type B. The threshold depends on total federal awards expended. A cluster counts as one program.\n- **Low-risk Type A.** It needs a major program audit in one of the two prior periods, with no disqualifying findings.\n- **Type B.** Only those above 25% of the threshold are risk-assessed, and high-risk ones can become major.\n- **Coverage.** Major programs must cover 20% of expenditures for a low-risk auditee, and 40% otherwise.\n\nAshcombe's prior results decide both the program ratings and its auditee status. See [Identifying Major Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#identifying-major-programs).",
+      "text": "A single audit does not test every federal program. The auditor picks the programs where noncompliance would matter most, because of their size or their risk, and then checks that they add up to enough of the federal money spent. The programs picked are the major programs.\n\n- **Size comes first.** Programs above a dollar threshold are Type A, and the rest are Type B. The threshold rises with total federal awards expended. It counts what was spent, whether the money came directly or through a state.\n- **Clusters.** Closely related programs share compliance requirements, so a cluster is added up and treated as one program.\n- **Low-risk Type A programs.** A large program may be skipped only if recent work supports it. It must have been audited as a major program in at least one of the two most recent audit periods. In the most recent period, it must have had no material weakness, no modified opinion, and no questioned costs above 5% of its expenditures. Judgment about other risks still applies.\n- **Type B programs.** Very small ones are left out. The auditor assesses risk only above 25% of the Type A threshold, and need not find more high-risk Type B programs than one-fourth of the number of low-risk Type A programs.\n- **Coverage.** Major programs must cover at least 20% of federal awards expended for a low-risk auditee, and 40% for any other. An auditee is low risk only if both preceding audit periods were clean, and one bad result in a Type A program is enough to lose that status.\n\nFor Ashcombe, the prior audit results are used twice: once to rate each program, and once to rate Ashcombe itself. See [Identifying Major Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#identifying-major-programs).",
       "followups": [
-        "What makes an auditee low risk?",
-        "Which findings stop a Type A program being low risk?",
-        "When is a single audit required?"
+        "When is a single audit required at all?",
+        "How does a subrecipient differ from a contractor?",
+        "When can an entity choose a program-specific audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00036.tbs-steps.v2",
+      "id": "TBS-AUD-00036.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Threshold (B2).** Total expenditures of $48,000,000 are over $34 million, so use 3%: $48,000,000 × 3% = $1,440,000.\n2. **WIC (B2 of the second table).** It is Type A, not low risk, so it is major: it was last audited as major in Year 1, outside the two most recent periods (Year 2 and Year 3).\n3. **Substance Use (B3).** Type A, not low risk, and major: the Year 3 opinion was qualified, with questioned costs above 5%.\n4. **Ryan White (B4).** Type A, low risk, not required: audited in Year 3, and a significant deficiency does not disqualify it.\n5. **Research cluster (B5).** Combined, $900,000 + $700,000 = $1,600,000 makes it Type A. Never audited, it is not low risk and is major.\n6. **Rural Outreach (B6).** At $1,250,000, it is below the threshold, so it is Type B. The team assessed it as low risk in the planning notes, so it is not high risk and not required.\n7. **Telehealth (B7).** It is Type B and above $360,000 (25% of the threshold), so it is risk-assessed. The team assessed it as high risk, so it is major.\n8. **Maternal and Child (B8).** At $300,000, it is below the risk assessment threshold and not required.\n9. **Coverage (B2 of the third table).** The Substance Use history means Ashcombe is not a low-risk auditee, so require 40% coverage: 40% × $48,000,000 = $19,200,000.\n10. **Shortfall (B3).** The major programs total $9,800,000 + $5,900,000 + $1,600,000 + $520,000 = $17,820,000. The extra needed is $19,200,000 - $17,820,000 = $1,380,000.",
+      "text": "1. **Type A threshold (the first table, B2).** The schedule totals $48,000,000, which is over $34 million and not over $100 million, so the threshold is 3% of the total: $48,000,000 × 3% = **$1,440,000**. The flat $1,000,000 is for totals up to $34 million.\n2. **WIC (the second table, B2).** $9,800,000 is Type A. It was last a major program in Year 1, outside the two most recent periods (Year 2 and Year 3). Its clean result is too old to count: **Type A, not low risk: major program**.\n3. **Substance Use Block Grant (B3).** $5,900,000 is Type A. In Year 3 its opinion was qualified, and questioned costs were $398,000 ÷ $5,770,000 = 6.9%, over the 5% limit. Either one is enough: **Type A, not low risk: major program**.\n4. **Ryan White Part C (B4).** $2,100,000 is Type A. It was a major program in Year 3 with an unmodified opinion and questioned costs under 1%. A significant deficiency is less serious than a material weakness and does not disqualify it: **Type A, low risk: not required to be a major program**.\n5. **Research and development cluster (B5).** Add the two awards: $900,000 + $700,000 = $1,600,000, which is over the threshold. The cluster has never been audited, so it cannot be low risk: **Type A, not low risk: major program**.\n6. **Rural Health Outreach (B6).** $1,250,000 is under $1,440,000, so it is Type B. It is over 25% of the threshold ($1,440,000 × 25% = $360,000), and the team rated it low risk: **Type B, assessed as not high risk: not required to be a major program**.\n7. **Telehealth Network Grant (B7).** $520,000 is Type B and over $360,000, and the team rated it high risk. Four Type A programs are low risk (Health Center, Ryan White, Hospital Preparedness, and Immunization), so one high-risk Type B program is the most the auditor has to identify, and this is it: **Type B, high risk: major program**.\n8. **Maternal and Child Health (B8).** $300,000 is under $360,000: **Type B, below the risk assessment threshold: not required to be a major program**.\n9. **Minimum coverage (the third table, B2).** The Substance Use result in Year 3 means that Ashcombe is not a low-risk auditee, even though its reports were on time and its other opinions were clean. Use 40%, not 20%: $48,000,000 × 40% = **$19,200,000**.\n10. **Additional coverage (B3).** The major programs so far total $9,800,000 + $5,900,000 + $1,600,000 + $520,000 = $17,820,000. The shortfall is $19,200,000 - $17,820,000 = **$1,380,000**.",
       "followups": [
-        "Which program could fill the coverage shortfall?",
-        "Why are clusters treated as one program?",
-        "How does the Type A threshold change with spending?"
+        "What would Ashcombe need to become a low-risk auditee?",
+        "What if the research awards came from one agency?",
+        "What would 20% coverage have required here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00036.tbs-exhibits.v1",
+      "id": "TBS-AUD-00036.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Schedule of Expenditures of Federal Awards.** Use the total to set the threshold, and each program's expenditures to classify it. Add the two research awards together as a cluster. Whether money came directly or through the state does not matter here. The eight small programs count in the total, but you do not classify them.\n\n**Prior Audits and Planning Notes.** Use the table to see when each program was last audited as major and what was found, since that decides low-risk status for Type A programs. The notes also bear on whether Ashcombe is a low-risk auditee for coverage. The Type B risk assessments are for Rural Health Outreach and Telehealth.",
+      "text": "**Schedule of Expenditures of Federal Awards.** This gives the size of each program and of the whole.\n\n- **Total federal awards expended.** Start here. It picks the tier for the Type A threshold, and later it is the base for the coverage percentage.\n- **Expenditures by program.** Compare each amount with the threshold, and compare the smaller ones with 25% of it.\n- **The two research lines.** Their label tells you how to count them.\n- **Received (direct or through the state).** It changes no answer, because both kinds count as federal awards expended.\n- **The eight other programs.** They are already in the total, and you are not asked to classify them.\n\n**Prior Audits and Planning Notes.** This gives the risk facts. Use it after you have sorted the programs by size.\n\n- **Audited as a major program.** For each large program, compare the years listed with the two most recent audit periods.\n- **Results of the most recent audit.** Hold each result up against the three disqualifying findings: a material weakness, a modified opinion, and questioned costs above 5% of expenditures. Where the table gives amounts, work out the percentage. Read the kind of deficiency carefully.\n- **Rows marked \"Never\".** Ask whether a program with no audit history can meet the test.\n- **First note.** It covers some of the conditions for a low-risk auditee, but not the one about Type A programs. Go back to the table for that one.\n- **Second note.** It tells you that no other risk factor needs to be weighed for the large programs.\n- **Third note.** It gives the team's ratings of two smaller programs. Check that each one is large enough to be rated.",
       "followups": [
-        "How are clusters classified in a single audit?",
-        "What is the difference between Type A and Type B?",
-        "How does auditee risk affect percentage of coverage?"
+        "Which three kinds of clusters are there?",
+        "What does the auditor say about this schedule?",
+        "Who is responsible for preparing the schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00036.tbs-concept": 2,
-    "TBS-AUD-00036.tbs-steps": 2,
-    "TBS-AUD-00036.tbs-exhibits": 1
+    "TBS-AUD-00036.tbs-concept": 3,
+    "TBS-AUD-00036.tbs-steps": 3,
+    "TBS-AUD-00036.tbs-exhibits": 2
   }
 }

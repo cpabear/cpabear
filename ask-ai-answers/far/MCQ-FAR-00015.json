@@ -3,33 +3,33 @@
   "hash": "8cb4073d7797",
   "answers": [
     {
-      "id": "MCQ-FAR-00015.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00015.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"General purpose reports are not designed to show Polar's value.\" Correct statements can show equity far below market value.\n\n**Polar's statements do not faithfully represent its financial position.** A gap from market value is no misstatement, because the statements never claim to show Polar's worth.\n\n**Polar should have remeasured all of its assets at fair value.** GAAP keeps many assets at cost, and some sources of value, such as reputation, are not recognized at all.\n\n**General purpose reports are not designed to show Polar's value.** This is the answer. They give information that helps users estimate value.\n\n**Polar's equity includes only the amounts its owners have invested.** Equity is assets minus liabilities, so it also includes retained earnings and AOCI.",
+      "text": "The answer is \"General purpose reports are not designed to show Polar's value.\" Statements that are entirely correct can still show equity well below the market value of the shares, so the $5,000,000 gap ($8,000,000 - $3,000,000) is no evidence that anything is wrong.\n\n**Polar's statements do not faithfully represent its financial position.** Faithful representation means depicting what the statements purport to depict, under GAAP's measurement attributes. The statements never purport to show what Polar is worth, so a gap between equity and market value does not show a misstatement. The auditor's unmodified opinion points the same way.\n\n**Polar should have remeasured all of its assets at fair value.** GAAP uses several measurement attributes. Inventory, equipment, and many other assets stay at cost or depreciated cost, and nothing in the framework calls for remeasuring everything to fair value. Even then, sources of value such as a reputation built over many years or a skilled workforce are not recognized at all, so a gap would remain.\n\n**General purpose reports are not designed to show Polar's value.** This is the answer. Chapter 1 says the reports provide information that helps users estimate an entity's value, not the value itself. The $8,000,000 market value reflects investors' own estimates, which the statements help them make.\n\n**Polar's equity includes only the amounts its owners have invested.** This misstates equity. Equity is the residual interest, assets minus liabilities, so it includes retained earnings and accumulated other comprehensive income as well as owners' investments. It also would not explain why equity differs from market value.\n\nThe unmodified opinion is there to rule out an error: the auditor has concluded the statements are presented fairly, and the difference is still there.",
       "followups": [
         "Why isn't a strong reputation recognized as an asset?",
         "What else can general purpose reports not provide?",
         "Which assets does GAAP carry at fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00015.mcq-concept.v2",
+      "id": "MCQ-FAR-00015.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "General purpose reports are not designed to show an entity's value. They help users estimate it.\n\nBook equity and market value differ without any error:\n\n- **Measurement:** many assets are carried at cost or depreciated cost.\n- **Unrecognized value:** a strong reputation or skilled workforce is not on the balance sheet.\n- **Expectations:** the share price reflects investors' own estimates.\n\nTwo other limits: the reports do not give users all the information they need, and they rest largely on estimates and judgments.\n\nSee [Limits of General Purpose Reports](/far/introduction-and-conceptual-framework/conceptual-framework#limits-of-general-purpose-reports).",
+      "text": "This question tests one of the limits Chapter 1 places on general purpose financial reports: they are not designed to show the value of the reporting entity. They provide information that helps users estimate that value.\n\nBook equity and market value differ for reasons that have nothing to do with errors:\n\n- **Measurement.** Many assets are reported at cost or depreciated cost rather than at current prices.\n- **Unrecognized sources of value.** A reputation built up over many years or a skilled workforce adds to what the company is worth, but neither is recognized on the balance sheet.\n- **Investors' expectations.** The share price reflects investors' own estimates of the entity's value, which the statements inform but do not report.\n\nChapter 1 names two more limits. The reports cannot give users all the information they need, so users also weigh economic conditions, political events, and the outlook for the industry. And the reports rest largely on estimates, judgments, and models, which can still be useful as long as they are faithfully represented.\n\nPolar's equity of $3,000,000 against a market value of $8,000,000 leaves a $5,000,000 gap. The statements carry an unmodified opinion, so they present Polar's financial position fairly under GAAP; they were simply never meant to report its value. That is why the answer is that general purpose reports are not designed to show Polar's value. See [Limits of General Purpose Reports](/far/introduction-and-conceptual-framework/conceptual-framework#limits-of-general-purpose-reports).",
       "followups": [
         "How can an estimate still be faithfully represented?",
         "What other information should users consider besides the reports?",
         "Does an unmodified opinion mean the amounts are exact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00015.mcq-explain-choices": 2,
-    "MCQ-FAR-00015.mcq-concept": 2,
+    "MCQ-FAR-00015.mcq-explain-choices": 3,
+    "MCQ-FAR-00015.mcq-concept": 3,
     "MCQ-FAR-00015.mcq-remember": 1
   }
 }

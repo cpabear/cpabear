@@ -3,45 +3,45 @@
   "hash": "b8464471cfb4",
   "answers": [
     {
-      "id": "TBS-FAR-00044.tbs-concept.v2",
+      "id": "TBS-FAR-00044.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "ASC 606 recognizes revenue for each distinct promise as Brightwater satisfies it.\n\n- **Performance obligations.** A promise is separate if it is distinct. Setup work that transfers nothing is not a promise. Shipping after control passes can be treated as a fulfillment cost.\n- **Transaction price.** Include variable amounts, such as a bonus, if a significant revenue reversal is probably not going to happen.\n- **Allocation.** Split the price in proportion to standalone selling prices.\n- **Timing.** An obligation is satisfied over time if the customer uses the benefit as the seller performs, if the work improves an asset the customer controls, or if the asset has no other use to the seller, who has a right to payment for work done. Otherwise it is satisfied when control passes.\n\nFor Delmont, decide which promises stand alone before allocating any price. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
+      "text": "A contract often bundles several promises under one price. ASC 606 takes the bundle apart, gives each promise its share of the price, and recognizes that share when the customer gets what was promised. The order matters, because each step rests on the one before it.\n\n- **Which promises stand alone?** A good or service is distinct if the customer can use it on its own or with things readily available, and if it is separate from the other promises in the contract. Work that only helps the seller perform, and gives the customer nothing, is not a promise at all. Shipping after the customer has control may be treated as a fulfillment cost if the seller elects to.\n- **What is the price?** Start with the fixed amount. Estimate any variable amount by the most likely amount when there are only two outcomes, or by the expected value across many similar contracts. Include it only if a significant reversal of revenue probably will not happen.\n- **How is it shared?** In proportion to standalone selling prices. A discount is spread over all the obligations unless there is evidence that it belongs to only some of them. A bonus goes to one obligation only if it relates to that one.\n- **When is each share recognized?** Over time if the customer uses the benefit as the seller works, if the work improves an asset the customer controls, or if the asset has no other use to the seller, who can demand payment for work done so far. Otherwise, at the point when control passes.\n\nFor Brightwater, ask of each promise what Delmont receives, who else could provide it, and who controls the unit on each date. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
       "followups": [
-        "What makes a promise distinct?",
-        "What are the five steps of revenue recognition?",
-        "How is variable consideration estimated?"
+        "What must a contract have before the five steps apply?",
+        "How is a standalone selling price estimated without separate sales?",
+        "When does a customer acceptance clause delay revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00044.tbs-steps.v2",
+      "id": "TBS-FAR-00044.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Unit (B2).** Others can install it, and installation does not modify it, so it is distinct. Title and risk pass at shipment, so it is a separate obligation satisfied at a point in time.\n2. **Survey and freight (B3, B6).** The survey delivers nothing to Delmont. Freight follows the transfer of control, and policy treats it as a cost. Neither is a separate performance obligation.\n3. **Installation and maintenance (B4, B5).** Each is distinct and satisfied over time. Installation enhances a unit Delmont already controls. Delmont consumes maintenance as it is provided.\n4. **Price (second table, B2).** From the Contract Summary and Memo on Pricing and Estimates, add the most likely incentive amount to the fixed price, since a reversal is not probable: $700,000 + $60,000 = $760,000.\n5. **Allocation (second table, B3, B4).** Standalone prices total $640,000 + $40,000 + $120,000 = $800,000, with two years of maintenance. The unit gets $760,000 × $640,000 ÷ $800,000 = $608,000. Maintenance gets $760,000 × $120,000 ÷ $800,000 = $114,000.\n6. **Year 1 revenue (second table, B5).** Count the unit at $608,000. Add installation, finished December 1: $760,000 × $40,000 ÷ $800,000 = $38,000. Add one of 24 maintenance months: $114,000 ÷ 24 = $4,750. The total is $650,750.",
+      "text": "1. **Treatment unit (first table, B2).** Several local contractors can install it, and installation does not modify it, so it is distinct. No over-time test is met. Title and risk pass when it ships. Choose **Separate performance obligation satisfied at a point in time**.\n2. **Mill survey (B3).** The results are used only to set the unit's controls, and Delmont never receives them. The survey is a task, not a promise. Choose **Not a separate performance obligation**.\n3. **Installation (B4).** It is routine and others offer it, so it is distinct from the unit. By then Delmont controls the unit, and the work improves it at Delmont's own mill. Choose **Separate performance obligation satisfied over time**.\n4. **Maintenance (B5).** It is sold separately, and Delmont uses the benefit as Brightwater provides it. Choose **Separate performance obligation satisfied over time**.\n5. **Freight (B6).** Control passes at shipment, so the freight comes afterward. The memo says that Brightwater treats such shipping as a cost of fulfilling the contract. Choose **Not a separate performance obligation**.\n6. **Transaction price (second table, B2).** The incentive is $60,000 or nothing, so use the most likely amount. The memo puts the chance at 80% and says that a significant reversal is not expected: $700,000 + $60,000 = **$760,000**. The expected value, $60,000 × 80% = $48,000, is an amount that Brightwater can never receive.\n7. **Share of the unit (B3).** Standalone prices total $640,000 + $40,000 + ($60,000 × 2) = $800,000. The memo's maintenance price is for one year, and the contract covers two. The unit's share is $760,000 × $640,000 ÷ $800,000 = **$608,000**.\n8. **Share of maintenance (B4).** On the same basis, $760,000 × $120,000 ÷ $800,000 = **$114,000**. The incentive relates to no single promise, so it is shared like the rest of the price.\n9. **Year 1 revenue (B5).** Use the schedule to see what was done by December 31. The unit shipped November 10: $608,000. Installation was finished December 1: $760,000 × $40,000 ÷ $800,000 = $38,000. One of 24 months of maintenance had passed: $114,000 ÷ 24 = $4,750. The total is $608,000 + $38,000 + $4,750 = **$650,750**. The $350,000 received so far does not limit it.",
       "followups": [
-        "Why use the most likely amount for the incentive?",
-        "Why isn't the discount assigned to one item?",
-        "Does cash received affect the revenue recognized?"
+        "What if the mill misses the 15% target in Year 2?",
+        "What if Delmont's title passed only on delivery?",
+        "What if installation required major changes to the unit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00044.tbs-exhibits.v1",
+      "id": "TBS-FAR-00044.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Contract Summary.** Each promise in the first table comes from here. Note when title passes, what Delmont receives from the survey, and how hard installation is. The price paragraph gives the fixed amount and the incentive, for the price row. The payment dates do not set the revenue.\n\n**Memo on Pricing and Estimates.** Use the standalone selling prices to allocate, watching the maintenance price's one-year basis. The incentive note matters for the price, and the freight note for the freight row. You can skip the unit's $410,000 cost.\n\n**Project Schedule.** Use the shipment, installation, and maintenance dates to find how much revenue falls in Year 1.",
+      "text": "**Contract Summary.** This lists the promises, so it decides most of the first table and starts the price.\n\n- **Item 1.** The shipping terms and the sentence on title tell you when control of the unit passes. You need that for the unit and again for the freight.\n- **Item 2.** Ask who uses the survey results and whether anything reaches Delmont.\n- **Item 3.** Read what it says about other contractors and about changes to the unit. Then ask who controls the unit while the work is done.\n- **Item 4.** Note the length of the service and the date it starts.\n- **Item 5.** Place the freight before or after the transfer of control.\n- **Item 6.** Separate the fixed amount from the amount that depends on a result. The payment dates change no amount.\n\n**Memo on Pricing and Estimates.** This is for the second table, with one policy for the first.\n\n- **The price list.** Use a price for each promise you treated as separate, and no others. Check the unit of the maintenance price against the length of the contract.\n- **Incentive.** Count the possible outcomes to choose a method of estimating. Then use the conclusion on reversal to decide whether the amount goes in. The last sentence decides how it is shared.\n- **Freight.** This policy applies only to shipping after the customer has control, so check that first.\n- **Maintenance.** It tells you the pattern of revenue.\n- **Financing and cost.** The financing conclusion means that you make no adjustment for time. The $410,000 cost changes no answer.\n\n**Project Schedule.** This is for Year 1 revenue. For each obligation, find the date or the months that show how much was done by December 31. Take care with the unit, which has both a shipping date and a delivery date. The payment on November 14 shows cash, not revenue.",
       "followups": [
-        "What is a standalone selling price?",
-        "When does control of a shipped product pass?",
-        "How does a shipping policy election affect revenue?"
+        "When can a whole discount go to one item?",
+        "What happens if collection from the customer is not probable?",
+        "When does unbilled revenue become a receivable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00044.tbs-concept": 2,
-    "TBS-FAR-00044.tbs-steps": 2,
-    "TBS-FAR-00044.tbs-exhibits": 1
+    "TBS-FAR-00044.tbs-concept": 3,
+    "TBS-FAR-00044.tbs-steps": 3,
+    "TBS-FAR-00044.tbs-exhibits": 2
   }
 }

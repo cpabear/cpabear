@@ -3,33 +3,33 @@
   "hash": "82370c759cfd",
   "answers": [
     {
-      "id": "MCQ-ISC-00507.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00507.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is analyzing the trend in simulation click rates and reporting rates. Management asks about behavior, and simulations measure what employees actually do with a phishing email.\n\n**Inspecting the training materials for coverage of current phishing tactics.** This shows what employees were taught, not whether they act differently.\n\n**Inspecting completion records for the most recent annual training cycle.** This shows who took the training. Someone can finish it and still click a phishing link.\n\n**Analyzing the trend in simulation click rates and reporting rates.** This is the answer. Falling click rates and rising reporting rates over several quarters are direct evidence that behavior is changing.\n\n**Reading the security awareness policy and the annual training schedule.** This shows how the program is designed, not how employees behave.",
+      "text": "The answer is analyzing the trend in simulation click rates and reporting rates. Management's question is about behavior, and the simulations are the only procedure here that measures what employees actually do with a phishing email.\n\n**Inspecting the training materials for coverage of current phishing tactics.** This tests content. Relevant, current materials matter, since stale content is a common reason a program fails, but they show what employees were taught, not whether they act differently afterward.\n\n**Inspecting completion records for the most recent annual training cycle.** This tests participation. Illini requires everyone to train each year, and the records show who did. But an employee can finish every module and still click on a phishing link.\n\n**Analyzing the trend in simulation click rates and reporting rates.** This is the answer. Each quarterly simulation records how many employees clicked and how many reported the email. The trend matters more than any single quarter: click rates that fall and reporting rates that rise over successive quarters are direct evidence that behavior is changing. A flat or rising click rate would point the CPA toward stale content, missing role-specific training, or no follow-up with repeat clickers.\n\n**Reading the security awareness policy and the annual training schedule.** This shows design: how the program is supposed to work and when training happens. It says nothing about how employees behave.",
       "followups": [
         "Why does the reporting rate matter as well as clicks?",
         "What if the click rate stayed flat all year?",
         "How would interviews or observation add to this evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00507.mcq-concept.v2",
+      "id": "MCQ-ISC-00507.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each procedure answers a different question, so the CPA starts with what management wants to know:\n\n| Procedure | What it shows |\n|---|---|\n| Inspect the training materials | Whether content matches policy and current threats |\n| Inspect completion records | Whether everyone required, including contractors, finished on time |\n| Analyze phishing simulation results and their trend | Whether people's response to phishing is changing |\n| Interview personnel | What people actually know |\n| Observe behavior | Whether practice, such as locked screens, matches training |\n\nIllini asks whether the program changes how employees respond to phishing. That is about behavior over time, so it takes a measure of behavior and a trend. Simulation results across quarters give both. See [Procedures to Understand and Evaluate the Program](/isc/security/security-testing#procedures-to-understand-and-evaluate-the-program).",
+      "text": "This question tests which procedure fits which question about a security awareness program.\n\nThe idea: a program can be well designed, attended by everyone, and full of current material, and still not change what people do. Each procedure a CPA uses answers a different question, so the CPA starts by asking what management wants to know.\n\nThe chapter's procedures, and what each tells the CPA:\n\n| Procedure | What it shows |\n|---|---|\n| Inspect the training materials | Whether content matches policy and current threats |\n| Inspect completion records | Whether everyone required, including contractors, finished on time |\n| Analyze phishing simulation results and their trend | Whether people's response to phishing is changing |\n| Interview personnel | What people actually know |\n| Observe behavior | Whether practice, such as locked screens, matches training |\n\nIllini's management asked whether the program is changing how employees respond to phishing emails. That is a question about behavior over time, so the evidence must measure behavior and show a trend. Simulations do both: each one measures what employees do with a realistic phishing email, and successive quarters show the direction. Falling click rates and rising reporting rates suggest the program works.\n\nSo the answer is analyzing the trend in simulation click rates and reporting rates. See [Procedures to Understand and Evaluate the Program](/isc/security/security-testing#procedures-to-understand-and-evaluate-the-program).",
       "followups": [
         "What would a rising click rate suggest about the program?",
         "Why check completion records against an HR roster?",
         "How does observing clean desks fit into this evaluation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00507.mcq-explain-choices": 2,
-    "MCQ-ISC-00507.mcq-concept": 2,
+    "MCQ-ISC-00507.mcq-explain-choices": 3,
+    "MCQ-ISC-00507.mcq-concept": 3,
     "MCQ-ISC-00507.mcq-remember": 1
   }
 }

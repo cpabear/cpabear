@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01068.mcq-concept.v2",
+      "id": "MCQ-REG-01068.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A drop in value while property is personal is a personal loss. Converting it to business use cannot turn that into a deduction.\n\nSo the placed-in-service date is the conversion date, not the purchase date. The depreciable basis is the lesser of adjusted basis and fair market value on that date. Software usually takes cost, so the reviewer enters the lower value.\n\nAvery's equipment was worth $18,000 on June 1, 2026, below its $30,000 basis. It is the year's only addition, placed in the second quarter, so half-year applies: $18,000 × 14.29% = $2,572.\n\nSee [Property Converted From Personal Use](/reg/property-transactions/how-to-review-a-depreciation-schedule#property-converted-from-personal-use).",
+      "text": "The question tests how to set up an asset that the owner used personally before putting it to work in the business.\n\nThe idea: depreciation recovers the cost of using property to earn income. Any drop in value while the property was personal is a personal loss, and the owner cannot turn it into a business deduction by converting the property later. The recovery period also starts only when business use starts.\n\nThe rule: two inputs need checking. The placed-in-service date is the date of conversion, not the date of purchase. The depreciable basis is the lesser of the property's adjusted basis and its fair market value on the date of conversion. Software usually takes cost as the basis, so the reviewer enters the lower value when there is one.\n\nApplied here: Avery bought the equipment in 2022 for $30,000 and used it as a hobby until June 1, 2026. On that date it was worth $18,000, less than its $30,000 adjusted basis, so $18,000 is the depreciable basis, and 2026 is its first recovery year. As the year's only addition, placed in service in the second quarter, it takes the half-year convention: $18,000 × 14.29% = $2,572. The draft's $30,000 basis would overstate the deduction.\n\nSee [Property Converted From Personal Use](/reg/property-transactions/how-to-review-a-depreciation-schedule#property-converted-from-personal-use).",
       "followups": [
         "How is land handled when a home is converted?",
         "Does a converted asset count in the 40% test?",
         "What if the value at conversion exceeded adjusted basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01068.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01068.mcq-explain-choices": 1,
-    "MCQ-REG-01068.mcq-concept": 2,
+    "MCQ-REG-01068.mcq-concept": 3,
     "MCQ-REG-01068.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "197e8c832123",
   "answers": [
     {
-      "id": "MCQ-AUD-01034.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01034.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is on a timely basis, while the audit is still in progress. Significant difficulties are significant findings, and these are communicated on a timely basis during the audit.\n\n**No later than 60 days after the report release date.** This deadline is for the written communication of significant deficiencies and material weaknesses under AU-C 265, not for difficulties.\n\n**At the planning meeting for the following year's audit.** Waiting a year would leave the committee unable to help resolve a problem affecting this audit.\n\n**On a timely basis, while the audit is still in progress.** This is the answer. The audit is already weeks behind in October. Telling the committee now lets it press management while the audit can still recover.\n\n**Only if the delays lead the auditor to modify its opinion.** Significant difficulties are communicated whether or not they affect the opinion.",
+      "text": "The answer is on a timely basis, while the audit is still in progress. Significant difficulties encountered during the audit are significant findings, and significant findings are communicated on a timely basis during the audit.\n\n**No later than 60 days after the report release date.** This deadline belongs to a different communication: the written communication of significant deficiencies and material weaknesses under AU-C 265. It does not apply to significant findings such as difficulties encountered. The March release date in the stem is there to make the 60-day rule look relevant.\n\n**At the planning meeting for the following year's audit.** A difficulty that affects this year's audit is a significant finding of this audit. Waiting a year would leave the committee unable to help resolve it, which is much of the reason to tell the committee at all.\n\n**On a timely basis, while the audit is still in progress.** This is the answer. The controller's failure to provide schedules has already put the audit several weeks behind in October. Raising it now lets the audit committee, which oversees management, step in while the audit can still get back on track.\n\n**Only if the delays lead the auditor to modify its opinion.** Significant difficulties are communicated whether or not they affect the opinion. They tell the committee something about how management supports the audit, which matters even when the auditor eventually gets what it needs.",
       "followups": [
         "What else counts as a significant difficulty?",
         "Could continued delays lead to a scope limitation?",
         "Should the auditor raise the delays with management first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01034.mcq-concept.v2",
+      "id": "MCQ-AUD-01034.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each communication is timed to be useful, so a finding the committee can act on should reach it while action is still possible.\n\n| Matter | Timing |\n|---|---|\n| Planned scope and timing | Early in the engagement, during planning |\n| Significant findings and uncorrected misstatements | On a timely basis during the audit; issuer communications must be made before the report is issued |\n| Independence (issuers) | Before accepting the engagement, and at least annually |\n| Significant deficiencies and material weaknesses | Nonissuers: no later than 60 days after the report release date. Issuers: before the report is issued |\n\nKodiak's difficulty, the controller not providing schedules, is a significant finding, so the second row applies. The 60-day limit applies only to significant deficiencies and material weaknesses. See [Form and Timing](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing).",
+      "text": "This question tests the timing of the auditor's communications with those charged with governance.\n\nThe idea is that each communication is timed to be useful. A finding that the committee could act on should reach it while action is still possible. Other communications, such as the written report on control deficiencies, have a fixed outer limit.\n\n| Matter | Timing |\n|---|---|\n| Planned scope and timing | Early in the engagement, during planning |\n| Significant findings and uncorrected misstatements | On a timely basis during the audit; issuer communications must be made before the report is issued |\n| Independence (issuers) | Before accepting the engagement, and at least annually |\n| Significant deficiencies and material weaknesses | Nonissuers: no later than 60 days after the report release date. Issuers: before the report is issued |\n\nSignificant difficulties encountered during the audit, such as long delays in getting information or an unreasonably short deadline, are significant findings. So Kodiak's difficulty falls in the second row. The controller's repeated failures are delaying interim fieldwork in October, months before the March release. Communicating now gives the audit committee the chance to press management to provide the schedules. The 60-day limit is in the last row, and it applies only to significant deficiencies and material weaknesses. See [Form and Timing](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing).",
       "followups": [
         "Must the difficulty be communicated in writing?",
         "When must an issuer's auditor communicate significant findings?",
         "Why does planned scope come so early?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01034.mcq-explain-choices": 2,
-    "MCQ-AUD-01034.mcq-concept": 2,
+    "MCQ-AUD-01034.mcq-explain-choices": 3,
+    "MCQ-AUD-01034.mcq-concept": 3,
     "MCQ-AUD-01034.mcq-remember": 1
   }
 }

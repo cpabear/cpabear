@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00793.mcq-concept.v2",
+      "id": "MCQ-AUD-00793.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A related party is one that can influence the entity, or be influenced by it, enough that the two might not deal at arm's length. Size and importance do not count.\n\nUnder ASC 850, related parties include:\n\n- Affiliates and equity method investees\n- Employee benefit trusts, such as pension plans managed by management\n- Owners of more than 10% of the voting interests, and their immediate families\n- Management and their immediate families\n- Any other party with significant influence over policies, in either direction, such that one party might be prevented from fully pursuing its own interests\n\nThe CFO is management and owns the supplier, so it is related. The customer and bank are ordinary relationships, and the 8% investor has no influence.\n\nSee [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
+      "text": "This question tests who counts as a related party under ASC 850.\n\nIn plain English, a related party is someone who can influence the entity, or be influenced by it, enough that the two might not deal at arm's length. Size and importance are beside the point; control and influence decide it.\n\nASC 850's list:\n\n- Affiliates and equity method investees\n- Trusts for the benefit of employees, such as pension plans managed by management\n- Principal owners (owners of more than 10% of the voting interests) and their immediate families\n- Management and their immediate families\n- Any other party that can significantly influence the entity's policies, or be significantly influenced by it, so that one party might be prevented from fully pursuing its own interests\n\nApplied to Bear's four counterparties:\n\n| Party | Related? | Why |\n|---|---|---|\n| Supplier wholly owned by the CFO | Yes | The CFO is management and controls the supplier |\n| Customer buying 40% of output | No | A concentration, not influence |\n| 8% investor with no board seat | No | Not over 10%, and no other means of influence |\n| Bank lending at market rates | No | Ordinary terms, no influence over policies |\n\nSo the supplier owned by the CFO is the related party. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
       "followups": [
         "Is a concentration with one customer ever disclosed?",
         "What if the 8% investor sat on Bear's board?",
         "Are equity method investees always related parties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00793.mcq-explain-choices": 1,
-    "MCQ-AUD-00793.mcq-concept": 2,
+    "MCQ-AUD-00793.mcq-concept": 3,
     "MCQ-AUD-00793.mcq-remember": 1
   }
 }

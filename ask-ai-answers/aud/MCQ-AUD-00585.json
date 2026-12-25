@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00585",
-  "hash": "b182a76b1248",
+  "hash": "386f7e1b64c0",
   "answers": [
     {
-      "id": "MCQ-AUD-00585.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00585.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is vouching a sample of routine disbursements, selected by Honeycomb, to invoices. Internal auditors giving direct assistance may not do work that needs significant judgment, or more than limited judgment on higher risks, or check their own work. Routine testing of items the auditor picked is allowed.\n\n**Vouching routine disbursements that Honeycomb selected.** This is the answer. It takes little judgment, involves no higher risk, and Honeycomb chose the sample.\n\n**Evaluating the assumptions behind the warranty reserve.** This involves significant judgment, usually in a higher-risk area, which they may not do.\n\n**Testing purchasing controls that internal audit reviewed and reported on this year.** They would be checking their own work, which is not allowed once internal audit has reported on it.\n\n**Deciding which internal audit reports the audit can rely on.** Decisions about using internal audit's work belong to the external auditor.",
+      "text": "The answer is vouching a sample of routine disbursements, selected by Honeycomb, to invoices. Internal auditors providing direct assistance work under the external auditor's direction, supervision, and review, and AU-C 610 keeps them away from four kinds of work. Routine procedures on items the external auditor selects are what remains.\n\n**Vouching routine disbursements that Honeycomb selected.** This is the answer. Vouching routine items to invoices involves little judgment and no higher-risk area, and Honeycomb made the selection. It is the kind of work direct assistance is for.\n\n**Evaluating the assumptions behind the warranty reserve.** Evaluating an estimate's key assumptions involves significant judgment, usually in a higher-risk area. Internal auditors providing direct assistance may not perform procedures that involve significant judgments, or that relate to higher assessed risks where more than limited judgment is required.\n\n**Testing purchasing controls that internal audit reviewed and reported on this year.** Internal auditors may not perform procedures on work they were involved in and that internal audit has reported, or will report, to management or those charged with governance. They would be checking their own work.\n\n**Deciding which internal audit reports the audit can rely on.** Decisions about using the internal audit function's work belong to the external auditor, and AU-C 610 bars internal auditors from procedures related to those decisions.\n\nThe stem's statement that Honeycomb evaluated each internal auditor and obtained Bear's written acknowledgment clears the preconditions, so the question turns only on the nature of the task.",
       "followups": [
-        "What written agreements does direct assistance require?",
+        "What must Bear acknowledge in writing before the work starts?",
         "How does direct assistance differ from using internal audit's work?",
         "Do PCAOB standards allow direct assistance too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00585.mcq-concept.v2",
+      "id": "MCQ-AUD-00585.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "In direct assistance, internal auditors work under the external auditor's direction, supervision, and review. AU-C 610 adds safeguards: the auditor evaluates each one, and the company and the internal auditors sign written agreements. They also may not perform procedures that:\n\n- Involve significant judgments\n- Relate to higher assessed risks needing more than limited judgment\n- Check work they were involved in that internal audit reported or will report\n- Relate to decisions about using internal audit\n\nSee [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
+      "text": "This question tests the limits on direct assistance from internal auditors.\n\nDirect assistance means individual internal auditors perform audit procedures under the external auditor's direction, supervision, and review, like any team member. That is different from using work the internal audit function already did for its own purposes. Because the internal auditors are the entity's own people, AU-C 610 adds safeguards:\n\n- The external auditor evaluates each internal auditor's objectivity and competence.\n- Management or those charged with governance acknowledge in writing that the internal auditors may follow the external auditor's instructions and that the entity will not intervene in that work.\n- Internal auditors may not perform procedures that:\n  1. Involve significant judgments\n  2. Relate to higher assessed risks where more than limited judgment is required\n  3. Relate to work they were involved in that internal audit has reported or will report to management or those charged with governance\n  4. Relate to the external auditor's decisions about using the internal audit function\n\nApplied to Bear: Honeycomb has met the evaluation and written-acknowledgment requirements, so the question is which task falls outside the four prohibitions. Evaluating the warranty reserve's assumptions runs into the first two, testing purchasing controls internal audit already reported on runs into the third, and deciding which internal audit reports to rely on runs into the fourth. Vouching routine disbursements that Honeycomb selected is the task that remains. See [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
       "followups": [
         "Does direct assistance reduce Honeycomb's responsibility for the opinion?",
         "Can direct assistance be used in an issuer audit?",
         "What if an internal auditor faces a threat to objectivity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00585.mcq-explain-choices": 2,
-    "MCQ-AUD-00585.mcq-concept": 2,
+    "MCQ-AUD-00585.mcq-explain-choices": 4,
+    "MCQ-AUD-00585.mcq-concept": 4,
     "MCQ-AUD-00585.mcq-remember": 1
   }
 }

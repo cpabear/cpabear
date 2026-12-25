@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00788.mcq-concept.v2",
+      "id": "MCQ-FAR-00788.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The government-wide statements show only what the government itself owns and owes. Fiduciary funds hold resources **for others** in trust or custody, so they appear only in their own fund statements.\n\n| Fund category | Fund statements | Government-wide statements |\n|---|---|---|\n| Governmental funds | Governmental fund statements | Governmental activities |\n| Enterprise funds | Proprietary fund statements | Business-type activities |\n| Internal service funds | Proprietary fund statements | Generally governmental activities |\n| Fiduciary funds | Fiduciary fund statements | Excluded |\n\nA pension trust fund is fiduciary, even though the county runs the plan. See [Fiduciary Funds (CIPPOE)](/far/specialized-reporting/governmental-accounting#fiduciary-funds-cippoe).",
+      "text": "This question tests where each kind of fund shows up in a government's basic financial statements, and the key idea is ownership. The government-wide statements show the government itself: what it owns and owes and what its services cost. Fiduciary funds hold resources **in a trust or custodial capacity for others**, so they are left out of that picture and reported only in their own fund statements.\n\n| Fund category | Fund statements | Government-wide statements |\n|---|---|---|\n| Governmental funds | Governmental fund statements | Governmental activities |\n| Enterprise funds | Proprietary fund statements | Business-type activities |\n| Internal service funds | Proprietary fund statements | Generally governmental activities |\n| Fiduciary funds | Fiduciary fund statements | Excluded |\n\nThe fiduciary fund types are custodial, investment trust, private-purpose trust, pension trust, and other employee benefit trust funds (CIPPOE). All of them hold resources the government cannot use for its own programs.\n\nGrizzly County's pension plan assets are held in a qualifying trust for its employees. The county administers the plan, but the assets belong to the plan members, so the pension trust fund is reported only in the fiduciary fund statements, which use the economic resources focus and the accrual basis. See [Fiduciary Funds (CIPPOE)](/far/specialized-reporting/governmental-accounting#fiduciary-funds-cippoe).",
       "followups": [
         "What does CIPPOE stand for?",
         "Where would an OPEB trust be reported?",
         "Why are internal service funds folded into governmental activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00788.mcq-explain-choices": 1,
-    "MCQ-FAR-00788.mcq-concept": 2,
+    "MCQ-FAR-00788.mcq-concept": 3,
     "MCQ-FAR-00788.mcq-remember": 1
   }
 }

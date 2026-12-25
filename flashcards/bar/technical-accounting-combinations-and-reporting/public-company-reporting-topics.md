@@ -305,7 +305,7 @@ Newly reportable segment: what about prior-year data?
 
 ???
 
-It **restates** the data to show that segment separately, even though the segment met no test in those years, unless restating is impracticable.
+The company **restates** the data to show that segment separately, even though the segment met no test in those years, unless restating is impracticable.
 
 ## segment-expense-disclosures
 title: Segment expense disclosures

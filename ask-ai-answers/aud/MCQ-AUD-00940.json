@@ -3,33 +3,33 @@
   "hash": "98ecf28ce509",
   "answers": [
     {
-      "id": "MCQ-AUD-00940.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00940.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the customer sends its reply directly to the auditor. Confirmations are reliable only if the auditor controls the requests and replies.\n\n**The request is reprinted on the auditor's letterhead and signed by the auditor.** Not needed. The customer's account is with Bear, so Bear's letterhead and signature are proper.\n\n**The request asks the customer to reply only if it disagrees with the balance.** This negative form gives weaker evidence, since silence may just mean the letter was ignored.\n\n**The customer sends its reply directly to the auditor.** This is the answer. A reply passing through Bear could be altered or withheld.\n\n**Bear Co. mails the request after the auditor selects the account.** The auditor, not the client, must send the requests, or one could be changed or never sent.",
+      "text": "The answer is that the customer sends its reply directly to the auditor. Confirmation evidence is reliable only if the auditor keeps control of the requests from the time they are prepared until the replies come back, and a reply that comes straight back to the auditor is the only choice that preserves that control.\n\n**The request is reprinted on the auditor's letterhead and signed by the auditor.** Not necessary. The request properly comes from Bear, on Bear's letterhead and signed by Bear's CFO, because the customer's relationship is with Bear. The customer is being asked about its account with Bear, so Bear is the one to ask. What makes the reply reliable is who controls the mailing and the reply, not whose name is at the bottom of the request.\n\n**The request asks the customer to reply only if it disagrees with the balance.** This would make the request a negative one, which gives weaker evidence. Silence may mean the customer agrees, or only that it ignored the request. Changing the form would make the evidence less reliable, not more.\n\n**The customer sends its reply directly to the auditor.** This is the answer. A reply that passes through Bear's hands could be altered or withheld before the auditor sees it. The sample request tells Sun Bear to return its response directly to the auditors, in the enclosed envelope addressed to the auditor's office or by email to the auditor.\n\n**Bear Co. mails the request after the auditor selects the account.** Selecting the items is only part of the auditor's control. The auditor, not the client, also sends the requests, because a request the client mails could be changed or never sent. This choice breaks the control at the sending step.",
       "followups": [
         "Can the client type the confirmation requests?",
         "When is a negative request ever acceptable?",
         "What does the auditor do if a customer never replies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00940.mcq-concept.v2",
+      "id": "MCQ-AUD-00940.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A confirmation is valuable because it comes from outside the client. That value is lost if the client can touch the request or reply on the way.\n\n| The client may | The auditor must |\n|---|---|\n| Prepare the requests on its letterhead | Select the items |\n| Sign them | Send them |\n| | Receive the replies directly |\n\nHere Bear's CFO prepares and signs positive requests, which is fine. What is needed is a reply sent directly to the auditor. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "text": "This question tests why the auditor must control the confirmation process.\n\nA confirmation is valuable because it comes from someone outside the client. That value disappears if the client can touch the request or the reply on the way, since the client could change a balance, keep a request from going out, or edit a reply that reports a problem. So the evidence is only as good as the auditor's control over the path.\n\nThe rule in the chapter has two sides:\n\n| What the client may do | What the auditor must do |\n|---|---|\n| Prepare the requests, on its own letterhead | Select the items to confirm |\n| Sign them, because the customer's relationship is with the client | Mail or email the requests |\n| | Receive the replies directly |\n\nThe sample request reflects both sides. It is on Bear Co.'s letterhead, signed by Bear's CFO, but it asks Sun Bear to confirm directly to the auditors and to return the response in the enclosed envelope addressed to the auditor's office or by email to the auditor.\n\nIn this question, Bear's CFO prepares and signs positive requests, which is fine. Of the choices, only a reply sent directly to the auditor preserves the auditor's control. Reprinting the request on the auditor's letterhead is unnecessary, a negative form would weaken the evidence, and letting Bear mail the requests breaks the control at the sending step. So the necessary condition is that the customer sends its reply directly to the auditor. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
       "followups": [
         "Why does the request go out on Bear's letterhead?",
         "Is a positive request stronger evidence than a negative one?",
         "Does the same control apply to the legal letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00940.mcq-explain-choices": 2,
-    "MCQ-AUD-00940.mcq-concept": 2,
+    "MCQ-AUD-00940.mcq-explain-choices": 3,
+    "MCQ-AUD-00940.mcq-concept": 3,
     "MCQ-AUD-00940.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "7db44f8424ba",
   "answers": [
     {
-      "id": "MCQ-ISC-00025.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00025.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is return it to Polar, then delete it as the contract specifies. The provider must handle customer data lawfully, including when the contract ends.\n\n**Keep it in its backups indefinitely, in case Polar needs it later.** This keeps Polar's data exposed with a provider it no longer uses.\n\n**Delete it at once, before Polar has received a copy of it.** Deletion comes second. Deleting first would leave Polar without its records.\n\n**Transfer it on its own initiative to Polar's new provider.** The provider acts on Polar's instructions and the contract. It should not send data to others on its own.\n\n**Return it to Polar, then delete it as the contract specifies.** This is the answer. Polar gets its records back, and the provider then removes its copies.",
+      "text": "The answer is return it to Polar, then delete it as the contract specifies. Handling data lawfully is one of the provider's responsibilities, and it includes returning customer data and then deleting it when the contract ends.\n\n**Keep it in its backups indefinitely, in case Polar needs it later.** Keeping customer data after the contract ends is not handling it as the contract and the law allow. It also leaves Polar's data exposed with a provider Polar no longer uses.\n\n**Delete it at once, before Polar has received a copy of it.** Deletion is the right end point but the wrong first step. Deleting first would leave Polar without its own records. The data is returned before it is deleted.\n\n**Transfer it on its own initiative to Polar's new provider.** The provider acts on Polar's instructions and the contract. What makes this wrong is the provider's own initiative: sending Polar's data to another party without being told to is not handling it as the contract allows.\n\n**Return it to Polar, then delete it as the contract specifies.** This is the answer. Polar receives its data in a usable form, and the provider then deletes its copies on the terms the contract sets.\n\nThe order is the point of the question: return first, so Polar keeps its records, then delete, so the old provider does not.",
       "followups": [
         "What exit terms should Polar's contract have included?",
         "Who decides where Polar's data goes after the contract?",
         "What does handling data lawfully mean during the contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00025.mcq-concept.v2",
+      "id": "MCQ-ISC-00025.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The data belongs to the customer throughout. One of the provider's duties is to handle it lawfully, which covers storing and processing it only as the contract and law allow, and dealing with it at the end.\n\nAt exit the provider does two things, in order:\n\n1. **Return the data** in a usable form, so the customer keeps its records.\n2. **Delete its copies** as the contract specifies.\n\nA clean exit depends on the contract saying how and when. So customers check for an exit plan before signing. See [Role and Responsibilities of the Cloud Service Provider](/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider).",
+      "text": "This question tests one of the cloud service provider's responsibilities: handling customer data lawfully, right through the end of the relationship.\n\nThe chapter lists the provider's usual responsibilities as operating and securing the layers it controls, keeping the service available, notifying customers promptly of incidents, handling data lawfully, and giving customers assurance through SOC reports. Handling data lawfully means storing and processing customer data only where and how the contract and the law allow, and returning or deleting it when the contract ends.\n\nThe data belongs to the customer throughout, so at exit the provider does two things, in order:\n\n1. **Return the data** to the customer, in a usable form, so the customer keeps its records.\n2. **Delete its copies** as the contract specifies, so the data does not linger with a provider the customer no longer uses.\n\nThe customer's part starts long before the exit. COSO's guidance on cloud computing lists contract terms among the governance questions management asks, including whether the agreements cover an exit plan. A contract that spells out how the data is returned, in what form, and when the copies are deleted is what makes a clean exit possible.\n\nFor Polar, a contract that follows common practice means the provider returns Polar's data and then deletes it as the contract specifies. See [Role and Responsibilities of the Cloud Service Provider](/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider).",
       "followups": [
         "What other duties does a cloud provider usually have?",
         "How does vendor lock-in make leaving harder?",
         "Why does data location matter while the contract runs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00025.mcq-explain-choices": 2,
-    "MCQ-ISC-00025.mcq-concept": 2,
+    "MCQ-ISC-00025.mcq-explain-choices": 3,
+    "MCQ-ISC-00025.mcq-concept": 3,
     "MCQ-ISC-00025.mcq-remember": 1
   }
 }

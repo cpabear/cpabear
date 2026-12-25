@@ -3,16 +3,16 @@
   "hash": "b7987c9f4c9b",
   "answers": [
     {
-      "id": "MCQ-FAR-01377.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01377.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Year 1; Year 3. The pledge is revenue when made, and it is released when the donor's purpose is met.\n\n**Year 1; Year 2.** Collecting the cash does not release the gift. The donor limited it to the Year 3 camp.\n\n**Year 1; Year 3.** This is the answer. Revenue is recorded with donor restrictions in Year 1 and released when the camp runs.\n\n**Year 2; Year 3.** This waits for cash. An unconditional pledge is revenue when made.\n\n**Year 3; Year 3.** This defers revenue until the purpose is met. A restriction does not delay revenue.",
+      "text": "The answer is Year 1; Year 3. A restriction affects classification, not timing: the unconditional pledge is revenue when made, and the restriction is released only when the donor's purpose is met.\n\n**Year 1; Year 2.** The revenue year is right, but this releases the gift when the pledge is collected. Collection ends the implied time restriction that comes with cash due later, but the donor also restricted the gift to the Year 3 camp, and that purpose is met only when Bruin runs the camp.\n\n**Year 1; Year 3.** This is the answer. Bruin recognizes $50,000 of contribution revenue with donor restrictions in Year 1, when the pledge is made, and releases it in Year 3, when it runs the camp.\n\n**Year 2; Year 3.** The release year is right, but this waits for the cash to recognize revenue. An unconditional pledge is recognized as a receivable and revenue when it is made, even though the cash comes later.\n\n**Year 3; Year 3.** This defers the revenue until the restriction is met. Contributions with donor restrictions are recognized in the period they are received or unconditionally pledged, not deferred, and a release later moves them to without donor restrictions.\n\n| Year | Event | Effect |\n|---|---|---|\n| Year 1 | Pledge made | Revenue with donor restrictions, $50,000 |\n| Year 2 | Cash collected | Receivable becomes cash; no release |\n| Year 3 | Camp held | $50,000 released from restrictions |",
       "followups": [
         "What if the donor had named no purpose for the gift?",
         "Can a gift spent when received bypass the restricted column?",
         "How does the release appear on the statement of activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01377.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01377.mcq-explain-choices": 2,
+    "MCQ-FAR-01377.mcq-explain-choices": 3,
     "MCQ-FAR-01377.mcq-concept": 1,
     "MCQ-FAR-01377.mcq-remember": 1
   }

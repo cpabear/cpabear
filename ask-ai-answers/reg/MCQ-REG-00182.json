@@ -3,45 +3,45 @@
   "hash": "42ad2ead6d45",
   "answers": [
     {
-      "id": "MCQ-REG-00182.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00182.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $25,050. Bear offered coverage to all full-time employees, so it can owe only the unaffordable-coverage payment, for those who got a premium tax credit: 5 × $5,010.\n\n**$25,050.** This is the answer. Only the 5 who received a credit count. The cap, (100 - 30) × $3,340 = $233,800, is far higher.\n\n**$41,750.** This charges both amounts: 5 × ($3,340 + $5,010). The two payments do not stack.\n\n**$75,150.** This charges all 15 with unaffordable coverage: 15 × $5,010. The 10 who got no credit trigger nothing.\n\n**$233,800.** This is the no-offer payment. Bear offered coverage, so it serves only as a cap.",
+      "text": "The answer is $25,050. Bear offered coverage to all of its full-time employees, so it can owe only the unaffordable-coverage payment, and only for full-time employees who received a premium tax credit: 5 × $5,010 = $25,050.\n\n**$25,050.** This is the answer. Bear offered minimum essential coverage to 100% of its full-time employees, well over the 95% needed to avoid the no-offer payment. The coverage was unaffordable for 15 employees, but only the 5 who bought exchange coverage and received a premium tax credit trigger the §4980H(b) amount: 5 × $5,010 = $25,050. That is below the cap of (100 - 30) × $3,340 = $233,800, so the full $25,050 is owed.\n\n**$41,750.** This charges both amounts for each of the 5 employees: 5 × ($3,340 + $5,010) = $41,750. The two payments do not stack. An employer that offers coverage to at least 95% of its full-time employees owes only the unaffordable-coverage amount.\n\n**$75,150.** This charges $5,010 for all 15 employees whose coverage was unaffordable: 15 × $5,010 = $75,150. The payment is owed only for full-time employees who actually receive a premium tax credit. The 10 who kept Bear's coverage, or otherwise received no credit, trigger nothing.\n\n**$233,800.** This is the no-offer payment: (100 - 30) × $3,340 = $233,800. Bear offered coverage to all of its full-time employees, so that amount serves only as a cap on the unaffordable-coverage payment.",
       "followups": [
         "What if Bear offered coverage to only 90% of employees?",
         "Can Bear respond before the IRS assesses the payment?",
         "How long does the IRS have to assess this payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00182.mcq-concept.v3",
+      "id": "MCQ-REG-00182.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An **applicable large employer** (50 or more full-time employees, counting equivalents, in the prior year) must offer full-time employees health coverage or risk a payment. Either payment needs at least one full-time employee to get a premium tax credit on an exchange.\n\n| Version | When it applies | Amount |\n|---|---|---|\n| §4980H(a), no offer | Coverage offered to fewer than 95% of full-time employees and their dependents | (All full-time employees - 30) × the (a) amount |\n| §4980H(b), unaffordable or below minimum value | Coverage offered to at least 95%, but unaffordable or lacking minimum value for some | Full-time employees who receive a credit × the (b) amount, never more than the (a) payment |\n\nBear offered coverage to all 100 employees, so only the second version applies, to the 5 with a credit. See [The Employer Mandate](/reg/business-law/government-regulation-of-business#the-employer-mandate).",
+      "text": "This question tests the employer mandate under the Affordable Care Act, and in particular which of its two payments applies.\n\nAn applicable large employer (ALE), one with 50 or more full-time employees including full-time equivalents in the prior year, must offer health coverage to its full-time employees or risk a payment under §4980H. Either payment is triggered only when at least one full-time employee buys exchange coverage and receives a premium tax credit.\n\n| Version | When it applies | Amount |\n|---|---|---|\n| §4980H(a), no offer | Coverage offered to fewer than 95% of full-time employees and their dependents | (All full-time employees - 30) × the (a) amount |\n| §4980H(b), unaffordable or below minimum value | Coverage offered to at least 95%, but unaffordable or lacking minimum value for some | Full-time employees who receive a credit × the (b) amount, never more than the (a) payment |\n\nThe two do not stack. The (b) amount per employee is larger, but it applies only to the employees who actually get a credit, and the (a) payment caps it.\n\nBear offered coverage to all 100 full-time employees, so only §4980H(b) can apply. Five employees received a credit, so Bear owes 5 × $5,010 = $25,050. The cap is (100 - 30) × $3,340 = $233,800, far above that. The 10 other employees with unaffordable offers who did not receive a credit trigger nothing. See [The Employer Mandate](/reg/business-law/government-regulation-of-business#the-employer-mandate).",
       "followups": [
         "How does an employer report its offers of coverage?",
         "Do part-time employees need an offer of coverage?",
         "Is there still an individual penalty for no coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00182.mcq-steps.v3",
+      "id": "MCQ-REG-00182.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Pick the payment.** Bear offered coverage to 100%, above the 95% test, so only the unaffordable-coverage payment applies.\n2. **Count who triggers it.** 5 employees received a premium tax credit.\n3. **Compute it.** 5 × $5,010 = $25,050.\n4. **Check the cap.** (100 - 30) × $3,340 = $233,800.\n5. **Take the smaller:** **$25,050**.",
+      "text": "1. **Decide which payment can apply.** Bear offered coverage to 100 of its 100 full-time employees, 100%, which meets the 95% test. So the no-offer payment cannot apply, and only the unaffordable-coverage payment, §4980H(b), is possible.\n2. **Count the employees who trigger it.** Only full-time employees who buy exchange coverage and receive a premium tax credit count: 5. The other 10 with unaffordable offers received no credit and do not count.\n3. **Compute the (b) payment.** 5 × $5,010 = $25,050.\n4. **Compute the cap.** The (b) payment can never exceed the no-offer amount: (100 - 30) × $3,340 = 70 × $3,340 = $233,800.\n5. **Take the lesser.** $25,050 is below $233,800, so Bear owes $25,050.\n\nThe answer is $25,050.\n\nOn the exam, run the 95% test first. It tells you which formula to use, and the other formula then matters only as a cap.",
       "followups": [
         "What if 40 employees had received a credit?",
         "What if Bear had offered no coverage at all?",
         "Would Bear owe anything if no employee got a credit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00182.mcq-explain-choices": 3,
-    "MCQ-REG-00182.mcq-concept": 3,
-    "MCQ-REG-00182.mcq-steps": 3
+    "MCQ-REG-00182.mcq-explain-choices": 4,
+    "MCQ-REG-00182.mcq-concept": 4,
+    "MCQ-REG-00182.mcq-steps": 4
   }
 }

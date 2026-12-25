@@ -3,33 +3,33 @@
   "hash": "a84429a3eeb5",
   "answers": [
     {
-      "id": "MCQ-AUD-01252.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01252.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer on the research program and unmodified opinions on the other two. Each major program gets its own opinion, and a scope limitation that could be material and pervasive to one program disclaims that program only.\n\n**A disclaimer on the research program, unmodified on the other two.** This is the answer. Ten months of case files are lost with no other evidence, and the other two programs showed no material noncompliance.\n\n**A disclaimer of opinion on compliance for all three programs.** A problem in one program does not change the others' opinions.\n\n**A qualified opinion on the research program, unmodified on the others.** This fits possible effects that are material but not pervasive. These could be pervasive.\n\n**An adverse opinion on the research program, unmodified on the others.** An adverse opinion needs evidence of noncompliance. Missing evidence is a scope limitation.",
+      "text": "The answer is a disclaimer on the research program and unmodified opinions on the other two. Under AU-C 935, each major program gets its own opinion, and a scope limitation whose possible effects could be material and pervasive to one program leads to a disclaimer on that program only.\n\n**A disclaimer on the research program, unmodified on the other two.** This is the answer. With the case files for 10 of 12 months lost and no other evidence, the auditor cannot obtain sufficient appropriate evidence about the research program, and it judged the possible effects could be material and pervasive to that program. The other two programs were tested and showed no material noncompliance, so they get unmodified opinions.\n\n**A disclaimer of opinion on compliance for all three programs.** A compliance audit gives a separate opinion for each major program. A problem in the research program does not change the opinions on the other two.\n\n**A qualified opinion on the research program, unmodified on the others.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Here they could be pervasive to the research program.\n\n**An adverse opinion on the research program, unmodified on the others.** An adverse opinion requires evidence of material and pervasive noncompliance. Missing evidence is a scope limitation, not proof of noncompliance.",
       "followups": [
         "What if only two months of case files were lost?",
         "Does the disclaimer affect the financial statement opinion?",
         "How is materiality set for each major program?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01252.mcq-concept.v2",
+      "id": "MCQ-AUD-01252.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a compliance audit, materiality is set for each major program, and each gets its own opinion. Modifications follow audit logic:\n\n| Cause | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Noncompliance found | Qualified | Adverse |\n| Unable to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nThe ransomware loss at Grizzly Foundation is a scope limitation on the research program, possibly pervasive to it, so it gets a disclaimer. The other two programs stay unmodified. See [Compliance Audits of Government Programs (AU-C 935)](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-audits-of-government-programs-au-c-935).",
+      "text": "This question combines two rules from the chapter: how AU-C 935 structures the opinions in a compliance audit, and how compliance opinions are modified.\n\n**One opinion per major program.** In a compliance audit under a governmental audit requirement, such as a single audit, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each. Each major program is evaluated on its own.\n\n**Modified opinions follow audit logic.**\n\n| Cause | Effects material, not pervasive | Effects material and pervasive |\n|---|---|---|\n| Noncompliance the auditor found | Qualified | Adverse |\n| Inability to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nAt Grizzly Foundation, the ransomware attack destroyed the research program's case files for 10 of 12 months, and no other evidence exists. That is a scope limitation, not noncompliance found, and the auditor judged that the possible effects could be material and pervasive to that program, which puts it in the bottom-right cell: a disclaimer. The other two major programs were tested and showed no material noncompliance, so their opinions are unmodified, untouched by the research program's problem.\n\nSo the auditor disclaims on the research program and gives unmodified opinions on the other two. See [Compliance Audits of Government Programs (AU-C 935)](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-audits-of-government-programs-au-c-935).",
       "followups": [
         "How does the GAGAS compliance report differ from this one?",
         "What written representations does the auditor obtain?",
         "Does the auditor look for subsequent events in a compliance audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01252.mcq-explain-choices": 2,
-    "MCQ-AUD-01252.mcq-concept": 2,
+    "MCQ-AUD-01252.mcq-explain-choices": 3,
+    "MCQ-AUD-01252.mcq-concept": 3,
     "MCQ-AUD-01252.mcq-remember": 1
   }
 }

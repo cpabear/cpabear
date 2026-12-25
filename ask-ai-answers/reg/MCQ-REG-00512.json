@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00512.mcq-concept.v3",
+      "id": "MCQ-REG-00512.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Normally a partner reports items in the year in which the partnership's year ends. But the partnership's year closes for a partner whose entire interest ends, by sale, liquidation, or death. The short-period share goes on the return for that year.\n\nSo Pia reports $48,000 for the year ended October 2026, plus $10,000 for November 1 through her December 31 sale, $58,000. That is 14 months on one return. A partial sale would not do this. Distributions are not income. See [When a Partner's Entire Interest Ends](/reg/taxation-of-individuals/pass-through-entity-reporting#when-a-partners-entire-interest-ends).",
+      "text": "This question tests the exception to the timing rule for a partner who leaves. Normally a partner reports partnership items in the partner's tax year in which the partnership's year ends. But a partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death. That partner's share for the short period ending on that date goes on the return for the year that includes the date, without waiting for the partnership's year to end.\n\n| Pia's share | Partnership period | Why it is on her 2026 return |\n|---|---|---|\n| $48,000 | Year ended October 31, 2026 | The partnership year ended within her 2026 year |\n| $10,000 | November 1 through December 31, 2026 | Her entire interest ended December 31, closing the year for her |\n| $58,000 | Total | |\n\nThe idea is that a partner who has left has nothing to wait for: her part of the partnership's year is over, so it is reported now. With a fiscal-year partnership, that can put more than 12 months of income on one return, here 14.\n\nThe rule applies only when the entire interest ends. A partner who sells or gives away part of an interest keeps reporting on the partnership's normal schedule. Pia's $20,000 of distributions is not income; it reduces her basis. See [When a Partner's Entire Interest Ends](/reg/taxation-of-individuals/pass-through-entity-reporting#when-a-partners-entire-interest-ends).",
       "followups": [
         "Does the year close when a partner dies?",
         "What if Pia's interest were liquidated instead of sold?",
         "Does a new partner joining close anyone's year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00512.mcq-steps.v3",
+      "id": "MCQ-REG-00512.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Apply the normal rule:** the $48,000 year ended in 2026.\n2. **Check her interest.** She sold all of it on December 31, so the year closed for her.\n3. **Add the short period:** $10,000.\n4. **Ignore** the $20,000 distribution.\n5. **Add:** $48,000 + $10,000 = **$58,000**.",
+      "text": "1. **Apply the normal timing rule.** Kodiak's year ended October 31, 2026, falls within Pia's 2026 year, so her $48,000 share for it goes on her 2026 return.\n2. **Check whether her entire interest ended.** She sold all of it to Quinn on December 31, 2026, so Kodiak's year closed for her on that date.\n3. **Add the short period.** Her share for November 1 through December 31, 2026, is $10,000, and the short period ends in her 2026 year.\n4. **Ignore the distributions as income.** The $20,000 reduces her basis; it is not part of her distributive share.\n5. **Add.** $48,000 + $10,000 = $58,000.\n\nThe answer is $58,000.\n\nOn the exam, when a partner in a fiscal-year partnership leaves, ask whether the entire interest ended. If it did, expect more than 12 months of income on one return.",
       "followups": [
         "Does Pia's sale close the year for other partners?",
         "What if the short period had been a $10,000 loss?",
         "What if Pia had sold on January 31, 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00512.mcq-explain-choices": 2,
-    "MCQ-REG-00512.mcq-concept": 3,
-    "MCQ-REG-00512.mcq-steps": 3
+    "MCQ-REG-00512.mcq-concept": 4,
+    "MCQ-REG-00512.mcq-steps": 4
   }
 }

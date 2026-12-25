@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01153.mcq-concept.v2",
+      "id": "MCQ-AUD-01153.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a preparation engagement under AR-C 70, the accountant prepares statements from the entity's records but does not verify them, report on them, or give assurance. So the warning goes on the statements:\n\n- **Each page** states that no assurance is provided.\n- If that cannot be done, the accountant issues a disclaimer, performs a compilation instead, or withdraws.\n\nIndependence is not required, and a lack of it is never disclosed. Substantially all disclosures may be omitted if the omission is clearly indicated and not intended to mislead.\n\nSo the CPA's 5% stock and the missing notes do not matter, but each page needs the statement. See [Preparation Engagements (AR-C 70)](/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70).",
+      "text": "This question tests how a preparation engagement protects users without a report. In a preparation engagement under AR-C 70, the accountant prepares financial statements from the entity's records but does not verify the information, issue a report, or provide assurance. Since no report goes out, the standard puts the warning on the statements themselves:\n\n- **Each page** carries a statement such as \"No assurance is provided on these financial statements.\"\n- If that statement cannot go on each page, the accountant issues a disclaimer that makes clear no assurance is provided, performs a compilation instead, or withdraws.\n\nTwo other rules make preparation the lightest rung of the ladder:\n\n- **Independence** is not required, and because there is no report, a lack of independence is never disclosed.\n- **Disclosures** may be omitted, substantially all of them, as long as the omission is clearly indicated on the face of the statements and is not intended to mislead.\n\nPolar's CPA owns 5% of Polar. That would rule out a review and would have to be stated in a compilation report, but it does not matter in a preparation engagement. The owner's wish to leave out the notes is allowed if the omission is clearly indicated, for example in the legend. What the CPA must do is include the statement on each page that no assurance is provided. See [Preparation Engagements (AR-C 70)](/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70).",
       "followups": [
         "What known departures must prepared statements disclose?",
         "Does a preparation engagement require an engagement letter?",
         "How does a compilation report disclose a lack of independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01153.mcq-explain-choices": 1,
-    "MCQ-AUD-01153.mcq-concept": 2,
+    "MCQ-AUD-01153.mcq-concept": 3,
     "MCQ-AUD-01153.mcq-remember": 1
   }
 }

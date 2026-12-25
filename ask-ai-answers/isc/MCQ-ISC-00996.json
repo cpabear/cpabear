@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00996.mcq-concept.v2",
+      "id": "MCQ-ISC-00996.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Article 5(1) of the GDPR sets six principles: lawfulness, fairness, and transparency; purpose limitation; data minimization; accuracy; storage limitation; and integrity and confidentiality.\n\nArticle 5(2) adds **accountability**: the controller is responsible for complying and must be able to demonstrate it. Some sources count this as a seventh principle.\n\nSun Bear meets the six principles on these facts, but with no policies or records it cannot prove it. That is the accountability failure. See [Principles of Processing](/isc/regulations-standards-and-frameworks#principles-of-processing).",
+      "text": "Rules on paper mean little if no one can check them. Accountability puts the burden on the controller: it must not only follow the principles of processing but be ready to prove that it does.\n\nThe rule: Article 5(1) of the GDPR sets six principles: lawfulness, fairness, and transparency; purpose limitation; data minimization; accuracy; storage limitation; and integrity and confidentiality. Article 5(2) adds accountability: the controller is responsible for complying with those principles and must be able to demonstrate compliance. Some sources therefore count seven principles, while the blueprint counts the six in Article 5(1).\n\nApplied to Sun Bear: on the facts, it meets each of the six. It collects only what it needs, keeps the data accurate and secure, deletes it on schedule, and tells customers how it uses their data. But it has no policies, records, or other evidence, so when the Data Protection Commission asks it to show its compliance, it cannot. The gap is accountability, not any of the six principles. The fix is to document its practices, so that it can show a supervisory authority what it does and that it does it.\n\nSee [Principles of Processing](/isc/regulations-standards-and-frameworks#principles-of-processing) for the six principles and how accountability relates to them.",
       "followups": [
         "Is the controller or the processor responsible for accountability?",
         "What are the lawful bases for processing under Article 6?",
         "What does data protection by design mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00996.mcq-explain-choices": 1,
-    "MCQ-ISC-00996.mcq-concept": 2
+    "MCQ-ISC-00996.mcq-concept": 3
   }
 }

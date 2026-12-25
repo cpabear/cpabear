@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00364.mcq-concept.v2",
+      "id": "MCQ-REG-00364.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A building is placed in service when it is ready and available for its use. For Grizzly, that was the October 3 closing and move-in, not the July contract.\n\nWhen land and a building are bought together, the price is split, and only the building, $1,600,000, is depreciable.\n\nA nonresidential building is 39-year straight-line under the mid-month convention. So the correct table rate is October's: $1,600,000 × 0.535% = $8,560. The draft used July, $2,000,000, and 1.177%.\n\nSee [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
+      "text": "This question combines two checks from the review: tying an addition's placed-in-service date and cost to their sources, and depreciating a building correctly.\n\n**The date.** An asset is placed in service when it is ready and available for its specific use. For a building Grizzly is buying for its own use, that came with the October 3 closing and move-in, not with the July contract. The reviewer takes the date from the closing and occupancy records, not from the contract or the payment.\n\n**The basis.** When land and a building are bought together, the price is allocated between them, and only the building is depreciable. Grizzly's allocation puts $1,600,000 on the building.\n\n**The method.** A nonresidential building is 39-year straight-line property under the mid-month convention, so its first year gets half of the month placed in service plus the rest of the year.\n\n| Grizzly's building | Draft | Corrected |\n|---|---|---|\n| Placed in service | July | October |\n| Depreciable basis | $2,000,000 | $1,600,000 |\n| First-year table rate | 1.177% | 0.535% |\n| 2026 depreciation | $23,540 | $8,560 |\n\nThe corrected deduction is $1,600,000 × 0.535% = $8,560. See [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
       "followups": [
         "Where does the land's $400,000 go on the schedule?",
         "Would this building count in the 40% test?",
         "How is the October rate figured directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00364.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00364.mcq-explain-choices": 1,
-    "MCQ-REG-00364.mcq-concept": 2,
+    "MCQ-REG-00364.mcq-concept": 3,
     "MCQ-REG-00364.mcq-steps": 1
   }
 }

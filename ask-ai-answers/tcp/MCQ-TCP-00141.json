@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00141.mcq-concept.v2",
+      "id": "MCQ-TCP-00141.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A nonrecourse loan is generally not at risk. The exception is qualified nonrecourse financing: debt secured by real property used in the activity and borrowed from an unrelated commercial lender or a government, or guaranteed by one. A seller loan never qualifies.\n\nWhat passes the at-risk limit then meets the passive rules. A rental loss is passive, but active participation allows up to $25,000 against other income, reduced by 50% of MAGI over $100,000.\n\nSo Lennon's seller note adds nothing at risk. A bank loan on the same terms would. See [At-Risk Rules (IRC §465)](/tcp/passive-activity-and-at-risk-loss-limitations/#at-risk-rules-irc-465).",
+      "text": "This question combines two hurdles: the at-risk rules, where the source of a mortgage decides what is at risk, and the passive rules, where the $25,000 allowance applies.\n\n**At risk.** Nonrecourse debt is generally not at risk. The exception is qualified nonrecourse financing: nonrecourse debt secured by real property used in the activity and borrowed from an unrelated commercial lender (or a government, or guaranteed by one). A loan from the seller never qualifies. So Lennon's $285,000 seller note adds nothing, and Lennon has only the $15,000 of cash at risk.\n\n**Passive.** A rental is passive, but an owner who actively participates may deduct up to $25,000 of rental losses against nonpassive income, reduced by 50% of MAGI above $100,000. At $110,000 of MAGI, Lennon's allowance is $25,000 - 50% × $10,000 = $20,000.\n\n| Hurdle | Loss reaching it | Limit | Allowed | Suspended |\n|---|---:|---:|---:|---:|\n| At risk | $22,000 | $15,000 | $15,000 | $7,000 |\n| Passive, with the allowance | 15,000 | 20,000 | 15,000 | 0 |\n\nAll $15,000 that clears the at-risk limit offsets nonpassive income. The $7,000 is suspended under §465 and waits until Lennon's amount at risk increases. Had a bank made the same nonrecourse loan, all $22,000 would clear the at-risk limit and the $20,000 allowance would bind instead. See [At-Risk Rules (IRC §465)](/tcp/passive-activity-and-at-risk-loss-limitations/#at-risk-rules-irc-465).",
       "followups": [
         "How could Lennon increase the amount at risk?",
         "What if Lennon's MAGI were $140,000?",
         "What if the rental loss had been only $12,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00141.mcq-steps.v2",
+      "id": "MCQ-TCP-00141.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount at risk.** Only the $15,000 of cash. The $285,000 seller note does not count.\n2. **Apply the at-risk limit.** $22,000 - $15,000 = $7,000 is suspended.\n3. **Find the allowance.** The $25,000 allowance loses half of MAGI over $100,000: $25,000 - 50% × ($110,000 - $100,000) = $20,000.\n4. **Apply it.** The $15,000 that passed fits within it.\n\nThe answer is **$15,000; $7,000**.",
+      "text": "1. **Compute the amount at risk.** Cash: $15,000. The $285,000 seller note is nonrecourse and, coming from the seller, not qualified nonrecourse financing: $0. At risk: $15,000.\n2. **Apply the at-risk limit.** Allowed: $15,000. Suspended under §465: $22,000 - $15,000 = $7,000.\n3. **Compute the allowance.** MAGI over $100,000: $10,000. Reduction: 50% × $10,000 = $5,000. Allowance: $25,000 - $5,000 = $20,000.\n4. **Apply the passive rules to what cleared.** No passive income, so the $15,000 is a net passive loss from a rental Lennon actively participates in. The $20,000 allowance covers all of it.\n5. **Answer in the order asked.** Deductible against nonpassive income, then the at-risk suspension: $15,000; $7,000.\n\nOn the exam, when a stem says who made a nonrecourse real estate loan, test it for qualified nonrecourse financing before anything else.",
       "followups": [
         "How much is deductible at $150,000 of MAGI?",
         "What if Lennon had $5,000 of passive income?",
         "Would the at-risk limit bind if Lennon paid all cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00141.mcq-explain-choices": 1,
-    "MCQ-TCP-00141.mcq-concept": 2,
-    "MCQ-TCP-00141.mcq-steps": 2
+    "MCQ-TCP-00141.mcq-concept": 3,
+    "MCQ-TCP-00141.mcq-steps": 3
   }
 }

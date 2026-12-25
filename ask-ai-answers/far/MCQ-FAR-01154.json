@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01154.mcq-concept.v2",
+      "id": "MCQ-FAR-01154.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A finite-lived intangible is amortized over the shorter of its economic life and its legal life, usually straight-line. If the useful life estimate changes, spread the remaining carrying amount over the revised remaining life. This is a change in estimate, applied prospectively.\n\nBear now expects 14 years of benefits, but only 12 years of legal life remain, so 12 is the period.\n\nSee [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
+      "text": "The question tests the amortization period of a finite-lived intangible and what happens when the estimate of its useful life changes.\n\nThe idea: an intangible's cost is spread over the years it will help the company earn money. Two clocks limit that period. The economic clock is how long the asset will actually be useful; the legal clock is how long the law protects it. The company uses whichever runs out first. And because useful lives are estimates, they get revised, but a revision looks forward only.\n\nThe rule: a finite-lived intangible is amortized over the shorter of its economic life and its legal life, usually on a straight-line basis. If the company later concludes that the useful life is shorter or longer, it amortizes the remaining carrying amount over the revised remaining life. That is a change in estimate, applied prospectively.\n\nFor Bear, the original period was the 10-year useful life, shorter than the 15-year legal life, so amortization was $18,000 a year and the carrying amount was $126,000 at January 1, Year 4. Bear now expects 14 more years of benefits, but only 12 years of legal life remain, so the remaining period is 12 years. $126,000 ÷ 12 = $10,500 a year from Year 4.\n\nThe chapter covers this under [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
       "followups": [
         "How would a residual value change the amortization?",
         "What if the revision happened in the middle of Year 4?",
         "Are prior years' amortization amounts restated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01154.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01154.mcq-explain-choices": 1,
-    "MCQ-FAR-01154.mcq-concept": 2,
+    "MCQ-FAR-01154.mcq-concept": 3,
     "MCQ-FAR-01154.mcq-steps": 1
   }
 }

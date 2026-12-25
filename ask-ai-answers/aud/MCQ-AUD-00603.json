@@ -3,33 +3,33 @@
   "hash": "bc98a40ba64c",
   "answers": [
     {
-      "id": "MCQ-AUD-00603.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00603.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate the deviation rate and the misstatements separately. This is a dual-purpose test: one sample serves a test of controls (was the sale approved?) and a test of details (was it priced correctly?).\n\n**Evaluate the deviation rate and the misstatements separately.** This is the answer. Missing approvals give a rate of 3 ÷ 80 = 3.75%, compared with the tolerable deviation rate. The $2,400 is projected and compared with tolerable misstatement.\n\n**Combine them into one error rate.** A missing approval is a yes-or-no deviation and a pricing error is dollars. Adding them measures nothing.\n\n**Evaluate only the dollar misstatements.** This drops the control test. Without its deviation rate, the auditor cannot judge reliance on the approval control.\n\n**Evaluate only the deviations.** The pricing errors are evidence about dollar misstatement and must be projected too.",
+      "text": "The answer is to evaluate the deviation rate and the misstatements separately. Grizzly's auditor ran a dual-purpose test: one sample of 80 invoices serves a test of controls (was the sale approved by the credit manager?) and a test of details (was the invoice priced correctly?). Each half is evaluated with its own method.\n\n**Evaluate the deviation rate and the misstatements separately.** This is the answer. The 3 missing approvals give a sample deviation rate of 3 / 80 = 3.75%, which the auditor evaluates against the tolerable deviation rate to decide whether it can rely on the approval control. The $2,400 of pricing errors are dollar misstatements, which the auditor projects to the population and compares with tolerable misstatement.\n\n**Combine them into one error rate.** A missing approval is a yes/no deviation from a control, and a pricing error is an amount of dollars. They answer different questions, whether the control works and whether the balance is misstated, so adding them into one rate measures nothing. An invoice can lack approval and still be priced correctly, or carry an approval and still be mispriced.\n\n**Evaluate only the dollar misstatements.** This drops half of the test. The approval control was tested too, and the auditor needs its deviation rate to decide whether the control is operating effectively enough to rely on. Dollars do not matter more; they speak to a different question.\n\n**Evaluate only the deviations.** How the test began does not matter. The pricing errors are evidence about the dollar amount of misstatement, so they must be projected and evaluated as well.",
       "followups": [
         "How is the $2,400 compared with tolerable misstatement?",
         "What if an unapproved invoice was also mispriced?",
         "Why use one sample for both purposes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00603.mcq-concept.v2",
+      "id": "MCQ-AUD-00603.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "| Procedure | Sampling method | What it measures | Question answered |\n|---|---|---|---|\n| Test of controls | Attribute sampling | How often a control is not followed (yes/no) | Can the auditor rely on the control? |\n| Test of details | Variables sampling | Dollars of misstatement | Is the balance materially misstated? |\n\n**Attribute sampling** counts how often something happens. **Variables sampling** measures how much. One sample can do both, which saves pulling documents twice: a **dual-purpose test**. But the auditor still evaluates the rate and the dollars separately, against different limits.\n\nSo Grizzly's 3 missing approvals bear on reliance, and the $2,400 bears on whether the balance is misstated. See [Matching the Method to the Procedure](/aud/audit-sampling/audit-sampling-concepts#matching-the-method-to-the-procedure).",
+      "text": "This question tests how the sampling method must fit the objective of the procedure, and what happens when one sample serves two objectives.\n\n| Procedure | Sampling method | What it measures | Question answered |\n|---|---|---|---|\n| Test of controls | Attribute sampling | How often a control is not followed (yes/no) | Can the auditor rely on the control? |\n| Test of details | Variables sampling | Dollars of misstatement | Is the balance materially misstated? |\n\nAttribute sampling counts how often something happens: each invoice either shows the credit manager's approval or it does not. Variables sampling measures how much: each invoice is mispriced by some number of dollars, or not at all.\n\nA single sample can do both jobs, which saves pulling the same documents twice. That is a **dual-purpose test**. The rule is that the auditor still evaluates the deviation rate and the dollar misstatements separately, because a rate and an amount are judged against different yardsticks.\n\nFor Grizzly, the 3 unapproved invoices out of 80 give a deviation rate that the auditor compares with the tolerable deviation rate to decide on reliance. The $2,400 of pricing errors is projected to the population of invoices and compared with tolerable misstatement. That is why the answer is to evaluate the deviation rate and the misstatements separately. See [Matching the Method to the Procedure](/aud/audit-sampling/audit-sampling-concepts#matching-the-method-to-the-procedure).",
       "followups": [
         "What does a deviation rate get compared with?",
         "Is PPS sampling a kind of variables sampling?",
         "Which variables sampling methods does the book cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00603.mcq-explain-choices": 2,
-    "MCQ-AUD-00603.mcq-concept": 2,
+    "MCQ-AUD-00603.mcq-explain-choices": 3,
+    "MCQ-AUD-00603.mcq-concept": 3,
     "MCQ-AUD-00603.mcq-remember": 1
   }
 }

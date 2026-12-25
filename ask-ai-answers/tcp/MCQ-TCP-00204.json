@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00204.mcq-concept.v2",
+      "id": "MCQ-TCP-00204.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Inherited property takes a basis equal to its value at death. Outside community property, that step-up reaches only what is in the decedent's estate.\n\n| Spouses' ownership | Included in the first spouse's estate | Step-up |\n|---|---|---|\n| JTWROS or tenancy by the entirety | 50%, whoever paid | The decedent's half only |\n| Community property | 50% | Both halves |\n\nRobin and Quinn are not in a community property state. Half of the land is in Quinn's estate, whoever paid, and gets a new basis. Robin's own half was not inherited, so it keeps its original cost. With community property, Robin's basis would be the full $1,000,000. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
+      "text": "This question tests the basis step-up for spousal joint tenancy, and how it differs from community property.\n\nIn plain English, inherited property takes a new basis equal to its value at the date of death, which wipes out the built-in gain. But the step-up reaches only the part of the property included in the decedent's estate. For a married couple holding as joint tenants with right of survivorship, only half is in the first spouse's estate, so only that half gets the new basis. The survivor's own half was never inherited and keeps its old basis.\n\nThe rules from the chapter:\n\n| Spouses' ownership | Included in the first spouse's estate | Step-up |\n|---|---|---|\n| JTWROS or tenancy by the entirety | 50%, whoever paid | The decedent's half only |\n| Community property | 50% | Both halves |\n\n| Robin's basis after Quinn's death | Amount |\n|---|---:|\n| Quinn's half, stepped up to value at death ($1,000,000 × 50%) | $500,000 |\n| Robin's half, original cost ($400,000 × 50%) | 200,000 |\n| Robin's basis | $700,000 |\n\nRobin and Quinn live in a state that is not a community property state, so Robin's own half does not step up. The answer is $700,000. Had they held the land as community property, Robin's basis would be $1,000,000. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
       "followups": [
         "How is JTWROS between non-spouses included in the estate?",
         "What does tenancy by the entirety add for married couples?",
         "How much of the land is in Quinn's gross estate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00204.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00204.mcq-explain-choices": 1,
-    "MCQ-TCP-00204.mcq-concept": 2,
+    "MCQ-TCP-00204.mcq-concept": 3,
     "MCQ-TCP-00204.mcq-steps": 1
   }
 }

@@ -6,46 +6,47 @@
       "hash": "d5d287873804",
       "answers": [
         {
-          "id": "aud-going-concern.substantial-doubt-definition.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Put simply: over the coming year, bills will arrive, and it is **likely** that the business will not have the money to pay them on time.\n\nTwo words do the work. \"Probable\" means more than a worry; plenty of healthy companies could run into trouble, but here trouble is what you would expect. \"Aggregate\" means looking at everything together. One bad quarter, one lost customer, and one loan coming due may each be survivable. All three in the same year may not be.",
+          "id": "aud-going-concern.substantial-doubt-definition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Substantial doubt is a conclusion about cash and time: over the coming year, will the entity be able to pay what it owes, when it is due? Each part of the definition narrows that question.\n\n- **Conditions and events in the aggregate.** Everything is weighed together. A loss, a lost customer, and a maturing loan may each be manageable alone and unmanageable in the same six months.\n- **Probable.** Trouble must be likely, not only possible. Almost any company **could** fail. The definition is met when failing to pay is what the evidence says to expect.\n- **Unable to meet its obligations as they become due.** The test is about paying on time. A company can own more than it owes and still run out of cash, and a company with losses can have plenty of cash.\n- **Within the look-ahead period.** For management under U.S. GAAP, that is one year after the date the statements are issued (or available to be issued). A problem three years away does not count yet.\n\n**The order matters.** First ask whether conditions **raise** substantial doubt, before counting management's plans. Then ask whether those plans **alleviate** it.\n\nOn the exam, watch for definitions that change one word: \"possible\" for \"probable\", or \"will be liquidated\" for \"unable to meet its obligations\". Another trap treats losses or negative working capital as substantial doubt by themselves. They are conditions that feed the judgment.",
           "followups": [
-            "When does the look-ahead period end?",
-            "Do management's plans count in this test?",
-            "What kinds of conditions raise substantial doubt?"
+            "Which conditions usually raise substantial doubt?",
+            "When do management's plans remove the doubt?",
+            "How does the look-ahead period differ for an issuer's auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.substantial-doubt-definition.card-example.v1",
+          "id": "aud-going-concern.substantial-doubt-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is private. In the year after its statements are issued, it must pay $2,400,000 to employees and suppliers and repay a $900,000 loan, for a total of $3,300,000. It expects to have $2,500,000 to do it with.\n\nIt will probably come up $800,000 short, so substantial doubt is raised, and management's plans now matter.\n\nCompare Koala Co., which has the same bills and $3,600,000 to pay them. Its CEO worries that a large customer could leave. That is possible, but nothing suggests it is likely, so the definition is not met.",
+          "text": "Cub Co. is a nonissuer. Look at the year after its statements are available to be issued.\n\n1. **Obligations coming due.** $2,400,000 to employees and suppliers, plus a $900,000 loan: $2,400,000 + $900,000 = $3,300,000.\n2. **Cash it can expect.** $300,000 in the bank and $2,200,000 from customers: $300,000 + $2,200,000 = $2,500,000.\n3. **The gap.** $3,300,000 - $2,500,000 = $800,000.\n4. **How likely is it?** The figures follow recent results, so a shortfall is what the evidence points to. It is probable.\n\nSubstantial doubt is **raised**, and Cub's plans for the $800,000 now have to be evaluated.\n\n**Change one fact.** The loan is due three years from now. Cub needs only $2,400,000 in the period and expects $2,500,000. The margin of $100,000 is thin, and management should watch it, but failing to pay is no longer the likely outcome. The debt is the same size. What changed is whether it falls inside the period.",
           "followups": [
-            "What plans could close Cub's $800,000 gap?",
-            "What must Cub disclose?",
-            "What if Koala's customer had already given notice?"
+            "What plans could close an $800,000 gap?",
+            "What would Cub's notes have to describe?",
+            "How would the auditor test Cub's cash forecast?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.substantial-doubt-definition.card-matters.v1",
+          "id": "aud-going-concern.substantial-doubt-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "Statements prepared as usual assume that the company will be around to collect its receivables and use its equipment. A machine on the books at $500,000 may bring $80,000 at a forced sale. If the business is likely to fail, a supplier shipping goods on credit needs to know that the normal numbers rest on a shaky assumption.\n\nSetting the bar at \"probable\" protects the company as well. A warning can bring on the very failure it describes, as lenders pull back and customers leave. It should not be triggered by every risk a manager can imagine.",
+          "text": "Ordinary statements assume that the company will be around to use its equipment and collect from its customers. When that is unlikely, the numbers mean something different, and readers need to be told.\n\nSuppose Kodiak Co. shows equipment of $2,000,000 and debts of $1,500,000. A supplier sees more assets than debts and ships $200,000 of goods on credit.\n\n1. Kodiak will probably run out of cash in seven months. Management knew this and said nothing.\n2. It closes. The equipment, made for one purpose, brings $450,000 at a forced sale.\n3. The bank has first claim on the equipment and takes all of it. The supplier gets nothing back.\n\nThe equipment was correctly recorded for a business that would keep running. What misled the supplier was the missing warning that it might not.\n\nThe word \"probable\" protects people on the other side too. If every risk were called substantial doubt, a sound company with one worry could lose its credit because of its own notes. Suppliers would ask for cash, the bank would hesitate, and a problem that was only possible would become real.\n\nSo the definition is set to speak up when trouble is likely and to stay quiet when it is merely imaginable.",
           "followups": [
-            "What does the going concern assumption mean?",
-            "Who decides first whether doubt exists?",
-            "What does the auditor's report say when doubt remains?"
+            "Who evaluates going concern first?",
+            "What must the notes say when doubt remains?",
+            "What if a company has assets but no cash?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.substantial-doubt-definition.card-plain": 1,
-        "aud-going-concern.substantial-doubt-definition.card-example": 1,
-        "aud-going-concern.substantial-doubt-definition.card-matters": 1
+        "aud-going-concern.substantial-doubt-definition.card-example": 2,
+        "aud-going-concern.substantial-doubt-definition.card-matters": 2,
+        "aud-going-concern.substantial-doubt-definition.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "8f1cd335c983",
       "answers": [
         {
-          "id": "aud-going-concern.management-vs-auditor-role.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company checks itself first, and then the auditor checks the check. Management knows its cash, its loans, and its plans, so it has to work out whether it can get through the next year and tell readers what it found.\n\nThe auditor asks whether that conclusion fits the evidence and whether readers are told enough. It looks at what can be known up to the day it signs its report. If a sound company fails later for reasons no one could see, the auditor was not wrong. It made a judgment about evidence, not a forecast.",
+          "id": "aud-going-concern.management-vs-auditor-role.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management makes the evaluation, and the auditor evaluates it. The order cannot be reversed.\n\n**Management** has the information: the cash forecast, the loan agreements, the conversations with the bank. Under U.S. GAAP it must weigh conditions and events in the aggregate and decide whether they raise substantial doubt. If they do, it decides whether its plans alleviate the doubt. Then it writes the disclosures, because the statements are management's.\n\n**The auditor** asks two questions. Does the evidence support the conclusion about substantial doubt? Do the notes tell readers enough? For a nonissuer, the auditor considers going concern during risk assessment, evaluates management's evaluation, and stays alert for new conditions. For an issuer, the evaluation rests on procedures done for other audit objectives, so no procedure has to be designed solely to look for the problem.\n\n**Limits of the auditor's role:**\n\n- It does not predict the future. It judges the evidence available up to the report date.\n- It does not prepare management's evaluation. If there is none, the auditor asks for one.\n- A clean report is not a promise that the company will survive.\n\nOn the exam, a stem may describe a company that failed months after an unmodified opinion with no going concern language. That alone does not show a poor audit. The question is what the evidence showed when the report was dated.",
           "followups": [
-            "What if management never made an evaluation?",
-            "Does the auditor's role differ for a public company?",
-            "What must management disclose?"
+            "What if management's evaluation covers too short a period?",
+            "Which procedures bring going concern problems to light?",
+            "What happens when the notes are not adequate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.management-vs-auditor-role.card-example.v1",
+          "id": "aud-going-concern.management-vs-auditor-role.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private and has a loan due in seven months. Management prepares a cash forecast, concludes that there is no substantial doubt, and drafts a short note about the loan.\n\nThe auditor does not write its own forecast for Bear. It tests management's: are the sales figures in line with recent months? Is the loan payment included? It finds that the forecast assumes 25% sales growth, while sales have been falling. With flat sales, Bear cannot repay the loan.\n\nManagement has to rethink its evaluation and its note. The auditor then judges whether the new note says enough.",
+          "text": "Bear Co., a nonissuer, has a $1,000,000 loan due in seven months.\n\n**Management's part.**\n\n1. It prepares a forecast that shows $1,150,000 of cash on the due date.\n2. It concludes that no substantial doubt is raised and drafts a short note about the loan.\n\n**The auditor's part.**\n\n1. Honeycomb & Hollow LLP tests the forecast. It assumes that sales will grow by 25%, but they have fallen for three quarters.\n2. With flat sales, the auditor calculates that cash would be about $400,000, which is $1,000,000 - $400,000 = $600,000 short.\n3. It asks management to reconsider. Management revises its evaluation and its note, and the auditor judges whether the new note is adequate.\n\nThe auditor did not write the forecast or the note. It showed that the evidence did not support the first version.\n\n**Change one fact.** Sales had grown by 25% in each of the last three quarters, with signed orders for the next two. Now the assumption has support, and the auditor may accept management's conclusion. If a flood destroys the factory a year later, that does not make the judgment wrong.",
           "followups": [
-            "What if Bear refuses to change its conclusion?",
-            "How does the auditor test a forecast's assumptions?",
-            "What if Bear fails a year after a clean report?"
+            "What if Bear refused to revise its evaluation?",
+            "How else could the auditor test the sales forecast?",
+            "What must the revised note describe?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.management-vs-auditor-role.card-matters.v1",
+          "id": "aud-going-concern.management-vs-auditor-role.card-matters.v2",
           "preset": "card-matters",
-          "text": "When a company collapses soon after a clean report, the first question is, \"Where were the auditors?\" The answer depends on this division of work. If the evidence of trouble was in the file and the auditor accepted a rosy forecast, it failed creditors who lent on that report. If the trouble came out of nowhere, it did not.\n\nAn auditor who writes the evaluation for the client causes a different problem. No one is left to check it independently, and management can later say that the conclusion was never its own.",
+          "text": "Keeping the two roles apart means that someone independent looks at a conclusion that management may badly want to reach.\n\n**When the auditor accepts too much.** Suppose Polar Inc.'s CFO tells the auditor, \"The bank will renew, as always.\" The auditor writes that down as the evaluation. The bank had already sent a letter declining to renew, and the letter was in a file that the team had received. Creditors ship $800,000 of goods in the next four months and are never paid. The evidence was available before the report date, and nobody compared it with what the CFO said.\n\n**When the auditor does too much.** Suppose instead that the auditor of a small client feels sorry for a busy owner and prepares the going concern evaluation. Now the auditor is checking its own work. If the evaluation is too hopeful, no second pair of eyes will see it. And the owner, who signs the statements, may not understand the assumptions behind them.\n\nBoth cases end in the same place: only one party has really thought about the question, and readers believe that two have.\n\nThe limit on prediction matters as well. If auditors were judged by whether companies survived, they would add warnings to every report to protect themselves, and a warning that appears everywhere tells a reader nothing.",
           "followups": [
-            "Is a clean report a promise of survival?",
-            "What evidence does the auditor rely on?",
-            "When does the auditor consider going concern in the audit?"
+            "What evidence should the auditor compare with management's claims?",
+            "Does the auditor need written representations about going concern?",
+            "Up to what date does the auditor consider evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.management-vs-auditor-role.card-plain": 1,
-        "aud-going-concern.management-vs-auditor-role.card-example": 1,
-        "aud-going-concern.management-vs-auditor-role.card-matters": 1
+        "aud-going-concern.management-vs-auditor-role.card-example": 2,
+        "aud-going-concern.management-vs-auditor-role.card-matters": 2,
+        "aud-going-concern.management-vs-auditor-role.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "8c2fefd1ea98",
       "answers": [
         {
-          "id": "aud-going-concern.substantial-doubt-statement.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Imagine a friend who owes a large bill next month. If a relative has firmly agreed to pay it, your friend was in trouble but no longer is. You would tell someone about the bill and the rescue, but you would not say, \"I doubt they'll make it.\" If the rescue is only a hope, you would.\n\nThe notes work that way. The problem and the plans are described in both cases, because readers should see how close it was. The words \"substantial doubt\" appear only when, after counting the plans, the doubt is still there.",
+          "id": "aud-going-concern.substantial-doubt-statement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two steps decide the wording. Conditions may first **raise** substantial doubt. Then management's plans either **alleviate** it or do not. The notes always tell the story of the first step. They use the words \"substantial doubt\" as a present fact only if the second step fails.\n\n**In both cases the notes describe:**\n\n- the principal **conditions or events** that raised the doubt, before considering the plans;\n- **management's evaluation** of how significant they are; and\n- **management's plans**.\n\n**When the plans do not alleviate the doubt,** one thing is added: a statement that there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued). The plans are then described as ones **intended** to mitigate the conditions.\n\n**When they do alleviate it,** the statement is left out, because after the plans it would not be true.\n\n**Why disclose at all if the problem is solved?** Readers should see how close it was and what the rescue depends on.\n\nThere are two traps. One says that alleviated doubt needs no disclosure. The other says that the notes must state \"substantial doubt\" whenever conditions raise it. Leaving out required disclosure in either case is a departure from GAAP, and the auditor evaluates it.",
           "followups": [
-            "What makes a plan strong enough to alleviate doubt?",
+            "What makes it probable that a plan will work?",
             "What does the auditor's report say in each case?",
-            "What if the note leaves out the statement?"
+            "What opinion follows if the statement is missing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.substantial-doubt-statement.card-example.v2",
+          "id": "aud-going-concern.substantial-doubt-statement.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. owes $3,000,000 in six months, has $500,000 of cash, and plans to sell a warehouse.\n\nIf a signed $3,200,000 sale with financing will close next month, the doubt is alleviated. The notes describe the problem and plan but do not say there is substantial doubt. If the warehouse was just listed with no offers, the notes also state that substantial doubt exists.",
+          "text": "Koala Co. owes $3,000,000 in six months and has $500,000 of cash, so it is $3,000,000 - $500,000 = $2,500,000 short. Its plan is to sell a warehouse.\n\n**The plan is firm.** A buyer has signed a contract at $3,200,000, financing is approved, and there is no mortgage. After the sale, Koala will have $500,000 + $3,200,000 = $3,700,000 to pay the $3,000,000.\n\n- The doubt is alleviated.\n- The notes describe the loan, how serious it was, and the sale.\n- They do **not** state that substantial doubt exists.\n\n**The plan is a hope.** The warehouse was listed last week, and nobody has made an offer.\n\n- The doubt is not alleviated.\n- The notes describe the same three things **and** state that there is substantial doubt.\n\n**Change one fact.** The contract is signed, but the price is $2,000,000. Koala would have $500,000 + $2,000,000 = $2,500,000 against $3,000,000. The sale will happen and still is not enough. The doubt is not alleviated, so the statement goes in.",
           "followups": [
-            "What if the buyer backs out before the statements are issued?",
-            "How would the auditor check the sale contract?",
-            "Do the plans still need describing if they fail the test?"
+            "How would the auditor check the warehouse contract?",
+            "Does Koala's report need a going concern section here?",
+            "What if the buyer withdrew before the statements were issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.substantial-doubt-statement.card-matters.v1",
+          "id": "aud-going-concern.substantial-doubt-statement.card-matters.v2",
           "preset": "card-matters",
-          "text": "The phrase \"substantial doubt\" has consequences. Suppliers may demand cash, and some loan agreements treat it as a default. Printing it when a signed deal has already solved the problem could damage a company that is going to be fine.\n\nLeaving everything out would be just as unfair to readers. A lender should know that the company came within six months of running out of money and survived on the sale of one building, since the next squeeze may have no building left to sell. That is why the note appears in both cases, and the phrase in only one.",
+          "text": "The words \"substantial doubt\" set things in motion. A supplier may ask for cash, a customer may look for another source, and some loan agreements treat the words as a breach. So they have to appear when they are true and stay out when they are not.\n\n**Printed when it is not true.** Suppose Panda Industries has a signed five-year refinancing, and its note still says that substantial doubt exists, \"to be safe\". Two suppliers stop giving credit. Panda now needs $600,000 more cash each month to buy the same materials. The company had solved its problem, and its own note gave it a new one.\n\n**Left out altogether.** Suppose instead that Panda decides, \"It's solved, so there is nothing to say.\" A new lender reads statements that mention no difficulty. It never learns that Panda lost its largest customer and came within months of missing a $5,000,000 payment. The lender offers a second loan at the rate for a sound company. If the next year is bad, it carries a risk that it was never told about.\n\nThe two-part rule treats both groups fairly. Readers get the facts whenever there was a serious problem, and the alarming phrase appears only when the problem is still there.",
           "followups": [
-            "Which three things go in the note either way?",
-            "Is leaving out the note a departure from GAAP?",
-            "Does the auditor still act when doubt is alleviated?"
+            "Which plans count as firm enough?",
+            "Can the auditor draw attention to an alleviated doubt?",
+            "What if the note leaves out management's plans?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.substantial-doubt-statement.card-plain": 1,
-        "aud-going-concern.substantial-doubt-statement.card-example": 2,
-        "aud-going-concern.substantial-doubt-statement.card-matters": 1
+        "aud-going-concern.substantial-doubt-statement.card-example": 3,
+        "aud-going-concern.substantial-doubt-statement.card-matters": 2,
+        "aud-going-concern.substantial-doubt-statement.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "0036bea2fefd",
       "answers": [
         {
-          "id": "aud-going-concern.look-ahead-nonissuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Readers cannot use statements until they receive them. A bank that gets a company's December statements the following April wants to know whether the business will last through the *next* April, not whether it will make it to December, which is only eight months off.\n\nSo the clock starts when the statements go out, or are ready to go out, and runs for a full year from there. The later the statements are finished, the further ahead management has to look.",
+          "id": "aud-going-concern.look-ahead-nonissuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The period starts when readers get the statements, because that is when they begin to rely on them. A bank that receives December statements in April is deciding whether to lend from April on. An evaluation that ended the next December would give it only eight months of warning.\n\n**Issued or available to be issued.** Many private companies do not \"issue\" statements widely. Their period starts when the statements are available to be issued.\n\n**Where the rule comes from.** AU-C 570 tells the auditor to use the period that the financial reporting framework requires. U.S. GAAP (ASC 205-40) sets one year after that date. If a framework sets no period, AU-C 570 uses one year after the date the statements are issued or available to be issued.\n\n**The date moves.** A company that takes longer to finish its statements has to look further ahead. If the date slips by a month, so does the end of the period, and the evaluation may need updating.\n\n**The auditor's period matches management's.** If management stopped too soon, often twelve months from the balance sheet date, the auditor asks it to extend the evaluation.\n\nA tempting wrong answer on the exam is \"one year from the balance sheet date\". That is the limit for an issuer's **auditor** under PCAOB standards. To avoid it, check two things in the stem: is this a nonissuer, and when were the statements issued or available to be issued?",
           "followups": [
-            "What does the auditor do if management looked too short a distance?",
-            "What does \"available to be issued\" mean?",
-            "How is the period different for a public company's auditor?"
+            "What if management will not extend its evaluation?",
+            "Which period applies to a government?",
+            "What happens if a loan matures just after the period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-nonissuer.card-example.v1",
+          "id": "aud-going-concern.look-ahead-nonissuer.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private, with a December 31, Year 1, year-end. Its statements are available to be issued on April 10, Year 2, so the evaluation runs through **April 10, Year 3**.\n\nA $6,000,000 loan matures on February 28, Year 3, and Grizzly has no way to repay it yet. The date falls inside the window, so the loan counts.\n\nHad the controller looked twelve months from the balance sheet, to December 31, Year 2, the loan would have fallen two months outside, and the notes would have said nothing about it.",
+          "text": "Grizzly Inc. is a nonissuer with a December 31, Year 1, year-end. Its statements are available to be issued on April 10, Year 2. A $6,000,000 loan matures on February 28, Year 3, and Grizzly has no way to repay it yet.\n\n1. **Start:** April 10, Year 2.\n2. **Add one year:** April 10, Year 3.\n3. **Is the loan inside?** February 28, Year 3, comes before April 10, Year 3. Yes.\n4. **Result:** the loan counts. It is a condition that may raise substantial doubt, and management has to weigh its plans for it.\n\nCounting twelve months from the balance sheet date would have ended the period on December 31, Year 2, two months before the loan falls due. The evaluation would have missed it.\n\n**Change one fact.** The statements are available to be issued on February 15, Year 2. The period now ends on February 15, Year 3, and the loan falls due 13 days later. It is outside the period. The same loan and the same company, with a different finishing date, can give a different answer.",
           "followups": [
-            "What would the auditor ask the controller to do?",
-            "What if the loan matured in May of Year 3?",
-            "What plans could resolve the doubt about this loan?"
+            "What plans could deal with the $6,000,000 loan?",
+            "What would an issuer's auditor do with this loan?",
+            "What should the auditor ask if management stopped at December?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-nonissuer.card-matters.v1",
+          "id": "aud-going-concern.look-ahead-nonissuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "Counting from the balance sheet date is a natural habit, and it quietly shortens the warning. With statements finished in April, it leaves out the last three or four months, which may be exactly when a balloon payment falls due. A lender then renews the credit line without hearing of a problem management could see.\n\nIt can also be a convenient mistake. A company that knows about a February maturity may prefer to stop counting in December. When the auditor asks for the full year, the uncomfortable months come back into view.",
+          "text": "Starting from the wrong date takes away the last months of the warning, and those may be the months that matter.\n\nSuppose Bear Co., a nonissuer with a December 31 year-end, finishes its statements on May 1. Its controller evaluates going concern through December 31, \"twelve months, as always\". A $2,500,000 payment falls due the following March, and Bear has no means of making it.\n\n1. The evaluation finds no substantial doubt, because the payment is outside the months that it covered.\n2. The auditor accepts it without checking the end date. The notes say nothing.\n3. In June a supplier agrees to deliver $400,000 of materials with a year to pay.\n4. In March Bear defaults. The supplier is owed $400,000 and collects very little.\n\nThe correct period ran to May 1 of the next year, and the payment was well inside it. The supplier would have read about it before agreeing to anything.\n\nThe short period can also be a choice. A company that knows about the March payment has a reason to stop counting in December. An auditor who works out the end date first will notice, and \"Please extend this through May 1\" is a request that is hard to refuse without explaining why.",
           "followups": [
-            "What if management refuses to extend its evaluation?",
-            "Can a company shorten the period by issuing early?",
-            "Which period applies if the framework sets none?"
+            "What opinion follows if management refuses to extend?",
+            "Would a payment due in June have counted?",
+            "How does the auditor learn about payments coming due?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.look-ahead-nonissuer.card-plain": 1,
-        "aud-going-concern.look-ahead-nonissuer.card-example": 1,
-        "aud-going-concern.look-ahead-nonissuer.card-matters": 1
+        "aud-going-concern.look-ahead-nonissuer.card-example": 2,
+        "aud-going-concern.look-ahead-nonissuer.card-matters": 2,
+        "aud-going-concern.look-ahead-nonissuer.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "778fbf4e0bb0",
       "answers": [
         {
-          "id": "aud-going-concern.look-ahead-issuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A public company has two watchers with two different windows. The auditor, under PCAOB standards, looks no further than one year past the balance sheet date. The company's own managers, under GAAP, look one year past the day the statements come out, which is later.\n\nIt sounds odd, but the rules come from different rule makers. The auditor does not get to ignore the extra weeks, either. It still has to judge whether what management disclosed under its longer window is adequate.",
+          "id": "aud-going-concern.look-ahead-issuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For a public company, two periods apply at the same time, because two rule makers are involved.\n\n**The auditor's own evaluation (PCAOB AS 2415).** It covers a reasonable period, not to exceed one year beyond the date of the financial statements being audited. The clock starts at the **balance sheet date**. One year is the maximum.\n\n**Management's evaluation (U.S. GAAP).** It covers one year after the date the statements are **issued**. That is later, so management looks further ahead than the auditor does. This is true for issuers as well as nonissuers, because GAAP is the same for both.\n\n**What happens to the weeks in between?** The auditor's own conclusion about substantial doubt stops at its limit. But the auditor also evaluates whether management's disclosures are adequate, and those follow the longer GAAP period. A debt due in the gap may have to appear in the notes, and the auditor would question its absence.\n\n**How the auditor does the work.** The evaluation rests on procedures performed for other audit objectives. AS 2415 does not require procedures designed solely to find going concern problems.\n\nOn the exam, read **who** is doing the evaluating. \"Management of an issuer\" points to one year after issuance. \"The auditor of an issuer\" points to one year after the balance sheet date. A stem that gives the issue date for an issuer's auditor may be offering it as a distraction.",
           "followups": [
-            "Must an issuer's auditor evaluate management's disclosures too?",
-            "Does the PCAOB period have to be a full year?",
-            "What is the period for a nonissuer's auditor?"
+            "What period does a nonissuer's auditor use?",
+            "Where does the going concern paragraph go for an issuer?",
+            "Which ordinary procedures reveal going concern problems?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-issuer.card-example.v1",
+          "id": "aud-going-concern.look-ahead-issuer.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company with a December 31, Year 1, year-end. It issues its statements on February 25, Year 2.\n\n- The auditor's evaluation under PCAOB standards runs no later than **December 31, Year 2**.\n- Management's evaluation under GAAP runs through **February 25, Year 3**.\n\nPolar's $50,000,000 of bonds mature on January 15, Year 3. The date is past the auditor's own window but inside management's. So management has to weigh the bonds and disclose what GAAP requires, and the auditor evaluates whether that disclosure is adequate.",
+          "text": "Polar Inc. is an issuer with a December 31, Year 1, year-end. It issues its statements on February 25, Year 2. It has $50,000,000 of bonds that mature on January 15, Year 3.\n\n1. **The auditor's limit.** One year beyond December 31, Year 1, is December 31, Year 2.\n2. **Management's period.** One year after February 25, Year 2, is February 25, Year 3.\n3. **The bonds.** January 15, Year 3, is after the auditor's limit and before the end of management's period.\n\nSo management must weigh the bonds in its evaluation and disclose what GAAP requires. The auditor's own evaluation does not reach that date, but it still judges whether management's disclosure is adequate.\n\n**Change one fact.** The bonds mature on November 30, Year 2. That date falls inside both periods. The auditor now considers the maturity in its own evaluation. If substantial doubt remains after management's plans, the report includes an explanatory paragraph.",
           "followups": [
-            "Would the bonds count for the auditor if Polar were private?",
-            "What if management leaves the bonds out of the notes?",
-            "What if the bonds matured in November of Year 2?"
+            "What if Polar's notes do not mention the bonds?",
+            "What would the period be if Polar were a nonissuer?",
+            "What evidence would show that the bonds can be refinanced?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-issuer.card-matters.v1",
+          "id": "aud-going-concern.look-ahead-issuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "An auditor who applies the private company rule to a public client may add a going concern paragraph that PCAOB standards do not call for, and a stock price can fall sharply on those words. An auditor who tells management to use the shorter window causes the opposite harm: the notes miss a debt due in the last weeks of the GAAP period, and shareholders find out when it is too late to sell.\n\nKeeping the two windows apart lets each party do its own job, and lets the auditor question the notes even where its own evaluation has stopped.",
+          "text": "Mixing up the two periods can harm a company or its investors, depending on which way the mistake goes.\n\n**The auditor uses the longer period.** Suppose Polar Inc.'s auditor counts from the issue date and finds a loan that falls due 13 months after the balance sheet date. It adds an explanatory paragraph that its own standard did not call for. The share price falls by 30% in a day. Investors who sold at the bottom lost real money on a paragraph that should not have been there.\n\n**Management uses the shorter period.** Suppose instead that the auditor tells management, \"Look twelve months from the balance sheet date, like us.\" Management does so, and a $20,000,000 debt due in month 13 is left out of the evaluation and the notes. GAAP required it to be considered. Shareholders who bought in the spring learn of it in the autumn, when the company is trying to renegotiate and the shares have already fallen.\n\nAn auditor who keeps the two apart does something that sounds odd at first: it asks for a disclosure about a date that its own evaluation does not cover. That is right. Its evaluation has one limit, and the statements that it audits have to follow GAAP to the end of a longer one.",
           "followups": [
-            "What does an issuer's going concern paragraph look like?",
-            "Must the auditor design procedures just for going concern?",
-            "What counts as a \"reasonable period\"?"
+            "What does adequate disclosure include when doubt exists?",
+            "Why does GAAP count from the issue date?",
+            "What wording must an issuer's paragraph use?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.look-ahead-issuer.card-plain": 1,
-        "aud-going-concern.look-ahead-issuer.card-example": 1,
-        "aud-going-concern.look-ahead-issuer.card-matters": 1
+        "aud-going-concern.look-ahead-issuer.card-example": 2,
+        "aud-going-concern.look-ahead-issuer.card-matters": 2,
+        "aud-going-concern.look-ahead-issuer.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "7a319e1ff8bf",
       "answers": [
         {
-          "id": "aud-going-concern.look-ahead-government.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A city or a school district looks one year past its year-end, not one year past the day the report comes out. That gives it a fixed window that does not depend on how long the report takes.\n\nThere is a sensible addition. If officials **already know** about something bad coming soon after those twelve months, they cannot pretend not to. A big payment due six weeks past the line, with no money to meet it, has to be considered. They do not have to go hunting for later problems, only take account of the ones they know.",
+          "id": "aud-going-concern.look-ahead-government.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Governments follow the GASB rule, and it has two parts.\n\n**The fixed part.** Twelve months beyond the **financial statement date**. For a city with a June 30, Year 1, year-end, that is June 30, Year 2. It does not matter whether the report comes out in October or in March. The end date stays put.\n\n**The added part.** Information that is **already known** about conditions shortly after those twelve months. If officials know that a major grant ends six weeks past the line, they consider it. The word \"known\" limits this. Officials do not have to search for distant problems, but they may not ignore what is on their desks.\n\n**How it compares with the others:**\n\n- **Nonissuer, U.S. GAAP:** one year after the statements are issued or available to be issued.\n- **Issuer's auditor, PCAOB:** no more than one year beyond the balance sheet date, with no added part.\n- **Government, GASB:** twelve months from the financial statement date, **plus** what is already known shortly after.\n\nAU-C 570 looks to the period that the framework requires, so the auditor of a government uses the GASB period.\n\nOn the exam, watch for two mistakes. One applies the business rule and counts from the issue date. The other gives twelve months and leaves out the known conditions. If the stem mentions a letter or a law that takes effect a month or two after the period, it is testing the second part.",
           "followups": [
-            "How does this compare with a private company's period?",
-            "What could make a government unable to continue?",
-            "Which period applies to a public company's management?"
+            "What kinds of events threaten a government's finances?",
+            "What period does a company's management use?",
+            "What must be disclosed if doubt exists?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-government.card-example.v1",
+          "id": "aud-going-concern.look-ahead-government.card-example.v2",
           "preset": "card-example",
-          "text": "The City of Pine Hollow has a fiscal year ending June 30, Year 1. It finishes its statements in December. Its window runs to **June 30, Year 2**, wherever the finishing date falls.\n\nA state grant that covers a third of the city's budget ends on July 31, Year 2, one month past the window. The state has already told the city that it will not be renewed.\n\nBecause officials know this now and it comes shortly after the twelve months, the city includes it in its evaluation. A rumor about possible cuts three years from now would not be included.",
+          "text": "The City of Pine Hollow has a fiscal year that ends on June 30, Year 1. Its statements are finished on December 12, Year 1.\n\n1. **Start** at the financial statement date, June 30, Year 1.\n2. **Add twelve months:** June 30, Year 2. The December finishing date plays no part.\n3. **Look for known conditions shortly after.** A state grant of $9,000,000 a year, one third of the city's $27,000,000 budget, ends on July 31, Year 2. The state has already written that it will not be renewed.\n4. **Result.** July 31 is one month past the line, and the city knows about it. It goes into the evaluation.\n\n**Change one fact.** There is no letter. A newspaper has reported that the state \"may review\" its grants in a few years. Nothing is known, and it would not be shortly after the period. The city would not have to include it in this evaluation, though officials may well plan for it. A signed letter one month past the line counts, and a rumor years away does not.",
           "followups": [
-            "What would the city disclose about the grant?",
-            "When would this window end for a private company?",
+            "What would the period be for a private company here?",
+            "What plans could a city offer to replace the grant?",
             "What does the city's auditor evaluate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-government.card-matters.v2",
+          "id": "aud-going-concern.look-ahead-government.card-matters.v3",
           "preset": "card-matters",
-          "text": "People tend to assume that a government cannot run out of money, so few readers look for the warning. Bondholders, retirees owed pensions, and employees depend on cities and districts that sometimes do fail to pay.\n\nUsing the business rule here would give the wrong end date. Ignoring the \"already known\" part does more harm: a district could report no concern while its officials hold a letter saying that its main funding stops in month thirteen. Investors who bought its bonds would have a fair complaint that everyone in the building knew.",
+          "text": "Few readers expect a government to run out of money, so a warning in the statements may be the only one they get. The people who depend on it include bondholders, retirees, and employees.\n\nSuppose a school district's year ends on June 30, Year 1. In November its superintendent receives a letter: a county levy that pays 40% of the budget expires on August 31, Year 2, and will not be put to the voters again.\n\n1. The finance officer counts twelve months, stops at June 30, Year 2, and concludes that there is no concern.\n2. The statements are released in December and say nothing about the levy.\n3. In January investors buy $12,000,000 of the district's bonds.\n4. In September of Year 2, the money stops. The bonds lose much of their value, and the district lays off teachers in the middle of a term.\n\nThe finance officer had counted the months correctly and forgotten the second part of the rule. Everyone in the office knew about the letter, and the investors did not.\n\nUsing the business rule would have been wrong too, although it would have caught this case. It ties the end date to the day the report is finished. The government rule keeps the date fixed and relies on officials to be honest about what they already know.",
           "followups": [
-            "How does the period differ for a business under GAAP?",
-            "What is the period for a public company's auditor?",
-            "Does \"already known\" require extra procedures?"
+            "How soon is \"shortly after\" the twelve months?",
+            "What if the district had a firm plan to replace the levy?",
+            "What opinion follows if the district will not disclose this?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "aud-going-concern.look-ahead-government.card-plain": 1,
-        "aud-going-concern.look-ahead-government.card-example": 1,
-        "aud-going-concern.look-ahead-government.card-matters": 2
+        "aud-going-concern.look-ahead-government.card-example": 2,
+        "aud-going-concern.look-ahead-government.card-matters": 3,
+        "aud-going-concern.look-ahead-government.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "edf778c0ab6c",
       "answers": [
         {
-          "id": "aud-going-concern.look-ahead-dates.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both answers count one year. They differ only in where the counting starts. For a private company, begin with the day the statements were **issued**, September 20. For a public company's auditor, begin with the day the statements are **about**, June 30.\n\nSo find the starting point first, then add a year. The gap between the two answers is always the time the company took to get its statements out, which here is not quite three months.",
+          "id": "aud-going-concern.look-ahead-dates.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both answers add one year. The work is in choosing the date to start from.\n\n1. **Decide which kind of company it is.** Nonissuer or issuer?\n2. **Pick the starting date.** For a nonissuer under U.S. GAAP, use the date the statements were issued (or available to be issued). For the auditor of an issuer, use the balance sheet date.\n3. **Add one year.**\n\nOn these facts, that gives September 20, Year 2, and June 30, Year 2. The gap equals the time between the year-end and the issue date, a little under three months.\n\n**What each date means.** For the nonissuer, it is the end of a required period, and management's evaluation has to cover all of it. For the issuer's auditor, it is a **limit**: a reasonable period, not to exceed that date.\n\n**Whose period is it?** The card asks about the **auditor**. If the question had asked about the issuer's **management**, the answer would be September 20, Year 2, the same as for the nonissuer, because management follows GAAP in both cases.\n\n**Dates that are there to distract you.** Stems often include the date of the auditor's report, the date fieldwork ended, or the date a loan matures. The first two do not start the period in either rule. The maturity date is what you compare with the end date once you have it.",
           "followups": [
-            "What period does an issuer's management use?",
-            "What if the statements were never formally issued?",
-            "Can the issuer's period be shorter than a year?"
+            "What would the end date be for a government?",
+            "What if the issue date is delayed?",
+            "What if management's evaluation ends too early?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-dates.card-example.v1",
+          "id": "aud-going-concern.look-ahead-dates.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. and Polar Inc. both have a year ended September 30, Year 1, and both issue their statements on December 5, Year 1. Bear is private and Polar is public.\n\n- Bear's auditor looks through **December 5, Year 2**, a year after issuance.\n- Polar's auditor looks through **September 30, Year 2**, a year after the balance sheet date.\n\nEach company has a loan due on November 15, Year 2. Bear's falls inside its auditor's window. Polar's falls outside, although Polar's own management, using the GAAP period, still has to consider it.",
+          "text": "Bear Co. is a nonissuer, and Polar Inc. is an issuer. Both have a year ended September 30, Year 1, and both issue their statements on December 5, Year 1. Each has a loan due on November 15, Year 2.\n\n1. **Bear's auditor.** Start at December 5, Year 1. One year later is December 5, Year 2. The loan, due on November 15, falls **inside**.\n2. **Polar's auditor.** Start at September 30, Year 1. One year later is September 30, Year 2. The loan falls **outside**.\n3. **Polar's management.** It uses the GAAP period, which ends on December 5, Year 2. The loan falls **inside**, so management considers it, and the auditor judges whether the disclosure is adequate.\n\n**Change one fact.** The loans fall due on August 15, Year 2. That is before both end dates, so it is inside every period, and the difference between the two companies disappears. The choice of starting date matters only for events that fall between the two end dates, here October 1 to December 5, Year 2.",
           "followups": [
-            "What if Bear issued its statements a month later?",
-            "Would a loan due in August count for both?",
-            "What does Polar's auditor do about management's disclosure?"
+            "What if Bear issued its statements in October instead?",
+            "What must Polar disclose about its loan?",
+            "Does a loan inside the period prove substantial doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.look-ahead-dates.card-matters.v1",
+          "id": "aud-going-concern.look-ahead-dates.card-matters.v2",
           "preset": "card-matters",
-          "text": "A few weeks at the end of the window can decide whether a loan is counted. With the wrong starting point, a private company's auditor would stop at June 30 and miss a loan due in August, and the bank reading the report would see no sign of it.\n\nManagement sometimes makes the same slip in its own evaluation. The auditor who works out the correct end date first can see that the evaluation is too short and ask for the missing months, instead of accepting a forecast that ends just before the trouble begins.",
+          "text": "The end date decides which debts are looked at, and a debt that is not looked at is not disclosed.\n\nSuppose Kodiak Co., a nonissuer with a June 30 year-end, makes its statements available to be issued on October 25, Year 1. A loan of $1,800,000 matures on September 30, Year 2, and Kodiak cannot repay it.\n\n1. The audit senior uses the date from an issuer audit done the month before and stops at June 30, Year 2.\n2. The loan is three months past that date, so it is left out of the going concern work.\n3. The report carries no going concern section. A landlord reads it and signs a five-year lease that costs $250,000 to fit out.\n4. Kodiak closes in October of Year 2, and the landlord loses the $250,000.\n\nThe right date was October 25, Year 2. The loan was inside it by almost a month.\n\nThe error takes one minute to make and one minute to avoid. Writing the starting date and the end date at the top of the workpaper lets a reviewer check them at a glance. It also gives the auditor something firm to hold up against management's evaluation. If the company's forecast ends on June 30, the missing months stand out before anyone starts to argue about the numbers in it.",
           "followups": [
-            "What if management's evaluation ends too early?",
-            "Why does the GAAP period start at issuance?",
-            "Which date applies to a government?"
+            "What does the auditor request when a forecast is too short?",
+            "Why do the two rules start from different dates?",
+            "What plans could have saved Kodiak?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.look-ahead-dates.card-plain": 1,
-        "aud-going-concern.look-ahead-dates.card-example": 1,
-        "aud-going-concern.look-ahead-dates.card-matters": 1
+        "aud-going-concern.look-ahead-dates.card-example": 2,
+        "aud-going-concern.look-ahead-dates.card-matters": 2,
+        "aud-going-concern.look-ahead-dates.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "ba42a92e8141",
       "answers": [
         {
-          "id": "aud-going-concern.unwilling-management-evaluation.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor's job is to check management's thinking about whether the company will survive. If management will not do the thinking, there may be nothing to check. The auditor cannot say the statements are wrong, because it does not know. It can only say that it lacks the evidence to judge.\n\nThat \"I could not get the evidence\" problem is a scope limitation. It leads to \"fair, except for what this might affect\" or, when it could affect everything, to no opinion at all.",
+          "id": "aud-going-concern.unwilling-management-evaluation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor's work on going concern depends on management's evaluation. When management will not make one, or will not extend one that stops too early, the auditor may be left without evidence.\n\n**The steps.**\n\n1. Conditions or events have been identified, and there is no evaluation, or it covers less than the required period.\n2. The auditor **requests** that management make or extend it.\n3. Management declines.\n4. The auditor considers whether it can still obtain sufficient appropriate evidence.\n5. If it cannot, that is a **scope limitation**.\n\n**Which opinion?** It depends on how far the possible effects reach. If they are material but not pervasive, the opinion is **qualified**. If they are pervasive, the auditor **disclaims**. Going concern can affect nearly every line, so the second outcome is a real possibility.\n\n**Why not adverse?** An adverse opinion says that the statements are wrong. Here the auditor does not know whether they are. Nobody has shown that disclosure is missing or that the basis is improper. Lack of evidence and a known misstatement lead to different opinions.\n\n**Why doesn't the auditor do the evaluation?** It belongs to management. The auditor evaluates it and does not prepare it.\n\nA stem may instead say that management **did** evaluate, found substantial doubt, and refused to disclose it. That is a departure from GAAP, and the choice becomes qualified or adverse.",
           "followups": [
-            "Could the auditor prepare the evaluation itself?",
-            "Why is an adverse opinion wrong here?",
-            "What if management's evaluation is only too short?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-going-concern.unwilling-management-evaluation.card-example.v1",
-          "preset": "card-example",
-          "text": "Kodiak Co. is private. Its main supplier has cut off credit, and it has lost money for three years. The auditor asks management to evaluate going concern. The owner replies, \"We've been here forty years, we're not doing a study.\"\n\nThe auditor explains why it is needed and asks again. The answer is still no, and there is no forecast, no plan, and no other evidence about how Kodiak will pay its bills.\n\nIf Kodiak cannot continue, nearly every asset and liability would be affected, so the auditor judges the possible effects pervasive and issues a **disclaimer of opinion**.",
-          "followups": [
-            "When would a qualified opinion be enough?",
-            "Who else would the auditor tell about the refusal?",
-            "What evidence might have replaced the evaluation?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-going-concern.unwilling-management-evaluation.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A refusal often says more than the evaluation would have. The owner who will not put the forecast on paper may know what it would show. If the auditor let it pass and signed a clean opinion, the bank would take silence for good news and renew the loan.\n\nWriting the evaluation for the owner would be the wrong kindness. The auditor would then be checking its own work, and management could disown the result. The modified report puts the gap where the lender can see it, and gives the owner a strong reason to change their mind.",
-          "followups": [
-            "Can management still fix this before the report date?",
             "What period must the evaluation cover?",
-            "How is this different from inadequate disclosure?"
+            "What if management has other evidence to offer?",
+            "When does missing disclosure lead to an adverse opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-going-concern.unwilling-management-evaluation.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. is a nonissuer. Its main supplier has cut off credit, and it has lost money for three years.\n\n1. **Request.** Honeycomb & Hollow LLP asks management to evaluate going concern.\n2. **Response.** The owner says, \"We've been here forty years. We're not doing a study.\"\n3. **Second request.** The auditor explains that GAAP requires it. The answer is still no.\n4. **Other evidence.** There is no forecast, no loan commitment, and no plan. The auditor cannot tell how Kodiak will pay its bills.\n5. **Effect.** If Kodiak could not go on, almost every asset and liability would be affected. The possible effects are pervasive.\n6. **Opinion.** A **disclaimer**, because of a scope limitation.\n\n**Change one fact.** The owner agrees and hands over an evaluation, but it runs only six months. The auditor asks for the rest of the required period, and the owner provides it. Now there is something to evaluate, and there is no scope limitation. The conclusion might still be that substantial doubt exists. That would be a finding about Kodiak, to be disclosed in the notes and highlighted in the report.",
+          "followups": [
+            "What would make the possible effects not pervasive?",
+            "What would a full evaluation have to include?",
+            "Who else should hear about the refusal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-going-concern.unwilling-management-evaluation.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A refusal is information. An owner who will not put the forecast on paper may know what it would show. If the auditor lets the matter drop, the reader never learns that the question was asked.\n\nSuppose Grizzly Inc.'s management declines to evaluate going concern, and the auditor, under pressure from a deadline, signs an unmodified opinion with no mention of it.\n\n1. The bank takes the clean report as good news and renews a $3,000,000 credit line.\n2. Six months later Grizzly stops paying its suppliers. Its own staff had prepared a private cash schedule in the spring showing that this would happen.\n3. The bank recovers $1,200,000 of the $3,000,000 and loses $1,800,000.\n\nThe auditor did not have the evidence, and the report did not say so.\n\nThe rule does two useful things. It moves the gap to where the bank can see it: a qualified opinion or a disclaimer tells the reader that something could not be examined. And it gives management a strong reason to cooperate. Many lenders will not accept a disclaimer, so an owner who thought the evaluation was a waste of time may find an afternoon for it once the alternative is explained.\n\nIt also spares the auditor a bad compromise, which is writing the evaluation itself and then approving it.",
+          "followups": [
+            "Can management still make the evaluation before the report date?",
+            "How is a disclaimer worded differently from an adverse opinion?",
+            "Which conditions should prompt the request?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.unwilling-management-evaluation.card-plain": 1,
-        "aud-going-concern.unwilling-management-evaluation.card-example": 1,
-        "aud-going-concern.unwilling-management-evaluation.card-matters": 1
+        "aud-going-concern.unwilling-management-evaluation.card-example": 2,
+        "aud-going-concern.unwilling-management-evaluation.card-matters": 2,
+        "aud-going-concern.unwilling-management-evaluation.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "b88bce1918c2",
       "answers": [
         {
-          "id": "aud-going-concern.procedures-that-surface-doubt.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Money trouble leaves tracks all over a business, so auditors usually trip over it while doing their ordinary work. The ratios sag. A payment is missed in January. A loan agreement turns out to have a broken promise in it. The board spends an evening talking about cash. The lawyer mentions a claim the company could never pay. The rich relative who always helps out has not confirmed that they will do it again.\n\nThe skill is in noticing: each of these jobs was started for another reason, and each may hold a piece of the same story.",
+          "id": "aud-going-concern.procedures-that-surface-doubt.card-detail.v1",
+          "preset": "card-detail",
+          "text": "None of the six was invented for going concern. Each is done for another reason, and each shows a different part of the company's ability to pay.\n\n1. **Analytical procedures** show the trend: repeated losses, thinner margins, weaker liquidity ratios.\n2. **Review of subsequent events** shows what has happened since year-end, such as a lost customer or a missed January payment.\n3. **Review of debt agreements** shows defaults, broken covenants, and loans that mature soon. A broken covenant may let the lender demand payment early.\n4. **Reading minutes** shows what the board is worried about, sometimes before it reaches the accounts.\n5. **Inquiry of the entity's lawyers** shows claims that could end in a judgment too large to pay.\n6. **Confirmation of financial support** shows whether an owner, parent, or other party has really agreed to help.\n\n**Issuers and nonissuers.** For an issuer, AS 2415 bases the evaluation on procedures performed for other objectives, so the auditor does not design any solely to look for the problem. For a nonissuer, the auditor also considers going concern in risk assessment and evaluates management's evaluation.\n\n**Finding a sign is only the start.** The conditions are then weighed together, and management's plans after that.\n\nOn the exam, the odd one out may be a sound procedure that says nothing about paying debts, such as confirming that recorded inventory exists or testing payroll arithmetic.",
           "followups": [
-            "Does the auditor ever need special going concern procedures?",
-            "What does the auditor do once problems surface?",
-            "What are the warning signs in a debt agreement?"
+            "What conditions fall under other signs of financial difficulty?",
+            "What happens after these procedures raise doubt?",
+            "How does a covenant violation affect the balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.procedures-that-surface-doubt.card-example.v1",
+          "id": "aud-going-concern.procedures-that-surface-doubt.card-example.v2",
           "preset": "card-example",
-          "text": "No one on the Panda Industries audit set out to look for going concern problems. Then:\n\n- Analytical procedures show gross margin down from 30% to 18%.\n- Reading the bank loan agreement, a staff member finds that Panda must keep a minimum level of working capital, and it did not at year-end. The bank could demand repayment.\n- The February minutes record a debate over whether to delay payroll.\n\nThree team members each found one piece. Put together at the next team meeting, the pieces call for a full evaluation of whether Panda can pay its bills over the coming year.",
+          "text": "Nobody on the Panda Industries audit set out to look for going concern problems.\n\n1. **Analytical procedures.** Gross margin has dropped from 30% to 18%. On sales of $10,000,000, gross profit fell from $3,000,000 to $1,800,000, or by $1,200,000.\n2. **Debt agreement.** Panda must keep at least $1,000,000 of working capital. At year-end it had $650,000, so the covenant is broken, and the bank could demand its $4,000,000.\n3. **Minutes.** In February the board debated whether to pay salaries late.\n\nThree people each found one piece. At the next team meeting they put them together, and the picture calls for a full evaluation of whether Panda can pay its bills over the look-ahead period.\n\n**Change one fact.** In the debt file there is a letter in which the bank waives the violation and agrees not to call the loan for the next two years. The most urgent piece is gone. The falling margin and the payroll debate remain, so the team still has questions, but $4,000,000 is no longer about to fall due. The same procedure that raised the concern also found the fact that eased it.",
           "followups": [
-            "What would the auditor ask Panda's management for next?",
-            "Do these three facts prove substantial doubt?",
-            "What could Panda do about the broken loan covenant?"
+            "What should the auditor ask Panda's management next?",
+            "Which of the four groups does the broken covenant fit?",
+            "How would the auditor confirm the bank's waiver?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.procedures-that-surface-doubt.card-matters.v1",
+          "id": "aud-going-concern.procedures-that-surface-doubt.card-matters.v2",
           "preset": "card-matters",
-          "text": "The clues are easy to file away separately. The person testing debt notes a covenant violation, the person reading minutes notes a payroll discussion, and each marks the step complete. If no one puts them together, the report goes out with no warning, and employees and suppliers learn the truth when the checks bounce.\n\nReviewing debt agreements deserves special care, because one broken covenant can turn a loan due in ten years into one due tomorrow. A balance sheet that still shows it as long-term debt looks far safer than the company is.",
+          "text": "The clues to a failing business are often in the audit file already. They get lost because each one belongs to a different section.\n\nSuppose Koala Co. is audited by a team of four.\n\n- One person sees that a large customer stopped ordering in January, and marks \"subsequent events\" as complete.\n- Another reads that a $2,000,000 loan matures in September, and marks \"debt\" as complete.\n- A third asks the lawyer about a claim for $1,500,000 that Koala will probably lose, and records it under \"litigation\".\n\nEach step was done well. No one laid the three side by side: less money coming in, and $2,000,000 + $1,500,000 = $3,500,000 going out in the same year. Koala has $700,000 in the bank. The report goes out with no warning, 60 employees learn of the trouble when a payday is missed, and suppliers are left with unpaid invoices.\n\nKnowing the list of procedures helps because it tells a team where to look for the pieces. A fifteen-minute meeting before the report is dated, with one question for each person (\"Did you see anything that bears on paying the bills?\"), is often enough to bring them together.",
           "followups": [
-            "How do subsequent events reveal going concern problems?",
-            "Why ask the entity's lawyers?",
-            "What does confirming financial support involve?"
+            "What would support from an owner need to show?",
+            "When is all this evidence evaluated together?",
+            "What must Koala disclose about these conditions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.procedures-that-surface-doubt.card-plain": 1,
-        "aud-going-concern.procedures-that-surface-doubt.card-example": 1,
-        "aud-going-concern.procedures-that-surface-doubt.card-matters": 1
+        "aud-going-concern.procedures-that-surface-doubt.card-example": 2,
+        "aud-going-concern.procedures-that-surface-doubt.card-matters": 2,
+        "aud-going-concern.procedures-that-surface-doubt.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "27907de85631",
       "answers": [
         {
-          "id": "aud-going-concern.groups-of-conditions.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Businesses get into danger in four broad ways. They have been **losing** for a while. They are **already short** of money, and lenders and suppliers have noticed. Something **inside** has gone wrong, such as a strike or a bet on a single project. Or something **outside** has hit them, such as losing the customer or the patent the business was built on.\n\nSorting trouble like this helps an auditor search. Someone who looks only at the losses will miss a profitable company about to lose the one license it needs.",
+          "id": "aud-going-concern.groups-of-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four groups answer four different questions about a business.\n\n1. **Negative trends: has it been getting worse?** Recurring operating losses, working capital deficiencies, negative cash flows from operations, and poor key ratios. These come from the accounts.\n2. **Other signs of financial difficulty: is it already short of money?** Loan defaults, dividends in arrears, suppliers refusing usual credit, a need to restructure debt or sell major assets. Here other people have begun to react.\n3. **Internal matters: has something inside gone wrong?** Work stoppages, dependence on one project, long-term commitments that lose money, a need to overhaul operations.\n4. **External matters: has something outside hit it?** Lawsuits or new laws that threaten operations, loss of a key franchise, license, patent, customer, or supplier, or a disaster without enough insurance.\n\n**How to tell groups 1 and 2 apart.** A trend is a pattern in the results. A sign of difficulty is an event with a lender, supplier, or shareholder.\n\n**How to tell groups 3 and 4 apart.** Ask where the cause sits. A strike by the company's own workers is internal. A supplier that goes out of business is external.\n\nNo group, and no single condition, settles the matter. The exam may ask which listed item raises doubt and mix in healthy events, such as paying a loan early, issuing shares, or buying new equipment for growth.",
           "followups": [
-            "Does any one of these prove substantial doubt?",
-            "Where does a lawsuit fit?",
-            "Which procedures reveal each group?"
+            "How are these conditions weighed together?",
+            "Which procedures would reveal an external matter?",
+            "Can a profitable company face substantial doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.groups-of-conditions.card-example.v1",
+          "id": "aud-going-concern.groups-of-conditions.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. makes one product, a camp stove. It has lost money for two years (a **negative trend**). In November, its steel supplier stopped selling to it on credit (**another sign of financial difficulty**). In January, a retailer that bought 60% of its stoves switched to a rival (an **external matter**).\n\nThe auditor finds nothing in the internal group: no strikes, and the factory runs normally.\n\nThree groups are touched, and they feed each other. Losses made the supplier nervous, paying cash for steel drained the bank account, and now the main source of cash is gone. That calls for a hard look at the year ahead.",
+          "text": "Grizzly Inc. makes one product, a camp stove. Sort what the auditor learned.\n\n1. **It has lost money for two years.** A pattern in the results: **negative trend**.\n2. **In November, its steel supplier stopped selling on credit.** Someone outside has lost confidence in its ability to pay: **other sign of financial difficulty**.\n3. **It depends entirely on the camp stove.** A feature of the business itself: **internal matter**.\n4. **In January, a retailer that bought 60% of its stoves left.** A principal customer is gone: **external matter**.\n\nThey feed one another. Losses worried the supplier, paying cash for steel drained the bank account, and with one product there is nothing to replace the lost sales. If sales were $5,000,000, then 60% × $5,000,000 = $3,000,000 is missing from next year.\n\n**Change one fact.** The retailer signed a new three-year contract and did not leave. Three conditions remain, but the largest source of cash is secure. The auditor would still weigh them together and might conclude that failure to pay is possible and not probable.",
           "followups": [
-            "What plans might management offer here?",
-            "Is depending on one product an internal matter?",
-            "When did the lost retailer become a subsequent event?"
+            "What plans might Grizzly's management offer?",
+            "Is losing trade credit a serious sign?",
+            "How would the auditor learn about the retailer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.groups-of-conditions.card-matters.v1",
+          "id": "aud-going-concern.groups-of-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "Losses are the sign everyone looks for, and the income statement shows them. The other three groups can be invisible there. A company can report its best year ever while its only franchise agreement expires in June, or while an uninsured fire has just closed its plant.\n\nAn auditor who stops at \"it's profitable\" would give no warning to a landlord about to sign a ten-year lease with that company. Going through all four groups forces the questions that good earnings discourage.",
+          "text": "Losses are the sign everyone looks for, because the income statement shows them. A list with four groups makes the auditor look at the dangers that good results hide.\n\nSuppose Sloth Bear Co. runs resorts and has just had its best year, with profit of $2,000,000. The auditor writes, \"Profitable, no going concern indicators,\" and stops.\n\n1. Its main resort operates under a license from the state, and the license ends in June. The state has announced that it will give the site to someone else.\n2. That resort earns $2,600,000 a year, so without it Sloth Bear loses $2,600,000 - $2,000,000 = $600,000.\n3. A contractor, seeing record profits and a report with no warning, agrees to renovate a hotel for $900,000, payable at the end of the year.\n4. By December there is no money, and the contractor is owed the full amount.\n\nNothing in the income statement was wrong. The problem was an **external matter**, and the auditor never asked about that group.\n\nGoing through all four takes a short discussion. Has it been losing? Is it already short? Is something wrong inside? Has something changed outside? A company can answer no to the first three and still be in serious trouble because of the fourth.",
           "followups": [
-            "Can a profitable company have substantial doubt?",
-            "Why is losing trade credit such a strong sign?",
-            "How do conditions combine in the evaluation?"
+            "Which other external matters can end a business?",
+            "Is a strike an internal or external matter?",
+            "What would the notes say about the lost license?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.groups-of-conditions.card-plain": 1,
-        "aud-going-concern.groups-of-conditions.card-example": 1,
-        "aud-going-concern.groups-of-conditions.card-matters": 1
+        "aud-going-concern.groups-of-conditions.card-example": 2,
+        "aud-going-concern.groups-of-conditions.card-matters": 2,
+        "aud-going-concern.groups-of-conditions.card-detail": 1
       }
     },
     {
@@ -476,37 +486,37 @@
       "hash": "c1c91c29d0d3",
       "answers": [
         {
-          "id": "aud-going-concern.conditions-in-the-aggregate.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One missed payment does not mean a family is going under. It matters why it was missed, what is in the bank, and what else is going on. The same payment, missed by someone who has lost a job and has a stack of other bills, means something quite different.\n\nSo the auditor takes a default as a reason to look harder, not as the answer. It gathers everything that points to trouble and everything that points away, weighs them together, and then asks what management plans to do.",
+          "id": "aud-going-concern.conditions-in-the-aggregate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A default is a serious sign, and it still answers only one question: did the company miss a term of its loan? Substantial doubt asks a larger one: is it probable that the company will be unable to meet its obligations over the look-ahead period?\n\n**Between the two lie three more questions.**\n\n1. **Why did it happen?** A clerical slip, a covenant missed by a small margin, and an empty bank account are all defaults.\n2. **What else is going on?** The auditor weighs all conditions and events **in the aggregate**. That includes facts that point away from trouble, such as strong cash flow or a waiver from the lender.\n3. **What will management do about it?** If the conditions together raise substantial doubt, management's plans are evaluated next.\n\n**The rule works in both directions.** One bad sign does not prove substantial doubt. Several modest signs, none alarming alone, can add up to it. An auditor who clears each one separately has not done the evaluation.\n\n**Nor can the default be ignored.** The auditor still looks at its consequences, including whether the lender can demand early payment, and at any disclosure it calls for.\n\nOn the exam, distrust \"automatically\", \"always\", and \"must conclude\". The default usually appears with other facts, and the right answer either weighs them together or says that a further evaluation is needed.",
           "followups": [
-            "What happens after conditions raise doubt?",
-            "Why might a lender waive a default?",
-            "Which conditions most often appear together?"
+            "Which conditions often appear with a default?",
+            "What if the bank waives the default?",
+            "When do management's plans alleviate the doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.conditions-in-the-aggregate.card-example.v1",
+          "id": "aud-going-concern.conditions-in-the-aggregate.card-example.v2",
           "preset": "card-example",
-          "text": "Two private companies each missed a December 1 loan payment.\n\n**Koala Co.** had $5,000,000 in the bank and steady profits. Its treasurer had entered the wrong account number. It paid within the week, and the bank waived the default. No substantial doubt.\n\n**Cub Co.** missed the payment because it had no cash. It has lost money for three years, and its largest customer left in the fall. Taken together, these conditions raise substantial doubt, so the auditor goes on to management's plans.\n\nThe default is the same in both files. Everything around it is different.",
+          "text": "Two nonissuers each missed a $200,000 loan payment on December 1.\n\n**Koala Co.**\n\n1. *Why?* Its treasurer typed the wrong account number.\n2. *What else?* It has $5,000,000 in the bank and steady profits. It paid within the week, and the bank waived the default in writing.\n3. *Together:* nothing suggests that it will be unable to pay. **No substantial doubt.**\n\n**Cub Co.**\n\n1. *Why?* It had $35,000 in the bank.\n2. *What else?* Three years of losses, and its largest customer left in the fall.\n3. *Together:* it is probable that Cub will be unable to meet its obligations. **Substantial doubt is raised**, and the auditor goes on to management's plans.\n\nThe default is the same in both files. Everything around it is different.\n\n**Change one fact.** Koala's bank does not waive the default and demands the whole loan of $9,000,000 at once. Now a careless mistake has produced a payment that $5,000,000 of cash cannot cover. Koala is still profitable, but it needs $9,000,000 - $5,000,000 = $4,000,000 quickly. The auditor would evaluate that seriously.",
           "followups": [
-            "What evidence supports the bank's waiver for Koala?",
-            "What plan could alleviate Cub's doubt?",
-            "Must Koala disclose the default anyway?"
+            "What plan could alleviate the doubt at Cub?",
+            "How would the auditor check the bank's waiver?",
+            "Do the notes still mention a waived default?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.conditions-in-the-aggregate.card-matters.v2",
+          "id": "aud-going-concern.conditions-in-the-aggregate.card-matters.v3",
           "preset": "card-matters",
-          "text": "Treating a default as automatic would put a frightening label on companies with a clerical slip or a short-lived dispute, and suppliers who read \"substantial doubt\" could cause the failure themselves by refusing to ship.\n\nTreating each condition as harmless by itself fails in the other direction, and it is how real collapses are missed. A loss can be explained, a lost customer replaced, a loan extended. If the auditor clears them one at a time, no single one sets off the alarm, and creditors are never told that all three are due in the same year.",
+          "text": "Judging one condition at a time goes wrong in both directions, and different people pay for each mistake.\n\n**One sign treated as proof.** Suppose Bear Co. breaks a loan covenant by $10,000 because a customer paid two days late. Its auditor insists on substantial doubt, and the notes say so. Two suppliers cut Bear's credit, which costs it $500,000 of cash that it had been counting on. A sound company now has a real problem, created by the label.\n\n**Each sign explained away.** Suppose Polar Inc.'s auditor lists three conditions and clears them one by one. \"The loss is due to a one-time cost.\" \"The lost customer may be replaced.\" \"The bank usually extends the loan.\" Each remark is fair. But the loss, the customer, and the loan all fall in the same nine months, and together they leave Polar $2,400,000 short. The report says nothing, and trade creditors keep shipping until the day it closes.\n\nThe second mistake is harder to notice, because every note in the file looks reasonable. The cure is one more step after the separate ones: add up what the company must pay and what it can expect to receive, with all the conditions happening at once. If the answer is a large gap, it does not matter that each part of it had an excuse.",
           "followups": [
-            "Who evaluates the conditions first?",
-            "What kinds of conditions raise substantial doubt?",
-            "When do management's plans remove the doubt?"
+            "How does a cash forecast bring conditions together?",
+            "What should the auditor do when plans depend on forecasts?",
+            "Which four groups do these conditions fall into?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -514,8 +524,9 @@
       ],
       "versions": {
         "aud-going-concern.conditions-in-the-aggregate.card-plain": 1,
-        "aud-going-concern.conditions-in-the-aggregate.card-example": 1,
-        "aud-going-concern.conditions-in-the-aggregate.card-matters": 2
+        "aud-going-concern.conditions-in-the-aggregate.card-example": 2,
+        "aud-going-concern.conditions-in-the-aggregate.card-matters": 3,
+        "aud-going-concern.conditions-in-the-aggregate.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "bc623a1c4427",
       "answers": [
         {
-          "id": "aud-going-concern.plans-alleviate-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A rescue plan has to pass two questions: **will it really happen, and will it be enough?** A lifeboat that is still on order does not help, and neither does one with room for half the passengers.\n\n\"Probable\" applies to both, so hopes and maybes do not count. There is also a deadline. Money that arrives after the bills are due, beyond the period being evaluated, does not solve the problem.",
+          "id": "aud-going-concern.plans-alleviate-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two parts ask different things. The first asks, \"Will it happen?\" The second asks, \"Will it be enough, and in time?\"\n\n**Part 1: probable that the plan will be effectively implemented.** The evidence is about action. Is there a signed contract, a lender's commitment, an investor who is bound? A plan that depends on someone who has not agreed usually fails here, however sincere management is.\n\n**Part 2: probable that it will mitigate the conditions.** The evidence is about size and timing. How large is the shortfall, how much will the plan bring in after costs and debts, and when will the money arrive? Cash that comes after the look-ahead period does not help.\n\n**Both must be met.** A certain plan that covers a third of the gap fails. So does a generous plan that nobody has agreed to.\n\n**\"Probable\" is the bar in each part.** It is the same word used to define substantial doubt. Hopes, intentions, and \"exploring strategic alternatives\" do not reach it.\n\n**What the auditor adds.** If a plan rests on a forecast, the auditor evaluates its significant assumptions. The auditor also obtains written representations about the plans and their feasibility. Those support other evidence and cannot take its place.\n\nOn the exam, find which part fails. A stem that says \"no buyer has been identified\" is testing part 1. One that gives a signed contract with a price below the shortfall is testing part 2.",
           "followups": [
-            "What evidence shows that a plan will be carried out?",
-            "What if two plans work only together?",
-            "What do the notes say if the plans pass?"
+            "What does the auditor examine in a plan to cut spending?",
+            "What do the notes say if the plans succeed?",
+            "Does support from a parent have to pass this test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.plans-alleviate-test.card-example.v1",
+          "id": "aud-going-concern.plans-alleviate-test.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. will probably be $2,000,000 short over the coming year. Management offers two plans.\n\n**Sell the truck fleet.** A buyer has signed a contract to pay $700,000 next month. This will very likely happen, but it leaves $2,000,000 - $700,000 = $1,300,000 still missing. It fails the second part.\n\n**Issue $5,000,000 of new shares.** That would be more than enough, but no investor has been found. It fails the first part.\n\nTogether they do no better, since only the $700,000 is likely to arrive. Substantial doubt remains.",
+          "text": "Grizzly Inc. will probably be $2,000,000 short over the look-ahead period. Management offers two plans.\n\n**Sell the truck fleet.** A buyer has signed a contract to pay $700,000 next month.\n\n1. *Will it happen?* Probably, yes.\n2. *Is it enough?* $2,000,000 - $700,000 = $1,300,000 is still missing. No.\n\n**Issue $5,000,000 of new shares.**\n\n1. *Will it happen?* No investor has been found. No.\n2. *Is it enough?* It would be, but part 1 has already failed.\n\n**Both together.** Only the $700,000 is likely to arrive, so the gap remains $1,300,000. **Substantial doubt is not alleviated.**\n\n**Change one fact.** One investor signs a binding agreement to buy $1,500,000 of shares within 60 days and shows that the cash is available. Now two plans pass part 1, and together they bring $700,000 + $1,500,000 = $2,200,000. That covers the $2,000,000 with $200,000 to spare, and in time. The plans can alleviate the doubt. Neither would have been enough alone, which is why the auditor adds up the plans that are likely to happen before judging part 2.",
           "followups": [
-            "What if an investor committed $1,500,000?",
-            "What must Grizzly's notes now say?",
-            "How would the auditor check the truck contract?"
+            "How would the auditor check the investor's agreement?",
+            "What would Grizzly's notes say after the agreement?",
+            "What if the investor's money came in 18 months?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.plans-alleviate-test.card-matters.v1",
+          "id": "aud-going-concern.plans-alleviate-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every struggling company has a plan, and the people presenting it usually believe in it. Without a firm test, belief would be enough: the auditor hears a confident story about new investors, drops the warning, and suppliers go on shipping to a business that runs out of cash in August.\n\nSplitting the test in two shows what to ask for. A signed contract answers the first question, and a cash forecast answers the second. A plan with one and not the other is where auditors are most easily talked round.",
+          "text": "Every company in trouble has a plan, and the people who present it usually believe in it. The test keeps the auditor's attention on evidence and away from confidence.\n\nSuppose Cub Co. needs $1,000,000 by August. Its CEO describes talks with \"three very interested investors\". The auditor is impressed and concludes that the doubt is alleviated. The report has no going concern section, and the notes do not say that substantial doubt exists.\n\n1. A food supplier reads the statements and raises Cub's credit limit from $100,000 to $350,000.\n2. By July, none of the three investors has signed anything.\n3. In August Cub closes. The supplier is owed $350,000. Without the reassurance it would have been owed at most $100,000, so the missing warning cost it up to $250,000.\n\nOne request would have settled the matter in the spring: \"Please show me what they have signed.\"\n\nThe second half of the test guards against a subtler mistake. A real, signed deal feels like the end of the problem, and an auditor may stop there. If Cub had sold a van for $40,000, the contract would have been perfect, and the company would still have been $1,000,000 - $40,000 = $960,000 short. Real is not the same as sufficient.",
           "followups": [
-            "How does the auditor test the forecast behind a plan?",
-            "Do management's representations satisfy the test?",
-            "What happens to the report if the plans fail?"
+            "What evidence shows that investors are committed?",
+            "Can management's written representations settle the question?",
+            "What happens to the report when the plans fail?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.plans-alleviate-test.card-plain": 1,
-        "aud-going-concern.plans-alleviate-test.card-example": 1,
-        "aud-going-concern.plans-alleviate-test.card-matters": 1
+        "aud-going-concern.plans-alleviate-test.card-example": 2,
+        "aud-going-concern.plans-alleviate-test.card-matters": 2,
+        "aud-going-concern.plans-alleviate-test.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "617591b442d1",
       "answers": [
         {
-          "id": "aud-going-concern.asset-sale-plan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"We'll just sell the building\" sounds easy until you ask three things. Does anyone want to buy it? Are we allowed to sell it? And after paying off whatever is owed on it, will there be enough left?\n\nA plan can stumble on any of them. Specialized machinery may have no buyers. A lender may hold a claim on the property and have to agree. And a sale made in a hurry often brings less than the owner expects, sometimes after the money was needed.",
+          "id": "aud-going-concern.asset-sale-plan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each question can end the plan, so the auditor needs a good answer to all three.\n\n1. **Are the assets marketable?** Is there someone who wants to buy them, within the time available? An office building in a busy city may sell quickly. A machine built for one company's product may never sell. Offers, contracts, and recent sales of similar assets are evidence. The price that management hopes for is not.\n2. **Are there restrictions on selling?** The assets may be pledged on a loan, or a loan agreement may forbid the sale of major assets without the lender's consent. The auditor reads the agreements to find out.\n3. **Will the proceeds be enough?** What counts is the cash that reaches the company, after paying off any debt on the asset and the costs of selling it. Compare that with the shortfall, not the asset's book value.\n\n**How they connect with the two-part test.** The first two questions show whether the plan is likely to be **implemented**. The third shows whether it will **mitigate** the conditions.\n\nOne more question sits behind them: can the business still operate afterward? A plan that sells the factory to pay this year's bills may leave nothing to earn next year's.\n\nOn the exam, look for a stem that gives a market value and mentions a mortgage in passing. The proceeds are the value less the mortgage, and that is often what falls short.",
           "followups": [
-            "What evidence shows an asset is marketable?",
-            "Can the business still run without the asset?",
-            "Is a signed sale contract enough to alleviate doubt?"
+            "What counts as evidence that a sale will close?",
+            "How does the auditor find out that an asset is pledged?",
+            "What does the auditor examine in a borrowing plan?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.asset-sale-plan.card-example.v1",
+          "id": "aud-going-concern.asset-sale-plan.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. needs $2,500,000 within the year and plans to sell its headquarters, which was just appraised at $4,000,000.\n\n- **Marketable?** Yes. Two buyers have made offers near the appraisal.\n- **Restrictions?** The bank holds a mortgage, and $2,000,000 of the price must go to pay it off. The bank agrees to the sale on that condition.\n- **Enough?** $4,000,000 - $2,000,000 = $2,000,000, which is $500,000 less than Bear needs.\n\nThe first two questions go well and the third does not. The sale by itself does not alleviate the doubt.",
+          "text": "Bear Co. needs $2,500,000 within the look-ahead period. It plans to sell its headquarters, which was just appraised at $4,000,000.\n\n1. **Marketable?** Yes. Two buyers have made written offers near the appraisal.\n2. **Restrictions?** The bank holds a mortgage of $2,000,000. It agrees to the sale if it is paid first.\n3. **Enough?** $4,000,000 - $2,000,000 = $2,000,000 for Bear, before selling costs. Against $2,500,000, it is $2,500,000 - $2,000,000 = $500,000 short.\n\nTwo questions go well, and the third does not. By itself, the sale does not alleviate the doubt.\n\n**Change one fact.** The mortgage is $1,000,000. Bear would receive $4,000,000 - $1,000,000 = $3,000,000. If selling costs are $200,000, that leaves $2,800,000, which is more than the $2,500,000 it needs. The same building at the same price now solves the problem, as long as a sale is likely to close in time. The appraisal never decided anything by itself. The debt attached to the building did.",
           "followups": [
-            "What could Bear add to close the $500,000 gap?",
-            "What would the auditor read to find the mortgage terms?",
-            "What if there were no offers yet?"
+            "What could cover the remaining $500,000?",
+            "How would Bear operate after selling its headquarters?",
+            "What if the two offers were withdrawn?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.asset-sale-plan.card-matters.v1",
+          "id": "aud-going-concern.asset-sale-plan.card-matters.v2",
           "preset": "card-matters",
-          "text": "The balance sheet can make this plan look better than it is. An asset carried at $4,000,000 may be pledged to the bank, so that most of the price never reaches the company. An auditor who compares the book value with the shortfall and moves on will drop a warning that creditors needed.\n\nThere is also the question of what is left afterward. If the company sells the plant that makes its product to pay this year's debts, unsecured suppliers may face a business with no way to earn next year's cash.",
+          "text": "A balance sheet can make this plan look much stronger than it is. It shows what an asset is recorded at, and says less about who has first claim on it.\n\nSuppose Panda Industries is $1,500,000 short. Its CFO points to a printing press on the books at $1,900,000 and says, \"We'll sell it if we have to.\" The auditor compares $1,900,000 with $1,500,000, is satisfied, and drops the going concern language.\n\n1. The press was built for Panda's own packaging. The only offer is $800,000.\n2. A lender holds a claim on it for $600,000.\n3. Panda would receive $800,000 - $600,000 = $200,000, and it would still be $1,500,000 - $200,000 = $1,300,000 short.\n4. Without the press, Panda could not make its main product.\n\nSuppliers who read a report with no warning ship another $700,000 of materials. In the bankruptcy, the lender with the claim on the press is paid first, and the suppliers collect a few cents on the dollar.\n\nEach question would have uncovered one of those facts, and none is hard to ask. Who has offered to buy it? What does the loan agreement say? How much comes to the company?\n\nThe people hurt are the ones with no claim on any asset. They depend most on someone else having asked.",
           "followups": [
-            "How do pledged assets show up in the audit?",
-            "What makes a forced sale bring less?",
-            "Which other plans does the auditor examine this way?"
+            "Why does a forced sale bring a lower price?",
+            "What other plans need this kind of testing?",
+            "How would the notes describe a planned sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.asset-sale-plan.card-plain": 1,
-        "aud-going-concern.asset-sale-plan.card-example": 1,
-        "aud-going-concern.asset-sale-plan.card-matters": 1
+        "aud-going-concern.asset-sale-plan.card-example": 2,
+        "aud-going-concern.asset-sale-plan.card-matters": 2,
+        "aud-going-concern.asset-sale-plan.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "c52c2a8ad43f",
       "answers": [
         {
-          "id": "aud-going-concern.uncommitted-refinancing-plan.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A plan that depends on someone else saying yes is not much of a plan until they have said it. A company in trouble intends to borrow, but the lender will look at the same losses the auditor sees and may refuse. Until a lender commits, the company has a wish.\n\nEven a yes comes with conditions. If the bank promises the money only when sales reach a certain level, and they are nowhere near it, the promise is worth little. So the auditor reads the fine print.",
+          "id": "aud-going-concern.uncommitted-refinancing-plan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Borrowing needs two parties, and the company controls only one of them. Until a lender is bound, the plan rests on a decision that someone else has not made. That fails the first half of the test: it is not probable that the plan will be effectively implemented.\n\n**What counts as evidence, from weak to strong:**\n\n- Management says that it will refinance. This is intention only.\n- A lender says that it is willing to look at an application. This is interest.\n- A lender has signed a **commitment** with an amount, a term, and conditions. This is what the auditor looks for.\n\n**Then read the conditions.** A commitment may depend on a certain ratio, a level of sales, or extra collateral. If the borrower is unlikely to meet them, the commitment does not help much. So the second question is whether the borrower is **likely to meet the conditions**.\n\n**Then check the size and the date.** The loan has to cover the shortfall within the look-ahead period.\n\n**What about a long relationship with the bank?** It may explain why management is confident. It does not bind the bank, which will be looking at the same losses as the auditor.\n\nOn the exam, phrases such as \"management believes\", \"is negotiating\", and \"expects to obtain\" point to **not alleviated**. \"Has signed a commitment\" points the other way, unless the stem adds a condition that the company cannot meet.",
           "followups": [
-            "What counts as a commitment from a lender?",
-            "What if the commitment arrives after year-end?",
-            "How do equity plans get tested?"
+            "What if the commitment is signed after year-end?",
+            "What must the notes say while no lender is committed?",
+            "How does the auditor test the forecast behind a condition?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.uncommitted-refinancing-plan.card-example.v1",
+          "id": "aud-going-concern.uncommitted-refinancing-plan.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is private and owes $1,500,000 in five months. The CFO shows the auditor an email from a bank: \"We'd be happy to look at your application.\" That is an invitation, not a commitment, so the doubt is not alleviated.\n\nOn February 28, before the auditor's report is dated, the bank signs a commitment to lend $1,500,000 for four years, provided that Cub's current ratio is at least 1.2. Cub's is 1.6 and its forecast, which the auditor has tested, keeps it above 1.4.\n\nNow a lender is bound, the condition is likely to be met, and the loan covers the debt. The plan can alleviate the doubt.",
+          "text": "Cub Co. is a nonissuer and owes $1,500,000 in five months, which it cannot pay from its own cash.\n\n**In January.** The CFO shows an email from a bank: \"We'd be happy to look at your application.\" That is interest, not a commitment. **The doubt is not alleviated.**\n\n**On February 28,** before the auditor's report is dated, the bank signs a commitment.\n\n1. **Amount:** $1,500,000 for four years. It covers the whole debt.\n2. **Condition:** Cub's current ratio must be at least 1.2.\n3. **Likely to be met?** The ratio is 1.6. Cub's forecast, which the auditor has tested, keeps it above 1.4.\n\nA lender is bound, the condition is likely to be met, and the money arrives in time. The plan can alleviate the doubt.\n\n**Change one fact.** Cub's current ratio is 1.0 and falling. The commitment is just as real, but Cub does not meet its condition and is not expected to. The bank will probably not have to lend. It is no longer probable that the plan will be implemented, so substantial doubt remains, even with a signed letter in the file.",
           "followups": [
-            "What if Cub's current ratio were 1.0?",
-            "Would the auditor confirm the commitment with the bank?",
-            "What do Cub's notes say after the commitment?"
+            "Should the auditor confirm the commitment with the bank?",
+            "What if the bank committed to only $900,000?",
+            "What do Cub's notes say after February 28?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.uncommitted-refinancing-plan.card-matters.v1",
+          "id": "aud-going-concern.uncommitted-refinancing-plan.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies in trouble tend to describe refinancing as a formality because it always was before. When they were healthy, the bank renewed every year. This time the bank may not, and if the auditor has relied on \"they always renew,\" the report carries no warning in the very year it was needed.\n\nSuppliers and employees carry the cost. They go on working and shipping on credit until the loan falls due. The missing commitment was the one fact that would have told them to be careful.",
+          "text": "Companies often treat refinancing as routine, because it was routine while they were healthy. The year in which the bank says no is the year in which the warning is needed.\n\nSuppose Koala Co. has renewed a $4,000,000 loan with the same bank for nine years. This year it has lost its biggest customer. The CFO tells the auditor, \"They always renew.\" The auditor agrees that this is likely and leaves out any going concern language.\n\n1. In May the bank reviews Koala's results and declines.\n2. No other lender will take the loan in the six weeks that are left.\n3. Koala files for bankruptcy. Its suppliers are owed $1,100,000, of which $450,000 was shipped after the auditor's report came out.\n\nThat $450,000 is the clearest cost of the missing warning. Suppliers who had seen the words \"substantial doubt\" could have asked for cash.\n\nA question to the bank in February would have been awkward for Koala, and it would have been useful to everyone. The answer might have been a commitment, which would have settled the doubt honestly. Or it might have been a refusal, three months before anyone had to act on it, and Koala would have had time to look for another lender or to sell assets.",
           "followups": [
-            "What does the auditor's report say if doubt remains?",
-            "Does a long bank relationship count as evidence?",
-            "What if the lender commits to only part of the loan?"
+            "Why isn't a history of renewals enough?",
+            "What other plan could Koala have offered?",
+            "How does the auditor's report describe remaining doubt?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.uncommitted-refinancing-plan.card-plain": 1,
-        "aud-going-concern.uncommitted-refinancing-plan.card-example": 1,
-        "aud-going-concern.uncommitted-refinancing-plan.card-matters": 1
+        "aud-going-concern.uncommitted-refinancing-plan.card-example": 2,
+        "aud-going-concern.uncommitted-refinancing-plan.card-matters": 2,
+        "aud-going-concern.uncommitted-refinancing-plan.card-detail": 1
       }
     },
     {
@@ -664,46 +678,47 @@
       "hash": "0874b428a6c0",
       "answers": [
         {
-          "id": "aud-going-concern.owner-support-evidence.card-plain.v1",
-          "preset": "card-plain",
-          "text": "\"Don't worry, my parents will cover it\" is reassuring only if two things are true: your parents have really agreed, and they have the money. A promise from someone who is broke does not help, and neither does a rich relative who never promised anything.\n\nSo the auditor wants a signed commitment for the first and a look at the supporter's finances for the second. Management saying \"the parent will help\" is hearsay on both points, because the promise and the money belong to someone else.",
+          "id": "aud-going-concern.owner-support-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Support comes from someone outside the company, so the auditor needs evidence about that someone. Two things have to be shown, and each answers a different doubt.\n\n**Intent: will they?** The best evidence is a written commitment from the supporter, such as a signed support letter. The auditor reads what it covers: how much, for what, and for how long. The auditor may confirm its terms with the supporter directly.\n\n**Ability: can they?** The evidence is the supporter's own position: its financial statements or, for an individual, a personal financial statement. The auditor looks at **cash and liquid resources** and at the **other demands** on them. Land and buildings already pledged on other loans are worth a great deal on paper and pay no bills this year.\n\n**Either one alone fails.** A letter from a parent that is itself in trouble shows intent without ability. A wealthy owner who will not sign shows ability without intent.\n\n**Management's representations** are not a substitute. Management of the company can say what it believes about the owner. It cannot commit the owner's money or prove what the owner has.\n\n**The usual test still applies:** probable that the support will be provided, and probable that it will mitigate the conditions within the look-ahead period.\n\nOn the exam, look at the last sentence of the stem. It often supplies the weakness, such as \"the parent has a large debt due in the spring\".",
           "followups": [
             "What should a support letter say?",
-            "Does the auditor contact the parent directly?",
-            "How long must the support last?"
+            "How does the auditor test an individual owner's ability?",
+            "What do the notes say about the support?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.owner-support-evidence.card-example.v1",
+          "id": "aud-going-concern.owner-support-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. expects to run $1,000,000 short this year. Its parent, Polar Inc., signs a letter promising to cover any shortfall through the end of the look-ahead period.\n\n**Intent:** the letter shows it, and the auditor confirms its terms with Polar.\n\n**Ability:** Polar's own balance sheet shows $300,000 of cash, no unused credit, and $5,000,000 of debt due in the spring.\n\nPolar means what it says, but it cannot deliver, so the support does not alleviate the doubt. With $8,000,000 of cash and no large debts coming due, the same letter would have carried real weight.",
+          "text": "Kodiak Co. expects to be $1,000,000 short over the look-ahead period. Its parent, Polar Inc., promises to cover it.\n\n1. **Intent.** Polar signs a letter agreeing to fund any shortfall through the end of the period. Honeycomb & Hollow LLP confirms the terms with Polar. This part is met.\n2. **Ability.** Polar's own balance sheet shows $300,000 of cash, no unused credit, and $5,000,000 of debt due in the spring. Even if Polar gave Kodiak every dollar, $1,000,000 - $300,000 = $700,000 would be missing. This part is **not** met.\n\nThe support does not alleviate the doubt. Polar means what it says and cannot do it.\n\n**Change one fact.** Polar has $8,000,000 of cash and no large debts coming due. After supporting Kodiak, it would still have $8,000,000 - $1,000,000 = $7,000,000. Now both parts are met, and the letter can count toward alleviating the doubt. If Polar had the cash but declined to sign, the answer would go back to no, because nothing would oblige it to help.",
           "followups": [
-            "What if the support came from an individual owner?",
-            "What if Polar had cash but would not sign?",
-            "Do Kodiak's notes describe the support?"
+            "What if the letter covered only six months?",
+            "What evidence shows the other demands on Polar's cash?",
+            "Could Polar's support be added to other plans?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.owner-support-evidence.card-matters.v1",
+          "id": "aud-going-concern.owner-support-evidence.card-matters.v2",
           "preset": "card-matters",
-          "text": "Subsidiaries often fail together with their parents. The parent's troubles are what starve the subsidiary, so a support letter may come from the very company that is about to collapse. An auditor who files the letter and stops has a document signed by someone unable to keep it, and the subsidiary's own suppliers are not warned.\n\nThe unsigned version is just as risky. A healthy parent with no written commitment can walk away from a losing subsidiary, since it generally has no duty to pay that company's debts. The auditor needs both halves before dropping the warning.",
+          "text": "A company and its parent or owner often get into trouble together. The promise of help may come from the party that is least able to keep it, just when it is needed.\n\nSuppose Panda Industries is owned by one person, who signs a letter promising to cover losses of up to $600,000. The auditor files the letter and drops the going concern language. No one asks what the owner has.\n\n1. The owner's wealth is a $3,000,000 hotel with a $2,900,000 mortgage, and $20,000 in a bank account.\n2. In the fall Panda needs $450,000. The owner provides $20,000.\n3. Panda is $450,000 - $20,000 = $430,000 short and closes. Suppliers who had read a report with no warning are not paid.\n\nThe letter was real, and the owner meant it. The missing step was one request for a personal financial statement.\n\nThe opposite gap does harm as well. Suppose a strong parent tells everyone that it \"stands behind\" its subsidiary but will not put it in writing. When losses grow, the parent decides to walk away. Creditors of the subsidiary find that a phrase from a meeting gives them nothing to collect.\n\nAsking for both pieces early has another benefit. A parent asked to sign a letter has to decide whether it really will pay, and it is better for everyone to know that before the statements are issued.",
           "followups": [
-            "Why can management's representations not replace this evidence?",
-            "What liquid resources does the auditor look at?",
-            "Is parent support a related party matter?"
+            "Why can't management's word replace the owner's letter?",
+            "Which of the owner's assets would count as liquid?",
+            "What happens to the report if support falls short?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.owner-support-evidence.card-plain": 1,
-        "aud-going-concern.owner-support-evidence.card-example": 1,
-        "aud-going-concern.owner-support-evidence.card-matters": 1
+        "aud-going-concern.owner-support-evidence.card-example": 2,
+        "aud-going-concern.owner-support-evidence.card-matters": 2,
+        "aud-going-concern.owner-support-evidence.card-detail": 1
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "78d8f1540913",
       "answers": [
         {
-          "id": "aud-going-concern.required-wording.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A warning works only if people recognize it. If every auditor found a gentler way to say it (\"faces certain challenges\"), readers would have to guess how bad things are. So the same two phrases appear every time, and anyone can search a report for them.\n\n\"May\" and \"if\" are avoided because they blur the message. By this point, the auditor has concluded that substantial doubt **exists**. Saying that the company may have trouble if it does not find a loan turns a conclusion back into a maybe.",
+          "id": "aud-going-concern.required-wording.card-detail.v1",
+          "preset": "card-detail",
+          "text": "By the time the auditor writes this language, it has reached a conclusion: substantial doubt remains. The wording has to say so in terms that every reader will recognize.\n\n**The two required terms.** \"Substantial doubt\" and \"going concern\" both have to appear. A paraphrase such as \"faces significant uncertainty\" or \"is experiencing financial difficulty\" does not do the job. It may describe the same facts, but it hides the conclusion.\n\n**Why no conditional language?** Compare these:\n\n- \"The Company **may** be unable to continue **if** financing is not obtained.\"\n- \"The Company has stated that **substantial doubt exists** about its ability to continue as a going concern.\"\n\nThe first says what might happen. Almost any borrower could sign it. The second says what is true now.\n\n**What else the nonissuer's section says.** It refers to the note that describes the conditions and management's plans, says that the statements include no adjustments for the outcome, and ends by saying that the opinion is not modified. The PCAOB's example has no such closing sentence.\n\n**Not the same as describing the plans.** The section can mention that management's plans are described in the note. It must not make the doubt depend on them.\n\nOn the exam, check each choice for the two terms first and for \"may\", \"if\", or \"unless\" second. A choice can include both terms and still be wrong because it is conditional.",
           "followups": [
-            "Where in the report does this language go?",
-            "Does the language change the opinion?",
-            "What else does the going concern section say?"
+            "Where does this section go in the report?",
+            "Does this wording apply when doubt is alleviated?",
+            "What if the notes describe the doubt poorly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.required-wording.card-example.v1",
+          "id": "aud-going-concern.required-wording.card-example.v2",
           "preset": "card-example",
-          "text": "The first draft for Panda Industries reads: \"If the Company does not obtain additional financing, it may be unable to continue operating.\"\n\nTwo problems: it is conditional, and it uses neither required phrase. The revision reads: \"As discussed in Note 9, the Company has suffered recurring losses, has a net capital deficiency, and has stated that **substantial doubt** exists about its ability to continue as a **going concern**.\"\n\nThe second version tells a lender what has happened and what has been concluded. The first could describe almost any company that borrows money.",
+          "text": "Honeycomb & Hollow LLP has concluded that substantial doubt remains at Panda Industries, a nonissuer. Three drafts are on the table.\n\n1. **\"If the Company does not obtain additional financing, it may be unable to continue operating.\"** It is conditional, and it has neither required term. Rejected.\n2. **\"If the Company does not obtain financing, there may be substantial doubt about its ability to continue as a going concern.\"** Both terms are there, but \"if\" and \"may\" turn the conclusion back into a possibility. Rejected.\n3. **\"As discussed in Note 9, the Company has suffered recurring losses, has a net capital deficiency, and has stated that substantial doubt exists about the Company's ability to continue as a going concern.\"** Both terms, no condition, and a link to the note. Accepted.\n\nThe second draft is the one that nearly slips through.\n\n**Change one fact.** Before the report date, a bank signs a commitment that covers Panda's needs, and the doubt is alleviated. Now none of the three drafts belongs in the report. The words are required when substantial doubt **remains**. Using them when it does not would be as wrong as leaving them out here.",
           "followups": [
-            "What if the notes do not mention substantial doubt?",
-            "What heading goes above this for a nonissuer?",
-            "Does the wording differ for a public company?"
+            "What heading would go above the third draft?",
+            "What is a net capital deficiency?",
+            "Would an issuer's paragraph read differently?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.required-wording.card-matters.v1",
+          "id": "aud-going-concern.required-wording.card-matters.v2",
           "preset": "card-matters",
-          "text": "Management has every reason to ask for softer words. A line such as \"future results depend on financing\" will not alarm a supplier, and that is just why the client would prefer it. If the auditor agrees, the warning is technically there and nobody notices, so creditors go on lending into a failure the auditor saw coming.\n\nFixed phrases take the bargaining out of it. The auditor can say that the words are required, and a banker reading fifty reports a month can spot the one that needs attention.",
+          "text": "A company in trouble has every reason to ask for softer words, and the auditor hears the request at an uncomfortable moment. Fixed terms leave less to bargain over.\n\nSuppose the owner of Kodiak Co. says, \"Couldn't you just write that our future depends on new financing? The other phrase will scare people.\" The auditor agrees.\n\n1. A wholesaler's credit clerk reviews 80 reports a month and looks for the words \"substantial doubt\" and \"going concern\". Neither appears, so Kodiak passes.\n2. The wholesaler ships $275,000 of goods over the summer.\n3. Kodiak closes in September. The wholesaler collects $25,000 and loses $275,000 - $25,000 = $250,000.\n\nThe report did contain a hint. A careful reader who studied that sentence might have wondered. But a warning that only a careful reader can find has not warned most people.\n\nThe owner was right that the phrase scares people. That is its purpose: it tells a creditor to stop and look before going further.\n\nFixed terms are also fair among companies. If one auditor writes \"substantial doubt\" and another writes \"certain challenges\" about the same situation, the client with the gentler auditor gets credit that the other does not, and the difference has nothing to do with how likely either one is to pay.",
           "followups": [
-            "Can the auditor describe management's plans here?",
-            "What makes language conditional?",
-            "Does the report say the opinion is not modified?"
+            "Can a company object to going concern language?",
+            "Does this language change the opinion?",
+            "What must the related note say?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.required-wording.card-plain": 1,
-        "aud-going-concern.required-wording.card-example": 1,
-        "aud-going-concern.required-wording.card-matters": 1
+        "aud-going-concern.required-wording.card-example": 2,
+        "aud-going-concern.required-wording.card-matters": 2,
+        "aud-going-concern.required-wording.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "6adb87f4ee24",
       "answers": [
         {
-          "id": "aud-going-concern.placement-issuer-vs-nonissuer.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The same warning goes in both reports, but the two rule makers use different layouts. A private company's report gets its own headed section, and the heading spells out the problem. A public company's report has a paragraph with a title right after the opinion, so an investor who reads only the first few lines still sees it.\n\nOne small difference in wording follows. The private company version closes by saying that the opinion is not modified. The PCAOB's example does not include that sentence.",
+          "id": "aud-going-concern.placement-issuer-vs-nonissuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both reports carry the same warning. The form depends on whose standards apply: AU-C 570 for a nonissuer, and AS 2415 for an issuer.\n\n**Nonissuer.**\n\n- A **separate section** with a set heading. The AICPA illustration puts \"Company's\" where the standard's heading says \"Entity's\".\n- In the illustrations it comes **after the Basis for Opinion** section.\n- It ends by stating that the opinion is **not modified** with respect to the matter.\n\n**Issuer.**\n\n- An **explanatory paragraph**. It needs an appropriate title, and the standard does not fix the words of that title.\n- It comes **immediately after the opinion paragraph**.\n- The PCAOB's example has **no** closing sentence about the opinion being unmodified.\n\n**What they share.** Both use the terms \"substantial doubt\" and \"going concern\", avoid conditional language, and leave the opinion unmodified when disclosure is adequate.\n\n**Not an emphasis-of-matter paragraph.** For a nonissuer, going concern has its own section. An emphasis-of-matter paragraph may be used in a different case: when plans have alleviated the doubt and the auditor chooses to draw attention to the disclosure.\n\nOn the exam, the word \"issuer\" or \"nonissuer\" in the stem decides the answer. A choice that gives the right name and the wrong position, such as an explanatory paragraph at the end of an issuer's report, is a common trap.",
           "followups": [
-            "What wording must both versions use?",
-            "Is this the same as an emphasis-of-matter paragraph?",
-            "Does either version change the opinion?"
+            "What wording must both versions contain?",
+            "What happens to the form if disclosure is inadequate?",
+            "Is last year's section repeated in this year's report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.placement-issuer-vs-nonissuer.card-example.v1",
+          "id": "aud-going-concern.placement-issuer-vs-nonissuer.card-example.v2",
           "preset": "card-example",
-          "text": "The same firm audits two companies with substantial doubt, both properly disclosed.\n\n**Bear Co.** is private. Its report runs Opinion, Basis for Opinion, and then a section headed \"Substantial Doubt About the Company's Ability to Continue as a Going Concern.\" The section points to the note and ends by saying that the opinion is not modified with respect to this matter.\n\n**Polar Inc.** is public. In its report, the paragraph with the opinion is followed at once by a titled explanatory paragraph saying that Polar's losses and debts raise substantial doubt about its ability to continue as a going concern.\n\nBoth opinions are unmodified.",
+          "text": "Honeycomb & Hollow LLP audits two companies. Substantial doubt remains at both, and both disclose it properly.\n\n**Bear Co., a nonissuer.** The report runs:\n\n1. Opinion.\n2. Basis for Opinion.\n3. \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\". This section refers to Note 7 and ends, \"Our opinion is not modified with respect to this matter.\"\n\n**Polar Inc., an issuer.** The report runs:\n\n1. The paragraph with the opinion.\n2. An explanatory paragraph with a title, saying that Polar's losses and debts raise substantial doubt about its ability to continue as a going concern. It has no closing sentence about the opinion.\n3. Basis for Opinion.\n\nBoth opinions are unmodified.\n\n**Change one fact.** Bear's Note 7 mentions a loan and leaves out the doubt. Position is no longer the main question. The disclosure is inadequate, which is a departure from GAAP, so the opinion itself becomes qualified or adverse. The added section goes with adequate disclosure, and it cannot make up for a missing note.",
           "followups": [
-            "Why does Bear's heading say \"Company's\"?",
-            "Does Polar's paragraph say the opinion is not modified?",
-            "What if Bear's disclosure were inadequate?"
+            "What title might Polar's paragraph carry?",
+            "Why does the PCAOB want it right after the opinion?",
+            "Which standards apply if Bear later goes public?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.placement-issuer-vs-nonissuer.card-matters.v1",
+          "id": "aud-going-concern.placement-issuer-vs-nonissuer.card-matters.v2",
           "preset": "card-matters",
-          "text": "Position decides who sees the warning. A bank officer or an investor may read the opinion and stop. If the going concern language sat at the end, after the long paragraphs about responsibilities, many would miss it and lend or buy on what looked like an ordinary clean report.\n\nUsing the wrong layout has a cost for the auditor as well. A public company's report that follows the AICPA form does not comply with PCAOB standards, and it may have to be corrected after investors have already seen it.",
+          "text": "Many readers look at the opinion and little else, so position decides whether the warning is seen.\n\nSuppose Polar Inc., an issuer, has substantial doubt, and its auditor places the paragraph on the last page, under the description of responsibilities. The words are all correct.\n\n1. An investor opens the report, reads \"present fairly, in all material respects\", and closes it.\n2. The investor buys $50,000 of shares.\n3. Four months later Polar files for bankruptcy, and the shares are worth almost nothing. The investor then finds the warning on page three.\n\nDirectly after the opinion, it would have been the next thing that the investor saw.\n\nThere is a cost to the firm as well. A report that follows the wrong layout does not comply with the standards it claims to follow. It may have to be corrected and reissued, after people have already relied on the first version. For a firm that audits both kinds of company, this is an easy slip, because last month's report makes a tempting template.\n\nThe separate heading in a nonissuer's report serves the same end by another route. A banker turning the pages sees a line of bold type that names the problem, before reading a word of the paragraph beneath it.",
           "followups": [
-            "Which standards apply to a nonissuer's audit?",
-            "Is the heading's wording fixed?",
-            "Is last year's going concern section repeated this year?"
+            "Must an issuer's paragraph have a particular title?",
+            "Does the warning mean that the statements are wrong?",
+            "What does the auditor do if doubt was removed this year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.placement-issuer-vs-nonissuer.card-plain": 1,
-        "aud-going-concern.placement-issuer-vs-nonissuer.card-example": 1,
-        "aud-going-concern.placement-issuer-vs-nonissuer.card-matters": 1
+        "aud-going-concern.placement-issuer-vs-nonissuer.card-example": 2,
+        "aud-going-concern.placement-issuer-vs-nonissuer.card-matters": 2,
+        "aud-going-concern.placement-issuer-vs-nonissuer.card-detail": 1
       }
     },
     {
@@ -805,46 +822,47 @@
       "hash": "6c3f09777d2c",
       "answers": [
         {
-          "id": "aud-going-concern.adequate-disclosure-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The opinion answers, \"Do these statements tell the truth under the rules?\" It does not answer, \"Is this company healthy?\" A business in serious trouble that says so clearly in its notes has told the truth, so the opinion is clean.\n\nThe extra language is there because the news is too important to leave in the notes alone. It is a spotlight on a true statement, not a complaint about a false one. A qualified opinion would say that something in the statements is wrong, and here nothing is.",
+          "id": "aud-going-concern.adequate-disclosure-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An opinion answers one question: are the statements presented fairly under the reporting framework? It does not grade the company's health. A company may be close to failure and still have statements that tell the truth about it.\n\n**Why it is unmodified.** The opinion changes when something is wrong with the statements or with the evidence. Here there is neither. The numbers follow GAAP, the notes describe the conditions, the evaluation, and the plans, and they state that substantial doubt exists. The auditor has the evidence to agree.\n\n**Why anything is added.** The matter is too important to leave in the notes alone. The section or paragraph points readers to it.\n\n**What would modify the opinion:**\n\n- Disclosure is **inadequate**: qualified or adverse, for a departure from GAAP.\n- The going concern **basis is inappropriate**: adverse.\n- The auditor **cannot get enough evidence**: qualified or disclaimer, for a scope limitation.\n\n**One rare exception.** With several significant uncertainties together, the auditor may disclaim an opinion instead of adding the section. Both AU-C 570 and AS 2415 allow this.\n\nThe trap on the exam is the feeling that bad news must mean a bad opinion. \"Qualified, except for the going concern uncertainty\" is wrong when disclosure is adequate. So is a choice that leaves the report standard, with no added language at all.",
           "followups": [
-            "What if the disclosure were missing?",
-            "Must the added language say the opinion is not modified?",
-            "Can the auditor ever disclaim instead?"
+            "Where does the added language go for an issuer?",
+            "What must the note contain to be adequate?",
+            "When might the auditor disclaim over uncertainties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.adequate-disclosure-opinion.card-example.v1",
+          "id": "aud-going-concern.adequate-disclosure-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. is private. It has lost its main contract, and its loan falls due in May. Note 3 describes both, gives management's evaluation and its plans, and says that substantial doubt exists. The auditor agrees with all of it and finds no misstatement in the numbers.\n\nThe report gives an **unmodified opinion**, followed later by a section headed \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\" that refers to Note 3.\n\nCub's owner calls to ask what the company did wrong to be \"qualified.\" Nothing: the statements are fairly presented. The section repeats what Cub itself disclosed.",
+          "text": "Cub Co. is a nonissuer. It has lost its main contract, and a loan of $800,000 falls due in May that it cannot repay.\n\n1. **Does substantial doubt remain?** Yes. Management's plans do not alleviate it.\n2. **Is the disclosure adequate?** Note 3 describes the lost contract, the loan, management's evaluation, and its plans, and it states that substantial doubt exists. Yes.\n3. **Are the numbers fairly stated?** The auditor found no material misstatement. Yes.\n4. **Does the auditor have enough evidence?** Yes.\n5. **Report:** an **unmodified opinion**, with a section headed \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\" that refers to Note 3.\n\nCub's owner calls to ask why the report was \"qualified\". It was not. The section repeats what Cub itself disclosed, and the opinion says that the statements are fairly presented.\n\n**Change one fact.** Note 3 leaves out the sentence that states the doubt, and Cub refuses to add it. The loan, the contract, and the company's chances are the same as before. Now the statements depart from GAAP, and the opinion becomes qualified or adverse.",
           "followups": [
-            "What would make Cub's opinion qualified?",
-            "What happens next year if Cub recovers?",
-            "What would make this an adverse opinion?"
+            "What if Cub recovers next year?",
+            "What would lead to a disclaimer here?",
+            "What does the added section say about adjustments?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.adequate-disclosure-opinion.card-matters.v1",
+          "id": "aud-going-concern.adequate-disclosure-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "If a going concern warning cost a company its clean opinion, honest disclosure would be punished. Many loan agreements require audited statements with an unmodified opinion, so management would have a strong reason to fight the note, and readers would learn less.\n\nReaders can also be misled by the label. A supplier who hears \"qualified\" thinks the books are wrong and doubts every number. In fact the numbers can be trusted, and it is the company's future that is in question. Those two messages call for different decisions, so the report keeps them apart.",
+          "text": "Keeping the opinion clean rewards a company for being honest, and that is how readers come to hear bad news at all.\n\nSuppose the rule were different and a going concern warning always cost a company its unmodified opinion. Bear Co. has a loan agreement that requires audited statements with an unmodified opinion.\n\n1. If Bear discloses its doubt, the opinion is qualified, and the bank can call a $2,000,000 loan.\n2. Bear's management therefore argues that there is no doubt, softens the note, and presses the auditor to agree.\n3. Creditors read a vaguer note than they would have otherwise.\n\nA rule meant to warn them would have pushed the warning out of sight.\n\nMixing up the two messages also misleads readers directly. Suppose a supplier hears that Bear's report was \"qualified\". It assumes that the figures cannot be trusted, refuses to look at them, and cuts off all credit. In fact the figures are sound, and they would have shown that Bear could pay for the next 90 days. The supplier could have gone on selling safely on 30-day terms.\n\n\"The numbers are right, and the future is in doubt\" calls for a different decision from \"the numbers are wrong\". The report keeps the two apart so that a reader can tell which one it is facing.",
           "followups": [
-            "Where does the added language go in the report?",
-            "When is the opinion modified for going concern?",
-            "Does a clean opinion mean the company is sound?"
+            "Does an unmodified opinion mean the company is healthy?",
+            "When does going concern lead to an adverse opinion?",
+            "Must the added section name the conditions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.adequate-disclosure-opinion.card-plain": 1,
-        "aud-going-concern.adequate-disclosure-opinion.card-example": 1,
-        "aud-going-concern.adequate-disclosure-opinion.card-matters": 1
+        "aud-going-concern.adequate-disclosure-opinion.card-example": 2,
+        "aud-going-concern.adequate-disclosure-opinion.card-matters": 2,
+        "aud-going-concern.adequate-disclosure-opinion.card-detail": 1
       }
     },
     {
@@ -852,46 +870,47 @@
       "hash": "84bbb99fa06a",
       "answers": [
         {
-          "id": "aud-going-concern.inadequate-disclosure.card-plain.v1",
-          "preset": "card-plain",
-          "text": "GAAP requires a company in this position to tell its readers. If it does not, or tells them too little, the statements break the rules by leaving something out. The auditor knows what is missing, so this is a finding, not a gap in the evidence.\n\nThat rules out a disclaimer, which says, \"I don't know.\" The auditor does know. It says either \"fair except for this omission\" (**qualified**) or \"not fairly presented\" (**adverse**), depending on how much of the picture the omission distorts.",
+          "id": "aud-going-concern.inadequate-disclosure.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When substantial doubt remains, GAAP requires certain facts in the notes. If they are missing or too vague, the statements are incomplete, and that is a **departure from GAAP**, just like a wrong number.\n\n**What an adequate note has to include:** the principal conditions, management's evaluation of them, its plans, and a statement that there is substantial doubt.\n\n**Qualified or adverse?** The auditor judges how far the omission reaches.\n\n- **Material but not pervasive:** qualified, \"except for\" the omission.\n- **Material and pervasive:** adverse. The statements as a whole give the wrong picture.\n\n**Why not a disclaimer?** A disclaimer says that the auditor could not get enough evidence. Here the auditor has the evidence and knows what is missing. The type of problem decides the family of opinions: a known fault in the statements leads to qualified or adverse, and missing evidence leads to qualified or disclaimer.\n\n**Why not just add a going concern section?** That section points to a proper note. It cannot supply disclosures that management left out, and the opinion would still say that the statements are fairly presented when they are not.\n\nThe usual course is to ask management first. If it adds the missing facts, the opinion can be unmodified with the going concern language.\n\nOn the exam, \"qualified or disclaimer\" is the tempting wrong pair. It belongs to a scope limitation.",
           "followups": [
-            "What must an adequate note include?",
-            "How does the auditor choose between qualified and adverse?",
-            "Can the auditor add a going concern section instead?"
+            "What if management leaves out only its plans?",
+            "How does an inappropriate basis differ from this?",
+            "What does the basis paragraph say about the omission?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.inadequate-disclosure.card-example.v1",
+          "id": "aud-going-concern.inadequate-disclosure.card-example.v2",
           "preset": "card-example",
-          "text": "At Koala Co., substantial doubt remains even after management's plans. The note says only: \"The Company has a term loan due in June.\" It does not mention the losses, the plans, or the doubt.\n\nThe auditor asks for a full note. Management refuses because \"our suppliers would stop shipping.\"\n\nThat refusal shows why readers need the note. The auditor concludes that the omission affects how a reader would see the statements as a whole and issues an **adverse opinion**, with the missing facts in the basis paragraph. A narrower gap, such as a full note that leaves out one part of the plans, might lead to a qualified opinion.",
+          "text": "At Koala Co., substantial doubt remains after management's plans. The note says only: \"The Company has a term loan of $1,400,000 due in June.\"\n\n1. **What is missing?** The three years of losses, management's evaluation, its plans, and the statement that substantial doubt exists.\n2. **Does the auditor know this?** Yes. The evidence is in the file, so there is no scope limitation.\n3. **Request.** Honeycomb & Hollow LLP asks Koala to complete the note. Management refuses: \"Our suppliers would stop shipping.\"\n4. **How far does it reach?** A reader would see Koala as an ordinary business with a loan. The omission changes the meaning of the statements as a whole, so it is pervasive.\n5. **Opinion:** **adverse**, with the missing facts described in the basis paragraph.\n\n**Change one fact.** The note is complete, except that it leaves out one of management's three plans. Readers already know about the losses, the loan, and the doubt. If the auditor finds that omission material but not pervasive, the opinion is **qualified**. The kind of problem is the same, a departure from GAAP. Only its reach has changed.",
           "followups": [
-            "What if Koala agrees to add the note after all?",
-            "Is Koala's worry about suppliers a valid reason?",
-            "What if Koala had refused to give the auditor evidence?"
+            "What if Koala agrees to add the full note?",
+            "What if Koala had withheld its cash forecast instead?",
+            "Could any part of the omission be immaterial?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.inadequate-disclosure.card-matters.v1",
+          "id": "aud-going-concern.inadequate-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company running out of cash has the most to gain from staying vague, since each week of silence brings another delivery on credit. The people who would have acted differently, suppliers, employees, and lenders, find out in bankruptcy court.\n\nThe type of opinion carries information too. A disclaimer would let management say that the auditor merely \"couldn't finish.\" A qualified or an adverse opinion says that the company kept something from its readers, and tells them what it was. That threat is usually what gets the note written.",
+          "text": "A company that is running out of cash gains the most from silence. Each quiet week may bring another delivery on credit, paid for by someone who does not know.\n\nSuppose Grizzly Inc. will probably run out of money in five months. Its note mentions \"seasonal cash needs\". The auditor objects, management will not change it, and the auditor settles for an unmodified opinion.\n\n1. A steel supplier reads \"seasonal cash needs\" and extends $320,000 of credit.\n2. Thirty employees turn down other jobs.\n3. In month five Grizzly closes. The supplier recovers $40,000 and loses $320,000 - $40,000 = $280,000. The employees lose two weeks' pay.\n\nA qualified or adverse opinion would have told all of them that something was missing and what it was. Often it never comes to that, because the prospect of such an opinion is what gets the note written.\n\nThe choice of opinion sends its own message. If the auditor disclaimed, management could tell people, \"They didn't finish their work.\" That blames the audit. A qualified or adverse opinion places the fault where it is: the company knew something that readers needed and did not tell them. A lender would treat the first as a delay and the second as a warning about the people it is dealing with.",
           "followups": [
-            "Which opinion follows when evidence is lacking instead?",
-            "What if only management's plans were left out?",
-            "Does the basis paragraph describe the doubt itself?"
+            "When does lack of evidence lead to a disclaimer?",
+            "Is fear of losing suppliers a valid reason?",
+            "What must the notes say if the doubt is resolved?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.inadequate-disclosure.card-plain": 1,
-        "aud-going-concern.inadequate-disclosure.card-example": 1,
-        "aud-going-concern.inadequate-disclosure.card-matters": 1
+        "aud-going-concern.inadequate-disclosure.card-example": 2,
+        "aud-going-concern.inadequate-disclosure.card-matters": 2,
+        "aud-going-concern.inadequate-disclosure.card-detail": 1
       }
     },
     {
@@ -899,46 +918,47 @@
       "hash": "778859611de7",
       "answers": [
         {
-          "id": "aud-going-concern.doubt-alleviated-report.card-plain.v1",
-          "preset": "card-plain",
-          "text": "There was a fire, and it has been put out. The auditor does not sound the alarm in the report, because the danger it warns of is no longer expected.\n\nThe company's notes still have to describe what happened: the problem, how serious it was, and the plans that solved it. The auditor checks those notes as carefully as ever. If it thinks readers would do well to see them, it can add a paragraph that points there, but that is a choice, and it is not a going concern warning.",
+          "id": "aud-going-concern.doubt-alleviated-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Going concern language belongs in the report when substantial doubt **remains**. Here conditions raised it, and management's plans removed it, so the section or paragraph is left out.\n\n**What the auditor has still done.** It has tested the plans: probable that they will be effectively implemented, and probable that they will mitigate the conditions within the look-ahead period. If the evidence for either is weak, the doubt is not alleviated and this answer does not apply.\n\n**What the auditor still checks.** GAAP requires notes even when the doubt is resolved. They describe the principal conditions, management's evaluation, and the plans that alleviated the doubt. They do **not** say that substantial doubt exists. If these facts are missing, there is a departure from GAAP, and the opinion may have to be modified.\n\n**What the auditor may add.** An **emphasis-of-matter paragraph** that points to the note. It is a choice, made when the auditor thinks that the matter is important to readers' understanding. It is not going concern language and does not state that there is substantial doubt.\n\n**A related rule.** If substantial doubt existed last year and has been removed this year, last year's going concern section is not repeated when the two years are presented together.\n\nOn the exam, \"may\" is the word to look for with emphasis of matter. A choice that says the paragraph is **required** is wrong.",
           "followups": [
-            "What exactly must the notes say in this case?",
-            "What if the notes omit the conditions?",
-            "When would the auditor choose to add a paragraph?"
+            "How does the auditor decide that plans are good enough?",
+            "What opinion follows if the notes omit the conditions?",
+            "Do the notes use the words \"substantial doubt\" here?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.doubt-alleviated-report.card-example.v1",
+          "id": "aud-going-concern.doubt-alleviated-report.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private and had a $2,000,000 loan due in four months that it could not repay. Before the statements were issued, its owner signed a binding agreement to invest $2,500,000, and the auditor saw that the cash was available in the owner's account. The auditor concludes that substantial doubt is alleviated.\n\nThe report has **no going concern section**. Note 5 describes the loan, management's evaluation, and the owner's investment, and the auditor finds it adequate. Because the rescue was so important to Grizzly's survival, the auditor chooses to add an emphasis-of-matter paragraph that refers to Note 5.",
+          "text": "Grizzly Inc. is a nonissuer. It has a $2,000,000 loan due in four months that it cannot repay.\n\n1. **Was substantial doubt raised?** Yes.\n2. **The plan.** Before the statements are issued, the owner signs a binding agreement to invest $2,500,000.\n3. **Will it happen?** The auditor reads the agreement and sees that the cash is in the owner's account. Probable.\n4. **Is it enough?** $2,500,000 - $2,000,000 = $500,000 left over, and it arrives next month. Probable.\n5. **Conclusion:** alleviated. The report has **no going concern section**.\n6. **Notes.** Note 5 describes the loan, management's evaluation, and the investment. The auditor finds it adequate.\n7. **Choice.** The auditor decides to add an emphasis-of-matter paragraph that refers to Note 5.\n\n**Change one fact.** The owner says that the money is \"definitely coming\" but will not sign anything. Now it is not probable that the plan will be implemented. Substantial doubt remains, the note must say so, and the report needs the going concern section. The $2,500,000 is the same. A signature separates the two reports.",
           "followups": [
-            "Would the opinion be modified here?",
-            "What if the owner had only promised verbally?",
-            "What if Note 5 left out the loan?"
+            "What if Grizzly's note left out the loan?",
+            "Could the auditor leave out the emphasis paragraph?",
+            "What evidence shows the owner's ability to pay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.doubt-alleviated-report.card-matters.v1",
+          "id": "aud-going-concern.doubt-alleviated-report.card-matters.v2",
           "preset": "card-matters",
-          "text": "Adding the warning anyway might feel like the careful choice. But \"substantial doubt\" in a report can lead a bank to call its loans and customers to look elsewhere, so using it on a company that has solved its problem could undo the solution.\n\nSaying nothing at all anywhere would be wrong too. If the auditor treats \"no paragraph\" as \"no work\" and skips the notes, a lender may never learn that the company survived only because one person wrote a check. The next time, that person may not.",
+          "text": "There are two ways to be careless here: warning readers about a danger that has passed, and treating \"no paragraph\" as \"no work\".\n\n**Warning anyway.** Suppose Cub Co. has a signed refinancing that solves its problem. The auditor adds a going concern section, \"just to be careful\". Cub's landlord sees the words and refuses to renew the lease. A customer worth $900,000 a year moves to a competitor. The refinancing had depended on steady sales, and now the lender is worried too. The warning has begun to create the failure that it described.\n\n**Skipping the notes.** Suppose instead that the auditor decides that nothing needs to be said, and does not look at Cub's notes. They are silent about the whole episode. A new investor pays $1,500,000 for a share of the company and never learns that it survived because of a single loan with strict conditions. The next year Cub breaks one of them. The investor would have paid less, or asked for protection, had the notes told the story that GAAP requires.\n\nThe rule fits the facts in each place. The report stays quiet, because substantial doubt no longer exists. The notes speak, because readers should know what happened and what the recovery rests on.",
           "followups": [
-            "How does the auditor decide the doubt is alleviated?",
-            "Do the notes use the words \"substantial doubt\" here?",
-            "What happens to last year's going concern section?"
+            "When would an emphasis-of-matter paragraph help readers?",
+            "What makes a refinancing commitment reliable?",
+            "What if the doubt returns next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.doubt-alleviated-report.card-plain": 1,
-        "aud-going-concern.doubt-alleviated-report.card-example": 1,
-        "aud-going-concern.doubt-alleviated-report.card-matters": 1
+        "aud-going-concern.doubt-alleviated-report.card-example": 2,
+        "aud-going-concern.doubt-alleviated-report.card-matters": 2,
+        "aud-going-concern.doubt-alleviated-report.card-detail": 1
       }
     },
     {
@@ -946,46 +966,47 @@
       "hash": "c73efce15a23",
       "answers": [
         {
-          "id": "aud-going-concern.inappropriate-basis.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ordinary statements assume that the company will carry on: buildings are shown at cost less depreciation because the company will keep using them. If the company is certain to close, that assumption is false, and it runs through every line. Nothing on the page means what it seems to mean.\n\nA good note cannot repair that, because the numbers themselves were built on the wrong foundation. So there is no milder choice: the auditor says that the statements are **not** fairly presented. Doubt about the future is different, since a company in doubt may still survive.",
+          "id": "aud-going-concern.inappropriate-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two different problems are easy to confuse here: **doubt about the future** and **the wrong basis for the numbers**.\n\n**Substantial doubt.** The company may fail, and it may survive. Until liquidation is imminent, the going concern basis is still appropriate. The answer is disclosure, and the opinion depends on whether the disclosure is adequate.\n\n**Inappropriate basis.** The company is not going to continue, for example because liquidation is imminent. The statements still measure everything as if it would: equipment at cost less depreciation, inventory at normal values. That assumption runs through every line, so the effect is pervasive by its nature. That is why the opinion is **adverse**, with no \"qualified\" alternative.\n\n**Can a note fix it?** No. Disclosure can add missing information, but it cannot make numbers right that were measured on the wrong basis.\n\n**What should the company do?** Use the **liquidation basis**. The auditor then reports on those statements, typically with an emphasis-of-matter paragraph about the basis. Going concern language no longer applies, because nobody is in doubt.\n\n**Three outcomes to keep apart:**\n\n- Doubt, adequately disclosed: unmodified, with added language.\n- Doubt, inadequately disclosed: qualified or adverse.\n- Wrong basis: adverse only.\n\nOn the exam, words such as \"liquidation is imminent\" and \"still uses the going concern basis\" signal the third.",
           "followups": [
-            "What basis should the company use instead?",
-            "When is liquidation considered imminent?",
-            "Does full disclosure ever cure the wrong basis?"
+            "How are assets shown on the liquidation basis?",
+            "What does the auditor add when the right basis is used?",
+            "When does doubt become imminent liquidation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.inappropriate-basis.card-example.v1",
+          "id": "aud-going-concern.inappropriate-basis.card-example.v2",
           "preset": "card-example",
-          "text": "On December 10, the owners of Cub Co. voted to dissolve the company and sell everything by spring. Buyers for the equipment have been lined up. Cub's December 31 balance sheet still shows that equipment at $1,800,000, its cost less depreciation, though the buyers will pay $600,000.\n\nA note mentions the vote. That does not help: every asset and liability is still measured as though Cub would go on for years. The auditor issues an **adverse opinion**.\n\nIf Cub restates using the liquidation basis, the auditor reports on those statements instead, typically with an emphasis-of-matter paragraph about the basis.",
+          "text": "On December 10, the owners of Cub Co. vote to dissolve the company and sell everything by spring. Buyers for the equipment are lined up.\n\n1. **The balance sheet.** At December 31, it still shows the equipment at $1,800,000, which is cost less depreciation.\n2. **What it will bring.** The buyers will pay $600,000, so the balance sheet shows $1,800,000 - $600,000 = $1,200,000 more than Cub will receive.\n3. **The note.** It mentions the vote. The numbers are unchanged.\n4. **Is the going concern basis appropriate?** No. Cub is closing.\n5. **Opinion:** **adverse**.\n\nIf Cub restates its accounts on the liquidation basis, the auditor reports on those instead, typically with an emphasis-of-matter paragraph about the basis.\n\n**Change one fact.** The owners have **discussed** closing but have decided nothing, and Cub is still trading while it looks for a buyer for the business. Liquidation is not imminent, so the going concern basis can still be used. The questions become whether substantial doubt exists and whether the notes say so. With good disclosure, the opinion would be unmodified.",
           "followups": [
-            "Would going concern language appear in the second report?",
-            "What if the owners were only thinking about closing?",
-            "Why is a qualified opinion not enough here?"
+            "Why can't the opinion be qualified in the first case?",
+            "What language would the report include in the second case?",
+            "Who chooses the basis of accounting?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-going-concern.inappropriate-basis.card-matters.v1",
+          "id": "aud-going-concern.inappropriate-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "Creditors of a closing company want to know one thing: what will be left to pay us? Statements on the usual basis answer a different question. Equipment shown at $1,800,000 that will fetch $600,000 lets a creditor believe the debts are covered when they are not.\n\nA qualified opinion would suggest that the rest can be trusted once one item is set aside. Here nothing can. Only an adverse opinion tells creditors not to use these numbers when they decide whether to settle, sue, or wait.",
+          "text": "Creditors of a closing company need to know what will be left to pay them. Statements on the ordinary basis answer another question: what do these assets cost a business that means to keep using them?\n\nSuppose Koala Co. is about to be liquidated and still prepares ordinary statements. They show assets of $5,000,000 and debts of $3,000,000.\n\n1. A creditor owed $400,000 is offered an immediate settlement of $240,000. It looks at the balance sheet, sees $5,000,000 against $3,000,000, and refuses. It expects to be paid in full.\n2. The assets are sold and bring $1,500,000.\n3. If all creditors share equally, each receives $1,500,000 ÷ $3,000,000 = 50 cents on the dollar. This one gets $400,000 × 50% = $200,000.\n4. Refusing the offer cost it $240,000 - $200,000 = $40,000, along with a year of waiting.\n\nA qualified opinion would have implied that the figures were sound apart from one item. The creditor might have adjusted for that item and still trusted the rest. With the wrong basis there is no sound part to fall back on. An adverse opinion tells the creditor to put the statements aside and ask for figures that show what the assets will fetch.\n\nHonest notes would not have helped enough, because people act on the totals.",
           "followups": [
-            "How does this differ from inadequate disclosure?",
-            "What does an adverse opinion say about the statements?",
-            "Who decides which basis to use, management or the auditor?"
+            "How is this different from inadequate disclosure?",
+            "Does going concern language belong in liquidation statements?",
+            "What would show that liquidation is imminent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-going-concern.inappropriate-basis.card-plain": 1,
-        "aud-going-concern.inappropriate-basis.card-example": 1,
-        "aud-going-concern.inappropriate-basis.card-matters": 1
+        "aud-going-concern.inappropriate-basis.card-example": 2,
+        "aud-going-concern.inappropriate-basis.card-matters": 2,
+        "aud-going-concern.inappropriate-basis.card-detail": 1
       }
     }
   ]

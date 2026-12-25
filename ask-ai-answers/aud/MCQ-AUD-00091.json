@@ -3,33 +3,33 @@
   "hash": "81fcc657ce0f",
   "answers": [
     {
-      "id": "MCQ-AUD-00091.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00091.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a compilation, with the lack of independence disclosed. The bank needs an accountant's report, and the firm is not independent.\n\n**A compilation, with the lack of independence disclosed in the report.** This is the answer. A compilation gives no assurance, so independence is not required. The report may also give the reasons.\n\n**A review, with the lack of independence disclosed in the report.** A review requires independence. Disclosure does not cure it.\n\n**A preparation engagement, with a report that discloses the lack of independence.** Preparation needs no independence, but it has no report, only a legend on each page.\n\n**An audit, with the lack of independence disclosed in an emphasis-of-matter paragraph.** An audit requires independence, and no paragraph can cure the lack of it.",
+      "text": "The answer is a compilation, with the lack of independence disclosed in the report. Two facts decide it: the firm is not independent, and the bank requires an accountant's report. A compilation is the only engagement that meets both.\n\n**A compilation, with the lack of independence disclosed in the report.** This is the answer. A compilation provides no assurance, so independence is not required. The accountant may issue a compilation report as long as the report discloses that the accountant is not independent, and the accountant may also describe the reasons.\n\n**A review, with the lack of independence disclosed in the report.** A review provides limited assurance, and independence is required for it. Disclosing the lack of independence does not cure it, so the firm may not issue a review report.\n\n**A preparation engagement, with a report that discloses the lack of independence.** A preparation engagement does not require independence, and no disclosure is needed. But it has no report at all, only a \"no assurance is provided\" legend on each page. It would not give the bank the accountant's report it requires.\n\n**An audit, with the lack of independence disclosed in an emphasis-of-matter paragraph.** An audit provides reasonable assurance and requires independence. An emphasis-of-matter paragraph cannot cure the lack of it, and an auditor who is not independent cannot express an opinion.",
       "followups": [
-        "May the compilation report explain why the firm is not independent?",
         "Do agreed-upon procedures engagements require independence?",
-        "What does a compilation report say about assurance?"
+        "What does a compilation report say about assurance?",
+        "How does the compilation report word the lack of independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00091.mcq-concept.v2",
+      "id": "MCQ-AUD-00091.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When an accountant gives assurance, independence is required.\n\n| Engagement | Assurance | Report | Independence |\n|---|---|---|---|\n| Audit | Reasonable | Opinion | Required |\n| Review | Limited | Conclusion | Required |\n| Compilation | None | Compilation report | Not required, but a lack of it must be disclosed |\n| Preparation | None | No report; a legend on each page | Not required, and no disclosure |\n\nDisclosure helps only where independence is not required in the first place. Bear needs a report from a firm that is not independent. That rules out an audit, a review, and a preparation engagement, leaving a compilation.\n\nSee [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "text": "This question tests how independence lines up with assurance in the engagements a firm can offer a nonissuer. The idea is simple: when an accountant gives assurance, users rely on the accountant's objectivity, so independence is required. When no assurance is given, the standards relax the rule.\n\n| Engagement | Assurance | Report | Independence |\n|---|---|---|---|\n| Audit | Reasonable | Opinion | Required |\n| Review | Limited | Conclusion | Required |\n| Compilation | None | Compilation report | Not required, but a lack of it must be disclosed |\n| Preparation | None | No report; a legend on each page | Not required, and no disclosure |\n\nDisclosure helps only where independence is not required in the first place. For an audit or a review, no paragraph or disclosure can make up for a lack of independence.\n\nBear Co. needs two things: an engagement the firm can perform without independence, and a report for the bank. Independence rules out the audit and the review. The bank's demand for a report rules out the preparation engagement. That leaves a compilation, with the report disclosing that the firm is not independent. See [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
       "followups": [
         "Which attestation engagements require independence?",
         "What does an accountant do in a compilation?",
         "Why does a preparation engagement need no disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00091.mcq-explain-choices": 2,
-    "MCQ-AUD-00091.mcq-concept": 2,
+    "MCQ-AUD-00091.mcq-explain-choices": 4,
+    "MCQ-AUD-00091.mcq-concept": 3,
     "MCQ-AUD-00091.mcq-remember": 1
   }
 }

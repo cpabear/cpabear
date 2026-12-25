@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00395.mcq-concept.v2",
+      "id": "MCQ-FAR-00395.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A purchase commitment is normally only disclosed. But if the market price falls below a firm, noncancelable contract price, the buyer has already lost value. It records the loss and a liability now, unless firm sales contracts protect the goods.\n\nThe rule works one way. A price below market is not recorded as a gain, so it cannot offset another commitment's loss.\n\nSo A, bought at $25 against a $21 market, gives a $32,000 loss. B gives nothing.\n\nSee [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
+      "text": "This question tests how losses on firm purchase commitments are measured when a company has more than one commitment, and the one-sided nature of the rule.\n\nAn unexecuted purchase commitment is normally just disclosed. The exception: when the market price of goods under a firm, noncancelable commitment falls below the contract price, and firm sales contracts do not protect the goods, the buyer has already lost value. It recognizes the expected loss and a liability in the current period, measured the way inventory losses are.\n\nThe rule is conservative, like the inventory rules it mirrors. Losses are recognized before delivery; gains are not. A commitment priced below market produces no gain, so it cannot offset a loss on another commitment.\n\n| Commitment | Contract vs. market | Result |\n|---|---|---:|\n| A: 8,000 units | $25 vs. $21, a $4 loss per unit | $32,000 loss |\n| B: 3,000 units | $40 vs. $44, a $4 advantage per unit | Nothing recorded |\n\nKodiak's Year 1 loss on purchase commitments is therefore $32,000, with a matching liability, which is the answer. B's materials will simply be recorded at their $40 cost when they arrive. See [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
       "followups": [
         "What if Commitment A were partly covered by a sales contract?",
         "What is recorded when Commitment A's materials arrive?",
         "How is this rule like lower of cost and NRV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00395.mcq-steps.v2",
+      "id": "MCQ-FAR-00395.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take each commitment separately.** Neither has a protecting sales contract.\n2. **Commitment A.** Market is below contract: 8,000 × ($25 - $21) = $32,000 loss.\n3. **Commitment B.** Market ($44) is above contract ($40): record nothing.\n4. **Do not net.** B does not reduce A's loss.\n\nThe answer is **$32,000**, with a liability for the same amount.",
+      "text": "1. **Check each commitment for a loss.** Both are firm and noncancelable, and neither is covered by firm sales contracts. Compare contract and market prices one commitment at a time.\n2. **Commitment A.** Market is below contract: $25 - $21 = $4 a unit. Loss: 8,000 × $4 = $32,000.\n3. **Commitment B.** Market is above contract: $44 vs. $40. There is no loss, and a commitment priced below market produces no gain. Record nothing.\n4. **Do not net.** B's $12,000 advantage (3,000 × $4) does not reduce A's loss.\n5. **Total.** Loss on purchase commitments: $32,000, with a liability of the same amount.\n\nThe answer is $32,000.\n\nOn the exam, when a table lists several commitments, work each row separately and drop any row where the market price is above the contract price.",
       "followups": [
         "What if Commitment B's market price had fallen to $38?",
         "How would sales contracts change Commitment A's loss?",
         "When is the liability on Commitment A settled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00395.mcq-explain-choices": 1,
-    "MCQ-FAR-00395.mcq-concept": 2,
-    "MCQ-FAR-00395.mcq-steps": 2
+    "MCQ-FAR-00395.mcq-concept": 3,
+    "MCQ-FAR-00395.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "163616904e44",
   "answers": [
     {
-      "id": "MCQ-ISC-00701.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00701.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to present the ten-year requirement under DC2 and the June 1 change under DC9. The new period is a system requirement from law, and changing procedures mid-period is a significant change.\n\n**Present the ten-year requirement under DC2 and the June 1 change under DC9.** This is the answer. DC9 asks for the date and how retention worked before (seven years) and after (ten years).\n\n**Present the ten-year requirement under DC2 only, since the law itself sets it.** A Type 2 description covers the whole period, including five months under the old procedures.\n\n**Present the change under DC9 only, since laws are outside the system.** Laws are not components, but they create system requirements that DC2 asks for.\n\n**Disclose the change as a system incident under DC4, with its timing.** Kodiak changed procedures to comply. Nothing failed and no commitment was missed.",
+      "text": "The answer is to present the ten-year requirement under DC2 and the June 1 change under DC9. The new retention period is a system requirement that comes from law, and changing the procedures partway through the period is a significant change that a Type 2 description must disclose.\n\n**Present the ten-year requirement under DC2 and the June 1 change under DC9.** This is the answer. System requirements include those that arise from laws and regulations, so the ten-year retention period is one of the principal requirements DC2 asks the description to present. DC9's examples of significant changes include changes to laws that affect the system requirements, so the description gives the date, June 1, Year 2, and how retention and deletion worked before (seven years) and after (ten years).\n\n**Present the ten-year requirement under DC2 only, since the law itself sets it.** DC2 presents the requirement as it now stands, but a Type 2 description covers the whole period, not just its end. For five months of Year 2, Kodiak kept records under the old seven-year procedures. DC9 asks for that change, with the before and after.\n\n**Present the change under DC9 only, since laws are outside the system.** Laws are not components of the system, but they create system requirements. The ten-year retention period belongs among the principal requirements DC2 asks for.\n\n**Disclose the change as a system incident under DC4, with its timing.** A change is not an incident. Nothing failed and no commitment was missed: Kodiak changed its procedures to comply with the law. DC9, not DC4, covers changes, including changes to laws that affect the system requirements.\n\nKodiak's 300 employer clients do not affect the answer.",
       "followups": [
         "What is the difference between commitments and system requirements?",
         "Would a Type 1 description mention the June 1 change?",
         "Why does confidentiality make retention and deletion part of the system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00701.mcq-concept.v2",
+      "id": "MCQ-ISC-00701.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A law can reach a description twice.\n\n- **DC2** asks for principal service commitments and system requirements, including those that come from laws and regulations.\n- **DC9** asks a Type 2 description for significant changes during the period, with each one's date and how things differed before and after. Its examples include changes to laws affecting system requirements.\n\nSo the ten-year retention rule goes under DC2. Kodiak's June 1, Year 2, change from seven to ten years goes under DC9. Nothing failed, so DC4 does not apply.\n\nSee [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
+      "text": "This question combines two description criteria: DC2, which presents the system requirements, and DC9, which presents significant changes during a Type 2 period.\n\nThe idea: a law can reach a description twice. First, it sets a rule the system must follow, which readers need to know to understand the controls. Second, if the law arrives or changes during the period, the system changes in response, and readers need to know when and how, because the controls before and after the change were different.\n\nThe rules:\n\n- **DC2** asks for the principal service commitments and system requirements. System requirements include those that come from laws and regulations.\n- **DC9** asks a Type 2 description for the relevant details of significant changes during the period, including the **date** of each and how the system differed **before and after**. Its examples include changes to laws that affect the system requirements.\n\n| What happened | Criterion | What the description says |\n|---|---|---|\n| A state law requires ten-year retention | DC2 | The ten-year retention requirement |\n| Kodiak changed its retention and deletion procedures on June 1, Year 2 | DC9 | The date, and retention of seven years before and ten after |\n\nWith confidentiality in scope, retention and deletion of the claims records are inside the system's boundaries, so the change is a change to the system. Nothing failed, so DC4 does not apply. The description presents the ten-year requirement under DC2 and the June 1 change under DC9. See [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
       "followups": [
         "What other kinds of changes does DC9 give as examples?",
         "Which records might reveal a change the change log missed?",
         "Are deletion procedures inside the boundaries when confidentiality applies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00701.mcq-explain-choices": 2,
-    "MCQ-ISC-00701.mcq-concept": 2,
+    "MCQ-ISC-00701.mcq-explain-choices": 3,
+    "MCQ-ISC-00701.mcq-concept": 3,
     "MCQ-ISC-00701.mcq-remember": 1
   }
 }

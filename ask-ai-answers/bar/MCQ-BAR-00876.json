@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00876.mcq-concept.v2",
+      "id": "MCQ-BAR-00876.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The basic governmental fund statements stay readable by giving columns only to major funds and pooling the rest. A nonmajor fund's own numbers appear further back, in combining statements.\n\nThose combining statements come after the required supplementary information. They are supplementary information, not part of the basic financial statements.\n\nHere the general fund is always major, and the capital projects fund meets the major fund criteria. The nine special revenue funds are nonmajor, so they share one column, and each gets its own statements in the combining statements. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
+      "text": "This question tests where fund detail appears in a government's annual report.\n\nThe idea: the basic governmental fund statements have to stay readable, so they give a column only to the funds that matter most, the major funds, and pool everything else. Readers who want a nonmajor fund's own numbers find them further back, in combining statements.\n\n| Part of the report | What it holds | Bear City's nine nonmajor special revenue funds |\n|---|---|---|\n| Basic financial statements | A column for each major fund, one nonmajor column, and a total | Combined in one column |\n| Notes to the basic statements | Explanations of the amounts in the statements | Not presented fund by fund |\n| Required supplementary information | Items GASB requires outside the basic statements, such as MD&A and budgetary comparisons | Not here |\n| Other supplementary information, after the RSI | Combining statements | Each fund's own statements |\n\nThe general fund is always major, and the capital projects fund meets the major fund criteria, so each gets its own column. The nine special revenue funds do not, so they share the nonmajor column, and their individual statements appear in combining statements after the RSI. Those combining statements are supplementary information, not part of the basic financial statements. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
       "followups": [
         "How is the nonmajor column usually labeled?",
         "Could management show one special revenue fund as major?",
         "Why does the capital projects fund get its own column?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00876.mcq-explain-choices": 1,
-    "MCQ-BAR-00876.mcq-concept": 2,
+    "MCQ-BAR-00876.mcq-concept": 3,
     "MCQ-BAR-00876.mcq-remember": 1
   }
 }

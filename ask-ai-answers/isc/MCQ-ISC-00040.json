@@ -3,33 +3,33 @@
   "hash": "1cc99f9a1b30",
   "answers": [
     {
-      "id": "MCQ-ISC-00040.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00040.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a duplicate check. The second entry repeated a transaction already recorded, and only a duplicate check compares a new entry with earlier ones.\n\n**Validity check.** This compares an entry with a list of valid values, such as vendors on file. The vendor was valid both times.\n\n**Duplicate check.** This is the answer. It rejects an invoice with a vendor and invoice number already on file, so the second copy would have been refused.\n\n**Range check.** This confirms a value is within set bounds. The amount was within the vendor's limit both times.\n\n**Completeness check.** This confirms required fields are filled in. Both entries had every field.",
+      "text": "The answer is a duplicate check. The second entry repeated a transaction already recorded, with the same vendor number and invoice number, and only a duplicate check compares a new entry with what has already been entered.\n\n**Validity check.** A validity check compares an entry with a list of valid values, such as the vendor master file. The vendor number was valid both times, so the check passes the second entry as readily as the first.\n\n**Duplicate check.** This is the answer. A duplicate check rejects a transaction already entered, such as a second invoice with the same vendor and invoice number. When the second clerk keyed the emailed PDF, the system would have found the mailed copy already on file and refused it, so the invoice would have been paid once.\n\n**Range check.** A range, or limit, check confirms that a value falls within set bounds. The amount was within the limit set for the vendor both times, so it passes.\n\n**Completeness check.** A completeness check confirms that required fields are filled in. Both entries had every required field, so this check passes them too.\n\nThe stem's last sentence rules out three choices on purpose: the vendor was valid, the amount was in range, and every field was filled. That leaves the one control that asks whether the transaction has been seen before.",
       "followups": [
         "Which fields should the duplicate check compare?",
         "What kind of error does a validity check catch?",
         "Can EDI orders be processed twice as well?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00040.mcq-concept.v2",
+      "id": "MCQ-ISC-00040.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each input check asks its own narrow question, so a transaction can pass several and still be wrong. Errors are cheapest to stop at entry.\n\nA validity check asks whether a value is allowed. A range check asks whether it is within bounds. A completeness check asks whether required fields are filled. A duplicate check asks whether this transaction was already entered.\n\nGrizzly's second entry was good on its own and wrong only because it repeated the first. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
+      "text": "This question tests the input validation controls in the chapter's table, and the fact that each one catches a different kind of error.\n\nInput validation deserves attention because errors are cheapest to stop at the point of entry. But each check asks its own narrow question, so a transaction can pass several checks and still be wrong:\n\n| Control | Question it asks | Grizzly's second entry |\n|---|---|---|\n| Validity check | Is this a valid value, such as a vendor in the master file? | Passes |\n| Range (limit) check | Is the value within set bounds? | Passes |\n| Completeness check | Are the required fields filled in? | Passes |\n| Duplicate check | Has this transaction already been entered? | Fails |\n\nThe first three look at the entry by itself. Only the duplicate check looks at the entry against the entries already made, comparing the new invoice's vendor and invoice number with those on file.\n\nAt Grizzly, the same invoice arrived twice, by mail and by email, and two different clerks entered it. Each entry, taken alone, was perfectly good: a real vendor, an acceptable amount, every field filled. What made the second one wrong is that it repeated the first. That is why the duplicate check is the control that would have prevented the second payment. See [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
       "followups": [
         "Is a limit check the same as a range check?",
         "Which input control catches a transposed account number?",
         "Why are errors cheapest to stop at entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00040.mcq-explain-choices": 2,
-    "MCQ-ISC-00040.mcq-concept": 2,
+    "MCQ-ISC-00040.mcq-explain-choices": 3,
+    "MCQ-ISC-00040.mcq-concept": 3,
     "MCQ-ISC-00040.mcq-remember": 1
   }
 }

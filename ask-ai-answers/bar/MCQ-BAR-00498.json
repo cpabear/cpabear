@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00498.mcq-concept.v2",
+      "id": "MCQ-BAR-00498.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The purpose of the software decides which rules apply.\n\n| | Internal use | For sale |\n|---|---|---|\n| Capitalization starts | Preliminary stage done, funding committed, completion probable | Technological feasibility |\n| Capitalization stops | Ready for intended use | General release |\n\n\"Training\" is easy to confuse. Training your own employees is expensed. Training materials that ship with a product are part of the product master, so they are capitalized. See [Summary](/bar/technical-accounting-assets-and-revenue/internally-developed-software#summary).",
+      "text": "This question tests the chapter's main contrast: the same kind of work is treated differently depending on whether the software is for the company's own use or for sale. The deciding question is always purpose.\n\n| | Internal use (ASC 350-40) | For sale (ASC 985-20) |\n|---|---|---|\n| Capitalization starts | Preliminary stage complete, funding committed, completion probable | Technological feasibility |\n| Capitalization stops | Ready for intended use | Available for general release |\n| What is capitalized | External direct costs, direct payroll, interest | Costs of the product masters, including documentation and training materials |\n| Always expensed | Preliminary stage, training, overhead, data conversion | Costs before feasibility (R&D), maintenance and support |\n\nApplying it to Panda:\n\n- Human resources system: the $250,000 of development payroll is capitalized; the $30,000 of staff training is expensed.\n- Product: the $100,000 of coding before feasibility is R&D; the $400,000 of coding and testing and the $50,000 of documentation and training materials for the masters are capitalized; the $40,000 of support is expensed.\n\n\"Training\" is the tricky word. Training Panda's own employees is a period cost, but training materials that ship with a product are part of what is sold. Panda capitalizes $250,000 + $400,000 + $50,000 = $700,000. See [Summary](/bar/technical-accounting-assets-and-revenue/internally-developed-software#summary).",
       "followups": [
         "How does amortization differ between the two projects?",
         "How is each project tested for impairment?",
         "Why is pre-feasibility coding expensed but internal coding capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00498.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00498.mcq-explain-choices": 1,
-    "MCQ-BAR-00498.mcq-concept": 2,
+    "MCQ-BAR-00498.mcq-concept": 3,
     "MCQ-BAR-00498.mcq-steps": 1
   }
 }

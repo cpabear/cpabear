@@ -3,33 +3,33 @@
   "hash": "fa8152835687",
   "answers": [
     {
-      "id": "MCQ-AUD-00430.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00430.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to perform more work at Grizzly, such as testing its own controls over pay rates. The qualified opinion means this control objective was not achieved, so reliance as planned is out.\n\n**Rely on the control as planned, since the deviations are described in the report.** Describing a deviation does not make the control effective.\n\n**Qualify the opinion on Grizzly's financial statements because of a scope limitation.** Evidence is still available at Grizzly, so there is no scope limitation.\n\n**Refer to the service auditor's qualified opinion in the auditor's report.** A processor's deviation is no reason to modify the opinion, and an unmodified report does not refer to the service auditor.\n\n**Perform more work at Grizzly, such as testing its own controls over pay rates.** This is the answer. For example, test Grizzly's review of pay rate change reports or do more substantive work on payroll.",
+      "text": "The answer is to perform more work at Grizzly, such as testing its own controls over pay rates. The service auditor's qualified opinion on the pay rate change control objective means that objective was not achieved, so Grizzly's auditor cannot rely on the control as planned and must get its evidence somewhere else.\n\n**Rely on the control as planned, since the deviations are described in the report.** Describing a deviation does not make the control effective. A Type 2 report describes every test and its results, good and bad, and here the service auditor concluded that the control objective was not achieved.\n\n**Qualify the opinion on Grizzly's financial statements because of a scope limitation.** There is no scope limitation. Grizzly's auditor can still obtain evidence at Grizzly, through Grizzly's own controls over pay rates or more substantive testing of payroll. A deviation at the service organization changes the audit plan, not the opinion.\n\n**Refer to the service auditor's qualified opinion in the auditor's report.** A deviation at the service organization is not a reason to modify the opinion, and the user auditor does not refer to the service auditor's work in a report with an unmodified opinion.\n\n**Perform more work at Grizzly, such as testing its own controls over pay rates.** This is the answer. When a relevant control did not operate effectively, the user auditor responds with evidence at the user entity: testing Grizzly's own controls over the outsourced data, such as its review of pay rate change reports, or performing more substantive procedures on payroll.\n\nThe report also ends September 30, so the auditor still needs evidence about October through December, whatever it does about the pay rate control.",
       "followups": [
         "What if the opinion were unmodified but listed deviations?",
         "When would a problem at a service organization limit scope?",
         "Can the auditor still rely on the processor's other controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00430.mcq-concept.v2",
+      "id": "MCQ-AUD-00430.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 2 report supports reliance only on controls that operated effectively. If a relevant control failed, or the service auditor modified the opinion on its control objective, the user auditor cannot rely on it as planned. It does more work at the user entity, such as:\n\n- testing the user entity's own controls over the outsourced data, or\n- performing more substantive procedures.\n\nThis is not a scope limitation, because evidence is still available at the user entity. It changes the audit plan, not the opinion.\n\nHere the deviations concern the very control Grizzly's auditor planned to rely on, so the auditor works more at Grizzly. It also still needs evidence about October through December. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
+      "text": "This question tests what the user auditor does when a SOC 1 Type 2 report shows that a control it planned to rely on did not work.\n\nThe idea: a SOC report is evidence, and a Type 2 report supports reliance only on controls that operated effectively. If the report shows that a relevant control failed, the evidence the auditor planned to get from that control is gone, and it has to get assurance another way.\n\nThe rule, from the steps for using a SOC 1 report: if a relevant control did not operate effectively, or the service auditor's opinion on a relevant control objective is modified, the user auditor cannot rely on that control as planned. It does more work at the user entity instead, such as:\n\n- testing the user entity's own controls over the outsourced data, or\n- performing more substantive procedures.\n\nWhat the problem does not do is limit the scope of the audit. Evidence is still available at the user entity, so the result is a change in the audit plan, not a modified opinion and not a reference to the service auditor.\n\nHere the service auditor found deviations and qualified its opinion on the pay rate change control objective, which covers the very control Grizzly's auditor planned to rely on. So Grizzly's auditor performs more work at Grizzly, for example testing Grizzly's review of pay rate change reports or doing more substantive work on payroll. It must still cover October through December as well. See [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
       "followups": [
         "How does a bridge letter help with October through December?",
         "Why isn't the failed control a scope limitation?",
         "What does the service auditor's opinion actually cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00430.mcq-explain-choices": 2,
-    "MCQ-AUD-00430.mcq-concept": 2,
+    "MCQ-AUD-00430.mcq-explain-choices": 3,
+    "MCQ-AUD-00430.mcq-concept": 3,
     "MCQ-AUD-00430.mcq-remember": 1
   }
 }

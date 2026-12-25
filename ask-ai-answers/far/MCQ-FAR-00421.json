@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00421.mcq-concept.v2",
+      "id": "MCQ-FAR-00421.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A bond's cash payments are fixed at issue. The price adjusts so the bond yields what the market requires.\n\n- The **stated rate** × face fixes the cash interest.\n- The **market rate** sets the price.\n\n| Coupon vs. market | Issued at |\n|---|---|\n| Equal | Par |\n| Higher | Premium |\n| Lower | Discount |\n\nPolar's 9% coupon beats the 8% market rate, so buyers pay more than face. Interest expense will be less than the $45,000 cash, because the premium is amortized.\n\nSee [Bonds Payable](/far/liabilities/long-term-liabilities-and-bonds#bonds-payable).",
+      "text": "This question tests the link between a bond's stated rate, the market rate, and its price. A bond's cash payments are fixed when it is issued, but the return investors require depends on the market. The price adjusts so that the bond yields exactly what the market demands.\n\n- The **stated (coupon) rate** times the face value fixes the cash interest. It never changes.\n- The **effective (market or yield) rate** is the return investors demand. It sets the price, because the price is the present value of the bond's cash flows discounted at that rate.\n\n| Coupon vs. market | Issued at | Carrying value |\n|---|---|---|\n| Coupon = market | Par | Face value |\n| Coupon > market | Premium | Above face value |\n| Coupon < market | Discount | Below face value |\n\nPolar's 9% coupon is above the 8% market rate. Investors who can earn only 8% elsewhere will bid the price above $500,000 until the bonds' yield falls to 8%, so the bonds sell at a premium. The cash interest still comes from the stated rate: $500,000 × 9% = $45,000 each December 31. Interest expense will be less than that cash, because the premium is amortized as a reduction of interest expense over the 10 years.\n\nThat is why the answer is Premium; $45,000. See [Bonds Payable](/far/liabilities/long-term-liabilities-and-bonds#bonds-payable).",
       "followups": [
         "Why does interest expense differ from the cash interest paid?",
         "How is the issue price of these bonds computed?",
         "When would a bond be issued at par?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00421.mcq-explain-choices": 1,
-    "MCQ-FAR-00421.mcq-concept": 2,
+    "MCQ-FAR-00421.mcq-concept": 3,
     "MCQ-FAR-00421.mcq-remember": 1
   }
 }

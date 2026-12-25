@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00946.mcq-concept.v2",
+      "id": "MCQ-BAR-00946.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An asset is impaired when its service utility drops significantly and unexpectedly. The notes disclose the carrying amount of impaired assets that are **idle at year-end**, whether the impairment is **permanent or temporary**. A temporary one is not written down, so the note is the only sign of it.\n\nThe notes also describe any impairment loss not apparent from the statements, with its amount and classification.\n\nThe clinic is impaired but in use. The community center and garage are impaired and idle.\n\nSee [Impaired and Idle Capital Assets](/bar/governmental-financial-statements/notes-to-financial-statements#impaired-and-idle-capital-assets).",
+      "text": "This question tests the GASB 42 disclosure of **impaired capital assets that are idle** at year-end.\n\nThe idea: an asset sitting unused is still in the capital asset totals. If its impairment is temporary, it is not written down, so nothing on the face of the statements shows that part of the reported capital assets is idle. The note fills that gap.\n\nThe rule: a capital asset is impaired when its service utility declines significantly and unexpectedly. The notes disclose:\n\n- for an impairment loss that is not apparent from the statements, a general description of the loss, its amount, and its classification, and\n- the carrying amount of impaired capital assets that are **idle at year-end**, whether the impairment is **permanent or temporary**.\n\n| Asset | Impaired? | Idle at year-end? | In the idle disclosure |\n|---|---|---|--:|\n| Health clinic | Yes | No: still in use | $0 |\n| Community center | Yes, temporarily | Yes | 3,000,000 |\n| Vehicle garage | Yes, permanently, and written down | Yes | 400,000 |\n| Total | | | $3,400,000 |\n\nThe section's closed elementary school works the same way as the community center: a temporary impairment, no loss recorded, and its carrying amount disclosed while it stands empty. See [Impaired and Idle Capital Assets](/bar/governmental-financial-statements/notes-to-financial-statements#impaired-and-idle-capital-assets).",
       "followups": [
         "What insurance recovery disclosures go with an impairment?",
         "Would the clinic count if it closed for repairs?",
         "Is the garage also an asset held for sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00946.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00946.mcq-explain-choices": 1,
-    "MCQ-BAR-00946.mcq-concept": 2,
+    "MCQ-BAR-00946.mcq-concept": 3,
     "MCQ-BAR-00946.mcq-steps": 1
   }
 }

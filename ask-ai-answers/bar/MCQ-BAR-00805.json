@@ -3,33 +3,33 @@
   "hash": "3c6394da9d8c",
   "answers": [
     {
-      "id": "MCQ-BAR-00805.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00805.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Prior-year statements of net assets and of changes in net assets.\" A plan using a beginning-of-year benefit date must show net assets at that date and the changes for the preceding year.\n\n**A statement of accumulated plan benefits at December 31, Year 3.** The plan chose the beginning-of-year date, so it need not add this.\n\n**Prior-year statements of net assets and of changes in net assets.** This is the answer. Net assets at December 31, Year 2, then line up with the January 1, Year 3, obligation.\n\n**No other statements, because the beginning of the year is the preferred date.** The end of the year is preferred. The beginning is allowed only with the added statements.\n\n**A reconciliation of the funded status the sponsor reports in its own statements.** That belongs to Kodiak Corp.'s accounting, not the plan's.",
+      "text": "The answer is \"Prior-year statements of net assets and of changes in net assets.\" A plan that presents its benefit information as of the beginning of the year must also present net assets as of that date and the changes in net assets for the preceding year, so the assets and the obligation are compared at the same date.\n\n**A statement of accumulated plan benefits at December 31, Year 3.** This is the end-of-year benefit information the plan chose not to present. A plan may use either the beginning or the end of the year as its benefit date, so it need not add end-of-year information. What the beginning-of-year choice requires is the prior year's net asset statements.\n\n**Prior-year statements of net assets and of changes in net assets.** This is the answer. Kodiak's obligation is measured at January 1, Year 3, so the plan adds a statement of net assets at that date (the end of Year 2) and a statement of changes in net assets for Year 2. Its net assets and its obligation can then be compared at the same date, and their changes cover the same period.\n\n**No other statements, because the beginning of the year is the preferred date.** This reverses the preference. The end of the year is the preferred benefit date. The beginning of the year is allowed, but only with the added prior-year statements.\n\n**A reconciliation of the funded status the sponsor reports in its own statements.** The funded status on the sponsor's balance sheet comes from Kodiak Corp.'s own pension accounting under ASC 715 and belongs in Kodiak Corp.'s own statements. The plan's statements report on the plan as a separate entity.",
       "followups": [
         "Why is the end of the year the preferred date?",
         "What does the statement of changes in accumulated plan benefits show?",
         "Could Kodiak put the benefit information in the notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00805.mcq-concept.v2",
+      "id": "MCQ-BAR-00805.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Funded status compares net assets with accumulated plan benefits, so both must be at the same date.\n\n- **End-of-year benefit date** (preferred): it already matches the current net asset statement.\n- **Beginning-of-year benefit date** (allowed): also present net assets as of that date and the changes in net assets for the preceding year.\n\nKodiak measures benefits at January 1, Year 3, so it adds a statement of net assets at December 31, Year 2, and of changes in net assets for Year 2.\n\nSee [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
+      "text": "This question tests a matching rule: a plan's net assets and its obligation must be compared at the same date.\n\nA defined benefit plan's funded status is the comparison of net assets available for benefits with the actuarial present value of accumulated plan benefits. That comparison means something only if both amounts are as of the same day. The net asset statements are as of the end of the plan year, but the plan may measure its benefit information as of either the beginning or the end of the year.\n\nThe rule:\n\n- **End-of-year benefit date** (preferred): the current year's net asset statements line up with the benefit information as they are.\n- **Beginning-of-year benefit date**: the plan must also present a statement of net assets as of that date and a statement of changes in net assets for the preceding year, so the assets and the obligation are compared at the same date and their changes cover the same period.\n\n| Kodiak's plan presents | Date or period |\n|---|---|\n| Accumulated plan benefits | January 1, Year 3 |\n| Statement of net assets available for benefits | December 31, Year 3, plus the added January 1, Year 3 (December 31, Year 2) |\n| Statement of changes in net assets available for benefits | Year 3, plus the added Year 2 |\n\nSo the plan must add prior-year statements of net assets and of changes in net assets. See [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
       "followups": [
         "What does comparing at the same date let a reader see?",
         "Does a defined contribution plan face this choice of date?",
         "What if Kodiak measured benefits at December 31, Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00805.mcq-explain-choices": 2,
-    "MCQ-BAR-00805.mcq-concept": 2,
+    "MCQ-BAR-00805.mcq-explain-choices": 3,
+    "MCQ-BAR-00805.mcq-concept": 3,
     "MCQ-BAR-00805.mcq-remember": 1
   }
 }

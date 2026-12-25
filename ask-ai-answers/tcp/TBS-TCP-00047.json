@@ -3,45 +3,45 @@
   "hash": "09b22c882095",
   "answers": [
     {
-      "id": "TBS-TCP-00047.tbs-concept.v1",
+      "id": "TBS-TCP-00047.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An owner who loses property to a fire, theft or condemnation may elect under §1033 to defer gain by buying replacement property.\n\n- **Recognized gain.** It is the lesser of the realized gain or the proceeds not reinvested. Borrowed money counts toward the cost.\n- **Basis.** The replacement's basis is its cost less the deferred gain.\n- **Similar use.** Replacements for fire and theft must be similar or related in service or use.\n- **Condemned real property.** Business or investment real property may be replaced with like-kind real property.\n- **Deadline.** It generally ends 2 years after the close of the year of gain, or 3 years for such condemned real property.\n\nHere each of the three losses is tested separately. See [Gain Recognition and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis).",
+      "text": "An owner whose property burns, is stolen, or is taken by the government did not choose to cash in. If the insurance or award goes back into similar property, §1033 lets the owner elect to put the gain off. Whatever is not put back is taxed.\n\n- **Realized gain.** Take all of the proceeds less adjusted basis. Money the insurer pays to a lender counts, because it pays the owner's debt.\n- **Recognized gain.** It is the lesser of the realized gain or the proceeds not reinvested. The test compares total proceeds with the total cost of the replacement. Borrowed money is part of that cost, and the insurance money itself does not have to be traced into the new property.\n- **Basis.** The replacement's basis is its cost less the deferred gain, so the gain is taxed later.\n- **What qualifies.** After a fire or theft, the replacement must be similar or related in service or use, which means that it does the same job. Condemned real property held for business or investment has a broader test: any like-kind real property.\n- **Deadline.** The period ends 2 years after the close of the first tax year in which gain is realized. It is 3 years for that condemned real property.\n- **Which return.** The election is made for the year the gain is realized, often before anything is bought. If the owner later spends too little, the gain goes back to that same year.\n\nFenwick has three separate events, so test each one alone: what kind of loss it was, what replaced the property, and whether the cost reached the proceeds. See [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements).",
       "followups": [
-        "What does similar or related in service or use mean?",
-        "Why does borrowed money count as reinvestment?",
-        "When is a gain realized in a conversion?"
+        "What if the replacement comes from a related company?",
+        "When does the replacement period begin?",
+        "What happens in a direct conversion with no cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00047.tbs-steps.v1",
+      "id": "TBS-TCP-00047.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Warehouse gain (first table, B2, B3).** From the Insurance Settlement Letter, proceeds are $610,000, including the bank's share. Realized gain is $610,000 - $260,000 = $350,000. The new building cost $650,000, more than the proceeds, so nothing is recognized.\n2. **Warehouse basis (B4).** Subtract the deferred gain from the new building's cost: $650,000 - $350,000 = $300,000.\n3. **Parcel gain and basis (B5, B6).** The realized gain is $240,000 - $90,000 = $150,000. Only $240,000 - $200,000 = $40,000 of the award is not reinvested, so $40,000 is recognized. The deferred $110,000 lowers the new basis to $200,000 - $110,000 = $90,000.\n4. **Van (B7).** A forklift is not similar in use to a delivery van. So the whole $30,000 - $18,000 = $12,000 gain is recognized.\n5. **Deadline (second table, B2).** Condemned business real property gets 3 years after 2026 ends, so choose December 31, 2029.\n6. **Office condominium (B3).** Choose yes, because like-kind real property may replace condemned business real property.\n7. **Reporting year (B4).** Gain belongs to 2026, the year it was realized. Fenwick amends that return if it had claimed full deferral.",
+      "text": "1. **Warehouse, realized gain (first table, B2).** The settlement letter shows $610,000: $150,000 to the bank and $460,000 to Fenwick. The bank's part paid Fenwick's own mortgage, so it counts. $610,000 - $260,000 = **$350,000**.\n2. **Warehouse, recognized gain (B3).** The log puts the new warehouse at $650,000, including the $530,000 loan. That is more than the $610,000 of proceeds, so **$0** is recognized. Using $300,000 of the insurance to pay down the line of credit does no harm. The tempting mistake is to compare cash with cash: $460,000 - $120,000 = $340,000.\n3. **Warehouse, new basis (B4).** All of the gain is deferred: $650,000 - $350,000 = **$300,000**.\n4. **Parcel 17-C, recognized gain (B5).** The realized gain is $240,000 - $90,000 = $150,000. The award exceeds the condominium's price by $240,000 - $200,000 = $40,000. The lesser amount is **$40,000**.\n5. **Condominium, basis (B6).** The deferred gain is $150,000 - $40,000 = $110,000, so basis is $200,000 - $110,000 = **$90,000**.\n6. **Delivery van (B7).** The van carried goods to customers, and the forklift moves pallets inside a building. They do different jobs, so the forklift does not qualify, and no other van will be bought. The whole gain is recognized: $30,000 - $18,000 = **$12,000**. Spending $35,000 on the forklift, more than the insurance paid, does not help.\n7. **Parcel 17-C, last day (second table, B2).** The award was paid in 2026, so the gain was realized in 2026. The parcel is condemned business real property, which gets 3 years after that year closes: **December 31, 2029**. December 31, 2028, is the 2-year date for the fire and the theft. August 10, 2029, counts from the taking instead of from year-end.\n8. **Parcel 17-C, does the condominium qualify (B3).** Choose **Yes, because condemned real property held for business or investment may be replaced with like-kind real property**. An office and a parking lot do different jobs, but the similar-use test is not the one that applies.\n9. **Parcel 17-C, year of the $40,000 (B4).** Choose **2026, the year the gain was realized, on an amended return if the original return claimed full deferral**. Buying in 2027 does not move the gain to 2027. If the purchase closes before Fenwick files, the $40,000 goes on the original 2026 return.",
       "followups": [
-        "Would the van gain be ordinary income?",
-        "What if the warehouse had cost less than the proceeds?",
-        "Why does the fire have a shorter deadline?"
+        "What if the condominium had cost more than the award?",
+        "What if the insurer had paid in January 2027?",
+        "What if Fenwick had bought the condominium from its subsidiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00047.tbs-exhibits.v2",
+      "id": "TBS-TCP-00047.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Insurance Settlement Letter.** The settlement was paid in two parts, one to the bank and one to Fenwick. Decide how much of it counts as proceeds for the warehouse gain. The note that the land was not damaged confirms only the building was lost.\n\n**Condemnation Award Notice.** The award and the August 10 taking date set the parcel's gain, year and deadline. Note that the county took business property.\n\n**Fixed Asset and Replacement Log.** This gives each asset's basis, proceeds and replacement. For the warehouse, decide whether borrowed money counts as part of the replacement's cost, and whether paying down the line of credit matters. For the van, decide whether the forklift qualifies.\n\n**Email from Chief Financial Officer.** Note that Fenwick wants every deferral, and check the filing dates against the parcel's reporting year.",
+      "text": "**Insurance Settlement Letter.** This gives the proceeds for the warehouse.\n\n- **The two payments.** One went to the bank and one to Fenwick. Decide whether the payment that Fenwick never held is part of what it received for the building.\n- **The payment date.** It fixes the year in which the gain is realized.\n- **The land.** It was not damaged, so only the building is converted.\n\n**Condemnation Award Notice.** This is for the parcel, in both tables.\n\n- **The award.** Compare it with the parcel's basis, then with the cost of the replacement.\n- **The use of the parcel.** Employee parking tells you whether it was business property, which decides both the replacement test and the length of the period.\n- **The dates.** May 4 is when the threat began, and August 10 is when the award was paid. Work out which one fixes the year of the gain. Then see whether the period is counted from that day or from the end of a year.\n\n**Fixed Asset and Replacement Log.** Each row holds one complete problem.\n\n- **Adjusted basis and proceeds.** The difference is the realized gain.\n- **Warehouse row.** Use the total cost of the rebuilding. Decide whether the way it was paid for, or what Fenwick did with the insurance money, makes any difference.\n- **Parcel row.** Use the planned price, as the task tells you to.\n- **Van row.** Put the van and the forklift side by side and ask what each one does for the business. The original cost and depreciation affect only the character of any gain, which no row asks for.\n- **The note on sellers.** They are unrelated, so the bar on buying from a related person is not an issue.\n\n**Email from Chief Financial Officer.** Fenwick wants every deferral it can get, so assume it makes each available election. The due date and extension bear on which return is filed first. Ask whether they change the year in which a gain is taxed.",
       "followups": [
-        "How is replacement basis figured?",
-        "What counts as amount realized in a conversion?",
-        "Which replacement standard applies to condemned land?"
+        "What makes a threat of condemnation real?",
+        "How does a homeowner in a disaster area get more time?",
+        "Does the old holding period carry over to the replacement?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00047.tbs-concept": 1,
-    "TBS-TCP-00047.tbs-steps": 1,
-    "TBS-TCP-00047.tbs-exhibits": 2
+    "TBS-TCP-00047.tbs-concept": 2,
+    "TBS-TCP-00047.tbs-steps": 2,
+    "TBS-TCP-00047.tbs-exhibits": 3
   }
 }

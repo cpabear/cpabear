@@ -3,33 +3,33 @@
   "hash": "b5907101124d",
   "answers": [
     {
-      "id": "MCQ-REG-00262.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00262.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Yes, because Grizzly is insolvent and the goods are in transit. A seller that learns the buyer is insolvent may stop a shipment of any size while a carrier holds it.\n\n**Yes, because Grizzly is insolvent and the goods are in transit.** This is the answer. Polar may stop the cartons and refuse delivery except for cash.\n\n**Yes, but only after demanding adequate assurance from Grizzly.** That demand is for doubts about future performance. Insolvency lets Polar stop delivery at once.\n\n**No, because title and risk passed to Grizzly when Polar shipped.** They did pass at the carrier, under \"FOB Polar's warehouse.\" But the right to stop goods lasts until the buyer receives them, regardless.\n\n**No, because 20 cartons are less than a carload or truckload.** The size limit applies to breaches other than insolvency.",
+      "text": "The answer is yes, because Grizzly is insolvent and the goods are in transit. A seller that learns the buyer is insolvent may stop goods in a carrier's possession, whatever the size of the shipment.\n\n**Yes, because Grizzly is insolvent and the goods are in transit.** This is the answer. On May 3 the cartons were still with the carrier, and Polar had just learned that Grizzly was insolvent. Polar may stop them and then refuse to deliver them except for cash.\n\n**Yes, but only after demanding adequate assurance from Grizzly.** A demand for adequate assurance is the remedy for reasonable grounds for insecurity about the other party's future performance. A seller that learns the buyer is insolvent does not have to wait; it may stop goods in transit at once.\n\n**No, because title and risk passed to Grizzly when Polar shipped.** \"FOB Polar's warehouse\" makes this a shipment contract, so title and risk did pass at the carrier on May 1. But the right to stop goods in transit does not depend on either. It lasts until the buyer receives the goods.\n\n**No, because 20 cartons are less than a carload or truckload.** The size limit applies when the seller stops delivery for a breach other than insolvency. When the buyer is insolvent, a shipment of any size can be stopped.",
       "followups": [
         "What if the cartons had already reached Grizzly?",
         "Could Polar stop a small shipment for nonpayment alone?",
         "What can Polar do with the cartons once stopped?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00262.mcq-concept.v2",
+      "id": "MCQ-REG-00262.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A seller may stop delivery of goods a carrier holds when the buyer breaches or is insolvent. How much it may stop depends on the reason:\n\n| Reason | What the seller may stop |\n|---|---|\n| The buyer is insolvent | A shipment of any size |\n| Any other breach | Only a carload, truckload, planeload, or larger shipment |\n\nThis right lasts until the buyer receives the goods, even if title and risk have passed. Once an insolvent buyer has them, the seller can only try to reclaim them, under a narrow rule.\n\nPolar's cartons were still in transit when it learned of the insolvency, so the small size does not matter. See [Seller's Remedies](/reg/business-law/sales-article-of-the-ucc#sellers-remedies).",
+      "text": "This question combines the seller's remedy of stopping goods in transit with the rules on when title and risk pass, and shows that they work separately.\n\nWhen the buyer breaches or becomes insolvent, the seller may cancel, withhold delivery of goods not yet shipped, and stop delivery of goods already in a carrier's hands. The right to stop delivery depends on the reason:\n\n| Reason | What the seller may stop |\n|---|---|\n| The buyer is insolvent | A shipment of any size |\n| Any other breach | Only a carload, truckload, planeload, or larger shipment |\n\nThe right lasts while the goods are in transit, until the buyer receives them. It does not matter that title and risk have already passed. Once the goods reach an insolvent buyer, the seller's position is much weaker: it can only try to reclaim them, under the narrow 10-day rule.\n\nPolar shipped \"FOB Polar's warehouse,\" a shipment contract, so title and risk passed to Grizzly on May 1, when Polar delivered the cartons to the carrier. On May 3, while the cartons were still with the carrier, Polar learned of Grizzly's insolvency. Because the reason is insolvency, the 20-carton size does not matter, and Polar may stop the cartons and refuse to deliver them except for cash. See [Seller's Remedies](/reg/business-law/sales-article-of-the-ucc#sellers-remedies).",
       "followups": [
         "How long does a seller have to reclaim delivered goods?",
         "What does a seller's resale remedy recover?",
         "May a seller withhold goods it has not yet shipped?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00262.mcq-explain-choices": 2,
-    "MCQ-REG-00262.mcq-concept": 2,
+    "MCQ-REG-00262.mcq-explain-choices": 3,
+    "MCQ-REG-00262.mcq-concept": 3,
     "MCQ-REG-00262.mcq-remember": 1
   }
 }

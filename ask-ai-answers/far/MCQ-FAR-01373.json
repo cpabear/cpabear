@@ -3,16 +3,16 @@
   "hash": "7343b4f7d474",
   "answers": [
     {
-      "id": "MCQ-FAR-01373.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01373.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $400,000. A conditional promise is not revenue until its barrier is overcome.\n\n**$0; $400,000.** This is the answer. The Year 1 advance is a liability. Accreditation in Year 2 makes the advance and the unpaid $250,000 revenue.\n\n**$150,000; $0.** This follows the cash. The $150,000 was refundable in Year 1, and the unpaid part is revenue in Year 2, not when collected.\n\n**$150,000; $250,000.** This records the advance too early. It could still have to be returned in Year 1.\n\n**$400,000; $0.** This treats accreditation as a use restriction. It is a barrier, with a right of return and release.",
+      "text": "The answer is $0; $400,000. A conditional promise is not recognized until its barrier is overcome. Cash received before then is a refundable advance, and when the barrier is overcome, both the advance and any unpaid part of the promise become revenue.\n\n**$0; $400,000.** This is the answer. In Year 1 the hospital holds $150,000 it would have to return if accreditation failed, so it is a liability. On May 15, Year 2, the barrier is overcome: the advance becomes revenue, and the unpaid $250,000 becomes an unconditional promise to give, recognized as a receivable and revenue. Year 2 revenue is $400,000.\n\n**$150,000; $0.** This recognizes revenue as cash arrives: the advance in Year 1 and the rest when paid in Year 3. The advance was refundable in Year 1, and once the barrier was overcome, the unpaid part was an unconditional promise, recognized in Year 2 even though it was collected later.\n\n**$150,000; $250,000.** This treats the advance as revenue when received and the rest when the barrier is overcome. Until May 15, Year 2, the hospital might have had to return the $150,000, so it was a refundable advance, not revenue.\n\n**$400,000; $0.** This recognizes the whole promise in Year 1, as if accreditation were only a restriction on how the money is used. The promise has a barrier and a right of return and release, so it is conditional and waits for the barrier.\n\nThe Year 1 entry records only the liability:\n\n```journal\nDr. Cash[a] 150,000\n    Cr. Refundable advance[l] 150,000\n```",
       "followups": [
         "How is the unpaid $250,000 disclosed in Year 1?",
         "What if the trauma center were never accredited?",
         "How does meeting a condition differ from meeting a restriction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-01373.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01373.mcq-explain-choices": 2,
+    "MCQ-FAR-01373.mcq-explain-choices": 3,
     "MCQ-FAR-01373.mcq-concept": 1,
     "MCQ-FAR-01373.mcq-steps": 1
   }

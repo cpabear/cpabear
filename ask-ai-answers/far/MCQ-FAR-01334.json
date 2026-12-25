@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01334.mcq-steps.v1",
+      "id": "MCQ-FAR-01334.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start from continuing operations attributable to Bear.** $1,000,000 - $80,000 = $920,000.\n2. **Subtract preferred dividends.** $920,000 - $20,000 = $900,000 available to common stockholders.\n3. **Use Bear's shares only.** 400,000 weighted-average common shares; Polar's 100,000 are not Bear's stock.\n4. **Divide.** $900,000 ÷ 400,000 = $2.25.\n5. **Keep discontinued operations separate.** The $200,000 loss is its own EPS line: $200,000 ÷ 400,000 = a $0.50 loss.\n\nBasic EPS from continuing operations is $2.25. On the exam, check three things in the numerator: attributable to the parent, after preferred dividends, and from the right line of the income statement.",
+      "text": "1. **Income from continuing operations attributable to Bear.** EPS is for Bear's own stockholders, so remove the noncontrolling interest's share: $1,000,000 - $80,000 = $920,000.\n2. **Income available to common stockholders.** Preferred stockholders are paid first: $920,000 - $20,000 = $900,000.\n3. **Discontinued operations.** The $200,000 loss stays out. It gets its own per-share line, so readers can see what the continuing business earns by itself.\n4. **Shares.** Use Bear's 400,000 common shares, outstanding all year. Polar's 100,000 shares are not Bear's stock.\n5. **Basic EPS from continuing operations.** $900,000 ÷ 400,000 = **$2.25**.\n\nThe most common slip is to take the whole $700,000 available after the discontinued loss, which gives $1.75. That is EPS on net income, a different line. Starting from the consolidated $1,000,000 gives $2.45, and forgetting the preferred dividends gives $2.30.",
       "followups": [
-        "What is basic EPS on net income here?",
-        "How is the discontinued operations EPS computed?",
-        "Why isn't consolidated income the starting point?"
+        "What is the per-share amount for discontinued operations?",
+        "What if the discontinued operations belonged to Polar?",
+        "What if Bear issued 100,000 more shares on July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01334.mcq-explain-choices": 1,
     "MCQ-FAR-01334.mcq-concept": 1,
-    "MCQ-FAR-01334.mcq-steps": 1
+    "MCQ-FAR-01334.mcq-steps": 2
   }
 }

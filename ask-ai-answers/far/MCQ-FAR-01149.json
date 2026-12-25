@@ -3,45 +3,45 @@
   "hash": "c6a25b4efb3e",
   "answers": [
     {
-      "id": "MCQ-FAR-01149.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01149.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,350,000. Start at cost, add share of income, then subtract patent amortization and dividends.\n\nEach year's income share is $150,000 (30% × $500,000), and dividends are $60,000 (30% × $200,000). The patent excess Polar paid for is 30% × $400,000 = $120,000, or $15,000 a year.\n\n**$1,280,000.** This amortizes the whole $400,000 patent excess. Polar paid for only 30% of it.\n\n**$1,350,000.** This is the answer: each year nets $75,000, and $1,200,000 + (2 × $75,000) = $1,350,000.\n\n**$1,380,000.** This leaves out the patent amortization, which Kodiak's own income does not include.\n\n**$1,470,000.** This does not subtract the dividends, which return part of the investment.",
+      "text": "The answer is $1,350,000. Under the equity method, the investment starts at cost, increases by the investor's share of income less amortization of any excess paid for depreciable or amortizable assets, and decreases by dividends.\n\n**$1,280,000.** This amortizes the whole $400,000 patent excess, $50,000 a year. Polar bought only 30% of Kodiak, so it paid for only 30% of the excess, $120,000, and amortizes $15,000 a year. The overstated amortization costs $35,000 a year, $70,000 over two years.\n\n**$1,350,000.** This is the answer. Each year adds $150,000 (30% × $500,000), subtracts $15,000 of patent amortization, and subtracts $60,000 of dividends (30% × $200,000): a net $75,000. Two years: $1,200,000 + $150,000 = $1,350,000.\n\n**$1,380,000.** This leaves out the patent amortization. Kodiak amortizes the patent on its own carrying amount, so the extra amortization on the excess Polar paid is not in Kodiak's net income. Polar records it by reducing its equity method income, $15,000 a year.\n\n**$1,470,000.** This does not subtract the dividends. Under the equity method, dividends are a return of the investment, not income, so Polar's $60,000 a year reduces the carrying amount.\n\nThe $180,000 of goodwill is not amortized and has no effect on the answer.\n\n| Allocation of the $300,000 excess | Amount | Annual amortization |\n|---|---:|---:|\n| Patent (30% × $400,000) | $120,000 | $15,000 |\n| Goodwill | 180,000 | None |",
       "followups": [
         "How is the goodwill in the investment tested for impairment?",
         "What if the excess related to land instead?",
         "What is Polar's equity in earnings for Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01149.mcq-concept.v2",
+      "id": "MCQ-FAR-01149.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Cost above the investor's share of book value goes first to assets worth more than book value, with the rest to goodwill. It all stays in the investment account.\n\n- The excess on **depreciable or amortizable** assets is amortized, reducing equity method income.\n- **Land and goodwill** are not amortized.\n\nPolar's patent share is $120,000, or $15,000 a year. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
+      "text": "The question tests the excess of an investor's cost over its share of the investee's book value. The idea: Polar paid more than 30% of Kodiak's book value because Kodiak's patent is worth more than its carrying amount and because of goodwill. Kodiak's own income charges amortization only on the patent's book value, so Polar must charge itself the extra amortization on the part of the excess it paid for.\n\nThe rule: the excess of cost over the investor's share of book value is allocated first to identifiable assets whose fair value exceeds book value, with any remainder treated as goodwill. The amounts stay inside the single investment account. The excess on depreciable or amortizable assets is amortized over their remaining lives, reducing equity method income; land and goodwill are not amortized.\n\nApplied to Polar: cost $1,200,000, share of book value 30% × $3,000,000 = $900,000, excess $300,000. The patent takes 30% × $400,000 = $120,000, amortized over eight years at $15,000 a year, and goodwill is $180,000. Each year: $150,000 share of income - $15,000 amortization = $135,000 of equity in earnings, less $60,000 of dividends, a $75,000 net increase. After two years, the investment is $1,350,000.\n\nThe chapter's section on [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value) works the same steps for a building.",
       "followups": [
         "What entry records the patent amortization each year?",
         "How would an inventory excess be treated?",
         "Why isn't the goodwill amortized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01149.mcq-steps.v1",
+      "id": "MCQ-FAR-01149.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Share of book value.** 30% × $3,000,000 = $900,000.\n2. **Total excess.** $1,200,000 - $900,000 = $300,000.\n3. **Allocate it.** Patent: 30% × $400,000 = $120,000. Goodwill: $300,000 - $120,000 = $180,000.\n4. **Annual amortization.** $120,000 ÷ 8 = $15,000; goodwill is not amortized.\n5. **Annual change.** $150,000 share of income - $15,000 - $60,000 share of dividends = $75,000.\n6. **Year-end balance.** $1,200,000 + ($75,000 × 2) = $1,350,000.\n\nThe answer is $1,350,000. On the exam, always take the investor's percentage of a fair value excess before amortizing it.",
+      "text": "1. **Excess of cost.** Compare what Polar paid with its share of Kodiak's book value: $3,000,000 × 30% = $900,000, and $1,200,000 - $900,000 = $300,000.\n2. **What the excess paid for.** Polar bought 30% of the patent's extra value: $400,000 × 30% = $120,000. The other $180,000 is goodwill, which is not amortized.\n3. **Patent amortization.** Kodiak's own income does not include this extra cost, so Polar records it: $120,000 ÷ 8 = $15,000 a year.\n4. **Share of net income.** It raises the investment: $500,000 × 30% = $150,000 a year.\n5. **Share of dividends.** Dividends hand back part of the investment: $200,000 × 30% = $60,000 a year.\n6. **Change each year.** $150,000 - $15,000 - $60,000 = $75,000.\n7. **Balance after two years.** $1,200,000 + 2 × $75,000 = **$1,350,000**.\n\nThe most common slip is to amortize the whole $400,000 instead of Polar's 30%, which gives $1,280,000. Skipping the amortization gives $1,380,000, and forgetting the dividends gives $1,470,000.",
       "followups": [
         "What would Year 1 equity in earnings be?",
         "What if the patent had a five-year remaining life?",
         "How would land in the excess change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01149.mcq-explain-choices": 2,
-    "MCQ-FAR-01149.mcq-concept": 2,
-    "MCQ-FAR-01149.mcq-steps": 1
+    "MCQ-FAR-01149.mcq-explain-choices": 3,
+    "MCQ-FAR-01149.mcq-concept": 3,
+    "MCQ-FAR-01149.mcq-steps": 2
   }
 }

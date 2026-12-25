@@ -3,45 +3,45 @@
   "hash": "ae4d4c379f4c",
   "answers": [
     {
-      "id": "MCQ-TCP-00440.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00440.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. The refinancing frees the $20,000 held under at-risk, which joins $35,000 of passive losses. Rental income absorbs $25,000 of the $55,000.\n\n**$5,000.** This adds the $25,000 allowance. A limited partner cannot use it.\n\n**$10,000.** This leaves the at-risk loss suspended. Qualified nonrecourse financing raises the amount at risk and releases it.\n\n**$15,000.** This treats $15,000 of interest and dividends as passive income. They are portfolio income.\n\n**$30,000.** This is the answer: $55,000 - $25,000 = $30,000. The $10,000 basis loss stays suspended, since Riley's debt share is unchanged.",
+      "text": "The answer is $30,000. The refinancing releases the $20,000 held under the at-risk limit, which joins the $35,000 already suspended under the passive rules, and the rental house's $25,000 of passive income absorbs $25,000 of the $55,000.\n\n**$5,000.** This applies the $25,000 allowance for active participation on top of the house income: $55,000 - $25,000 - $25,000 = $5,000. As a limited partner, Riley cannot use the allowance, and with $180,000 of wages his income is well past the range where it phases out anyway.\n\n**$10,000.** This leaves the $20,000 under the at-risk limit, so only $35,000 meets the $25,000 of passive income. Replacing the seller note with qualified nonrecourse financing increases Riley's amount at risk by $20,000, which releases that loss to the passive limit.\n\n**$15,000.** This counts the $15,000 of interest and dividends as passive income: $55,000 - $25,000 - $15,000 = $15,000. Interest and dividends are portfolio income, which never absorbs passive losses.\n\n**$30,000.** This is the answer. Passive losses: $35,000 carried in + $20,000 released = $55,000. Passive income: the rental house's $25,000. Suspended under §469: $55,000 - $25,000 = $30,000.\n\nThe $10,000 suspended under §704(d) stays out of the computation. The refinancing changes the kind of debt but not Riley's $20,000 share of it, so his outside basis stays at zero and that loss stays suspended under the basis limit. The wages are there to distract as well: they are nonpassive income and cannot absorb passive losses.",
       "followups": [
         "What would release the $10,000 basis carryforward?",
         "What is Riley's amount at risk at the end of 2027?",
         "Why doesn't the refinancing change Riley's outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00440.mcq-concept.v3",
+      "id": "MCQ-TCP-00440.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Basis, at-risk, and passive losses wait for different events, so opening one limit leaves the others shut. A loss freed at one limit still faces the later ones.\n\n- **Basis:** needs more outside basis. An unchanged debt share does not help.\n- **At risk:** needs more amount at risk, here because a seller note became qualified nonrecourse financing.\n- **Passive:** needs passive income or a sale of the interest.\n\nSo the at-risk loss moves to the passive limit, where only the rental income offsets it. See [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2).",
+      "text": "This question tests how each suspended loss comes back under its own limit, and why one release can leave the others in place.\n\nIn plain English, a loss stopped at a gate waits there until that gate opens. Basis, at-risk, and passive are separate gates, opened by different events, so a change that opens one leaves the others shut. And a loss that clears one gate in a later year still has to pass the gates after it.\n\n| Riley's Panda carryforward | Amount | Released when | 2027 |\n|---|---:|---|---|\n| Basis (§704(d)) | $10,000 | His outside basis increases | Stays: his share of debt is unchanged |\n| At-risk (§465) | $20,000 | His amount at risk increases | Released: the seller note became qualified nonrecourse financing |\n| Passive (§469) | $35,000 | He has passive income or sells the interest | Meets $25,000 of passive income |\n\nSeller financing is never at risk, and qualified nonrecourse financing on real estate is, so the refinancing raises Riley's amount at risk by $20,000 without changing his basis. The released $20,000 moves on to the passive gate and joins the $35,000 already there: $55,000 of passive losses against the rental house's $25,000 of passive income. Wages and portfolio income cannot absorb passive losses, and a limited partner cannot use the $25,000 allowance, so $55,000 - $25,000 = $30,000 remains suspended. The carryforward table in [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2) lists the same releases.",
       "followups": [
         "What if the rental house had earned $60,000?",
         "Could Riley's wages ever absorb these passive losses?",
         "Which forms track each of the three carryforwards?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00440.mcq-steps.v3",
+      "id": "MCQ-TCP-00440.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Basis loss.** Riley's $20,000 share of debt is unchanged, so his basis stays zero and $10,000 stays suspended.\n2. **At-risk loss.** The new financing adds $20,000 at risk and releases $20,000.\n3. **Passive total.** $35,000 + $20,000 = $55,000.\n4. **Passive income.** Only the $25,000 rental income; no limited partner allowance.\n5. **Suspended.** $55,000 - $25,000 = $30,000.\n\nAnswer: $30,000.",
+      "text": "1. **Check the basis carryforward.** The refinancing replaces one debt with another, and Riley's $20,000 share does not change, so his outside basis stays at zero. The $10,000 suspended under §704(d) stays suspended.\n2. **Check the at-risk carryforward.** The seller note was not at risk; qualified nonrecourse financing is. His amount at risk rises from $0 to $20,000, which releases the $20,000 suspended under §465, and the amount at risk falls back to $0.\n3. **Total the losses at the passive limit.** $35,000 carried in + $20,000 released = $55,000.\n4. **Identify passive income.** Only the rental house's $25,000. The wages are nonpassive, and the $15,000 of interest and dividends is portfolio income.\n5. **Check the allowance.** As a limited partner, Riley cannot use the $25,000 allowance for active participation.\n6. **Compute the suspended loss.** $55,000 - $25,000 = $30,000 remains suspended under §469.\n\nAnswer: $30,000.\n\nWhen debt is refinanced, ask two separate questions: did the partner's share change (basis), and did the kind of debt change (at risk)? Here only the second answer is yes.",
       "followups": [
         "What if Panda had kept the seller note?",
         "How much of Panda's losses does Riley deduct in 2027?",
         "When will the remaining $30,000 be released?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00440.mcq-explain-choices": 3,
-    "MCQ-TCP-00440.mcq-concept": 3,
-    "MCQ-TCP-00440.mcq-steps": 3
+    "MCQ-TCP-00440.mcq-explain-choices": 4,
+    "MCQ-TCP-00440.mcq-concept": 4,
+    "MCQ-TCP-00440.mcq-steps": 4
   }
 }

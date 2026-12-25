@@ -3,33 +3,33 @@
   "hash": "bf779fcc501b",
   "answers": [
     {
-      "id": "MCQ-AUD-00405.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00405.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the procedures performed and the items examined. The workpaper gives a conclusion but not what the senior did to reach it.\n\n**The procedures performed and the items examined.** This is the answer. Documentation must let an experienced auditor understand the procedures, evidence, and conclusions, such as which reconciliation was inspected.\n\n**A conclusion on operating effectiveness throughout the year.** That is separate, and needed only if the auditor tests the control to rely on it.\n\n**Management's written representation that the control operated.** A representation is not required for each control and would not support the conclusion.\n\n**The names of all employees with access to the bank accounts.** Access may matter for segregation of duties, but a list of names is not what is missing here.",
+      "text": "The answer is the procedures performed and the items examined. The workpaper names the risk and the assertions, names the control, and states a conclusion, but it never says what the senior did or looked at to reach it.\n\n**The procedures performed and the items examined.** This is the answer. AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and AU-C 230 requires enough detail for an experienced auditor to understand the procedures, the evidence, and the conclusions. Without a line such as \"inspected the September reconciliation and the controller's dated signature,\" no reviewer could tell what supports \"Effectively designed and implemented.\"\n\n**A conclusion on operating effectiveness throughout the year.** Design and implementation are a separate conclusion from operating effectiveness. A conclusion on operation is needed only if the auditor tests the control to rely on it.\n\n**Management's written representation that the control operated.** A representation is not required for each control and would not support the conclusion anyway. What is missing is the auditor's own evidence.\n\n**The names of all employees with access to the bank accounts.** Access to the accounts may matter in evaluating segregation of duties, but a list of names is not what this conclusion lacks.\n\nA complete conclusion would also say what the result means for the audit plan.",
       "followups": [
         "What does a complete control conclusion look like?",
         "What detail does AU-C 230 require in workpapers?",
         "Must every identified control's evaluation be documented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00405.mcq-concept.v2",
+      "id": "MCQ-AUD-00405.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor documents its evaluation of design and determination of implementation for each identified control (AU-C 315), in enough detail for an experienced auditor to follow (AU-C 230).\n\nA good conclusion:\n\n1. names the control and the risk and assertion it addresses\n2. states the procedures performed and documents examined\n3. gives the results and conclusions on design and implementation\n4. says what this means for the audit plan\n\nPolar's workpaper names the control and risk and concludes, but shows nothing done, such as inspecting the September reconciliation and signature.\n\nSee [Documenting the Conclusion](/aud/internal-control/controls-in-business-processes#documenting-the-conclusion).",
+      "text": "This question tests what a documented conclusion on a control must contain.\n\nAU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. AU-C 230 sets the level of detail: enough for an experienced auditor to understand the procedures performed, the evidence obtained, and the conclusions reached. The chapter turns that into a checklist. A good conclusion:\n\n1. Names the control and the risk and assertion it addresses.\n2. States the procedures performed and the documents examined.\n3. Gives the result and the conclusion on design and on implementation.\n4. Says what it means for the audit plan.\n\nThe chapter's model conclusion for control C4 in the Bear Co. case shows all four. Its second sentence, \"We inspected the invoicing configuration and agreed invoice INV-301562 to shipment SH-90417 and sales order SO-48213,\" is the part that lets a reviewer see the evidence behind the conclusion.\n\nPolar's workpaper has the first and third items: the risk (bank reconciliation not prepared or differences not resolved), the assertions (existence and completeness of cash), the control (the controller reviews and signs), and a conclusion. It never says what the senior did, such as inspecting the September reconciliation and the controller's dated signature. Without that, the conclusion has nothing visible behind it. See [Documenting the Conclusion](/aud/internal-control/controls-in-business-processes#documenting-the-conclusion).",
       "followups": [
         "What would the effect on the audit plan say here?",
         "Does the workpaper need a conclusion on operating effectiveness?",
         "Which controls must the auditor identify in every audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00405.mcq-explain-choices": 2,
-    "MCQ-AUD-00405.mcq-concept": 2,
+    "MCQ-AUD-00405.mcq-explain-choices": 3,
+    "MCQ-AUD-00405.mcq-concept": 3,
     "MCQ-AUD-00405.mcq-remember": 1
   }
 }

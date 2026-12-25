@@ -3,45 +3,45 @@
   "hash": "2353a15e143d",
   "answers": [
     {
-      "id": "TBS-ISC-00041.tbs-concept.v2",
+      "id": "TBS-ISC-00041.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Each control in a SOC 2 examination is matched to the trust services criterion it most directly addresses. The common criteria (the CC series) apply in every SOC 2 examination. Other criteria apply only when their category is in scope.\n\n- **Common criteria.** These cover the areas every system needs, including governance, communication, access, change management, and vendor risk.\n- **Availability.** The system can be used as committed. The criteria include backups, recovery infrastructure, and testing of recovery plans.\n- **Confidentiality.** Protecting and disposing of information designated as confidential.\n- **Processing integrity.** Processing that is complete, valid, accurate, timely, and authorized.\n- **Privacy.** How personal information about individuals is collected, used, retained, disclosed, and disposed of.\n\nFor Quaystone, match each control to what it mainly does, then decide which category each new customer request concerns. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
+      "text": "In a SOC 2 examination, controls are measured against the Trust Services Criteria. Each control is mapped to the criterion it most directly addresses, so that the service auditor can see that every criterion is covered and by what.\n\n- **The common criteria** (CC1 to CC9) apply in every SOC 2 examination, because they are the criteria for security and the foundation for the other categories. CC1 to CC5 follow COSO's principles, such as oversight and communication. CC6 to CC9 add access, system operations, change management, and risk mitigation.\n- **The additional criteria** apply only when their category is in scope. Management chooses the categories, guided by what it has promised its customers.\n\nTo map a control, ask what would go wrong without it. The words in a control can mislead, because a control may mention one topic and exist for another reason. When two neighboring criteria both seem to fit, compare the job each one describes: having something in place or testing it, a threat from outside or information on the move.\n\nTwo pairs of categories are often confused.\n\n- **Availability or processing integrity.** Availability asks whether the system is up and can be used. Processing integrity asks whether what it does is complete, valid, accurate, timely, and authorized.\n- **Confidentiality or privacy.** Confidentiality covers any information designated as confidential, such as a customer's business records. Privacy covers only personal information about individuals.\n\nFor Quaystone, read each control for its main purpose. For the chief revenue officer's two requests, ask what kind of information or processing the customers are worried about. See [Matching Categories to Commitments](/isc/soc-engagements/planning-and-performing-soc-engagements#matching-categories-to-commitments).",
       "followups": [
-        "Which trust services category is always included?",
-        "How do confidentiality and privacy differ?",
-        "Can one control address more than one criterion?"
+        "What are points of focus?",
+        "Who sets the criteria in a SOC 1 engagement?",
+        "Can the Trust Services Criteria be used outside SOC 2?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00041.tbs-steps.v1",
+      "id": "TBS-ISC-00041.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The criterion numbers and wording come from the Trust Services Criteria Excerpt.\n\n1. **Audit committee (B2 in the first table).** An independent committee oversees internal control, so this is governance. Select CC1.2.\n2. **Online help center (B3).** It tells customers the commitments and how to report problems. That is communication with outside parties, so select CC2.3.\n3. **New accounts (B4).** Users are authorized before they receive credentials, which is CC6.2.\n4. **Encryption and removable drives (B5).** Both protect information that is moving or being removed. Select CC6.7, not CC6.6, which is about outside threats.\n5. **Tested and approved changes (B6).** Testing and approving a change before it is deployed is change management, so select CC8.1.\n6. **Vendor report review (B7).** Reading Halden Ridge Cloud's report each year assesses vendor risk, so select CC9.2.\n7. **Restore test (B8).** Restoring a backup tests whether recovery works. That is A1.3, while A1.2 is about having backup and recovery in place.\n8. **Deletion after a subscription ends (B9).** Deleting a former customer's confidential documents is disposal, so select C1.2.\n9. **Audit certificates (B2 in the second table).** Complete and accurate recording with no skipped step concerns processing, so select Processing integrity.\n10. **Signers' personal data (B3 in the second table).** Names, email addresses, and phone numbers are personal information, used and disposed of under a privacy notice. Select Privacy.",
+      "text": "1. **Audit committee (first table, B2): CC1.2.** The Trust Services Criteria Excerpt puts independent oversight of internal control here. Three members independent of management oversee the security program and the results of control testing. That is board oversight, not one of the activities being overseen.\n2. **Online help center (B3): CC2.3.** It tells customers what Quaystone commits to and how to report problems, which is communication with external parties. CC7.2 is tempting because the control mentions incidents, but that criterion is about Quaystone's own monitoring of its system.\n3. **New employee's account (B4): CC6.2.** The hire is confirmed and the request approved before an account exists. That is authorizing a user before credentials are issued.\n4. **Encryption and removable drives (B5): CC6.7.** Both parts protect information as it moves: documents sent over a network, and files copied off a laptop. CC6.6 is about keeping out threats from beyond the system's boundaries.\n5. **Tested and approved changes (B6): CC8.1.** Testing in staging and approval by someone who did not write the change are change management.\n6. **Review of Halden Ridge's report (B7): CC9.2.** Evaluating a vendor's SOC 2 report each year is how Quaystone assesses the vendor's risk. CC9.1 covers the risk of business disruption instead. Because Halden Ridge is carved out, this is also a control of Quaystone's that the service auditor tests.\n7. **Restore test (B8): A1.3.** The team restores a full copy and checks that it is complete, so it is testing whether recovery works. A1.2 covers having the backups and the recovery infrastructure. Having a backup does not show that it can be restored.\n8. **Deletion after a subscription ends (B9): C1.2.** Destroying a former customer's documents and keys is disposal of confidential information. The 60 days match the commitment in the scope memo.\n9. **Audit certificates (second table, B2): Processing integrity.** Customers want every signing step recorded completely and accurately, with none skipped. That is about the quality of processing. A service can be available all year and still record a step wrongly.\n10. **Signers' personal details (B3): Privacy.** Names, email addresses, and phone numbers belong to individuals. Using them only for the signature and disposing of them under a privacy notice are privacy matters. Confidentiality would fit the documents themselves.",
       "followups": [
-        "Why is a restore test A1.3 rather than A1.2?",
-        "What is the difference between CC6.6 and CC6.7?",
-        "What does CC9.1 cover?"
+        "What would adding privacy to next year's scope require?",
+        "Who tests Halden Ridge's own controls?",
+        "What evidence would show the deletion script ran on time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00041.tbs-exhibits.v2",
+      "id": "TBS-ISC-00041.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Scope Memo.** Note which categories are in scope and which are left out. The commitments show what Quaystone promises on availability, access, encryption, and deletion. Halden Ridge Cloud's role as a carved-out subservice organization helps with the vendor control. You can skip the customer count and the 86 controls.\n\n**Trust Services Criteria Excerpt.** Every choice in the first table comes from here. Read neighboring criteria together, such as CC6.6 and CC6.7, or A1.2 and A1.3, and pick by what the control mainly does. For the second table, compare what each category's criteria protect.\n\n**Email from Chief Revenue Officer.** This drives the second table only. For each request, note what kind of information the group names and what it wants assurance about. Decide whether the concern is access, uptime, the processing itself, secrecy, or the handling of information about individuals.",
+      "text": "**Engagement Scope Memo.** This gives the setting for the mapping.\n\n- **Categories in scope.** They tell you which additional criteria can apply to the current controls. They also show what the chief revenue officer's customers are not getting now.\n- **Principal commitments.** Look for the commitment behind a control, since it often shows what the control is for. Compare any time limit in a control with the one promised.\n- **Subservice organization.** This tells you what Halden Ridge Cloud is to Quaystone, which helps with one control.\n- **The number of customers and the 86 controls.** These change no answer.\n\n**Trust Services Criteria Excerpt.** Every choice in the first table comes from this list.\n\n- Read the whole description of a criterion, not only its first words. Some share a topic but do different jobs.\n- Set the close pairs side by side: CC6.2, CC6.6, and CC6.7 on access, CC9.1 and CC9.2 on risk, and A1.2 and A1.3 on recovery. For each control, decide which verb fits what the control does.\n- Read CC2.3 and CC7.2 the same way when a control mentions incidents.\n- Use the last two rows, PI1 and P1 to P8, for the second table.\n\n**Email from Chief Revenue Officer.** This is for the second table only.\n\n- **Request 1.** Underline what the title companies want to be true of the audit certificate. Decide whether that is about access, uptime, secrecy, or the processing itself.\n- **Request 2.** Note whose information it is and which document sets the rules for it.\n- The timing of the Year 3 engagement letter changes no answer.",
       "followups": [
-        "What makes information personal rather than confidential?",
-        "When do the availability criteria apply?",
-        "Who chooses the categories in a SOC 2 examination?"
+        "Why is security always in scope?",
+        "What does CC7 cover?",
+        "How does a system requirement differ from a service commitment?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00041.tbs-concept": 2,
-    "TBS-ISC-00041.tbs-steps": 1,
-    "TBS-ISC-00041.tbs-exhibits": 2
+    "TBS-ISC-00041.tbs-concept": 3,
+    "TBS-ISC-00041.tbs-steps": 2,
+    "TBS-ISC-00041.tbs-exhibits": 3
   }
 }

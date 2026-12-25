@@ -3,33 +3,33 @@
   "hash": "b3c7220de766",
   "answers": [
     {
-      "id": "MCQ-TCP-00439.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00439.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is stock basis reduced by the FMV of land the S corporation distributed. Contributions enter at adjusted basis; only S corporation distributions go out at FMV.\n\n**Stock basis reduced by the FMV of land the S corporation distributed.** This is the answer. The corporation's §311(b) gain raises stock basis first, then FMV comes off.\n\n**Outside basis reduced by the FMV of land the partnership distributed.** A partnership recognizes no gain, so its basis, limited to outside basis, comes off.\n\n**Stock basis increased by the FMV of land contributed to the S corporation.** A contribution adds the land's adjusted basis, not its FMV, so the built-in gain stays in the property.\n\n**Outside basis increased by the FMV of land contributed to the partnership.** Under §722, a contribution also adds only the adjusted basis, never the FMV.",
+      "text": "The answer is stock basis reduced by the FMV of land the S corporation distributed. Contributions to either kind of entity come in at the property's adjusted basis; distributions differ, and only the S corporation's goes out at FMV.\n\n**Stock basis reduced by the FMV of land the S corporation distributed.** This is the answer. The S corporation recognizes gain under §311(b) on distributing appreciated land, and that gain passes through to the shareholder and raises stock basis first. The distribution then reduces stock basis by the land's FMV, which also becomes the shareholder's basis in the land.\n\n**Outside basis reduced by the FMV of land the partnership distributed.** A partnership recognizes no gain on the distribution, so the partner takes the land at the partnership's basis, limited to her remaining outside basis, and that same amount comes off outside basis. FMV plays no part.\n\n**Stock basis increased by the FMV of land contributed to the S corporation.** A contribution adds the land's adjusted basis to stock basis, not its FMV. The built-in gain stays in the land, in both the shareholder's stock basis and the corporation's basis in the land.\n\n**Outside basis increased by the FMV of land contributed to the partnership.** Under §722, a contribution adds the land's adjusted basis to outside basis, not its FMV. Here too the built-in gain stays with the property.\n\nThe stem's conditions keep the question on the basic rules. With no liabilities, there is no §357(c) gain or deemed distribution to adjust for, and with no disguised sale or liquidation, the ordinary contribution and nonliquidating distribution rules apply.",
       "followups": [
         "What if the contributed land carried a mortgage?",
         "Why does the S corporation recognize gain but not the partnership?",
         "What is the partner's holding period in distributed land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00439.mcq-concept.v2",
+      "id": "MCQ-TCP-00439.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Contributing property is not taxable, so the owner's basis rises by the property's adjusted basis, not FMV, and the built-in gain waits.\n\nDistributions differ. An S corporation is taxed on appreciation as if it sold the property (§311(b)), so stock basis falls by FMV and the shareholder takes FMV. A partnership recognizes no gain, so the partner takes its basis, limited to outside basis.\n\nSo only the S corporation distribution entry uses FMV correctly. See the [Review Checklist](/tcp/entity-tax-compliance/reviewing-basis-schedules#review-checklist).",
+      "text": "This question tests how property is valued when it moves into and out of a pass-through entity, and why S corporations and partnerships part ways on distributions.\n\nIn plain English, putting property into an entity is not a taxable event, so nothing gets a new value: the owner's basis and the entity's basis both pick up the property's old basis, and the built-in gain waits. Taking property out is where the two entities differ. An S corporation is taxed on the appreciation as if it sold the property, so the property comes out with a fresh FMV basis. A partnership is not taxed, so the gain stays in the property, and the partner takes over the partnership's basis.\n\n| Land | S corporation shareholder | Partner |\n|---|---|---|\n| Contributed | Stock basis rises by the land's adjusted basis | Outside basis rises by the land's adjusted basis (§722) |\n| Distributed: entity's gain | §311(b) gain passes through and raises stock basis | None |\n| Distributed: basis reduction | The land's FMV | Partnership's basis, limited to outside basis |\n| Distributed: owner's basis in the land | FMV | The same amount as the reduction |\n\nOnly one draft entry matches this table: stock basis reduced by the FMV of land the S corporation distributed. The other three use FMV where the rules use basis. The [Review Checklist](/tcp/entity-tax-compliance/reviewing-basis-schedules#review-checklist) puts the rule in one line: contributions at adjusted basis less liabilities assumed, S corporation distributions at FMV, partnership distributions at the partnership's basis, limited to outside basis.",
       "followups": [
         "Where does the §311(b) gain appear on the K-1?",
         "What happens to basis a distributed property loses?",
         "What is the entity's basis in contributed land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00439.mcq-explain-choices": 2,
-    "MCQ-TCP-00439.mcq-concept": 2,
+    "MCQ-TCP-00439.mcq-explain-choices": 3,
+    "MCQ-TCP-00439.mcq-concept": 3,
     "MCQ-TCP-00439.mcq-remember": 1
   }
 }

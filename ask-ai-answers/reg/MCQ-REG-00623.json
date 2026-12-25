@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00623.mcq-concept.v2",
+      "id": "MCQ-REG-00623.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The activity behind a royalty, not the Form 1099-MISC box, decides where it goes:\n\n| Royalty | Where it goes | Self-employment tax? |\n|---|---|---|\n| On a writer's, artist's, or inventor's own work | Schedule C, as income of the trade or business that created the work | Yes |\n| From oil, gas, and mineral interests, copyrights, and patents held as an investment | Schedule E, Part I, with depletion and other expenses | No |\n\nNell's $40,000 of book royalties come from her writing business. The $5,000 from the inherited oil well is investment income.\n\nSo self-employment tax applies only to the books: $40,000 × 92.35% = $36,940, at 15.3%. The oil royalties stay on Schedule E, and her interest is not subject to it. See [Rents and Royalties on Form 1099-MISC](/reg/taxation-of-individuals/how-to-review-form-1040#rents-and-royalties-on-form-1099-misc).",
+      "text": "This question tests where royalties belong, which decides whether they bear self-employment tax. Form 1099-MISC reports royalties in box 2, but the box does not decide the schedule. The activity behind the royalty does.\n\n| Royalty | Where it goes | Self-employment tax? |\n|---|---|---|\n| On a writer's, artist's, or inventor's own work | Schedule C, as income of the trade or business that created the work | Yes |\n| From oil, gas, and mineral interests, copyrights, and patents held as an investment | Schedule E, Part I, with depletion and other expenses | No |\n\nNell writes novels full time, so her $40,000 of book royalties come from her business. The $5,000 from the inherited oil well comes from property she holds as an investment.\n\nSelf-employment tax is figured on 92.35% of net earnings from self-employment: $40,000 × 92.35% = $36,940, and $36,940 × 15.3% = $5,652. Half of it, $2,826, is an adjustment to income. The oil royalties stay on Schedule E, and the $3,000 of interest goes on Schedule B; neither bears self-employment tax.\n\nSo the reviewer asks who created the work behind a royalty, not just which box it appears in. See [Rents and Royalties on Form 1099-MISC](/reg/taxation-of-individuals/how-to-review-form-1040#rents-and-royalties-on-form-1099-misc).",
       "followups": [
         "When does rental income go on Schedule C?",
         "Where do Nell's oil royalties reach Form 1040?",
         "What does box 1 of Form 1099-MISC report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00623.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00623.mcq-explain-choices": 1,
-    "MCQ-REG-00623.mcq-concept": 2,
+    "MCQ-REG-00623.mcq-concept": 3,
     "MCQ-REG-00623.mcq-steps": 1
   }
 }

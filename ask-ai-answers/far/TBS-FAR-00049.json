@@ -3,45 +3,45 @@
   "hash": "1c1022687999",
   "answers": [
     {
-      "id": "TBS-FAR-00049.tbs-concept.v2",
+      "id": "TBS-FAR-00049.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Revenue follows control: who has it, and when it passes.\n\n- **Principal or agent.** A seller that controls goods before the customer gets them reports the gross price. An agent reports only its commission.\n- **Consignment.** Shipping to a dealer that need not pay until it sells is not a sale.\n- **Bill-and-hold.** Revenue comes before delivery only if there is a substantive reason for the arrangement, the goods are identified as the customer's and ready to ship, and the seller cannot use them for other orders.\n- **Returns.** Record revenue only for what you expect to keep, a refund liability for the rest, and an asset for goods coming back.\n\nEach Alder Ridge arrangement asks who controls the goods. See [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
+      "text": "A company recognizes revenue when a customer gains control of its goods, so two questions settle most sales. Did this company ever control the goods? Has control now passed to the customer? The first question decides how much revenue to report, and the second decides when.\n\n- **Principal or agent.** A principal controls the goods before the customer gets them. The signs are that it is mainly responsible for the sale, bears the risk of unsold or returned goods, and sets the price. It reports the full price. An agent only arranges a sale for someone else, and reports only its commission.\n- **Consignment.** Goods sent to a dealer that need not pay until it sells them, and can send them back, still belong to the sender. Shipping them is not a sale. The sender records revenue when the dealer sells to a customer, and the dealer earns only its commission.\n- **Bill-and-hold.** A bill does not transfer control. Before delivery, revenue needs all four of these: a substantive reason for the arrangement, goods set aside as the customer's, goods ready to ship, and a seller that cannot use them for anyone else.\n- **Right of return.** Revenue is only the part of the price the company expects to keep. The part it expects to refund is a liability, and the cost of the goods it expects back is an asset, not cost of goods sold.\n\nFor Alder Ridge, read each arrangement for who sets the price, who bears returns, who must pay whom and when, and where the goods stand on December 31. The company is on different sides of these deals, so do not assume its role. See [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
       "followups": [
-        "What shows that a seller is a principal?",
-        "What are the signs of a consignment arrangement?",
-        "How is a right of return accounted for?"
+        "Is a sale recorded if the seller can buy the goods back?",
+        "When is revenue recorded for goods on a free trial?",
+        "How is revenue from unredeemed gift cards recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00049.tbs-steps.v2",
+      "id": "TBS-FAR-00049.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Marketplace (B2).** Vendors set prices and hold the goods, so Alder Ridge is an agent. Revenue is the commission: $500,000 × 12% = $60,000.\n2. **Pinnacle tents (B3).** Alder Ridge sets prices and bears credit and return risk, so it is principal. Report the full $240,000.\n3. **Kayaks (B4).** Unsold kayaks stay Alder Ridge's. Count the 25 sold at full price: 25 × $1,200 = $30,000. The dealer's commission is an expense.\n4. **Knives (B5).** Forgewell keeps control, so Alder Ridge earns only its share: $18,000 × 20% = $3,600.\n5. **Held goods (B6, B7).** Trailhead asked for the delay because its store is not open. Its bikes are tagged, ready to ship, and closed to other orders. That meets the bill-and-hold criteria, so record 200 × $500 = $100,000. Ridgeline's tents are not set aside, so record 0.\n6. **Footwear sale (entry 1).** Revenue is the 94% expected to be kept. The 6% expected back is a refund liability.\n\n```journal\nDr. Accounts receivable[a] 800,000\nCr. Sales revenue[r] 752,000\nCr. Refund liability[l] 48,000\n```\n\n7. **Footwear cost (entry 2).** Cost is $800,000 × 55% = $440,000. The returns asset is $48,000 × 55% = $26,400. The rest is cost of goods sold.\n\n```journal\nDr. Cost of goods sold[x] 413,600\nDr. Right of return asset[a] 26,400\nCr. Inventory[a] 440,000\n```",
+      "text": "1. **Marketplace (B2).** The marketplace report says that vendors set the prices, hold and ship the goods, and handle returns. Alder Ridge never controls them, so it is an agent and reports its commission: $500,000 × 12% = **$60,000**. Collecting the full $500,000 from customers does not make it revenue.\n2. **Pinnacle tents (B3).** Alder Ridge sets the price, must pay Pinnacle whether or not the customer pays, and keeps returned tents. It is the principal, so revenue is **$240,000**. Reporting the $90,000 margin would treat it as an agent. Pinnacle ships the tents, but that alone does not decide control.\n3. **Kayaks (B4).** Bayside owes nothing until it sells and can return the rest, so this is a consignment. Count the 25 sold, not the 40 shipped: 25 × $1,200 = **$30,000**. Bayside's 15% commission is a selling expense, not a reduction of revenue.\n4. **Knives (B5).** Now Alder Ridge is the dealer. Forgewell sets the prices and takes back unsold knives, so Alder Ridge reports only its commission: $18,000 × 20% = **$3,600**.\n5. **Mountain bikes (B6).** All four bill-and-hold tests are met. Trailhead asked for the delay because its store is not open, the bikes are tagged with its name, they are ready to ship, and they cannot fill other orders. Revenue is 200 × $500 = **$100,000**, although the bikes have not moved.\n6. **Ridgeline tents (B7).** These tents sit in general stock and fill other customers' orders, so two of the tests fail. Enter **0**. The $45,000 bill changes nothing.\n7. **Footwear sale (entry 1).** The footwear exhibit expects 6% to come back: $800,000 × 6% = $48,000. Revenue is $800,000 - $48,000 = $752,000. Customers were billed in full, so the receivable is the whole price:\n\n```journal\nDr. Accounts receivable[a] 800,000\nCr. Sales revenue[r] 752,000\nCr. Refund liability[l] 48,000\n```\n\n8. **Footwear cost (entry 2).** All the shoes left the warehouse: $800,000 × 55% = $440,000. The cost of those expected back is $48,000 × 55% = $26,400, an asset, since they can be resold at full price. Cost of goods sold is $440,000 - $26,400 = $413,600:\n\n```journal\nDr. Cost of goods sold[x] 413,600\nDr. Right of return asset[a] 26,400\nCr. Inventory[a] 440,000\n```\n\nThe $21,000 of November returns was charged against the liability set up in November, so it is in neither entry.",
       "followups": [
-        "Why is Bayside's commission an expense?",
-        "Why don't November's returns appear in December's entries?",
-        "Why can revenue be recorded before the bikes ship?"
+        "What if Ridgeline's tents were tagged and set aside?",
+        "What if Alder Ridge expected 10% of footwear back?",
+        "What if Pinnacle set the prices and took back returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00049.tbs-exhibits.v1",
+      "id": "TBS-FAR-00049.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Marketplace Report.** This is for the marketplace row. Note who sets prices, holds the goods, ships them, and handles returns. Use the sales and commission figures once you decide the role. Alder Ridge's share and the vendors' share are shown separately.\n\n**Memo on Sales Arrangements.** Each numbered arrangement matches one of the other revenue rows. Look for who controls the goods, who bears the risks, and whether goods are identified as the customer's. Note the quantities, prices, and commission rates.\n\n**Footwear Sales and Returns.** This is for the two entries. Use the sales total, the expected return rate, and the cost percentage. The resale condition of returned pairs bears on the returns asset. Decide whether the November returns received in December belong in either entry.",
+      "text": "**Marketplace Report.** This is for the first row.\n\n- **The paragraph under the table.** Read it before the numbers. It says who sets the price, who has the goods, who ships them, and who handles returns. Together these tell you Alder Ridge's role.\n- **The table.** Its three amounts are customers' payments, Alder Ridge's share, and the vendors' share. Once you know the role, choose the one that is Alder Ridge's revenue.\n\n**Memo on Sales Arrangements.** Each numbered paragraph is one of the other five rows.\n\n- **Pinnacle tents.** Compare the facts with the three signs of a principal. Do not decide from who ships the tent.\n- **Bayside and Forgewell.** Both are consignments, but Alder Ridge is not in the same position in each. For Bayside, decide whether the number shipped or the number sold counts, and what the dealer's commission does to revenue.\n- **Trailhead and Ridgeline.** Test both against the same four conditions for bill-and-hold sales, one condition at a time. Look closely at where the goods are kept and what else Alder Ridge may do with them.\n- **Payment terms and billing dates.** They tell you what the customer owes, but they do not settle when control passes.\n\n**Footwear Sales and Returns.** This is for the two entries.\n\n- **Sales on account and the expected return rate.** They divide the price between what Alder Ridge expects to keep and what it expects to refund. Think about how much customers have been billed.\n- **Cost percentage.** Apply it to all the footwear shipped, then to the part expected back. The note that returned pairs sell at full price tells you whether to reduce the second amount.\n- **Returns received from November sales.** Check what they were charged against before you let them into December's entries.\n- **Perpetual inventory.** It explains why the cost is recorded at the time of the sale.",
       "followups": [
-        "How does a consignee record its sales?",
-        "What is a refund liability?",
-        "When does a customer obtain control of goods?"
+        "How does a bill-and-hold sale differ from a consignment?",
+        "When does a repurchase option turn a sale into a lease?",
+        "Does a customer's right to reject goods delay revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00049.tbs-concept": 2,
-    "TBS-FAR-00049.tbs-steps": 2,
-    "TBS-FAR-00049.tbs-exhibits": 1
+    "TBS-FAR-00049.tbs-concept": 3,
+    "TBS-FAR-00049.tbs-steps": 3,
+    "TBS-FAR-00049.tbs-exhibits": 2
   }
 }

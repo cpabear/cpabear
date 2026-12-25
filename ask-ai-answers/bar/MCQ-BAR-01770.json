@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01770.mcq-steps.v1",
+      "id": "MCQ-BAR-01770.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute beginning net capital assets.** $40,000,000 - $15,000,000 = $25,000,000.\n2. **Add the capital outlay capitalized on the worksheet.** $25,000,000 + $3,000,000 = $28,000,000.\n3. **Subtract the year's depreciation.** $28,000,000 - $1,800,000 = $26,200,000.\n4. **Remove the book value of the equipment sold.** $600,000 - $450,000 = $150,000; $26,200,000 - $150,000 = $26,050,000.\n5. **Note the loss, which does not change the balance.** $100,000 of proceeds - $150,000 of book value = a $50,000 loss.\n\nCapital assets, net, are $26,050,000. On the exam, remove a disposed asset at its book value, never at the proceeds.",
+      "text": "1. **Beginning balance, net.** $40,000,000 - $15,000,000 = $25,000,000.\n2. **Capital outlay.** The funds reported the purchases as expenditures. The worksheet turns them into assets: $25,000,000 + $3,000,000 = $28,000,000.\n3. **Depreciation.** The funds never record it, so the worksheet adds the year's charge to accumulated depreciation: $28,000,000 - $1,800,000 = $26,200,000.\n4. **Equipment sold.** Both its cost and its accumulated depreciation leave the books, so the net balance falls by its book value: $600,000 - $450,000 = $150,000.\n5. **Ending balance, net.** $26,200,000 - $150,000 = **$26,050,000**.\n6. **Sale proceeds.** The $100,000 stays out. It is cash, and it matters only for the loss: $150,000 - $100,000 = $50,000.\n\nThe most common slip is to remove the equipment at its sale price, which gives $26,100,000. Forgetting the sale altogether gives $26,200,000, because the funds show only the cash and not the asset that left. Leaving out depreciation gives $27,850,000.",
       "followups": [
         "How would the loss show in the change reconciliation?",
         "What if the county scrapped the equipment for nothing?",
         "How would a donated asset change the ending balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01770.mcq-explain-choices": 1,
     "MCQ-BAR-01770.mcq-concept": 1,
-    "MCQ-BAR-01770.mcq-steps": 1
+    "MCQ-BAR-01770.mcq-steps": 2
   }
 }

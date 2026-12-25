@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00744.mcq-concept.v2",
+      "id": "MCQ-FAR-00744.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Unconditional gifts and pledges are revenue when received or made. A restriction affects the class, not the timing.\n\nA conditional promise, with a barrier and a right of release, waits until the barrier is overcome.\n\nDonated services count only if they create or enhance a nonfinancial asset, or use specialized skills the provider has and the NFP would otherwise buy.\n\nSo the gift, the pledge, and the surgery count. The other three do not.\n\nSee [Contributed Services](/far/specialized-reporting/not-for-profit-accounting#contributed-services).",
+      "text": "This review question combines three recognition rules for contributions.\n\n**Unconditional gifts and pledges.** Recognized when received or promised, whatever their restrictions. A restriction affects the class, not the timing, so the $30,000 kennel pledge is revenue in Year 1, with donor restrictions.\n\n**Conditional promises.** Not recognized until the barrier is overcome. A promise payable only if Bear Haven raises $40,000 of new gifts, with the donor owing nothing otherwise, has a barrier and a right of release.\n\n**Contributed services.** Recognized at fair value only if they create or enhance a nonfinancial asset, or if they require specialized skills, the provider has those skills, and the NFP would otherwise buy them. The test is the service, not the person or the hourly rate.\n\n| Item | Rule | Recognized |\n|---|---|---:|\n| Cash gift | Unconditional | $50,000 |\n| Kennel pledge | Unconditional, restricted | 30,000 |\n| Matching promise | Conditional | 0 |\n| Veterinarian's surgery | Specialized skill the shelter would buy | 12,000 |\n| Kennel cleaners | No special skill, no asset | 0 |\n| Attorney answering phones | Her skill is not used | 0 |\n| Contribution revenue | | $92,000 |\n\nThe donated surgery is recorded as both revenue and expense, so it does not change net assets. See [Contributed Services](/far/specialized-reporting/not-for-profit-accounting#contributed-services).",
       "followups": [
         "How is the kennel pledge classified in the cash flow statement?",
         "What if the attorney reviewed the shelter's lease instead?",
         "Is the matching promise disclosed anywhere?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00744.mcq-steps.v2",
+      "id": "MCQ-FAR-00744.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Include the cash gift and pledge.** $50,000 + $30,000 = $80,000.\n2. **Exclude the conditional promise.** The $40,000 is not yet earned.\n3. **Include the surgery.** It is a specialized service: $12,000.\n4. **Exclude the cleaners and phone work.** Neither meets the services test.\n5. **Add.** $80,000 + $12,000 = **$92,000**.",
+      "text": "1. **Cash gift, $50,000.** Unconditional: recognized.\n2. **Kennel pledge, $30,000.** Unconditional and expected to be collected in full: recognized when made, with donor restrictions.\n3. **Matching promise, $40,000.** A barrier plus a right of release make it conditional: not recognized.\n4. **Veterinarian's surgery, $12,000.** A specialized skill that she has and that the shelter would otherwise buy: recognized.\n5. **Kennel-cleaning volunteers, $18,000.** No specialized skill and no asset created: not recognized.\n6. **Attorney answering phones, $8,000.** Her legal skill is not used: not recognized.\n7. **Add the recognized items.** $50,000 + $30,000 + $12,000 = $92,000.\n\nContribution revenue for Year 1 is $92,000.\n\nOn the exam, mark every item in or out before you add. In a long list, one conditional promise or one unskilled volunteer is easy to sweep in by mistake.",
       "followups": [
         "How much of the $92,000 is with donor restrictions?",
         "What if the kennel pledge were due in three years?",
         "Would a volunteer carpenter building kennels be recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00744.mcq-explain-choices": 1,
-    "MCQ-FAR-00744.mcq-concept": 2,
-    "MCQ-FAR-00744.mcq-steps": 2
+    "MCQ-FAR-00744.mcq-concept": 3,
+    "MCQ-FAR-00744.mcq-steps": 3
   }
 }

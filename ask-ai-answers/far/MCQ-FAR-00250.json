@@ -3,33 +3,33 @@
   "hash": "5c9508b2eac2",
   "answers": [
     {
-      "id": "MCQ-FAR-00250.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00250.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Polar will not vacate until its new headquarters is built.\" A held-for-sale asset must be available for immediate sale in its present condition, and this self-imposed delay fails that test.\n\n**Polar has listed the building at a price close to its fair value.** This meets one of the criteria, active marketing at a reasonable price, so it does not block the classification.\n\n**Polar expects to complete the sale within about nine months.** This also meets a criterion: the sale is probable and expected within one year.\n\n**Polar will need a few weeks after a sale to move its staff out.** Time to vacate is usual and customary in building sales, so the building is still available immediately.\n\n**Polar will not vacate until its new headquarters is built.** This is the answer. The delay is Polar's own condition, not a usual term of sale. The building stays held for use, and Polar keeps depreciating it.",
+      "text": "The answer is \"Polar will not vacate until its new headquarters is built.\" An asset is held for sale only if it is available for immediate sale in its present condition, and a delay Polar imposes on itself fails that criterion.\n\nThe board's commitment and the broker's search already meet two of the six criteria. Each choice speaks to one of the others.\n\n**Polar has listed the building at a price close to its fair value.** This meets a criterion: the asset must be actively marketed at a price that is reasonable compared with its current fair value. It supports classification as held for sale.\n\n**Polar expects to complete the sale within about nine months.** This meets a criterion too: the sale must be probable and expected to be completed within one year. Nine months is within the year.\n\n**Polar will need a few weeks after a sale to move its staff out.** The time needed to vacate a building after a sale is usual and customary for such sales, so the building is still available for immediate sale in its present condition.\n\n**Polar will not vacate until its new headquarters is built.** This is the answer. Keeping the building until a replacement is finished is a condition Polar imposes, not a usual and customary term of the sale, so the building is not available for immediate sale. It stays held for use: Polar keeps depreciating it and tests it for impairment under the held-for-use model.",
       "followups": [
         "What happens if a sale takes longer than one year?",
         "How is the building measured once it qualifies?",
         "What if the board could withdraw the plan easily?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00250.mcq-concept.v2",
+      "id": "MCQ-FAR-00250.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Held for sale requires evidence that a sale is truly at hand, not just an intention. All six criteria must be met:\n\n1. Management with authority commits to a plan to sell.\n2. The asset is available for immediate sale in its present condition, subject only to usual and customary terms.\n3. An active program to find a buyer has begun.\n4. The sale is probable and expected within one year (limited exceptions apply).\n5. The asset is actively marketed at a price reasonable for its fair value.\n6. Significant change or withdrawal of the plan is unlikely.\n\nWaiting for a new headquarters fails the second, so the building stays held for use. See [Assets Held for Sale](/far/assets/property-plant-and-equipment#assets-held-for-sale).",
+      "text": "This question tests the criteria for classifying a long-lived asset as **held for sale**. The idea: the classification changes how the asset is accounted for (depreciation stops, and it is measured at the lower of its carrying amount or fair value less costs to sell), so it requires evidence that a sale is truly at hand, not just an intention.\n\nAll six criteria must be met:\n\n1. Management, with the authority to approve the action, commits to a plan to sell.\n2. The asset is available for immediate sale in its present condition, subject only to usual and customary terms.\n3. An active program to locate a buyer has begun.\n4. The sale is probable and is expected to be completed within one year (with limited exceptions for delays outside the company's control).\n5. The asset is actively marketed at a price that is reasonable compared with its current fair value.\n6. It is unlikely that the plan will change significantly or be withdrawn.\n\nThe board's commitment meets the first criterion, and the broker's search the third. A listing near fair value meets the fifth, and a sale expected in nine months the fourth. A few weeks to move out after a sale is a usual and customary term, so it does not spoil the second.\n\nBut staying until the new headquarters is built is a delay Polar imposes on any buyer, so the building is not available for immediate sale. One failed criterion is enough: the building stays held for use. See [Assets Held for Sale](/far/assets/property-plant-and-equipment#assets-held-for-sale).",
       "followups": [
         "What happens to depreciation while the building stays held for use?",
         "How is a held-for-sale asset presented on the balance sheet?",
         "What if Polar later changes its mind about selling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00250.mcq-explain-choices": 2,
-    "MCQ-FAR-00250.mcq-concept": 2,
+    "MCQ-FAR-00250.mcq-explain-choices": 3,
+    "MCQ-FAR-00250.mcq-concept": 3,
     "MCQ-FAR-00250.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00465.mcq-steps.v1",
+      "id": "MCQ-BAR-00465.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the business's share of fair value.** $1,800,000 ÷ ($1,800,000 + $4,200,000) = $1,800,000 ÷ $6,000,000 = 30%.\n2. **Allocate goodwill.** 30% × $900,000 = $270,000.\n3. **Find the carrying amount disposed of.** $1,300,000 + $270,000 = $1,570,000.\n4. **Compute the gain.** $1,800,000 - $1,570,000 = $230,000.\n5. **Note what remains.** $900,000 - $270,000 = $630,000 of goodwill stays with the unit and is tested for impairment.\n\nThe answer is $230,000.\n\nOn the exam, when a disposal question gives both fair values and carrying amounts for the part kept, use the fair values for the goodwill allocation.",
+      "text": "1. **What is sold.** It is a business, so part of the reporting unit's goodwill goes with it. Goodwill belongs to the unit as a whole and has to be shared out.\n2. **Share of the unit.** The split uses fair values, because goodwill reflects what the businesses are worth and not what their assets cost: $1,800,000 + $4,200,000 = $6,000,000, and $1,800,000 ÷ $6,000,000 = 30%.\n3. **Goodwill sold.** $900,000 × 30% = $270,000.\n4. **Carrying amount sold.** $1,300,000 + $270,000 = $1,570,000.\n5. **Gain.** $1,800,000 - $1,570,000 = **$230,000**.\n6. **What stays out.** The $2,700,000 carrying amount of the part kept has no role in the gain.\n\nThe most common slip is to split the goodwill by carrying amounts: $1,300,000 ÷ $4,000,000 = 32.5%, or $292,500, which gives $207,500. Leaving goodwill out altogether gives $500,000. Sending all $900,000 with the business gives a $400,000 loss.",
       "followups": [
         "What if the business were half the unit's fair value?",
-        "How is the remaining $630,000 tested for impairment?",
+        "How is the goodwill that stays tested for impairment?",
         "What entry records the sale of the business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00465.mcq-explain-choices": 1,
     "MCQ-BAR-00465.mcq-concept": 1,
-    "MCQ-BAR-00465.mcq-steps": 1
+    "MCQ-BAR-00465.mcq-steps": 2
   }
 }

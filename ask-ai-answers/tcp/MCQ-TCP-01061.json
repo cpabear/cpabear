@@ -3,28 +3,28 @@
   "hash": "20d687b6b843",
   "answers": [
     {
-      "id": "MCQ-TCP-01061.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01061.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $150,000. Only the travel agency is taxed; exclusions cover the other three.\n\n**$150,000.** This is the answer. Selling vacations to the public year-round is a regular business that does not further education.\n\n**$240,000.** This adds the $90,000 stock gain. Gains on investment property, not inventory, are excluded when there is no debt.\n\n**$270,000.** This adds the research fees. Research by a college or hospital is excluded whoever it is for.\n\n**$450,000.** This adds the cafeteria sales. A business run mainly for the convenience of students and employees is excluded.",
+      "text": "The answer is $150,000. Only the travel agency produces unrelated business income; the other three items fall under exclusions that apply even when the activity is a business.\n\n**$150,000.** This is the answer. Booking vacations for the general public is a trade or business, it is run year-round, and it does nothing to further education, so all three elements of the unrelated business income test are met and no exclusion applies.\n\n**$240,000.** This adds the $90,000 gain on the stock. Gains from selling property are excluded, other than gains on inventory or property held for sale to customers. Stock held as an investment is neither, and Polar has no debt that would make it debt-financed.\n\n**$270,000.** This adds the $120,000 of research fees, as if only research for the government were excluded. The exclusion is broader for schools and hospitals: research performed by a college, university, or hospital is excluded whoever it is performed for, including a private drug company.\n\n**$450,000.** This adds the $300,000 of cafeteria sales. A business run primarily for the convenience of members, students, patients, or employees is excluded, and a university cafeteria is the chapter's own example.\n\n| Item | Amount | Excluded because |\n|---|---:|---|\n| Travel agency | $150,000 | Not excluded |\n| Cafeteria | 300,000 | Convenience of students and employees |\n| Research fees | 120,000 | Research by a university |\n| Gain on investment stock | 90,000 | Gain on property that is not inventory |",
       "followups": [
         "Is bingo income excluded from unrelated business income?",
         "Would the cafeteria be taxed if it mainly served the public?",
         "When is research income excluded for other organizations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01061.mcq-concept.v3",
+      "id": "MCQ-TCP-01061.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The tax targets competition with taxable businesses, so much is excluded:\n\n- **Passive income:** dividends, interest, annuities, royalties, real property rent, and gains on property that is not inventory, subject to the debt-financed and controlled entity rules.\n- **Research:** for the government, or by a college, university, or hospital.\n- **Activities:** volunteer-run businesses, convenience businesses, donated goods, qualified sponsorship payments, and legal bingo.\n\nOnly the travel agency fits none, so $150,000 is taxed. See [Income Excluded From UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti).",
+      "text": "The question tests the exclusions from unrelated business taxable income.\n\nThe idea: the tax on unrelated business income targets activities that compete with taxable businesses. Passive investment income does not compete, and Congress also chose to exclude certain activities that do look like businesses because they serve the organization's own community or its research mission.\n\nThe rules from the chapter:\n\n- **Passive income excluded:** dividends, interest, and annuities, royalties, rents from real property, and gains from selling property other than inventory or property held for sale to customers, unless debt-financed or, for some items, paid by a controlled entity.\n- **Research income excluded:** research for the government, and research by a college, university, or hospital.\n- **Activities excluded:** a business in which substantially all the work is done by volunteers, a business run primarily for the convenience of members, students, patients, or employees, the sale of donated merchandise, qualified sponsorship payments, and legal bingo.\n\nApplied to Polar University: the cafeteria serves its students and employees, so it falls under the convenience exclusion. The research for the drug company is research by a university, excluded whoever pays for it. The gain on investment stock is a gain on property that is not inventory, and Polar has no debt. The travel agency fits no exclusion, so its $150,000 is gross unrelated business income.\n\nThe list is in [Income Excluded From UBTI](/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti).",
       "followups": [
         "When does a volunteer-run business escape the tax?",
         "How would debt on the stock change the gain?",
         "Are royalties from a controlled subsidiary excluded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01061.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01061.mcq-explain-choices": 3,
-    "MCQ-TCP-01061.mcq-concept": 3,
+    "MCQ-TCP-01061.mcq-explain-choices": 4,
+    "MCQ-TCP-01061.mcq-concept": 4,
     "MCQ-TCP-01061.mcq-steps": 2
   }
 }

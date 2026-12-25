@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00789.mcq-concept.v2",
+      "id": "MCQ-TCP-00789.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "§267 blocks a loss on a sale to a company your family controls. The buyer gets a limited benefit: it may use the disallowed loss to reduce a later gain.\n\n- **Related?** Family includes ancestors, so Riley's 45% plus the grandfather's 10% is 55%, over 50%.\n- **Seller's loss:** $110,000 - $140,000 = ($30,000), disallowed. Bear's basis is its $110,000 cost.\n- **Buyer's sale:** $165,000 - $110,000 = $55,000 realized. Subtracting the $30,000 leaves $25,000 recognized.\n\nSo Riley deducts nothing in 2025, and Bear recognizes $25,000 in 2027. See [Putting the Steps Together](/tcp/property-transactions/related-party-transactions#putting-the-steps-together).",
+      "text": "This question puts the chapter's two steps together: decide whether the parties are related, then follow the disallowed loss to the buyer's later sale.\n\nIn plain English, §267 stops a taxpayer from selling property at a loss to a company the family controls and deducting the loss while the property stays in the family's hands. The seller never deducts the loss. The buyer gets a limited benefit instead: if it later sells to an outsider at a gain, the seller's disallowed loss reduces that gain.\n\n**Step 1: Related?** An individual and a corporation are related when the individual owns more than 50% of its stock, counting family. Family includes ancestors, so Riley's 45% plus the grandfather's 10% is 55%. Related.\n\n**Step 2: The seller's loss.** $110,000 - $140,000 = ($30,000), disallowed. Bear's basis is its $110,000 cost.\n\n**Step 3: The buyer's later sale.**\n\n| Item | Amount |\n|---|---:|\n| Amount realized | $165,000 |\n| Bear's basis | (110,000) |\n| Realized gain | $55,000 |\n| Less: Riley's disallowed loss | (30,000) |\n| Recognized gain | $25,000 |\n\nThe gain is larger than the disallowed loss, so Bear recognizes the difference. Riley deducts $0 for 2025, and Bear recognizes $25,000 in 2027. See [Putting the Steps Together](/tcp/property-transactions/related-party-transactions#putting-the-steps-together).",
       "followups": [
         "What if the 10% belonged to Riley's uncle instead?",
         "What happens if Bear's gain is smaller than $30,000?",
         "Is Bear's basis ever Riley's $140,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00789.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00789.mcq-explain-choices": 1,
-    "MCQ-TCP-00789.mcq-concept": 2,
+    "MCQ-TCP-00789.mcq-concept": 3,
     "MCQ-TCP-00789.mcq-steps": 1
   }
 }

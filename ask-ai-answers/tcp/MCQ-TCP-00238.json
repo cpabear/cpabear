@@ -3,33 +3,33 @@
   "hash": "84390feda4ae",
   "answers": [
     {
-      "id": "MCQ-TCP-00238.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00238.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a $60,000 short-term capital loss.\" The loan is real debt, made to protect an investment rather than a trade or business, so it is a nonbusiness bad debt.\n\n**$50,000 ordinary loss and a $10,000 capital loss.** This applies §1244, which covers only stock, never a loan.\n\n**$60,000 ordinary business bad debt deduction.** That needs a dominant business motive, such as protecting a job with the corporation. Casey works elsewhere.\n\n**$60,000 long-term capital loss.** A nonbusiness bad debt is short-term however long the loan was outstanding.\n\n**$60,000 short-term capital loss.** This is the answer. The written agreement, maturity date, market rate, and timely payments show real debt, and §166(d) applies once it is wholly worthless.",
+      "text": "The answer is \"As a $60,000 short-term capital loss.\" The loan is real debt, and Casey lent to protect her investment, not a trade or business, so it is a nonbusiness bad debt.\n\n**$50,000 ordinary loss and a $10,000 capital loss.** This applies §1244, which can make up to $50,000 of a single taxpayer's loss on small business stock ordinary. Section 1244 covers stock, never a loan. It may help with Casey's worthless stock, but not with this debt.\n\n**$60,000 ordinary business bad debt deduction.** A business bad debt requires a dominant motive to protect a trade or business, such as a job as the corporation's employee. Casey works full time for an unrelated employer, so her motive was protecting her investment in Grizzly.\n\n**$60,000 long-term capital loss.** This gives the loss a holding period, as if the 3-year-old loan were a capital asset that had been sold. A nonbusiness bad debt is a short-term capital loss however long the loan was outstanding.\n\n**$60,000 short-term capital loss.** This is the answer. The written agreement, fixed maturity date, market rate, and on-time payments make the loan real debt rather than a contribution to capital. Casey is an individual lending to protect an investment, so §166(d) treats the wholly worthless loan as a short-term capital loss.\n\nThe stock is a separate loss: a capital loss treated as a sale on the last day of 2026, long-term because Casey has held it 8 years, unless §1244 makes part of it ordinary.",
       "followups": [
         "How is Casey's worthless stock treated?",
         "What if Casey worked full time for Grizzly?",
         "What if the loan were only partly worthless?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00238.mcq-concept.v2",
+      "id": "MCQ-TCP-00238.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When a corporation fails, first ask whether the \"loan\" was really equity. If so, it only adds basis to worthless stock. If it is real debt, it is a bad debt, and the lender's **dominant motive** decides the type:\n\n| | Nonbusiness bad debt | Business bad debt |\n|---|---|---|\n| When it applies | The lender's dominant motive was protecting an investment | The lender's dominant motive was protecting a trade or business, such as a job with the corporation |\n| Character | Short-term capital loss, however long the loan was outstanding | Ordinary loss |\n\nAn individual shareholder's loan is usually nonbusiness, deductible only when wholly worthless. Casey's job is elsewhere, so the loan protected the investment. Section 1244 cannot help with the loan, since it covers only stock. See [When a Shareholder Loan Goes Bad](/tcp/entity-tax-compliance/c-corporations#when-a-shareholder-loan-goes-bad).",
+      "text": "This question tests how an individual shareholder deducts a loan to her corporation that goes bad.\n\nThe idea: the debt-or-equity question comes back when a corporation fails. If the \"loan\" was really equity, the shareholder has only more basis in worthless stock. If it was real debt, she has a bad debt, and the next question is what kind.\n\n| | Nonbusiness bad debt | Business bad debt |\n|---|---|---|\n| When it applies | The lender's dominant motive was protecting an investment | The lender's dominant motive was protecting a trade or business, such as a job with the corporation |\n| Character | Short-term capital loss, however long the loan was outstanding | Ordinary loss |\n\nFor an individual shareholder, a loan to the corporation is usually a nonbusiness bad debt under §166(d), deductible only when it becomes wholly worthless. It is a business bad debt only when the dominant motive was business (*United States v. Generes*).\n\nCasey's loan is real debt: a written agreement, a fixed maturity date, a market rate, and payments made on time. She works full time for an unrelated employer, so the loan protected her investment, not her job. It became wholly worthless in 2026, so she deducts it as a $60,000 short-term capital loss. Section 1244 cannot make any of it ordinary, because it applies only to stock. See [When a Shareholder Loan Goes Bad](/tcp/entity-tax-compliance/c-corporations#when-a-shareholder-loan-goes-bad).",
       "followups": [
         "What if a corporation had made this loan?",
         "How much of the loss can Casey use in 2026?",
         "What if the loan had been a registered bond?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00238.mcq-explain-choices": 2,
-    "MCQ-TCP-00238.mcq-concept": 2,
+    "MCQ-TCP-00238.mcq-explain-choices": 3,
+    "MCQ-TCP-00238.mcq-concept": 3,
     "MCQ-TCP-00238.mcq-remember": 1
   }
 }

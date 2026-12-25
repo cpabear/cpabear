@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00744.mcq-concept.v2",
+      "id": "MCQ-TCP-00744.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Two related-party rules work together. **Section 1239** makes gain ordinary when property the buyer can depreciate is sold between a person and a controlled entity. **Section 453(g)** then denies the installment method, unless the seller shows that avoiding tax was not a principal purpose. All payments count as received in the year of sale.\n\nDana owns all of Honey Security and cannot make that showing. So the whole $150,000 - $30,000 = $120,000 gain is taxed in 2026: $70,000 of §1245 recapture and $50,000 ordinary under §1239. See [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale).",
+      "text": "This question tests two related-party rules that work together when an owner sells depreciable property to her own corporation.\n\n**Section 1239** makes gain ordinary on a sale of property that is depreciable in the buyer's hands, between a person and a controlled entity, in either direction. Otherwise an owner could sell an asset to her corporation at a capital gain while the corporation depreciated the higher basis against ordinary income.\n\n**Section 453(g)** shuts off the installment method for the same kind of sale, unless the seller shows that avoiding tax was not a principal purpose. All payments are treated as received in the year of sale, so the whole gain is recognized then.\n\n| Dana's sale | Amount |\n|---|---:|\n| Price | $150,000 |\n| Adjusted basis: $100,000 - $70,000 | (30,000) |\n| Gain, all recognized in 2026 | $120,000 |\n| §1245 recapture | 70,000 |\n| Rest of the gain, ordinary under §1239 | 50,000 |\n\nDana owns all of Honey Security, so it is her controlled entity, and the equipment is depreciable to the corporation. She cannot make the showing, so the draft's installment treatment fails. The recapture is computed in Part III of Form 4797, and the §1239 gain goes in Part II, line 11, so none of it reaches the §1231 netting. The answer is $120,000. See [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale).",
       "followups": [
         "Why does §1239 make the gain ordinary?",
         "Does §267 matter if this sale produced a loss?",
         "How did the draft arrive at $86,667?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00744.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00744.mcq-explain-choices": 1,
-    "MCQ-TCP-00744.mcq-concept": 2,
+    "MCQ-TCP-00744.mcq-concept": 3,
     "MCQ-TCP-00744.mcq-steps": 1
   }
 }

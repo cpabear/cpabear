@@ -3,33 +3,33 @@
   "hash": "1ba03a83cf17",
   "answers": [
     {
-      "id": "MCQ-REG-00035.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00035.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Jordan may prepare tax returns for pay, as long as she does not call herself a CPA. The title is reserved for licensees and CPAs practicing under the mobility privilege. Tax return preparation is not reserved.\n\n**Call herself a CPA, because she has already passed all four sections of the exam.** Passing the exam is not a license. She has not finished the experience requirement.\n\n**Call herself a CPA once the board receives her license application.** She must wait until the board grants the license.\n\n**Prepare tax returns for pay, as long as she does not call herself a CPA.** This is the answer. Anyone may prepare returns under the IRS's rules for paid preparers, and Jordan has a PTIN.\n\n**Call herself a CPA, as long as she performs no attest services.** The law reserves the title and attest services separately. Avoiding attest work does not give her the title.",
+      "text": "The answer is that Jordan may prepare tax returns for pay, as long as she does not call herself a CPA. Accountancy laws reserve the CPA title for licensees and CPAs practicing under the mobility privilege, and Jordan has no license yet. Tax return preparation is not reserved.\n\n**Call herself a CPA, because she has already passed all four sections of the exam.** This treats the exam as the license. The exam is one of the three Es, and Jordan is still completing the experience requirement. A candidate who has passed all four sections but is not yet licensed may not put \"CPA\" on a business card, a website, or a signature.\n\n**Call herself a CPA once the board receives her license application.** This moves the line from the license to the application. Applying is not being licensed; she may use the title only after the board grants the license.\n\n**Prepare tax returns for pay, as long as she does not call herself a CPA.** This is the answer. Preparing tax returns is open to anyone, subject to the IRS's rules for paid preparers, and Jordan holds a PTIN. She must simply avoid the CPA title.\n\n**Call herself a CPA, as long as she performs no attest services.** This mixes up the two things the law reserves. Attest and compilation services are reserved for licensees, and so, separately, is the title. Staying away from attest work does not open up the title, which is reserved whatever services the person offers.",
       "followups": [
         "When exactly may Jordan start calling herself a CPA?",
         "Could Jordan prepare financial statements for her clients?",
         "Does Jordan need a license to keep books?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00035.mcq-concept.v2",
+      "id": "MCQ-REG-00035.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Accountancy laws reserve two things for licensees, to protect the public: the CPA title and certain reports. Other accounting work is open to anyone who does not use the title.\n\n| Reserved for licensees | Open to anyone who avoids the title |\n|---|---|\n| The title \"certified public accountant\" or \"CPA\" (also open to CPAs practicing under the mobility privilege) | Preparing tax returns, under the IRS's rules for paid preparers |\n| Attest and compilation services: audit, review, and compilation reports | Bookkeeping, consulting, and preparing financial statements without a report |\n\nPassing the exam or applying for a license does not give the right to the title. Jordan is not licensed yet, so she may not use it, but she may keep preparing returns for pay. See [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title).",
+      "text": "This question tests who may use the CPA title and which work the law reserves for licensees.\n\nIn plain English, accountancy laws protect the public by reserving two things for licensees: the title and the reports. The rest of an accountant's work is open to anyone who does not hold out as a CPA.\n\n| Reserved for licensees | Open to anyone who avoids the title |\n|---|---|\n| The title \"certified public accountant\" or \"CPA\" (also open to CPAs practicing under the mobility privilege) | Preparing tax returns, under the IRS's rules for paid preparers |\n| Attest and compilation services: audit, review, and compilation reports | Bookkeeping, consulting, and preparing financial statements without a report |\n\nThe title belongs to an individual who holds a license, or who practices under the mobility privilege. Passing the exam is not enough, and neither is applying.\n\nApplied to Jordan: she has passed all four sections but is still completing her experience, so she holds no license. She may not call herself a CPA, whether or not she has applied and whatever services she offers. Her tax preparation business falls in the open column, so she may keep preparing returns for pay as a paid preparer under the IRS's rules. The answer is that she may prepare tax returns for pay, as long as she does not call herself a CPA. See [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title).",
       "followups": [
         "Can an unlicensed person issue a compilation report?",
         "How can a board stop someone it never licensed?",
         "Does a lapsed license still allow use of the title?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00035.mcq-explain-choices": 2,
-    "MCQ-REG-00035.mcq-concept": 2,
+    "MCQ-REG-00035.mcq-explain-choices": 3,
+    "MCQ-REG-00035.mcq-concept": 3,
     "MCQ-REG-00035.mcq-remember": 1
   }
 }

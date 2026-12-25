@@ -3,45 +3,45 @@
   "hash": "e772688601ac",
   "answers": [
     {
-      "id": "TBS-REG-00017.tbs-concept.v2",
+      "id": "TBS-REG-00017.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A surety promises to pay if the debtor does not. The surety can use some defenses, but not the debtor's personal ones.\n\n- **Still liable.** The debtor's bankruptcy does not excuse the surety, and neither does a lack of notice. Fraud by the debtor is no defense either, unless the creditor knew of it.\n- **Released.** Fraud by the creditor lets the surety out. So does a material change to the debt, if an unpaid surety did not consent to it.\n- **Reduced.** Releasing collateral without the surety's consent cuts its liability by the collateral's value.\n- **Co-sureties.** They share a loss in proportion to their limits. Releasing one without the others' consent cuts their liability by that one's share.\n\nApply these to Westbrook's loans one at a time, starting with what the bank did. See [The Surety's Defenses](/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
+      "text": "A surety promises the creditor to pay the debt itself, so it is primarily liable from the moment the debtor defaults. It stands in for the debtor's credit. That is why it must bear the risk that the debtor cannot pay, but not risks that the creditor adds afterward.\n\n- **What is no defense.** The debtor's bankruptcy is the very risk the surety took on. The creditor need not notify the surety or sue the debtor first. A lie by the debtor does not count against the creditor unless the creditor knew of it.\n- **What releases a surety.** Fraud by the creditor to get the signature does. So does a material change in the debtor's obligation without the surety's consent, if the surety was not paid to sign. A paid surety is released only if the change materially increases its risk.\n- **What reduces the obligation.** A surety that pays steps into the creditor's rights in any collateral. If the creditor gives up collateral without consent, the surety is released to the extent of its value.\n- **Co-sureties.** Each is liable to the creditor up to its own limit. Among themselves, they share a loss in proportion to their limits, and one that pays more than its share recovers the excess by contribution. Releasing one without the others' consent takes that right away, so the others are released to the extent of that one's share.\n\nFor each Westbrook loan, ask who acted, the debtor or the bank, whether the surety consented, and what the surety lost by it. See [The Surety's Defenses](/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
       "followups": [
-        "What is a surety's right of subrogation?",
-        "How is contribution among co-sureties figured?",
-        "How does a surety differ from a guarantor of collection?"
+        "What is a surety's right of exoneration?",
+        "How does a guarantor of collection differ from a surety?",
+        "Must a suretyship promise be in writing?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00017.tbs-steps.v2",
+      "id": "TBS-REG-00017.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "The first table:\n\n1. **Halberd collection (B2).** The limits total $720,000, so Corwin's share is $120,000 ÷ $720,000, or one sixth, of $300,000: $50,000. Releasing her without consent leaves Ames and Baird $300,000 - $50,000 = $250,000.\n2. **Contribution (B3).** Ames's own share is $360,000 ÷ $720,000, or half, of $300,000: $150,000. She paid more than that, so she may recover Baird's share from him. It is $240,000 ÷ $720,000, or one third: $100,000.\n3. **Sloane (B4).** The bank gave up the $20,000 truck without consent, so the most is $60,000 - $20,000 = $40,000.\n\nThe second table:\n\n4. **Kemp (B2).** The debtor's bankruptcy is the risk a surety takes, so Kemp remains liable for the full debt.\n5. **Ortega (B3).** The bank need not give notice or sue Fenn first, so she remains liable.\n6. **Pryor (B4).** A higher rate and longer term are material, and Pryor was unpaid. Pryor is released.\n7. **Quinn (B5).** The bank's own officer lied to get the signature, so Quinn is released.\n8. **Reyes (B6).** The bank did not know of the owner's lie, so Reyes remains liable.\n9. **Sloane (B7).** The released collateral reduces, but does not end, the obligation.",
+      "text": "The first table:\n\n1. **Ames and Baird together (B2).** The Suretyship Agreement gives limits of $360,000, $240,000, and $120,000, or $720,000 in all. Corwin's share is $120,000 ÷ $720,000, one sixth. The memo says that $300,000 is owed, so her share is $300,000 ÷ 6 = $50,000. The bank released her without asking Ames or Baird, so they are released to that extent: $300,000 - $50,000 = **$250,000**.\n2. **Ames's contribution from Baird (B3).** Ames's share is $360,000 ÷ $720,000, one half of $300,000, or $150,000. By paying $250,000 she paid $100,000 more than that. Baird's share is $240,000 ÷ $720,000, one third of $300,000, which is the same **$100,000**. Splitting the $250,000 equally would be wrong, because shares follow the limits.\n3. **Sloane (B4).** The memo says that the bank released its interest in the $20,000 truck without Sloane's consent. A surety that pays the loan can go after the collateral, and that right is now lost, so Sloane is released to that extent: $60,000 - $20,000 = **$40,000**.\n\nThe second table (the memo says that none of these sureties was paid for signing):\n\n4. **Kemp (B2).** Select **Remains liable for the full debt**. The bankruptcy may end Lyle Paving's own obligation, but it is a defense personal to the debtor.\n5. **Ortega (B3).** Select **Remains liable for the full debt**. A surety is primarily liable, so the bank may turn to her at default, with no notice and no lawsuit against Fenn. Only a guarantor of collection could insist that the bank try the debtor first.\n6. **Pryor (B4).** Select **Released from the obligation**. Raising the rate from 7% to 11% and adding two years are material changes that Pryor did not agree to, and an unpaid surety is then released entirely, not only for the extra interest.\n7. **Quinn (B5).** Select **Released from the obligation**. The bank's own officer lied, knowing that Hale was in default on two other loans. Fraud by the creditor is a defense.\n8. **Reyes (B6).** Select **Remains liable for the full debt**. This lie came from the debtor's owner, and the bank knew nothing of it. Reyes must look to Ibsen for the loss.\n9. **Sloane (B7).** Select **Obligation reduced, but not ended**. The release covers only the truck's $20,000, so Sloane still owes the $40,000 from the first table.",
       "followups": [
         "What if Ames and Baird had consented to the release?",
         "Would a paid surety be released by Pryor's changes?",
-        "What can Reyes do after paying the bank?"
+        "What rights does Ames have against Halberd?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00017.tbs-exhibits.v1",
+      "id": "TBS-REG-00017.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Suretyship Agreement.** Note each surety's maximum and that the bank may demand payment from any of them once Halberd defaults. The limits set each one's share, which you need for the Halberd amounts.\n\n**Loan Officer's Memo.** For Halberd, note the principal owed, who was released, and whether the others were asked. For Jett, note the loan, the truck's value, and whether Sloane consented. These facts also matter for Sloane's row in the second table. For the other five loans, note that each surety guaranteed the full loan and was not paid. Halberd's lack of assets is why the bank looks to the sureties.",
+      "text": "**Suretyship Agreement.** This is for the first two rows of the first table, about the Halberd loan.\n\n- **The maximum amounts.** They do two jobs. Each is the most the bank can demand from that surety, and together they set the shares in which the sureties bear a loss. Add up all three for the total, then find each fraction.\n- **The paragraph above the table.** The bank may demand payment from any one or more of the sureties at default. That is about the bank's rights, not about how the sureties settle up among themselves.\n- **The original loan of $360,000.** Compare it with the amount still owed in the memo, and decide which one is being collected.\n\n**Loan Officer's Memo.** This tells you what went wrong with each loan and what the bank did.\n\n- **Halberd Manufacturing.** Use the principal owed at default. Note who was released, whether she paid anything, and whether the other two were asked, then work out what the release cost them. Halberd's lack of assets tells you that nothing will come from the debtor. The exact dates change no answer.\n- **Jett Signs.** Note the loan balance, the value of the truck, who asked for the release, and whether Sloane agreed. The same facts decide two responses: an amount in the first table and Sloane's row in the second.\n- **Other surety files.** Every surety signed a written agreement for the full loan, so the writing requirement is met for all five. None was paid for signing. Keep that in mind for any row where the terms of a loan were changed. The facts themselves are in the task: for each, note who did the act described, the debtor or the bank, and what the bank knew.",
       "followups": [
-        "Which defenses can a surety use?",
-        "How do co-sureties share a loss?",
-        "What happens when a creditor releases collateral?"
+        "What is subrogation, and when does a surety get it?",
+        "When can the main purpose rule replace a writing?",
+        "What happens if the creditor releases the debtor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00017.tbs-concept": 2,
-    "TBS-REG-00017.tbs-steps": 2,
-    "TBS-REG-00017.tbs-exhibits": 1
+    "TBS-REG-00017.tbs-concept": 3,
+    "TBS-REG-00017.tbs-steps": 3,
+    "TBS-REG-00017.tbs-exhibits": 2
   }
 }

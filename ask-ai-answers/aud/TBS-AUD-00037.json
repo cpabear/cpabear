@@ -3,45 +3,45 @@
   "hash": "19986dcf0462",
   "answers": [
     {
-      "id": "TBS-AUD-00037.tbs-concept.v1",
+      "id": "TBS-AUD-00037.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The auditor can test an estimate by building an independent range and comparing management's figure with it.\n\n- **The range.** It uses supportable assumptions, and accounts with specific evidence of loss are provided for individually.\n- **Misstatement.** If management's amount falls outside the range, the difference to the nearest end is a judgmental misstatement.\n- **Bias.** An assumption changed in management's favor without better circumstances is an indicator of possible bias.\n- **Later events.** Events before the report date can show what existed at year-end.\n\nPenhallow's allowance is tested against this kind of range. See [When Management's Amount Falls Outside the Range](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range).",
+      "text": "An estimate cannot be checked against a single right answer, so the auditor asks whether management's amount falls within what the evidence supports. One way to do that is to build an independent range and see where management's amount lands.\n\n- **The range.** It may include only amounts that the evidence supports. Here each end uses the client's own loss history, with different assumptions. An account with its own evidence of loss is taken out of the pool first and judged separately. Otherwise a general rate would hide what is known about that account, or the account would be counted twice.\n- **Inside or outside.** An amount inside the range is reasonable. An amount outside is misstated by at least the distance to the nearest end, because every amount in the range is one that the auditor could have accepted. What the misstatement is called depends on where it comes from: a clear error, a difference over an estimate, or a sample.\n- **Events after year-end.** An event before the report date is evidence about the year-end amount when it reflects a condition that already existed. If the event brought a new condition, it is not. Ask what was already true at the balance sheet date.\n- **Signs of bias.** Management may change an assumption for good reason. When circumstances have not changed in the direction management claims, the change is an indicator of possible bias. It is not a misstatement in itself, but the auditor weighs it with everything else.\n\nFor Penhallow, trace what happened to Galloway before December 31, take that account out of the aging, and compare management's reason for its new rates with the facts about old balances and last year's losses. See [When Management's Amount Falls Outside the Range](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range).",
       "followups": [
-        "What are the three ways to respond to estimate risk?",
-        "What indicates possible management bias?",
-        "Why can later events inform a year-end estimate?"
+        "What if the evidence supported a single point estimate?",
+        "Can an amount inside the range still show bias?",
+        "What representations does management give about estimates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00037.tbs-steps.v2",
+      "id": "TBS-AUD-00037.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Low end (B2).** Galloway's $120,000 is provided for in full and comes out of the over-90 bucket, leaving $130,000 there. Apply three-year average rates to the rest: $19,200 + $27,500 + $33,600 + $36,000 + $52,000 = $168,300. Adding $120,000 gives $288,300.\n2. **High end (B3).** Apply the highest annual rates to the same adjusted aging: $25,600 + $33,000 + $42,000 + $45,000 + $65,000 = $210,600. Adding $120,000 gives $330,600.\n3. **Misstatement (B4).** Management's $162,000 is below the range, so measure to the low end: $288,300 - $162,000 = $126,300.\n4. **Galloway (B2 of the second table).** Its default came before year-end, so the February filing is evidence about an existing condition. Provide for all $120,000.\n5. **Rate change (B3).** Management moved to the lowest rates, which shrinks the allowance. Yet balances over 90 days past due rose, and Year 3 losses exceeded that year's allowance. Treat the change as an indicator of possible management bias.\n6. **Type (B4).** It is judgmental, because it comes from an estimate outside the team's range.\n7. **Entry.** Record the shortfall as expense and raise the allowance, not receivables.\n\n```journal\nDr. Credit loss expense[x] 126,300\nCr. Allowance for credit losses[ca] 126,300\n```",
+      "text": "1. **Set Galloway aside.** The credit file note puts its $120,000 in the over-90-days category. Nothing will be collected, so it is provided for in full, and $250,000 - $120,000 = $130,000 stays in that category.\n2. **Low end (first table, B2).** The audit plan applies the three-year average rates to the rest:\n   - Current: $3,200,000 × 0.6% = $19,200\n   - 1-30 days: $1,100,000 × 2.5% = $27,500\n   - 31-60 days: $420,000 × 8% = $33,600\n   - 61-90 days: $180,000 × 20% = $36,000\n   - Over 90 days: $130,000 × 40% = $52,000\n\n   These add up to $168,300, and $168,300 + $120,000 = **$288,300**.\n3. **High end (B3).** Apply the highest annual rates to the same balances: $25,600 + $33,000 + $42,000 + $45,000 + $65,000 = $210,600. Then $210,600 + $120,000 = **$330,600**. Leaving Galloway in the aging as well would count it twice.\n4. **Misstatement (B4).** Management's $162,000 is below the range, so measure to the nearest end: $288,300 - $162,000 = **$126,300**. Measuring to the high end gives $168,600, which claims more than the evidence shows.\n5. **Galloway's bankruptcy (second table, B2).** The filing came in February, but Galloway was 150 days past due at year-end and had defaulted on its bank loan in November. Choose **It is evidence about a condition that existed at December 31, Year 4, and supports providing for the whole $120,000**.\n6. **The change in loss rates (B3).** Management says that customers are paying more promptly. Yet balances over 90 days rose from $140,000 to $250,000, and Year 3 losses of $196,000 were more than that year's $140,000 allowance. Choose **As an indicator of possible management bias, which the team considers in evaluating the financial statements as a whole**. It is not a second misstatement, because its effect on the amount is already in the $126,300.\n7. **Type of misstatement (B4).** It comes from an estimate outside the auditor's range, so it is **Judgmental**. A factual misstatement leaves no doubt, and a projected one comes from a sample.\n8. **Adjusting entry.** Raise the allowance to the low end. Receivables are not credited, because no account is being written off yet.\n\n```journal\nDr. Credit loss expense[x] 126,300\nCr. Allowance for credit losses[ca] 126,300\n```",
       "followups": [
-        "Why measure to the low end, not the midpoint?",
-        "Why not credit accounts receivable?",
-        "How does a bias indicator affect the audit?"
+        "What if management's allowance had fallen inside the range?",
+        "What if a January fire had caused Galloway's failure?",
+        "What if the bias turned out to be intentional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00037.tbs-exhibits.v2",
+      "id": "TBS-AUD-00037.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Management's Allowance Calculation.** Use the balances in each aging category and management's total, which you compare with the team's range. The note describes a change in rates that you must evaluate.\n\n**Loss History and Audit Plan.** Take the average and highest rates from the table, not the single-year ones. The audit plan sets how to build the two ends of the range. The bullets on older receivables, the local market, and the Year 3 review bear on the rate change.\n\n**Credit File Note.** Use Galloway's amount, age, default date, and filing date to decide how this account enters the range and whether the February filing matters at December 31. What the trustee expects and the lack of collateral bear on how much to provide for.",
+      "text": "**Management's Allowance Calculation.** This gives the starting point for the amounts and one fact for the second table.\n\n- **The balances.** Both ends of the team's range use them, after one change that comes from the third exhibit.\n- **The loss rates and the allowance column.** You need only the $162,000 total, to compare with the range. Management's rates do not enter the team's computation.\n- **The note.** It says which rates were used this year and last year, and why they changed. Test that reason against the second exhibit.\n\n**Loss History and Audit Plan.** This tells you how to build the range.\n\n- **The rate table.** Use the average and highest columns. The columns for single years show the direction of losses over time, which helps you judge management's reason for the change.\n- **The first two bullets.** Compare the movement in the oldest balances, the state of the local market, and the outcome of last year's allowance with what management says about its customers.\n- **The audit plan.** It gives the order of the work: which accounts come out first, how they are provided for, and which rates go with each end.\n\n**Credit File Note.** This is for one account, but it affects both ends of the range and a question of its own.\n\n- **The amount and its category.** Find where Galloway sits in the aging, so that you change the right balance.\n- **The dates.** List what had happened by December 31 and what happened later. Then decide which condition the February filing tells you about.\n- **The trustee and the missing collateral.** They tell you how much of the balance to provide for.",
       "followups": [
-        "How are aging loss rates applied to receivables?",
-        "What is a retrospective review?",
-        "When does an account need individual provision?"
+        "What makes an auditor's range too wide to use?",
+        "Why does the auditor look back at last year's estimates?",
+        "What are the common signs of management bias?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00037.tbs-concept": 1,
-    "TBS-AUD-00037.tbs-steps": 2,
-    "TBS-AUD-00037.tbs-exhibits": 2
+    "TBS-AUD-00037.tbs-concept": 2,
+    "TBS-AUD-00037.tbs-steps": 3,
+    "TBS-AUD-00037.tbs-exhibits": 3
   }
 }

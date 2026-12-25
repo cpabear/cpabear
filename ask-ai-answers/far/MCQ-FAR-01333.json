@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01333.mcq-steps.v1",
+      "id": "MCQ-FAR-01333.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Adjust Polar's result.** Add the fair value depreciation to the loss: $240,000 + $16,000 = $256,000.\n2. **Compute the noncontrolling interest's share.** 25% × $256,000 = $64,000 of net loss.\n3. **Roll the balance forward.** $50,000 - $64,000 = ($14,000). With no dividends, nothing else changes it.\n4. **Do not stop at zero.** The deficit stands, because losses are attributed in full.\n5. **Set aside Bear's income.** The $900,000 is Bear's own.\n\nThe answer is $64,000; ($14,000). On the exam, treat a loss exactly like income with a minus sign: same adjustments, same percentage, no floor at zero.",
+      "text": "1. **Polar's adjusted loss.** The depreciation of the fair value adjustments is an expense of the group that Polar's own books do not show. An expense makes a loss larger: $240,000 + $16,000 = $256,000.\n2. **Noncontrolling interest's share.** The other owners hold 25%: 25% × $256,000 = $64,000 of net loss.\n3. **Year-end balance.** The loss is larger than the $50,000 opening balance: $64,000 - $50,000 = $14,000, a deficit. With no dividends, nothing else changes it.\n4. **No floor at zero.** Losses are attributed in full, even below zero, so the deficit is reported within equity.\n5. **Bear's earnings.** The $900,000 stays out, because the noncontrolling interest shares only in Polar's results.\n6. **Answer in the order asked.** **$64,000; ($14,000)**.\n\nThe most common slip is to stop the loss when the balance reaches zero, which gives $50,000; $0. Leaving out the $16,000 of depreciation gives $60,000; ($10,000), and subtracting it from the loss gives $56,000; ($6,000).",
       "followups": [
         "What is the net income attributable to Bear for Year 2?",
         "What if Polar paid $20,000 of dividends?",
         "How does an upstream sale change the computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01333.mcq-explain-choices": 1,
     "MCQ-FAR-01333.mcq-concept": 1,
-    "MCQ-FAR-01333.mcq-steps": 1
+    "MCQ-FAR-01333.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00315.mcq-steps.v1",
+      "id": "MCQ-FAR-00315.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the beginning balance.** Deposits owed at January 1, Year 1: $120,000.\n2. **Add deposits received.** Every new deposit is cash Kodiak may have to return: $120,000 + $450,000 = $570,000.\n3. **Subtract refunds.** Returning a deposit settles the liability: $570,000 - $400,000 = $170,000.\n4. **Subtract forfeitures.** A forfeited deposit is no longer owed: $170,000 - $25,000 = $145,000.\n5. **Answer.** Customer deposits payable at December 31, Year 1: $145,000.\n\nOn the exam, set up any liability account as a T-account or rollforward: beginning balance, plus increases, less each kind of decrease. A choice usually tests a missing line.",
+      "text": "1. **What the account holds.** A deposit is money Kodiak must return, so it is a liability from the day it is received until it is refunded or forfeited. Roll the balance forward from January 1.\n2. **Deposits received.** Each new deposit adds to what Kodiak owes: $120,000 + $450,000 = $570,000.\n3. **Refunds.** Returning a deposit settles that part of the debt: $570,000 - $400,000 = $170,000.\n4. **Forfeitures.** A customer who keeps a keg for more than a year loses the deposit, so Kodiak no longer owes it: $170,000 - $25,000 = **$145,000**. The $25,000 becomes the price of the kegs.\n5. **Deposit per keg.** The $30 stays out, because every amount is already in dollars.\n\nThe most common slip is to leave the forfeited deposits in the liability, which gives $170,000. Another is to use only the year's activity, $25,000, and forget the $120,000 that was already owed when the year began.",
       "followups": [
-        "Where does the $25,000 of forfeited deposits go?",
+        "What entry records the forfeited deposits?",
         "What if Kodiak had recorded the deposits as revenue?",
         "Would a utility's security deposit work the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00315.mcq-explain-choices": 1,
     "MCQ-FAR-00315.mcq-concept": 1,
-    "MCQ-FAR-00315.mcq-steps": 1
+    "MCQ-FAR-00315.mcq-steps": 2
   }
 }

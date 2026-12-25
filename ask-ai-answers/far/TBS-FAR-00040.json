@@ -3,45 +3,45 @@
   "hash": "9d35d274399c",
   "answers": [
     {
-      "id": "TBS-FAR-00040.tbs-concept.v2",
+      "id": "TBS-FAR-00040.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Transactions in a company's own shares move amounts between cash, other assets, and equity accounts. They never create a gain or loss.\n\n- **Issuance.** Credit par to common stock and the rest to additional paid-in capital. Direct issue costs reduce the proceeds. Property received for stock is recorded at the fair value of the stock or of the property, whichever is more clearly determinable.\n- **Treasury stock, cost method.** Remove shares at cost. A surplus goes to treasury paid-in capital. A shortfall uses that balance first, then retained earnings.\n- **Small stock dividend.** Under about 20% to 25%, charge retained earnings at fair value on declaration.\n- **Split.** If par falls in proportion, no entry is needed.\n\nLarkfield's year runs through each of these. See [Treasury Stock](/far/equity/stockholders-equity#treasury-stock).",
+      "text": "A company that issues, buys back, or gives out its own shares is dealing with its owners, so it reports no gain or loss. Each entry comes down to two questions: what amount measures the event, and which equity accounts share that amount.\n\n- **Issuing stock.** Common stock is credited for par value, and additional paid-in capital for the rest of the proceeds. Costs directly tied to the issue, such as underwriting fees, reduce the proceeds. They are not an expense of running the business.\n- **Stock for property.** Record the property at the fair value of the stock or of the property, whichever is more readily determinable. Compare the evidence behind each figure.\n- **Treasury stock.** Under the cost method, shares are held at what the company paid and leave at that cost. An excess on reissue goes to additional paid-in capital from treasury stock. A shortfall is charged there first, but never below zero, and then to retained earnings.\n- **Small stock dividends.** When the new shares are less than about 20% to 25% of those outstanding, retained earnings is charged for their fair value on the declaration date. Until they are distributed, their par value sits in an equity account of its own.\n- **Stock splits.** Total par value is the number of shares times par value per share. Compare that total before and after the split to see whether any account changes.\n\nFor Larkfield, find the shares outstanding when the dividend was declared, and what the July reissue left for the September one to use. See [Stock Dividends](/far/equity/stockholders-equity#stock-dividends).",
       "followups": [
-        "Why are gains on own shares never recorded?",
-        "How does a large stock dividend differ?",
-        "What is the par value method?"
+        "How is a large stock dividend recorded?",
+        "How does the par value method work?",
+        "What are stock subscriptions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00040.tbs-steps.v2",
+      "id": "TBS-FAR-00040.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Public issue (entry 1).** Cash is 50,000 × $18 less the $24,000 of fees, or $876,000. Common stock gets $50,000 of par, and paid-in capital gets $826,000.\n2. **Land (entry 2).** The active market price beats the appraisal: 10,000 × $20 = $200,000. Credit $10,000 of par and $190,000 of paid-in capital to balance the Land debit.\n3. **July reissue (entry 3).** Debit Cash for $78,000 and credit Treasury stock at the $22 cost, $66,000. The $12,000 excess goes to treasury paid-in capital.\n4. **September reissue (entry 4).** The shares cost $88,000 and sell for $68,000. The $20,000 shortfall uses the $12,000 treasury balance, then $8,000 of retained earnings.\n5. **Dividend (entry 5).** Shares issued are 400,000 + 50,000 + 10,000 = 460,000. Shares still in treasury are 8,000 - 3,000 - 4,000 = 1,000, so 459,000 are outstanding. The 10% dividend is 45,900 shares at the $24 declaration price.\n\n```journal\nDr. Retained earnings[e] 1,101,600\nCr. Common stock dividend distributable[e] 45,900\nCr. Additional paid-in capital, common stock[e] 1,055,700\n```\n\n6. **Split (entry 6).** No entry is required, because par halves as shares double.\n7. **Common stock (B2).** Add the February, March, and dividend par amounts to the opening $400,000: $400,000 + $50,000 + $10,000 + $45,900 = $505,900.\n8. **Shares outstanding (B3).** Add 45,900 to 459,000 to get 504,900, then double it for 1,009,800.",
+      "text": "1. **Public issue (entry 1).** The transfer agent report shows 50,000 × $18 = $900,000 of proceeds and $24,000 of issue costs. Those costs reduce the proceeds, so do not use Stock issuance expense: $900,000 - $24,000 = $876,000. Par is 50,000 × $1 = $50,000, and additional paid-in capital is $876,000 - $50,000 = **$826,000**.\n\n```journal\nDr. Cash[a] 876,000\nCr. Common stock[e] 50,000\nCr. Additional paid-in capital, common stock[e] 826,000\n```\n\n2. **Land (entry 2).** A closing price in an active market is better evidence than an appraiser's opinion, so leave the $185,000 out: 10,000 × $20 = **$200,000**. Par is 10,000 × $1 = $10,000, and the other $190,000 is additional paid-in capital.\n\n```journal\nDr. Land[a] 200,000\nCr. Common stock[e] 10,000\nCr. Additional paid-in capital, common stock[e] 190,000\n```\n\n3. **July reissue (entry 3).** Cash is 3,000 × $26 = $78,000. The shares leave at the $22 paid in May, 3,000 × $22 = $66,000. The excess, $78,000 - $66,000 = **$12,000**, is paid-in capital and not a gain.\n\n```journal\nDr. Cash[a] 78,000\nCr. Treasury stock[ce] 66,000\nCr. Additional paid-in capital, treasury stock[e] 12,000\n```\n\n4. **September reissue (entry 4).** Cash is 4,000 × $17 = $68,000 for shares that cost 4,000 × $22 = $88,000, a shortfall of $20,000. The July entry left $12,000 to use. The other $20,000 - $12,000 = **$8,000** is charged to retained earnings.\n\n```journal\nDr. Cash[a] 68,000\nDr. Additional paid-in capital, treasury stock[e] 12,000\nDr. Retained earnings[e] 8,000\nCr. Treasury stock[ce] 88,000\n```\n\n5. **Stock dividend (entry 5).** Shares issued are 400,000 + 50,000 + 10,000 = 460,000. Treasury still holds 8,000 - 3,000 - 4,000 = 1,000, so 459,000 are outstanding. The dividend is 459,000 × 10% = 45,900 shares, a small one, so it is measured at fair value. Use the $24 price on the declaration date, not the $22 on December 1: 45,900 × $24 = **$1,101,600**. Par of $45,900 waits in Common stock dividend distributable, and $1,101,600 - $45,900 = $1,055,700 is additional paid-in capital.\n\n```journal\nDr. Retained earnings[e] 1,101,600\nCr. Common stock dividend distributable[e] 45,900\nCr. Additional paid-in capital, common stock[e] 1,055,700\n```\n\n6. **Split (entry 6).** Shares double and par halves, so total par value stays the same: **No entry required**. A memo is enough.\n7. **Common stock account (B2).** The December 1 distribution moved the dividend's par into this account: $400,000 + $50,000 + $10,000 + $45,900 = **$505,900**. The par of shares held in treasury stays in it.\n8. **Shares outstanding (B3).** Before the split there were 459,000 + 45,900 = 504,900. Doubled, that is 504,900 × 2 = **1,009,800**.",
       "followups": [
-        "Why is the stock dividend recorded at $24?",
-        "Why aren't treasury shares given the dividend?",
-        "Why doesn't the split change the balance?"
+        "What if the split had left par at $1?",
+        "What if Larkfield retired the remaining treasury shares?",
+        "What if the shares had been donated to Larkfield?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00040.tbs-exhibits.v1",
+      "id": "TBS-FAR-00040.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Stockholders' Equity, January 1, Year 2.** These are the opening balances and shares for entries 1 through 5 and the final table. Note there was no treasury stock or treasury paid-in capital at the start.\n\n**Transfer Agent Report.** It gives shares and prices for entries 1 through 4. For the February issue, note the fees. For the land, compare the market price with the appraisal. The May purchase is already recorded but matters for later entries. Decide whether the December 1 price matters.\n\n**Board Minutes.** Use these for the dividend and split entries. Note the declaration date, the percentage, which shares participate, and the price that day. For the split, note the new par and the share ratio.",
+      "text": "**Stockholders' Equity, January 1, Year 2.** These are the opening amounts.\n\n- **Common stock.** Take the $1 par value for every entry that issues shares. The account balance and the number of shares begin the two amounts at the end.\n- **The note.** It says that there were no treasury shares and no paid-in capital from them. Anything available later in the year has to come from a Year 2 event.\n- **Additional paid-in capital, retained earnings, and authorized shares.** Their balances change no answer.\n\n**Transfer Agent Report.** This gives shares, dates, and prices for entries 1 to 4.\n\n- **February 1.** Decide what the $24,000 of fees does to the amount recorded.\n- **March 15.** Two values are offered, one from trading and one from an appraiser. Decide which can be determined more readily.\n- **May 1.** The purchase is already recorded, but you need its cost per share for both reissues.\n- **July 10 and September 5.** Compare each price with that cost, and do them in order.\n- **December 1.** This is when the dividend shares were handed out. Before you use its closing price, ask on which date the dividend is measured.\n\n**Board Minutes.** These cover entries 5 and 6 and the final amounts.\n\n- **November 1.** Take the percentage and the closing price, and note who takes part. Then count the shares issued and the shares still in treasury on that date.\n- **The November 15 record date.** It decides who receives the shares, not how much is recorded.\n- **December 20.** Compare the change in par value with the change in the number of shares. Then ask which of the two final amounts the split affects. The $23.00 price is not needed.",
       "followups": [
-        "How are stock issue costs recorded?",
-        "How does the cost method handle treasury stock?",
-        "What happens to accounts in a stock split?"
+        "What is the difference between authorized and issued shares?",
+        "How is no-par stock recorded?",
+        "How does a stock split affect earnings per share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00040.tbs-concept": 2,
-    "TBS-FAR-00040.tbs-steps": 2,
-    "TBS-FAR-00040.tbs-exhibits": 1
+    "TBS-FAR-00040.tbs-concept": 3,
+    "TBS-FAR-00040.tbs-steps": 3,
+    "TBS-FAR-00040.tbs-exhibits": 2
   }
 }

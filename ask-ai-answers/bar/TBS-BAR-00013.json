@@ -3,45 +3,45 @@
   "hash": "9f975638d5d3",
   "answers": [
     {
-      "id": "TBS-BAR-00013.tbs-concept.v1",
+      "id": "TBS-BAR-00013.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The weighted average cost of capital (WACC) blends what each source of capital costs today, weighted by its share of total capital at market value.\n\n- **Debt.** Use the current yield to maturity, after tax, because interest is deductible.\n- **Preferred stock.** Divide the dividend by the market price. There is no tax adjustment.\n- **Common equity.** The capital asset pricing model adds beta times the market risk premium to the risk-free rate.\n- **More debt.** Cheaper debt can lower WACC, but it also raises the costs of debt and equity.\n\nThe bank's two plans replace Ostrander's common stock with debt, so compare the WACC of each with today's. See [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
+      "text": "A company's cost of capital is what its investors could earn elsewhere at the same risk. It has to pay at least that, or they will not provide the money. The weighted average cost of capital (WACC) blends the return each group requires today, by that group's share of the company's market value.\n\n- **Debt.** Use the yield that lenders require now, not the coupon set when the bonds were issued. Interest is deductible, so multiply by one minus the tax rate.\n- **Preferred stock.** Divide the annual dividend, which is the stated rate × par, by the current market price. The dividend is not deductible, so there is no tax adjustment.\n- **Common equity.** The capital asset pricing model (CAPM) starts from the risk-free rate and adds beta × the market risk premium. The premium is the market's expected return less the risk-free rate, not the whole return.\n- **Weights.** Use market values. Carrying amounts show what investors once paid in, and today's investors expect a return on today's value.\n\nChanging the mix sets two forces against each other. After tax, debt is usually the cheapest source, so replacing equity with debt pulls the average down. But more debt makes every claim on the company riskier, so lenders and shareholders both ask for more, and that pushes the average up. Which force is stronger depends on how much debt there already is, so the answer has to be computed, not assumed.\n\nFor Ostrander, measure today's mix first, then rebuild the average for each plan with that plan's own weights, yields, and beta. Keep every rate as a percentage and work to two decimals, because the differences are small. See [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
       "followups": [
-        "Why use market values instead of carrying amounts for weights?",
-        "Why does more debt raise the cost of equity?",
-        "What does the trade-off theory say about debt?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00013.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **After-tax debt (B2).** Lenders now require the 6.4% yield in Capital Structure Data, not the coupon. After the 25% tax saving, 6.4% × 75% = 4.80%.\n2. **Preferred (B3).** The dividend is 6% of $100 par, or $6, and the shares trade at $75: $6 ÷ $75 = 8.00%.\n3. **Common equity (B4).** From the Memo from Treasurer, the premium is 10.0% - 4.0% = 6.0%. So the cost is 4.0% + 1.25 × 6.0% = 11.50%.\n4. **Equity weight (B5).** At market value, debt is $25,000,000 × 120% = $30,000,000, preferred is 200,000 × $75 = $15,000,000, and common is 4,200,000 × $25 = $105,000,000. The total is $150,000,000. Common's share is $105,000,000 ÷ $150,000,000 = 70.00%.\n5. **Current WACC (B6).** Debt is 20% of the total and preferred stock 10%. Weight each cost by its share and add: 20% × 4.80% + 10% × 8.00% + 70% × 11.50% = 9.81%.\n6. **Plan equity (second table, B2, C2).** Use each plan's beta from the Investment Bank Proposal: 4.0% + 1.55 × 6.0% = 13.30% for Plan A, and 4.0% + 2.40 × 6.0% = 18.40% for Plan B.\n7. **Plan A WACC (B3).** The plan's debt costs 7.2% × 75% = 5.40% after tax. Weighting it with the preferred and common costs gives 40% × 5.40% + 10% × 8.00% + 50% × 13.30% = 9.61%.\n8. **Plan B WACC (C3).** Here the debt costs 9.6% × 75% = 7.20% after tax. The weighted total for Plan B is 60% × 7.20% + 10% × 9.00% + 30% × 18.40% = 10.74%.\n9. **Conclusion (third table, B2).** Choose Plan A: the added after-tax debt saves more than the higher costs of debt and equity add. WACC falls from 9.81% to 9.61%, while Plan B raises it to 10.74%.",
-      "followups": [
-        "How does the dividend growth model check the equity cost?",
-        "Why is preferred stock's cost not tax-adjusted?",
-        "Why does Plan B's WACC rise?"
+        "How do flotation costs change the cost of new equity?",
+        "When should a project use a rate other than WACC?",
+        "What did Modigliani and Miller conclude about debt?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00013.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Capital Structure Data.** Use it for the current costs and weights: the bond face, quoted price, and yield, the preferred dividend and price, and the common share count and price. The task asks for market values, so the carrying amounts do not set the weights. Decide which bond rate reflects today's cost.\n\n**Memo from Treasurer.** The risk-free rate, market return, and beta give the cost of equity, and the tax rate adjusts debt. The dividend forecast offers a cross-check. You can skip flotation costs, since neither plan issues common stock.\n\n**Investment Bank Proposal.** Use each plan's weights, cost of debt, cost of preferred, and beta for the second table and the conclusion. The risk-free rate and market return stay the same.",
+      "id": "TBS-BAR-00013.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **After-tax cost of debt (first table, B2).** Capital Structure Data gives the 6.4% yield to maturity, what lenders want today. The treasurer's memo gives the 25% tax rate. Every cell takes a percentage without its sign: 6.4 × (1 - 0.25) = **4.80**. The 8.5% coupon was set when the bonds were issued.\n2. **Preferred stock (B3).** The dividend is 6% × $100 = $6 a share, and the price is $75: $6 ÷ $75 × 100 = **8.00**. There is no tax adjustment, because preferred dividends are not deductible.\n3. **Common equity (B4).** The market premium is 10.0 - 4.0 = 6.0. With a beta of 1.25: 4.0 + 1.25 × 6.0 = **11.50**. Multiplying beta by the full 10% would give 16.50. The dividend figures in the memo confirm the result: $1.25 ÷ $25 × 100 + 6.5 = 11.50.\n4. **Weight of common equity (B5).** Use market values. Bonds are $25,000,000 × 120% = $30,000,000, preferred is 200,000 × $75 = $15,000,000, and common is 4,200,000 × $25 = $105,000,000. The total is $150,000,000, and $105,000,000 ÷ $150,000,000 × 100 = **70.00**. Carrying amounts would give 58.33.\n5. **Current WACC (B6).** Debt is 20% of the total and preferred 10%: 0.20 × 4.80 + 0.10 × 8.00 + 0.70 × 11.50 = 0.96 + 0.80 + 8.05 = **9.81**.\n6. **Cost of equity under each plan (second table, B2 and C2).** Only beta changes. Plan A: 4.0 + 1.55 × 6.0 = **13.30**. Plan B: 4.0 + 2.40 × 6.0 = **18.40**.\n7. **Plan A WACC (B3).** Debt costs 7.2 × 0.75 = 5.40 after tax. Then 0.40 × 5.40 + 0.10 × 8.00 + 0.50 × 13.30 = 2.16 + 0.80 + 6.65 = **9.61**.\n8. **Plan B WACC (C3).** Debt costs 9.6 × 0.75 = 7.20 after tax, and preferred stock now costs 9.0. Then 0.60 × 7.20 + 0.10 × 9.00 + 0.30 × 18.40 = 4.32 + 0.90 + 5.52 = **10.74**.\n9. **Conclusion (third table, B2).** WACC is 9.81 now, 9.61 under Plan A, and 10.74 under Plan B. Choose **Plan A: the added after-tax debt saves more than the higher costs of debt and equity add**. The other Plan A choice is wrong because the cost of equity rises, from 11.50 to 13.30. Plan B has the most debt, but every source costs so much more that the average climbs. \"Neither\" would hold only in a world without taxes or financial distress.",
       "followups": [
-        "How do I find a bond's market value?",
-        "What does beta measure?",
-        "Why is the cost of debt taken after tax?"
+        "What does the pecking order theory say instead?",
+        "What is a break point in the cost of capital?",
+        "How would a lower tax rate change these results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00013.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Capital Structure Data.** This is for the current costs and the weights.\n\n- **Bonds.** Three rates or prices appear: a coupon, a quoted price, and a yield to maturity. One gives today's cost and one gives the market value. Decide which is which.\n- **Preferred stock.** The stated rate applies to par and sets the dollar dividend. The market price tells you what an investor pays for it now.\n- **Common stock.** Shares × price gives its market value.\n- **Carrying amounts.** The task asks for market values, so the last two carrying amounts change no answer. For the bonds, the quote is a percentage of the face amount.\n\n**Memo from Treasurer.** This gives the inputs for the cost of equity and the tax adjustment.\n\n- **Risk-free rate, market return, and beta.** Before you use the market return, check whether it is the whole return or the premium.\n- **Tax rate.** Decide which sources of capital it affects.\n- **Dividend and growth rate.** The task asks for CAPM. These let you check the result with a second model.\n- **Flotation costs.** They matter only when new common stock is sold. The memo says whether either plan does that.\n\n**Investment Bank Proposal.** This is for the second and third tables.\n\n- **The weights.** They are already at market value, so use them as given. The amounts of new bonds only explain where they come from.\n- **Pretax cost of debt.** It is the yield on all of the bonds, old and new. Adjust it for tax as you did for the current structure.\n- **Preferred stock and beta.** Take each plan's own figures, since both change with the amount of debt.\n- **Credit rating.** It explains why yields move, but it changes no answer.\n- **What stays the same.** The text above the table says which market inputs carry over from the memo. For the conclusion, set the three averages side by side and look at what moved each one.",
+      "followups": [
+        "What does beta measure?",
+        "Why do bonds trade above their face amount?",
+        "What makes a capital structure optimal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00013.tbs-concept": 1,
-    "TBS-BAR-00013.tbs-steps": 2,
-    "TBS-BAR-00013.tbs-exhibits": 1
+    "TBS-BAR-00013.tbs-concept": 2,
+    "TBS-BAR-00013.tbs-steps": 3,
+    "TBS-BAR-00013.tbs-exhibits": 2
   }
 }

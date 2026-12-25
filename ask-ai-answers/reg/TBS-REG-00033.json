@@ -3,45 +3,45 @@
   "hash": "1ffc1f252138",
   "answers": [
     {
-      "id": "TBS-REG-00033.tbs-concept.v1",
+      "id": "TBS-REG-00033.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The net investment income tax is 3.8% of the lesser of net investment income or the MAGI above a threshold, $250,000 on a joint return.\n\n- **Net investment income.** It includes interest, dividends, rents, passive business income, and net gains, less related expenses.\n- **Excluded from it.** Wages, IRA and retirement plan distributions, and business income where the taxpayer materially participates stay out.\n- **MAGI.** It is AGI, with an add-back for excluded foreign earned income. Income left out of net investment income can still raise MAGI.\n- **Excluded income.** Amounts left out of gross income, such as tax-exempt interest, are in neither.\n\nSo classify each of the Marchettis' items twice, once for each measure. See [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit).",
+      "text": "The net investment income tax is a 3.8% tax on the investment income of people whose total income is high. It therefore needs two separate measures: one of investment income, and one of overall income. The tax applies to the lesser of net investment income or the excess of modified AGI over a threshold, which is $250,000 on a joint return.\n\n- **Net investment income.** It includes interest, dividends, annuities, royalties, rents, gains on investment property, and income from a business in which the taxpayer does not materially participate. Expenses tied to that income reduce it.\n- **What stays out of it.** Wages, self-employment income, Social Security benefits, distributions from IRAs and qualified retirement plans, and income from a business in which the taxpayer materially participates. Working more than 500 hours in the year is one way to materially participate.\n- **Modified AGI.** For most people it is simply AGI, because the only change is for excluded foreign earned income. It takes in all taxable income, whether earned or invested. So an amount that is not investment income can still push the total over the threshold and expose more investment income to the tax.\n- **Amounts outside gross income.** Something the law excludes from gross income cannot be in AGI, and it is not net investment income either. When only part of a gain is excluded, treat the two parts separately.\n\nSo ask two questions of each of the Marchettis' items: is it in gross income, and is it investment income? The answers turn on Ines's work in her business, who runs the condominium, and the home sale exclusion. See [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit).",
       "followups": [
-        "Are passive S corporation earnings subject to this tax?",
-        "What deductions reduce net investment income?",
-        "How does this tax differ from the Additional Medicare Tax?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00033.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Tax-exempt interest and excluded home gain (B2, B8 of the first table).** Neither is in gross income, so choose Neither for both.\n2. **Stock gain and condominium rent (B3, B6).** Investment gains and passive rents are net investment income and are also in AGI. Choose net investment income and MAGI.\n3. **IRA distribution (B4).** It is taxable, so it raises AGI, but retirement distributions are not net investment income. Choose MAGI only.\n4. **S corporation income (B5).** The Notes from Client Meeting show Ines works there full time. That is material participation, which keeps the income out of net investment income. It is still in AGI, so choose MAGI only.\n5. **Taxable home gain (B7).** The gain above the exclusion, $565,000 - $500,000 = $65,000, is in gross income. Choose net investment income and MAGI.\n6. **Net investment income (B2 of the second table).** Add taxable interest, dividends, stock gain, rent, and home gain: $3,400 + $8,600 + $12,500 + $9,500 + $65,000 = $99,000.\n7. **MAGI (B3).** Add wages, the IRA distribution, and the S corporation income to that total, then deduct the health savings account contribution: $99,000 + $172,000 + $20,000 + $46,000 - $8,000 = $329,000.\n8. **Tax (B4).** MAGI exceeds the threshold by $329,000 - $250,000 = $79,000. That is less than net investment income, so the tax is 3.8% × $79,000 = $3,002.",
-      "followups": [
-        "Why can IRA money still increase this tax?",
-        "What if Ines did not materially participate?",
-        "Is life insurance received at death ever in MAGI?"
+        "What are the thresholds for other filing statuses?",
+        "How does this tax differ from the additional Medicare tax?",
+        "Is gain on selling a vacation home net investment income?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00033.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Summary of 2026 Tax Documents.** Take every amount from here except the rent and the home sale. Decide for each item whether it is in gross income, and whether it counts as investment income. The two kinds of interest are listed separately. The health savings account contribution matters for MAGI.\n\n**Notes from Client Meeting.** Use Ines's hours and the kind of business to judge the S corporation income. Use the management facts to judge the condominium rent. For the home, compare the gain with the exclusion. Decide how the life insurance proceeds are treated. The last note tells you about adjustments and foreign income.",
+      "id": "TBS-REG-00033.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Tax-exempt interest (first table, B2).** Municipal bond interest is excluded from gross income, so it is in neither measure. Choose **Neither**.\n2. **Stock gain (B3).** Gain on property held for investment is net investment income, and it is in AGI. Choose **Net investment income and MAGI**.\n3. **IRA distribution (B4).** It is taxable, so it raises AGI, but the law keeps retirement distributions out of net investment income. Choose **MAGI only**.\n4. **S corporation income (B5).** The Notes from Client Meeting say that Ines worked about 1,900 hours in the business, far more than 500. Income from a business in which the owner materially participates is not net investment income, but it is in AGI. Choose **MAGI only**.\n5. **Condominium income (B6).** Rent is net investment income, and a management company runs the property, so no active business takes it out. Choose **Net investment income and MAGI**.\n6. **Taxable gain on the home (B7).** The gain beyond the exclusion is $565,000 - $500,000 = $65,000. It is included in gross income, so it counts in both, even though the home was personal property. Choose **Net investment income and MAGI**.\n7. **Excluded gain on the home (B8).** The $500,000 never enters gross income. Choose **Neither**.\n8. **Net investment income (second table, B2).** Add taxable interest, dividends, stock gain, rent, and the taxable home gain: $3,400 + $8,600 + $12,500 + $9,500 + $65,000 = **$99,000**.\n9. **Modified AGI (B3).** Start with that $99,000 and add the taxable items that are not investment income: wages of $172,000, the $20,000 IRA distribution, and $46,000 from the S corporation. That is $337,000. Subtract the $8,000 health savings account deduction: **$329,000**. The $100,000 of life insurance is excluded from gross income, so it stays out.\n10. **Tax (B4).** The excess over the joint threshold is $329,000 - $250,000 = $79,000. That is less than $99,000, so the tax is 3.8% × $79,000 = **$3,002**. Using net investment income instead would give $3,762, which is too much.",
       "followups": [
-        "What is included in net investment income?",
-        "How is MAGI defined for this tax?",
-        "What makes a taxpayer materially participate?"
+        "What if Ines did not materially participate in the business?",
+        "What if the Marchettis' MAGI were $400,000?",
+        "What if the condominium had been their vacation home, then sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00033.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of 2026 Tax Documents.** This has every amount except the rent and the home sale. Ask two questions of each line: is it in gross income, and is it investment income?\n\n- **Wages, dividends, and stock gain.** Classify each by what produced it: work, or property held for investment.\n- **The two Forms 1099-INT.** They report different kinds of interest. Read the description before you treat them alike.\n- **Form 1099-R.** The document says the distribution is taxable. Decide what that means for AGI, then check how each measure treats money from a retirement account.\n- **Schedule K-1.** The form alone does not settle this one. You need the notes on what Ines does in the business.\n- **Form 5498-SA.** This is a payment the couple made, not income. See the last note for its effect on AGI.\n\n**Notes from Client Meeting.** This supplies the facts that decide the harder rows, and two amounts.\n\n- **Garden business.** Compare Ines's hours with the material participation tests, and note what kind of business it is.\n- **Condominium.** The $9,500 is already net of expenses and depreciation. Who runs the property tells you whether anything could take it out of the usual treatment of rents.\n- **Home sale.** Split the gain at the exclusion and classify each part by itself. The 11 years changes no answer, since the note says that the couple qualifies for the full exclusion.\n- **Life insurance.** Decide whether proceeds paid because of a death are gross income. No row asks about them, but they matter when you total AGI.\n- **Adjustments and foreign income.** One lowers AGI. The other tells you whether AGI needs any change to become modified AGI.",
+      "followups": [
+        "What are the seven tests for material participation?",
+        "Do Social Security benefits count as net investment income?",
+        "Which form reports the net investment income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00033.tbs-concept": 1,
-    "TBS-REG-00033.tbs-steps": 2,
-    "TBS-REG-00033.tbs-exhibits": 1
+    "TBS-REG-00033.tbs-concept": 2,
+    "TBS-REG-00033.tbs-steps": 3,
+    "TBS-REG-00033.tbs-exhibits": 2
   }
 }

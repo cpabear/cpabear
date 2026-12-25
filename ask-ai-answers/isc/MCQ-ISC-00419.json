@@ -3,33 +3,33 @@
   "hash": "c1fcddf3bdd2",
   "answers": [
     {
-      "id": "MCQ-ISC-00419.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00419.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Awareness and Training (AT); Control 14, Security Awareness and Skills Training. Both treat workforce training as its own control.\n\n**Awareness and Training (AT); Control 14, Security Awareness and Skills Training.** This is the answer. Control 14 trains staff to reduce human-driven risk, and AT covers security awareness and training.\n\n**Awareness and Training (AT); Control 9, Email and Web Browser Protections.** Control 9 is technical protection, like the email gateway, not training.\n\n**Personnel Security (PS); Control 14, Security Awareness and Skills Training.** Personnel Security covers screening, transfers, and terminations, not training.\n\n**System and Information Integrity (SI); Control 14, Security Awareness and Skills Training.** SI covers technical protections against malicious code and monitoring.",
+      "text": "The answer is Awareness and Training (AT); Control 14, Security Awareness and Skills Training. Both frameworks treat training the workforce as a control of its own: SP 800-53 in its Awareness and Training family, and the CIS Controls in Control 14.\n\n**Awareness and Training (AT); Control 14, Security Awareness and Skills Training.** This is the answer. SP 800-53's AT family covers security and privacy awareness and training for the workforce. CIS Control 14 calls for a program that trains the workforce to reduce human-driven risk, which fits Kodiak's plan to teach employees to recognize and report phishing and to measure whether their behavior changes.\n\n**Awareness and Training (AT); Control 9, Email and Web Browser Protections.** The family is right, but the CIS Control is not. Control 9 defends the email and web channels with technology, like Kodiak's email gateway that filters malicious attachments. The gateway is in the stem to make Control 9 tempting, but training people is Control 14.\n\n**Personnel Security (PS); Control 14, Security Awareness and Skills Training.** The CIS Control is right, but the family is not. Personnel Security covers matters such as screening people before they are hired, transfers, and terminations. It is about who is allowed to work with systems, not training them once they do.\n\n**System and Information Integrity (SI); Control 14, Security Awareness and Skills Training.** Again the CIS Control is right and the family wrong. System and Information Integrity covers technical protections such as protecting against malicious code and monitoring systems. Training people is Awareness and Training.\n\nEach wrong choice gets one half right, so check both halves of a \"respectively\" answer separately.",
       "followups": [
         "Where would the email gateway fit in SP 800-53?",
         "What does CIS Control 9 cover?",
         "How would Kodiak measure whether training works?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00419.mcq-concept.v2",
+      "id": "MCQ-ISC-00419.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Attackers often get in through people, especially by phishing. So both frameworks treat training as a control of its own, apart from technical filters.\n\n| | SP 800-53 family | CIS Control |\n|---|---|---|\n| Training on phishing | **Awareness and Training (AT)** | **14, Security Awareness and Skills Training** |\n| Email filtering | System and Information Integrity (SI) | 9, Email and Web Browser Protections |\n\nPersonnel Security, despite its name, covers screening, transfers, and terminations. See [How the Frameworks Fit Together](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together).",
+      "text": "This question tests how two control frameworks, NIST SP 800-53 and the CIS Controls v8.1, each place security awareness training.\n\nThe idea: people are one of the main ways attackers get in, through phishing above all. Both frameworks treat training the workforce as a control in its own right, separate from the technical defenses that filter email or stop malicious code.\n\n| | SP 800-53 family | CIS Control |\n|---|---|---|\n| Training people to recognize and report phishing | **Awareness and Training (AT)** | **14, Security Awareness and Skills Training** |\n| Technical email defenses, such as a filtering gateway | System and Information Integrity (SI), for protections against malicious code | 9, Email and Web Browser Protections |\n\nSP 800-53 groups its controls into 20 families named for the job they do. Awareness and Training is the family for workforce training; Personnel Security, despite its people-centered name, covers matters such as screening, transfers, and terminations. Among the 18 CIS Controls, Control 14 aims to train the workforce to reduce human-driven risk, and its program is meant to change behavior, which is why Kodiak plans to measure the effect.\n\nKodiak uses SP 800-53 as its catalog and the CIS Controls to set priorities, as the chapter describes organizations doing. Its phishing training belongs to AT in the catalog and to Control 14 in the CIS list. The email gateway already in place is a technical control, Control 9 in the CIS list. See [How the Frameworks Fit Together](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together).",
       "followups": [
         "Why use both SP 800-53 and the CIS Controls?",
         "What does the Personnel Security family cover?",
         "Which CSF Function includes awareness and training?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00419.mcq-explain-choices": 2,
-    "MCQ-ISC-00419.mcq-concept": 2,
+    "MCQ-ISC-00419.mcq-explain-choices": 3,
+    "MCQ-ISC-00419.mcq-concept": 3,
     "MCQ-ISC-00419.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9b9ac91be10b",
   "answers": [
     {
-      "id": "MCQ-TCP-00668.mcq-explain-choices.v4",
+      "id": "MCQ-TCP-00668.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in 2019; on February 1, 2026. The building takes over the land's holding period, while the truck is boot and starts a new one on the day of the exchange.\n\n**In 2019; in 2019.** This gives the truck the land's holding period too. Only like-kind property gets it, and the truck is not real property.\n\n**In 2019; on February 1, 2026.** This is the answer. The building's holding period includes the time Morgan held the land, bought in 2019. The truck is boot, with a basis equal to its FMV and a holding period starting February 1, 2026, so its October sale produces short-term gain.\n\n**On February 1, 2026; in 2019.** This reverses the rules. The like-kind building carries the land's history, and the boot truck starts over.\n\n**On February 1, 2026; on February 1, 2026.** This is right for the truck but not the building, as if Morgan had simply bought both.",
+      "text": "The answer is in 2019; on February 1, 2026. The like-kind building takes over the land's holding period, while the truck is boot and starts a holding period of its own on the day of the exchange.\n\n**In 2019; in 2019.** This tacks the land's holding period onto the truck too. Only like-kind property received continues the investment in the property given up. The truck is not real property, so it is boot, and boot property received starts a new holding period.\n\n**In 2019; on February 1, 2026.** This is the answer. The holding period of the relinquished land, which Morgan bought in 2019, tacks onto the apartment building, so she is treated as having held the building since 2019 and has already held it more than one year. The truck takes a basis equal to its FMV and a new holding period beginning February 1, 2026. When she sells it on October 1, 2026, she has held it 8 months, not more than one year.\n\n**On February 1, 2026; in 2019.** This reverses the two rules: it gives the building a fresh start and the truck the land's history. The building is the like-kind property that carries the land's holding period; the truck is the boot.\n\n**On February 1, 2026; on February 1, 2026.** This starts a new holding period for both properties, as if Morgan had bought them. That is right for the truck but not for the building. In a §1031 exchange, the like-kind property's holding period includes the time Morgan held the land.\n\nThe October 1 sale of the truck is there to make the holding period matter: because the truck's clock started on February 1, 2026, her gain on it is short-term.",
       "followups": [
         "What is Morgan's basis in the truck?",
         "How much of Morgan's realized gain does the truck trigger?",
         "Does the building's basis also carry over from the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00668.mcq-concept.v4",
+      "id": "MCQ-TCP-00668.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "A §1031 exchange treats the like-kind property received as a continuation of your old investment. The deferred gain stays in its basis, and the time you held the old property carries over too. Boot, meaning anything received that is not like kind, is like a fresh purchase.\n\n| Property received | Basis | Holding period |\n|---|---|---|\n| Like-kind property | Carried over, adjusted for boot and gain recognized | Includes the old property's |\n| Boot | Its FMV | Starts at the exchange |\n\nThe building is like kind, so it dates to 2019. The pickup truck is boot, so it dates to February 1, 2026, and selling it 8 months later gives short-term gain. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "text": "This question tests the holding period of property received in a like-kind exchange.\n\nThe idea is continuity. Section 1031 treats the like-kind property received as a continuation of the investment in the property given up: the deferred gain rides along in its basis, and so does the time already spent holding it. Property received as boot is different. It can trigger gain, it takes a basis equal to its FMV, and in effect it is a fresh purchase, so its clock starts over.\n\n| Property received | Basis | Holding period |\n|---|---|---|\n| Like-kind property | Carried over: old basis - boot received + boot given + gain recognized | Tacks onto the relinquished property's |\n| Boot property | Its FMV | Starts on the day of the exchange |\n\nThe rule matters most when the property is sold within a year, because the holding period decides whether the gain is long-term or short-term.\n\nMorgan gave up land she had held since 2019. The apartment building, real property held for rent, is like-kind, so she is treated as having held it since 2019. The pickup truck is not real property, so it is boot, and its holding period began on February 1, 2026. Selling it on October 1, 2026, after 8 months, produces short-term gain. That is why the answer is in 2019 for the building and February 1, 2026, for the truck. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
       "followups": [
         "Does the holding period also tack under §1033?",
         "What if Morgan had received cash instead of the truck?",
         "Why is a truck not like-kind to land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00668.mcq-explain-choices": 4,
-    "MCQ-TCP-00668.mcq-concept": 4,
+    "MCQ-TCP-00668.mcq-explain-choices": 5,
+    "MCQ-TCP-00668.mcq-concept": 5,
     "MCQ-TCP-00668.mcq-remember": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00614.mcq-concept.v2",
+      "id": "MCQ-BAR-00614.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Polar records all of Kodiak's identifiable net assets, so it compares them with the value of all the equity: the 80% paid for plus the 20% NCI at fair value.\n\nA bargain purchase arises when net assets exceed consideration plus NCI (plus any previously held interest). Because that can signal a valuation mistake, the acquirer first rechecks what it identified and how it measured it. Any remaining excess is a gain on the acquisition date, attributed to the acquirer.\n\n```journal\nOct 1, Year 1\nDr. Identifiable net assets[a] 800,000\nCr. Cash[a] 600,000\nCr. Noncontrolling interest[e] 140,000\nCr. Gain on bargain purchase[g] 60,000\n```\n\nThe legal fees are expensed separately.\n\nSee [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase).",
+      "text": "This question tests the bargain purchase computation when the acquirer buys less than 100%.\n\nThe idea: a bargain purchase is the mirror image of goodwill. Polar records all of Kodiak's identifiable net assets, because it controls all of them, so it compares them with the value of all of Kodiak's equity: the 80% Polar paid for plus the 20% NCI at fair value. If the net assets are worth more than that total, the difference is a gain.\n\nThe rule: a bargain purchase occurs when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of any NCI (and of any previously held interest). Because a bargain can also signal a valuation mistake, the acquirer must first reassess whether it has identified every asset and liability and review how it measured them. Any excess that remains is a gain in earnings on the acquisition date, attributed to the acquirer.\n\n| | Amount |\n|---|---:|\n| Identifiable net assets at fair value | $800,000 |\n| Consideration transferred | (600,000) |\n| Fair value of the 20% NCI | (140,000) |\n| Bargain purchase gain | $60,000 |\n\n```journal\nOct 1, Year 1\nDr. Identifiable net assets[a] 800,000\nCr. Cash[a] 600,000\nCr. Noncontrolling interest[e] 140,000\nCr. Gain on bargain purchase[g] 60,000\n```\n\nThe $25,000 of legal fees is expensed separately. See [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase).",
       "followups": [
         "How is NCI measured under U.S. GAAP?",
         "Where is the noncontrolling interest presented?",
         "What if a reassessment found an unrecorded liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00614.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00614.mcq-explain-choices": 1,
-    "MCQ-BAR-00614.mcq-concept": 2,
+    "MCQ-BAR-00614.mcq-concept": 3,
     "MCQ-BAR-00614.mcq-steps": 1
   }
 }

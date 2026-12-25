@@ -3,45 +3,45 @@
   "hash": "b2893384032d",
   "answers": [
     {
-      "id": "MCQ-TCP-00776.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00776.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. Section 1244 makes $50,000 of the stock loss ordinary. The $30,000 capital part is reduced by the land gain and the $3,000 deduction.\n\n**$0.** This uses the $100,000 joint-return limit. Jesse is single, so only $50,000 can be ordinary.\n\n**$15,000.** This is the answer. The $80,000 loss is $50,000 ordinary and $30,000 long-term capital. The land's $12,000 net §1231 gain is capital gain, leaving an $18,000 net capital loss. Jesse deducts $3,000, and $18,000 - $3,000 = $15,000 carries over.\n\n**$18,000.** This forgets the $3,000 of net capital loss deductible against ordinary income.\n\n**$65,000.** This treats all $80,000 as capital: $80,000 - $12,000 - $3,000 = $65,000. Section 1244 makes up to $50,000 ordinary.\n\nThe stock qualifies: Jesse bought it for cash from a domestic operating company that raised $500,000, within the $1,000,000 limit.",
+      "text": "The answer is $15,000. Section 1244 makes $50,000 of the loss ordinary, and the $30,000 capital part is reduced by the §1231 gain and the $3,000 deduction.\n\n**$0.** This applies the $100,000 limit for a joint return, which would make the whole $80,000 ordinary and leave no capital loss. Jesse is single, so the limit is $50,000 a year.\n\n**$15,000.** This is the answer. The stock qualifies under §1244, so $50,000 of the $80,000 loss is ordinary (Form 4797, Part II) and $30,000 is a long-term capital loss. The land's $12,000 gain is a net §1231 gain, which becomes long-term capital gain. The capital items net to $12,000 - $30,000 = ($18,000). Jesse deducts $3,000 against ordinary income, and $18,000 - $3,000 = $15,000 carries to 2027.\n\n**$18,000.** This nets the capital loss with the §1231 gain but forgets the $3,000 of net capital loss that Jesse can deduct against ordinary income each year.\n\n**$65,000.** This treats the whole $80,000 loss as a capital loss: $80,000 - $12,000 = $68,000, less the $3,000 deduction. Section 1244 makes up to $50,000 a year ordinary for a single filer.\n\nThe stock qualifies because Jesse bought it for cash directly from Sun Bear Roasters, a domestic operating business that raised $500,000, within the $1,000,000 limit. Worthless stock is treated as sold on the last day of 2026, so the holding period from 2019 makes the capital part long-term. The clean history matters too: with no §1231 losses in 2021 through 2025, none of the land's gain is recaptured as ordinary under the lookback.",
       "followups": [
         "What if Jesse had bought the shares from another shareholder?",
         "How would a 2023 §1231 loss change the carryover?",
         "When is worthless stock treated as sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00776.mcq-concept.v3",
+      "id": "MCQ-TCP-00776.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 1244 lets original holders of small company stock deduct part of a loss as ordinary, free of the $3,000 capital loss limit.\n\n- The stock must be issued directly to the holder by a domestic operating corporation that raised $1,000,000 or less for its stock.\n- Ordinary loss is limited to **$50,000 a year** ($100,000 joint). The rest is capital loss.\n- A **net §1231 gain** with no lookback is long-term capital gain, which offsets capital losses.\n- Up to **$3,000** of net capital loss is deductible against ordinary income, and the rest carries forward.\n\nJesse's stock splits into $50,000 ordinary and $30,000 capital. The land gain and the deduction shrink the capital part to $15,000. See [Summary](/tcp/property-transactions/reviewing-asset-disposition-schedules#summary).",
+      "text": "This question tests how §1244 splits a loss on small business stock, and how the capital part then nets with a §1231 gain.\n\nIn plain English, §1244 gives the original investors in a small operating company a break: when the stock becomes worthless, part of the loss is ordinary and deductible in full, rather than a capital loss held back by the $3,000 limit. The break has a yearly cap, so a large loss splits into an ordinary part and a capital part.\n\nThe rules:\n\n1. **§1244 stock** is stock issued directly to the original holder by a domestic operating corporation that raised $1,000,000 or less for its stock.\n2. The ordinary loss is limited to **$50,000 a year** ($100,000 on a joint return); the rest is a capital loss.\n3. A **net §1231 gain**, with no lookback, is long-term capital gain that nets with capital losses.\n4. A net capital loss is deductible up to **$3,000** against ordinary income, and the rest carries forward.\n\n| Jesse's items | Ordinary | Long-term capital |\n|---|---:|---:|\n| Sun Bear Roasters stock ($80,000 loss) | ($50,000) | ($30,000) |\n| Land, net §1231 gain | | $12,000 |\n| Net | ($50,000) | ($18,000) |\n\nJesse paid cash for shares issued to him directly, so the stock qualifies, and as a single filer he takes $50,000 as an ordinary loss. The capital items net to an $18,000 loss. He deducts $3,000 of it, and $18,000 - $3,000 = $15,000 carries to 2027, which is the answer. The chapter's [Summary](/tcp/property-transactions/reviewing-asset-disposition-schedules#summary) sets out the §1244 limits in its last row.",
       "followups": [
         "Why is the land's gain treated as capital gain?",
         "Would stock received for services qualify under §1244?",
         "Is the $50,000 ordinary loss also limited to $3,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00776.mcq-steps.v3",
+      "id": "MCQ-TCP-00776.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Test §1244:** issued directly for cash by a domestic operating company that raised $500,000. It qualifies.\n2. **Date the loss:** worthless stock is treated as sold on the last day of 2026, so it is long-term.\n3. **Split it:** $50,000 ordinary (single), and $80,000 - $50,000 = $30,000 capital.\n4. **Net the §1231 gain:** the $12,000 land gain, with no lookback, is long-term capital gain.\n5. **Net capital items:** $12,000 - $30,000 = ($18,000).\n6. **Deduct $3,000**, and carry $18,000 - $3,000 = **$15,000** to 2027.",
+      "text": "1. **Test the stock under §1244.** Issued directly to Jesse for cash by a domestic operating company that raised $500,000, within the $1,000,000 limit: it qualifies.\n2. **Date the loss.** Worthless stock is treated as sold on the last day of 2026. Held since 2019, the stock is long-term.\n3. **Split the $80,000 loss.** Jesse is single, so the ordinary limit is $50,000: $50,000 ordinary, and $80,000 - $50,000 = $30,000 long-term capital loss.\n4. **Net the §1231 items.** The land's $12,000 gain is the only one. No §1231 losses in 2021 through 2025 means no lookback, so it is a $12,000 long-term capital gain.\n5. **Net the capital items.** $12,000 - $30,000 = ($18,000) net capital loss.\n6. **Deduct up to $3,000.** Jesse deducts $3,000 against ordinary income.\n7. **Carry the rest.** $18,000 - $3,000 = $15,000 to 2027.\n\nAnswer: $15,000.\n\nCheck the filing status before you apply §1244: the ordinary limit is $50,000 for a single filer and $100,000 on a joint return.",
       "followups": [
         "What if the stock loss had been $40,000?",
         "Where is the $50,000 ordinary loss reported?",
         "What if the land had been sold at a $12,000 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00776.mcq-explain-choices": 3,
-    "MCQ-TCP-00776.mcq-concept": 3,
-    "MCQ-TCP-00776.mcq-steps": 3
+    "MCQ-TCP-00776.mcq-explain-choices": 4,
+    "MCQ-TCP-00776.mcq-concept": 4,
+    "MCQ-TCP-00776.mcq-steps": 4
   }
 }

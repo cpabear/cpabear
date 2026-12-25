@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00483.mcq-steps.v1",
+      "id": "MCQ-REG-00483.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the threshold.** Grant's taxable income is well below it, so the SSTB and W-2 wage limits do not apply. Set the $30,000 of wages aside.\n2. **Compute 20% of QBI.** 20% × $100,000 = $20,000.\n3. **Remove net capital gain from taxable income.** $110,000 - $20,000 = $90,000.\n4. **Compute the ceiling.** 20% × $90,000 = $18,000.\n5. **Take the lesser.** $18,000 is less than $20,000.\n\nThe answer is $18,000. On the exam, a capital gain in a QBI stem belongs in exactly one place: subtracted from taxable income in the ceiling, never from QBI.",
+      "text": "1. **SSTB and wage limits.** They begin only above the taxable income threshold, and Grant is well below it. The bakery's $30,000 of W-2 wages stays out.\n2. **20% of QBI.** 20% × $100,000 = $20,000.\n3. **Income for the ceiling.** The deduction may not exceed 20% of taxable income after net capital gain is taken out. The gain is already taxed at lower rates, so it does not support this deduction as well: $110,000 - $20,000 = $90,000.\n4. **Ceiling.** 20% × $90,000 = $18,000.\n5. **Deduction.** Grant takes the lesser of $20,000 or $18,000: **$18,000**.\n\nThe most common slip is to stop at 20% of QBI and answer $20,000. Another is to subtract the gain from QBI, which gives $16,000. The gain came from selling stock, so it was never part of the bakery's income. Taking 20% of all $110,000 of taxable income gives $22,000.",
       "followups": [
         "What if Grant had no capital gain?",
         "What if the capital gain were only $5,000?",
         "What if his taxable income were $95,000, gain included?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00483.mcq-explain-choices": 1,
     "MCQ-REG-00483.mcq-concept": 1,
-    "MCQ-REG-00483.mcq-steps": 1
+    "MCQ-REG-00483.mcq-steps": 2
   }
 }

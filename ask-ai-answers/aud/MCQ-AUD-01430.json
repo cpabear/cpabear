@@ -3,16 +3,16 @@
   "hash": "571e7fffe9f6",
   "answers": [
     {
-      "id": "MCQ-AUD-01430.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01430.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a sequence check on the shipping notice numbers. Prenumbered notices let the system account for every shipment.\n\n**A validity check on each customer number.** This checks notices that are entered. It cannot find a notice that never arrives.\n\n**A limit check on the amount of each invoice.** This rejects amounts of $500,000 or more. It also acts only on entered data.\n\n**Restricted distribution of the daily invoice register.** This controls who sees the register. It does not show whether each shipment was billed.\n\n**A sequence check on the shipping notice numbers.** This is the answer. A gap in the billed numbers points to an unbilled shipment to investigate.",
+      "text": "The answer is a sequence check on the shipping notice numbers. To catch a transaction that was never entered, a control has to account for every transaction that should have been, and the prenumbered notices make that possible.\n\n**A validity check on each customer number.** A validity check accepts only customer numbers on the approved list. It works on notices that are entered. A shipment whose notice never reaches the billing system is never checked, so this control cannot find it.\n\n**A limit check on the amount of each invoice.** A limit check rejects amounts outside set bounds, here $500,000 and above. Like the validity check, it acts only on data that is entered. It protects accuracy, not completeness.\n\n**Restricted distribution of the daily invoice register.** This is an output control: it makes sure the register reaches only authorized people. It says nothing about whether every shipment produced an invoice.\n\n**A sequence check on the shipping notice numbers.** This is the answer. A sequence check flags missing or duplicate document numbers. Because every shipment has a prenumbered notice, a gap in the numbers billed means a shipment that was never billed, and someone can investigate it.\n\nThe common mistake is to reach for an input control. Input controls are good at stopping bad data, but they cannot see data that never arrives.",
       "followups": [
         "Would a sequence check also catch duplicate invoices?",
         "How do batch totals help with completeness?",
         "How does a run-to-run total work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-01430.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01430.mcq-explain-choices": 2,
+    "MCQ-AUD-01430.mcq-explain-choices": 3,
     "MCQ-AUD-01430.mcq-concept": 1
   }
 }

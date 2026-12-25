@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00527.mcq-concept.v2",
+      "id": "MCQ-BAR-00527.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **principal** controls the goods before they reach the customer and reports revenue gross. An **agent** only arranges for another party to provide them and reports its fee.\n\nThree signs help: who is responsible for fulfilling the promise, who bears inventory risk, and who sets the price. Brief physical possession alone does not make someone the principal.\n\nPolar has all three for outdoor gear, so it reports $2,000,000 (with $1,500,000 cost of sales). The suppliers have them for home goods, so Polar reports only its 15% fee.\n\nSee [Principal or Agent](/bar/technical-accounting-assets-and-revenue/revenue-recognition#principal-or-agent).",
+      "text": "This question tests principal or agent, which decides whether a seller reports revenue gross or net.\n\nThe idea: ask whose goods the customer is really buying. If Polar holds the goods in its own hands before the customer gets them, it is selling its own goods and reports the full price. If Polar only connects the customer with a supplier and keeps a cut, its revenue is the cut.\n\nThe rule: a principal controls the good before it passes to the customer and reports revenue gross, at the full price the customer pays. An agent arranges for another party to provide the good and reports revenue net, at its fee or commission. Three indicators help decide control:\n\n| Indicator | Outdoor gear | Home goods |\n|---|---|---|\n| Primary responsibility for fulfilling the promise | Polar | Suppliers ship directly |\n| Inventory risk before and after transfer | Polar holds the goods and accepts returns | Suppliers handle returns |\n| Discretion in setting the price | Polar | Suppliers |\n| Conclusion | Principal: $2,000,000 | Agent: 15% × $3,000,000 = $450,000 |\n\nRevenue is $2,000,000 + $450,000 = $2,450,000, with $1,500,000 of cost of sales on the outdoor gear and none on the home goods.\n\nBrief physical possession, such as goods passing through a warehouse for a day, would not by itself make Polar the principal. What counts is who bears the responsibility, the risk, and the pricing decision. See [Principal or Agent](/bar/technical-accounting-assets-and-revenue/revenue-recognition#principal-or-agent).",
       "followups": [
         "Can one company be principal and agent at once?",
         "How would gross margin look if home goods were reported gross?",
         "Does setting the price alone make Polar a principal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00527.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00527.mcq-explain-choices": 1,
-    "MCQ-BAR-00527.mcq-concept": 2,
+    "MCQ-BAR-00527.mcq-concept": 3,
     "MCQ-BAR-00527.mcq-steps": 1
   }
 }

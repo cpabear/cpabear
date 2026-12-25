@@ -3,45 +3,45 @@
   "hash": "29816f568c43",
   "answers": [
     {
-      "id": "TBS-FAR-00029.tbs-concept.v2",
+      "id": "TBS-FAR-00029.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Long-lived assets follow different rules depending on whether you keep them, plan to sell them, or have sold them.\n\n- **Disposal.** Depreciate to the sale date, remove cost and accumulated depreciation, and compare the proceeds with book value.\n- **Held and used.** First compare the carrying amount with the undiscounted cash flows expected from the asset. Only if the cash flows are lower is there a loss, and it equals the carrying amount less fair value.\n- **Held for sale.** Stop depreciating. Carry at the lower of carrying amount and fair value less costs to sell. A gain can only recover earlier losses.\n\nHere, place each asset in one of these groups. See [Impairment of Assets Held for Use](/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use).",
+      "text": "What a company plans to do with a long-lived asset decides how the asset is measured. The cost of an asset that stays in use is recovered through the cash it helps produce over the years. The cost of an asset that will be sold is recovered through one sale. An asset already sold must leave the books. Each case has its own rules.\n\n- **Disposal.** Record depreciation up to the date of sale. Then remove the asset's whole cost and its accumulated depreciation, and compare the proceeds with the book value. The difference is a gain or a loss.\n- **Held and used.** When something suggests that the carrying amount may not be recoverable, test it in two steps. First compare the carrying amount with the undiscounted cash flows expected from the asset. Only if the cash flows are lower do you go on to the second step, where the loss is the carrying amount less fair value. Costs to sell play no part, because nothing is being sold. Fair value becomes the new cost basis, and the loss is never reversed.\n- **Held for sale.** Once all the criteria are met, depreciation stops, because the company will recover the asset's cost by selling it rather than using it. The asset is carried at the lower of its carrying amount and fair value less costs to sell. A later rise is a gain, but only up to the losses already recognized while it was held for sale.\n\nFor Lindqvist, sort the four assets into these groups first. Then look for the dates that start and stop depreciation, which cash flow figure goes with which step, and whether costs to sell belong in the measurement. See [Assets Held for Sale](/far/assets/property-plant-and-equipment#assets-held-for-sale).",
       "followups": [
-        "What are the criteria for held for sale?",
-        "Why are undiscounted cash flows used first?",
-        "Can an impairment loss be reversed?"
+        "What are the six criteria for held for sale?",
+        "How is an asset group's impairment loss divided among its assets?",
+        "What happens if a company decides not to sell after all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00029.tbs-steps.v2",
+      "id": "TBS-FAR-00029.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Truck sale (entry 1).** Depreciation is ($180,000 - $30,000) ÷ 5 = $30,000 a year, so for the year and a half through June 30, Year 2, it totals $45,000. Book value is $180,000 - $45,000 = $135,000, and selling for $128,000 loses $7,000.\n\n```journal\nDr. Cash[a] 128,000\nDr. Accumulated depreciation[ca] 45,000\nDr. Loss on sale of equipment[lo] 7,000\nCr. Trucks[a] 180,000\n```\n\n2. **Terminal (entry 2).** Carrying amount is $2,400,000 - $900,000 = $1,500,000. Undiscounted cash flows of $1,320,000 are lower, so it is not recoverable. The loss is $1,500,000 - $1,050,000 = $450,000. Debit Impairment loss and credit Accumulated depreciation.\n3. **Trailers (entry 3).** Flows of $700,000 exceed the $640,000 carrying amount, so choose No Entry Required.\n4. **Warehouse depreciation (B2).** Depreciation stops on October 1, when the warehouse is held for sale, leaving nine months: $48,000 × 9/12 = $36,000.\n5. **October loss (B3).** Carrying amount is $1,800,000 - $760,000 - $36,000 = $1,004,000, and fair value less costs to sell is $960,000 - $38,000 = $922,000. The loss is $82,000.\n6. **December gain (B4).** Fair value less costs to sell is now $1,060,000 - $41,000 = $1,019,000. That is a rise of $97,000, but the gain stops at the $82,000 lost.\n7. **Year-end carrying amount (B5).** Add the December gain to the October 1 amount: $922,000 + $82,000 = $1,004,000.\n8. **Terminal, Year 3 (B6).** After the loss, spread the new $1,050,000 basis over the 15 years left, which gives $70,000.",
+      "text": "1. **Truck sale (entry 1).** The fixed asset record gives cost, salvage value, and life, so depreciation is ($180,000 - $30,000) ÷ 5 = $30,000 a year. By June 30, Year 2, a year and a half has been recorded: $30,000 + $30,000 × 6/12 = $45,000. Book value is $180,000 - $45,000 = $135,000. The truck brought $128,000, so the loss is $135,000 - $128,000 = **$7,000**. Remove the full cost, not the book value:\n\n```journal\nDr. Cash[a] 128,000\nDr. Accumulated depreciation[ca] 45,000\nDr. Loss on sale of equipment[lo] 7,000\nCr. Trucks[a] 180,000\n```\n\n2. **Terminal building (entry 2).** From the memo, the carrying amount is $2,400,000 - $900,000 = $1,500,000. The undiscounted cash flows of $1,320,000 are lower, so it is not recoverable. The loss is $1,500,000 - $1,050,000 = **$450,000**. Lindqvist is keeping the building, so the $40,000 of costs to sell stays out. The memo's policy names the account to credit:\n\n```journal\nDr. Impairment loss[lo] 450,000\nCr. Accumulated depreciation[ca] 450,000\n```\n\n3. **Trailer fleet (entry 3).** The carrying amount is $1,100,000 - $460,000 = $640,000, and the undiscounted cash flows of $700,000 are higher. The fleet passes the first step, so check **No Entry Required**. Its $560,000 fair value is tempting, but fair value only measures a loss once the first step fails.\n4. **Warehouse depreciation (B2).** The plan of sale met every criterion on October 1, and depreciation stops then. January through September is nine months: $48,000 × 9/12 = **$36,000**.\n5. **October loss (B3).** Bring the carrying amount up to date first: $1,800,000 - $760,000 - $36,000 = $1,004,000. Fair value less costs to sell is $960,000 - $38,000 = $922,000. The lower amount wins, so the loss is $1,004,000 - $922,000 = **$82,000**.\n6. **December gain (B4).** Fair value less costs to sell is now $1,060,000 - $41,000 = $1,019,000, a rise of $97,000. Only the $82,000 lost in October can be recovered, so the gain is **$82,000**.\n7. **Warehouse at year-end (B5).** Add the gain to the written-down amount: $922,000 + $82,000 = **$1,004,000**. That is the carrying amount on October 1, which the warehouse can never exceed while it is held for sale.\n8. **Terminal in Year 3 (B6).** The $1,050,000 fair value is the new cost basis, and 15 years remain with no salvage value: $1,050,000 ÷ 15 = **$70,000**.",
       "followups": [
+        "What if the truck had sold for $140,000?",
         "What if the warehouse's value had fallen further by December 31?",
-        "Why aren't selling costs deducted for the terminal?",
-        "Why does depreciation stop for assets held for sale?"
+        "How would a fire that destroyed the truck be recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00029.tbs-exhibits.v2",
+      "id": "TBS-FAR-00029.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Fixed Asset Record: Truck 114.** For entry 1, use cost, salvage value, life, sale date, and cash price. The status line shows what has already been recorded and what has not.\n\n**Impairment Review Memo.** For each asset, gather cost, accumulated depreciation, undiscounted cash flows, and fair value. Before measuring any loss, decide whether the asset passes the recoverability test. Check the policy on which account to credit. The terminal's remaining life feeds the Year 3 depreciation row. Decide whether costs to sell apply to assets you keep.\n\n**Dalton Warehouse.** For the warehouse rows, note the approval date, the monthly depreciation, and both sets of fair value and selling costs. You can skip the expected March sale.",
+      "text": "**Fixed Asset Record: Truck 114.** This gives everything for the first entry.\n\n- **Acquisition date, cost, salvage value, and life.** Together they give the monthly depreciation. Count the months from the purchase to the sale.\n- **The $128,000 price.** Compare it with book value on the day of the sale, not with cost.\n- **The status line.** It says what has been recorded and what has not, so you know which accounts the entry must still touch.\n\n**Impairment Review Memo.** This is for the second and third entries and for the last row of the response table. Work down one column at a time.\n\n- **Cost and accumulated depreciation.** They give each asset's carrying amount, which already reflects Year 2 depreciation.\n- **Undiscounted cash flows and fair value.** These belong to different steps of the test. Decide which one tells you whether there is a loss and which one tells you how much.\n- **Estimated costs to sell.** Before you use them, read what Lindqvist plans to do with both assets.\n- **The policy on impairment losses.** It names the account to credit.\n- **Remaining useful life.** The terminal's is for Year 3 depreciation. Settle the building's basis first.\n- **The indicators.** They explain why the assets were tested, and they change no amount.\n\n**Dalton Warehouse.** This is for the first four rows of the response table.\n\n- **Cost, accumulated depreciation, and yearly depreciation.** The accumulated depreciation is at January 1, so bring it up to the date the warehouse changed category.\n- **October 1.** All the criteria were met on this day. Ask what stops and what must be compared.\n- **The two pairs of fair value and costs to sell.** Use one pair for October and the other for December. In December, compare any change with what happened in October before you decide how much to recognize.\n- **The expected March sale.** It fits the one-year limit and changes no amount.",
       "followups": [
-        "How is a gain or loss on disposal computed?",
-        "What is the recoverability test?",
-        "How is a held-for-sale asset measured?"
+        "What events trigger an impairment test?",
+        "Can a building that will be abandoned be held for sale?",
+        "Does depreciation continue while an asset is temporarily idle?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00029.tbs-concept": 2,
-    "TBS-FAR-00029.tbs-steps": 2,
-    "TBS-FAR-00029.tbs-exhibits": 2
+    "TBS-FAR-00029.tbs-concept": 3,
+    "TBS-FAR-00029.tbs-steps": 3,
+    "TBS-FAR-00029.tbs-exhibits": 3
   }
 }

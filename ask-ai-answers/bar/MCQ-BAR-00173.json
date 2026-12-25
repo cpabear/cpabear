@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00173.mcq-concept.v2",
+      "id": "MCQ-BAR-00173.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each materials variance isolates one thing, price or quantity, which keeps responsibility separate.\n\n- **Price variance:** price paid against standard price. Purchasing usually answers for it.\n- **Quantity variance:** quantity used against standard quantity, at the standard price. Production answers for it.\n\nSo a supplier's price increase cannot leak into production's results. If the increase is market-wide and lasting, update the standard instead of blaming anyone.\n\nHere production answers for the 600 extra pounds.\n\nSee [Case 1: A Supplier Raises Its Price](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-1-a-supplier-raises-its-price).",
+      "text": "This question tests how the materials variances divide responsibility between purchasing and production.\n\nEach variance changes one thing and holds the other at standard. The price variance measures what the company paid against the standard price, and purchasing usually answers for it. The quantity variance measures how much material the output used against the standard quantity allowed, priced at the standard price, and production answers for it. Pricing usage at standard is what keeps the two apart: a supplier's price increase cannot leak into production's results.\n\n| Variance | Computation | Amount | Answers to |\n|---|---|---:|---|\n| Price, at purchase | 12,000 × ($8.50 - $8.00) | $6,000 U | Purchasing, or the standard if the increase lasts |\n| Quantity | (11,600 - 11,000) × $8.00 | $4,800 U | Production |\n\nThe price variance is measured at purchase, when the higher price was paid, so it uses the 12,000 pounds bought. The quantity variance uses only the pounds used. If the supplier's increase is market-wide and lasting, the right response is to update the standard, not to blame anyone. The production manager answers for the 600 extra pounds: $4,800 unfavorable. See [Case 1: A Supplier Raises Its Price](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-1-a-supplier-raises-its-price).",
       "followups": [
         "Why record the price variance at purchase rather than use?",
         "When should Kodiak update its standard price?",
         "Who answers for extra usage caused by poor materials?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00173.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00173.mcq-explain-choices": 1,
-    "MCQ-BAR-00173.mcq-concept": 2,
+    "MCQ-BAR-00173.mcq-concept": 3,
     "MCQ-BAR-00173.mcq-steps": 1
   }
 }

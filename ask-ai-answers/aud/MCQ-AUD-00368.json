@@ -3,33 +3,33 @@
   "hash": "fa7fe1fb654d",
   "answers": [
     {
-      "id": "MCQ-AUD-00368.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00368.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is its inputs, outputs, IT, participants, and adjusting and consolidating entries. AS 2201 requires the auditor to evaluate the whole period-end process.\n\n**The controls over the standard entries that post automatically from the subledgers.** These belong to transaction processes. The close evaluation reaches entries made at period-end.\n\n**The controls over the disclosures, since the amounts are tested through other processes.** Disclosures are just one output. The auditor must also evaluate the inputs and the period-end entries.\n\n**The controls that internal audit has already tested and found effective this year.** The standard, not internal audit's work, sets the scope.\n\n**Its inputs, outputs, IT, participants, and adjusting and consolidating entries.** This is the answer. Polar's spreadsheets and topside entries fall squarely within it.",
+      "text": "The answer is its inputs, outputs, IT, participants, and adjusting and consolidating entries. In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process as a whole, and those are the features the evaluation covers.\n\n**The controls over the standard entries that post automatically from the subledgers.** Routine postings from the subledgers belong to the transaction processes, such as order to cash and purchase to pay. The period-end evaluation reaches the entries made at the close, such as Polar's topside consolidating entries, which are made outside the normal flow and are where override is most likely.\n\n**The controls over the disclosures, since the amounts are tested through other processes.** Disclosures are one output of the period-end process, but only one. AS 2201 also requires evaluating the inputs, the entries made at period-end, and how the statements are prepared.\n\n**The controls that internal audit has already tested and found effective this year.** The auditor may use the work of others in some tests, but the standard, not internal audit's plan, sets what the auditor must evaluate.\n\n**Its inputs, outputs, IT, participants, and adjusting and consolidating entries.** This is the answer. AS 2201 requires the auditor to evaluate the inputs, procedures performed, and outputs of the process that produces the statements; the extent of IT involvement; who from management participates; the locations involved; the types of adjusting and consolidating entries; and the oversight by management, the board, and the audit committee. Polar's spreadsheets and quarterly topside entries are exactly the kind of period-end activity this evaluation covers.",
       "followups": [
         "Why are topside entries a particular concern?",
         "What does a nonissuer auditor do about the close instead?",
         "How do spreadsheets affect the IT involvement in the close?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00368.mcq-concept.v2",
+      "id": "MCQ-AUD-00368.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every account passes through the close, where consolidated statements are assembled and unusual entries are made. So it is significant in every audit.\n\nIn an integrated audit, AS 2201 requires evaluating the period-end process, including:\n\n- inputs, procedures, and outputs;\n- IT involvement;\n- participating management and locations;\n- types of adjusting and consolidating entries; and\n- oversight by management, the board, and the audit committee.\n\nFor nonissuers, AU-C 315 still requires evaluating journal entry controls. See [The Financial Close and Journal Entry Process](/aud/internal-control/business-processes-and-walkthroughs#the-financial-close-and-journal-entry-process).",
+      "text": "This question tests what the auditor of an issuer must evaluate about the financial close.\n\nThe idea: every account in the statements passes through the close, however well the transaction processes upstream work. The close is also where the consolidated statements are assembled and where entries are made outside the normal flow. That makes financial close and reporting significant in every audit.\n\nIn an integrated audit, AS 2201 turns that into a specific requirement. The auditor evaluates the period-end financial reporting process, including:\n\n- Its inputs, procedures performed, and outputs\n- The extent of IT involvement\n- Who from management participates\n- The locations involved\n- The types of adjusting and consolidating entries\n- The oversight by management, the board, and the audit committee\n\nFor a nonissuer, AU-C 315 reaches part of the same ground from another direction: controls over journal entries, including nonstandard entries, are always among the controls the auditor identifies and evaluates.\n\nAt Polar, the controller builds the consolidated statements from the general ledger in spreadsheets, which bears on the inputs, the procedures, and the IT involved, and records several topside consolidating entries each quarter, which are the types of entries the evaluation covers. So the auditor evaluates the whole process: its inputs, outputs, IT, participants, and adjusting and consolidating entries. See [The Financial Close and Journal Entry Process](/aud/internal-control/business-processes-and-walkthroughs#the-financial-close-and-journal-entry-process).",
       "followups": [
         "Who counts as a participant in the period-end process?",
         "Why does management override usually work through journal entries?",
         "Are routine subledger postings part of the close at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00368.mcq-explain-choices": 2,
-    "MCQ-AUD-00368.mcq-concept": 2,
+    "MCQ-AUD-00368.mcq-explain-choices": 3,
+    "MCQ-AUD-00368.mcq-concept": 3,
     "MCQ-AUD-00368.mcq-remember": 1
   }
 }

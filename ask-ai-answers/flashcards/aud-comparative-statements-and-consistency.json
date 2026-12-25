@@ -6,46 +6,47 @@
       "hash": "28d2588be30c",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-factors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two years printed side by side invite a comparison. If they were measured with different rulers, the comparison lies, and someone should say so.\n\nA new accounting method is a new ruler. A corrected mistake means that last year's number is not the one you saw before. Both can make a trend appear or vanish, so the auditor has to flag them when they matter.\n\nMoving a cost from one line to another is different. If last year is rearranged the same way, both columns still use one ruler, and there is usually nothing to flag.",
+          "id": "aud-comparative-statements-and-consistency.consistency-factors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test behind all three is whether a reader can still compare the years shown side by side. If the basis has changed in a way that breaks the comparison, the auditor's report says so.\n\n1. **Change in accounting principle.** The company moves from one acceptable method to another. The new method changes the amounts, so a trend may come from the method and not from the business. The change may be voluntary or required by a new standard.\n2. **Correction of a material misstatement.** Prior-year figures are restated, so last year's number is not the one readers saw when it was issued. They need to know why it moved.\n3. **Material change in classification.** An amount moves from one line to another. If both years are rearranged in the same way, they are still on the same basis, and the report usually says nothing.\n\n\"Must address\" applies when the effect on the statements is material. An immaterial change in principle needs no paragraph.\n\nThe third factor has a catch. A so-called reclassification may really be the correction of a misstatement or a change in principle. If it is, the auditor treats it as what it is, whatever management calls it. The auditor also checks that any reclassification and its disclosure are appropriate.\n\nA change in accounting estimate, such as a new useful life, is not one of the three. An exam question may slip it into the list. The one exception is an estimate change brought about by a change in principle, such as a new depreciation method.",
           "followups": [
-            "When would a reclassification need to be reported?",
-            "Where in the report is the change mentioned?",
-            "Is a change in estimate on this list?"
+            "Which paragraph does a nonissuer's report use for these matters?",
+            "For how many years does the paragraph stay in the report?",
+            "What would make the auditor modify the opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-factors.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.consistency-factors.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Boats, a private company, made three changes this year, all with material effects and all explained in its notes:\n\n- It switched inventory from FIFO to weighted-average cost. **Reported:** a change in principle.\n- It found that last year's revenue was overstated by $600,000 and restated it. **Reported:** the correction of a material misstatement.\n- It moved warehouse rent from operating expenses to cost of sales, in both years. **Usually not reported:** both columns are on the same basis.\n\nIf the rent had been in the wrong place under GAAP all along, moving it would really be a correction, and the auditor would treat it as one.",
+          "text": "Polar Inc., here a private company, made three changes this year. Each has a material effect and is explained in the notes.\n\n1. **Inventory moved from FIFO to weighted-average cost.** This is a change in accounting principle, so the report addresses it.\n2. **Last year's revenue was overstated by $600,000 and has been restated.** This is the correction of a material misstatement, so the report addresses it too.\n3. **Warehouse rent of $900,000 moved from operating expenses to cost of sales, in both years.** Both columns are now on the same basis. The report usually does not mention it.\n\nThe auditor adds a paragraph for each of the first two. The opinion is not modified.\n\n**Change one fact.** Suppose GAAP had required the rent to be in cost of sales all along. Then last year's gross profit was overstated by $900,000 when it was issued. The move is no longer a mere reclassification. It corrects a material misstatement, and the auditor reports it that way.",
           "followups": [
-            "How long does each paragraph stay in the report?",
-            "What does the auditor check about the reclassification?",
-            "Would an issuer's auditor use the same paragraph?"
+            "What does the paragraph have to refer to?",
+            "What if the inventory change had an immaterial effect?",
+            "How would the report differ if Polar were an issuer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-factors.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.consistency-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "An investor who sees gross margin rise from 30% to 34% wants to know whether the business got better. It may only have changed how it counts inventory. Without the auditor's flag, the investor pays for an improvement that is a matter of arithmetic.\n\nFlagging every reshuffled line would do damage too. If the report drew attention to rent moving between two captions in both years, readers would suspect a problem where there isn't one, and might pay less notice the year a real restatement appears. The three factors are sorted by whether the comparison between columns still holds.",
+          "text": "People use comparative statements to spot trends, and a change of basis can create a trend that has nothing to do with the business.\n\nSuppose Koala Co. switches the depreciation method for its factory in Year 2 and, as GAAP provides, leaves Year 1 alone. Gross margin rises from 30% to 34%. On $10,000,000 of sales, that is $400,000 more gross profit. The auditor's report says nothing about the change. An investor sees the improvement, credits a new manager, and pays more for a share of the company.\n\nMost of the $400,000 came from the new method. The next year the margin stays flat, and the investor learns that costs were never under better control. A paragraph pointing to the note would have sent the investor there first.\n\nReporting too much does harm as well. If the auditor drew attention to every line that moved between captions, readers would see warnings in nearly every report and start to skip them. The year a real restatement appeared, fewer would notice. Sorting changes by whether the columns can still be compared keeps the paragraph for the cases that matter.",
           "followups": [
-            "Does the paragraph change the opinion?",
-            "What if the effect of the change is immaterial?",
-            "Who has to explain the change in detail?"
+            "What does the auditor evaluate about a voluntary change?",
+            "What is the difference between a restatement and retrospective application?",
+            "Is a change in useful life a consistency matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.consistency-factors.card-plain": 1,
-        "aud-comparative-statements-and-consistency.consistency-factors.card-example": 1,
-        "aud-comparative-statements-and-consistency.consistency-factors.card-matters": 1
+        "aud-comparative-statements-and-consistency.consistency-factors.card-example": 2,
+        "aud-comparative-statements-and-consistency.consistency-factors.card-matters": 2,
+        "aud-comparative-statements-and-consistency.consistency-factors.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "60b747825cca",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.useful-life-change.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management thought that the machine would last ten years and now thinks eight. The rule hasn't changed: spread the cost over the years of use. Only the guess has.\n\nGuesses are revised all the time, as new facts come in. If the auditor flagged every one, the report would be flagging ordinary business. So a new estimate gets no consistency paragraph.\n\nIt is like a weather forecast. Changing from \"sunny\" to \"rain\" on Thursday is a new forecast, not a new way of forecasting.",
+          "id": "aud-comparative-statements-and-consistency.useful-life-change.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A useful life is an estimate, and revising an estimate does not change the method used. The auditor's consistency evaluation is about methods, so the report has no consistency paragraph.\n\n**Why estimates are treated differently.** Estimates are supposed to move. New facts come in, such as heavier use or a new competitor, and management updates its judgment. The same principle applies before and after: spread the cost over the years of use. Only the number of years is new. Last year's statements were right on the facts known then, so nothing in them needs changing.\n\n**What the auditor still does.** No paragraph does not mean no work. The auditor evaluates whether the new life is reasonable and supported, whether depreciation is computed prospectively from the current book value, and whether the effect is properly disclosed if material. An unsupported life can be a misstatement.\n\n**The exception.** Some estimate changes are carried out through a change in principle. A switch from an accelerated method to straight-line is the usual example. For consistency purposes, the auditor treats that one as a change in accounting principle, and a paragraph is needed if the effect is material.\n\nOn the exam, check exactly what changed. Useful life, salvage value, the bad debt percentage, and warranty rates are estimates. A depreciation method is not. The size of the effect does not turn an estimate into a principle, so do not be moved by a choice that says \"because the effect is material\".",
           "followups": [
-            "How is a change in estimate accounted for?",
-            "Which change in estimate is treated differently?",
-            "Does the auditor still check the new life?"
+            "How long does the paragraph for a method change last?",
+            "What are the three factors that affect consistency?",
+            "Must a change in estimate be justified as preferable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.useful-life-change.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.useful-life-change.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a private company, bought a kiln for $500,000 and planned to use it for ten years. After four years, with cracks showing, it cuts the total life to seven. Depreciation goes from $50,000 a year to $300,000 of remaining cost ÷ 3 years = $100,000.\n\nThe auditor reads the engineer's report, agrees that seven years is reasonable, and checks that the change is disclosed. It adds **no emphasis-of-matter paragraph** for consistency, though expense has doubled. Straight-line was used before and after, and only the estimate moved.\n\nHad Grizzly switched to a different depreciation **method**, the answer would change.",
+          "text": "Grizzly Inc., a private company, bought a kiln for $500,000 with no salvage value and a ten-year life. After four years, cracks appear, and it cuts the total life to seven years.\n\n1. **Before the change.** $500,000 ÷ 10 = $50,000 a year, so four years come to $200,000, and the book value is $300,000.\n2. **After the change.** Three years remain: $300,000 ÷ 3 = $100,000 a year.\n3. **The auditor's work.** It reads the engineer's report, finds seven years reasonable, and checks the disclosure.\n4. **The report.** No paragraph about consistency, even though the expense has doubled. Straight-line was used before and after.\n\n**Change one fact.** Grizzly keeps the ten-year life but switches the kiln from straight-line to an accelerated method. That is a change in estimate effected by a change in principle. If the effect is material, the auditor adds an emphasis-of-matter paragraph, and Grizzly has to justify the new method as preferable.",
           "followups": [
-            "Why would a method change be treated differently?",
-            "Are earlier years adjusted for the new life?",
-            "What if the new life were unreasonable?"
+            "What if the engineer's report did not support seven years?",
+            "Would Grizzly adjust the first four years?",
+            "Which paragraph would an issuer's auditor use for the switch?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.useful-life-change.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.useful-life-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treat every new estimate as a consistency matter, and nearly every report carries a paragraph, since companies revise lives, allowances, and warranty costs each year. A lender would soon stop reading them and miss the one about a real change of method.\n\nBut \"no paragraph\" does not mean \"no effect,\" and that is where a reader can be caught. Stretch the life of a fleet from five years to nine, and income jumps with nothing in the auditor's report to say so. The explanation is in the notes, and an investor who does not read them may take a longer guess for a better business.",
+          "text": "A paragraph is a signal, and it works only if it is kept for changes that break the comparison. Companies revise lives, allowances, and warranty costs all the time.\n\nSuppose the auditor of Panda Industries added a paragraph for each one. The bank's credit officer would see four every year and stop reading them. In the fifth year one of them reports a switch in inventory method that adds $800,000 to income. The officer skips it with the rest and raises Panda's credit limit.\n\nThe opposite risk falls on the reader who treats silence as \"nothing changed\". Suppose Panda is two years into the five-year life of a $4,000,000 fleet and stretches the total life to eight. The remaining $2,400,000 is spread over six years, so yearly depreciation falls from $800,000 to $400,000. The auditor's report says nothing, and that is correct. The explanation is in the notes, and a lender who does not read them may take a longer estimate for a better business.\n\nSo the rule places the information. Changes of method are flagged in the report. Changes of estimate are left to the notes, and the auditor checks that the notes are right.",
           "followups": [
-            "What does the auditor evaluate about an estimate change?",
-            "Can a run of estimate changes suggest bias?",
-            "What counts as a change in principle?"
+            "Which change in estimate does the auditor report on?",
+            "What does \"prospectively\" mean for depreciation?",
+            "Can a change in classification affect consistency?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.useful-life-change.card-plain": 1,
-        "aud-comparative-statements-and-consistency.useful-life-change.card-example": 1,
-        "aud-comparative-statements-and-consistency.useful-life-change.card-matters": 1
+        "aud-comparative-statements-and-consistency.useful-life-change.card-example": 2,
+        "aud-comparative-statements-and-consistency.useful-life-change.card-matters": 2,
+        "aud-comparative-statements-and-consistency.useful-life-change.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "b651ff8bc049",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This change is half guess, half rule. A company switches methods because its view of how the asset gets used up has changed, and that is an estimate. But it carries out the new view by adopting a different method, and that is a principle.\n\nSo each side of the change gets its own treatment. The accountants treat it like a new guess and leave the past alone. The auditor treats it like a new method, because a reader comparing this year's depreciation with last year's is looking at two different formulas.",
+          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-detail.v1",
+          "preset": "card-detail",
+          "text": "This change has two sides, and each question looks at a different one.\n\n**The accounting side.** A company changes its depreciation method because its view of how the asset is used up has changed. That view is an estimate. ASC 250 therefore accounts for the change prospectively: the current book value is depreciated under the new method over the remaining life, and earlier years are left alone.\n\n**The consistency side.** The new view is carried out by adopting a different formula, and a formula is a principle. A reader who compares this year's depreciation with last year's is comparing two methods. So the auditor evaluates it as a change in accounting principle. If the effect is material, the report includes a paragraph about it, and the opinion is not modified.\n\nTwo consequences follow:\n\n- **Justification.** The change is voluntary, so management must justify the new method as preferable.\n- **How long the paragraph lasts.** Because the old years are not adjusted, the statements show a mix of methods until every year presented uses the new one. The paragraph stays until then. A retrospective change needs it only once.\n\nAn exam question may see whether you carry one answer over to the other question. \"Prospective, so no paragraph\" is wrong. So is \"a change in principle, so restate prior years\". Answer the accounting question and the reporting question separately. A change in useful life alone is a pure estimate and gets no paragraph.",
           "followups": [
-            "Must management justify the new method as preferable?",
-            "How many years does the paragraph last?",
-            "Why isn't it applied retrospectively?"
+            "Which paragraph does an issuer's auditor use?",
+            "What if management cannot justify the new method?",
+            "Why are most changes in principle applied retrospectively?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-example.v2",
+          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries, a private company, switches a press from accelerated to straight-line depreciation at the start of Year 4. Its remaining book value is $500,000, with five years left and no salvage.\n\nPanda depreciates $500,000 ÷ 5 = $100,000 a year going forward and does not restate Years 1 to 3. If the effect is material, the auditor adds an emphasis-of-matter paragraph about the change, without modifying the opinion.",
+          "text": "Panda Industries, a private company, switches a press from an accelerated method to straight-line at the start of Year 4. The book value is $500,000, five years remain, and there is no salvage value. The accelerated method would have charged $200,000 in Year 4.\n\n1. **Accounting.** Depreciation is $500,000 ÷ 5 = $100,000 a year from Year 4 on. Years 1 to 3 are not adjusted.\n2. **Effect.** Year 4 income before tax is $200,000 - $100,000 = $100,000 higher than it would have been.\n3. **Reporting.** The auditor finds the effect material and the change justified. It adds an emphasis-of-matter paragraph that refers to the note, and the opinion is not modified.\n\n**Change one fact.** Panda keeps the accelerated method and only extends the press's remaining life from five years to seven. Depreciation falls here as well, but no formula has changed. It is a change in estimate, so the accounting is still prospective, and there is no consistency paragraph.",
           "followups": [
-            "When does the paragraph drop out of later reports?",
-            "What would an issuer's auditor write?",
-            "What if management can't justify the change?"
+            "When does the paragraph drop out of Panda's later reports?",
+            "What would the paragraph say about the note?",
+            "What if the $100,000 effect were immaterial?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.depreciation-method-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "Moving from an accelerated method to straight-line usually cuts depreciation in the years just after a big purchase, and income rises. Since earlier years are not adjusted, the comparison in the statements is uneven: old method on one side, new on the other.\n\nIf the auditor hears \"prospective, like an estimate\" and drops the paragraph, a buyer sees profit climb and may credit management for it. The mistake is easy to make because the accounting looks like an estimate change in every respect. The paragraph is the one thing that tells the buyer to look at the note first.",
+          "text": "The accounting for this change looks so much like an estimate change that the paragraph is easy to forget, and readers need it here more than usual, because the old years are not adjusted.\n\nSuppose Bear Co. moves $6,000,000 of equipment from an accelerated method to straight-line. Depreciation drops by $700,000 in Year 3, and income rises by the same amount before tax. Year 2 sits beside it, still on the old method.\n\nThe auditor thinks \"prospective, like any estimate\" and leaves out the paragraph. A buyer who is comparing the two years sees profit climb by $700,000 and credits management with cutting costs. The buyer offers five times profit, and so pays 5 × $700,000 = $3,500,000 for a change of formula.\n\nThe note does explain the switch, and the buyer could have found it on page 19. The paragraph in the auditor's report is on the first pages that a buyer reads, and it says which note to open.\n\nThe auditor's position suffers too. Its report omitted something that the standards require, on exactly the item that misled the reader.",
           "followups": [
-            "What if the effect on income is immaterial?",
-            "Which other changes in principle are common?",
-            "How does a retrospective change differ here?"
+            "What if the prior years could be adjusted?",
+            "Does the paragraph mean that the auditor objects?",
+            "What happens to the paragraph in Bear's Year 4 report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.depreciation-method-change.card-plain": 1,
-        "aud-comparative-statements-and-consistency.depreciation-method-change.card-example": 2,
-        "aud-comparative-statements-and-consistency.depreciation-method-change.card-matters": 1
+        "aud-comparative-statements-and-consistency.depreciation-method-change.card-example": 3,
+        "aud-comparative-statements-and-consistency.depreciation-method-change.card-matters": 2,
+        "aud-comparative-statements-and-consistency.depreciation-method-change.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "e7a349351e83",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Changing your mind means picking between two things you were allowed to do. Going from a method that was never allowed to one that is allowed is not a change of mind. It is stopping a mistake.\n\nThat is why nobody asks management to show that the new method is \"preferable.\" Preferable to what? The old one was wrong.\n\nIt also means that the earlier statements were wrong when they came out. So if the effect is material, they are redone, and the auditor tells readers that a mistake was corrected, not that the company chose a new method.",
+          "id": "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A change in accounting principle is a choice between two methods that GAAP allows. Here the old method was never allowed, so there was no choice to change. The company is stopping a mistake.\n\nASC 250 therefore classifies the switch as the correction of an error, and several things follow:\n\n- **No preferability.** Management does not have to show that the new method is preferable. That question arises only between two acceptable principles.\n- **The earlier statements were wrong.** They were misstated when they were issued. If the effect is material, the prior periods presented are restated.\n- **The auditor's report** has an emphasis-of-matter paragraph (an explanatory paragraph for an issuer) about the correction of a material misstatement. The opinion is not modified if the restatement and its disclosure are proper.\n\nThe words matter. GAAP keeps \"restatement\" for the correction of an error. When a real change in principle is carried back to prior years, that is called retrospective application, although the prior-year columns change in both cases.\n\nCommon examples of an unacceptable starting point are cash-basis revenue in GAAP statements, the direct write-off method when credit losses are material, and land carried at appraised value.\n\nOn the exam, the case may call the switch a \"change in principle\" or say that management found the new method \"preferable\". Ignore the label. First ask whether the old method was generally accepted. If it was not, the answer is an error correction.",
           "followups": [
-            "How does an issuer's auditor report the correction?",
             "What if the effect on earlier years was immaterial?",
-            "What does preferability mean for a real change?"
+            "How does the auditor report on restated prior years it audited?",
+            "What if management refuses to restate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co., a private company, has always charged the full cost of its delivery vans to expense in the year it buys them. The amounts are material. In Year 3 it starts to capitalize and depreciate them, as GAAP requires.\n\nCub's controller drafts a note about a \"voluntary change to a preferable method.\" The auditor asks for a rewrite, because expensing the vans was never acceptable. This is the **correction of an error**.\n\nCub restates Year 2, presented beside Year 3, to show the vans as assets. The auditor's report has an emphasis-of-matter paragraph about the correction, and the opinion is unmodified.",
+          "text": "Sloth Bear Co., a private company, has always charged the full cost of its delivery vans to expense when it buys them. The amounts are material. In Year 3 it starts to capitalize and depreciate them, as GAAP requires. Its controller drafts a note about a \"voluntary change to a preferable method\".\n\n1. **Was the old method acceptable?** No. Vans that last for years are assets.\n2. **So what is the change?** The correction of an error. The auditor asks for the note to be rewritten.\n3. **What happens to Year 2?** It is presented beside Year 3, so it is restated to show the vans as assets.\n4. **What does the report say?** It has an emphasis-of-matter paragraph about the correction, and the opinion is unmodified.\n\n**Change one fact.** Sloth Bear had always capitalized the vans and now moves from an accelerated method to straight-line. Both methods are acceptable. This is a change that management must justify as preferable, and the earlier years are not restated.",
           "followups": [
-            "What if Cub had refused to restate Year 2?",
-            "Are Cub's earlier controls called into question?",
-            "Would the auditor change its earlier opinion on Year 2?"
+            "What if Sloth Bear had refused to restate Year 2?",
+            "How long does the paragraph about the correction stay?",
+            "What if a different firm had audited Year 2?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two labels tell a bank very different things. \"Changed to a preferable method\" sounds like good housekeeping. \"Corrected an error\" says that the statements the bank relied on last year were wrong, and it may want to look again at a loan it made on them.\n\nManagement prefers the first, naturally. If the auditor lets it stand, the bank never learns that it lent on bad numbers. The weakness behind the mistake stays hidden as well: a company that used an unacceptable method for years without noticing may have others.",
+          "text": "The two labels send readers opposite messages. \"Changed to a preferable method\" sounds like progress. \"Corrected an error\" says that the statements they relied on last year were wrong.\n\nSuppose Kodiak Co. recorded customer deposits as revenue for years, which GAAP does not allow. In Year 3 it stops and calls this a change in accounting principle. The auditor accepts the wording. The bank reads that Kodiak has adopted a better method and thinks no more about it.\n\nIn fact Year 2 revenue had been overstated by $1,200,000, and the bank had lent $3,000,000 on that figure. A correct label would have told it to look at the loan again, while Kodiak still had cash to repay some of it. By the time Kodiak misses a payment, that chance is gone.\n\nThe label also hides a second problem. A company that used an unacceptable method for years without noticing may have a serious weakness in how it prepares its statements. A board that reads \"preferable method\" has no reason to ask. The words \"correction of a material misstatement\" lead straight to the question of how it happened.",
           "followups": [
-            "How do I know that a principle isn't acceptable?",
-            "Does the correction point to a material weakness?",
-            "What does \"restatement\" mean under GAAP?"
+            "When does management have to justify a change as preferable?",
+            "What does the auditor check about a restatement?",
+            "Is a restatement always a consistency matter for the report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-plain": 1,
-        "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-example": 1,
-        "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-matters": 1
+        "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-example": 2,
+        "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-matters": 2,
+        "aud-comparative-statements-and-consistency.unacceptable-to-acceptable-principle.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "a4fe1d9df5d8",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The message is the same in both: \"The company changed its method, as Note 4 explains, so be careful when you compare years. We have no objection.\"\n\nOnly the label differs, because two bodies write the rules. For private companies, the AICPA calls it an emphasis-of-matter paragraph. For public ones, the PCAOB calls it an explanatory paragraph, its name for language that the auditor is required to add.\n\nEither way, it is a pointer and not a complaint. If the auditor did object to the change, you would see it in the opinion.",
+          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both paragraphs do the same job under different names, because two bodies write the standards. The AICPA's cover nonissuers, and the PCAOB's cover issuers.\n\n**What the paragraph does.** It points the reader to a change that is already explained in the notes and that affects the comparison between years. For a nonissuer, it sits in its own section and does three things:\n\n1. describes the change\n2. refers to the note that discusses it\n3. states that the opinion is not modified with respect to the matter\n\n**When it is used.** When a change in accounting principle has a material effect. The correction of a material misstatement in previously issued statements gets the same paragraph.\n\n**What it is not.** It is not a criticism. If the auditor objected to the change, the opinion itself would be qualified or adverse, and a paragraph would not be enough.\n\nDo not confuse an emphasis-of-matter paragraph with an other-matter paragraph. The first refers to something that is presented or disclosed in the financial statements, and an accounting change is always in the notes. The second refers to something that is not in the statements, such as another firm's audit of the prior year.\n\nOn the exam, first find out whether the company is an issuer, and then match the name. A choice that calls for a qualified opinion because a change took place is wrong if the change was properly made and disclosed.",
           "followups": [
-            "What must the paragraph refer to?",
-            "Does a correction of an error use the same paragraphs?",
-            "What would make the auditor object?"
+            "What problems with a change would modify the opinion?",
+            "How many years does the paragraph appear?",
+            "Which matters call for an other-matter paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example.v3",
           "preset": "card-example",
-          "text": "**Koala Co.** (private) and **Polar Inc.** (public) both adopt a new FASB standard this year, with a material effect, and describe it in Note 2.\n\nKoala's report has a separate section headed \"Emphasis of Matter\": \"As discussed in Note 2, the Company changed its method of accounting for credit losses. **Our opinion is not modified with respect to this matter.**\"\n\nPolar's report has an explanatory paragraph, headed something like \"Change in Accounting Principle,\" that refers to Note 2 in the same way. PCAOB standards have no \"Emphasis of Matter\" section, so using that heading for Polar would be a mistake.\n\nBoth opinions stay clean.",
+          "text": "Koala Co. is private, and Polar Inc. is public. Both adopt a new FASB standard on credit losses this year, with a material effect, and describe it in Note 2.\n\n1. **Koala's report** has a separate section headed \"Emphasis of Matter\": \"As discussed in Note 2 to the financial statements, in Year 4 the Company changed its method of accounting for credit losses. Our opinion is not modified with respect to this matter.\"\n2. **Polar's report** has an explanatory paragraph with a heading such as \"Change in Accounting Principle\". It refers to Note 2 in the same way.\n\nNeither company has to show that the new method is preferable, because a standard required it. Neither opinion is modified.\n\n**Change one fact.** The effect on Koala's statements is trivial, while the effect on Polar's is still material. Koala's report has no paragraph at all. The change happened, but it does not disturb the comparison between years. Polar's report is the same as before.",
           "followups": [
-            "What if the effect had been immaterial?",
-            "Is preferability an issue for a required change?",
-            "Will next year's reports mention the change?"
+            "What if Koala had left out Note 2?",
+            "Will next year's reports mention the change?",
+            "Would a corrected error be reported the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-matters.v2",
           "preset": "card-matters",
-          "text": "A reader who sees a paragraph about an accounting change may fear the worst. If a loan agreement calls for an unmodified opinion, a nervous officer could treat a routine new standard as a breach. The familiar heading, and the plain statement that the opinion is not modified, head that off.\n\nWith the wrong rulebook's wording, a public company's report does not follow PCAOB standards, and the firm may have to reissue it. With no paragraph at all, an analyst compares two years built on different methods and draws a trend that isn't there.",
+          "text": "The paragraph has to warn the reader without alarming the reader. Its name, its place, and its last sentence all help with that.\n\nSuppose Grizzly Inc., a private company, adopts a new lease standard that puts $8,000,000 of lease liabilities on its balance sheet. The standard lets it leave the prior year unadjusted. The auditor omits the paragraph. A lender comparing the two years sees debt jump by $8,000,000 and concludes that Grizzly has borrowed heavily. It raises the interest rate on a new loan. Nothing about Grizzly's business had changed. A pointer to the note would have answered the question.\n\nNow suppose the auditor does write about the change but does not say that the opinion is unaffected. The loan agreement requires an unmodified opinion. A nervous officer reads the paragraph as a reservation and treats the loan as in default.\n\nFor a public company, the PCAOB's form matters in its own right. A report that borrows the AICPA's wording does not follow the standards that apply, and the firm may have to correct and reissue it, which is costly and draws attention.",
           "followups": [
-            "What is the difference between explanatory and emphasis paragraphs?",
-            "Where does the paragraph appear in the report?",
-            "How would a qualified opinion on a change look?"
+            "What does a qualified opinion on a change signal?",
+            "Is preferability an issue for a required change?",
+            "Which three factors affect consistency between years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-plain": 1,
-        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example": 1,
-        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-matters": 1
+        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example": 3,
+        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-matters": 2,
+        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "1387aec75ebe",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The company went back and redid the old years with the new method. So every column a reader sees is measured the same way, and there is nothing uneven about them.\n\nThen why mention it at all? Because in the year of the change, the reader may have last year's report in a drawer, and those figures no longer match the ones printed now. The paragraph explains the difference.\n\nA year later that surprise is over. The previous report already showed the new figures, so there is nothing left to explain.",
+          "id": "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The paragraph is needed once because the disturbance happens once. Two facts explain the timing.\n\n**In the year of the change,** the prior-year columns have been adjusted to the new principle. The columns now match one another, but they no longer match the statements issued a year ago. A reader who kept last year's report will find different numbers for the same year. The paragraph points to the note that explains why.\n\n**In later years,** nothing is left to explain. Every column uses the new principle, and the prior-year figures are the same ones that readers saw in the last report.\n\nThis is the usual pattern, because ASC 250 applies most voluntary changes in principle retrospectively. A switch from FIFO to weighted-average cost is an example. The same timing holds however many years are presented, since all of them are adjusted.\n\nCompare a change that is *not* applied retrospectively, such as a new depreciation method. There the old years keep the old method, so the paragraph stays until those years are no longer shown. One rule covers both cases: the paragraph continues until every period presented uses the new principle. After a retrospective change, that point has already been reached.\n\nAn exam question may give three years of statements and hope that you will count forward. Before counting, ask whether the prior years were adjusted. If they were, the answer is one report. If they were not, work out when the last old-method year leaves the page.",
           "followups": [
-            "How does this differ from a prospective change?",
-            "Are all changes in principle applied retrospectively?",
-            "Do restatements follow the same timing?"
+            "Which changes are not applied retrospectively?",
+            "Does the paragraph modify the auditor's opinion?",
+            "What does \"restatement\" mean under ASC 250?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co., a private company, changes from FIFO to weighted-average cost in Year 3 and presents two years.\n\n- **Year 3 report:** Years 2 and 3 are both shown at weighted average, with Year 2 adjusted. The auditor includes an emphasis-of-matter paragraph. Anyone who kept last year's statements will see that Year 2 inventory has moved from $2,000,000 to $1,850,000.\n- **Year 4 report:** Years 3 and 4, both at weighted average, and Year 3 is the same as in last year's report. **No paragraph.**\n\nIf Kodiak changed methods again in Year 5, a new paragraph would appear for that change.",
+          "text": "Kodiak Co., a private company, changes from FIFO to weighted-average cost in Year 3 and presents two years. The effect is material.\n\n1. **Year 3 report.** Years 2 and 3 are both shown at weighted average. Year 2 inventory, which was issued at $2,000,000, now appears as $1,850,000. The auditor adds an emphasis-of-matter paragraph that refers to the note, so a reader can see why the figure fell by $150,000.\n2. **Year 4 report.** Years 3 and 4 are both at weighted average, and Year 3 matches last year's report. There is no paragraph.\n\n**Change one fact.** In Year 3 Kodiak also changes a depreciation method, which is applied prospectively. That paragraph appears in the Year 3 report as well. With two years presented, the Year 4 report shows Years 3 and 4, both on the new depreciation method, so it needs no paragraph either. If Kodiak presented three years, the Year 4 report would still show Year 2 and would need one.",
           "followups": [
-            "What if Kodiak hadn't been able to adjust Year 2?",
-            "What does the note have to explain?",
-            "Would three years presented change the answer?"
+            "What must the note about the inventory change explain?",
+            "What if Kodiak could not justify weighted average as preferable?",
+            "Would an issuer's auditor follow the same timing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "Keep the paragraph going after it is needed, and readers wonder what is still wrong. A lender may ask the company to explain, year after year, a change that no longer affects any figure on the page.\n\nLeave it out in the year of the change, and the harm is real. An analyst who has last year's inventory in a spreadsheet at $2,000,000 finds $1,850,000 in this year's comparative column, with no hint why. Was it an error? A loss? One paragraph answers the question in the only year anyone would ask it.",
+          "text": "A paragraph that appears for the right length of time answers a question when readers are asking it. Too short or too long, and it misleads.\n\nSuppose the auditor of Panda Industries leaves it out in the year of the change. An analyst has Year 1 inventory in a spreadsheet at $5,000,000. This year's statements show the same date at $4,600,000. With no pointer to the note, the analyst suspects an undisclosed write-down, lowers the estimate of Panda's value, and tells clients to stay away. The $400,000 difference was only a new costing method.\n\nNow suppose the auditor repeats the paragraph every year from then on. In Year 5 a new lender reads that Panda \"changed its method of accounting for inventory\" and asks which of the columns is affected. None is. Management spends time explaining a change that no longer touches a figure on the page, and the lender wonders what else is out of date.\n\nBoth mistakes cost the company credibility that it did nothing to lose. One report, in the year when the old and new figures collide, serves everyone.",
           "followups": [
-            "What would a prospective change require in later years?",
-            "Does the paragraph modify the opinion?",
-            "Which entity's report calls it an explanatory paragraph?"
+            "How does a prospective change affect later reports?",
+            "What kinds of change in principle are voluntary?",
+            "Why is the opinion still unmodified?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-plain": 1,
-        "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-example": 1,
-        "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-matters": 1
+        "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-example": 2,
+        "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-matters": 2,
+        "aud-comparative-statements-and-consistency.paragraph-after-retrospective-change.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "0578e2576ae5",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Here nobody went back to redo the old years. The old method stays in the old columns, and the new one starts in Year 4. As long as an old column is still on the page beside a new one, the reader needs the warning.\n\nSo picture a window three years wide sliding forward. In Year 5 the window shows Years 3, 4, and 5, and Year 3 still has the old method. In Year 6 it shows 4, 5, and 6. The last old year has slid out of view, and the warning goes with it.",
+          "id": "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A prospective change leaves the old years on the old method, so the statements keep mixing two methods until those years are no longer shown. The paragraph warns the reader for exactly that long.\n\nThink of the years presented as a window three years wide that moves forward one year at a time:\n\n| Report | Years shown | Any year on the old method? | Paragraph? |\n|---|---|---|---|\n| Year 4 | 2, 3, 4 | Yes: 2 and 3 | Yes |\n| Year 5 | 3, 4, 5 | Yes: 3 | Yes |\n| Year 6 | 4, 5, 6 | No | No |\n\nTwo facts set the length. The first is whether the old years were adjusted. If they had been, only the Year 4 report would need the paragraph. The second is how many years are presented. With two years, the Year 5 report would show Years 4 and 5, both on the new method, and the paragraph would already be gone.\n\nThe Year 5 paragraph is not about a new event. It describes the same Year 4 change, because Year 3 is still on the page. The opinion is not modified in either year.\n\nAn easy exam mistake is to stop after the year of the change, which is the rule for a retrospective change. The other is to count three reports because three years are presented. The number of reports is one less than the number of years shown: 3 - 1 = 2.",
           "followups": [
-            "What if only two years were presented?",
-            "Why isn't the depreciation change applied to old years?",
-            "What if the change had been retrospective?"
+            "Why is a depreciation change not applied to old years?",
+            "What would the paragraph be called for an issuer?",
+            "Does management have to justify the new method?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a private company, presents **two** years. It switches from an accelerated depreciation method to straight-line in Year 7, with a material effect.\n\n| Report | Years shown | Method in each | Paragraph? |\n|---|---|---|---|\n| Year 7 | 6, 7 | Old, new | Yes |\n| Year 8 | 7, 8 | New, new | No |\n\nWith two years on the page, one report is enough. A company that shows three years of income statements, making the same change, would also need the paragraph in Year 8, because that report would still include Year 6.\n\nThe number of years presented decides how long it lasts.",
+          "text": "Koala Co., a private company, presents two years of statements. At the start of Year 7 it switches from an accelerated depreciation method to straight-line. The effect is material, and earlier years are not adjusted.\n\n| Report | Years shown | Method in each | Paragraph? |\n|---|---|---|---|\n| Year 7 | 6, 7 | Old, new | Yes |\n| Year 8 | 7, 8 | New, new | No |\n\nWith two years on the page, one report is enough: 2 - 1 = 1.\n\n**Change one fact.** Koala presents three years. The Year 8 report now shows Years 6, 7, and 8. Year 6 is still on the old method, so the paragraph appears in the Year 8 report too. It drops out of the Year 9 report, which shows Years 7, 8, and 9.\n\nThe change itself is the same in both versions. What differs is how long the last old-method year stays in view. To find the last report with a paragraph, find the last report that still includes Year 6.",
           "followups": [
-            "What if Koala began to present three years in Year 8?",
-            "Is the paragraph worded the same in later years?",
-            "Does the same rule apply to issuers?"
+            "What if Koala had changed its inventory method instead?",
+            "Must the note about the change also be repeated?",
+            "What if the effect were immaterial in Year 8?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "Drop the paragraph a year too early and the Year 5 reader is misled by the very comparison the page invites. Depreciation under the old method in Year 3 is set beside the new in Years 4 and 5, and the drop in expense looks like thrift. A buyer working out average earnings over three years mixes two methods without knowing it.\n\nFor the auditor it is an easy thing to forget, since the change is old news to the team by then. It is still news to somebody opening the statements for the first time, which describes most lenders.",
+          "text": "A reader in Year 5 often sees the statements for the first time. The change is old news to the auditor and to management, but not to that reader.\n\nSuppose Polar Inc. switches to straight-line in Year 4 and presents three years. The auditor drops the paragraph after the Year 4 report. A buyer opens the Year 5 statements and averages income over Years 3 to 5: $2,000,000, $2,900,000, and $3,000,000.\n\nThe average is $7,900,000 ÷ 3, or about $2,630,000, and the buyer sees a company that jumped forward in Year 4. In fact depreciation in Year 3 was $800,000 higher only because of the old method. Most of the jump of $900,000 came from the formula. The buyer pays for growth that will not be repeated.\n\nThe note may still describe the change. But the report is where a reader looks for anything that needs care, and its silence suggests that the three columns can be compared as they stand.\n\nA paragraph kept too long does less damage, but it still sends readers looking for a difference that the page no longer contains.",
           "followups": [
-            "Who explains the effect of the change in detail?",
-            "Can the note alone replace the paragraph?",
-            "What happens when a change in life is made as well?"
+            "Who has the main responsibility for explaining the change?",
+            "How does a retrospective change shorten the paragraph's life?",
+            "What kinds of change never get a consistency paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-plain": 1,
-        "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-example": 1,
-        "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-matters": 1
+        "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-example": 2,
+        "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-matters": 2,
+        "aud-comparative-statements-and-consistency.paragraph-after-prospective-change.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "c995516501d6",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-plain.v2",
-          "preset": "card-plain",
-          "text": "Changing methods is allowed. The auditor objects only when it is done badly: the new method is not acceptable, the switch is accounted for wrongly, a voluntary change cannot be shown to be better, or it is not properly disclosed.\n\nIf the effect is material, the opinion is modified, because a paragraph about the change is not enough.",
+          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Companies are allowed to change principles, so a change by itself is no reason to modify the opinion. The auditor evaluates four things, and a failure in any one of them is a departure from GAAP.\n\n1. **Is the new principle generally accepted?** Moving to a method that GAAP does not allow makes the statements wrong from then on.\n2. **Is the change accounted for properly?** Most changes are applied retrospectively, and a depreciation change prospectively. Putting the whole effect into this year's income, when the prior years should have been adjusted, is an improper method.\n3. **Is a voluntary change justified as preferable?** Management has to show why the new method is better for this entity. A higher profit is not a reason. For a change required by a new standard, the standard setter has already settled the matter.\n4. **Is the disclosure adequate?** The notes must explain the change, the reason for it, and its effect.\n\nIf the effect is material, the opinion is qualified, or adverse if it is also pervasive. A disclaimer does not fit, because the auditor has the evidence and knows what is wrong.\n\nIf all four are satisfied, the opinion stays unmodified, and the report has an emphasis-of-matter paragraph (an explanatory paragraph for an issuer).\n\nTraps to watch for on the exam are a paragraph used as a softer substitute for a modification, and a qualified opinion given only because the company changed methods.",
           "followups": [
-            "What makes a change preferable?",
-            "Would the opinion be qualified or adverse?",
-            "Must a change required by a new standard be justified?"
+            "How long does the paragraph for a proper change last?",
+            "Does moving away from a non-GAAP method need justification?",
+            "Which changes are applied retrospectively?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example.v2",
+          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. changes from FIFO to weighted average, with a material effect. It adjusts prior years and discloses the change.\n\nIf management shows that the new method better matches how goods are sold, the opinion stays unmodified, with a paragraph about the change. If the only reason is \"it beats last year's profit,\" the change is not justified as preferable, so the auditor modifies the opinion.",
+          "text": "Grizzly Inc. changes its inventory method from FIFO to weighted average. The new method raises this year's income by $600,000, which is material. Grizzly adjusts the prior years and discloses the change.\n\n1. **Generally accepted?** Yes. Weighted average is allowed.\n2. **Properly accounted for?** Yes. It was applied retrospectively.\n3. **Preferable?** Management shows that the goods are mixed in tanks, so an average cost describes their use better.\n4. **Adequately disclosed?** Yes, in Note 3.\n\nThe opinion is unmodified, with a paragraph that refers to Note 3.\n\n**Change one fact.** Management's only reason is, \"It gets us above last year's profit.\" That says nothing about which method better reflects the business. The third test fails, so the change is not justified. The auditor asks Grizzly to go back to FIFO. If Grizzly refuses, the auditor modifies the opinion and explains why, even though the accounting and the disclosure are otherwise in order.",
           "followups": [
-            "Where would the report describe Version 2's problem?",
-            "What if the note about the change were missing?",
-            "What if Grizzly went back to FIFO before issuing?"
+            "What if Note 3 were missing?",
+            "Would the opinion be qualified or adverse here?",
+            "What if a new standard had required the change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without this check, a company short of its profit target could shop through the permitted methods until one gave the right number, then switch again next year. A shareholder would see steady growth produced by a change of rules.\n\nThe auditor's paragraph alone would not stop it, since it says that the opinion is not modified and so sounds like approval. If the auditor uses it for a change that management cannot defend, it has told investors that a bad change is fine. A modified opinion is what gives management a reason to do it properly or not at all.",
+          "text": "Without these four tests, a company could move among permitted methods until one gave the income it wanted, and then move again the next year.\n\nSuppose Sloth Bear Co. is $300,000 short of the income that its loan agreement requires. In December it changes its inventory method, which adds $350,000. Asked why, management says only that the new method \"suits us better this year\".\n\nThe auditor accepts that. It adds the usual paragraph, with the sentence that its opinion is not modified. The bank reads the sentence as approval, sees that the income test is met, and leaves a $2,000,000 loan in place. Under the old method, the company would have failed the test. The bank would have asked for more security while Sloth Bear could still give it. When cash runs out the following year, the bank recovers less than half.\n\nA paragraph alone could not have warned the bank, because it is the wording for a change that is in order. The threat of a modified opinion gives management a reason to justify a change before making it, and it gives readers a true signal when it cannot.",
           "followups": [
-            "Who decides whether a method is preferable?",
-            "What does the auditor evaluate about a change?",
-            "Does an adequate note cure an improper change?"
+            "What does the auditor evaluate about preferability?",
+            "How is a qualified opinion different from an adverse one here?",
+            "Does switching depreciation methods need justification too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-plain": 2,
-        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example": 2,
-        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-matters": 1
+        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-example": 3,
+        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-matters": 2,
+        "aud-comparative-statements-and-consistency.change-that-modifies-opinion.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "904fad224aca",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The auditor said one thing about last year at the time and is saying another now. Somewhere out there is a report with the old answer, and a reader holding both would be puzzled.\n\nSo the auditor explains itself: on this date we gave this kind of opinion, for this reason, and it is different today.\n\nUsually the news is good. The company has fixed what was wrong, so an \"except for\" has turned into a clean opinion. The four facts let a reader match the old report to the new one and see why they disagree.",
+          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A continuing auditor's report covers both years, and its view of last year may have changed since it first reported. The other-matter paragraph keeps the old report and the new one from contradicting each other without explanation.\n\n**Why the opinion can change.** Each year the auditor *updates* its opinion on the prior year in light of what it learned in the current audit. Usually nothing has changed, and it gives the same opinion. Sometimes the cause of an earlier qualification has been removed, for example because the statements were revised.\n\n**What each fact does.** The *date* and the *type* let a reader find the earlier report and match it. The *reasons* say what was wrong. The *statement that the opinion differs* makes clear that the auditor changed its opinion on purpose.\n\n**Why it is an other-matter paragraph.** The earlier opinion belongs to the auditor's reporting. It is not something presented in the financial statements. An emphasis-of-matter paragraph is for matters that the statements do present or disclose.\n\nThat difference can put two paragraphs in one report. If the prior year was restated to correct a material misstatement, an emphasis-of-matter paragraph covers the restatement, and an other-matter paragraph covers the change of opinion.\n\nOn the exam, check whether the auditor is the same firm. If another firm audited the prior year, the successor does not update that firm's opinion. It has its own other-matter paragraph to write.",
           "followups": [
-            "Why is this an other-matter paragraph?",
-            "Does the restatement get a paragraph of its own?",
-            "What if a different firm audited the prior year?"
+            "How long does the paragraph about a restatement stay?",
+            "What must a successor say about a predecessor's report?",
+            "What if management will not correct last year's statements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example.v2",
           "preset": "card-example",
-          "text": "In a report dated March 8, the auditor of Panda Industries, a private company, qualified its opinion on the Year 1 statements, because Panda carried equipment at appraised value. During Year 2, Panda restates Year 1 to cost.\n\nThe Year 2 report now gives an unmodified opinion on both years. Its other-matter paragraph says, in short:\n\n- our report dated **March 8**\n- expressed a **qualified** opinion on the Year 1 statements\n- because equipment was stated at **appraised value**, which departs from GAAP;\n- Panda has restated Year 1, and our present opinion **is different** from the one we expressed.\n\nA separate emphasis-of-matter paragraph covers the restatement.",
+          "text": "In a report dated March 8, the auditor of Panda Industries, a private company, qualified its opinion on the Year 1 statements. Panda had carried equipment at an appraised value $400,000 above its depreciated cost. During Year 2, Panda restates Year 1 to depreciated cost.\n\nThe Year 2 report gives an unmodified opinion on both years. Its other-matter paragraph has the four facts:\n\n1. **Date:** our report dated March 8.\n2. **Type:** it expressed a qualified opinion on the Year 1 statements.\n3. **Reasons:** equipment was carried at appraised value, which departs from GAAP.\n4. **Difference:** Panda has restated Year 1, and our present opinion on it differs from the one we expressed before.\n\nA separate emphasis-of-matter paragraph refers to the note on the restatement.\n\n**Change one fact.** Panda leaves the equipment at appraised value. The auditor's opinion on Year 1 is still qualified, the same as before, so no paragraph about a changed opinion is needed. Year 2 has the same problem, and that opinion is qualified as well.",
           "followups": [
-            "What if Panda had left the equipment at appraised value?",
+            "What if a new firm had audited Year 2?",
             "Can an updated opinion be worse than the original?",
-            "How does an issuer's report handle this?"
+            "For how long does the restatement paragraph appear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender may have a clause that was triggered by last year's qualification, and may still be charging a higher rate for it. If the auditor simply prints a clean opinion on both years, the lender sees a contradiction and has to guess whether last year's report was a mistake, or this one is.\n\nThe company deserves the explanation too, since it did the work of putting things right. And the auditor needs it. Two different opinions on the same year with no reason given look like a firm that gave in to its client.",
+          "text": "Two different opinions on the same year, from the same firm, look like a mistake or a favor unless someone explains them.\n\nSuppose the auditor of Kodiak Co. qualified its opinion on Year 1, because Kodiak left $900,000 of lease liabilities off its balance sheet. Kodiak's bank raised its interest rate as a result. In Year 2 Kodiak records the leases and restates Year 1. The auditor now gives a clean opinion on both years and says nothing about the earlier one.\n\nThe bank's officer has both reports on the desk. One says that the Year 1 statements were materially misstated. The other says that they are fairly presented. The officer cannot tell whether the statements changed or whether the auditor simply gave in. The bank keeps the higher rate while it asks questions, and Kodiak pays for months, although it did what was needed to put things right.\n\nFour facts in one paragraph would have answered every question. The paragraph also protects the auditor, since it shows that the opinion changed because the statements did, and not because the client asked.",
           "followups": [
             "What does it mean to \"update\" an opinion?",
-            "What if nothing about the prior year has changed?",
-            "When must the auditor prevent reliance on an old report?"
+            "Does the restatement get a paragraph of its own?",
+            "When must an auditor prevent reliance on an old report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.updated-opinion-differs.card-plain": 1,
-        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example": 1,
-        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters": 1
+        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-example": 2,
+        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-matters": 2,
+        "aud-comparative-statements-and-consistency.updated-opinion-differs.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "ed523adefef3",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The old firm is being asked to put its name on last year's report again, a year later. It has not been inside the company since. Before it signs, it wants to know whether anything has come out in the meantime.\n\nSo it does three quick things. It reads this year's statements, looking for news. It checks that last year's figures, as printed now, are still the ones it audited. And it asks the two parties who would know, management and the new auditor, to say in writing whether anything has turned up that affects last year.\n\nIt does not redo the audit.",
+          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Reissuing a report tells readers that the predecessor still stands behind it. The predecessor has not been inside the company since its own audit, so it has to find out whether anything has come to light in the meantime.\n\n1. **Read the current statements.** They may show an event, a new disclosure, or a correction that bears on the prior year.\n2. **Compare the prior-period figures.** The statements now presented should match the ones the predecessor audited. If a figure has changed, the predecessor needs to know why. A reclassification may be harmless, while a restatement is not.\n3. **Obtain two representation letters.** Management confirms whether its earlier representations still hold and whether anything has happened that affects the prior-period statements. The successor states whether its audit revealed anything that might materially affect them.\n\nBoth letters are needed because each writer knows different things. Management may leave something out, and the successor has just examined the accounts independently.\n\nThis is not a second audit. If the steps raise a concern, though, the predecessor has to look into it before deciding whether to reissue.\n\nTwo details appear on the exam. Management asks the predecessor to reissue, not the successor. And if the report is not reissued, these steps do not apply. The successor then covers the prior year with an other-matter paragraph. A question may also offer \"test subsequent transactions\" or \"review the successor's working papers\" as a required step. Neither is one of the three.",
           "followups": [
-            "Who asks the predecessor to reissue?",
-            "What does the successor's letter say?",
-            "What if the predecessor finds a problem?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example.v2",
-          "preset": "card-example",
-          "text": "Bear Co., a private company, changed auditors after Year 1 and asks its old firm to reissue the Year 1 report.\n\nThe old firm compares the Year 1 figures now shown with those it audited. Receivables dropped from $4,200,000 to $3,900,000 because $300,000 of employee loans was reclassified, as a note explains. After getting representation letters from management and the new auditor, it reissues.",
-          "followups": [
-            "What if the new auditor's letter had mentioned an error?",
-            "What happens if the old firm won't reissue?",
-            "Does the new auditor's opinion cover Year 1?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A report handed out again is a report people rely on again. If the old firm mails a copy without asking, and the new auditor had found in May that Year 1 inventory was overstated by $2,000,000, the bank gets a fresh signature on statements that two parties already knew were wrong.\n\nThe old firm would be the last to learn and among the first to be sued. The three steps are cheap: some reading, a comparison, and two letters. They exist because the predecessor has been away and has no other way to know what happened after it left.",
-          "followups": [
+            "What does the successor write if there is no reissue?",
             "What if the prior-year statements were restated?",
-            "Why a letter from the successor as well as management?",
-            "What does the successor do if there is no reissue?"
+            "Does the successor's opinion cover the prior year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example.v3",
+          "preset": "card-example",
+          "text": "Bear Co., a private company, changed auditors after Year 1. Its management asks the old firm to reissue the Year 1 report for the Year 2 package. The old firm takes three steps:\n\n1. **Read.** It goes through the Year 2 statements and finds no event that casts doubt on Year 1.\n2. **Compare.** Year 1 receivables now read $3,900,000. The audited figure was $4,200,000. A note explains that $300,000 of employee loans was moved to other assets: $4,200,000 - $300,000 = $3,900,000. Total assets and income are the same.\n3. **Obtain letters.** Management and the new auditor each report nothing that affects Year 1.\n\nThe old firm reissues its report.\n\n**Change one fact.** The new auditor's letter says that $300,000 of Year 1 sales had not been shipped until Year 2. Now the difference is a possible misstatement, not a change of caption. The old firm investigates, and it does not reissue its report on the original figures while the question is open.",
+          "followups": [
+            "What if Bear restates Year 1 for the unshipped sales?",
+            "Who would tell the old firm about such a problem?",
+            "Must the old firm agree to reissue its report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A report that is handed out again is relied on again, by people who will assume that the firm has checked that it still holds. Without the three steps, the firm would be guessing.\n\nSuppose Polar Inc.'s former auditor receives a polite request and mails a copy of last year's report the same day. In May the new auditor had found that Year 1 inventory was overstated by $2,000,000. Management knew it too and had not yet corrected it. Nobody told the old firm, because the old firm did not ask.\n\nThe bank receives a package with a clean report on Year 1. Income for that year was $2,000,000 too high along with the inventory, so Polar looks stronger than it was, and the bank lends. When Polar defaults, the bank asks how a firm could put its name on figures that two parties already knew were wrong.\n\nA letter from the new auditor would have brought the problem to light before anything was mailed. So would a simple comparison, if the figures had been changed. The steps take a few hours. They protect the reader first, and they protect a firm that is being asked to vouch for a company it no longer visits.",
+          "followups": [
+            "What does the successor's letter have to state?",
+            "How does a successor handle doubts about the prior year?",
+            "When is the predecessor named in the successor's report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-plain": 1,
-        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example": 2,
-        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-matters": 1
+        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-example": 3,
+        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-matters": 2,
+        "aud-comparative-statements-and-consistency.predecessor-steps-before-reissuing.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "8c0312c441f8",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Last year's column is on the page, but the report that goes with it isn't. The new auditor did not check those figures and will not pretend that it did. So it tells the reader where to place their trust: someone else audited that year, on this date, and this is what they said.\n\n\"What they said\" has to be complete. If the other firm's opinion had an \"except for,\" or drew attention to something, the reader needs to know, or a bad report would turn into a neutral line about \"other auditors.\"",
+          "id": "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Last year's figures are on the page, but the report that goes with them is not. The successor did not audit those figures, so its paragraph tells the reader who took responsibility for them and what that auditor concluded.\n\n- **Another auditor audited the prior period.** This makes clear that the successor's own opinion covers the current year only.\n- **The date of the report.** A reader can use it to find the report.\n- **The type of opinion, with the reasons if it was modified.** A qualified or adverse opinion must not shrink to a neutral remark about \"other auditors\".\n- **The nature of any extra paragraph.** If the predecessor drew attention to a matter, such as doubt about going concern, the reader should know that too.\n\n**What is left out.** The successor normally does not name the predecessor. The exception is a predecessor whose practice was acquired by, or merged with, the successor's.\n\n**If the prior year was restated since,** the paragraph says that the predecessor reported on the statements before the restatement. Otherwise readers would connect the old report with figures it never covered.\n\nIt is an other-matter paragraph because another firm's audit is not something that the financial statements present or disclose.\n\nEasy exam errors are to omit the reasons for a modified opinion, to name the predecessor, or to say that the successor is responsible for both years. If the predecessor does reissue its report, this paragraph is not needed.",
           "followups": [
-            "Does the paragraph name the other firm?",
-            "What if last year's statements have been restated?",
-            "Does the current opinion cover the prior year?"
+            "What must a predecessor do before reissuing its report?",
+            "Can the successor audit the restatement adjustments?",
+            "What if the prior year was reviewed, not audited?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co., a private company, was audited last year by another firm, which qualified its opinion because Koala left out a required lease disclosure. The report is not being reissued. The new auditor writes, under **Other Matter**:\n\n\"The financial statements of Koala Co. as of and for the year ended December 31, Year 1, were audited by **other auditors**, whose report **dated April 5, Year 2**, expressed a **qualified opinion** on those statements **because** the Company omitted a disclosure about its leases that generally accepted accounting principles require.\"\n\nIt does not name the other firm. A draft that ended after \"expressed an opinion\" would have hidden the most important fact.",
+          "text": "Koala Co., a private company, changed auditors after Year 1. The old firm had qualified its opinion because Koala left out a required lease disclosure, and its report is not being reissued. Under the heading \"Other Matter\", the new auditor writes:\n\n\"The financial statements of Koala Co. as of and for the year ended December 31, Year 1, were audited by other auditors, whose report dated April 5, Year 2, expressed a qualified opinion on those statements because the Company omitted a disclosure about its leases that generally accepted accounting principles require.\"\n\nThe required facts are there: other auditors, April 5, a qualified opinion, and the reason. The old firm is not named. A draft that ended after \"expressed an opinion\" would have hidden the most important fact.\n\n**Change one fact.** The old opinion was unmodified, but its report had an emphasis-of-matter paragraph about a lawsuit. There are no reasons to give for the opinion. The paragraph states that it was unmodified and also describes the nature of the paragraph about the lawsuit.",
           "followups": [
-            "When may the predecessor be named?",
-            "How would this read if the opinion had been unmodified?",
-            "Does last year's qualification affect this year's opinion?"
+            "When may the old firm be named?",
+            "Does last year's qualification affect this year's opinion?",
+            "What changes if Koala has restated Year 1?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-matters.v2",
           "preset": "card-matters",
-          "text": "Say nothing, and the reader assumes that the firm on the letterhead stands behind both columns. If last year's figures prove wrong, the new firm is asked about work it never did, and the lender finds that the assurance it counted on came from a stranger.\n\nSay too little, and the client gets a gift. A company with a qualified report could change auditors and watch the qualification disappear from its package. A bank comparing the two years would never know that the earlier column carried a warning.",
+          "text": "A reader who sees two years and one auditor's name will assume that the firm stands behind both. The paragraph corrects that, and it keeps bad news about the prior year from disappearing.\n\nSuppose Grizzly Inc. received a qualified opinion on Year 1 because it would not write down $1,500,000 of old inventory. It hires a new firm for Year 2. The new report says only that Year 1 was \"audited by other auditors\".\n\nA supplier reads it and sees Year 1 equity of $6,000,000, which should have been $4,500,000. Nothing on the page says that the figure was disputed. The supplier extends $800,000 of credit. By changing auditors, Grizzly has rubbed out its own qualified opinion.\n\nIf the new firm had said nothing at all, the supplier would have gone further wrong. It would have believed that the new firm had audited Year 1 and accepted the inventory. When the write-down finally comes, the new firm is asked about work that it never did.\n\nStating who audited the year, when, and with what result costs one sentence, and it leaves each firm answering for its own opinion.",
           "followups": [
-            "What is needed if the predecessor does reissue?",
-            "Why isn't this an emphasis-of-matter paragraph?",
-            "What if the prior year was only reviewed?"
+            "Why is this not an emphasis-of-matter paragraph?",
+            "What if the write-down is still missing in Year 2?",
+            "Who asks a predecessor to reissue its report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-plain": 1,
-        "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-example": 1,
-        "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-matters": 1
+        "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-example": 2,
+        "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-matters": 2,
+        "aud-comparative-statements-and-consistency.predecessor-report-not-reissued.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "f35f1a848f59",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The new auditor doubts a year that another firm audited. It does not declare that year wrong on its own, since the old firm may know something it does not.\n\nInstead, it asks management to tell the old firm and bring all three together. If management refuses, that is a warning sign, and the new auditor considers the effect and whether to stay.",
+          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The predecessor's report is still in use, so the firm that issued it has to be told that it may be wrong. The successor works through management because management holds the relationship with both firms and is responsible for the statements.\n\n**Why not decide alone?** The successor has seen a sign of trouble, but the predecessor may have evidence that explains it. A meeting of all three brings the facts together. The successor also gives the predecessor any information it may need to decide whether its report can still be relied on.\n\n**What can come out of the meeting.** The three may agree that nothing is wrong. Or they may agree that the prior period is misstated, in which case management restates it.\n\n**If it goes badly.** Management may refuse to tell the predecessor, or the successor may not be satisfied with the result. The successor then considers two things:\n\n- the implications for the current audit, including the opening balances and what the refusal says about management's integrity\n- whether to withdraw from the engagement\n\nIt may also consult legal counsel.\n\nOn the exam, be careful with choices in which the successor contacts the predecessor on its own, notifies the prior-year users directly, or restates the figures itself. The first step is a request to management. Do not confuse this with the inquiries a successor makes *before* it accepts a new client. Those come earlier and serve a different purpose.",
           "followups": [
-            "What does the successor give the predecessor?",
-            "Can the successor audit the correction?",
-            "When should the successor call a lawyer?"
+            "How does the successor report on a restated prior year?",
+            "Can the successor audit the restatement adjustments?",
+            "How do misstated opening balances affect the current opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-example.v2",
           "preset": "card-example",
-          "text": "In its first audit of Cub Co., a new firm finds $500,000 of customer deposits that last year's statements reported as revenue. The other firm's report on them was unmodified.\n\nThe new auditor shows the CEO the contracts and asks Cub to **inform the predecessor** and set up a meeting of all three. Cub agrees. The predecessor looks at the contracts, accepts that revenue was overstated, and Cub restates the year.\n\nSuppose instead that the CEO says, \"Let's not stir that up.\" The new auditor would weigh what the refusal says about management's honesty, what it does to this year's opening balances, and whether to **withdraw**, probably with legal advice.",
+          "text": "In its first audit of Kodiak Co., a private company, a new firm finds that $500,000 of customer deposits was reported as revenue last year. The other firm had given an unmodified opinion.\n\n1. **Go to management.** The new auditor shows the CEO the contracts and asks Kodiak to inform the predecessor and arrange a meeting of all three.\n2. **Share the evidence.** At the meeting, the predecessor receives copies of the contracts, so it can judge whether its report still holds.\n3. **Resolve it.** All agree that Year 1 revenue was overstated by $500,000. Kodiak restates Year 1, and its opening liabilities for Year 2 rise by $500,000.\n\n**Change one fact.** The CEO says, \"Let's not stir that up,\" and will not contact the old firm. The new auditor weighs what the refusal says about management's integrity and what it does to the Year 2 audit. It considers withdrawing and talks to a lawyer first. It does not simply correct the opening balance and move on.",
           "followups": [
-            "Which paragraphs does the current report then need?",
-            "Does the predecessor reissue its report afterward?",
+            "Which paragraphs would the Year 2 report need?",
+            "Does the predecessor have to reissue its report afterward?",
             "What if the three parties cannot agree?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-matters.v2",
           "preset": "card-matters",
-          "text": "The old statements are still being used. A bank may have made a loan on them, and the predecessor's report is telling it that all is well. The predecessor cannot warn anyone about something it has not heard of.\n\nIf the new auditor quietly adjusts the opening balances and moves on, the bank keeps relying on a report that at least two parties know is doubtful. This year's income may be wrong too, since last year's error often runs through it. And if the client refused to make the call, the firm has shrugged off a strong hint about whom it is working for.",
+          "text": "The old statements did not stop working when the new auditor arrived. Banks and owners are still making decisions with them, and only the predecessor can withdraw or defend its report.\n\nSuppose a new auditor finds that Panda Industries left $750,000 of supplier invoices out of Year 1. It adjusts the opening balances in its own working papers, says nothing to anyone, and gets on with Year 2.\n\nThe bank that lent on the Year 1 statements still holds a clean report on them. It renews a $3,000,000 loan in June. At that time two parties, management and the new auditor, know that liabilities were understated by $750,000. The predecessor, which could have warned the bank that its report should not be relied on, has not been told.\n\nYear 2 is affected too. When those invoices are paid in Year 2 and charged to expense, income for that year is $750,000 too low, and the comparison between the years is wrong at both ends.\n\nAsking management to make the call costs little. If management will not, the auditor has learned something about its client that it needs to know before it signs anything.",
           "followups": [
-            "What if the misstatement affects this year's opening balances?",
-            "How does the predecessor prevent further reliance?",
-            "Is this different from talks before accepting the client?"
+            "How does an auditor prevent reliance on an earlier report?",
+            "What does the successor give the predecessor?",
+            "What if the predecessor disagrees that anything is wrong?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-plain": 2,
-        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-example": 1,
-        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-matters": 1
+        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-example": 2,
+        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-matters": 2,
+        "aud-comparative-statements-and-consistency.successor-finds-prior-misstatement.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "3de2ba40b2c3",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Both columns look the same on paper, but different amounts of checking went into them. The auditor's job is to say how much.\n\nIn a review, a CPA asked questions and looked at whether the numbers made sense. That is something, but much less than an audit, so the paragraph says \"substantially less in scope.\" In a compilation, a CPA helped to put the figures into the form of statements and checked nothing, so the paragraph says \"no assurance.\"\n\nThe wording differs because the two services do. Neither column was audited, and the opinion stops at the current year.",
+          "id": "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two columns look alike, but only one was audited. The other-matter paragraph tells the reader how much checking stands behind the other.\n\n**Review.** An accountant made inquiries and applied analytical procedures. That gives limited assurance, much less than an audit gives, so the paragraph says that a review is substantially less in scope and does not result in an opinion.\n\n**Compilation.** An accountant helped management put its information into the form of financial statements and did not verify it. The paragraph says that the accountant did not provide any assurance.\n\nThe rest of the paragraph is the same for both:\n\n- the level of service performed in the prior period\n- the date of that report\n- any material modifications noted in it\n\nThe wording is not interchangeable. \"Substantially less in scope than an audit\" suggests that some assurance was given, which is false for a compilation. \"No assurance\" understates a review.\n\nThe auditor's opinion covers the current period only, whichever service came before. The auditor still has to deal with the prior year in one respect: opening balances. They feed into the current year's income and cash flows, so the auditor needs evidence about them, and a review or a compilation gives it little.\n\nOn the exam, expect the two sentences to be swapped, or a choice that has the auditor disclaim an opinion on the prior year. The standard answer is the other-matter paragraph.",
           "followups": [
-            "What else must the paragraph include?",
-            "What if the prior-year report noted a modification?",
-            "Do opening balances still have to be tested?"
+            "What if opening balances cannot be verified?",
+            "What if another firm had audited the prior year?",
+            "Why is this an other-matter paragraph?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc., a private company, needs its first audit for Year 2, because its bank now asks for one. Its accountant **compiled** the Year 1 statements in a report dated March 20.\n\nThe audit report gives an opinion on Year 2 only. Its other-matter paragraph says that the Year 1 statements were compiled, gives the March 20 date, mentions any material modifications noted in that report, and says that the accountant did not provide any assurance on them.\n\nA draft had borrowed the sentence \"substantially less in scope than an audit.\" That belongs to a **review**. Used here, it suggests that some assurance was given in Year 1, when there was none.",
+          "text": "Grizzly Inc., a private company, has its first audit for Year 2, because its bank now asks for one. Its accountant compiled the Year 1 statements, in a report dated March 20.\n\nThe audit report gives an opinion on Year 2 only. Its other-matter paragraph covers:\n\n1. **The service.** The Year 1 statements were compiled.\n2. **The date.** The report on them was dated March 20.\n3. **Modifications.** That report noted a departure from GAAP, that Grizzly had recorded no depreciation, so the paragraph says so.\n4. **The assurance.** The accountant did not provide any assurance on the statements.\n\nA draft had used the sentence \"substantially less in scope than an audit\". That belongs to a review, and here it would suggest that some assurance had been given.\n\n**Change one fact.** The accountant had reviewed the Year 1 statements. The first three items keep their form, with \"reviewed\" in place of \"compiled\". The fourth now says that a review is substantially less in scope than an audit and does not result in an opinion.",
           "followups": [
-            "How would the paragraph read for a review?",
-            "Must Year 2's opening balances still be tested?",
-            "Why is it an other-matter paragraph?"
+            "Must the Year 2 opening balances still be tested?",
+            "What if the same firm had done the compilation?",
+            "What would the report say if Year 1 had been audited?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-matters.v2",
           "preset": "card-matters",
-          "text": "The bank asked for an audit because it wanted to rely on the numbers. It then looks at growth from Year 1 to Year 2, and half of that comparison has never been audited. If Year 1 sales were understated in a set nobody checked, growth looks stronger than it is, and the loan is priced on it.\n\nThe right sentence tells the bank how much weight Year 1 can bear: a little after a review, none after a compilation. Mix up the two, and the bank gives a compiled year credit for questions that no one asked.",
+          "text": "A bank that asks for audited statements wants figures it can rely on. It then compares two years, and half of that comparison has never been audited.\n\nSuppose Sloth Bear Co. shows sales of $4,000,000 in Year 1, which was compiled, and $5,000,000 in Year 2, which was audited. The report says nothing about Year 1. The bank computes growth of $1,000,000 ÷ $4,000,000 = 25% and prices a loan for a fast-growing business.\n\nThe Year 1 figure was wrong. Sloth Bear had left out $800,000 of sales from one shop, and the accountant who compiled the statements did not check. True sales were $4,800,000, and true growth was about 4%. The bank has lent too much at too low a rate.\n\nThe right sentence would have told the bank that nobody had given any assurance on Year 1, and it could have asked for more support before relying on the trend.\n\nThe wrong sentence would have helped almost as little as silence. \"Substantially less in scope than an audit\" would have led the bank to believe that someone had at least asked questions about the $4,000,000.",
           "followups": [
-            "What if the prior year had been audited instead?",
-            "Does the opinion mention the prior year at all?",
-            "How does this compare with a predecessor's audit?"
+            "What procedures does a review include?",
+            "Does the auditor's opinion mention the prior year at all?",
+            "How do opening balances affect a first audit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-plain": 1,
-        "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-example": 1,
-        "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-matters": 1
+        "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-example": 2,
+        "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-matters": 2,
+        "aud-comparative-statements-and-consistency.prior-year-reviewed-or-compiled.card-detail": 1
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "7e8c22a591a7",
       "answers": [
         {
-          "id": "aud-comparative-statements-and-consistency.opening-balance-problems.card-plain.v1",
-          "preset": "card-plain",
-          "text": "This year's income starts from last year's ending figures. Get opening inventory wrong, and this year's cost of goods sold is wrong too. But by December the shelves can be counted afresh, so the closing balance sheet can stand on its own.\n\nThat explains the first case. The auditor doesn't know whether the start was right, so it can't vouch for the year's income and cash flows, yet it can vouch for where things ended.\n\nIn the second case it does know, and the start was wrong. That is an ordinary misstatement, so the opinion is qualified or adverse and never a disclaimer.",
+          "id": "aud-comparative-statements-and-consistency.opening-balance-problems.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two cases differ in what the auditor knows. In the first, it cannot tell whether the opening balances are right. In the second, it knows that they are wrong.\n\n**Cannot be verified.** This is a lack of evidence, or scope limitation. Opening balances flow into the current year. Opening inventory, for example, becomes part of cost of goods sold, so the auditor cannot vouch for income, and cash flows from operations are affected as well. The result is a qualified opinion or a disclaimer on those statements, depending on whether the possible effect is pervasive.\n\nThe ending balance sheet is different. The auditor can count the year-end inventory and confirm the year-end receivables, so that statement can stand on its own. One report can therefore give an unmodified opinion on the balance sheet and a disclaimer on the results.\n\n**Misstated and not corrected.** This is a departure from GAAP that materially affects the current period. The opinion is qualified if the effect is material but not pervasive, and adverse if it is pervasive. A disclaimer would be wrong, because the auditor has its evidence.\n\nIf the balances are supported, there is no effect on the report. The auditor's usual sources are the predecessor's working papers and current-year procedures, such as checking that opening receivables were collected.\n\nOn the exam, first decide between \"does not know\" and \"knows it is wrong\". That choice removes half of the answers. Then ask how pervasive the effect is.",
           "followups": [
-            "How can an auditor test opening balances?",
-            "Can one report carry two different opinions?",
-            "What if the predecessor's working papers are available?"
+            "Does a predecessor's qualified opinion carry forward?",
+            "When does a successor contact the predecessor about a misstatement?",
+            "What if management corrects the opening balances?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.opening-balance-problems.card-example.v1",
+          "id": "aud-comparative-statements-and-consistency.opening-balance-problems.card-example.v2",
           "preset": "card-example",
-          "text": "Two private companies get new auditors in Year 2.\n\n**Kodiak Co.** never counted its inventory at the end of Year 1, and the records can't be tested. Year 2's count goes well. The auditor gives an **unmodified** opinion on the December 31, Year 2, balance sheet and **disclaims** an opinion on income and cash flows, since opening inventory feeds directly into both and is very large for Kodiak.\n\n**Panda Industries** did count, but priced its opening stock $700,000 too high. That overstates Year 2 cost of goods sold and understates income. Panda won't correct it. The amount is material but confined to a few accounts: a **qualified** opinion.",
+          "text": "Two private companies have new auditors in Year 2.\n\n1. **Kodiak Co.** never counted its inventory at the end of Year 1, and its records cannot be tested. Opening inventory is very large for Kodiak and feeds into cost of goods sold. The Year 2 count goes well. The auditor gives an unmodified opinion on the December 31, Year 2, balance sheet and disclaims an opinion on income and cash flows.\n2. **Panda Industries** counted its opening inventory but priced it $700,000 too high. Year 2 cost of goods sold is overstated by $700,000, and income before tax is understated by the same amount. Panda will not correct it. The error is material and confined to a few lines, so the opinion is qualified.\n\n**Change one fact.** Kodiak's new auditor finds reliable shipping and purchase records and uses them to work back from the Year 2 count to the opening quantity. The opening balance is now supported. The auditor can give an unmodified opinion on all of the statements.",
           "followups": [
-            "When would Kodiak get a qualified opinion instead?",
             "What if Panda's error were pervasive?",
-            "Will Kodiak's Year 3 report be affected?"
+            "Will Kodiak's Year 3 report be affected by the disclaimer?",
+            "Could the predecessor's working papers help Kodiak's auditor?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.opening-balance-problems.card-matters.v1",
+          "id": "aud-comparative-statements-and-consistency.opening-balance-problems.card-matters.v2",
           "preset": "card-matters",
-          "text": "A buyer pays for income, and income runs from one balance sheet to the next. If a new auditor checks only the closing one and signs off on everything, opening inventory that was $1,000,000 too low makes the year look $1,000,000 better. The buyer pays several times that for profit that never existed.\n\nRefusing any opinion at all would be a waste the other way. The closing balance sheet was properly audited, and a lender that cares about collateral can use it. Splitting the opinion lets each reader rely on what was checked and stay away from what wasn't.",
+          "text": "A year's income runs from one balance sheet to the next, so an error at the start changes the result even when the end is perfect.\n\nSuppose the new auditor of Polar Inc. tests the closing balances carefully and never looks at the opening ones. Opening inventory was $1,000,000 too low, because a warehouse had been missed in last year's count. Cost of goods sold for the year is therefore $1,000,000 too low, and income before tax is $1,000,000 too high.\n\nA buyer reads a clean opinion on all of the statements and pays six times income: 6 × $1,000,000 = $6,000,000 for profit that belonged to an earlier year. The closing balance sheet was right all along. That is no comfort to someone who bought the income.\n\nRefusing any opinion at all would be a mistake of the other kind. If the auditor could not verify the opening inventory but did verify the closing one, a lender that cares about collateral can still use the balance sheet. An opinion that is split by statement tells each reader which figures were checked and which were not.",
           "followups": [
-            "What if opening balances are supported by evidence?",
-            "Does a predecessor's qualification carry forward?",
-            "Why aren't closing balances affected?"
+            "What evidence supports opening receivables?",
+            "How does the auditor check that policies were applied consistently?",
+            "What if the predecessor had audited the missed warehouse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.opening-balance-problems.card-plain": 1,
-        "aud-comparative-statements-and-consistency.opening-balance-problems.card-example": 1,
-        "aud-comparative-statements-and-consistency.opening-balance-problems.card-matters": 1
+        "aud-comparative-statements-and-consistency.opening-balance-problems.card-example": 2,
+        "aud-comparative-statements-and-consistency.opening-balance-problems.card-matters": 2,
+        "aud-comparative-statements-and-consistency.opening-balance-problems.card-detail": 1
       }
     }
   ]

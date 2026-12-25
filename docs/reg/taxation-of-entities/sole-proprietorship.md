@@ -96,7 +96,7 @@ Jamie deducts \$3,000 + \$2,000 + (50% × \$400) + \$1,500 = \$6,700 on Schedule
 
 #### Home office deduction {/* #home-office-deduction */}
 
-The table above allows a home office used regularly and exclusively for the business. The space must also be the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it, or a place where the owner regularly meets clients. The owner then chooses between two methods each year.
+The table above allows a home office used regularly and exclusively for the business. The space must also be one of three kinds of place: the owner's principal place of business, which includes a room where the owner does the business's administrative and management work if there is no other fixed location for it; a place where the owner regularly meets clients; or a separate structure, such as a detached studio, used in connection with the business. The owner then chooses between two methods each year.
 
 The **simplified method** allows \$5 per square foot of office space, up to 300 square feet, for a maximum of \$1,500. It replaces the actual expenses of the home, including depreciation, so an owner who itemizes deducts all of the mortgage interest and real estate taxes on Schedule A.
 

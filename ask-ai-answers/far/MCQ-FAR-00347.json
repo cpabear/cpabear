@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00347.mcq-steps.v1",
+      "id": "MCQ-FAR-00347.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Legal services.** Performed in December, Year 1: accrue $8,000.\n2. **Electricity.** The $6,000 bill covers two months of equal use. December's share: $6,000 × 1/2 = $3,000. Accrue $3,000.\n3. **Purchase order.** Supplies not yet delivered: a commitment, not a liability. Accrue $0.\n4. **Maintenance.** Not yet performed: a plan, not an obligation. Accrue $0.\n5. **Add.** $8,000 + $3,000 = $11,000.\n\nThe answer is $11,000. On the exam, ask of each item whether Polar has already received the service or goods. The arrival of a bill, an order, or a board vote does not decide it.",
+      "text": "1. **The test.** Polar owes for goods and services once it has received them, whether or not a bill has arrived. Ask of each item what Polar had received by December 31.\n2. **Legal services.** The work was done in December, so accrue all $8,000. The January bill only asks for payment.\n3. **Electricity.** The bill covers two months of equal use, and only December's was used in Year 1: $6,000 × 1/2 = $3,000.\n4. **Purchase order.** The supplies arrive in January, so Polar has received nothing. The order is a commitment, not a liability: $0.\n5. **Maintenance.** Board approval is a plan, and no work has been done: $0.\n6. **Accrued liabilities.** $8,000 + $3,000 = **$11,000**.\n\nThe most common slip is to accrue the whole electricity bill, which gives $14,000 and puts January's use in Year 1. Adding the purchase order gives $15,000, and adding the maintenance gives $20,000.",
       "followups": [
         "What if the electricity bill covered November and December?",
         "What if the supplies arrived on December 30?",
         "What if the maintenance were done in December but unbilled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00347.mcq-explain-choices": 1,
     "MCQ-FAR-00347.mcq-concept": 1,
-    "MCQ-FAR-00347.mcq-steps": 1
+    "MCQ-FAR-00347.mcq-steps": 2
   }
 }

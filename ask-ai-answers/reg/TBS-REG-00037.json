@@ -3,45 +3,45 @@
   "hash": "566453a7c18e",
   "answers": [
     {
-      "id": "TBS-REG-00037.tbs-concept.v1",
+      "id": "TBS-REG-00037.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Schedule M-1 starts with book net income and adjusts it to taxable income before the NOL and special deductions.\n\n- **Add back.** Federal income tax expense, net capital losses, and book expenses the return does not deduct.\n- **Add.** Income taxable now but not yet on the books, such as prepaid rent.\n- **Subtract.** Book income that is not taxable, and return deductions not yet charged on the books.\n- **Temporary items.** The direction depends on whether book or tax is larger this year, as with depreciation.\n- **Special deductions.** The dividends-received deduction comes after line 28, outside the schedule.\n\nSo test each of Tamsin Ridge's items against what the return allows. See [Schedule M-1 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format).",
+      "text": "Schedule M-1 explains why the profit on a corporation's books differs from the income on its return. It starts with net income per books, adds and subtracts the differences, and ends at line 28 of Form 1120, taxable income before the NOL deduction and special deductions. An item belongs on the schedule only if the books and the return treat it differently above that line.\n\n- **Added.** Expenses the books deducted but the return does not, and income the return reports before the books do. Federal income tax is always added, because net income is measured after it and no federal return deducts it.\n- **Subtracted.** Book income that is not taxable, and deductions the return takes beyond what the books charged.\n- **Timing sets the direction.** Depreciation, reserves for bad debts, and warranties can go either way. Compare the book expense with the tax deduction for this year. The return deducts bad debts when specific accounts are written off, and warranties when claims are paid.\n- **Corporate limits.** A corporation deducts capital losses only against capital gains. Business meals are generally half deductible, and entertainment is not deductible at all. Fines paid to a government, and premiums on policies that pay the company, are not deductible.\n- **Advance payments.** Rent received early is taxed when received. The one-year deferral for goods and services does not cover it.\n\nA draft can go wrong by leaving an item out, by putting it on the wrong side, or by listing something that is no difference at all. For Tamsin Ridge, test each account for all three, including the lines that show zero. See [Schedule M-1 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format).",
       "followups": [
-        "How do permanent and temporary differences differ?",
-        "When must a corporation file Schedule M-3?",
-        "Why is federal income tax added back?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-REG-00037.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Federal tax (C2 of the first table).** The Income Statement shows current and deferred expense, and both are added back: $140,805 + $3,465 = $144,270.\n2. **Capital losses (C3).** The net loss of $18,000 - $7,000 = $11,000 cannot be deducted by a corporation, so add it.\n3. **Prepaid rent (C4).** The $24,000 received in December is taxable now but not yet book income. Enter $24,000.\n4. **Depreciation (C5, C9).** Tax depreciation is larger, so enter 0 on line 5a and $210,000 - $142,000 = $68,000 on line 8.\n5. **Meals and entertainment (C6).** Customer meals are only half deductible, and entertainment such as the golf outing is not deductible at all. Add back $9,000 + $6,500 = $15,500.\n6. **Other expenses (C7).** Add the fine, $7,500, and the life insurance premiums, $4,800, because neither is deductible. The return deducts only actual write-offs and claims paid. So also add the extra bad debt expense, $31,000 - $19,000 = $12,000, and the extra warranty expense, $26,000 - $21,500 = $4,500. The total is $28,800. Leave out state income tax, because the return deducts it.\n7. **Line 7 (C8).** Only tax-exempt interest, $9,600, belongs, since the dividends are taxable.\n8. **Line 10 (C10).** Add book income and lines 2 through 5: $550,530 + $144,270 + $11,000 + $24,000 + $15,500 + $28,800 = $774,100. Subtract lines 7 and 8: $774,100 - $9,600 - $68,000 = $696,500.\n9. **Dividends-received deduction (B2 of the second table).** It is a special deduction, so choose deducted after line 28.",
-      "followups": [
-        "Which of these differences will never reverse?",
-        "What happens to the net capital loss later?",
-        "What if book depreciation were larger than tax depreciation?"
+        "When must a corporation file Schedule M-3 instead?",
+        "Which differences create deferred taxes?",
+        "How do stock options create book-tax differences?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00037.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Income Statement.** Start from net income, and take each book amount from here. Note that federal tax expense has two parts. Check every expense and income line for a possible tax difference.\n\n**Controller's Notes on Book-Tax Items.** These give the tax side. Use the notes on rent, investments, depreciation, write-offs, warranty claims, and life insurance for their M-1 lines, and the ownership note for the dividend deduction. Total assets and gross receipts change no line amount here.\n\n**Draft Schedule M-1.** Treat each draft amount as unverified. Check it against the other two exhibits, including lines that show zero and the items listed under line 5.",
+      "id": "TBS-REG-00037.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "The first table:\n\n1. **Federal income tax (C2).** The income statement deducts current and deferred tax, and both reduced net income: $140,805 + $3,465 = **$144,270**. The draft added back only the current part.\n2. **Capital losses (C3).** Note 4 gives an $18,000 loss and a $7,000 gain. A corporation cannot deduct the net loss this year: $18,000 - $7,000 = **$11,000**.\n3. **Income not on the books (C4).** Note 3 says that $24,000 of 2027 rent arrived on December 20 and was recorded as a liability. Rent is taxed when received, even for an accrual-method company: **$24,000**.\n4. **Depreciation (C5).** This line is for book depreciation above tax depreciation. Tax ($210,000) is the larger here, so enter **0**. The draft had the right difference on the wrong side.\n5. **Travel and entertainment (C6).** Add back half the meals, $18,000 × 50% = $9,000, and all of the golf outing, which is entertainment: $9,000 + $6,500 = **$15,500**.\n6. **Other line 5 items (C7).**\n   - Fine: $7,500\n   - Officers' life insurance, since the company is the beneficiary: $4,800\n   - Bad debts beyond write-offs: $31,000 - $19,000 = $12,000\n   - Warranty expense beyond claims paid: $26,000 - $21,500 = $4,500\n\n   The total is **$28,800**. The draft's $38,000 of state income tax comes out, because the return deducts it as the books do.\n7. **Income not on the return (C8).** Only the municipal bond interest is untaxed: **$9,600**.\n8. **Deductions not on the books (C9).** This is where the extra depreciation goes: $210,000 - $142,000 = **$68,000**.\n9. **Line 10 (C10).** Additions: $550,530 + $144,270 + $11,000 + $24,000 + $15,500 + $28,800 = $774,100. Subtractions: $9,600 + $68,000 = $77,600. Line 10 is $774,100 - $77,600 = **$696,500**.\n\nThe second table:\n\n10. **Dividends-received deduction (B2).** Choose **Deducted after line 28 of Form 1120, as a special deduction**. The dividends are income on the books and on the return, so there is no difference for Schedule M-1. The 65% rate fits a 25% owner.\n\nAs a check, 21% × ($696,500 - $26,000) = $140,805, the current tax on the books.",
       "followups": [
-        "Where does prepaid rent go on Schedule M-1?",
-        "How is a bad debt reserve treated for tax?",
-        "What does line 28 of Form 1120 show?"
+        "Which of these differences will reverse in later years?",
+        "Where can the $11,000 capital loss be used?",
+        "What if the tenant had paid for services, not rent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-REG-00037.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Income Statement.** This gives the book side of every line.\n\n- **Net income and the two federal tax lines.** The schedule starts from net income, so ask how much federal tax was deducted to reach it.\n- **Income lines.** For dividends, bond interest, and rent, ask whether each is taxable, and whether any taxable amount is missing.\n- **Expense lines.** Pick out depreciation, bad debts, warranties, meals, the golf outing, the fine, the insurance, and state income tax. Ask of each whether the return deducts all, part, or none of it. Sales, cost of goods sold, wages, interest, and other operating expenses change no answer.\n\n**Controller's Notes on Book-Tax Items.** This gives the tax side.\n\n- **Note 2.** The ownership percentage is for the second table.\n- **Note 3.** Look at when the rent was received, the period it covers, and how it was recorded.\n- **Note 4.** Net the two sales, then ask what a corporation may do with the result.\n- **Notes 5, 6, and 7.** Each gives a tax figure to compare with a book expense. Which is larger decides the direction.\n- **Note 8.** The beneficiary decides how the premiums are treated.\n- **Notes 1 and 9.** Total assets explain why this is Schedule M-1 and not M-3. Gross receipts rule out a limit on interest, and there are no contributions to adjust.\n\n**Draft Schedule M-1.** Treat every amount as a claim to test.\n\n- **Lines with a figure.** Ask whether the amount is complete, and whether the item is on the correct side.\n- **Lines with zero.** Ask what kind of item belongs there, and look for one in the notes.\n- **Lines 5 and 7.** They combine several items, so test each one by itself.\n- **Line 10.** Recompute it last.",
+      "followups": [
+        "How are equity method investments adjusted on Schedule M-1?",
+        "How is purchased goodwill treated on the return?",
+        "Why does interest on debt to carry municipal bonds matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00037.tbs-concept": 1,
-    "TBS-REG-00037.tbs-steps": 2,
-    "TBS-REG-00037.tbs-exhibits": 1
+    "TBS-REG-00037.tbs-concept": 2,
+    "TBS-REG-00037.tbs-steps": 3,
+    "TBS-REG-00037.tbs-exhibits": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00394.mcq-concept.v2",
+      "id": "MCQ-AUD-00394.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The direction of a physical check decides what it tests:\n\n| Direction | Finds | Assertion |\n|---|---|---|\n| Register to floor | Recorded assets that are gone | Existence |\n| Floor to register | Assets on hand but not recorded | Completeness |\n\nBudgets and capitalization policies control what goes onto the register, and disposal procedures control what comes off. When staff scrap equipment without telling accounting, the disposal procedure never starts.\n\nReconciling the register to the ledger does not help, because both still show the asset. Only a register-to-floor check finds it.\n\nSee [Controls Over Property and Equipment](/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment).",
+      "text": "This question tests the direction of a physical verification, and why a reconciliation cannot do its job.\n\nProperty and equipment transactions are few but large, so the process relies on authorization and periodic checks: a capital budget, a capitalization policy, a fixed asset register reconciled to the general ledger, written authorization for disposals, and physical verification. Each guards a different point. The budget and the policy control what goes onto the register. Disposal procedures control what comes off. But when plant staff scrap equipment without telling accounting, the disposal procedure never starts, and the asset stays on the register and keeps being depreciated.\n\nPhysical verification catches what the others miss, and its direction decides which assertion it tests:\n\n| Direction | Finds | Assertion |\n|---|---|---|\n| Register to floor | Assets recorded but gone (scrapped or stolen) | Existence |\n| Floor to register | Assets on hand but not recorded (often because their cost was expensed) | Completeness |\n\nThe reconciliation of the register to the general ledger finds neither, because the register and the ledger still agree with each other.\n\nAt Sloth Security, the risk is that the 2,400-item register includes items that no longer exist. So the control is to start from the register and trace items to the plant floor, done periodically by someone independent of the people who use the assets. The auditor's own existence procedures run in the same direction. See [Controls Over Property and Equipment](/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment).",
       "followups": [
         "How does tracing the other way test completeness?",
         "Why can't the reconciliation catch scrapped assets?",
         "How does a capitalization policy help the register?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00394.mcq-explain-choices": 1,
-    "MCQ-AUD-00394.mcq-concept": 2,
+    "MCQ-AUD-00394.mcq-concept": 3,
     "MCQ-AUD-00394.mcq-remember": 1
   }
 }

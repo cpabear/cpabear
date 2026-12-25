@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00097.mcq-concept.v2",
+      "id": "MCQ-TCP-00097.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The 0.9% Additional Medicare Tax threshold belongs to the return, not to each spouse. Joint filers add their Medicare wages and self-employment income and compare the total with $250,000. Wages use up the threshold first, and self-employment income is taxed to the extent it goes over.\n\nEmployers withhold on wages over $200,000 without knowing the spouse's income, so withholding can differ from the tax owed. The difference is settled with the return or through estimates.\n\nSee [The Facts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
+      "text": "This question tests how the Additional Medicare Tax works for a married couple filing jointly.\n\nThe idea: the 0.9% Additional Medicare Tax reaches high earners, but the threshold belongs to the return, not to each spouse. A couple's Medicare wages and self-employment income are pooled and compared with one $250,000 joint threshold. Wages fill the threshold first, and self-employment income is taxed to the extent it exceeds what is left.\n\n| Step | Lane and Sutton |\n|---|---:|\n| Lane's Medicare wages | $210,000 |\n| Sutton's net earnings from self-employment | 60,000 |\n| Combined | $270,000 |\n| Joint threshold | (250,000) |\n| Excess taxed at 0.9% | $20,000 |\n| Additional Medicare Tax | $180 |\n\nWithholding follows a different rule: an employer withholds 0.9% on an employee's wages over $200,000, knowing nothing about the spouse. Lane's employer withholds $90, half the couple's liability, and the rest is paid with the return or through estimates. The tax also counts in the estimated tax tests.\n\nSo the answer is $180. In the Bruins' case, Drew's $154,000 of Medicare wages and Kelly's $92,350 of self-employment earnings total $246,350, just under the threshold, so they owe none. See [The Facts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
       "followups": [
         "Why can the employer's withholding differ from the tax?",
         "How do wages reduce the threshold for self-employment income?",
         "What would a single filer with these amounts owe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00097.mcq-steps.v1",
+      "id": "MCQ-TCP-00097.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Combine the couple's income.** Medicare wages $210,000 + self-employment income $60,000 = $270,000.\n2. **Use the joint threshold.** $250,000 for a joint return, not $200,000.\n3. **Find the excess.** $270,000 - $250,000 = $20,000. Equivalently, wages leave $250,000 - $210,000 = $40,000 of threshold for Sutton's $60,000, and $20,000 is over it.\n4. **Apply the rate.** 0.9% × $20,000 = $180.\n5. **Set withholding aside.** Lane's employer withholds 0.9% × $10,000 = $90 on wages over $200,000; that is a payment toward the tax, not the liability.\n\nAnswer: $180.\n\nCheck the filing status before picking a threshold, and pool both spouses' income on a joint return.",
+      "text": "1. **Combined income.** On a joint return, the tax looks at the couple, not at each spouse, so add wages and self-employment income: $210,000 + $60,000 = $270,000. The $60,000 is already after the 92.35% adjustment, so use it as given.\n2. **Threshold.** For joint filers it is $250,000.\n3. **Excess.** $270,000 - $250,000 = $20,000. On the form, Lane's wages use up $210,000 of the threshold first, and the $20,000 comes out of Sutton's income.\n4. **Tax.** 0.9% × $20,000 = **$180**.\n5. **What stays out.** Lane's employer withholds 0.9% of wages over $200,000, or $90. That is a payment toward the $180, not the tax itself.\n\nThe most common slip is to answer with the withholding, $90. The employer uses $200,000 for everyone, because it cannot see the spouse's income. Using $200,000 for the couple gives $630.",
       "followups": [
         "How is the remaining $90 paid?",
         "What if Lane's wages were $260,000?",
-        "Does the 92.35% adjustment come before this test?"
+        "How much regular Medicare tax does Lane pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00097.mcq-explain-choices": 1,
-    "MCQ-TCP-00097.mcq-concept": 2,
-    "MCQ-TCP-00097.mcq-steps": 1
+    "MCQ-TCP-00097.mcq-concept": 3,
+    "MCQ-TCP-00097.mcq-steps": 2
   }
 }

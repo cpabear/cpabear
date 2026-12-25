@@ -3,16 +3,16 @@
   "hash": "bf19eb0c0357",
   "answers": [
     {
-      "id": "MCQ-BAR-01812.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01812.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $100,000; $3,000,000. A governmental fund reports only matured amounts. A proprietary fund reports its share of the net pension liability.\n\n**$0; $0.** This misses both: the general fund's matured $100,000 and the utility's share.\n\n**$0; $3,000,000.** This leaves out the general fund's $100,000. Contributions due December 15 and unpaid have matured.\n\n**$100,000; $3,000,000.** This is the answer. The utility's share is 15% of $90,000,000 - $70,000,000 = $20,000,000.\n\n**$17,000,000; $3,000,000.** This puts the governmental 85% share in the general fund. It appears only government-wide.",
+      "text": "The answer is $100,000; $3,000,000. Each kind of fund reports the pension liability its measurement focus allows: matured amounts in a governmental fund, the full share of the net pension liability in a proprietary fund.\n\n**$0; $0.** This reports the pension liability only in the government-wide statements. Two things are missing. The general fund's $100,000 of contributions due and unpaid has matured, so it is a fund liability. And a proprietary fund that participates in the plan reports its share of the net pension liability in its own statement of net position.\n\n**$0; $3,000,000.** This gets the water utility right but leaves out the general fund's $100,000. Contributions that were due on December 15 and are still unpaid at December 31 have matured and will be paid with current financial resources, so the fund reports them.\n\n**$100,000; $3,000,000.** This is the answer. The general fund reports the matured contributions. The water utility reports 15% of the $20,000,000 net pension liability ($90,000,000 - $70,000,000).\n\n**$17,000,000; $3,000,000.** This puts governmental activities' 85% share of the net pension liability in the general fund. A governmental fund reports only the portion that has matured. The $17,000,000 appears only in the government-wide statement of net position, under governmental activities.\n\nThe water utility's $3,000,000 appears twice: in its own statement of net position and in business-type activities government-wide.",
       "followups": [
         "How are pension expenditures measured in the general fund?",
         "What would a cost-sharing employer report instead?",
         "What if plan assets exceeded the total pension liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01812.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01812.mcq-steps.v1",
+      "id": "MCQ-BAR-01812.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the net pension liability.** $90,000,000 - $70,000,000 = $20,000,000.\n2. **Find the water utility's share.** $20,000,000 × 15% = $3,000,000, reported in its statement of net position.\n3. **Find the general fund's matured amount.** Contributions due December 15 and unpaid at year-end: $100,000.\n4. **Keep governmental activities' share out of the fund.** $20,000,000 × 85% = $17,000,000 goes only to the government-wide statement.\n\nThe answer is $100,000; $3,000,000. On the exam, ask which measurement focus each statement uses before placing a long-term liability.",
+      "text": "1. **Net pension liability.** With a qualifying trust, the plan's assets reduce what the county owes: $90,000,000 - $70,000,000 = $20,000,000.\n2. **General fund.** It reports current financial resources, so a pension becomes its liability only when it has matured. The contributions due December 15 were unpaid at year-end, which makes them matured: $100,000.\n3. **Water utility.** An enterprise fund uses the same focus as the government-wide statements, so it reports its full share of the long-term liability: $20,000,000 × 15% = $3,000,000. Its contributions are paid, so nothing more is added.\n4. **Governmental activities.** Their share, $20,000,000 × 85% = $17,000,000, appears in no fund. It is reported only government-wide.\n\nThe answer is **$100,000; $3,000,000**. The most common slip is to put the $17,000,000 in the general fund. Another is to go too far the other way and report $0 there, which misses the overdue contributions.",
       "followups": [
-        "How much do governmental activities report government-wide?",
+        "Why does a proprietary fund report long-term liabilities?",
         "What are the fund's pension expenditures if it paid $900,000?",
-        "What if the utility also owed unpaid contributions?"
+        "What if the plan's assets exceeded the total pension liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01812.mcq-explain-choices": 2,
+    "MCQ-BAR-01812.mcq-explain-choices": 3,
     "MCQ-BAR-01812.mcq-concept": 1,
-    "MCQ-BAR-01812.mcq-steps": 1
+    "MCQ-BAR-01812.mcq-steps": 2
   }
 }

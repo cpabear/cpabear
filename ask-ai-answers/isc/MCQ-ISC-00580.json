@@ -3,33 +3,33 @@
   "hash": "425364989dba",
   "answers": [
     {
-      "id": "MCQ-ISC-00580.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00580.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Legal counsel, who advises on notice duties and evidence. Whether and when notice is required, and how to preserve evidence for litigation, are legal questions.\n\n**Legal counsel.** This is the answer. Counsel should be involved early, since the GDPR's 72 hours run from awareness of the breach.\n\n**Communications.** It sends messages once notice is decided. It does not decide what the law requires.\n\n**Forensic specialists.** They preserve evidence as counsel directs but do not advise on legal duties.\n\n**Executive management.** Executives make business decisions and rely on counsel for legal advice.",
+      "text": "The answer is legal counsel, who advises on notice duties and evidence. Whether state laws and the GDPR require notice, by when, and how to preserve evidence for possible litigation are legal questions, and counsel's role covers all three.\n\n**Legal counsel.** This is the answer. Under a typical plan, legal counsel advises on notification duties, evidence preservation, and liability, often with outside counsel arranged in advance. Bringing counsel in early matters, because deadlines such as the GDPR's 72 hours start to run when the entity becomes aware of the breach.\n\n**Communications.** The communications team handles messages to customers, the media, and employees. Once counsel decides that notice is required, communications drafts and sends it. Whether a law requires notice at all, and by when, is not its call.\n\n**Forensic specialists.** Forensic firms collect and analyze technical evidence, and they preserve it as counsel directs. The commander's question about evidence is how it should be preserved for litigation, which is legal advice, not forensic work. Forensic specialists also do not advise on legal duties to notify.\n\n**Executive management.** Executives receive briefings and make major business decisions, such as shutting down a business system. They rely on counsel for legal advice rather than giving it.\n\nThe phrase \"before anyone contacts customers or regulators\" is the clue: the commander needs to know what the law requires before communications says anything.",
       "followups": [
         "Who decides whether to shut down a business system?",
         "Why arrange outside counsel before an incident occurs?",
         "When does human resources join the response team?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00580.mcq-concept.v2",
+      "id": "MCQ-ISC-00580.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A plan assigns roles before an incident:\n\n| Role | Responsibilities |\n|---|---|\n| Incident commander | Overall authority; decides on escalation and resources |\n| Response team lead | Directs the hands-on technical response |\n| Security and IT analysts | Investigate, contain, eradicate, and recover |\n| Legal counsel | Advises on notification duties, evidence preservation, and liability |\n| Communications | Handles messages to customers, the media, and employees |\n| Executive management | Receives briefings; makes major decisions |\n| Human resources | Joins when an insider is involved or discipline may follow |\n| Outside specialists | Forensic firms, outside counsel, notification services |\n\nOthers do part of the work, but whether breach laws require notice, by when, and how to preserve evidence are legal judgments.\n\nSo Kingfisher's commander asks legal counsel, at once, because the GDPR's 72 hours run from awareness of the breach.\n\nSee [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities).",
+      "text": "This question tests how a typical incident response plan divides the work among roles.\n\nA plan assigns roles in advance, so that during an incident no one wastes time deciding who handles what. The chapter's typical assignment:\n\n| Role | Responsibilities |\n|---|---|\n| Incident commander | Overall authority; decides on escalation and resources |\n| Response team lead | Directs the hands-on technical response |\n| Security and IT analysts | Investigate, contain, eradicate, and recover |\n| Legal counsel | Advises on notification duties, evidence preservation, and liability |\n| Communications | Handles messages to customers, the media, and employees |\n| Executive management | Receives briefings; makes major decisions |\n| Human resources | Joins when an insider is involved or discipline may follow |\n| Outside specialists | Forensic firms, outside counsel, notification services |\n\nThe roles that sound close to the commander's question each do part of the work but not the advising. Communications sends the messages once the content and timing are settled. Forensic specialists collect evidence and preserve it as counsel directs. Executives decide on the business response. The question whether state breach laws and the GDPR require notice, and by when, is a legal judgment, and so is how to preserve evidence for possible litigation.\n\nKingfisher's commander therefore turns to legal counsel. The timing matters: the GDPR's 72 hours run from when the controller becomes aware of the breach, so counsel's advice is needed at once, before any notice goes out. See [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities).",
       "followups": [
         "What does the incident commander decide during an incident?",
         "How long does Kingfisher have to notify under the GDPR?",
         "Who directs the analysts' hands-on technical work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00580.mcq-explain-choices": 2,
-    "MCQ-ISC-00580.mcq-concept": 2,
+    "MCQ-ISC-00580.mcq-explain-choices": 3,
+    "MCQ-ISC-00580.mcq-concept": 3,
     "MCQ-ISC-00580.mcq-remember": 1
   }
 }

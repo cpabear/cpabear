@@ -3,33 +3,33 @@
   "hash": "fe32a9d6ed3d",
   "answers": [
     {
-      "id": "MCQ-REG-00778.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00778.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is January 1, 2028. Tom owned stock earlier in 2027 and refused to consent, so the election counts for the next year.\n\n**January 1, 2027.** This counts only current owners. An owner who sold earlier in the year must also consent.\n\n**January 26, 2027.** A missing consent loses the whole year. An S election cannot start partway through.\n\n**February 20, 2027.** An election takes effect at the start of a tax year, not on the filing date.\n\n**January 1, 2028.** This is the answer. The filing was timely and Grizzly was eligible, but Tom's consent was required.",
+      "text": "The answer is January 1, 2028. Tom owned Grizzly stock earlier in 2027 and refused to consent, so the election, although filed by March 15, is treated as made for the following tax year.\n\n**January 1, 2027.** This counts only the people who own stock when Form 2553 is filed. For an election meant to take effect in the year it is filed, anyone who owned stock earlier in that year and has since sold it must also consent. Tom held stock from January 1 to January 25, so his consent was required.\n\n**January 26, 2027.** This starts the S year the day after Tom sold, as if his refusal mattered only for the days he owned shares. An election cannot start partway through a year that way. When a required consent is missing, the whole current year is lost, not just the part of it before the sale.\n\n**February 20, 2027.** This makes the election effective on the day the form is filed. An S election takes effect at the start of a tax year: the current one if every requirement is met, or else the next one.\n\n**January 1, 2028.** This is the answer. The filing on February 20 was within the 2-month-and-15-day window, and Grizzly was eligible all year, but the consent requirement for the current year failed because Tom did not sign. The election therefore takes effect for 2028. Grizzly is a C corporation for all of 2027.\n\nThe facts that Ann was an existing shareholder and that Grizzly met every eligibility requirement remove other reasons the election might fail, leaving Tom's refusal as the only issue.",
       "followups": [
         "What if Tom had sold his stock in December 2026?",
         "What if Tom had consented before he sold?",
         "Would Tom's consent be needed for a 2028 election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00778.mcq-concept.v2",
+      "id": "MCQ-REG-00778.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An S election affects everyone who owned stock in the year it covers, so all must consent:\n\n- Every shareholder on the filing date.\n- For an election effective the current year, anyone who owned stock earlier that year and sold it.\n\nThe corporation must also have been eligible for that whole period. If an earlier owner's consent or that eligibility is missing, the election applies to the next year.\n\nSo Grizzly is a C corporation for all of 2027. See [Shareholder consent](/reg/taxation-of-entities/s-corporation#shareholder-consent).",
+      "text": "This question tests who must consent to an S election, and what happens when a consent is missing. An S election changes how every shareholder is taxed, including anyone who owned stock during the part of the year the election would reach back to cover. So the Code requires the consent of all of them.\n\nThe rule has two parts:\n\n- **Every shareholder** who owns stock when Form 2553 is filed must consent.\n- For an election filed during the year it is to take effect, **anyone who owned stock earlier in that year** and has since sold it must also consent, and the corporation must have been eligible for that whole pre-election period. If either fails, the election is treated as made for the next year.\n\n| Condition for a 2027 election filed February 20 | Met? |\n|---|---|\n| Filed within 2 months and 15 days | Yes |\n| Every current shareholder consents | Yes |\n| Every 2027 shareholder who sold before filing consents | No: Tom refused |\n| Eligible for all of the pre-election period | Yes |\n\nBecause Tom owned stock in January and did not consent, Grizzly's election cannot cover 2027. It is treated as made for 2028, so Grizzly is a C corporation for all of 2027 and an S corporation from January 1, 2028. See [Shareholder consent](/reg/taxation-of-entities/s-corporation#shareholder-consent).",
       "followups": [
         "What if Grizzly had been ineligible in January?",
         "What if Grizzly had filed on March 20, 2027?",
         "How many shareholders must consent to revoke an election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00778.mcq-explain-choices": 2,
-    "MCQ-REG-00778.mcq-concept": 2,
+    "MCQ-REG-00778.mcq-explain-choices": 3,
+    "MCQ-REG-00778.mcq-concept": 3,
     "MCQ-REG-00778.mcq-remember": 1
   }
 }

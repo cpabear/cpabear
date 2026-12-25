@@ -3,33 +3,33 @@
   "hash": "4dc0876c25a5",
   "answers": [
     {
-      "id": "MCQ-AUD-00489.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00489.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Test the calculation on one or a few invoices and rely on the IT general controls.\" An automated control works the same way unless its program or data change, and neither did.\n\n**Test one or a few invoices and rely on the IT general controls.** This is the answer. The test shows the calculation works, and effective IT general controls support that it did so all year.\n\n**Recalculate the tax on a statistical sample of 60 invoices.** Large samples suit manual controls, which people can skip.\n\n**Ask the IT manager whether the calculation has changed.** Inquiry alone is never enough, and it does not show the tax is computed correctly.\n\n**Observe the billing clerk entering invoices on one day.** This shows data entry, not whether the tax is computed correctly.",
+      "text": "The answer is test the calculation on one or a few invoices and rely on the IT general controls. An automated control performs the same way every time unless its program or the data it uses change, and the stem rules out both: the program change and access controls were effective all year, and the log shows no changes to the program or the rate table.\n\n**Test one or a few invoices and rely on the IT general controls.** This is the answer. Recomputing the tax on a handful of invoices, or processing test transactions, shows that the calculation produces the right result. The effective IT general controls, together with the unchanged program and rate table, support that it produced the same result all year.\n\n**Recalculate the tax on a statistical sample of 60 invoices.** Attribute sampling across the year suits manual controls, because people can perform a control on one day and skip it the next. A program does not have that problem. With effective IT general controls, 60 recalculations tell the auditor little that one or a few do not. A larger test would be needed only if the IT general controls were deficient or the program or rate table had changed.\n\n**Ask the IT manager whether the calculation has changed.** Inquiry alone is never sufficient evidence of operating effectiveness. And whether the calculation changed is a different question from whether it computes the right tax.\n\n**Observe the billing clerk entering invoices on one day.** Watching data entry shows how invoices are input, not whether the system computes the tax correctly. Observation also covers only the moment observed.",
       "followups": [
         "What if the rate table had changed in July?",
         "Which IT general controls matter most for automated controls?",
         "How do test transactions work as reperformance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00489.mcq-concept.v2",
+      "id": "MCQ-AUD-00489.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A manual control fails through people: someone does it carefully in March and skips it in October. So the auditor samples it across the period. An automated control does exactly what its program says, every time, until the program or its data change.\n\nSo if IT general controls over program changes and access are effective, testing one instance of an automated control can cover the whole period. If they are deficient, it cannot.\n\nGrizzly's general controls were effective and the log shows no changes. Recomputing tax on one or a few invoices is enough.\n\nSee [Reperformance](/aud/audit-evidence-and-procedures/tests-of-controls#reperformance).",
+      "text": "This question tests why automated controls are tested differently from manual ones.\n\nA manual control fails through people: a clerk who approves carefully in March may skip the step in October. So the auditor tests a sample of its operations from across the period. An automated control fails a different way. It does exactly what its program says, every time, until someone changes the program or the data it uses.\n\nThe chapter's rule follows from that. If the IT general controls over program changes and access are effective, testing a single operation of an automated control can provide sufficient evidence for the whole period. If those IT general controls are deficient, that conclusion does not hold. Reperformance, such as recomputing a result or entering test transactions, is the strongest evidence and suits automated controls.\n\n| | Manual control | Automated control |\n|---|---|---|\n| How it breaks down | A person applies it inconsistently | The program or its data change |\n| How the auditor tests it | A sample of operations across the period | One or a few operations, plus effective IT general controls |\n\nGrizzly's sales tax calculation is automated and draws on a rate table. Its program change and access controls were effective throughout the year, and the change log shows no changes to the program or the table. So the auditor recomputes the tax on one or a few invoices and relies on the IT general controls for the rest of the year. See [Reperformance](/aud/audit-evidence-and-procedures/tests-of-controls#reperformance).",
       "followups": [
         "Why does a changed rate table count as a change?",
         "What would the auditor do if program change controls failed?",
         "Is one test enough in every later year too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00489.mcq-explain-choices": 2,
-    "MCQ-AUD-00489.mcq-concept": 2,
+    "MCQ-AUD-00489.mcq-explain-choices": 3,
+    "MCQ-AUD-00489.mcq-concept": 3,
     "MCQ-AUD-00489.mcq-remember": 1
   }
 }

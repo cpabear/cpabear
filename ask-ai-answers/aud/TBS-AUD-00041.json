@@ -3,45 +3,45 @@
   "hash": "42a7ab75f4db",
   "answers": [
     {
-      "id": "TBS-AUD-00041.tbs-concept.v1",
+      "id": "TBS-AUD-00041.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When substantial doubt about going concern remains but the disclosure is adequate, the opinion stays unmodified. The auditor adds a separate section to draw attention to the doubt.\n\n- **Section.** It is headed \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\" and states the conclusion without conditional wording such as \"may be unable\".\n- **Look-ahead period.** For a nonissuer under U.S. GAAP, it runs one year from the date the statements are available to be issued.\n- **Misstatement.** Inadequate disclosure would instead lead to a qualified or adverse opinion.\n\nFor Marrowfield, check each draft passage against the doubt that remains and against what Note 2 discloses. See [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
+      "text": "Doubt about a company's future is not the same as an error in its statements. If the notes describe the doubt fully, the statements are fairly presented, so the opinion does not change. The auditor's job is to make sure that readers do not miss the disclosure.\n\n- **Doubt that remains, disclosed adequately.** The opinion is unmodified, and a nonissuer's report adds a separate section with a heading that AU-C 570 prescribes. The section refers to the note, uses the terms \"substantial doubt\" and \"going concern\", and avoids conditional wording.\n- **Disclosure that is inadequate.** That is a departure from U.S. GAAP, so the opinion is qualified or adverse.\n- **The period.** Management of a nonissuer looks ahead one year from the date the statements are issued or available to be issued. PCAOB standards for issuers use a different starting point.\n- **Internal control.** An audit of the statements considers controls in order to plan procedures. It does not give assurance about how effective they are.\n- **Key audit matters.** A nonissuer's auditor communicates them only when engaged to do so.\n- **Report date.** The report is dated no earlier than the day the auditor has sufficient appropriate evidence. That includes finished statements and notes, management's assertion of responsibility for them, and audit documentation that has been reviewed.\n\nFor Marrowfield, settle four facts before you read the draft: whether it is an issuer, whether doubt remains after its plans, whether Note 2 is adequate, and what the firm was engaged to report. Then test each passage against them. See [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
       "followups": [
-        "When do management's plans alleviate substantial doubt?",
-        "What if Note 2 had been inadequate?",
-        "How does the issuer look-ahead period differ?"
+        "How does an issuer's going concern paragraph differ?",
+        "What if the plans had alleviated the doubt?",
+        "When does a going concern problem lead to an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00041.tbs-steps.v1",
+      "id": "TBS-AUD-00041.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Report of Independent Registered.\"** Marrowfield is a nonissuer audited under GAAS, so change the title to \"Independent Auditor's Report\". The draft's title is for issuers.\n2. **\"except for the effects.\"** The memo says Note 2 is adequate, so nothing is misstated. Use \"the accompanying financial statements present fairly\".\n3. **\"Emphasis of Matter.\"** Use the heading \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\", which AU-C 570 requires as a separate section.\n4. **\"may be unable.\"** Conditional language is not allowed. Say the Company \"has stated that substantial doubt exists about the Company's ability to continue as a going concern.\"\n5. **\"do not include any adjustments.\"** Keep this sentence. It belongs in the section, and the statements stay on the going concern basis.\n6. **\"opinion is not modified.\"** Keep it, because adequate disclosure leaves the opinion unmodified.\n7. **\"within one year.\"** Keep the period that starts when the statements are available to be issued, which is the U.S. GAAP rule for a nonissuer.\n8. **\"express an opinion.\"** The audit considers internal control only to design procedures. Choose the wording that says so and that no opinion on its effectiveness is expressed.\n9. **\"Key Audit Matters.\"** Delete the paragraph. A nonissuer's auditor reports these only when engaged to, and Marrowfield did not engage the firm.\n10. **Report date.** Use March 12, Year 3, when the statements were approved, the representation letter was signed, and the documentation review was complete. March 20 is only the delivery date.",
+      "text": "1. **\"Report of Independent Registered Public Accounting Firm\".** The completion memo says that Marrowfield is a nonissuer. That title is for PCAOB audits, so choose \"Independent Auditor's Report\". \"Independent Accountant's Report\" is for attestation engagements.\n2. **\"except for the effects of the uncertainty\".** \"Except for\" is a qualified opinion, which needs a misstatement or missing evidence. The team found Note 2 adequate and has its evidence. Choose \"the accompanying financial statements present fairly\".\n3. **\"Emphasis of Matter Regarding Going Concern\".** The memo says that the plans do not alleviate the doubt, so AU-C 570 requires a separate section. Choose the heading \"Substantial Doubt About the Company's Ability to Continue as a Going Concern\".\n4. **\"may be unable to continue\".** This is conditional language, which is not allowed, and it hides the conclusion. Choose the wording that the Company has stated that substantial doubt exists. The choice about new financing contradicts the memo, since the owners have made no commitment.\n5. **\"The financial statements do not include any adjustments\".** Keep the original text. It tells readers that assets and liabilities are still measured as if the business will go on. Liquidation is not imminent, so liquidation amounts do not apply.\n6. **\"Our opinion is not modified\".** Keep the original text. It agrees with the unmodified opinion in the second passage. A disclaimer would mean that the auditor could not get enough evidence.\n7. **\"within one year after the date\".** Keep the original text. U.S. GAAP counts from the date a nonissuer's statements are available to be issued. One year after the balance sheet date is the PCAOB limit for issuers.\n8. **\"in order to express an opinion on the effectiveness\".** An audit of the statements gives no opinion on internal control. Choose the wording that controls are considered to design audit procedures and that no such opinion is expressed. Limited assurance is just as wrong.\n9. **\"Key Audit Matters\".** Delete the text. Marrowfield did not engage the firm to communicate key audit matters, and going concern already has its own section. Saying that there are none would also imply an engagement that does not exist.\n10. **\"March 20, Year 3\".** The timeline puts three events on March 12: management approved the final statements, it signed the representation letter, and the partner finished her review. Only then was the evidence complete, so choose March 12, Year 3. On February 27 those matters were still open, and March 20 is only the delivery date.",
       "followups": [
-        "Why can't the section say \"may be unable\"?",
-        "When may a nonissuer's report include key audit matters?",
-        "What must happen before the auditor dates the report?"
+        "What if management would not evaluate going concern at all?",
+        "Does the section appear again if the doubt is removed?",
+        "What if the statements used the liquidation basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00041.tbs-exhibits.v2",
+      "id": "TBS-AUD-00041.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Completion Memo.** Check whether Marrowfield is an issuer, which drives the report title, the look-ahead period, and the key audit matters paragraph. For the opinion and the going concern wording, use the management plans, the team's view of substantial doubt, and its conclusion on Note 2. For the key audit matters paragraph, look also at what the firm was engaged to communicate. You can skip the loss amounts, the materiality figure, and the inventory counts.\n\n**Completion Timeline.** This is only for the report date. For each date, decide whether the statements and representations were final and the documentation had been reviewed by then. Compare each event with what an auditor needs before dating a report.",
+      "text": "**Engagement Completion Memo.** This supports nine of the ten passages, so read it before the draft report. Its bullets do different jobs.\n\n- **Type of entity and framework.** The first bullet tells you whose auditing standards apply and which accounting rules management followed. Use it for the title, the look-ahead period, and the wording throughout.\n- **Losses, deficit, and credit line.** These are the conditions behind the doubt. You do not need the amounts. Compare the description in the going concern section with them if you want to confirm that it fits.\n- **Management's plans.** Read what stands behind each plan and what the team concluded. Any choice that speaks of plans or new financing has to agree with this.\n- **Note 2.** The team's conclusion on the disclosure is the fact that decides which kind of opinion fits.\n- **What the firm was engaged to do.** Compare this with the draft's last paragraph, on key audit matters.\n- **What to ignore.** The $180,000 of materiality and the inventory counts change no passage.\n\nNo bullet covers the passage on internal control. Decide it from what an audit of financial statements is meant to give an opinion on.\n\n**Completion Timeline.** This is for one passage only, the report date.\n\n- For each date, list what was finished by then: the evidence, the statements and notes, management's representation letter, and the review of the documentation.\n- Compare that list with everything an auditor needs before dating a report.\n- Decide what each event does for the report: supports the opinion, or only follows from it.",
       "followups": [
-        "What goes in a going concern section?",
-        "Does going concern doubt always modify the opinion?",
-        "How does an auditor choose the report date?"
+        "Which conditions most often raise substantial doubt?",
+        "What if the auditor cannot get evidence about the plans?",
+        "What must a nonissuer's going concern note describe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00041.tbs-concept": 1,
-    "TBS-AUD-00041.tbs-steps": 1,
-    "TBS-AUD-00041.tbs-exhibits": 2
+    "TBS-AUD-00041.tbs-concept": 2,
+    "TBS-AUD-00041.tbs-steps": 2,
+    "TBS-AUD-00041.tbs-exhibits": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01095.mcq-steps.v1",
+      "id": "MCQ-TCP-01095.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **2026 floor and cap.** Floor: 1% × $500,000 = $5,000. Cap: 10% × $500,000 = $50,000.\n2. **2026 deduction.** $40,000 - $5,000 = $35,000, under the cap.\n3. **2027 floor and cap.** Floor: 1% × $2,500,000 = $25,000. Cap: 10% × $2,500,000 = $250,000.\n4. **2027 deduction.** $40,000 - $25,000 = $15,000.\n5. **Difference in deductions.** $35,000 - $15,000 = $20,000.\n6. **Tax saving.** 21% × $20,000 = $4,200.\n\nThe answer is $4,200. On the exam, compute the floor separately for each year, because it moves with that year's income.",
+      "text": "1. **2026 limits.** Gifts count only above 1% of the year's taxable income and only up to 10% of it. The floor is 1% × $500,000 = $5,000, and the cap is 10% × $500,000 = $50,000.\n2. **2026 deduction.** The gift is under the cap: $40,000 - $5,000 = $35,000.\n3. **2027 limits.** The floor grows with income: 1% × $2,500,000 = $25,000. The cap is 10% × $2,500,000 = $250,000.\n4. **2027 deduction.** The same gift loses far more to the floor: $40,000 - $25,000 = $15,000.\n5. **Extra deduction.** $35,000 - $15,000 = $20,000.\n6. **Extra tax saved.** The rate is 21% in both years: 21% × $20,000 = **$4,200**.\n\nThe most common slip is to treat the whole 2027 floor as the benefit, which gives $5,250. A 2026 gift still loses its own $5,000. Stopping at 21% × $35,000 gives $7,350, the full value of the 2026 deduction and not the difference.",
       "followups": [
         "What if both years had $2,500,000 of income?",
         "Does the $5,000 lost in 2026 carry forward?",
         "What if Kodiak gave $30,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-01095.mcq-explain-choices": 1,
     "MCQ-TCP-01095.mcq-concept": 1,
-    "MCQ-TCP-01095.mcq-steps": 1
+    "MCQ-TCP-01095.mcq-steps": 2
   }
 }

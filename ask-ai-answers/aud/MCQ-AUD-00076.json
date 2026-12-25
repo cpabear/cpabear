@@ -3,33 +3,33 @@
   "hash": "22902d82e7cb",
   "answers": [
     {
-      "id": "MCQ-AUD-00076.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00076.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to describe the scope and fees in writing and discuss the effects on independence. PCAOB Rule 3524 requires this, and documentation of the discussion, before preapproval of a tax service.\n\n**Show that tax fees will not exceed 5% of the total fees for the year.** The 5% figure is the narrow de minimis exception, not a cap on tax fees.\n\n**Describe the scope and fees in writing and discuss the effects on independence.** This is the answer. The committee then decides with full information.\n\n**Have the engagement quality reviewer approve the services before the committee.** That reviewer evaluates the audit's judgments. Preapproval belongs to the committee.\n\n**Obtain the CFO's written agreement to take responsibility for overseeing the services.** Management oversight is a GAGAS requirement. For an issuer, management has no role in approving auditor services.",
+      "text": "The answer is to describe the scope and fees in writing and discuss the effects on independence. Before the audit committee preapproves a tax service, PCAOB Rule 3524 requires the firm to describe the scope of the service and its fee structure in writing, discuss with the committee the potential effects of the service on independence, and document the substance of the discussion.\n\n**Show that tax fees will not exceed 5% of the total fees for the year.** The 5% figure is the de minimis exception for nonaudit services that were not recognized as nonaudit services when the engagement began. It is relief from preapproval in a narrow case, not a cap on tax fees, and it has nothing to do with services the committee is considering in advance.\n\n**Describe the scope and fees in writing and discuss the effects on independence.** This is the answer. The written description, the discussion, and the documentation all come before preapproval, so the committee decides with full information about what the firm will do, how it will be paid, and how that could affect independence.\n\n**Have the engagement quality reviewer approve the services before the committee.** The engagement quality reviewer evaluates the audit's significant judgments, not proposed services. Preapproval belongs to the audit committee alone.\n\n**Obtain the CFO's written agreement to take responsibility for overseeing the services.** Management oversight of a nonaudit service is what GAGAS requires before an auditor provides one to a government. Rule 3524 concerns the firm's communication with the audit committee, and for an issuer, management has no role in approving the auditor's services.",
       "followups": [
         "What does Rule 3525 require for internal control services?",
         "Which tax services are off-limits for issuer audit clients?",
         "Can the committee delegate preapproval of tax services?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00076.mcq-concept.v2",
+      "id": "MCQ-AUD-00076.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The audit committee must preapprove every audit service and permitted nonaudit service, and may delegate only to its own members.\n\nTax services are permitted for issuers, but restricted. No confidential or aggressive tax position transactions are allowed (Rule 3522), and no tax services for people in financial reporting oversight roles or their immediate families (Rule 3523). Before preapproval, Rule 3524 requires the firm to:\n\n1. **Describe in writing** the scope of the service and its fee structure.\n2. **Discuss** with the committee the potential effects of the service on the firm's independence.\n3. **Document** the substance of that discussion.\n\nRule 3525 sets the same steps for nonaudit services related to internal control over financial reporting.\n\nSee [PCAOB Rules on Tax Services](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services).",
+      "text": "This question combines two parts of the chapter: the audit committee's preapproval role and the PCAOB's rules on tax services.\n\n**Preapproval.** SOX puts the audit committee in charge of the auditor relationship. The committee must preapprove every audit service and every permitted nonaudit service, engagement by engagement or through detailed policies, and it may delegate only to its own members, never to management.\n\n**Tax services.** Tax services are not prohibited for an issuer audit client, but the PCAOB restricts them: no confidential or aggressive tax position transactions (Rule 3522), no tax services for people in financial reporting oversight roles or their immediate families (Rule 3523), and a communication requirement before preapproval (Rule 3524).\n\nRule 3524 sets three steps, all before the committee preapproves:\n\n1. **Describe in writing** the scope of the service and its fee structure.\n2. **Discuss** with the committee the potential effects of the service on the firm's independence.\n3. **Document** the substance of that discussion.\n\nRule 3525 sets the same steps before the committee preapproves a nonaudit service related to internal control over financial reporting.\n\nThe other choices borrow rules from elsewhere: the 5% figure is the de minimis exception, engagement quality review concerns the audit's judgments, and management oversight of a nonaudit service is a GAGAS requirement. For Kodiak's tax compliance services, the firm must describe the scope and fees in writing and discuss the effects on independence before the committee acts. See [PCAOB Rules on Tax Services](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-rules-on-tax-services).",
       "followups": [
         "How does Rule 3526 differ from Rule 3524?",
         "What does the de minimis exception actually cover?",
         "Can the firm prepare Kodiak's CFO's personal return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00076.mcq-explain-choices": 2,
-    "MCQ-AUD-00076.mcq-concept": 2,
+    "MCQ-AUD-00076.mcq-explain-choices": 3,
+    "MCQ-AUD-00076.mcq-concept": 3,
     "MCQ-AUD-00076.mcq-remember": 1
   }
 }

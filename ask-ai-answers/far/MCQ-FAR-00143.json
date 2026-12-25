@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00143.mcq-steps.v2",
+      "id": "MCQ-FAR-00143.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Remove the treasury excess.** It belongs in APIC: $490,000 - $20,000 = $470,000.\n2. **Remove the split charge.** Par is 25,000 × $2 before and 50,000 × $1 after, both $50,000, so nothing moves. Add it back: $470,000 + $50,000 = **$520,000**.\n\nThe unpaid dividends change nothing.",
+      "text": "1. **Review each row of the draft.** Net income and dividends are given as correct, so check the other two.\n2. **Treasury stock excess.** Proceeds above cost on reissued treasury shares go to APIC. Remove the $20,000: $490,000 - $20,000 = $470,000.\n3. **Stock split.** Two for one: 25,000 shares × $2 = $50,000 before, and 50,000 shares × $1 = $50,000 after. No amount moves, so remove the $50,000 charge: $470,000 + $50,000 = $520,000.\n4. **Check against the formula.** $400,000 + $150,000 - $30,000 = $520,000.\n5. **Ignore the unpaid dividends.** Retained earnings fell when the $30,000 was declared; the $12,000 still owed is dividends payable.\n\nKodiak reports retained earnings of $520,000.\n\nOn the exam, when a question gives a draft, test every row against what the column may hold, and recompute from the beginning balance as a check.",
       "followups": [
         "What if the split had been a 100% stock dividend?",
         "How would a reissuance below cost change the answer?",
         "Where does the $20,000 belong in the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00143.mcq-explain-choices": 1,
     "MCQ-FAR-00143.mcq-concept": 1,
-    "MCQ-FAR-00143.mcq-steps": 2
+    "MCQ-FAR-00143.mcq-steps": 3
   }
 }

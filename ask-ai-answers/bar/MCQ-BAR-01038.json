@@ -3,33 +3,33 @@
   "hash": "c1b593098604",
   "answers": [
     {
-      "id": "MCQ-BAR-01038.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01038.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in a separate column for the foundation alone. GASB 39 makes it a discretely presented component unit, and its large grants to the city make it major.\n\n**In the governmental activities column, as a blended unit.** A foundation that meets GASB 39 is discretely presented.\n\n**In the single column for nonmajor component units.** Its grants, which the library system depends on, are significant transactions, so it is generally major.\n\n**Only in the notes, because the city appoints none of its board.** GASB 39 needs no board appointments, and component units are reported in the statements.\n\n**In a separate column for the foundation alone.** This is the answer. Under GASB 103, a major unit gets its own column unless readability would suffer.",
+      "text": "The answer is in a separate column for the foundation alone. Two rules combine: GASB 39 makes the foundation a discretely presented component unit, and its significant transactions with the city make it major, so under GASB 103 it gets its own column.\n\n**In the governmental activities column, as a blended unit.** A legally separate, tax-exempt organization that meets the GASB 39 criteria is discretely presented, even though it exists to benefit the primary government.\n\n**In the single column for nonmajor component units.** Major status is a judgment about the relationship, not size. The foundation makes large grants to the city each year, which the library system depends on. Those are significant transactions with the primary government, so the foundation is generally major and is not combined with the nonmajor units.\n\n**Only in the notes, because the city appoints none of its board.** A foundation can be a component unit under GASB 39 without any board appointments, because leaving it out would be misleading. Component units are reported in the statements, not only in the notes, and GASB 103 removed the option to present major component unit information in the notes.\n\n**In a separate column for the foundation alone.** This is the answer. The foundation meets the three GASB 39 criteria: resources almost entirely for the city's direct benefit, city access to most of them, and significance to the city. It is major because of its significant transactions with the city, and separate columns would not reduce readability, so it gets its own column.",
       "followups": [
         "What if separate columns would hurt readability?",
         "How do the foundation's grants show in the city's statements?",
         "Would the foundation be major without the grants?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01038.mcq-concept.v2",
+      "id": "MCQ-BAR-01038.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Is it a component unit?** Under GASB 39, a legally separate, tax-exempt organization is one if its resources are almost entirely for the government's direct benefit, the government can access most of them, and they are significant. No board appointments are needed.\n\n**Is it major?** That depends on the relationship. Significant transactions with the primary government, such as large grants the library system depends on, generally make it major.\n\n**Where does it go?** Under GASB 103, a major unit gets its own column, or combining statements if columns would reduce readability. Nonmajor units share one column.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "text": "This question combines two sections of the chapter: whether the foundation is a component unit, and how it is presented once it is.\n\n**Is it a component unit?** GASB 39 applies the \"misleading to exclude\" test to legally separate, tax-exempt organizations. Such an organization is a discretely presented component unit when its resources are entirely or almost entirely for the direct benefit of the primary government, the primary government can access a majority of them, and they are significant to it. The library foundation meets all three, with no board appointments needed.\n\n**Is it major?** Whether a component unit is major is a judgment about the nature and significance of its relationship to the primary government. A component unit is generally major if its services to citizens are essential for readers to see separately, if it has significant transactions with the primary government, or if there is a significant financial benefit or burden relationship. The foundation's large annual grants, which the library system depends on, are significant transactions.\n\n**Where does it go?** Under GASB 103:\n\n| Component unit | Government-wide statement of net position |\n|---|---|\n| Major | Its own column, or combining statements after the fund statements if columns would reduce readability |\n| Nonmajor | One aggregated column |\n\nBear City's statements stay readable with separate columns, so the foundation gets one of its own. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
       "followups": [
         "Does the foundation appear in the fund statements?",
         "What were the presentation options before GASB 103?",
         "Why doesn't the foundation's size decide whether it is major?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01038.mcq-explain-choices": 2,
-    "MCQ-BAR-01038.mcq-concept": 2,
+    "MCQ-BAR-01038.mcq-explain-choices": 3,
+    "MCQ-BAR-01038.mcq-concept": 3,
     "MCQ-BAR-01038.mcq-remember": 1
   }
 }

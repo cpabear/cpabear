@@ -3,45 +3,45 @@
   "hash": "f4b17bc94df5",
   "answers": [
     {
-      "id": "TBS-ISC-00023.tbs-concept.v2",
+      "id": "TBS-ISC-00023.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An attack moves through stages, and each event is named by what the attacker is trying to achieve at that point.\n\n- **Reconnaissance.** Gathering information, such as which services are exposed.\n- **Gaining access.** Getting into a system, for example with stolen credentials.\n- **Escalation of privileges.** Getting higher rights than the account had.\n- **Maintaining access.** Setting up ways to get back in.\n- **Network exploitation.** Moving through systems to reach and take data.\n- **Covering tracks.** Removing evidence.\n\nIn Ashdown's timeline, check first whether the attacker did the event at all. Then match a control to the specific weakness used. See [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
+      "text": "A serious cyber-attack unfolds in stages, and each stage is named for what the attacker is trying to achieve at that point. The same tool can turn up in several stages, so judge an event by its purpose and not by the technology in it.\n\n- **Reconnaissance.** Learning about the target, such as which systems face the internet. The attacker is not inside yet.\n- **Gaining access.** Getting into a system for the first time, through a flaw, a stolen password, or a user who is tricked.\n- **Escalation of privileges.** Going from the rights of an ordinary account to those of an administrator.\n- **Maintaining access.** Making sure of a way back in, even after a password change or a restart.\n- **Network exploitation.** Moving from system to system to reach the data the attacker wants, then taking or damaging it.\n- **Covering tracks.** Removing evidence, so that nobody can tell what was done.\n\nThe stages matter because each is a chance to stop the attack, and the earlier it is stopped, the less harm is done. A good control breaks one particular step. To choose it, ask what made that step possible, then ask whether the control would have made the step fail. A control can be sound in general and still do nothing about the weakness that was used.\n\nFor Ashdown, begin with who carried out each event, then ask what it was for. See [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
       "followups": [
-        "What is MFA fatigue?",
-        "Why should logs be sent off the server?",
-        "What is lateral movement?"
+        "What is the Cyber Kill Chain?",
+        "Which stage of an attack is hardest to detect?",
+        "What does command and control mean?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00023.tbs-steps.v2",
+      "id": "TBS-ISC-00023.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Probing (first table, B2).** E1 tests every public address on several ports to see what is exposed: Reconnaissance.\n2. **Scan (B3).** E2 was Ashdown's own scheduled scan, so it is Not part of the attack.\n3. **Push requests (B4).** The attacker used a reused password and repeated prompts until one was approved: Gaining access.\n4. **Exploit (B5).** E4 raised an ordinary account to SYSTEM and Domain Admins: Escalation of privileges.\n5. **New account (B6).** The account and restart tasks keep the attacker in: Maintaining access.\n6. **Movement and upload (B7).** Reaching other servers and taking data is Network exploitation.\n7. **Cleared log (B8).** Clearing the log and stopping logging removes evidence, which is Covering tracks.\n8. **Push control (second table, B2).** Number matching in the multi-factor authentication app stops a tap from approving a sign-in the user did not start. Lockout fails here, because the password was correct.\n9. **Print flaw (B3).** The vendor released a patch on January 20, but Ashdown had not applied it, so the flaw was still open. Choose Applying the vendor's patch for the print service flaw.\n10. **Upload (B4).** Choose Blocking uploads to file-sharing sites that are not on an approved list, which keeps the archive inside. Log forwarding only preserves evidence.",
+      "text": "1. **E1, connection attempts (first table, B2).** An outside address tried three ports on all 64 public addresses to see what would answer. Nothing was entered, so this is gathering information: **Reconnaissance**.\n2. **E2, monthly scan (B3).** The IT department's own account, svc-scan, ran it, and the response lead's notes say it was on its normal schedule: **Not part of the attack**. A scan looks like reconnaissance, but here the defender was doing the looking.\n3. **E3, push requests (B4).** The attacker had the password lmorales reused from a breached shopping site, and sent requests until the fourteenth was approved. The VPN session opened from the same address as in E1. This is the first time the attacker gets in: **Gaining access**.\n4. **E4, print service flaw (B5).** The attacker went from an ordinary user's rights to SYSTEM rights, then added the account to Domain Admins: **Escalation of privileges**.\n5. **E5, new account and tasks (B6).** A second administrator account still works if lmorales's password is changed, and the tasks start the remote access tool after every restart: **Maintaining access**.\n6. **E6, remote sessions and upload (B7).** The attacker moved from WS-117 to two servers and took 38 GB of data: **Network exploitation**.\n7. **E7, cleared log (B8).** Clearing the log and stopping the logging service destroys evidence: **Covering tracks**.\n8. **Control for E3 (second table, B2).** The weakness was that one tap could approve a sign-in the user had not started. **Number matching in the multi-factor authentication app** makes the user type a number shown on the sign-in screen, which only the attacker could see. Account lockout would not help, because every password entered was correct.\n9. **Control for E4 (B3).** The notes say the patch came out on January 20, and E4 happened on March 9. The window to install it had been postponed twice: **Applying the vendor's patch for the print service flaw**.\n10. **Control for E6 (B4).** The archive left for an external file-sharing site, and nothing stopped it: **Blocking uploads to file-sharing sites that are not on an approved list**. Blocking port 3389 at the perimeter would not help, because the remote desktop sessions began inside the network. Forwarding log entries keeps evidence but does not keep data in, and Ashdown was already doing it.",
       "followups": [
-        "How could the attacker return after the password is changed?",
-        "Why did the SIEM still have the cleared entries?",
-        "Why doesn't blocking port 3389 stop the lateral movement?"
+        "At which event could Ashdown have stopped the attack soonest?",
+        "Why did it matter that the system clocks were synchronized?",
+        "What should Ashdown remove before it closes the incident?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00023.tbs-exhibits.v1",
+      "id": "TBS-ISC-00023.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**SIEM Event Timeline.** This is the list of events both tables ask about. Read the Source and Event columns together. Note who ran each action, from which address, with which account, and what it was aiming to do.\n\n**Notes from Incident Response Lead.** Use these to check which events Ashdown itself planned, and to find each weakness for the second table. Look at how the password and push approval happened, the patch dates, what was in the archive, and how logs were forwarded. The note about the outside address helps you link events to one actor.",
+      "text": "**SIEM Event Timeline.** This lists the events that both tables ask about. Read it in time order first, so that you see what the attacker had before each step and what was gained by it.\n\n- **E1 to E3.** Compare the addresses and accounts involved. Ask who carried out each event, and whether anyone was inside the network by the end of it.\n- **E4 and E5.** Ask what the attacker could do after each event that was not possible before. The purpose is what separates one stage from another.\n- **E6 and E7.** Note which systems were reached, what left the network, and what happened to the records.\n- **E8.** It is the alarm and not a step to classify, so it has no row in either table.\n- **Counts and sizes.** The number of attempts and the size of the archive show the scale and change no answer.\n\n**Notes from Incident Response Lead.** This gives the background to the events. Use it to confirm who did what, and to find the weakness behind each event in the second table.\n\n- **The outside address.** Look for it in the timeline, and use it to link events to one actor.\n- **How the sign-in was approved.** Read what the user believed and where the password came from. Then ask which control would have made that approval fail.\n- **The patch dates.** Compare them with the date of the event.\n- **What the archive held.** It shows what the attacker was after, and so what a control would have had to protect.\n- **Log forwarding and the monthly scan.** Read what the response lead says about each one, and keep it in mind for both tables.",
       "followups": [
-        "What does a credentialed vulnerability scan do?",
-        "What is escalation of privileges?",
-        "How does number matching improve multi-factor authentication?"
+        "How do password spraying and brute force differ?",
+        "What is fileless malware?",
+        "What can a company do to protect its logs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00023.tbs-concept": 2,
-    "TBS-ISC-00023.tbs-steps": 2,
-    "TBS-ISC-00023.tbs-exhibits": 1
+    "TBS-ISC-00023.tbs-concept": 3,
+    "TBS-ISC-00023.tbs-steps": 3,
+    "TBS-ISC-00023.tbs-exhibits": 2
   }
 }

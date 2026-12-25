@@ -3,33 +3,33 @@
   "hash": "5b4e60ea77dc",
   "answers": [
     {
-      "id": "MCQ-REG-00256.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00256.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is The interest term only. Between merchants, an added term in an acceptance joins the contract unless the offer limits acceptance to its terms, the term materially alters the contract, or the offeror objects in reasonable time.\n\n**Neither term.** This treats added terms as mere proposals, the rule when either party is not a merchant. Both companies deal in shelving.\n\n**The interest term only.** This is the answer. A customary interest rate causes no surprise or hardship, so it is not material. Kodiak did not limit its offer or object.\n\n**The warranty disclaimer only.** This reverses the two. A disclaimer of merchantability causes surprise or hardship, so it is material. Customary interest is not.\n\n**Both terms.** The disclaimer is conspicuous and mentions merchantability, as it must. But wording matters only if the term gets into the contract, and a material alteration does not.",
+      "text": "The answer is the interest term only. Between merchants, an additional term in an acceptance becomes part of the contract unless the offer limits acceptance to its terms, the term materially alters the contract, or the offeror objects within a reasonable time. The interest term passes that test; the warranty disclaimer is a material alteration.\n\n**Neither term.** This treats both terms as mere proposals, which is the rule when either party is not a merchant. Kodiak and Polar both deal in shelving, so the between-merchants rule applies, and an added term becomes part of the contract unless an exception applies.\n\n**The interest term only.** This is the answer. Interest of 1% a month on overdue invoices is a rate common in the shelving trade, so it would not cause surprise or hardship and does not materially alter the contract. Nothing suggests Kodiak's order limited acceptance to its terms, and Kodiak did not object, so the term became part of the contract.\n\n**The warranty disclaimer only.** This reverses the two terms. A disclaimer of the implied warranty of merchantability would cause surprise or hardship if added without Kodiak's express agreement, so it materially alters the contract. Customary interest on overdue invoices does not.\n\n**Both terms.** This lets the disclaimer in because it is drafted correctly: it is conspicuous and mentions merchantability, as a disclaimer must. But the form rules decide whether a disclaimer works once it is part of the deal. The battle of the forms decides whether it becomes part of the deal at all, and a material alteration does not.\n\nPolar's reply, \"We accept your order,\" is a definite acceptance, so a contract was formed on Kodiak's terms plus whatever additional terms survived.",
       "followups": [
         "What if Kodiak had objected to the interest term?",
         "What if Kodiak's order said acceptance was limited to its terms?",
         "What if Kodiak had expressly agreed to the disclaimer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00256.mcq-concept.v2",
+      "id": "MCQ-REG-00256.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A definite acceptance forms a contract even if it adds terms. Between merchants, each added term becomes part of it unless:\n\n1. The offer expressly limits acceptance to its terms.\n2. The term **materially alters** the contract.\n3. The offeror objects within a reasonable time.\n\nA term is material if adding it without express agreement would cause surprise or hardship. A disclaimer of merchantability is a standard example, because it removes a protection the buyer otherwise has. Interest within trade practice is not.\n\nSo the interest term is in. The disclaimer is out, even though its conspicuous wording would have worked had Kodiak agreed. See [Acceptance and the Battle of the Forms](/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms).",
+      "text": "This question combines two rules: the battle of the forms under UCC §2-207, and the form rules for disclaiming merchantability. The trick is that a term can satisfy the second and still fail the first.\n\nUnder §2-207, a definite acceptance forms a contract even if it adds terms. Between merchants, each added term then becomes part of the contract unless one of three exceptions applies:\n\n1. The offer expressly limits acceptance to its terms.\n2. The term **materially alters** the contract.\n3. The offeror objects within a reasonable time.\n\nA term materially alters the contract if it would cause surprise or hardship were it added without the other party's express agreement. A disclaimer of the implied warranty of merchantability is a standard example: it takes away a protection the buyer would otherwise have by law. Interest on overdue invoices at a rate within the range of trade practice is not; a merchant in the trade would expect it.\n\n| Added term | Material alteration? | Part of the contract? |\n|---|---|---|\n| 1% a month interest, common in the trade | No | Yes |\n| Conspicuous disclaimer of merchantability | Yes | No, without Kodiak's agreement |\n\nThe disclaimer's wording, conspicuous and naming merchantability, would make it effective if it were part of the contract. But it never gets that far. So only the interest term became part of the contract. See [Acceptance and the Battle of the Forms](/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms).",
       "followups": [
         "Is an arbitration clause a material alteration?",
         "What if Polar were not a merchant?",
         "How long does Kodiak have to object to a term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00256.mcq-explain-choices": 2,
-    "MCQ-REG-00256.mcq-concept": 2,
+    "MCQ-REG-00256.mcq-explain-choices": 3,
+    "MCQ-REG-00256.mcq-concept": 3,
     "MCQ-REG-00256.mcq-remember": 1
   }
 }

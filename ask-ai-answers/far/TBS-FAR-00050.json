@@ -3,45 +3,45 @@
   "hash": "85f9a0e5e543",
   "answers": [
     {
-      "id": "TBS-FAR-00050.tbs-concept.v1",
+      "id": "TBS-FAR-00050.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A subsequent event is recorded or only disclosed, depending on whether it shows a condition that existed at the balance sheet date.\n\n- **Evaluation period.** An SEC filer looks through the date statements are issued. Others look through the date they are available to be issued.\n- **Recognized.** Evidence about a year-end condition adjusts the amounts.\n- **Nonrecognized.** A new condition is disclosed if material, without adjusting.\n- **Gains.** A gain is not recorded before it is realized, even if the suit existed at year-end.\n\nCheck both the date and the condition for each of Quarry Hill's events. See [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
+      "text": "Financial statements describe a company at the balance sheet date, but they are finished weeks later. An event in between may tell more about something that was already true at year-end, or it may be news. The test is when the underlying condition arose, not when the event happened.\n\n- **Evaluation period.** An SEC filer looks for events through the date its statements are issued. Most other companies look through the date the statements are available to be issued, which means complete under GAAP and with every approval obtained. Later events are outside the period.\n- **Recognized events.** If the condition existed at year-end, the event improves an estimate that belongs in the statements, so the amounts are adjusted.\n- **Nonrecognized events.** If the condition arose later, the amounts stay as they are. The event is disclosed when leaving it out would mislead readers.\n- **Customers that fail.** Ask why. Trouble that was there at year-end and a sudden loss afterward lead to different answers.\n- **Lawsuits.** For a claim against the company, look at when the harm was done. A claim that the company brings is a possible gain, and a gain is not recognized until it is realized, even if the suit was under way at year-end.\n- **Cash dividends.** They become a liability on the day the board declares them, whatever the payment date.\n\nFor Quarry Hill, look for four things in each event: its date, its cause, whether it brings a gain or a loss, and any amount already recorded for it. See [Type I: Recognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events).",
       "followups": [
-        "What makes statements available to be issued?",
-        "How do recognized and nonrecognized events differ?",
-        "Why are gain contingencies treated differently?"
+        "What happens when financial statements are reissued?",
+        "How is a tax rate change after year-end treated?",
+        "What are pro forma financial data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00050.tbs-steps.v2",
+      "id": "TBS-FAR-00050.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Evaluation date (B2).** Quarry Hill is not an SEC filer, so it looks through the date its statements are available to be issued. That is when they are complete under GAAP and have every approval. The Reporting Calendar shows both on March 12, Year 3.\n2. **Patent suit (second table, B2).** The Events After Year-End log shows Quarry Hill is the plaintiff. A gain is not recorded before it is realized, so only disclose it.\n3. **Benton and the injury suit (B3, B5).** Benton was already weakening in Year 2, and the injury happened in Year 2. Both are recognized: adjust the Year 2 statements.\n4. **Fire and dividend (B4, B6).** Both are new Year 3 conditions, so disclose them without adjusting.\n5. **Lorimer (B7).** It was signed after March 12, so it is neither adjusted nor disclosed.\n6. **Injury liability (third table, B2).** The claim existed at year-end, so the February settlement is the best evidence of the amount owed then: $250,000.\n7. **Dividends payable (third table, B3).** Only the dividend declared on December 8 was still unpaid at year-end, according to the Dividend Record. It is 120,000 shares × $0.50 = $60,000.\n8. **Income effect (third table, B4).** Benton's allowance should be 70% of $180,000, or $126,000. With $30,000 provided, add $96,000 of expense. The injury accrual rises $250,000 - $175,000 = $75,000. Together, $96,000 + $75,000 = $171,000 lowers income, so enter -171,000.",
+      "text": "1. **Evaluation date (first table, B2).** Quarry Hill is not an SEC filer, so it looks through the date its statements are available to be issued. The calendar shows them complete under GAAP and approved on **March 12, Year 3**, with no further approvals needed. The February 24 draft was not approved, and an SEC filer would use March 20, the issue date.\n2. **Hallett suit (second table, B2).** Quarry Hill is the plaintiff, so this is a gain. The suit existed at year-end, which would call for an adjustment if Quarry Hill were the defendant. A gain waits until it is realized, and that was in January, Year 3: **Nonrecognized: disclose in the notes without adjusting Year 2 amounts**.\n3. **Benton and the injury suit (B3 and B5).** Benton had been getting weaker throughout Year 2, so its balance was already impaired. The customer was injured in December, Year 2, so the obligation already existed. For both: **Recognized: adjust the Year 2 financial statements**.\n4. **Fire and March dividend (B4 and B6).** The fire was a new event on February 3. The board declared the dividend on March 2, so nothing was owed at year-end. For both: **Nonrecognized: disclose in the notes without adjusting Year 2 amounts**.\n5. **Lorimer (B7).** The agreement was signed on March 17, after the evaluation period ended on March 12. It does not matter that the statements had not been delivered yet: **Neither adjusted for nor disclosed in the Year 2 financial statements**.\n6. **Injury liability (third table, B2).** The settlement is the best evidence of what was owed at year-end, so the liability becomes **$250,000**. The increase over the accrual is $250,000 - $175,000 = $75,000.\n7. **Dividends payable (third table, B3).** The dividend record shows one declaration still unpaid at year-end, on December 8: 120,000 × $0.50 = **$60,000**. June's was paid in July.\n8. **Effect on income (third table, B4).** Creditors will receive 30%, so 70% of Benton's balance is lost: $180,000 × 70% = $126,000. The allowance already has $30,000, so expense rises by $126,000 - $30,000 = $96,000. Charging the whole $126,000 would count the $30,000 twice. With the injury suit, $96,000 + $75,000 = $171,000, entered as **-$171,000**. The Hallett gain and the fire loss belong to Year 3.",
       "followups": [
-        "Why doesn't the settlement gain count in Year 2?",
-        "When does a declared dividend become a liability?",
-        "Why is Benton's bankruptcy recognized?"
+        "How would an SEC filer treat the Lorimer agreement?",
+        "What if a January fire had caused Benton's failure?",
+        "What if the saw injury had happened in January?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00050.tbs-exhibits.v2",
+      "id": "TBS-FAR-00050.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Reporting Calendar.** It is for the evaluation date. Compare what had happened at each date: the draft, the approval, and delivery. Note whether any other approval was needed. Remember Quarry Hill is not an SEC filer.\n\n**Events After Year-End.** Each event is a row in the second table. For each, ask when the underlying condition arose, whether it is a gain or a loss, and whether it falls inside the evaluation period. The amounts feed the third table, along with the existing allowance and accrual noted in the log.\n\n**Dividend Record.** It is for dividends payable. Check which declarations were unpaid at December 31, Year 2, using each payment date. Use the per-share amount and shares.",
+      "text": "**Reporting Calendar.** This answers the first table, and it also sets the limit for the second.\n\n- **The four dates.** For each one, ask whether the statements were complete under GAAP and whether they had every approval.\n- **The note under the table.** It says whether anyone else had to approve them.\n- **The kind of company.** The task says whether Quarry Hill is an SEC filer, and that decides which date counts. Once you have the date, compare every event with it.\n\n**Events After Year-End.** Each line is a row of the second table, and some of the amounts are needed for the third.\n\n- **January 10.** Notice who sued whom, and when the money was agreed.\n- **January 20.** Look for the reason that Benton failed and when its trouble began. The 30% is what creditors will receive, so work out what they will lose. Then compare that with the allowance already there.\n- **February 3.** Ask whether anything about the loss was true on December 31.\n- **February 15.** More than one date is given, so look for when the customer was hurt. Compare the settlement with the amount accrued.\n- **March 2.** Ask what the company owed on December 31.\n- **March 17.** Check the date against the end of the evaluation period before you think about the event itself.\n\n**Dividend Record.** This is for dividends payable at year-end.\n\n- **Date declared and payment date.** For each dividend, ask whether it had been declared by December 31 and whether it had been paid by then.\n- **Per share and shares.** Multiply them to check the amount. The log has a later declaration that is not in this record, so decide whether it belongs in the year-end balance.",
       "followups": [
-        "What is an SEC filer's evaluation period?",
-        "How is a settled lawsuit after year-end handled?",
-        "How is a dividend declared after year-end reported?"
+        "Must Quarry Hill disclose its evaluation date?",
+        "Would a stock dividend declared in March be treated differently?",
+        "What if Quarry Hill planned in January to sell a warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00050.tbs-concept": 1,
-    "TBS-FAR-00050.tbs-steps": 2,
-    "TBS-FAR-00050.tbs-exhibits": 2
+    "TBS-FAR-00050.tbs-concept": 2,
+    "TBS-FAR-00050.tbs-steps": 3,
+    "TBS-FAR-00050.tbs-exhibits": 3
   }
 }

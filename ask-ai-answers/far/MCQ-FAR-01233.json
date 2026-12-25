@@ -3,45 +3,45 @@
   "hash": "4bd80998b591",
   "answers": [
     {
-      "id": "MCQ-FAR-01233.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-01233.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $52,000. Stock issued for property is recorded at the fair value of what is given or received, whichever is more readily determinable. Grizzly's stock has no market price, but the Polar shares trade at $52.\n\n**$30,000.** This is the par value of Grizzly's shares. Par is a legal amount, not a measure of value.\n\n**$42,000.** This uses the $14 book value of Grizzly's shares, which is not a fair value.\n\n**$45,000.** This is what the seller once paid for the Polar shares.\n\n**$52,000.** This is the answer: 1,000 Polar shares × $52.",
+      "text": "The answer is $52,000. Stock issued for property is recorded at the fair value of the consideration received or of the stock issued, whichever is more readily determinable. Grizzly's stock has no market price, but the Polar shares it received are quoted on a national exchange.\n\n**$30,000.** This is the par value of the 3,000 shares Grizzly issued (3,000 × $10). Par is a legal amount that sets the credit to common stock. It says nothing about the value of what Grizzly received.\n\n**$42,000.** This uses the book value of Grizzly's shares, 3,000 × $14. Book value per share is an accounting measure of net assets per share, not a fair value, and Grizzly's closely held stock has no market price to measure it by.\n\n**$45,000.** This is what the seller paid for the Polar shares. The seller's cost is history; Grizzly records what the shares are worth on the date of the exchange.\n\n**$52,000.** This is the answer: 1,000 Polar shares × $52 quoted price. A quoted price in an active market is the most readily determinable measure available here.\n\n```journal\nDr. Investment in Polar[a] 52,000\n    Cr. Common Stock[e] 30,000\n    Cr. Additional Paid-in Capital[e] 22,000\n```\n\nThe rule looks for the most reliable fair value on either side of the exchange. In the chapter's example, the issuer's stock had a quoted price and the building only an appraisal, so the stock's price was used. Here the situation is reversed: the asset received has the quoted price.",
       "followups": [
         "How is stock issued to an attorney for services measured?",
         "Why is an appraisal less reliable than a quoted price?",
         "How much APIC does Grizzly record here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01233.mcq-concept.v2",
+      "id": "MCQ-FAR-01233.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "With no cash paid, measure the exchange by the most reliable fair value: of the **property received** or of the **stock issued**. A quoted price beats an appraisal. Par value, book value, and a seller's cost are not fair values. (Stock issued to nonemployees for goods or services is measured at the grant-date fair value of the stock.)\n\nGrizzly's stock is closely held, so the quoted Polar price of $52,000 wins. It credits common stock $30,000 and APIC $22,000. See [Issuing Stock for Noncash Consideration](/far/equity/stockholders-equity#issuing-stock-for-noncash-consideration).",
+      "text": "The question tests how to measure stock issued for something other than cash. With cash, the amount received is obvious. With property or services, the company must put a value on the exchange, and it uses the fair value that can be determined most reliably.\n\nThe rule: stock issued for property or services is recorded at the **fair value of the consideration received** or the **fair value of the stock issued**, whichever is more readily determinable. A quoted market price is more reliable than an appraisal. Par value, book value, and the seller's original cost are not fair values at all. (Stock issued to nonemployees for goods or services follows ASC 718 and is measured at the grant-date fair value of the equity instruments issued.)\n\nApplied to Grizzly: its stock is closely held, so it has no market price, and its $14 book value is not a fair value. The Polar shares it received trade on a national exchange at $52, so their fair value, 1,000 × $52 = $52,000, is the readily determinable measure. Grizzly debits the investment for $52,000, credits common stock for the $30,000 par, and credits APIC for $22,000.\n\nThe chapter covers this in [Issuing Stock for Noncash Consideration](/far/equity/stockholders-equity#issuing-stock-for-noncash-consideration).",
       "followups": [
         "What entry records stock issued for a building?",
         "When is the stock's own price the better measure?",
         "How would legal services paid in stock be recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01233.mcq-steps.v1",
+      "id": "MCQ-FAR-01233.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the possible measures.** Grizzly's stock: no market price. Polar shares received: quoted at $52 on a national exchange.\n2. **Pick the more readily determinable fair value.** The quoted price of the Polar shares wins.\n3. **Measure the investment.** 1,000 × $52 = $52,000.\n4. **Split the credit.** Common stock at par: 3,000 × $10 = $30,000. APIC: $52,000 - $30,000 = $22,000.\n5. **Ignore the distractors.** Book value ($14 per share) and the seller's $45,000 cost are not fair values.\n\nThe investment is recorded at $52,000. On the exam, cross out par, book value, and historical cost first, then pick the quoted price.",
+      "text": "1. **The rule.** No cash shows what this exchange was worth. So stock issued for property is recorded at the fair value of what was received or of the stock given up, whichever is easier to determine.\n2. **Grizzly's stock.** It is closely held and has no market price, so its fair value would be hard to establish.\n3. **Polar shares received.** They trade on a national exchange, and a quoted price is the best evidence of fair value.\n4. **Investment.** 1,000 × $52 = **$52,000**.\n5. **Par value.** It decides only how the credit is split: 3,000 × $10 = $30,000 to common stock and the rest to additional paid-in capital.\n\nThe most common slip is to use the $14 book value of Grizzly's stock, which gives $42,000. Book value comes from past costs, not from what a buyer would pay. Another is to use the seller's $45,000 cost, which says nothing about value today.",
       "followups": [
         "What is the full journal entry for this exchange?",
         "How does the rule apply to stock issued for services?",
-        "Why does book value per share not count as fair value?"
+        "What if Grizzly's stock had been traded on an exchange too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-01233.mcq-explain-choices": 2,
-    "MCQ-FAR-01233.mcq-concept": 2,
-    "MCQ-FAR-01233.mcq-steps": 1
+    "MCQ-FAR-01233.mcq-explain-choices": 3,
+    "MCQ-FAR-01233.mcq-concept": 3,
+    "MCQ-FAR-01233.mcq-steps": 2
   }
 }

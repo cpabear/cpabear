@@ -3,45 +3,45 @@
   "hash": "4a59a45dab98",
   "answers": [
     {
-      "id": "TBS-TCP-00010.tbs-concept.v2",
+      "id": "TBS-TCP-00010.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A joint return moves from total income to adjusted gross income to taxable income, and each item belongs at one of those steps.\n\n- **Exclusions.** Municipal interest, gifts, child support, and a refund that gave no tax benefit never enter income.\n- **For AGI.** Items such as your own HSA contribution and student loan interest come off before AGI.\n- **From AGI.** Take the larger of standard or itemized deductions. Qualified overtime comes on top either way. A limited deduction for cash gifts to charity comes on top only if you do not itemize.\n- **Capital losses.** A net loss offsets up to $3,000 of other income.\n\nThe Delgado-Prices' items each fit one of these steps. See [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "text": "An individual return is built in layers: total income, then adjusted gross income (AGI), then taxable income. Where an item belongs decides who benefits from it and what else it changes.\n\n- **What never enters income.** Gifts and child support are not income. Interest may be excluded, depending on who issued the bond. Other receipts turn on their history. A refund of state tax is income only if deducting that tax lowered an earlier year's federal tax. Alimony is income to the person who receives it only under a divorce agreement made before 2019 and not later changed to follow the new rule.\n- **Capital items.** Net them first. Up to $3,000 of a net loss reduces other income. A loss on property used only for personal purposes does not count.\n- **Deductions for AGI.** These help everyone, whether or not they itemize, and they lower the figure that many limits are based on. Student loan interest is one. Money that an employer has already kept out of wages cannot be deducted again.\n- **Deductions from AGI.** Take the larger of the standard deduction or itemized deductions. The temporary deductions for 2025 through 2028 come on top of either. People who do not itemize may also deduct a small amount of cash gifts to charity, while those who do itemize deduct gifts only above a floor of 0.5% of AGI.\n\nFor the Delgado-Prices, work in that order, because each layer needs the one before it. Settle AGI before you test the limits, and do not choose between the standard deduction and itemizing until you have both totals. See [Deductions After OBBBA](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#deductions-after-obbba).",
       "followups": [
-        "When is a state tax refund taxable?",
-        "How is the overtime deduction limited?",
-        "Can a nonitemizer deduct charitable gifts?"
+        "When does bunching charitable gifts into one year pay off?",
+        "How does the cap on state taxes shrink at high income?",
+        "What if health coverage had started partway through the year?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00010.tbs-steps.v2",
+      "id": "TBS-TCP-00010.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **City bond interest (first table, B2).** The organizer shows city general obligation bond interest, which is state and local interest, so exclude it.\n2. **State refund (B3).** Exclude the $900, because they took the standard deduction for 2025 and so got no tax benefit from the state tax.\n3. **Alimony (B4).** Include it in income, since the 2017 decree predates 2019 and was never modified.\n4. **HSA and overtime (B5, B6).** Malik's own HSA payment, made outside payroll, is deducted for AGI. The overtime premium stays in wages and is deducted from AGI.\n5. **Total income (second table, B2).** Add wages $96,400 and $41,000, unemployment $4,200, interest $1,150, dividends $3,400, alimony $6,000 and jury pay $300. The $8,000 loss carryover less the $5,000 gain leaves a $3,000 net capital loss to subtract: $149,450. Child support, the gift, and the loss on the personal car stay out.\n6. **AGI (B3).** Take off the $4,000 HSA contribution and $2,100 of student loan interest: $149,450 - $4,000 - $2,100 = $143,350.\n7. **Deductions (B4).** Itemizing would give $7,800 + $5,900 of state and local taxes, $9,600 of mortgage interest, and the $3,000 of gifts less 0.5% of AGI. That is only about $25,583, under the $32,200 standard deduction. Take the standard deduction, then add $7,200 for overtime and $2,000 of cash gifts, for $41,400.\n8. **Taxable income (B5).** Taxable income is what remains after taking the deductions from AGI: $143,350 - $41,400 = $101,950.",
+      "text": "1. **City of Harlow bond interest (first table, B2).** Interest on state and local bonds is **excluded from gross income**. The $2,300 is only reported for information.\n2. **State tax refund (B3).** The organizer says that the couple took the standard deduction for 2025. The state tax gave them no federal benefit, so the $900 is **excluded**.\n3. **Alimony (B4).** The decree dates from 2017 and was never modified, so the old rule applies and the $6,000 is **included**.\n4. **Malik's HSA contribution (B5).** It was made from the couple's own account, so it is **deducted for AGI**. With the employer's $1,500, the total is $4,000 + $1,500 = $5,500, within the $8,750 family limit.\n5. **Overtime deduction (B6).** The $7,200 stays in Malik's wages and is **deducted from AGI**, so it does not lower AGI.\n6. **Total income (second table, B2).** Capital items come first: $5,000 - $8,000 = -$3,000, all of it deductible. Then add wages, unemployment pay, interest, dividends, alimony, and jury pay: $96,400 + $41,000 + $4,200 + $1,150 + $3,400 + $6,000 + $300 - $3,000 = **$149,450**. Child support and the gift are not income, and the loss on the family car is personal.\n7. **AGI (B3).** Subtract the HSA contribution and the student loan interest: $149,450 - $4,000 - $2,100 = **$143,350**. All of the interest counts, because it is under $2,500 and the couple's income is below the phase-out. The employer's $1,500 is not deducted, because it was never in box 1.\n8. **Deductions from AGI (B4).** Try itemizing first. State taxes are $7,800 + $5,900 = $13,700, mortgage interest is $9,600, and gifts are $3,000 less 0.5% × $143,350, or about $2,283. The total, about $25,583, is less than the $32,200 standard deduction. So add the standard deduction, the overtime, and the $2,000 of gifts allowed to those who do not itemize: $32,200 + $7,200 + $2,000 = **$41,400**. Deducting all $3,000 of gifts would ignore the limit.\n9. **Taxable income (B5).** $143,350 - $41,400 = **$101,950**.",
       "followups": [
-        "Why is the employer's HSA contribution ignored here?",
-        "Why can't the car loss be deducted?",
-        "What if they had itemized?"
+        "What if they had given $15,000 to their church?",
+        "What if Malik's employer had put $5,000 into the HSA?",
+        "What if the couple's modified AGI had been $310,000?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00010.tbs-exhibits.v1",
+      "id": "TBS-TCP-00010.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Organizer Summary.** For each line, decide whether it is included, excluded, or netted, and check what the note beside it says. Note the decree date for alimony, the 2025 standard deduction for the refund, and the capital loss carryover for netting.\n\n**Payments and Statements.** Use these to find the deductions for and from AGI. Separate items paid by the employer from those paid by the couple, and itemized items from the rest. The overtime figure is already in box 1.\n\n**2026 Amounts.** Compare the standard deduction with itemizing, and use the limits and phase-outs to test each deduction. Check the charitable rules for both choices.",
+      "text": "**Client Organizer Summary.** This is for the first three rows of the first table and for total income. Mark each line as income, not income, or part of the capital netting.\n\n- **Wages and unemployment pay.** Use the box 1 amounts as they stand.\n- **Interest.** There are two lines. Ask who pays each.\n- **The gain and the carryover.** Put them together, then apply the yearly limit on a net loss.\n- **Alimony.** The date of the decree and the words \"never modified\" decide it. Do not treat child support in the same way without checking.\n- **State refund.** Look at what the couple deducted for 2025.\n- **Gift and car.** Ask whether each belongs on an income tax return at all.\n\n**Payments and Statements.** This is for the deductions.\n\n- **Overtime compensation.** Notice that it is already in box 1, and that the amount shown is only the premium part.\n- **The two HSA lines.** One was paid by the couple and one by the employer. Decide which can be deducted, and test the total against the limit.\n- **Student loan interest.** Compare it with its limit and with the couple's modified AGI.\n- **State tax, real estate tax, mortgage interest, and gifts.** Add these up as if the couple itemized.\n- **The note below the table.** The spouses' ages rule out any addition to the standard deduction or a senior deduction.\n\n**2026 Amounts.** This gives the limit to apply to each deduction.\n\n- **Standard deduction.** Compare it with your itemized total.\n- **The two charitable lines.** Only one of them can apply. Which one depends on that comparison.\n- **The phase-outs.** Check where each starts. If income is below that point, the rest of the line does not matter.",
       "followups": [
-        "Which payments count toward itemized deductions?",
-        "How does the capital loss limit work?",
-        "What is modified AGI for student loan interest?"
+        "What happens to unspent HSA money at year end?",
+        "Is overtime pay still subject to Social Security tax?",
+        "Which health plans allow HSA contributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00010.tbs-concept": 2,
-    "TBS-TCP-00010.tbs-steps": 2,
-    "TBS-TCP-00010.tbs-exhibits": 1
+    "TBS-TCP-00010.tbs-concept": 3,
+    "TBS-TCP-00010.tbs-steps": 3,
+    "TBS-TCP-00010.tbs-exhibits": 2
   }
 }

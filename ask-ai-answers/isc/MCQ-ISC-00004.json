@@ -3,33 +3,33 @@
   "hash": "3fd725dae54b",
   "answers": [
     {
-      "id": "MCQ-ISC-00004.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00004.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a load balancer. One server cannot handle the holiday traffic, and a load balancer spreads requests across several servers so none is overwhelmed.\n\n**Firewall.** A firewall allows or blocks traffic according to set rules. It decides whether a request may pass, not which web server handles it.\n\n**Router.** A router directs traffic between networks, such as the internet and Bear's internal network. It gets requests to Bear's network but does not share them among servers doing the same job.\n\n**Network switch.** A switch connects devices within one network. It would connect the three servers but would not decide how requests are divided among them.\n\n**Load balancer.** This is the answer. It sits in front of the three identical servers and sends each request to one of them. It also helps availability: if one server fails, the other two keep taking orders.",
+      "text": "The answer is a load balancer. Bear's problem is that one server cannot handle the holiday traffic, and a load balancer spreads incoming requests across several servers so that none is overwhelmed.\n\n**Firewall.** A firewall allows or blocks traffic according to predefined rules. It decides whether a request may pass, not which of the three web servers should handle it. Bear's portal should sit behind a firewall too, as a preventive control, but a firewall would not cure the slowdown.\n\n**Router.** A router directs traffic between networks, such as between the internet and Bear's internal network. It gets customer requests to Bear's network, but it does not share them among several servers that do the same job.\n\n**Network switch.** A switch connects devices within the same network so they can communicate. It would connect the three web servers to Bear's network, but it does not decide how requests are divided among them.\n\n**Load balancer.** This is the answer. Placed in front of the three identical web servers, the load balancer sends each incoming customer request to one of them, so the work is shared. It also helps availability: if one server fails, the other two keep taking orders.\n\nThe stem's own words, requests \"shared among all three, so that no one server is overwhelmed,\" are nearly the chapter's definition of a load balancer.",
       "followups": [
         "How does a load balancer help availability?",
         "Why is a firewall called a preventive control?",
         "What is the difference between a router and a switch?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00004.mcq-concept.v2",
+      "id": "MCQ-ISC-00004.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each piece of network infrastructure has its own job:\n\n| Component | Its job |\n|---|---|\n| Router | Directs traffic between networks, such as the internal network and the internet |\n| Switch | Connects devices within the same network |\n| Firewall | Allows or blocks traffic according to predefined rules |\n| Load balancer | Spreads traffic across several servers so no single server is overwhelmed |\n| Wireless access point | Connects wireless devices to the network |\n\nFor a scenario, name the problem first, then pick the component that solves it. Bear's problem is capacity: it has added servers and needs requests divided among them. A load balancer does that, and it also supports availability, because one server's failure does not stop the portal. See [Network Infrastructure](/isc/information-systems/it-infrastructure#network-infrastructure).",
+      "text": "This question tests what each piece of network infrastructure does. Network infrastructure is the hardware and software that lets devices communicate, and the exam expects candidates to know each component's job for control purposes, not how to configure it.\n\n| Component | Its job |\n|---|---|\n| Router | Directs traffic between networks, such as the internal network and the internet |\n| Switch | Connects devices within the same network |\n| Firewall | Allows or blocks traffic according to predefined rules |\n| Load balancer | Spreads traffic across several servers so no single server is overwhelmed |\n| Wireless access point | Connects wireless devices to the network |\n\nThe way to work a scenario question is to name the problem first, then match it to the one component whose job solves it. Bear's problem is capacity: one web server slows to a crawl under holiday traffic. Bear has already added two identical servers, so what is missing is something to divide incoming requests among the three. That is a load balancer's job.\n\nA load balancer has a control benefit as well. Because the three servers do the same work, the failure of one does not stop the portal, so it supports availability. A firewall does a different job: it is a key preventive control for security, and if it is misconfigured, outsiders may reach financial systems directly. Bear's portal can use both, but only the load balancer shares the load. See [Network Infrastructure](/isc/information-systems/it-infrastructure#network-infrastructure).",
       "followups": [
         "Do I need to know how to configure these devices?",
         "What does a wireless access point do?",
         "What do switches connect inside Bear's network?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00004.mcq-explain-choices": 2,
-    "MCQ-ISC-00004.mcq-concept": 2,
+    "MCQ-ISC-00004.mcq-explain-choices": 3,
+    "MCQ-ISC-00004.mcq-concept": 3,
     "MCQ-ISC-00004.mcq-remember": 1
   }
 }

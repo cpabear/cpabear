@@ -3,45 +3,45 @@
   "hash": "2deba525f220",
   "answers": [
     {
-      "id": "TBS-BAR-00076.tbs-concept.v1",
+      "id": "TBS-BAR-00076.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The accounting for a purchase depends first on whether the buyer acquired a business or only a group of assets.\n\n- **Screen test.** If substantially all of the fair value of the gross assets is in one asset, or in a group of similar assets, the set is not a business. If not, it is a business only when it has at least an input and a substantive process.\n- **Asset acquisition.** Record the total cost, transaction costs included, and share it among the assets by relative fair value. There is no goodwill and no gain.\n- **Business combination.** Record identifiable assets and liabilities at fair value, expense the transaction costs, and record goodwill for the excess. Contingent consideration counts at fair value from the start.\n\nLangwith must run the screen on each deal before recording either one. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "text": "The first question about any purchase is whether the buyer got a business or only some assets. The answer changes almost every number, because a business is recorded at fair value and a group of assets is recorded at cost.\n\n- **The screen test.** If substantially all of the fair value of the gross assets sits in one identifiable asset, or in a group of similar ones, the set is not a business. A set like that is little more than the asset itself.\n- **If the screen is not met.** The set is a business only if it has at least an input and a substantive process that together contribute significantly to creating outputs. Trained employees who perform a critical process are a strong sign.\n- **Asset acquisition.** Add the fees to the price, then share the total among the assets in proportion to their fair values. The assets take up the whole cost, so nothing is left over. A payment that depends on a later event is generally recorded only once it is probable and can be reasonably estimated.\n- **Business combination.** Identifiable assets and liabilities go in at fair value. The buyer's fees are expensed. A promise of a later payment counts as part of the price at its fair value, however likely it is. The excess of price over identifiable net assets is goodwill.\n- **What is identifiable.** An intangible is recorded on its own only if it arises from a contract or legal right, or can be separated and sold.\n- **After closing.** A cash earn-out in a business combination is remeasured at each reporting date. Changes caused by later events go to earnings.\n\nFor Langwith, run the screen on both deals with its own policy on what to combine and what to leave out. Then keep the two sets of rules apart: the same kind of fee, or the same kind of promise, is treated differently under each. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
       "followups": [
-        "What counts as a substantive process?",
-        "What happens if a business is bought for less than fair value?",
-        "How is an earn-out paid in shares treated?"
+        "How is in-process research treated in each kind of purchase?",
+        "What happens if a business costs less than its net assets?",
+        "How is an earn-out payable in shares treated?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00076.tbs-steps.v1",
+      "id": "TBS-BAR-00076.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Screen test (B2).** The Accounting Policy Memo treats land, building, and leases in place as one asset. From the Appraisal Summary, they are worth $9,400,000 of $10,000,000, or 94%.\n2. **Classify the deals (second table, B2, B3).** Deal 1 is an asset acquisition, because the screen test is met: 94% is above the 90% limit. In Deal 2, no single asset comes close. Its workforce runs a critical process and it has inputs, so it is a business combination, because there are inputs and a substantive process.\n3. **Workforce (second table, B4).** An assembled workforce is never recorded on its own. Include its value in goodwill.\n4. **Deal 1 amounts (third table, B2, B3, B4, B5).** The cost includes the fees: $9,500,000 + $250,000 = $9,750,000. That is 97.5% of fair value, so the building is 97.5% × $6,600,000 = $6,435,000. None of the fees is an expense, so enter 0. A 30% chance of approval is not probable, so the added payment is 0. An asset acquisition has no goodwill, so enter 0.\n5. **Deal 2 amounts (third table, C2, C3, C4, C5).** The land and building are recorded at fair value, $4,000,000. The $320,000 of fees is an expense. The earn-out is a liability at its fair value, $700,000. Goodwill is $11,500,000 + $700,000 - $10,200,000 = $2,000,000.\n6. **Record Deal 1 (entry 1).** Each asset gets 97.5% of its own fair value, and the credit is the total cost paid.\n\n```journal\nDr. Land[a] 2,340,000\nDr. Building[a] 6,435,000\nDr. In-place leases[a] 390,000\nDr. Equipment[a] 585,000\nCr. Cash[a] 9,750,000\n```\n\n7. **Remeasure the earn-out (entry 2).** A cash earn-out is a liability kept at fair value. It fell by $700,000 - $550,000 because of orders after closing, so the change is a gain, not an adjustment to goodwill.\n\n```journal\nDr. Contingent consideration liability[l] 150,000\nCr. Gain on contingent consideration[g] 150,000\n```",
+      "text": "1. **The screen for Deal 1 (first table, B2).** The policy memo treats the land, the building, and the leases in place as one asset. The Appraisal Summary puts them at $2,400,000 + $6,600,000 + $400,000 = $9,400,000. The movable equipment counts separately, so $9,400,000 ÷ $10,000,000 × 100 = **94**.\n2. **Classify Deal 1 (second table, B2).** 94% is above the policy's 90%: **Asset acquisition, because the screen test is met**. No one needs to look for a process.\n3. **Classify Deal 2 (B3).** The largest single asset is the $4,000,000 of land and building, far less than 90% of the $11,000,000 of gross assets without cash. So look further. Rowanhurst has inputs, and its 85 trained employees run the freezers and deliveries: **Business combination, because there are inputs and a substantive process**.\n4. **The workforce (B4).** It arises from no contract or legal right and cannot be sold separately: **Include its value in goodwill**.\n5. **Deal 1 amounts (third table, B2 to B5).** The cost includes the fees: $9,500,000 + $250,000 = $9,750,000. That is 97.5% of the $10,000,000 fair value, so the building is 97.5% × $6,600,000 = **$6,435,000**. Fees expensed are **$0**, because they are in the assets. The added payment is **$0**, because a 30% chance of approval is not probable. Goodwill is **$0**, because the whole cost goes to the assets.\n6. **Deal 2 amounts (C2 to C5).** The land and freezer building are recorded at fair value, **$4,000,000**. The fees of **$320,000** are expensed. The promise to the sellers is a liability at its August 1 fair value, **$700,000**. Goodwill is $11,500,000 + $700,000 - $10,200,000 = **$2,000,000**. Do not subtract the $650,000: it is already inside that figure.\n7. **Record Deal 1 (entry 1).** Give each asset 97.5% of its own fair value. Recording them at fair value would need a $250,000 gain, which an asset acquisition does not allow.\n\n```journal\nDr. Land[a] 2,340,000\nDr. Building[a] 6,435,000\nDr. In-place leases[a] 390,000\nDr. Equipment[a] 585,000\nCr. Cash[a] 9,750,000\n```\n\n8. **Remeasure the earn-out (entry 2).** It will be paid in cash, so it is a liability at fair value. It fell by $700,000 - $550,000 = $150,000 because of slower orders in the fall. That happened after closing, so it is a gain in earnings and goodwill stays the same.\n\n```journal\nDr. Contingent consideration liability[l] 150,000\nCr. Gain on contingent consideration[g] 150,000\n```",
       "followups": [
-        "Why doesn't the earn-out's decline reduce goodwill?",
-        "What if Pickworth Point had come with a trained staff?",
-        "When would Langwith record the added payment in Deal 1?"
+        "When would Langwith record the added payment in Deal 1?",
+        "What would Deal 1's numbers be if it were a business?",
+        "What if facts from August 1 had caused the drop?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00076.tbs-exhibits.v1",
+      "id": "TBS-BAR-00076.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Summary of the Two Deals.** For each deal, look for employees, systems, and processes, which help you decide whether it is a business. Then sort the money: cash to the seller, fees to other parties, and a payment that depends on a later event. For that payment, note the chance of it in Deal 1 and its fair value on two dates in Deal 2. The reason for the change matters for entry 2.\n\n**Appraisal Summary.** The first table gives the shares for the screen test and for allocating the cost in Deal 1. The second gives the net assets for Deal 2. Decide how the workforce estimate should be treated, since one response asks about it. You can skip the carrying amount on the sellers' books.\n\n**Accounting Policy Memo.** Use the second paragraph first, because it says which items to combine and what to leave out. Then compare your percentage with the limit in the first paragraph. The third paragraph is for a deal that does not meet the screen.",
+      "text": "**Summary of the Two Deals.** Read each deal twice: once for what came with it, and once for the money.\n\n- **What came with it.** Note any employees, systems, or contracts that would let the set keep running by itself. This matters only if the screen test leaves the question open.\n- **Cash to the seller.** This is the main part of the price in both deals.\n- **Fees to other parties.** Decide for each deal whether they join the cost of what was bought or are an expense.\n- **The added payment.** Deal 1 gives you a chance of paying, and Deal 2 gives you a fair value. Each figure fits one of the two sets of rules, so check which rules apply before you use it.\n- **The December 31 value.** This is for entry 2. The last sentence gives the reason for the change, which decides what the other side of the entry is.\n- **Details that change no answer.** The number of customers and the market rates on the tenants' leases.\n\n**Appraisal Summary.** This is for the screen test, the allocation, and goodwill.\n\n- **Deal 1.** Use the four values twice: to find the share in one asset, and to spread the cost.\n- **Deal 2.** Use the values to see whether any one asset dominates, and the identifiable net assets to compute goodwill. The cash line needs care in one of these uses.\n- **The workforce estimate.** The appraiser left it out of the table. Ask whether it meets either test for a separate intangible asset.\n- **The sellers' books.** The $6,900,000 carrying amount changes no answer.\n\n**Accounting Policy Memo.** This tells you how to run the screen.\n\n- **Item 1.** It gives the percentage that settles the test.\n- **Item 2.** It says which assets to add together, which to keep apart, and what to leave out. Apply it before you divide.\n- **Item 3.** Turn to it only for a deal that does not meet the screen, and match its words to the facts about that deal.",
       "followups": [
-        "Why does the screen test look at gross assets?",
-        "Which intangible assets are recorded apart from goodwill?",
-        "What is a measurement period adjustment?"
+        "What is a group of similar identifiable assets?",
+        "How is a reacquired right recorded in a business combination?",
+        "When is a customer list recorded apart from goodwill?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00076.tbs-concept": 1,
-    "TBS-BAR-00076.tbs-steps": 1,
-    "TBS-BAR-00076.tbs-exhibits": 1
+    "TBS-BAR-00076.tbs-concept": 2,
+    "TBS-BAR-00076.tbs-steps": 2,
+    "TBS-BAR-00076.tbs-exhibits": 2
   }
 }

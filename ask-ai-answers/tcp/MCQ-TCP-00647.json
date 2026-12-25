@@ -3,28 +3,28 @@
   "hash": "56382d60fc60",
   "answers": [
     {
-      "id": "MCQ-TCP-00647.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00647.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $12,000. Exchange expenses first reduce the cash boot received, so only $30,000 - $18,000 = $12,000 of boot triggers gain.\n\n**$12,000.** This is the answer. The amount realized is the $570,000 building plus $30,000 of cash, less $18,000 of expenses: $582,000. The realized gain is $582,000 - $350,000 basis = $232,000. Polar recognizes the lesser of that and the $12,000 net boot.\n\n**$30,000.** This taxes all the cash. The $18,000 spent on exchange expenses comes off the cash boot first.\n\n**$48,000.** This adds the $18,000 of expenses to the $30,000 of cash, as if paying them were more boot received. Expenses Polar pays reduce its boot.\n\n**$232,000.** This is the whole realized gain. In a like-kind exchange, gain is recognized only up to the net boot received.",
+      "text": "The answer is $12,000. Exchange expenses first reduce the cash boot received, so only $30,000 - $18,000 = $12,000 of boot triggers gain.\n\n**$12,000.** This is the answer. Polar's amount realized is the $570,000 office building plus $30,000 of cash, less $18,000 of exchange expenses: $582,000. Its realized gain is $582,000 - $350,000 = $232,000. The expenses reduce the cash boot to $12,000, and Polar recognizes the lesser of $12,000 or $232,000.\n\n**$30,000.** This taxes all of the cash. Exchange expenses are not deducted; they reduce the amount realized and, in the order Form 8824 uses, first reduce the cash boot received. Cash that goes to pay the costs of the exchange does not trigger gain.\n\n**$48,000.** This adds the $18,000 of expenses to the $30,000 of cash, as if paying them were more boot received. Expenses Polar pays reduce its boot; they never add to it.\n\n**$232,000.** This is the whole realized gain, as if receiving cash made the exchange taxable. Gain is recognized only to the extent of net boot received.\n\nThe six years Polar used the warehouse are there to distract; they matter for the holding period that tacks onto the office building, not for the gain. Polar's basis in the office building is $350,000 - $12,000 + $12,000 = $350,000, which is the $570,000 FMV less the $220,000 deferred gain.",
       "followups": [
         "What if the expenses had been $40,000?",
         "Are exchange expenses ever deducted as business expenses?",
         "How long is Polar treated as holding the office building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00647.mcq-concept.v2",
+      "id": "MCQ-TCP-00647.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Exchange expenses, such as brokers' commissions and title fees, are not deducted. Like selling expenses, they reduce the amount realized and so the realized gain. They are also applied in a set order, the one Form 8824 follows:\n\n1. First, they reduce the cash and other boot received, but not below zero.\n2. Any expenses left over are added to the basis of the new property, like boot given.\n\nSo cash that goes to pay the costs of the exchange does not trigger gain. Here $18,000 of the $30,000 cash covered expenses, leaving $12,000 of boot, the gain Polar recognizes. See [Exchange Expenses](/tcp/property-transactions/nontaxable-disposition-of-assets#exchange-expenses).",
+      "text": "This question tests how exchange expenses, such as brokers' commissions and title fees, are handled in a like-kind exchange.\n\nExchange expenses work like selling expenses on a sale. They are not deducted. Instead, they reduce the amount realized, and so the realized gain. Then they are put to work in a set order, the one Form 8824 follows:\n\n1. They reduce the cash and other boot received, but not below zero, so cash that goes to pay the costs of the exchange does not trigger gain.\n2. Any expenses left over are added to the basis of the new property, like boot given.\n\n| Step | Polar | Amount |\n|---|---|---:|\n| Amount realized | $570,000 + $30,000 - $18,000 | $582,000 |\n| Realized gain | $582,000 - $350,000 | $232,000 |\n| Net boot received | $30,000 - $18,000 | $12,000 |\n| Recognized gain | Lesser of $12,000 or $232,000 | $12,000 |\n| Deferred gain | $232,000 - $12,000 | $220,000 |\n| Basis of office building | $350,000 - $12,000 + $0 + $12,000 | $350,000 |\n\nIn effect, $18,000 of the cash paid for the exchange itself, so only the other $12,000 is cash Polar took out of its investment, and that is the amount taxed. See [Exchange Expenses](/tcp/property-transactions/nontaxable-disposition-of-assets#exchange-expenses).",
       "followups": [
         "Is a qualified intermediary's fee an exchange expense?",
         "How would the expenses work with no cash received?",
         "Do the expenses change the deferred gain too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00647.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00647.mcq-explain-choices": 2,
-    "MCQ-TCP-00647.mcq-concept": 2,
+    "MCQ-TCP-00647.mcq-explain-choices": 3,
+    "MCQ-TCP-00647.mcq-concept": 3,
     "MCQ-TCP-00647.mcq-steps": 1
   }
 }

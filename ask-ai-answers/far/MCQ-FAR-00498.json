@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00498.mcq-steps.v1",
+      "id": "MCQ-FAR-00498.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the gain on realization.** $220,000 - $160,000 = $60,000.\n2. **Allocate the gain 50:30:20.** Bear $30,000, Polar $18,000, Panda $12,000.\n3. **Update the capital balances.** Bear $90,000 + $30,000 = $120,000. Polar $30,000 + $18,000 = $48,000. Panda $30,000 + $12,000 = $42,000.\n4. **Compute the cash to distribute.** $40,000 + $220,000 - $50,000 of liabilities = $210,000.\n5. **Check that cash equals total capital.** $120,000 + $48,000 + $42,000 = $210,000.\n6. **Distribute by capital balances.** Polar receives $48,000.\n\nOn the exam, use the profit-and-loss ratio only for gains and losses. Once they are allocated, the answer is the partner's capital balance.",
+      "text": "1. **Gain on the sale.** The assets sold for more than their carrying amount: $220,000 - $160,000 = $60,000.\n2. **Polar's share of the gain.** Gains and losses in a liquidation follow the profit-and-loss ratio, as they do in any year: 30% × $60,000 = $18,000.\n3. **Polar's capital.** $30,000 + $18,000 = $48,000. Once the gain is allocated, each partner is paid its capital balance, so Polar receives **$48,000**.\n4. **Cash to distribute.** Creditors are paid before partners: $40,000 + $220,000 - $50,000 = $210,000.\n5. **Check.** Bear's balance is $90,000 + $30,000 = $120,000, and Panda's is $30,000 + $12,000 = $42,000. The three add up to the cash: $120,000 + $48,000 + $42,000 = $210,000.\n\nThe most common slip is to split the $210,000 of cash in the 50:30:20 ratio, which gives Polar $63,000. That ratio shares only the gain. Another is to share the gain by capital balances, which gives Polar 20% of it and $42,000 in all.",
       "followups": [
         "What entry distributes the cash to the partners?",
         "What if the assets sold for only $40,000?",
         "Is the gain allocated before the liabilities are paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00498.mcq-explain-choices": 1,
     "MCQ-FAR-00498.mcq-concept": 1,
-    "MCQ-FAR-00498.mcq-steps": 1
+    "MCQ-FAR-00498.mcq-steps": 2
   }
 }

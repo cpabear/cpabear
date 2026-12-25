@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00051.mcq-concept.v2",
+      "id": "MCQ-TCP-00051.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The estimated tax rules treat the alternative minimum tax (AMT) as part of the year's tax. So a year with a large AMT, such as one with an incentive stock option exercise whose shares are still held at year end, needs larger payments.\n\nThe required annual payment is the lesser of:\n\n- 90% of this year's tax, including any AMT, or\n- 100% of last year's tax, or 110% if last year's AGI exceeded $150,000.\n\nMorgan's 2027 tax is the $70,000 tentative minimum tax, since it exceeds the regular tax. So 90% of it, $63,000, is less than 110% of the 2026 tax, $66,000, and is the required payment.\n\nSee [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "text": "This question tests what \"tax\" means in the estimated tax rules: it includes the AMT.\n\nThe idea: the required annual payment keeps a taxpayer paying the year's tax as income is earned, and the AMT is part of that tax. So a year with a large AMT, such as one with an incentive stock option exercise whose shares are still held at year end, needs larger payments. The chapter's introduction flags this link: an ISO exercise can create AMT that the estimated payments must cover.\n\nThe rule: the required annual payment is the lesser of 90% of the current year's tax, including any AMT, or 100% of the prior year's tax (110% if prior-year AGI exceeded $150,000).\n\n| Morgan | Amount |\n|---|---:|\n| 2027 regular tax | $58,000 |\n| AMT: $70,000 tentative minimum tax - $58,000 | 12,000 |\n| 2027 total tax | $70,000 |\n| 90% of 2027 tax | $63,000 |\n| 110% of 2026 tax of $60,000 (2026 AGI $220,000) | $66,000 |\n| Required annual payment, the lesser | $63,000 |\n\nMorgan pays it in four installments of $15,750. A client who exercises ISOs early in the year should size the estimates with the AMT in mind, rather than discovering it when the return is prepared. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
       "followups": [
         "When are Morgan's four 2027 installments due?",
         "How does the underpayment penalty work?",
         "Would the annualized method help with a December exercise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00051.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00051.mcq-explain-choices": 1,
-    "MCQ-TCP-00051.mcq-concept": 2,
+    "MCQ-TCP-00051.mcq-concept": 3,
     "MCQ-TCP-00051.mcq-steps": 1
   }
 }

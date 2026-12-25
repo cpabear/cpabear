@@ -3,33 +3,33 @@
   "hash": "a2971c373457",
   "answers": [
     {
-      "id": "MCQ-ISC-00144.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00144.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is each record in the Vendors table that has no TaxID. A relation is a table, a tuple is a record (row), and an attribute is a field (column).\n\n**Each field of the Vendors table that holds no values.** This mixes up tuples with attributes. The auditor wants rows, with TaxID only as the test, not a list of empty columns.\n\n**Each record in the Vendors table that has no TaxID.** This is the answer. NULL means the value is missing:\n\n```sql\nSELECT * FROM Vendors WHERE TaxID IS NULL;\n```\n\n**Each table linked to Vendors that lacks a TaxID field.** A relation is the table itself, not a link between tables.\n\n**Each TaxID value that appears on more than one vendor.** That tests for duplicates. NULL means no value, not a repeat.",
+      "text": "The answer is each record in the Vendors table that has no TaxID. The request uses the formal vocabulary of relational databases: a relation is a table, a tuple is a record (a row), and an attribute is a field (a column). Translated, it asks for every row of Vendors whose TaxID field is empty.\n\n**Each field of the Vendors table that holds no values.** This confuses tuples with attributes. A field is an attribute, a column. The request names one attribute, TaxID, only as the test, and asks for the tuples, the rows, in which that attribute is NULL.\n\n**Each record in the Vendors table that has no TaxID.** This is the answer. \"Every tuple in the Vendors relation\" means every record in the Vendors table, and \"whose TaxID attribute is NULL\" limits the list to records whose TaxID field holds no value. NULL means missing. The query behind the request is:\n\n```sql\nSELECT * FROM Vendors WHERE TaxID IS NULL;\n```\n\n**Each table linked to Vendors that lacks a TaxID field.** This reads \"relation\" as a link between tables. In formal terms a relation is the table itself, so the request is about Vendors alone. Tables linked to Vendors are other relations, and the request says nothing about them.\n\n**Each TaxID value that appears on more than one vendor.** This is a different test, for duplicate tax IDs, which would group the rows by TaxID and count them. NULL does not mean repeated; it means no value was recorded.\n\nThe list is worth having: a vendor with no taxpayer identification number on file has skipped a step in vendor approval and cannot be matched to tax records.",
       "followups": [
         "How would the auditor find vendors sharing one TaxID?",
         "What data type should a TaxID field use?",
         "Is an empty text TaxID the same as NULL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00144.mcq-concept.v2",
+      "id": "MCQ-ISC-00144.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A relational database stores data in tables, each about one kind of thing. Database theory has formal names:\n\n| Formal term | Everyday terms | In this request |\n|---|---|---|\n| Relation | Table, file | Vendors |\n| Tuple | Record, row | One vendor |\n| Attribute | Field, column | TaxID |\n\nEvery record has the same fields, and every field holds one value of one kind. A missing value is NULL, which is not zero. So the request asks for rows of Vendors with an empty TaxID. See [Tables, Records, and Fields](/isc/data-management/relational-databases#tables-records-and-fields).",
+      "text": "This question tests the vocabulary of a relational database, in its formal and everyday forms.\n\nA relational database stores data in tables, each about one kind of thing. Each row is one instance of that thing, such as one vendor, and each column is one fact about it, such as the vendor's tax ID. Database theory has its own names for these, and the exam may use any of them:\n\n| Formal term | Everyday terms | In this request |\n|---|---|---|\n| Relation | Table, file | Vendors |\n| Tuple | Record, row | One vendor |\n| Attribute | Field, column | TaxID |\n\nTwo features make a table relational rather than a spreadsheet: every record has the same fields, and every field holds one value of one kind. A field with no value holds NULL, which means missing, not zero and not repeated.\n\nApplied to the request, \"every tuple in the Vendors relation\" is every record in the Vendors table, and \"whose TaxID attribute is NULL\" keeps only the records in which the TaxID field is empty. The result is a list of vendors, one row each, with no taxpayer identification number on file. That is why the answer is each record in the Vendors table that has no TaxID: the request asks for rows, filtered by one column, in one table. See [Tables, Records, and Fields](/isc/data-management/relational-databases#tables-records-and-fields).",
       "followups": [
         "What does \"entity\" mean in a database diagram?",
         "Why must every field hold just one value?",
         "What query returns those vendor records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00144.mcq-explain-choices": 2,
-    "MCQ-ISC-00144.mcq-concept": 2,
+    "MCQ-ISC-00144.mcq-explain-choices": 3,
+    "MCQ-ISC-00144.mcq-concept": 3,
     "MCQ-ISC-00144.mcq-remember": 1
   }
 }

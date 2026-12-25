@@ -3,33 +3,33 @@
   "hash": "bd45ce63cbe3",
   "answers": [
     {
-      "id": "MCQ-AUD-01013.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01013.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclaim an opinion on ICFR or withdraw from the engagement. Management's refusal restricts the scope, and AS 2201 calls for this when sufficient evidence cannot be obtained.\n\n**A qualified opinion that excepts the subsidiary.** There is no qualified ICFR opinion, and the auditor cannot carve out the untested part.\n\n**An adverse opinion because of the restriction.** Adverse answers a material weakness. Here evidence is missing, not controls proven to fail.\n\n**Disclaim an opinion or withdraw.** This is the answer. A subsidiary with 40% of revenue went untested, with no other way to get evidence.\n\n**An unqualified opinion based on the controls it tested.** That needs sufficient evidence on ICFR as a whole. Clean results elsewhere say nothing about the untested part.",
+      "text": "The answer is to disclaim an opinion on ICFR or withdraw from the engagement. Management's refusal is a restriction on the scope of the engagement, and when it keeps the auditor from obtaining sufficient evidence, AS 2201 calls for a disclaimer or withdrawal.\n\n**A qualified opinion that excepts the subsidiary.** There is no qualified opinion on ICFR. In a financial statement audit, a scope limitation can lead to a qualified opinion, but ICFR is either effective or it is not, and the auditor cannot carve out the part it could not test.\n\n**An adverse opinion because of the restriction.** An adverse opinion responds to a material weakness, and none has been identified. The problem here is missing evidence, not a known failure of controls. Calling the controls ineffective would state a conclusion the auditor has no evidence for.\n\n**Disclaim an opinion or withdraw.** This is the answer. The auditor cannot obtain sufficient evidence about controls over a subsidiary with 40% of consolidated revenue in any other way, so it cannot form an opinion on ICFR as a whole.\n\n**An unqualified opinion based on the controls it tested.** An unqualified opinion requires sufficient evidence about ICFR as a whole, and controls over 40% of revenue went untested. The fact that the work elsewhere found no material weakness is there to tempt this choice; it says nothing about the part the auditor could not see.",
       "followups": [
         "Why can't the auditor just exclude the subsidiary?",
         "Could another auditor's report cover the subsidiary's controls?",
         "Does a significant deficiency change the ICFR opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01013.mcq-concept.v2",
+      "id": "MCQ-AUD-01013.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The ICFR opinion answers whether the company maintained effective ICFR at year-end: yes, no, or cannot tell. There is no \"yes, except for.\"\n\n| Situation | Opinion on ICFR |\n|---|---|\n| No material weakness | Unqualified |\n| Significant deficiencies only | Unqualified |\n| One or more material weaknesses | Adverse |\n| Restriction on the scope of the engagement | Disclaimer, or withdrawal from the engagement |\n\nA financial statement opinion can be qualified for a scope limitation; an ICFR opinion cannot. Kodiak's refusal is a scope restriction, so the auditor disclaims or withdraws.\n\nSee [The Opinion on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control).",
+      "text": "This question tests the possible forms of the opinion on ICFR, and in particular what happens when the auditor cannot get the evidence it needs.\n\nThe idea is that the ICFR opinion answers one yes-or-no question: did the company maintain effective ICFR as of year-end? The auditor can say yes, say no, or say it cannot tell. There is no \"yes, except for.\"\n\n| Situation | Opinion on ICFR |\n|---|---|\n| No material weakness | Unqualified |\n| Significant deficiencies only | Unqualified |\n| One or more material weaknesses | Adverse |\n| Restriction on the scope of the engagement | Disclaimer, or withdrawal from the engagement |\n\nA financial statement opinion can be qualified for a scope limitation; an ICFR opinion cannot.\n\nKodiak's management refused to let the auditor test controls at a subsidiary with 40% of consolidated revenue, and the auditor could not get the evidence any other way. That is a scope restriction, not a material weakness, so an adverse opinion would claim a failure nobody found. The clean results elsewhere cannot support an unqualified opinion on ICFR as a whole, and a qualified opinion does not exist. The auditor disclaims an opinion on ICFR or withdraws. See [The Opinion on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control).",
       "followups": [
         "Why is there no qualified opinion on internal control?",
         "Do significant deficiencies appear in the auditor's report?",
         "What other situations require modifying the ICFR report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01013.mcq-explain-choices": 2,
-    "MCQ-AUD-01013.mcq-concept": 2,
+    "MCQ-AUD-01013.mcq-explain-choices": 3,
+    "MCQ-AUD-01013.mcq-concept": 3,
     "MCQ-AUD-01013.mcq-remember": 1
   }
 }

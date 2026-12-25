@@ -3,33 +3,33 @@
   "hash": "a934391dff79",
   "answers": [
     {
-      "id": "MCQ-ISC-00643.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00643.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclose the move in the service auditor's report. It is a subsequent event that users would be misled not to know about, and management will not disclose it.\n\n**Disclose the move in the service auditor's report.** This is the answer. The move on February 10, Year 2, arose after the period, so it leaves the Year 1 opinion alone.\n\n**Qualify the opinion on operating effectiveness for Year 1.** The move says nothing about how controls worked in Year 1.\n\n**Take no action, since the move occurred after the period.** The opinion does not change, but an event users need to know must still be disclosed.\n\n**Test the new provider's controls before dating the report.** The new provider played no part in the Year 1 system.",
+      "text": "The answer is to disclose the move in the service auditor's report. The move is a subsequent event of the second kind, a condition arising after the period. It does not affect the opinion on Year 1, but users would be misled without knowing of it, and when management will not disclose such an event in the description, the service auditor discloses it in the report.\n\n**Disclose the move in the service auditor's report.** This is the answer. The move happened on February 10, Year 2, between the end of the period (December 31, Year 1) and the planned report date (March 6, Year 2), so it is a subsequent event. Because it is a new condition, not evidence about Year 1, it leaves the opinion alone. But the service auditor has concluded that users would be misled without knowing of it, and management has declined to mention it, so the disclosure falls to the service auditor.\n\n**Qualify the opinion on operating effectiveness for Year 1.** The move says nothing about how controls operated during Year 1, when the old hosting arrangement was in place. A condition arising after the period does not affect the opinion on that period.\n\n**Take no action, since the move occurred after the period.** This gets only half the rule. The opinion does not change, but an event significant enough that users would be misled without knowing of it must still be disclosed. Doing nothing would leave users reading about a hosting arrangement that no longer exists, without warning.\n\n**Test the new provider's controls before dating the report.** The examination covers Year 1, when the new provider played no part in Bear Co.'s system. Its controls are outside both the period and the subject matter, so testing them would support nothing in this report.",
       "followups": [
         "What if the move had happened in November, Year 1?",
         "What procedures does the service auditor use to find subsequent events?",
         "Why doesn't the move change the Year 1 opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00643.mcq-concept.v2",
+      "id": "MCQ-ISC-00643.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Subsequent events occur between the end of the period and the report date. They come in two kinds.\n\n| Kind | Example | Effect |\n|---|---|---|\n| Evidence about conditions during the period | A breach found in January that began in November | May require changes to the description or affect the opinion |\n| Conditions arising after the period | A major system replacement in February | Does not affect the opinion on the period; disclosed if users would be misled without knowing it |\n\nFor the second kind, management normally discloses the event in its description. If management does not, the service auditor discloses it in its report. The hosting move is a new condition after the period, so the opinion stands and disclosure is needed. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "text": "This question tests how the service auditor handles a subsequent event that arises after the period.\n\nThe idea: a Type 2 report speaks about a past period, but users read it later. If something significant changes between the end of the period and the report date, the opinion about the period stays true, yet users who did not know about the change could draw the wrong conclusions from the report. The remedy is disclosure, not a different opinion.\n\nThe rule: subsequent events occur between the end of the period and the date of the service auditor's report, and they come in two kinds:\n\n| Kind | Example | Effect |\n|---|---|---|\n| Evidence about conditions during the period | A breach found in January that began in November | May require changes to the description or affect the opinion |\n| Conditions arising after the period | A major system replacement in February | Does not affect the opinion on the period; disclosed if users would be misled without knowing it |\n\nFor the second kind, management normally discloses the event in its description. If management does not, the service auditor discloses it in its report.\n\nApplied to Bear Co.: the period ended December 31, Year 1, and the report will be dated March 6, Year 2. The move to a new hosting provider on February 10, Year 2, falls in that window and is a new condition, so the Year 1 opinion is unaffected. The service auditor has concluded that users would be misled without knowing of it, and management declines to mention it in the description, so the service auditor discloses the move in its report. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
       "followups": [
         "How would a fact found after March 6 be handled?",
         "What if management had disclosed the move in its description?",
         "How does the representation letter address events after the period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00643.mcq-explain-choices": 2,
-    "MCQ-ISC-00643.mcq-concept": 2,
+    "MCQ-ISC-00643.mcq-explain-choices": 3,
+    "MCQ-ISC-00643.mcq-concept": 3,
     "MCQ-ISC-00643.mcq-remember": 1
   }
 }

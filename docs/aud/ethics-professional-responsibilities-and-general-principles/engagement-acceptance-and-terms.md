@@ -23,7 +23,7 @@ Second, **management must acknowledge and understand its responsibilities**:
 - for designing, implementing, and maintaining internal control relevant to preparing financial statements that are free from material misstatement; and
 - for giving the auditor access to all relevant information, any additional information the auditor requests, and unrestricted access to people within the entity.
 
-Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline.
+Management also agrees to provide written representations at the end of the audit confirming these responsibilities. If a precondition is missing, the auditor should not accept the engagement unless law or regulation requires it. Likewise, if management imposes a limitation on the scope of the work so severe that the auditor expects to disclaim an opinion, the auditor should decline, unless law or regulation requires the audit.
 
 <MultipleChoice id="MCQ-AUD-00099">
 

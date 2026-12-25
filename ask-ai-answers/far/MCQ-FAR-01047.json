@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01047.mcq-steps.v1",
+      "id": "MCQ-FAR-01047.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Carry the bonds at their net amount.** $800,000 face + $30,000 premium - $12,000 issuance costs = $818,000.\n2. **Split the lease liability.** $240,000 - $40,000 due in Year 3 = $200,000 noncurrent.\n3. **Keep the whole deferred tax liability.** $55,000; deferred taxes are always noncurrent.\n4. **Exclude the current items.** Accrued interest ($20,000), accounts payable ($95,000), and the $40,000 lease portion are current.\n5. **Add.** $818,000 + $200,000 + $55,000 = $1,073,000.\n\nTotal noncurrent liabilities are $1,073,000. On the exam, check the sign of every adjustment to a liability: premiums add, while discounts and issuance costs subtract.",
+      "text": "1. **Bonds, net.** Bonds are carried at face amount, adjusted for the premium and the issuance costs. A premium adds to the liability, because investors paid more than face, while debt issuance costs are deducted: $800,000 + $30,000 - $12,000 = $818,000.\n2. **Lease liability.** Split it by due date. The $40,000 due in Year 3 is current: $240,000 - $40,000 = $200,000 noncurrent.\n3. **Deferred tax liability.** The whole $55,000 is noncurrent. Deferred taxes are never split by timing, so the $15,000 that reverses in Year 3 stays here.\n4. **Current items.** The accrued interest ($20,000) and the accounts payable ($95,000) are due within a year, so they stay out. The interest is not part of the bonds' carrying amount.\n5. **Total noncurrent liabilities.** $818,000 + $200,000 + $55,000 = **$1,073,000**.\n\nThe most common slip is to move the $15,000 of deferred tax to current liabilities, which gives $1,058,000. Subtracting the premium instead of adding it gives $1,013,000.",
       "followups": [
         "What if the premium were a $30,000 discount instead?",
-        "Where does the $40,000 lease portion go?",
+        "What are Panda's total current liabilities?",
         "Would bonds due in Year 3 change the total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01047.mcq-explain-choices": 1,
     "MCQ-FAR-01047.mcq-concept": 1,
-    "MCQ-FAR-01047.mcq-steps": 1
+    "MCQ-FAR-01047.mcq-steps": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "40ce127e073b",
   "answers": [
     {
-      "id": "MCQ-BAR-01677.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01677.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $30,000. After a lease begins, a governmental fund treats each payment like debt: a debt service expenditure when due, split between interest and principal.\n\n**$6,237.** This counts only interest. The fund reports no lease liability, so principal is an expenditure too.\n\n**$25,274.** This is a year's amortization. The lease's present value is $30,000 × 4.212364 = $126,371, and $126,371 ÷ 5 gives $25,274. The fund reports no lease asset, so it has nothing to amortize.\n\n**$30,000.** This is the answer: the Year 2 payment, $6,237 of interest and $23,763 of principal.\n\n**$31,511.** This is the government-wide expense: amortization of $25,274 plus interest of $6,237.",
+      "text": "The answer is $30,000. After a lease commences, a governmental fund treats each payment like a payment on general long-term debt: a debt service expenditure, split between interest and principal, recognized when it is due.\n\n**$6,237.** This counts only the interest. It treats the $23,763 of principal as a reduction of a lease liability, which is how the government-wide statements handle it. The fund reports no lease liability, so principal is a debt service expenditure just like interest.\n\n**$25,274.** This is one year's amortization of the lease asset, $126,371 ÷ 5 years, the lease term being shorter than the eight-year useful life. Amortization is a government-wide expense. The fund reports no lease asset, so there is nothing to amortize.\n\n**$30,000.** This is the answer: the payment due December 31, Year 2, all of it a debt service expenditure, $6,237 of interest and $23,763 of principal. The capital outlay was a Year 1 expenditure, recorded at commencement.\n\n**$31,511.** This is the government-wide expense for Year 2: amortization of $25,274 plus interest of $6,237. The fund uses modified accrual, so it reports the payment due, not amortization.\n\n| Year 2 | General fund | Government-wide |\n|---|--:|--:|\n| Interest | $6,237 | $6,237 |\n| Principal | 23,763 | Reduces the liability |\n| Amortization | None | 25,274 |\n| Total | $30,000 | $31,511 |",
       "followups": [
         "What did the general fund report at commencement in Year 1?",
         "How would a 12-month lease be reported?",
         "How does the reconciliation adjust for lease principal paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01677.mcq-concept.v2",
+      "id": "MCQ-BAR-01677.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In the funds, a lease looks like buying the asset with borrowed money (GASB 87):\n\n- **At commencement:** a capital outlay expenditure and an other financing source, both equal to the present value of the payments. The fund balance sheet shows no lease asset or liability.\n- **Each payment:** a debt service expenditure, split between principal and interest, recognized when due.\n- **Government-wide:** a lease asset that is amortized, and a lease liability with interest expense.\n\nSo in Year 2 the fund reports just the payment. See [Leases Paid from Governmental Funds](/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds).",
+      "text": "The question tests how a governmental fund reports a lease after its commencement year.\n\nThe idea: in the funds, a lease looks like buying the asset with borrowed money. The fund records the purchase once, at commencement, and after that records each payment like a payment on a loan.\n\nThe rule under GASB 87, as the chapter describes it:\n\n- **At commencement:** a capital outlay expenditure and an other financing source, each equal to the initial lease liability, the present value of the payments. Neither the lease asset nor the lease liability goes on the fund balance sheet.\n- **Each later payment:** a debt service expenditure, split between principal and interest, recognized when due.\n- **Government-wide:** a lease asset, which is amortized, and a lease liability, with interest expense.\n\nApplied to Bear City's sweeper: the initial liability was $30,000 × 4.212364 = $126,371, reported as capital outlay and an other financing source in Year 1. Year 1 interest was $126,371 × 6% = $7,582, so the first payment cut the liability by $22,418, to $103,953. In Year 2, the $30,000 payment is a debt service expenditure: interest of $103,953 × 6% = $6,237 and principal of $23,763. There is no new capital outlay and no amortization in the fund, so Year 2 expenditures total $30,000.\n\nSee [Leases Paid from Governmental Funds](/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds).",
       "followups": [
         "Why does the fund report an other financing source at commencement?",
         "What makes a lease short-term?",
         "How is the lease asset amortized government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01677.mcq-steps.v1",
+      "id": "MCQ-BAR-01677.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the initial lease liability.** $30,000 × 4.212364 = $126,371.\n2. **Roll it through Year 1.** Interest $126,371 × 6% = $7,582; principal $30,000 - $7,582 = $22,418; liability $126,371 - $22,418 = $103,953.\n3. **Split the Year 2 payment.** Interest $103,953 × 6% = $6,237; principal $30,000 - $6,237 = $23,763.\n4. **Total the Year 2 expenditures.** Debt service of $6,237 + $23,763 = $30,000, with no capital outlay, because that was recorded at commencement.\n\nYear 2 expenditures are $30,000. On the exam, remember that after the first year, a governmental fund's lease expenditure is simply the payment due.",
+      "text": "1. **Rule for later payments.** The fund recorded the whole lease in Year 1, as capital outlay matched by an other financing source. Each payment after that is debt service, reported when due. One payment of $30,000 falls due in Year 2.\n2. **Initial liability.** To split the payment, start from the present value: $30,000 × 4.212364 = $126,371.\n3. **Liability after Year 1.** Interest was $126,371 × 6% = $7,582, so principal was $30,000 - $7,582 = $22,418. That leaves $126,371 - $22,418 = $103,953.\n4. **Year 2 split.** Interest is $103,953 × 6% = $6,237, and principal is $30,000 - $6,237 = $23,763.\n5. **Total expenditures.** $6,237 + $23,763 = **$30,000**. The fund has no lease liability to reduce, so the principal is an expenditure too.\n\nThe question asks only for the total, so step 1 is enough on the exam. The most common slip is to report the government-wide expense, amortization of $25,274 plus interest, which gives $31,511. Counting only the interest gives $6,237.",
       "followups": [
         "What were total Year 1 expenditures for this lease?",
-        "What is the government-wide expense for Year 2?",
+        "How would a 12-month lease be reported in the fund?",
         "How much lease liability remains at December 31, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01677.mcq-explain-choices": 2,
-    "MCQ-BAR-01677.mcq-concept": 2,
-    "MCQ-BAR-01677.mcq-steps": 1
+    "MCQ-BAR-01677.mcq-explain-choices": 3,
+    "MCQ-BAR-01677.mcq-concept": 3,
+    "MCQ-BAR-01677.mcq-steps": 2
   }
 }

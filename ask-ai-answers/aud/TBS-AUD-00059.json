@@ -3,45 +3,45 @@
   "hash": "624f74db40d0",
   "answers": [
     {
-      "id": "TBS-AUD-00059.tbs-concept.v1",
+      "id": "TBS-AUD-00059.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In a single audit, each major program gets its own compliance opinion, and findings follow set reporting tests.\n\n- **Likely questioned costs.** Known questioned costs are projected to the population. If known or likely costs exceed $25,000 for a type of requirement, a finding reports the known costs.\n- **Other findings.** Material noncompliance, significant deficiencies or material weaknesses, and known or likely fraud are also reported.\n- **Opinion.** Material but not pervasive noncompliance leads to a qualified opinion on that program.\n\nA finding and the opinion are separate questions, so a program can have a finding and an unmodified opinion. See [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
+      "text": "Testing a major program leads to two separate decisions: what has to be reported as a finding, and what opinion to give on the program's compliance. They use different tests, so one does not decide the other.\n\n- **Types of requirements.** The Compliance Supplement sorts federal rules into types, such as who may benefit, what costs may be charged, and when cash may be drawn. To name the type, ask which rule the procedure could show was broken.\n- **Known and likely questioned costs.** Known costs are the ones the auditor actually identified. Likely costs are the best estimate of the total, projected from the sample to the population. The known costs are part of the likely costs, not on top of them.\n- **When a finding is required.** Any one of these is enough: a significant deficiency or material weakness in internal control over the program, material noncompliance, known or likely questioned costs over $25,000 for one type of requirement, or known or likely fraud. Only one of the tests depends on a dollar amount.\n- **What the finding shows.** The estimate decides whether to report. The finding itself gives the costs that the auditor can point to.\n- **The opinion.** Each major program gets its own. Noncompliance that is material but not pervasive leads to a qualified opinion, and pervasive noncompliance leads to an adverse one. Lack of evidence is a different problem, with its own outcomes.\n\nFor Corran Valley, take each item through the finding tests one at a time. Then set that aside and ask, for each program, whether the team judged the noncompliance material. See [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
       "followups": [
-        "How do known and likely questioned costs differ?",
-        "What makes a program a major program?",
-        "When is a compliance opinion adverse?"
+        "What are the parts of a federal award finding?",
+        "When is the reporting package due?",
+        "Must the auditor test controls over compliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00059.tbs-steps.v1",
+      "id": "TBS-AUD-00059.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Procedures (first table, B2 to B5).** Drawdown timing tests cash management, and participant files test eligibility. The debarred-party check tests procurement and suspension and debarment. The required non-federal share is a matching item, under matching, level of effort, earmarking.\n2. **Likely costs (second table, B2, B3).** Divide found costs by dollars tested, then multiply by the population. A is $9,000 ÷ $300,000 × $1,800,000 = $54,000. B is $2,600 ÷ $104,000 × $720,000 = $18,000.\n3. **Items A and B (third table, B2, B3).** A's $54,000 exceeds $25,000, so it is a finding for likely questioned costs. B's known and likely costs are not over $25,000, and it meets no other test, so reporting it as a finding is not required.\n4. **Items C and D (B4, B5).** C is judged material noncompliance, so it is a finding without any questioned cost. D is known fraud, reported whatever the amount.\n5. **Cost in A's finding (fourth table, B2).** Report the $9,000 of known questioned costs that were specifically identified. The $54,000 projection only decides whether a finding is needed.\n6. **Opinions (B3, B4).** Each program gets its own opinion. WIOA Adult noncompliance is not material to it, so that opinion is unmodified. Head Start's is material but not pervasive, so that opinion is qualified.",
+      "text": "1. **Drawdown dates (the first table, B2).** Drawing federal cash long before it is needed breaks the rule to keep the time short: **Cash management**.\n2. **Income limits and residency (B3).** These decide who may receive the benefits: **Eligibility**.\n3. **Suspended and debarred parties (B4).** The check is about whom the program may buy from: **Procurement and suspension and debarment**. It is not a test of whether the cost itself is allowable.\n4. **The 20% non-federal share (B5).** The entity has to put in its own share of the costs: **Matching, level of effort, earmarking**.\n5. **Likely costs for item A (the second table, B2).** The guide projects in proportion to the dollars tested, so use dollars and not the number of disbursements: $9,000 ÷ $300,000 × $1,800,000 = **$54,000**.\n6. **Likely costs for item B (B3).** $2,600 ÷ $104,000 × $720,000 = **$18,000**. The population is the $720,000 of training costs, not the program's $3,600,000.\n7. **Reporting item A (the third table, B2).** The known $9,000 is under $25,000, but the likely $54,000 is over it: **Federal award finding: likely questioned costs exceed $25,000**.\n8. **Reporting item B (B3).** Known costs of $2,600 and likely costs of $18,000 are both under $25,000. The team found no control deficiency that has to be reported, no material noncompliance, and no fraud: **Not required to be reported as a federal award finding**.\n9. **Reporting item C (B4).** There are no questioned costs, but the team judged the early drawdowns of $410,000 material to Head Start: **Federal award finding: material noncompliance**.\n10. **Reporting item D (B5).** A worker invented families and cashed the vouchers. The $6,800 is small, but fraud is reported whatever its size: **Federal award finding: known fraud affecting a federal award**.\n11. **Costs shown in finding A (the fourth table, B2).** Report the known costs, $3,400 + $5,600 = **$9,000**. The $54,000 only decided that a finding was needed, and it already includes the $9,000.\n12. **WIOA Adult opinion (B3).** The team judged items A and B not material to the program: **Unmodified**. Having a finding does not change that.\n13. **Head Start opinion (B4).** Item C is material but not pervasive: **Qualified**. Adverse would need pervasive noncompliance. A disclaimer would need missing evidence, and every drawdown was examined.",
       "followups": [
-        "Why report known rather than likely costs?",
-        "Why is small fraud still a finding?",
-        "What is a significant deficiency over compliance?"
+        "What if the controls over drawdowns had also been weak?",
+        "What if item B's likely costs had been $30,000?",
+        "Does a qualified program opinion affect the financial statement opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00059.tbs-exhibits.v2",
+      "id": "TBS-AUD-00059.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Single Audit Guide (Excerpt).** Use it for the projection, the finding tests, and the amount a finding reports. Note which tests depend on a dollar level and which do not. Its definition of questioned costs is background.\n\n**Single Audit Planning Summary.** Use it to see which two programs are major, and use the bullet on Head Start's non-federal share for one row of the first table. The programs' sizes, total awards, Type A threshold, low-risk status, and deadline change no answer.\n\n**Compliance Testing Results.** Use each sample's found costs, dollars tested, and population for the projections. For each item, weigh the amounts, the nature of what happened, and the team's materiality and control judgments under the table.",
+      "text": "**Single Audit Guide (Excerpt).** This gives the rules for the calculations and the reporting decisions.\n\n- **Paragraph 1.** It defines a questioned cost. It is background, since the testing results already give the amounts.\n- **Paragraph 2.** Use the projection method here. Note what the projection is based on, and whether the likely amount includes the known amount.\n- **Paragraph 3.** Turn this into a checklist and take each item through every line of it. Mark which line depends on dollars, and to what the dollar limit applies.\n\n**Single Audit Planning Summary.** Most of this is background.\n\n- **Major programs.** It confirms that both programs get a compliance opinion.\n- **Head Start's non-federal share.** Match it with one of the four procedures in the first table.\n- **Everything else.** Total awards, the Type A threshold, auditee status, and the audit committee's date change no answer. Take care not to use a program's total expenditures as the population for a projection.\n\n**Compliance Testing Results.** This is for the second, third, and fourth tables.\n\n- **Items A and B.** For each one, take three numbers: the costs found, the dollars tested, and the dollars in the population. The counts of disbursements and participants are not part of the method.\n- **Item C.** Ask what kind of problem this is when no cost is questioned.\n- **Item D.** Ask what happened, not only how much was involved.\n- **The paragraph below the table.** It gives the team's judgments on materiality, on pervasiveness, and on internal control. Match each judgment to the right program before you choose the two opinions.",
       "followups": [
-        "How are questioned costs projected?",
-        "Which findings must an auditor report?",
-        "What is the matching requirement?"
+        "What makes noncompliance material to one program?",
+        "Who prepares the corrective action plan?",
+        "How do the auditor's reports in a single audit differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00059.tbs-concept": 1,
-    "TBS-AUD-00059.tbs-steps": 1,
-    "TBS-AUD-00059.tbs-exhibits": 2
+    "TBS-AUD-00059.tbs-concept": 2,
+    "TBS-AUD-00059.tbs-steps": 2,
+    "TBS-AUD-00059.tbs-exhibits": 3
   }
 }

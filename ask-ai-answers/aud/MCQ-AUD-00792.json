@@ -3,33 +3,33 @@
   "hash": "8067fe139c87",
   "answers": [
     {
-      "id": "MCQ-AUD-00792.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00792.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unqualified opinion with a critical audit matter on the reserve. Grizzly is an issuer and not an emerging growth company, so critical audit matters (CAMs) must be communicated.\n\n**A qualified opinion, because the reserve rests on subjective estimates.** Subjectivity is neither a misstatement nor a lack of evidence.\n\n**An unqualified opinion with a CAM on the reserve.** This is the answer. Under AS 3101, a CAM is communicated or required to be communicated to the audit committee, relates to material accounts or disclosures, and involved especially challenging, subjective, or complex judgment. The report describes why it was a CAM and how it was addressed, and refers to the note.\n\n**An unqualified opinion with an emphasis paragraph.** That paragraph is optional and cannot replace a required CAM.\n\n**A disclaimer, because the outcome cannot be predicted.** An uncertain outcome is not a scope limitation, and the auditor has sufficient evidence.",
+      "text": "The answer is an unqualified opinion with a critical audit matter on the reserve. Grizzly is an issuer that is not an emerging growth company, so its auditor's report must communicate critical audit matters (CAMs), and the litigation reserve meets the definition. Nothing about it calls for a modified opinion.\n\n**A qualified opinion, because the reserve rests on subjective estimates.** Subjective judgment is not a misstatement, and it is not a lack of evidence. The accounting and disclosure are appropriate and the auditor obtained sufficient appropriate evidence, so there is no basis for modifying the opinion.\n\n**An unqualified opinion with a CAM on the reserve.** This is the answer. AS 3101 defines a CAM as any matter arising from the audit of the financial statements that was communicated or required to be communicated to the audit committee and that (1) relates to accounts or disclosures that are material to the financial statements and (2) involved especially challenging, subjective, or complex auditor judgment. The reserve was discussed with the audit committee, it is material, and evaluating it involved especially subjective judgment. The CAM section identifies the reserve, describes why it was a CAM and how the auditor addressed it, and refers to the litigation note.\n\n**An unqualified opinion with an emphasis paragraph.** An emphasis paragraph is optional: the auditor may add one to point users to a properly disclosed matter it believes deserves their attention. It does not take the place of a required CAM. A matter that meets the definition is communicated in the critical audit matters section.\n\n**A disclaimer, because the outcome cannot be predicted.** An uncertain outcome is not a scope limitation. A disclaimer answers an inability to obtain sufficient appropriate evidence, and here the auditor has the evidence it needs.",
       "followups": [
         "What if the reserve was never discussed with the audit committee?",
         "When does a lawyer's refusal to respond limit the scope?",
         "What does an integrated audit add for legal matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00792.mcq-concept.v3",
+      "id": "MCQ-AUD-00792.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Two questions shape the report. First, the opinion: a properly accounted for and disclosed suit does not change it. Subjectivity and uncertainty are neither departures nor scope limitations.\n\nSecond, for issuers that are not emerging growth companies, AS 3101 requires CAMs. A CAM is a matter communicated or required to be communicated to the audit committee that (1) relates to material accounts or disclosures and (2) involved especially challenging, subjective, or complex judgment. A matter required to be raised counts even if it was not. Grizzly's reserve meets the test, so it is described with why and how it was addressed, and the opinion stays unqualified. See [Issuers](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#issuers).",
+      "text": "This question tests how a large, judgmental estimate that is properly accounted for affects an issuer's auditor's report.\n\nTwo separate questions shape the report. The first is the opinion: is there a misstatement, or a lack of evidence? The second, for most issuers, is whether a matter must be described as a critical audit matter. A matter can be a CAM while the opinion stays unqualified, and that is the usual case.\n\n**The opinion.** A significant lawsuit that is properly accounted for and disclosed does not change the opinion. Subjectivity is not a departure from the framework, and an uncertain outcome is not a scope limitation.\n\n**The CAM test.** For an issuer that is not an emerging growth company, the report must communicate CAMs. AS 3101 defines one as a matter arising from the audit of the financial statements that was communicated or required to be communicated to the audit committee and that:\n\n1. relates to accounts or disclosures that are material to the financial statements; and\n2. involved especially challenging, subjective, or complex auditor judgment.\n\nThe words \"or required to be communicated\" matter: a matter the auditor was required to take to the audit committee meets the first part of the test even if it was not actually discussed. A large, judgmental litigation reserve is a common CAM.\n\nApplied to Grizzly, the reserve is material, evaluating it involved especially subjective judgment, and the auditor discussed it with the audit committee. So it is a CAM, described in the critical audit matters section with why it was a CAM, how the auditor addressed it, and a reference to the litigation note, while the opinion remains unqualified. See [Issuers](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#issuers).",
       "followups": [
         "Does a CAM ever change the type of opinion?",
         "When would litigation call for a going concern section?",
         "Is a lawyer's inability to predict the outcome a scope limitation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00792.mcq-explain-choices": 3,
-    "MCQ-AUD-00792.mcq-concept": 3,
+    "MCQ-AUD-00792.mcq-explain-choices": 4,
+    "MCQ-AUD-00792.mcq-concept": 4,
     "MCQ-AUD-00792.mcq-remember": 2
   }
 }

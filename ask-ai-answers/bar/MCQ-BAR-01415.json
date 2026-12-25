@@ -3,16 +3,16 @@
   "hash": "4de8ad1d2234",
   "answers": [
     {
-      "id": "MCQ-BAR-01415.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01415.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a weakness-opportunity (WO) strategy. Bear uses an opportunity, fast-growing online sales, to overcome a weakness, its lack of online selling experience.\n\n**A weakness-opportunity (WO) strategy.** This is the answer. Bear buys the skill it lacks so it can sell into a growing market.\n\n**A strength-opportunity (SO) strategy.** This would build on a strength, such as using loyal customers to launch an online store. The acquisition fills a gap instead.\n\n**A strength-threat (ST) strategy.** The threat here is the new tariffs, and buying an online retailer does nothing about them.\n\n**A weakness-threat (WT) strategy.** WT strategies are defensive, such as retrenching or exiting. Growing online sales are an opportunity, not a threat.",
+      "text": "The answer is a weakness-opportunity (WO) strategy. Bear uses an external opportunity, fast-growing online sales, to overcome an internal weakness, its lack of online selling experience.\n\n**A weakness-opportunity (WO) strategy.** This is the answer. Bear buys the skill it lacks so that it can sell into a growing market. That pairs a weakness with an opportunity, like Sloth Security's plan to partner with an experienced government contractor to gain the procurement know-how it lacks.\n\n**A strength-opportunity (SO) strategy.** This would build on something Bear already does well, such as using its loyal customers to launch an online store. The acquisition fills a gap rather than building on a strength, so the opportunity is paired with a weakness.\n\n**A strength-threat (ST) strategy.** The threat in Bear's analysis is the new import tariffs, and acquiring an online retailer does nothing about them. An ST strategy would use a strength, such as Bear's efficient factories, to absorb the higher material cost.\n\n**A weakness-threat (WT) strategy.** WT strategies are defensive: retrenching, partnering, or exiting where a weakness meets a threat. Growing online sales are external and favorable, an opportunity, so they cannot be the threat in this pairing.\n\n| | Opportunities | Threats |\n|---|---|---|\n| Strengths | SO: use strengths to pursue opportunities | ST: use strengths to counter threats |\n| Weaknesses | WO: use opportunities to overcome weaknesses | WT: limit weaknesses and avoid threats |",
       "followups": [
         "What would an SO strategy look like for Bear?",
         "Why are WT strategies called defensive?",
         "How do I tell a strength from an opportunity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01415.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01415.mcq-explain-choices": 2,
+    "MCQ-BAR-01415.mcq-explain-choices": 3,
     "MCQ-BAR-01415.mcq-concept": 1
   }
 }

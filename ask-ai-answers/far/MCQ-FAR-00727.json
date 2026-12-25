@@ -3,33 +3,33 @@
   "hash": "802373581a67",
   "answers": [
     {
-      "id": "MCQ-FAR-00727.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-00727.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a contribution with donor restrictions.\" The gift is unconditional, so it is Year 1 revenue. The donor's limit affects its class, not its timing.\n\n**As a liability, deferred until the scholarships are awarded.** A restriction does not delay revenue. Only a conditional gift received in advance is a liability.\n\n**As a contribution without donor restrictions.** The year is right, but the donor limited the money to Year 2 students' scholarships.\n\n**As a contribution with donor restrictions.** This is the answer. The $300,000 is released when the scholarships are awarded in Year 2.\n\n**In the notes only, until the scholarships are awarded.** That treatment is for conditional promises. This gift is unconditional and already received.",
+      "text": "The answer is \"As a contribution with donor restrictions.\" The gift is unconditional, so Polar recognizes it as revenue in Year 1, when it is received. The donor's restriction to scholarships for Year 2 students decides its class, not its timing.\n\n**As a liability, deferred until the scholarships are awarded.** A restriction on how or when money may be used does not delay recognition. Only a conditional gift received in advance, one with a barrier and a right of return, is a liability (a refundable advance). This gift has no conditions.\n\n**As a contribution without donor restrictions.** This recognizes the gift in the right year but in the wrong class. The donor limited the money to scholarships for students who enroll in Year 2, so it belongs in net assets with donor restrictions until Polar awards those scholarships.\n\n**As a contribution with donor restrictions.** This is the answer. Polar records $300,000 of contribution revenue with donor restrictions in December, Year 1. When it awards the scholarships in Year 2, the restriction is satisfied, and $300,000 is released to net assets without donor restrictions, where the scholarships are reported. Scholarships that require no service from students are a scholarship allowance, a reduction of tuition revenue, not an expense.\n\n**In the notes only, until the scholarships are awarded.** Disclosure without recognition is for conditional promises whose conditions are not yet met. This gift is unconditional and already received in cash, so Polar must recognize it.",
       "followups": [
         "What if the gift required matching funds first?",
         "How does the release appear in the statement of activities?",
         "What if Polar awarded the scholarships in December, Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00727.mcq-concept.v3",
+      "id": "MCQ-FAR-00727.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A restriction changes how a gift is classified, not when it is recorded. An unconditional gift is revenue when received or pledged. If the donor limits its use or timing, it is reported with donor restrictions until the limit is met.\n\nA condition is different: it needs a barrier and a right of return or release. Cash received on a conditional gift is a liability until the barrier is overcome.\n\nPolar's gift has only a restriction, so it is restricted revenue in Year 1.\n\nSee [Timing of Restricted Contributions](/far/specialized-reporting/not-for-profit-accounting#timing-of-restricted-contributions).",
+      "text": "This question tests a principle that runs through NFP contribution accounting: a restriction affects classification, not timing.\n\nThe idea: when a donor gives money with strings on how or when it can be spent, the NFP still has the money, and the donor cannot take it back. So the gift is revenue now. What the strings change is which class of net assets the revenue goes into. The NFP carries the gift in net assets with donor restrictions and releases it when the restriction is met.\n\nThree situations are easy to confuse:\n\n| Situation | Recognized when | Reported until then |\n|---|---|---|\n| Unconditional gift, restricted | Received or pledged | Contribution with donor restrictions from the start |\n| Conditional gift, cash received in advance | Barrier overcome | Refundable advance, a liability |\n| Conditional promise, nothing received | Barrier overcome | Disclosed in the notes only |\n\nPolar's gift has no conditions: no barrier and no right of return. It has a restriction, scholarships for students who enroll in Year 2. So Polar reports $300,000 of contribution revenue with donor restrictions in Year 1:\n\n```journal\nDecember, Year 1\nDr. Cash[a] 300,000\nCr. Contribution revenue (with donor restrictions)[r] 300,000\n```\n\nWhen Polar awards the scholarships in Year 2, the restriction is satisfied, and $300,000 is released to net assets without donor restrictions, the column where the scholarships are reported. At a university, scholarships that require no service from students are not an expense: they are a scholarship allowance that reduces tuition revenue. See [Timing of Restricted Contributions](/far/specialized-reporting/not-for-profit-accounting#timing-of-restricted-contributions).",
       "followups": [
         "What entry records the release in Year 2?",
         "How do I tell a condition from a restriction in a stem?",
         "Why aren't the scholarships reported as an expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00727.mcq-explain-choices": 3,
-    "MCQ-FAR-00727.mcq-concept": 3,
+    "MCQ-FAR-00727.mcq-explain-choices": 4,
+    "MCQ-FAR-00727.mcq-concept": 4,
     "MCQ-FAR-00727.mcq-remember": 2
   }
 }

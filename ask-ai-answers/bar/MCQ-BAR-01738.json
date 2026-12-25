@@ -3,16 +3,16 @@
   "hash": "c24e92161e05",
   "answers": [
     {
-      "id": "MCQ-BAR-01738.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01738.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $383,000. Going from GAAP back to the budgetary basis flips each budgetary-to-GAAP adjustment: $410,000 - $115,000 + $70,000 + $18,000 = $383,000.\n\n**$313,000.** This leaves out the $70,000 of beginning encumbrances, which last year's budget already charged: $410,000 - $115,000 + $18,000 = $313,000.\n\n**$347,000.** This subtracts the inventory decrease: $410,000 - $115,000 + $70,000 - $18,000 = $347,000. When inventory falls, GAAP charged more than was bought, so add it back.\n\n**$383,000.** This is the answer: $410,000 - $115,000 + $70,000 + $18,000 = $383,000.\n\n**$437,000.** This uses the budgetary-to-GAAP signs on a GAAP starting figure: $410,000 + $115,000 - $70,000 - $18,000 = $437,000.",
+      "text": "The answer is $383,000. To go from GAAP back to the budgetary basis, reverse each budgetary-to-GAAP adjustment: subtract year-end encumbrances, add the goods received against beginning encumbrances, and add back the inventory decrease.\n\n**$313,000.** This leaves out the beginning encumbrances: $410,000 - $115,000 + $18,000. The $70,000 of goods ordered last year and received this year are GAAP expenditures this year, but they were charged to last year's budget, so this year's budgetary expenditures are $70,000 lower and the budgetary net change is $70,000 higher.\n\n**$347,000.** This handles the encumbrances correctly but subtracts the inventory decrease: $410,000 - $115,000 + $70,000 - $18,000. When inventory falls, the consumption method charges more to expenditures than was bought this year. The budget charges supplies only when bought, so budgetary expenditures are $18,000 lower and the budgetary net change is $18,000 higher.\n\n**$383,000.** This is the answer: $410,000 - $115,000 + $70,000 + $18,000 = $383,000.\n\n**$437,000.** This applies the adjustments in the direction that goes from budgetary to GAAP, as in the chapter's example reconciliation: $410,000 + $115,000 - $70,000 - $18,000. Starting from GAAP, every sign flips.\n\n| Item | Budgetary to GAAP | GAAP to budgetary |\n|---|---|---|\n| Year-end encumbrances | Add | Subtract |\n| Goods received against beginning encumbrances | Subtract | Add |\n| Inventory decrease (consumption method) | Subtract | Add |\n\nThe $350,000 final budget figure is not needed for the actual column; it is used only for the variance.",
       "followups": [
         "How would an inventory increase change the answer?",
         "Is the reconciliation posted to the general ledger?",
         "What if there were no beginning encumbrances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01738.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01738.mcq-explain-choices": 2,
+    "MCQ-BAR-01738.mcq-explain-choices": 3,
     "MCQ-BAR-01738.mcq-concept": 1,
     "MCQ-BAR-01738.mcq-steps": 1
   }

@@ -3,33 +3,33 @@
   "hash": "f620a65fe995",
   "answers": [
     {
-      "id": "MCQ-AUD-00112.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00112.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is giving the auditor unrestricted access to people in the entity. This is part of the second precondition, and the engagement letter lists it among management's responsibilities.\n\n**Detecting all fraud and errors in the financial statements.** No one can promise that. Management is responsible for internal control relevant to preparing statements free of material misstatement.\n\n**Giving the auditor unrestricted access to people in the entity.** This is the answer. It is part of management's access responsibility.\n\n**Correcting every misstatement the auditor identifies.** Management need not agree to this. It represents in writing that uncorrected misstatements are immaterial.\n\n**Maintaining an internal audit function that reports to the general partner.** Neither the preconditions nor the letter requires internal audit.",
+      "text": "The answer is giving the auditor unrestricted access to people in the entity. Management's responsibility to provide access to all relevant information, any additional information the auditor requests, and unrestricted access to people within the entity is part of the second precondition for an audit, and the engagement letter states it among management's responsibilities.\n\n**Detecting all fraud and errors in the financial statements.** No one takes on that responsibility, management included. Management is responsible for internal control relevant to preparing statements free from material misstatement, which is a different and achievable duty. \"All fraud and errors\" is a standard no one could meet.\n\n**Giving the auditor unrestricted access to people in the entity.** This is the answer. It is one of the three parts of the access responsibility, which belongs to the preconditions and is repeated in the letter's description of management's responsibilities.\n\n**Correcting every misstatement the auditor identifies.** Management is not required to agree in advance to correct every misstatement. It is responsible for fair presentation in accordance with the framework, and it represents in writing that any uncorrected misstatements are immaterial.\n\n**Maintaining an internal audit function that reports to the general partner.** Neither the preconditions nor the engagement letter require an internal audit function. Management is responsible for internal control relevant to the financial statements, however it chooses to organize it.",
       "followups": [
         "What are management's other two acknowledged responsibilities?",
         "What else must the engagement letter include?",
         "What happens if management refuses one of the acknowledgments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00112.mcq-concept.v2",
+      "id": "MCQ-AUD-00112.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The engagement letter repeats the responsibilities that management must acknowledge before the auditor accepts. Under the second precondition, management is responsible:\n\n- for preparing and fairly presenting the financial statements in accordance with the framework;\n- for designing, implementing, and maintaining internal control relevant to preparing financial statements that are free from material misstatement; and\n- for giving the auditor access to all relevant information, any additional information the auditor requests, and **unrestricted access to people within the entity**.\n\nThe letter records these along with the objective and scope, the auditor's responsibilities, the inherent limitations, the framework, and the expected report.\n\nUnrestricted access to people is on the list. The other three choices overstate what management takes on.\n\nSee [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
+      "text": "This question combines two parts of the chapter: the preconditions for an audit and the engagement letter. They are linked, because the letter's description of management's responsibilities repeats the responsibilities management must acknowledge before the audit can be accepted.\n\nThe second precondition is that management acknowledges and understands its responsibility:\n\n- for preparing and fairly presenting the financial statements in accordance with the framework;\n- for designing, implementing, and maintaining internal control relevant to preparing financial statements that are free from material misstatement; and\n- for giving the auditor access to all relevant information, any additional information the auditor requests, and **unrestricted access to people within the entity**.\n\nThe engagement letter then records those same responsibilities alongside its other required elements: the objective and scope of the audit, the auditor's responsibilities, the inherent limitations, the framework, and the expected report.\n\nThe wrong choices each overstate what management takes on. Detecting all fraud and errors is no one's responsibility; correcting every misstatement in advance is not required, since management instead represents that uncorrected misstatements are immaterial; and an internal audit function is a way of organizing internal control, not a required element of it.\n\nSo the item Kodiak's letter must include, because it is also a precondition, is giving the auditor unrestricted access to people in the entity. See [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
       "followups": [
         "When does management confirm these responsibilities in writing?",
         "Is the framework also a precondition?",
         "What does the letter say about inherent limitations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00112.mcq-explain-choices": 2,
-    "MCQ-AUD-00112.mcq-concept": 2,
+    "MCQ-AUD-00112.mcq-explain-choices": 3,
+    "MCQ-AUD-00112.mcq-concept": 3,
     "MCQ-AUD-00112.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00284.mcq-steps.v1",
+      "id": "MCQ-REG-00284.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with adjusted basis at January 1.** $500,000.\n2. **Sort the 2026 costs.** Roof replacement, $60,000: capital improvement. Interior painting, $8,000: repair, deducted. Loading dock door, $2,000: repair, deducted.\n3. **Add the improvement.** $500,000 + $60,000 = $560,000.\n4. **Subtract the year's depreciation.** The $14,000 already includes depreciation on the new roof: $560,000 - $14,000 = $546,000.\n\nOn the exam, sort every cost into capitalize or expense before you add anything, and subtract the year's depreciation when the question asks for basis at year-end.",
+      "text": "1. **Starting basis.** $500,000 at January 1. From there, improvements add to basis and depreciation reduces it.\n2. **Roof.** Replacing the entire roof restores a major part of the building. That is an improvement, so its cost is capitalized: $500,000 + $60,000 = $560,000.\n3. **Painting and door.** These costs only keep the warehouse in its ordinary operating condition. They are repairs, deducted in 2026. A cost that is deducted now cannot also go into basis, so the $8,000 and the $2,000 stay out.\n4. **Depreciation.** Each year's depreciation recovers part of the cost, so it comes out of basis: $560,000 - $14,000 = **$546,000**. The $14,000 already covers the new roof, so there is nothing more to compute.\n\nThe most common slip is to stop before depreciation, which gives $560,000. The question asks for basis at the end of the year. Capitalizing the painting gives $554,000, and treating the roof as a repair gives $486,000.",
       "followups": [
         "What if Polar had also replaced the HVAC system?",
-        "What is Polar's 2026 deduction for repairs?",
-        "What would basis be if depreciation were $16,000?"
+        "When does a repair become an improvement?",
+        "How would selling the warehouse in 2027 use this basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00284.mcq-explain-choices": 1,
     "MCQ-REG-00284.mcq-concept": 1,
-    "MCQ-REG-00284.mcq-steps": 1
+    "MCQ-REG-00284.mcq-steps": 2
   }
 }

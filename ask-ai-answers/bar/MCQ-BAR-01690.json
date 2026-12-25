@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01690.mcq-concept.v2",
+      "id": "MCQ-BAR-01690.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Net investment in capital assets shows how much of the capital assets is not financed by debt.\n\nIt is capital assets net of depreciation, **less** debt attributable to acquiring, building, or improving them, **adjusted** for the deferred outflows and inflows tied to that debt. A refunding's deferred outflow adds to the amount.\n\nThe operating note and pension deferred inflows are not tied to capital assets, so they fall into unrestricted net position. See [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings) and [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "text": "The question tests how a refunding's deferred amount enters net investment in capital assets.\n\nThe idea: net investment in capital assets shows how much of the fund's capital assets is owned outright rather than financed with debt. When the debt that financed those assets has been refunded, the deferred amount from the refunding is part of the cost of that debt, so it belongs in the same component.\n\nThe rule: net investment in capital assets equals capital assets net of accumulated depreciation, less the outstanding debt attributable to acquiring, building, or improving them, with the deferred outflows and inflows of resources attributable to that debt included as well. A deferred outflow adds to net position (net position = assets + deferred outflows - liabilities - deferred inflows), so it raises this component. As the chapter notes for its own refunding, because the refunded bonds financed capital assets, the deferred outflow is part of net investment in capital assets.\n\nApplied to Bear City's electric fund: $24,000,000 of net capital assets, less all $9,000,000 of capital-related revenue bonds, plus the $270,000 deferred outflow, gives $15,270,000. The operating note and the pension deferred inflows are not related to capital assets and fall into unrestricted net position.\n\nSee [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings) and [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
       "followups": [
         "How is the $270,000 deferred outflow reduced each year?",
         "Would a board designation for new equipment change this?",
         "What goes into restricted net position for this fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01690.mcq-steps.v1",
+      "id": "MCQ-BAR-01690.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with capital assets, net of depreciation.** $24,000,000.\n2. **Subtract the capital-related debt.** The bonds refunded debt that financed the assets, so subtract all of it, current and noncurrent: $24,000,000 - $9,000,000 = $15,000,000.\n3. **Add the related deferred outflow.** The refunding's deferred outflow relates to that debt: $15,000,000 + $270,000 = $15,270,000.\n4. **Leave out unrelated items.** The operating note and the pension deferred inflows do not relate to capital assets.\n\nThe answer is $15,270,000. On the exam, ask of every debt and deferred item: did it finance capital assets?",
+      "text": "1. **Capital assets.** Start with the amount net of accumulated depreciation, $24,000,000.\n2. **Debt that financed them.** The revenue bonds replaced bonds that had paid for the capital assets, so they count as capital debt too. Subtract all of it, including the $600,000 due within a year: $24,000,000 - $9,000,000 = $15,000,000.\n3. **Deferred outflow from the refunding.** It is tied to the same debt, so it follows the debt into this line. A deferred outflow raises net position, as an asset does, so add it: $15,000,000 + $270,000 = **$15,270,000**.\n4. **Operating note.** The $400,000 covered a cash shortfall, not capital assets, so it stays out.\n5. **Pension deferred inflows.** The $350,000 has nothing to do with capital assets either. Both reduce unrestricted net position.\n\nThe most common slip is to leave out the deferred outflow, which gives $15,000,000. Subtracting it, as if it were more debt, gives $14,730,000. Subtracting the operating note as well gives $14,870,000.",
       "followups": [
-        "What would unrestricted net position include here?",
+        "What if some bond proceeds were still unspent?",
         "What if the refunding had produced a deferred inflow?",
-        "Where does the operating note appear in net position?"
+        "What makes a part of net position restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01690.mcq-explain-choices": 1,
-    "MCQ-BAR-01690.mcq-concept": 2,
-    "MCQ-BAR-01690.mcq-steps": 1
+    "MCQ-BAR-01690.mcq-concept": 3,
+    "MCQ-BAR-01690.mcq-steps": 2
   }
 }

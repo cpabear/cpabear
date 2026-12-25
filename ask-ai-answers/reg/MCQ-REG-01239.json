@@ -3,28 +3,28 @@
   "hash": "901447054f14",
   "answers": [
     {
-      "id": "MCQ-REG-01239.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01239.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000; $20,000. Basis includes each partner's share of partnership liabilities, minus any personal debt the partnership takes over.\n\n**$50,000; $0.** This omits each partner's $20,000 share of the mortgage that the partnership now owes, which counts like contributed cash.\n\n**$70,000; $20,000.** This is the answer. Lee: $50,000 + $20,000. Morgan: $40,000 - $40,000 + $20,000.\n\n**$70,000; $60,000.** This adds Morgan's share without subtracting the $40,000 mortgage Morgan no longer owes.\n\n**$70,000; $70,000.** This starts Morgan from the $90,000 fair market value. Basis starts with the $40,000 adjusted basis.",
+      "text": "The answer is $70,000; $20,000. Each partner's outside basis includes his share of partnership liabilities, and a partner whose own debt the partnership assumes subtracts that debt.\n\n**$50,000; $0.** This leaves partnership liabilities out of both bases. Lee would have only his $50,000 of cash, and Morgan would have $40,000 - $40,000 = $0. But each partner's $20,000 share of the mortgage the partnership now owes is treated as a cash contribution and adds to basis.\n\n**$70,000; $20,000.** This is the answer. Lee: $50,000 of cash + $20,000 share of the mortgage = $70,000. Morgan: $40,000 basis in the building - $40,000 of debt relief + $20,000 share = $20,000.\n\n**$70,000; $60,000.** Lee's basis is right, but Morgan's adds his $20,000 share without subtracting the $40,000 mortgage he no longer owes. The partnership's assumption of his debt is treated as a cash distribution to him, and $40,000 + $20,000 = $60,000 skips that step.\n\n**$70,000; $70,000.** This starts Morgan's basis from the building's $90,000 fair market value: $90,000 - $40,000 + $20,000. Because the contribution is tax free under §721, his basis starts with the building's $40,000 adjusted basis, not its value.\n\nA closing check: Morgan's net decrease in liabilities is $40,000 - $20,000 = $20,000, a deemed cash distribution. It does not exceed his $40,000 basis in the building, so he recognizes no gain.",
       "followups": [
         "What if the mortgage had been $100,000?",
         "Why does Lee's basis include part of Morgan's mortgage?",
         "What is Sun Bear's basis in the building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01239.mcq-concept.v2",
+      "id": "MCQ-REG-01239.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A partner's basis includes a share of partnership debt. When the partnership takes over one partner's debt, that partner is treated as receiving cash, while each partner picking up a share is treated as contributing cash.\n\nSo basis is cash and adjusted basis of property contributed, plus the liability share, minus personal debt assumed. A net decrease in liabilities is gain only to the extent it exceeds basis.\n\nLee has $50,000 + $20,000 = $70,000. Morgan has $40,000 - $40,000 + $20,000 = $20,000 and no gain.\n\nSee [Outside basis](/reg/taxation-of-entities/general-partnership#outside-basis).",
+      "text": "The question tests how partnership liabilities enter outside basis at formation, both for the partner who brings the debt and for the partner who does not.\n\n**The idea.** A partner's basis measures his investment in the partnership, and his share of the partnership's debts counts as part of that investment. When the partnership takes over one partner's debt, that partner is relieved of it, as if he had been handed cash, while every partner picks up a share of the new liability, as if he had contributed cash.\n\n**The rule.** Outside basis starts with cash contributed, plus the adjusted basis of property contributed, plus the partner's share of partnership liabilities, minus any of the partner's own liabilities the partnership assumes. A net decrease in a partner's liabilities is a deemed cash distribution, which is gain only to the extent it exceeds basis.\n\n**Applied here.** Lee contributed $50,000 of cash and takes on half of the $40,000 mortgage, $20,000, for a basis of $70,000. Morgan starts with the building's $40,000 adjusted basis, subtracts the $40,000 mortgage he is relieved of, and adds his $20,000 share, for $20,000. His net $20,000 deemed distribution is less than his $40,000 basis, so he has no gain.\n\nSee [Outside basis](/reg/taxation-of-entities/general-partnership#outside-basis).",
       "followups": [
         "How would repaying the mortgage change Lee's basis?",
         "Are recourse and nonrecourse debts both included in basis?",
         "Why doesn't entity debt add to S corporation stock basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-01239.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01239.mcq-explain-choices": 2,
-    "MCQ-REG-01239.mcq-concept": 2,
+    "MCQ-REG-01239.mcq-explain-choices": 3,
+    "MCQ-REG-01239.mcq-concept": 3,
     "MCQ-REG-01239.mcq-steps": 1
   }
 }

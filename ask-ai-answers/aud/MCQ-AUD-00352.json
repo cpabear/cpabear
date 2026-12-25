@@ -3,33 +3,33 @@
   "hash": "5f1afe2eb9f2",
   "answers": [
     {
-      "id": "MCQ-AUD-00352.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00352.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is locking formulas and having a second person review any change to them. This gives the spreadsheet the access and change controls it lacks.\n\n**Saving a copy at each month-end.** Copies keep past versions. They neither prevent nor detect a wrong formula change.\n\n**Having the staff accountant recheck the formulas each quarter.** Reviewing your own work is not independent. The same reasoning that made an error will approve it.\n\n**Giving every accountant edit access.** This raises the risk. Anyone could change the file without review.\n\n**Locking formulas and having a second person review any change.** This is the answer. Locking limits who can change formulas, and the review checks each change.",
+      "text": "The answer is locking formulas and having a second person review any change to them. Bear's spreadsheet sits outside IT's access and change controls, and this choice brings it under the same kind of discipline.\n\n**Saving a copy at each month-end.** Keeping copies preserves past versions, which can help in reconstructing what happened. But it neither prevents a formula from being changed nor detects a mistaken or unauthorized change. A wrong formula would simply be saved, month after month.\n\n**Having the staff accountant recheck the formulas each quarter.** A preparer reviewing his or her own work is not an independent check. Errors in logic the preparer built are the hardest for that person to see, because the same reasoning that produced them will approve them again.\n\n**Giving every accountant edit access.** This makes the risk worse. Files on shared drives that anyone can edit are one of the main risks of end-user computing, because changes can be made without review and nobody tracks who changed what.\n\n**Locking formulas and having a second person review any change.** This is the answer. Protecting the formulas is an access control: only an authorized person can change them. An independent review of each change is a change control: no formula changes without someone else checking it. Together they give the spreadsheet the same protections IT applies to its systems.\n\nA complete set of controls would also check that the claims data exported from the ERP is complete. If Bear had no such controls, the auditor would recalculate the reserve or test the spreadsheet's logic and inputs itself.",
       "followups": [
         "How would the auditor test the exported claims data?",
         "Why are spreadsheets common where auditors care most?",
         "What if Bear keeps several versions in circulation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00352.mcq-concept.v2",
+      "id": "MCQ-AUD-00352.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**End-user computing** means spreadsheets and similar tools that business users build outside the formal IT environment. Because IT's access and change controls usually do not cover them, common risks are:\n\n- formulas changed without review;\n- shared files anyone can edit;\n- several versions in circulation;\n- untested logic; and\n- no record of who changed what.\n\nThe fix applies IT's discipline: restricted access, protected formulas, independent review of changes, and checks that imported ERP data is complete. Without effective controls, the auditor recalculates the figures or tests the spreadsheet's logic and inputs. See [Spreadsheets and Other End-User Computing](/aud/internal-control/information-technology-controls#spreadsheets-and-other-end-user-computing).",
+      "text": "This question tests the risks of end-user computing and the controls that address them.\n\n**End-user computing** means spreadsheets, small databases, scripts, and similar tools that business users build and maintain outside the formal IT environment. They turn up exactly where auditors care most: reserves, allocations, and fair values. Because they usually sit outside IT's change management and access controls, they carry familiar risks:\n\n- formulas changed without review,\n- files on shared drives that anyone can edit,\n- several versions in circulation,\n- logic that was never tested, and\n- no record of who changed what.\n\nThe controls apply the same discipline IT applies to its systems: restricted access, protected formulas, independent review of changes, and checks that the data imported from the ERP is complete. In other words, the spreadsheet gets its own small version of access controls and change management.\n\nBear's warranty reserve spreadsheet has the classic profile: one staff accountant maintains it, it lives on a shared drive, and it depends on data exported from the ERP. Locking the formulas and having a second person review any change to them addresses the access and change risks directly. Month-end copies, a self-review, and broader edit access do not.\n\nFor the auditor, heavy reliance on spreadsheets means evaluating the controls over key spreadsheets or reperforming the calculations. Without effective controls, the auditor recalculates the reserve independently rather than relying on the spreadsheet. See [Spreadsheets and Other End-User Computing](/aud/internal-control/information-technology-controls#spreadsheets-and-other-end-user-computing).",
       "followups": [
         "How does the auditor treat a key spreadsheet with no controls?",
         "Why does the ERP export need its own check?",
         "Is a spreadsheet macro also end-user computing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00352.mcq-explain-choices": 2,
-    "MCQ-AUD-00352.mcq-concept": 2,
+    "MCQ-AUD-00352.mcq-explain-choices": 3,
+    "MCQ-AUD-00352.mcq-concept": 3,
     "MCQ-AUD-00352.mcq-remember": 1
   }
 }

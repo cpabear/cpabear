@@ -3,33 +3,33 @@
   "hash": "5213c4726595",
   "answers": [
     {
-      "id": "MCQ-REG-00844.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00844.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that retained earnings were taken from the preclosing trial balance. Equity is then short by book income less distributions: $135,000 - $50,000 = $85,000, exactly the gap.\n\n**Retained earnings were taken from the preclosing trial balance.** This is the answer. Before closing, retained earnings still shows its beginning balance.\n\n**Distributions were deducted as salaries and wages on page 1.** That would misstate income, but Schedule L comes from the books, so it stays balanced.\n\n**Tax-exempt interest was left off Schedule K and Schedule M-1.** This affects the tax schedules, not the book balance sheet.\n\n**Accumulated depreciation was taken from the tax depreciation records.** This would unbalance Schedule L by a cumulative book-tax difference, with no reason to equal $85,000.",
+      "text": "The answer is that retained earnings were taken from the preclosing trial balance. The preclosing balance is still the beginning balance, so equity is short by the year's book income less distributions: $135,000 - $50,000 = $85,000. That is exactly the difference between $900,000 and $815,000.\n\n**Retained earnings were taken from the preclosing trial balance.** This is the answer. Before the closing entries, the year's income still sits in the income and expense accounts and the distributions in their own account, so retained earnings shows last year's ending balance. Entering the postclosing balance adds $85,000 and balances the schedule. Income is unaffected.\n\n**Distributions were deducted as salaries and wages on page 1.** That error would misstate ordinary business income and Schedule K, but Schedule L comes from the books, so it would not unbalance the balance sheet.\n\n**Tax-exempt interest was left off Schedule K and Schedule M-1.** Leaving out tax-exempt interest affects Schedule K and the reconciliation, not the balance sheet, which is taken from the books.\n\n**Accumulated depreciation was taken from the tax depreciation records.** Mixing tax depreciation into a book balance sheet would unbalance it by the cumulative book-tax depreciation difference, which has no reason to equal the year's income less distributions.\n\nThe size of the difference is the evidence. An imbalance equal to the year's book income less distributions almost always points to a closing-entry problem, as in the chapter's Cub Supply exercise, where $233,000 of income less $100,000 of distributions left Schedule L short by $133,000.",
       "followups": [
         "What if the difference had equaled book income alone?",
         "Which validation checks compare Schedule L with other schedules?",
         "Does fixing retained earnings change ordinary business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00844.mcq-concept.v2",
+      "id": "MCQ-REG-00844.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Schedule L is the postclosing balance sheet from the books, so it must balance. Before closing, the year's income and distributions sit in separate accounts, so retained earnings shows only the beginning balance.\n\nThat leaves equity short by book income less distributions, $85,000 here, which matches $900,000 - $815,000. Use the size of an imbalance to find its cause.\n\nThe fix is to enter postclosing retained earnings; income is unaffected. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
+      "text": "This question tests how to read a Schedule L imbalance: use the size of the difference to find its cause.\n\nIn plain English, Schedule L is the postclosing balance sheet from the books, so it must balance. Before the books are closed, the year's income and the distributions still sit in their own temporary accounts. Retained earnings on a preclosing trial balance therefore shows only the beginning balance. If a preparer takes it from there, equity is short by exactly what the closing entries would have added: book income less distributions.\n\n| Panda | Amount |\n|---|---:|\n| Total assets | $900,000 |\n| Total liabilities and shareholders' equity, as drafted | 815,000 |\n| Difference | $85,000 |\n| Book income less distributions: $135,000 - $50,000 | $85,000 |\n\nThe match is the clue. The other choices describe real errors, but they are errors on the tax side of the return (ordinary business income, Schedule K, Schedule M-1), which do not touch a balance sheet drawn from the books. A book balance sheet polluted with tax depreciation would be off by a cumulative book-tax difference, a number with no reason to equal $85,000.\n\nThe fix is to enter the postclosing retained earnings. Income is unaffected. The chapter's review checklist makes the same point: Schedule L should agree with the postclosing balance sheet. See [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
       "followups": [
         "What if there were no distributions during the year?",
         "Is Schedule L a validation check or a diagnostic?",
         "What else does the review checklist say to tie out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00844.mcq-explain-choices": 2,
-    "MCQ-REG-00844.mcq-concept": 2,
+    "MCQ-REG-00844.mcq-explain-choices": 3,
+    "MCQ-REG-00844.mcq-concept": 3,
     "MCQ-REG-00844.mcq-remember": 1
   }
 }

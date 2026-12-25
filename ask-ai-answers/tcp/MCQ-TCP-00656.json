@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00656.mcq-concept.v3",
+      "id": "MCQ-TCP-00656.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "Section 1033 asks whether the replacement cost at least as much as the total proceeds. It does not care where the money to buy it came from or what you did with the insurance check. You can spend the proceeds on anything, such as paying debts, and borrowed money still counts toward the replacement's cost.\n\nKodiak's new warehouse cost $750,000 ($150,000 cash plus a $600,000 loan), more than the $700,000 of proceeds. So the whole $400,000 gain is deferred, and the basis is the $750,000 cost minus that deferred gain: $350,000. See [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
+      "text": "This question tests two features of §1033 that make it more forgiving than it first looks: the proceeds need not be traced, and borrowed money counts toward the replacement's cost.\n\nInsurance money is just money. Section 1033 asks one question: did the replacement cost at least as much as the total proceeds? It does not ask where the owner got the money to buy it, or what the owner did with the insurance check. So an owner can use the proceeds for anything, such as paying debts or buying inventory, and still defer all of the gain, as long as the replacement's cost, including any new mortgage, reaches the proceeds.\n\nFor Kodiak:\n\n- **Proceeds:** $700,000. Using them to pay off the truck loan does not matter.\n- **Cost of the replacement:** $150,000 of cash + $600,000 borrowed = $750,000.\n- **Proceeds not reinvested:** none, because cost exceeds proceeds by $50,000.\n- **Recognized gain:** $0, so the whole $700,000 - $300,000 = $400,000 is deferred.\n- **Basis:** $750,000 - $400,000 = $350,000.\n\nThe basis also equals the old $300,000 basis plus the $50,000 Kodiak invested beyond the proceeds. The chapter's Grizzly Inc. example works the same way, with insurance money spent on inventory and a new warehouse bought mostly with a loan. See [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
       "followups": [
         "How does this differ from a like-kind exchange's netting?",
         "What if Kodiak had bought the warehouse in 2029?",
         "Why does the basis equal $300,000 plus $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00656.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00656.mcq-explain-choices": 2,
-    "MCQ-TCP-00656.mcq-concept": 3,
+    "MCQ-TCP-00656.mcq-concept": 4,
     "MCQ-TCP-00656.mcq-steps": 2
   }
 }

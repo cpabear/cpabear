@@ -3,33 +3,33 @@
   "hash": "d74f48966e47",
   "answers": [
     {
-      "id": "MCQ-AUD-00288.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00288.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management has disclosed all known or suspected noncompliance to the auditor. AU-C 250 requires this representation for noncompliance whose effects should be considered in preparing the statements.\n\n**That it has disclosed all known or suspected noncompliance.** This is the answer. Management can honestly confirm what it knows and has told the auditor.\n\n**That Kodiak has complied with all laws and regulations.** No one could guarantee that. The representation is about disclosure, not perfect compliance.\n\n**That Kodiak's lawyers have found no violations.** Management cannot speak for its lawyers. Their views come through the letter of audit inquiry.\n\n**That the auditor has tested compliance with every law.** Representations cover management's knowledge and duties, not the auditor's work. The auditor also does not test every law.",
+      "text": "The answer is that management has disclosed all known or suspected noncompliance to the auditor. AU-C 250 has the auditor request a written representation that all known or suspected noncompliance whose effects should be considered in preparing the financial statements has been disclosed to the auditor.\n\n**That it has disclosed all known or suspected noncompliance.** This is the answer. Written representations are about what management knows and has told the auditor, which is something management can honestly confirm.\n\n**That Kodiak has complied with all laws and regulations.** This asks management to guarantee compliance with every law, which no one could know. Management is responsible for compliance, but the representation the standard requires is about disclosing what management knows, not a certificate of perfect compliance.\n\n**That Kodiak's lawyers have found no violations.** Lawyers' views reach the auditor through the letter of audit inquiry, which the auditor sends and the lawyer answers directly to the auditor. Management cannot speak for its lawyers.\n\n**That the auditor has tested compliance with every law.** This gets the roles backward: written representations concern management's own responsibilities and knowledge, not the auditor's work. It is also wrong on the facts, since the auditor tests compliance only with direct-effect laws. For other laws it performs the specified procedures and stays alert.\n\nRepresentations support the other procedures but do not replace them: inquiry, inspection of regulatory correspondence, reading minutes and significant contracts, and the letter to the lawyers.",
       "followups": [
         "Who else might be asked for the representation?",
         "Does involvement in noncompliance affect management's representations?",
         "How does the lawyer's letter differ from management's representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00288.mcq-concept.v2",
+      "id": "MCQ-AUD-00288.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Management may know of legal problems the auditor never sees, such as a regulator's notice. So AU-C 250 has the auditor request a written representation from management and, where appropriate, those charged with governance. It states that all known or suspected noncompliance relevant to the statements has been disclosed to the auditor.\n\nIt covers what they know and have shared. It is not a guarantee of compliance, a report of the lawyers' views, or a statement about the audit. It also does not replace other procedures, such as inquiring of legal counsel.\n\nSee [Procedures the Auditor Performs](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#procedures-the-auditor-performs).",
+      "text": "This question tests the written representation the auditor obtains about laws and regulations.\n\nThe idea: management knows things about the entity's legal problems that the auditor may never see, such as a notice from a regulator or a matter under internal investigation. So the auditor asks management to confirm in writing that it has told the auditor what it knows. AU-C 250 has the auditor request, from management and, where appropriate, those charged with governance, a written representation that all known or suspected noncompliance whose effects should be considered in preparing the financial statements has been disclosed to the auditor.\n\nTwo features of the rule decide this question:\n\n- **It is about knowledge and disclosure.** Management confirms what it knows and has shared, not that the entity has complied with every law. Compliance is management's responsibility, but no one could honestly guarantee it.\n- **It is management's own statement.** It cannot vouch for what the lawyers found, which comes to the auditor through the letter of audit inquiry, and it does not describe the auditor's work.\n\nA representation supports the other procedures but does not replace them: inquiry of management and those charged with governance, inspection of regulatory correspondence, reading minutes and significant contracts, and inquiry of legal counsel.\n\nSo the auditor requests a representation that management has disclosed all known or suspected noncompliance. See [Procedures the Auditor Performs](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#procedures-the-auditor-performs).",
       "followups": [
         "Can a written representation replace inquiry of legal counsel?",
         "Who is responsible for Kodiak's compliance with laws?",
         "What if a representation later proves false?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00288.mcq-explain-choices": 2,
-    "MCQ-AUD-00288.mcq-concept": 2,
+    "MCQ-AUD-00288.mcq-explain-choices": 3,
+    "MCQ-AUD-00288.mcq-concept": 3,
     "MCQ-AUD-00288.mcq-remember": 1
   }
 }

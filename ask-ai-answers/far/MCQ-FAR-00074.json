@@ -3,33 +3,33 @@
   "hash": "8182f7961bb6",
   "answers": [
     {
-      "id": "MCQ-FAR-00074.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00074.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A statement of comprehensive income immediately after the income statement.\" U.S. GAAP allows one continuous statement or two consecutive ones, and this is the two-statement format.\n\n**OCI shown only in the statement of changes in stockholders' equity.** This assumes that showing OCI as a change in equity is enough. OCI must appear in a statement of comprehensive income.\n\n**OCI shown only in the notes, with the AOCI balance reported in the balance sheet.** Notes can add detail, but they cannot replace the statement. A balance sheet total does not present the year's OCI items.\n\n**OCI listed with other gains in the income statement, before net income.** This treats OCI as part of net income. OCI items are excluded from net income and come after it.\n\n**A statement of comprehensive income immediately after the income statement.** This is the answer. It starts with net income and adds the OCI items.",
+      "text": "The answer is \"A statement of comprehensive income immediately after the income statement.\" That is one of the two formats GAAP permits.\n\n**OCI shown only in the statement of changes in stockholders' equity.** This is not permitted. OCI must appear in a statement of comprehensive income. The statement of changes in equity shows AOCI rolling forward, but it cannot be the only place OCI is presented.\n\n**OCI shown only in the notes, with the AOCI balance reported in the balance sheet.** Disclosure in the notes does not replace presentation. The OCI items must appear in a statement of comprehensive income; AOCI then appears in the balance sheet as a component of equity.\n\n**OCI listed with other gains in the income statement, before net income.** This mixes OCI into net income. OCI items are excluded from net income. In a single continuous statement they come after net income, and the total is comprehensive income.\n\n**A statement of comprehensive income immediately after the income statement.** This is the answer. Two separate but consecutive statements are permitted: a traditional income statement that ends with net income, followed immediately by a statement of comprehensive income that starts with net income, adds the OCI items, and ends with comprehensive income.\n\nThe other permitted format is a single continuous statement that shows net income and then OCI, ending with comprehensive income. Under either format, each component can be shown net of tax, or before tax with one line for the aggregate tax effect.",
       "followups": [
         "What does a single continuous statement look like?",
         "Must each component's tax effect appear on the face?",
         "Do not-for-profit entities report comprehensive income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00074.mcq-concept.v2",
+      "id": "MCQ-FAR-00074.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "OCI is part of a period's performance, so it belongs in a performance statement. GAAP allows two formats:\n\n| Format | Layout |\n|---|---|\n| Single continuous statement | Revenues and expenses down to net income, then the OCI items, then comprehensive income |\n| Two separate but consecutive statements | An income statement ending with net income, followed immediately by a statement of comprehensive income that starts with net income, adds OCI, and ends with comprehensive income |\n\nOCI may not appear only in the statement of changes in equity, only in the notes, or inside net income. (Entities with no OCI items, and not-for-profits, need not report comprehensive income.) See [Presenting Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#presenting-comprehensive-income).",
+      "text": "This question tests where OCI must be presented. OCI is part of a period's performance, so it belongs in a performance statement, not tucked into the equity statement or the notes.\n\nGAAP allows two formats, and both put OCI in a statement of comprehensive income, below net income:\n\n| Format | Layout |\n|---|---|\n| Single continuous statement | Revenues and expenses down to net income, then the OCI items, then comprehensive income |\n| Two separate but consecutive statements | An income statement ending with net income, followed immediately by a statement of comprehensive income that starts with net income, adds OCI, and ends with comprehensive income |\n\nWhat is not allowed: presenting OCI only in the statement of changes in stockholders' equity, only in the notes, or inside net income. The statement of changes in equity and the balance sheet still show AOCI, but as the balance OCI flows into, not as the place OCI is reported. (An entity with no OCI items need not report comprehensive income, and not-for-profit entities are not required to.)\n\nCub has AFS gains and translation adjustments, so it must present OCI in one of the two formats. A statement of comprehensive income immediately after the income statement is the two-statement format, which is why it is the answer. See [Presenting Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#presenting-comprehensive-income).",
       "followups": [
         "Can OCI components be shown before tax?",
         "Where does AOCI appear on the balance sheet?",
         "How is comprehensive income split with a noncontrolling interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00074.mcq-explain-choices": 2,
-    "MCQ-FAR-00074.mcq-concept": 2,
+    "MCQ-FAR-00074.mcq-explain-choices": 3,
+    "MCQ-FAR-00074.mcq-concept": 3,
     "MCQ-FAR-00074.mcq-remember": 1
   }
 }

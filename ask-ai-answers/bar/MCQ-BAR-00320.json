@@ -3,33 +3,33 @@
   "hash": "1f4a597c2369",
   "answers": [
     {
-      "id": "MCQ-BAR-00320.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00320.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Late's NPV falls more, since its distant cash flows are discounted most.\" A higher rate cuts distant cash flows by much more than near ones.\n\n**Both NPVs fall by the same amount, since both face the same higher rate.** The same rate compounds over more years for late cash, so the losses differ.\n\n**Early's NPV falls more, since its large early cash flows are discounted most.** Early cash is discounted the least, because it arrives soonest.\n\n**Neither NPV changes, since the projects' cash flows do not depend on the rate.** The cash flows stay the same, but their present values fall.\n\n**Late's NPV falls more, since its distant cash flows are discounted most.** This is the answer. Most of Late's cash arrives in Years 4 and 5.",
+      "text": "The answer is \"Late's NPV falls more, since its distant cash flows are discounted most.\" A cash flow received in year t is divided by (1 + r)^t, so a higher rate cuts distant cash flows by far more than near ones.\n\n**Both NPVs fall by the same amount, since both face the same higher rate.** The rate is the same, but its effect is not. It compounds once for a Year 1 cash flow and five times for a Year 5 cash flow, so the same rise takes a much bigger bite out of late cash. Two projects with different timing lose different amounts.\n\n**Early's NPV falls more, since its large early cash flows are discounted most.** This reverses the effect. Cash received in Years 1 and 2 is discounted the least, because it arrives soonest. Early's cash comes back quickly, so its value barely moves when the rate rises.\n\n**Neither NPV changes, since the projects' cash flows do not depend on the rate.** The cash flows themselves do not change, but their present values do. NPV discounts every cash flow at the required return, so a higher required return lowers every NPV with future inflows.\n\n**Late's NPV falls more, since its distant cash flows are discounted most.** This is the answer. Most of Late's $520,000 arrives in Years 4 and 5, where a higher rate does the most damage. Its small lead at 10% is likely to vanish, and Early may well have the higher NPV at 14%.",
       "followups": [
         "How should Kodiak choose between them at 14%?",
         "Why do late cash flows lose more value?",
         "How does this relate to the payback period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00320.mcq-concept.v2",
+      "id": "MCQ-BAR-00320.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Discounting compounds. A cash flow in year t is worth CF ÷ (1 + r)^t today, so a higher rate takes more from later cash. The present value of $1 shows it:\n\n| Year | At 10% | At 14% | Value lost |\n|---|---:|---:|---:|\n| 1 | 0.909 | 0.877 | 3.5% |\n| 5 | 0.621 | 0.519 | 16.3% |\n\nSo a project whose cash arrives late is more sensitive to the discount rate. Late's small lead at 10% can disappear at 14%. See [Worked Example: Grizzly Industries](/bar/business-analysis-prospective/investment-alternatives#worked-example-grizzly-industries).",
+      "text": "This question tests how sensitive a project's NPV is to the discount rate, and why timing drives that sensitivity.\n\nThe idea: discounting compounds. A cash flow in year t is worth CF ÷ (1 + r)^t today, so the rate works on it t times. Raise the rate, and every future cash flow loses value, but the loss grows with distance. A dollar in Year 1 loses a little; a dollar in Year 5 loses much more.\n\nThe present value of $1 at the two rates shows it:\n\n| Year | At 10% | At 14% | Value lost |\n|---|---:|---:|---:|\n| 1 | 0.909 | 0.877 | 3.5% |\n| 5 | 0.621 | 0.519 | 16.3% |\n\nSo a project whose cash arrives late is the more sensitive to the rate. Project Late, with most of its cash in Years 4 and 5, loses far more NPV than Project Early, whose cash comes in Years 1 and 2. Late's small lead at 10% can disappear at 14%.\n\nThe chapter's Grizzly example makes the same point. Moving from 12% to 14%, Alpha (early cash) falls from $6,712 to about -$1,400, a drop of about $8,100, while Beta (late cash) falls from $36,082 to about $22,500, a drop of about $13,600. That is why a project with late cash deserves a careful look at the discount rate before it is chosen. See [Worked Example: Grizzly Industries](/bar/business-analysis-prospective/investment-alternatives#worked-example-grizzly-industries).",
       "followups": [
         "Why might Early beat Late at the higher rate?",
         "Why does Alpha's NPV turn negative at 14%?",
         "What drives a company's required return up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00320.mcq-explain-choices": 2,
-    "MCQ-BAR-00320.mcq-concept": 2,
+    "MCQ-BAR-00320.mcq-explain-choices": 3,
+    "MCQ-BAR-00320.mcq-concept": 3,
     "MCQ-BAR-00320.mcq-remember": 1
   }
 }

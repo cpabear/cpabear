@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00715.mcq-steps.v2",
+      "id": "MCQ-AUD-00715.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Average the inventory:** ($500,000 + $700,000) ÷ 2 = $600,000.\n2. **Compute turnover** as cost of sales over average inventory: $3,600,000 ÷ $600,000 = **6.0 times**.\n3. **Compare.** It fell from 9.0, so goods sit longer. Prices, mix, and suppliers did not change.\n4. **Name the risk:** **obsolete or slow-moving goods** that may be above net realizable value. Understated inventory would raise turnover instead.\n\nUse cost of sales, not sales, and average inventory.",
+      "text": "1. **Find average inventory.** ($500,000 + $700,000) ÷ 2 = $600,000.\n2. **Compute turnover.** Cost of sales ÷ average inventory: $3,600,000 ÷ $600,000 = 6.0 times.\n3. **Compare with the prior year.** Turnover fell from 9.0 to 6.0 times, so goods are sitting in inventory longer.\n4. **Rule out business explanations.** Prices, product mix, and suppliers did not change, so the business does not explain the slowdown.\n5. **Name the risk.** Inventory piling up relative to the goods sold points to obsolete or slow-moving goods that may be carried above net realizable value. Understated ending inventory would do the opposite and raise turnover.\n\nThe answer is 6.0 times; obsolete or slow-moving goods.\n\nOn the exam, use cost of sales, not sales, and average inventory, not one balance. The wrong turnover figures here come from exactly those two slips.",
       "followups": [
         "What procedures follow up on slow-moving goods?",
         "What would understated ending inventory do to turnover?",
         "Is the $4,800,000 of sales used anywhere?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00715.mcq-explain-choices": 1,
     "MCQ-AUD-00715.mcq-concept": 1,
-    "MCQ-AUD-00715.mcq-steps": 2
+    "MCQ-AUD-00715.mcq-steps": 3
   }
 }

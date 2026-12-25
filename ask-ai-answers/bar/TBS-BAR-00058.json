@@ -3,45 +3,45 @@
   "hash": "0210d7bbac6d",
   "answers": [
     {
-      "id": "TBS-BAR-00058.tbs-concept.v2",
+      "id": "TBS-BAR-00058.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Interfund activity is classified by whether something is given in return or must be repaid. That classification sets the fund entry and the government-wide treatment.\n\n- **Loans.** Repayment is required. Any part not expected to be repaid becomes a transfer.\n- **Services provided and used.** A sale at a price creates revenue and expenditure or expense.\n- **Transfers.** Nothing is given in return and no repayment is required.\n- **Reimbursements.** One fund repays another's cost, so the expenditure moves.\n- **Government-wide.** Activity within governmental activities is generally eliminated. Loans and transfers with business-type activities show as internal balances and transfers. Services sold between the two at external prices stay as revenue and expense.\n\nHere, you apply these rules to the city's log. See [Four Kinds of Interfund Activity](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity).",
+      "text": "Money moves between a government's funds for different reasons, and the reason decides the accounting. Ask what the paying fund gets for its money: repayment, a service, or nothing.\n\n- **Loan.** The money must be paid back. The lender records a receivable (an advance when it is long-term) and the borrower a liability, with no revenue or expenditure. If part of a loan is no longer expected to come back within a reasonable time, that part is not a loan and becomes a transfer.\n- **Services provided and used.** One fund sells to another at prices like those an outsider would pay. The seller has revenue, and the buyer has an expenditure or expense.\n- **Transfer.** Nothing comes back and no repayment is required, as with a budgeted subsidy.\n- **Reimbursement.** A fund paid a cost that belonged to another fund and is now repaid. The cost moves to the right fund, so the first one lowers its own expenditure.\n\nThe government-wide statements then ask a second question: do both funds fall in the same column? Loans and transfers inside one column are eliminated, because an activity cannot owe or pay itself. Between columns, loans appear as internal balances and transfers on their own line. Services sold at outside prices stay as revenue and expense, since the buyer bears a real cost. Internal service fund billings to governmental departments are the exception: leaving them in would count the same costs twice.\n\nFor Harlan Ridge, look at which items promise repayment, which provide a service, and whether each pair of funds shares a column. See [Four Kinds of Interfund Activity](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity).",
       "followups": [
-        "Why is an internal service fund usually in governmental activities?",
-        "When are interfund services not eliminated?",
-        "How does a reimbursement differ from a transfer?"
+        "Is a payment in lieu of taxes a service or a transfer?",
+        "How does borrowing from another fund differ from issuing bonds?",
+        "What must the notes disclose about interfund transfers?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00058.tbs-steps.v2",
+      "id": "TBS-BAR-00058.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Advance (B2, C2).** The $400,000 still expected back is an interfund loan. It crosses from a governmental to an enterprise fund, so it is reported as internal balances.\n2. **Water billings (B3, C3).** Departments paid standard rates, so these are services provided and used. They stay as revenue and expense.\n3. **Fleet billings (B4, C4).** These are also services provided and used. The internal service fund mainly serves governmental departments, so eliminate them.\n4. **Utility payment (B5, C5).** It balances the budget with nothing in return, so it is a transfer, reported on the transfers line.\n5. **Forgiven advance (entry 1).** The part of an interfund loan that will not be repaid becomes a transfer. The General Fund removes $200,000 from its receivable as a transfer out.\n\n```journal\nDr. Transfer Out to Water Utility Fund[ofu] 200,000\nCr. Advance to Water Utility Fund[a] 200,000\n```\n\n6. **Library repayment (entry 2).** The custodial cost belongs to the Library Fund, so its repayment is a reimbursement. Reduce the General Fund's expenditures.\n\n```journal\nDr. Cash[a] 36,000\nCr. Expenditures[xp] 36,000\n```\n\n7. **Water billings in the utility (entry 3).** The utility records the full $84,000 of billings as revenue. It collected $70,000 in cash, and the other $14,000 is still due from the General Fund.\n\n```journal\nDr. Cash[a] 70,000\nDr. Due from General Fund[a] 14,000\nCr. Charges for Services[r] 84,000\n```\n\n8. **Internal balances (second table, B2).** The $400,000 advance receivable is offset by the $14,000 the General Fund owes, giving a net receivable of $386,000.\n9. **Transfers (B3).** Take the $250,000 from the utility, less the $200,000 transfer to it: $50,000 net in. Transfers among governmental funds are eliminated.",
+      "text": "1. **The $400,000 of the advance (first table, B2 and C2).** The log says the city still expects this part back in installments, so it is an **Interfund loan**. The General Fund is governmental and the utility is an enterprise fund, so the loan crosses columns: **Reported as internal balances**.\n2. **Water billings (B3 and C3).** The utility charged its standard rates, so these are **Interfund services provided and used**. The departments bear a real water cost, so the billings are **Not eliminated: reported as revenue and expense**.\n3. **Fleet billings (B4 and C4).** Maintenance and fuel sold for a price are also **Interfund services provided and used**. But the list of funds says almost all of the fleet fund's customers are governmental, so its costs are already in governmental activities. Counting the departments' charges too would double them: **Eliminated**.\n4. **The $250,000 payment (B5 and C5).** It was set to balance the budget and buys no service, so it is an **Interfund transfer**. It crosses columns: **Reported on the transfers line**. It is not a general revenue, because it comes from inside the city, and the residual equity transfer category no longer exists.\n5. **The council's decision (entry 1).** The $200,000 that will not be repaid stops being a receivable and becomes a transfer. It is not a bad debt expenditure, because the money is still within the city:\n\n```journal\nDr. Transfer Out to Water Utility Fund[ofu] 200,000\nCr. Advance to Water Utility Fund[a] 200,000\n```\n\n6. **The Library Fund's repayment (entry 2).** The custodial salaries were the Library Fund's cost, so the General Fund takes them out of its own expenditures. There is no transfer in and no revenue:\n\n```journal\nDr. Cash[a] 36,000\nCr. Expenditures[xp] 36,000\n```\n\n7. **Water sales in the utility's books (entry 3).** Revenue is the full amount billed. The unpaid part is $84,000 - $70,000 = $14,000:\n\n```journal\nDr. Cash[a] 70,000\nDr. Due from General Fund[a] 14,000\nCr. Charges for Services[r] 84,000\n```\n\n8. **Internal balances (second table, B2).** Governmental activities are owed $600,000 - $200,000 = $400,000 and owe $14,000 for water. Only the net is reported: $400,000 - $14,000 = **$386,000**. Fleet billings were all paid, so they leave no balance.\n9. **Transfers (B3).** Two transfers cross columns: $250,000 in from the utility and $200,000 out to it, a net **$50,000**. The $950,000 to the Debt Service Fund and the $300,000 to the Parks Capital Projects Fund stay within governmental activities, so they are eliminated.",
       "followups": [
-        "Why isn't the forgiven advance a bad debt?",
-        "Why does the reimbursement avoid revenue?",
-        "What would make the utility payment a service charge?"
+        "What does the Water Utility Fund record on October 20?",
+        "What if Fleet Services mainly served the water utility?",
+        "How does the remaining advance affect General Fund fund balance?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00058.tbs-exhibits.v1",
+      "id": "TBS-BAR-00058.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**List of Funds.** Check each fund's type, to see which activities are governmental and which business-type. Note whom the Fleet Services Fund mainly serves.\n\n**Interfund Activity Log.** For each item, look for whether repayment is required, whether goods or services are given, and on what terms. Items 1, 2, 3, and 5 are the first table. Items 7, 6, and 2 are the three entries. For the second table, decide which items cross between governmental and business-type activities, and what remains unpaid or forgiven at year-end.",
+      "text": "**List of Funds.** This tells you which column each fund belongs in, which decides every government-wide answer.\n\n- **The type column.** Mark each fund as governmental or business-type. Two of the six need a second look, because they are proprietary funds.\n- **The note on the Fleet Services Fund.** Its customers decide its column. Then ask what happens to a cost that is recorded once by the seller and again by the buyers in the same column.\n\n**Interfund Activity Log.** For each item, find the words that tell you whether anything is given in return and whether the money must come back.\n\n- **Items 1 and 7.** Read them together. The first describes the advance, and the second changes the city's expectation for part of it. They supply one row of the first table, the first entry, and both amounts in the second table. The installment dates change no answer.\n- **Item 2.** Compare the price charged with what other customers pay. For the third entry, separate what was billed from what was collected. The unpaid part matters again at year-end.\n- **Item 3.** Look at what the departments received. The billings were all paid, so ask only how they are treated, not what is owed.\n- **Item 5.** Note how the amount was set and whether the utility got a service for it.\n- **Item 6.** Ask whose cost the salaries were, and how the General Fund had recorded them. This is for the second entry.\n- **Items 4 and 8.** These have no row in the first table. For the second table, decide whether the two funds in each one share a column.",
       "followups": [
-        "What are the four kinds of interfund activity?",
-        "Which interfund balances does the government-wide statement keep?",
-        "How are interfund loans reported in funds?"
+        "What are the two groups of interfund activity under GASB 34?",
+        "What makes an interfund loan an advance?",
+        "Why do internal balances net to zero in total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00058.tbs-concept": 2,
-    "TBS-BAR-00058.tbs-steps": 2,
-    "TBS-BAR-00058.tbs-exhibits": 1
+    "TBS-BAR-00058.tbs-concept": 3,
+    "TBS-BAR-00058.tbs-steps": 3,
+    "TBS-BAR-00058.tbs-exhibits": 2
   }
 }

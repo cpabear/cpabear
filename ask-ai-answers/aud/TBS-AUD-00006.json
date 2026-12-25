@@ -3,45 +3,45 @@
   "hash": "2df826cba3da",
   "answers": [
     {
-      "id": "TBS-AUD-00006.tbs-concept.v2",
+      "id": "TBS-AUD-00006.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The audit file must be complete by a deadline, kept for years, and able to show what was done and when.\n\n- **Completion.** Nonissuers have 60 days and issuers 14 days, both counted from the report release date.\n- **Retention.** At least five years for nonissuers and seven for issuers, also from release.\n- **Assembly and later changes.** During assembly, the team may write up evidence that it obtained and agreed on before the report date. After the completion date, it may not delete anything. It may add to the file if it shows when, by whom, and why.\n- **Content.** The file must identify the specific items tested. For issuers, an oral explanation alone cannot prove that work was done. The file does not replace the client's own books.\n\nEllery follows GAAS and Corliss PCAOB standards, so apply each rule set. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
+      "text": "An audit file is the proof of the work behind the report, so the standards say what it must show, when it must be finished, how long it is kept, and what may change in it. The test is whether an experienced auditor with no previous connection to the engagement could follow the work without asking the team.\n\n- **Completion.** A nonissuer's file must be complete within 60 days of the report release date, and an issuer's within 14 days. The release date is the day the firm lets the client use the report. The PCAOB's period used to be 45 days.\n- **Assembly.** The time before the deadline is for administrative work, such as cross-referencing and removing superseded drafts. The team may write up evidence that it obtained, discussed, and agreed on before the report date. It may not perform new procedures or reach new conclusions.\n- **Content.** The file identifies the specific items tested, who performed and reviewed the work, and the conclusions. For issuers, work that the file does not show must be proved by persuasive other evidence, and an oral explanation alone does not count.\n- **Retention.** At least five years for a nonissuer and seven for an issuer, counted from release.\n- **Later changes.** After the completion date, nothing may be deleted. An addition shows when it was made, who made and reviewed it, and why.\n- **Client records.** The file may hold copies that support the audit, but it never replaces the client's own books.\n\nFor each passage, first settle whose file it is: Ellery is a nonissuer and Corliss an issuer. Then place the event in time: before the report date, during assembly, or after the completion date. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
       "followups": [
-        "What is the difference between report date and release date?",
-        "What may be discarded during assembly?",
-        "What must a later addition to the file show?"
+        "Does every judgment the auditor makes need to be documented?",
+        "What counts as a significant finding or issue?",
+        "Is a checklist needed for every audit requirement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00006.tbs-steps.v2",
+      "id": "TBS-AUD-00006.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Ellery completion date.** A nonissuer has 60 days after the report release date to complete its file. Ellery's release was March 9, so choose May 8, Year 3.\n2. **Corliss completion date.** An issuer has 14 days after release. Corliss's release was March 4, so keep the original March 18, Year 3.\n3. **\"Staff may discard superseded drafts\".** Keep the text, because superseded drafts and duplicates do not need to stay in the final file.\n4. **\"Ellery's sales cutoff test\".** Keep the text. The results were agreed on February 24, before the March 2 report date, so writing them up is allowed.\n5. **\"Tested a sample of 40\".** Choose the version identifying each invoice by number and date, with preparer, reviewer, results and conclusion. Another auditor needs these to follow the test.\n6. **Oral explanation for Corliss.** Oral explanation alone cannot show that work was done. Choose the version requiring persuasive other evidence.\n7. **\"Both files must be kept\".** Ellery is a nonissuer and Corliss is an issuer, whose file must be kept longer. Choose at least five years for Ellery and seven for Corliss, both counted from the report release date.\n8. **\"If the PCAOB inspection team asks\".** By summer the completion date has passed, so a working paper may not be replaced, but material may be added. Choose the added memo showing its date, preparer, reviewer and reasons, with the original left in place.\n9. **\"At the request of Ellery's CFO\".** Delete the text, because audit documentation cannot replace the client's own accounting records.",
+      "text": "1. **\"The documentation completion date for Ellery\".** The Engagement Summary shows that Ellery is a nonissuer, so it has 60 days from the report release date, March 9. That is 22 more days in March, 30 in April, and 8 in May: choose **May 8, Year 3**. May 1 counts from the report date, and 45 days was never the AICPA's rule.\n2. **\"The documentation completion date for Corliss\".** Corliss is an issuer with a release date of March 4. March 4 + 14 days = March 18, Year 3, so keep the original text.\n3. **\"Staff may discard superseded drafts\".** Keep the original text. Superseded drafts and duplicates need not be in the final file. The tempting change, discarding work that does not support the conclusions, is wrong: contrary evidence on a significant matter must stay, with how it was resolved.\n4. **\"Ellery's sales cutoff test\".** Keep the original text. The manager's email says that the test was performed and its results agreed on February 24, before the March 2 report date. Only the write-up is left, and assembly allows that. Performing the test again and dating it March 2 would be backdating.\n5. **\"For the test of 40 Ellery purchase invoices\".** The draft wording would not let another auditor find the same 40 invoices. Choose the version that identifies each by number and date and records who performed and reviewed the test, the results, and the conclusion. The email says the selection printout already lists the numbers and dates.\n6. **\"Where the Corliss file does not show\".** AS 1215 treats undocumented work as not done unless the team proves otherwise. Choose the version that requires persuasive other evidence and says that oral explanation alone is not enough. The senior's memory of the sales vice president's call is only an oral explanation.\n7. **\"Both files must be kept\".** The two clients follow different rules. Choose at least five years for Ellery and at least seven for Corliss, both from the report release date. The choice with the same years counted from the documentation completion date starts the clock too late.\n8. **\"If the PCAOB inspection team asks\".** The inspection is this summer, after Corliss's file is locked on March 18. Nothing may be replaced, but the team may add. Choose the memo that shows its date, who prepared and reviewed it, and the reasons, with the original working paper left in place.\n9. **\"At the request of Ellery's CFO\".** Delete the text. Copies may support audit work, but here they would stand in for Ellery's own records, which remain Ellery's responsibility. Holding the originals, or keeping copies for seven years, has the same fault.",
       "followups": [
-        "Why can't a working paper be backdated?",
-        "What if evidence conflicts with a final conclusion?",
-        "May the auditor keep copies of client records?"
+        "What if the team performs a new procedure after the report date?",
+        "Which firms got an extra year before the 14-day rule applied?",
+        "How should a firm protect its electronic audit files?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00006.tbs-exhibits.v1",
+      "id": "TBS-AUD-00006.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Summary.** Entity type tells you which standards govern each client, for the completion and retention passages. Note both dates for each client, and decide which one each deadline counts from. The release date is defined under the table. Fiscal year end does not start either period.\n\n**Email from Engagement Manager.** The cutoff bullet goes with the assembly passage on that test: compare February 24 with Ellery's report date. The invoice bullet goes with the sample wording. The inspection and phone-call bullets go with the passages on later changes and oral explanation, and both concern an issuer. The CFO's request goes with the last passage.",
+      "text": "**Engagement Summary.** This decides the two completion dates and the retention passage, and it tells you which rules cover every other passage.\n\n- **Entity type.** Read this column first. One client is audited under GAAS and the other under PCAOB standards, so a rule that is right for one may be wrong for the other. Keep that in mind for any passage that speaks of \"both files\".\n- **Report date and report release date.** Each client has both, a day or a week apart. Decide which one starts the completion and retention periods, then count the days yourself. The line under the table defines the release date.\n- **Ellery's report date.** It has a second use: compare it with the date of the sales cutoff test.\n- **Fiscal year end.** One retention choice counts from it. Check whether either standard does.\n\n**Email from Engagement Manager.** Each bullet goes with one passage of the memo.\n\n- **Sales cutoff test.** Note when the test was performed, when its results were agreed, and what is still to do. Then ask whether that kind of work belongs in the assembly period.\n- **Purchase invoices.** Compare what the selection printout records with what the draft sentence would tell a reader who was not there.\n- **Inspection.** \"This summer\" is the fact to use. Set it beside Corliss's completion date to see which rules on changing a file apply by then.\n- **Undocumented call.** This is a real case of a file that does not show the work. Decide how much the senior's memory proves under PCAOB standards.\n- **CFO's request.** Ask what the copies would be for: supporting the audit work, or something else.\n\nNeither exhibit has facts for the passage on superseded drafts, which rests on the rule alone.",
       "followups": [
-        "How long must audit documentation be kept?",
-        "What identifies the items a test covered?",
-        "What is the documentation completion date?"
+        "What must be finished before the report can be dated?",
+        "What is an engagement completion document?",
+        "Does a small company's audit need less documentation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00006.tbs-concept": 2,
-    "TBS-AUD-00006.tbs-steps": 2,
-    "TBS-AUD-00006.tbs-exhibits": 1
+    "TBS-AUD-00006.tbs-concept": 3,
+    "TBS-AUD-00006.tbs-steps": 3,
+    "TBS-AUD-00006.tbs-exhibits": 2
   }
 }

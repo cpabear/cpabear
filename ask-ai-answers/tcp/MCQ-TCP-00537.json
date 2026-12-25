@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00537.mcq-concept.v3",
+      "id": "MCQ-TCP-00537.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "When a loss corporation changes hands, §382 limits how much of its old NOLs can be used each year:\n\n- **§382 limitation:** stock value at the change × long-term tax-exempt rate.\n- **80% limit:** a post-2017 NOL still offsets at most 80% of taxable income.\n- The deduction is the **smaller** of the two.\n\nHere §382 allows $4,000,000 × 3.5% = $140,000, less than 80% of $300,000, so $140,000 controls. The tax saved is 21% of that deduction. See [Section 382 Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
+      "text": "This question tests how §382 limits NOLs after an ownership change, and how that limit works alongside the 80% limit.\n\nIn plain English, a loss corporation's NOLs are worth something to a buyer, so §382 rations them after the corporation changes hands. Each year, the old NOLs can be used only up to an amount tied to what the corporation was worth when the change happened.\n\nThe rules:\n\n- **§382 limitation:** the value of the loss corporation's stock at the change times the long-term tax-exempt rate.\n- **80% limit:** a post-2017 NOL still offsets at most 80% of taxable income.\n- In a year after the change, the NOL deduction is the **smaller** of the two.\n\n| Kodiak's 2026 | Amount |\n|---|---:|\n| §382 limitation: $4,000,000 × 3.5% | $140,000 |\n| 80% limit: 80% × $300,000 | 240,000 |\n| NOL deduction (the smaller) | 140,000 |\n| Tax saved at 21% | $29,400 |\n\nAt $140,000 a year, the $900,000 of NOLs takes years to use. That is why a buyer should value a target's NOLs at the present value of the tax they can actually save, well below 21% of their face amount. See [Section 382 Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
       "followups": [
         "What counts as an ownership change under §382?",
         "When would the 80% limit control instead of §382?",
         "Why value NOLs at present value rather than face?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00537.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00537.mcq-explain-choices": 2,
-    "MCQ-TCP-00537.mcq-concept": 3,
+    "MCQ-TCP-00537.mcq-concept": 4,
     "MCQ-TCP-00537.mcq-steps": 2
   }
 }

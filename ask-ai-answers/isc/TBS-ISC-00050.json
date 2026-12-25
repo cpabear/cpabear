@@ -3,45 +3,45 @@
   "hash": "9e6e43747fdd",
   "answers": [
     {
-      "id": "TBS-ISC-00050.tbs-concept.v2",
+      "id": "TBS-ISC-00050.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A service auditor accepts and plans a SOC 2 examination only when management takes its responsibilities and the engagement can produce a useful report.\n\n- **Independence.** A readiness assessment is allowed if the firm takes on no management responsibilities.\n- **Preconditions.** Management must give a written assertion, and the scope must leave the report useful.\n- **Materiality.** It concerns the description and controls, largely in qualitative terms.\n- **Change and risk.** Changes during the period and a weak basis for the description call for more work.\n- **Internal audit.** Its work may affect the extent of testing but does not replace it.\n- **Evidence.** Inquiry alone does not show that a control works. Inspecting documents and following items through the process gives stronger evidence.\n\nEach planning matter for Coalbrook turns on one of these. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
+      "text": "Before a CPA firm signs up for a SOC 2 examination, it asks two sets of questions. May we accept this engagement at all? If so, where is the risk, and how much work does it call for?\n\n**Acceptance**\n\n- **Independence.** A firm may not examine its own work. An earlier readiness assessment is allowed if management made the decisions, designed and built the controls, and took responsibility for the results.\n- **Conditions.** Some things must be in place first. They include management's written assertion and a scope that leaves the report useful to its users.\n\n**Planning**\n\n- **Materiality.** It is about whether an omission in the description or a failure of a control would matter to the report's users. Much of that cannot be measured in dollars.\n- **Changes during the period.** A Type 2 opinion covers every month, and a significant change raises the risk for the controls it touches.\n- **Internal audit.** Its work can affect how much the service auditor tests, but the opinion belongs to the service auditor alone.\n- **The description.** Management prepares it. The less its writers know about the current system, the greater the chance that something is missing.\n- **Evidence.** Asking people how a process works is a start. Reading the documents and following real items from start to finish shows whether it does work.\n\nFor each matter at Coalbrook, decide first whether it is a condition for accepting or something that shapes the work. Then ask who has done what, and whether that was their job. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
       "followups": [
-        "What counts as a management responsibility?",
-        "Why must management give a written assertion?",
-        "What qualitative factors affect materiality?"
+        "What threats to independence can arise in a SOC engagement?",
+        "Does a readiness assessment end in an opinion?",
+        "How does fraud risk enter the service auditor's planning?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00050.tbs-steps.v1",
+      "id": "TBS-ISC-00050.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The facts come from the Planning Meeting Notes.\n\n1. **Readiness work (B2).** Coalbrook decided on and built the controls, so independence is not impaired.\n2. **Assertion (B3).** It is a precondition, so decline unless management agrees to give it.\n3. **Scope (B4).** Shippers ask about invoice audit and payments, so decline unless those processes are included.\n4. **Materiality (B5).** It is not a percentage of dollars. Consider it mainly qualitatively, for the description and controls.\n5. **May 4 move (B6).** The opinion covers the whole period, so test controls before and after May 4, and the controls over the move.\n6. **Internal audit (B7).** Its work cannot replace your tests. Assess the function and consider its work in setting test extent.\n7. **Old narrative (B8).** A copied narrative is likely to miss changes, so plan more work on whether incidents, vendors, and changes are complete.\n8. **Reporting errors (B9).** Show that the mechanism works: inspect the agreement and trace a sample of tickets to resolution.",
+      "text": "Each answer starts from the note with the same number in the Planning Meeting Notes.\n\n1. **Readiness assessment (B2): Independence is not impaired: Coalbrook decided on and built the controls.** Harwick Sloane only compared and recommended. The CIO chose, and Coalbrook's staff built. The last choice reaches the same result for a wrong reason, because a readiness assessment is advisory and not an attest service.\n2. **No written assertion (B3): Decline unless management agrees to give the assertion.** It is a precondition, so a qualified opinion does not solve the problem. An oral confirmation is not a written assertion. If the firm wrote the assertion, it would be taking over management's responsibility.\n3. **Narrow scope (B4): Decline unless the invoice audit and payment processes are included.** Shippers asked about those processes, so a report on the portal alone would tell them little. The CFO wants them left out because the gaps were there. The carve-out method is for subservice organizations, not for a company's own processes.\n4. **Materiality (B5): Consider it mainly qualitatively, for the description and controls.** The draft takes 1% of $3.1 billion, or $31 million. But the opinion is not on the payments. An administrator account that is misused has no dollar amount and could still matter to users.\n5. **The May 4 move (B6): Test controls before and after May 4, and the controls over the move.** The fact sheet starts the period on April 1, so the old platform is in use for more than a month of it. Testing only the final state would leave that time without evidence.\n6. **Internal audit (B7): Assess the function and consider its work in setting test extent.** First judge how competent and objective the function is. Its results do not replace the firm's own tests, and the opinion does not share responsibility with it.\n7. **The recycled narrative (B8): Plan more work on whether incidents, vendors, and changes are complete.** It was written last year for another purpose, and marketing staff who do not run the system will copy it. The firm cannot write the description itself, because that is management's job.\n8. **Reporting of errors (B9): Inspect the agreement and trace a sample of tickets to resolution.** The agreement shows what shippers and carriers are told. The tickets show whether their reports reach the right people and get resolved. The website and staff interviews show only how it is meant to work.",
       "followups": [
-        "When can the service auditor use internal audit's work?",
-        "Why is inquiry alone not enough for CC2.3?",
-        "What must the description say about the move?"
+        "What if Harwick Sloane had configured one of the new controls?",
+        "What must management represent at the end of the examination?",
+        "How would deviations before May 4 be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00050.tbs-exhibits.v1",
+      "id": "TBS-ISC-00050.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Coalbrook Fact Sheet.** Note the services and three components, the period, and the categories. These set what shippers rely on and when a change falls. The annual volume matters only for judging the materiality draft. The customer and carrier counts can be skipped.\n\n**Planning Meeting Notes.** This drives every row, one note to each. For each, ask who did what, whether management is taking its own responsibilities, what users need, how a system change or the drafting plan affects risk, and what kind of evidence would show a control works. Note that the engagement letter is not yet signed.",
+      "text": "**Coalbrook Fact Sheet.** This gives the background you need to judge the notes.\n\n- **Services and components.** Use these to decide what shippers depend on. Compare the three components with the scope in note 3.\n- **Period.** Compare its first day with the date of any planned change.\n- **Categories.** They remind you what the opinion would be about, which helps you choose a sensible basis for materiality.\n- **Volume.** You need it only to see where the figure in note 4 comes from.\n- **The numbers of shippers and carriers.** These change no answer.\n\n**Planning Meeting Notes.** Each note is one row of the response table. The status line says that the engagement letter is not signed, so the firm can still turn the work down.\n\n- **Note 1.** List who recommended, who decided, and who built.\n- **Notes 2 and 3.** Ask whether each one is a condition the firm must have before it accepts. In note 3, set the CFO's reason beside what shippers have asked for.\n- **Note 4.** Ask what the opinion is on, and whether a percentage of payments measures it.\n- **Note 5.** Ask which controls work before the move, during it, and after it.\n- **Note 6.** Ask what the firm must know about internal audit before it uses the workpapers, and whose opinion it will be.\n- **Note 7.** Consider when the narrative was written, for what purpose, and who will copy it. Then ask what kind of information it could lack.\n- **Note 8.** Separate two questions: what outsiders are told, and what happens to their reports. Look for the procedure that answers both.",
       "followups": [
-        "What makes a SOC 2 report useful to shippers?",
-        "How does a system change affect testing?",
-        "What is a readiness assessment?"
+        "What are system requirements in a SOC 2 engagement?",
+        "What does a separate communication line add?",
+        "What makes a system change significant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00050.tbs-concept": 2,
-    "TBS-ISC-00050.tbs-steps": 1,
-    "TBS-ISC-00050.tbs-exhibits": 1
+    "TBS-ISC-00050.tbs-concept": 3,
+    "TBS-ISC-00050.tbs-steps": 2,
+    "TBS-ISC-00050.tbs-exhibits": 2
   }
 }

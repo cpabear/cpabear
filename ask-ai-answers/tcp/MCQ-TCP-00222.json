@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00222.mcq-concept.v2",
+      "id": "MCQ-TCP-00222.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A corporation's capital losses offset only capital gains, never ordinary income. A loss it cannot use now moves to other years with gains.\n\n| Rule | C corporation | Individual |\n|---|---|---|\n| Offset | Capital gains only | Capital gains plus up to $3,000 of ordinary income |\n| Carryback | 3 years | None |\n| Carryforward | 5 years | Indefinite |\n| Character in other years | Always short-term | Keeps its character |\n\nA carryback goes to the earliest year first, and it cannot create or increase an NOL in that year.\n\nSo Grizzly's ordinary income absorbs nothing. The loss goes back through the three prior years, and what their gains cannot absorb carries forward. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "text": "This question tests how a C corporation uses a net capital loss. The idea: a corporation's capital losses stay in their own lane. They can offset only capital gains, never ordinary income, so a loss the current year cannot use moves to other years that had capital gains.\n\nThe rules, set beside the individual rules the exam likes to mix in:\n\n| Rule | C corporation | Individual |\n|---|---|---|\n| Offset | Capital gains only | Capital gains plus up to $3,000 of ordinary income |\n| Carryback | 3 years | None |\n| Carryforward | 5 years | Indefinite |\n| Character in other years | Always short-term | Keeps its character |\n\nThe loss goes to the earliest year first, and a carryback cannot create or increase an NOL in the carryback year.\n\nFor Grizzly, the $70,000 loss reduces none of 2026's $500,000 of ordinary income. It runs through the three prior years in order:\n\n- 2023: absorbs the $15,000 gain, leaving $55,000.\n- 2024: no gain, still $55,000.\n- 2025: absorbs the $25,000 gain, leaving $30,000.\n\nThe carrybacks produce refunds at 21%, and the remaining $30,000 carries forward to 2027 through 2031 as a short-term capital loss. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
       "followups": [
         "What happens to the $30,000 if it is never used?",
         "Could the 2026 loss reduce 2026 ordinary income at all?",
         "How is a corporate capital loss different from an NOL?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00222.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00222.mcq-explain-choices": 1,
-    "MCQ-TCP-00222.mcq-concept": 2,
+    "MCQ-TCP-00222.mcq-concept": 3,
     "MCQ-TCP-00222.mcq-steps": 1
   }
 }

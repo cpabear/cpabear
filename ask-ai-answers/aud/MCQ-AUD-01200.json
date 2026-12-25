@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01200.mcq-concept.v2",
+      "id": "MCQ-AUD-01200.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "GAGAS wants auditors who plan, direct, perform, or report on its engagements to stay current, both in general and about government. So it sets:\n\n| Requirement | Amount |\n|---|---|\n| Total over each two-year period | 80 hours |\n| Minimum in each year | 20 hours |\n| Directly related to government auditing, the government environment, or the audited entity's specific environment | At least 24 of the 80 |\n\nThe other 56 hours may be any subject that directly enhances professional expertise. The 24 government hours are part of the 80, not extra.\n\nAfter 30 hours in Year 1, 50 remain, which covers the 20-hour minimum and the 16 government hours still needed. See [Competence and Continuing Professional Education](/aud/attestation-and-review-engagements/governmental-auditing#competence-and-continuing-professional-education).",
+      "text": "This question tests the GAGAS CPE requirement for auditors who plan, direct, perform, or report on GAGAS engagements. GAGAS wants auditors to keep current in general and to keep current about government specifically, so it sets a total, a yearly floor, and a government share.\n\nThe rule has three parts:\n\n| Requirement | Amount |\n|---|---|\n| Total over each two-year period | 80 hours |\n| Minimum in each year | 20 hours |\n| Directly related to government auditing, the government environment, or the audited entity's specific environment | At least 24 of the 80 |\n\nThe other 56 hours may cover any subject that directly enhances the auditor's professional expertise. The 24 government-related hours are part of the 80, not added to it.\n\nThe senior's position after Year 1:\n\n- Total: 30 of 80 hours, so 80 - 30 = 50 hours remain.\n- Government-related: 8 of 24 hours, so 24 - 8 = 16 remain.\n- Annual minimum: 20 hours in Year 2.\n\nThe binding requirement is the largest one, 50 hours, and the other two fit inside it: 50 is more than 20, and 16 of the 50 can be government-related. So she must complete at least 50 hours in Year 2. See [Competence and Continuing Professional Education](/aud/attestation-and-review-engagements/governmental-auditing#competence-and-continuing-professional-education).",
       "followups": [
         "Can any auditor be exempted from part of the requirement?",
         "How are hours prorated for someone hired midway?",
         "Does the 20-hour minimum apply in both years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01200.mcq-steps.v2",
+      "id": "MCQ-AUD-01200.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Total still needed.** The rule is 80 hours every two years, so 80 - 30 = 50 hours.\n2. **Government hours still needed.** At least 24 of the 80 must relate to government, so 24 - 8 = 16 hours.\n3. **Annual minimum.** At least 20 hours in Year 2, and 50 is more than 20.\n4. **Combine.** The 16 government hours count inside the 50, so she needs **50 hours**, at least 16 of them on government.\n\nDo not add the government hours on top of the total.",
+      "text": "1. **Recall the requirement.** 80 hours every two years, at least 20 in each year, with at least 24 of the 80 directly related to government.\n2. **Find the total still needed.** 80 - 30 = 50 hours.\n3. **Find the government-related hours still needed.** 24 - 8 = 16 hours.\n4. **Check the annual minimum.** Year 2 needs at least 20 hours, and 50 is more than 20.\n5. **Combine, without double counting.** The government-related hours count toward the total, so the 16 hours can be part of the 50. The binding figure is the largest of 50, 16, and 20.\n\nShe must complete at least 50 hours in Year 2, of which at least 16 must relate directly to government.\n\nOn the exam, compute each part of the requirement separately and take the largest, then check that the smaller ones fit inside it. Adding the government hours on top of the total is the classic mistake.",
       "followups": [
         "What if she had already completed 24 government hours?",
         "Would 70 hours in Year 1 let her skip Year 2?",
         "How do the CPE exemptions change this calculation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01200.mcq-explain-choices": 1,
-    "MCQ-AUD-01200.mcq-concept": 2,
-    "MCQ-AUD-01200.mcq-steps": 2
+    "MCQ-AUD-01200.mcq-concept": 3,
+    "MCQ-AUD-01200.mcq-steps": 3
   }
 }

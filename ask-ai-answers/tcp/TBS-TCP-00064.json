@@ -3,45 +3,45 @@
   "hash": "0f1eb36ff1a3",
   "answers": [
     {
-      "id": "TBS-TCP-00064.tbs-concept.v1",
+      "id": "TBS-TCP-00064.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Each retirement and health account has its own limit, set by age, income, and coverage. Test each spouse separately.\n\n- **401(k).** A catch-up starts at age 50, with a higher one at ages 60 through 63. High prior-year wages force the catch-up to be Roth.\n- **HSA.** Spouses with family coverage share one limit. Employer money counts toward it, and each spouse 55 or older adds $1,000.\n- **Traditional IRA.** An active participant's deduction phases out as income rises.\n- **Roth IRA.** The contribution itself phases out, but conversions have no income limit.\n\nHere, birth dates and last year's wages decide each spouse's catch-up. See [Retirement Plans](/tcp/personal-financial-planning/#retirement-plans).",
+      "text": "Congress limits how much a family can shelter in each kind of savings account, and every limit turns on a few facts about the person: age, pay, coverage, and income. The couple files one return, but most of the limits apply to each spouse separately. So work through one person and one account at a time.\n\n- **401(k) deferrals.** A regular limit covers pretax and Roth deferrals together. A catch-up amount is added from age 50, and a larger one for a few years in the early sixties. Use the person's age on December 31.\n- **Catch-ups for higher earners.** An employee whose wages from that employer were above a set amount in the prior year must make the catch-up as a Roth contribution. That changes the tax treatment, not the total.\n- **Health savings accounts.** The owner needs a qualifying high deductible health plan. A couple with family coverage shares one limit, and what an employer puts in uses part of it. Each spouse who is 55 or older may add $1,000 to his or her own account.\n- **Traditional IRA deduction.** It phases out with income. The range depends on whether that spouse is covered by a plan at work, or only married to someone who is.\n- **Roth IRA contribution.** Here the contribution itself phases out. Within the range, reduce the person's full limit, including any catch-up amount.\n- **What lowers modified AGI.** Pretax deferrals do. Roth deferrals do not, because they are taxed now.\n\nFor the Strathmores, work out both ages and compare both wage amounts with the threshold. Then place their modified AGI in the right range. See [Retirement Plans](/tcp/personal-financial-planning/#retirement-plans).",
       "followups": [
-        "When must catch-up contributions be designated Roth?",
-        "How does a backdoor Roth IRA work?",
-        "Who can contribute to a health savings account?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-TCP-00064.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Thibault's 401(k) (B2, B3).** He is 61 at year-end, so add the higher catch-up: $24,500 + $11,250 = $35,750. His 2025 wages of $176,100 exceed $150,000, so the catch-up must be Roth. Only $24,500 may be pretax.\n2. **Linnet's 401(k) (B4).** She is 52, so add the age-50 catch-up to the deferral limit: $24,500 + $8,000 = $32,500.\n3. **HSA (B5, B6).** Add Thibault's $1,000 catch-up to the family limit: $8,750 + $1,000 = $9,750. Underhill's $1,200 counts toward it, so the spouses may add $9,750 - $1,200 = $8,550.\n4. **Linnet's IRA deduction (B7).** She is an active participant, and $247,000 is above her $129,000 to $149,000 range. Enter 0.\n5. **Thibault's Roth IRA (B8).** His limit is $7,500 + $1,100 = $8,600. MAGI of $247,000 is halfway through the $242,000 to $252,000 range, so he loses half: 50% × $8,600 = $4,300.\n6. **MAGI reduction (B9).** The full amount requires MAGI no higher than $242,000: $247,000 - $242,000 = $5,000.\n7. **Election change (second table, B2).** Choose making Thibault's $5,000 of Roth regular deferrals pretax, which lowers MAGI to $242,000.\n8. **Age 64 (B3).** The higher catch-up covers only ages 60 through 63, so at 64 he returns to the age-50 amount: $24,500 + $8,000 = $32,500.\n9. **Roth access (B4).** Make a nondeductible traditional IRA contribution of $8,600 and convert it. With no other IRA balances, this is almost entirely tax-free.",
-      "followups": [
-        "Why don't Roth deferrals lower modified AGI?",
-        "What is the pro rata rule for conversions?",
-        "Whose Roth IRA can receive a 529 rollover?"
+        "How does a Roth 401(k) differ from a Roth IRA?",
+        "What happens to HSA money spent on nonmedical costs?",
+        "How do you choose between pretax and Roth deferrals?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00064.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Client Profile.** Birth dates set catch-ups. Each box 3 wage figure decides whether that spouse's catch-up may be pretax. Active participation and MAGI drive the IRA rows. The health coverage facts drive the HSA rows. The 529 savings matter for the last question.\n\n**Benefit Elections for 2026.** Check which of Thibault's deferrals are Roth, for the question on changing elections. The HSA contribution from Underhill affects what the spouses may still add. Orrell's match is separate from what Thibault elects to defer.\n\n**2026 Limits.** Pick the row by age, coverage, and whether that spouse participates in a plan. Two phase-outs look alike, so read their labels.",
+      "id": "TBS-TCP-00064.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Thibault's total deferrals (first table, B2).** Born in May 1965, he is 61 at the end of 2026, so he gets the catch-up for ages 60 through 63: $24,500 + $11,250 = **$35,750**. The age-50 catch-up would give $32,500.\n2. **His pretax part (B3).** His 2025 wages of $176,100 are above $150,000, so his whole catch-up must be Roth. Only the regular **$24,500** may be pretax.\n3. **Linnet's total deferrals (B4).** She is 52: $24,500 + $8,000 = **$32,500**. Her wages of $61,400 leave her free to defer all of it pretax.\n4. **HSA total (B5).** The plan's $5,000 deductible and $12,000 out-of-pocket maximum fit the limits for a high deductible plan. Family coverage gives the couple one limit, and Thibault is over 55: $8,750 + $1,000 = **$9,750**. Linnet is too young for the extra $1,000.\n5. **What they may still add (B6).** Underhill's money counts: $9,750 - $1,200 = **$8,550**.\n6. **Linnet's IRA deduction (B7).** She is an active participant, so her range is $129,000 to $149,000. Modified AGI of $247,000 is above it. Enter **0**. The $242,000 range is for a spouse who has no plan at work.\n7. **Thibault's Roth IRA (B8).** His limit is $7,500 + $1,100 = $8,600. The couple is $5,000 into the $10,000 range, so half is lost: $8,600 × 50% = **$4,300**.\n8. **Reduction needed (B9).** The range starts at $242,000: $247,000 - $242,000 = **$5,000**.\n9. **Which election works (second table, B2).** Choose **Thibault elects to make his $5,000 of designated Roth regular deferrals pretax**. That lowers modified AGI by exactly $5,000. His catch-up has to stay Roth, Linnet already defers the maximum, and neither spouse can deduct an IRA contribution.\n10. **Thibault at 64 (B3).** The larger catch-up ends after age 63, so he returns to the age-50 amount: $24,500 + $8,000 = **$32,500**.\n11. **Another way into a Roth IRA (B4).** Choose **Make a nondeductible traditional IRA contribution of $8,600 and convert it to a Roth IRA**. Conversions have no income limit. The profile shows no other IRA balances, so almost none of the conversion is taxable. A 529 plan can go only to its beneficiary's Roth IRA, which is their daughter's.",
       "followups": [
-        "What counts as being an active participant?",
-        "How does a Roth IRA phase-out work?",
-        "What makes a health plan high deductible?"
+        "What if Linnet had a large rollover IRA?",
+        "What if their modified AGI were $250,000?",
+        "What if Thibault changed jobs in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-TCP-00064.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Client Profile.** This has the personal facts that pick a row in the limits exhibit.\n\n- **Dates of birth.** Work out each spouse's age on December 31, 2026. Age matters three times: for 401(k) deferrals, for the HSA, and for the IRA limit.\n- **2025 social security wages.** Compare each with the threshold in the limits exhibit. This affects the kind of catch-up, not its size.\n- **Active participant.** Read this for each spouse before you choose a phase-out range for a deduction.\n- **Other IRA balances.** This matters for the last question, where a conversion is one of the ideas offered.\n- **Modified AGI.** It already assumes the elections on file and the largest HSA contributions, so do not count those savings a second time.\n- **Health plan.** Test its two amounts against the last two rows of the limits exhibit. Then note who is covered.\n- **529 plan.** It is for their daughter. Keep that in mind for the last question.\n\n**Benefit Elections for 2026.** This shows what each spouse does now.\n\n- **Thibault's elections.** Sort his deferrals into regular and catch-up, and into pretax and Roth. For the question about changing elections, ask which of these he is free to move.\n- **Linnet's elections.** Check whether she has any room left.\n- **Underhill's HSA contribution.** Decide whether it uses part of the couple's limit.\n- **Orrell's match.** It is not an elective deferral, so it changes no answer.\n\n**2026 Limits.** Match each row to a person before you use it.\n\n- **The two catch-up rows.** Read the age ranges exactly, including where the higher one stops.\n- **The three phase-out rows.** Two have the same numbers but different purposes, so go by the label.\n- **Self-only HSA limit.** It does not apply, because the plan covers both spouses.",
+      "followups": [
+        "Can someone on Medicare contribute to an HSA?",
+        "When is the deadline for HSA contributions?",
+        "Who can open a SIMPLE IRA plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00064.tbs-concept": 1,
-    "TBS-TCP-00064.tbs-steps": 2,
-    "TBS-TCP-00064.tbs-exhibits": 1
+    "TBS-TCP-00064.tbs-concept": 2,
+    "TBS-TCP-00064.tbs-steps": 3,
+    "TBS-TCP-00064.tbs-exhibits": 2
   }
 }

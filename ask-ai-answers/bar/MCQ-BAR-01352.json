@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01352.mcq-steps.v1",
+      "id": "MCQ-BAR-01352.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the CM ratio.** ($2,000,000 - $1,200,000) ÷ $2,000,000 = 40%.\n2. **Gross up the goal.** $210,000 ÷ (1 - 30%) = $300,000 of pretax income.\n3. **Add fixed costs.** $560,000 + $300,000 = $860,000 of contribution margin needed.\n4. **Divide by the ratio.** $860,000 ÷ 40% = $2,150,000 of sales.\n5. **Check.** $860,000 - $560,000 = $300,000 pretax; $300,000 × 30% = $90,000 of tax; $300,000 - $90,000 = $210,000.\n\nPolar needs sales of $2,150,000. On the exam, divide an after-tax target by (1 - tax rate) before it goes into the CVP formula.",
+      "text": "1. **Contribution margin ratio.** The answer is in sales dollars, so find what each one leaves after variable costs: ($2,000,000 - $1,200,000) ÷ $2,000,000 = 40%.\n2. **Pretax income needed.** Fixed costs and contribution margin are pretax amounts, so the goal must be too. Net income is the 70% left after tax: $210,000 ÷ (1 - 30%) = $300,000.\n3. **Contribution margin needed.** It has to cover the fixed costs and then the profit: $560,000 + $300,000 = $860,000.\n4. **Sales needed.** $860,000 ÷ 40% = **$2,150,000**.\n5. **Check.** $860,000 - $560,000 = $300,000 before tax. Tax of 30% is $90,000, which leaves $210,000.\n\nThe most common slip is to add the $210,000 to fixed costs without converting it, which gives $1,925,000. Another is to divide the fixed costs by 0.70 along with the goal, which gives $2,750,000. Fixed costs are deductible, so only the profit has to be raised for tax.",
       "followups": [
         "What net income does the current budget produce?",
-        "How much would sales need to rise from budget?",
-        "What if the goal were stated before tax?"
+        "What is Polar's margin of safety at the budgeted sales?",
+        "What if the tax rate were 25%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01352.mcq-explain-choices": 1,
     "MCQ-BAR-01352.mcq-concept": 1,
-    "MCQ-BAR-01352.mcq-steps": 1
+    "MCQ-BAR-01352.mcq-steps": 2
   }
 }

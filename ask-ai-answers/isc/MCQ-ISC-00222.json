@@ -3,33 +3,33 @@
   "hash": "3d2b499cfdfb",
   "answers": [
     {
-      "id": "MCQ-ISC-00222.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00222.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is PONumber and ItemCode. A primary key refuses a repeated value, and (7005, BOXES) already exists from line 1. Different items still form different pairs.\n\n**PONumber and ItemCode.** This is the answer. Line 2's pair matches line 1's, so it is refused, while a PO for paper and labels is still allowed.\n\n**PONumber alone.** This refuses line 2, but it also refuses every PO's second line, even for a different item.\n\n**PONumber and LineNumber.** This is Polar's current key. (7005, 2) is new, so line 2 is accepted.\n\n**LineNumber and ItemCode.** (2, BOXES) is new, so line 2 is accepted. This key would also stop two POs from each having BOXES as line 1.",
+      "text": "The answer is PONumber and ItemCode. A primary key refuses any row whose key value already exists, and (7005, BOXES) already exists from line 1, while different items on one PO still form different pairs.\n\n**PONumber and ItemCode.** This is the answer. Line 2's key would be (7005, BOXES), the same as line 1's, so it is refused. A PO for paper and labels forms two different pairs, so several items still fit. The key builds in a rule, each item at most once per PO, as Bear Co.'s (InvoiceID, ProductID) allows each product once per invoice.\n\n**PONumber alone.** This refuses line 2, since PO 7005 already has a row. But it refuses the second line of every PO, so no PO could list more than one item, which fails the question's second condition.\n\n**PONumber and LineNumber.** This is the key Polar has. Line 2 has a new line number, so (7005, 2) is a new pair and the line is accepted, which is how the -300 boxes got in.\n\n**LineNumber and ItemCode.** The pair (2, BOXES) does not exist yet, so line 2 is accepted. This key would instead refuse BOXES as line 1 on two different POs, a rule no business wants.\n\nThe chapter keeps (PONumber, LineNumber) anyway, because (PONumber, ItemCode) would also block a legitimate order for one item at two prices. It closes the gap with `CHECK (Quantity > 0)` and records returns through debit memos. Choosing a key is choosing which rule the database enforces.",
       "followups": [
         "Why does the chapter keep the line-numbered key?",
         "How do debit memos handle returns instead?",
         "What did the -300 line do to PO 7005's total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00222.mcq-concept.v2",
+      "id": "MCQ-ISC-00222.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A composite primary key must be unique as a **combination**. So choosing its fields builds a business rule into the table: whatever the key names can occur only once.\n\nA key of PONumber and ItemCode means each item appears once per PO. That blocks line 2, a second BOXES line on PO 7005, and still allows several items.\n\nIt would also block a real order for one item at two prices. So the chapter keeps (PONumber, LineNumber) and uses `CHECK (Quantity > 0)`, with returns recorded on debit memos. See [Solution](/isc/data-management/normalization-and-database-review#solution).",
+      "text": "This question tests what a composite primary key does beyond identifying rows: it decides which combinations the table will accept.\n\nThe idea: a primary key must be unique, so the database refuses any row whose key value already exists. With a composite key, the combination must be unique, not each field. Choosing which fields make up the key therefore builds a business rule into the table: whatever the key names can occur only once.\n\nHere are the four keys tested against PO 7005's line 2 (BOXES, -300):\n\n| Key | Line 2's key value | Already exists? | Several items per PO? |\n|---|---|---|---|\n| PONumber, ItemCode | (7005, BOXES) | Yes: refused | Yes |\n| PONumber | 7005 | Yes: refused | No |\n| PONumber, LineNumber | (7005, 2) | No: accepted | Yes |\n| LineNumber, ItemCode | (2, BOXES) | No: accepted | Yes, but BOXES could be line 1 on only one PO |\n\nOnly (PONumber, ItemCode) meets both conditions. It is the same kind of key as Bear Co.'s (InvoiceID, ProductID), which allows each product once per invoice.\n\nThere is a cost. That key would also refuse a legitimate order for one item at two prices, so the chapter keeps (PONumber, LineNumber) and closes the gap another way, with `CHECK (Quantity > 0)` and returns recorded through debit memos. The exam point is that a key is a rule, chosen for the rule it enforces. So the answer is PONumber and ItemCode. See [Solution](/isc/data-management/normalization-and-database-review#solution).",
       "followups": [
         "Why was the -300 line a way around the $15,000 threshold?",
         "What would CHECK (Quantity > 0) refuse that the key would not?",
         "Does Bear's InvoiceLines key block one product at two prices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00222.mcq-explain-choices": 2,
-    "MCQ-ISC-00222.mcq-concept": 2,
+    "MCQ-ISC-00222.mcq-explain-choices": 3,
+    "MCQ-ISC-00222.mcq-concept": 3,
     "MCQ-ISC-00222.mcq-remember": 1
   }
 }

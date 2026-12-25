@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00646.mcq-concept.v2",
+      "id": "MCQ-TCP-00646.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An exchange fails if a qualified intermediary (QI) is used to let a related party end up with cash or other property that is not like kind. In substance, Riley sells her building for cash, and Polar's low-basis warehouse goes to an outsider.\n\nSection 1031(f)(4) denies deferral to any exchange that is part of a transaction structured to avoid the related party rules, and the IRS applies it to this pattern (Rev. Rul. 2002-83). The taxpayer then recognizes its whole realized gain in the year of the transfer, and its basis in the replacement is its cost.\n\nRiley owns 70% of Polar, so they are related, and Riley kept the cash. Polar therefore recognizes all $450,000 of gain and takes a $700,000 cost basis. See [Related Parties and Qualified Intermediaries](/tcp/property-transactions/nontaxable-disposition-of-assets#related-parties-and-qualified-intermediaries).",
+      "text": "This question tests the backstop to the related party rule: an exchange routed through a qualified intermediary so that a related party ends up with cash.\n\nThe 2-year rule taxes a related party swap followed by a quick sale. A taxpayer might try to reach the same result in one step: transfer its low-basis property through a QI to an outsider, and have the QI buy the replacement from a relative, who keeps the cash. On paper, Polar exchanged with the QI. In substance, Riley sold her building for cash and Polar's low-basis warehouse went to an outsider.\n\nThe rule: §1031(f)(4) denies nonrecognition to any exchange that is part of a transaction structured to avoid the related party rules, and the IRS applies it to this pattern (Rev. Rul. 2002-83). If the related party ends up with cash or other non-like-kind property, the exchange fails. The taxpayer recognizes its whole realized gain in the year of the transfer, and its basis in the replacement is its cost.\n\n| Question | Polar |\n|---|---|\n| Related? | Riley owns 70% of Polar, more than 50%: yes |\n| Did the related party cash out? | Riley kept the $700,000: yes |\n| Realized gain, all recognized in 2026 | $700,000 + $50,000 - $300,000 = $450,000 |\n| Basis of the office building | Its cost, $700,000 |\n\nSo the answer is $450,000; $700,000. See [Related Parties and Qualified Intermediaries](/tcp/property-transactions/nontaxable-disposition-of-assets#related-parties-and-qualified-intermediaries).",
       "followups": [
         "How is this different from the 2-year related party rule?",
         "Does a direct swap with Riley face the same problem?",
         "Why doesn't using a qualified intermediary protect Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00646.mcq-steps.v2",
+      "id": "MCQ-TCP-00646.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Test the relationship.** Riley owns 70% of Polar, more than 50%, so they are related.\n2. **Follow the cash.** Riley received $700,000 for her building and kept it. The exchange fails under §1031(f)(4).\n3. **Find the amount realized.** The $700,000 building plus $50,000 of cash is $750,000.\n4. **Find the gain.** $750,000 - $300,000 basis = $450,000, all recognized in 2026.\n5. **Find the building's basis.** It is now a purchase, so the basis is its $700,000 cost.\n\nAnswer: **$450,000; $700,000**.",
+      "text": "1. **Test the relationship.** Riley owns 70% of Polar, more than 50%, so they are related.\n2. **Follow the cash.** The QI paid Riley $700,000 for her building, and she kept it. A related party has cashed out, so the exchange fails under §1031(f)(4).\n3. **Find the amount realized.** Building $700,000 + cash $50,000 = $750,000, the price the warehouse sold for.\n4. **Find the gain.** $750,000 - $300,000 = $450,000, all recognized in 2026.\n5. **Find the building's basis.** With the exchange failed, the building is a purchase: its $700,000 cost. Check: $300,000 - $50,000 + $450,000 = $700,000.\n\nAnswer: $450,000; $700,000.\n\nIn a qualified intermediary question, ask who sold the replacement property and what that seller walked away with. A related seller who leaves with cash breaks the exchange.",
       "followups": [
         "What would the numbers be if the exchange were valid?",
         "When does Polar's holding period in the building begin?",
         "What if Riley owned only 40% of Polar?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00646.mcq-explain-choices": 1,
-    "MCQ-TCP-00646.mcq-concept": 2,
-    "MCQ-TCP-00646.mcq-steps": 2
+    "MCQ-TCP-00646.mcq-concept": 3,
+    "MCQ-TCP-00646.mcq-steps": 3
   }
 }

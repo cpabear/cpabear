@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00867.mcq-concept.v2",
+      "id": "MCQ-BAR-00867.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A governmental fund balance sheet shows only liabilities paid from current resources: ordinary payables, matured long-term obligations, and money the government may have to give back. The rest is government-wide only.\n\n| Item | Amount | General fund balance sheet |\n|---|--:|---|\n| Accounts payable | $400,000 | Liability |\n| Salaries for the last week of December | 60,000 | Liability |\n| Grant cash before eligibility requirements are met | 90,000 | Liability (unearned revenue) |\n| Compensated absences owed to retired employees | 20,000 | Liability (matured) |\n| Rest of the compensated absences | 780,000 | Government-wide only |\n| Bond interest accrued, due February 1, Year 3 | 70,000 | Government-wide only |\n| Property taxes not available within 60 days | 150,000 | Receivable offset by a deferred inflow |\n\nThe grant advance is a liability because the city is not yet entitled to it. Unavailable taxes are a deferred inflow. See [Balance Sheet: Format and Components](/bar/governmental-financial-statements/governmental-funds-financial-statements#balance-sheet-format-and-components).",
+      "text": "This question tests which liabilities belong on a governmental fund balance sheet.\n\nUnder the current financial resources focus, the balance sheet reports only liabilities that will be paid from the fund's current resources: ordinary payables, matured long-term obligations, and money received that the government may have to give back. Long-term obligations that are not yet due stay in the government-wide statement of net position.\n\n| Item | Amount | General fund balance sheet |\n|---|--:|---|\n| Accounts payable | $400,000 | Liability |\n| Salaries for the last week of December | 60,000 | Liability |\n| Grant cash before eligibility requirements are met | 90,000 | Liability (unearned revenue) |\n| Compensated absences owed to retired employees | 20,000 | Liability (matured) |\n| Rest of the compensated absences | 780,000 | Government-wide only |\n| Bond interest accrued, due February 1, Year 3 | 70,000 | Government-wide only |\n| Property taxes not available within 60 days | 150,000 | Receivable offset by a deferred inflow |\n\nTwo lines are easy to misplace. The grant advance is a liability, not a deferred inflow, because the city is not yet entitled to the money. The unavailable taxes are the reverse: the city will keep them, they are just not available yet, so the offset is a deferred inflow, not a liability.\n\nTotal liabilities: $400,000 + $60,000 + $90,000 + $20,000 = $570,000. See [Balance Sheet: Format and Components](/bar/governmental-financial-statements/governmental-funds-financial-statements#balance-sheet-format-and-components).",
       "followups": [
         "Why are December salaries a fund liability but most leave is not?",
         "What makes compensated absences \"matured\"?",
         "Does the reconciliation adjust for the $70,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00867.mcq-steps.v2",
+      "id": "MCQ-BAR-00867.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count the payables.** $400,000 and $60,000 of salaries.\n2. **Count the grant advance.** $90,000, unearned revenue.\n3. **Count matured absences only.** $20,000.\n4. **Exclude the rest.** Bond interest is not due, and the unavailable taxes are a deferred inflow.\n5. **Add.** $400,000 + $60,000 + $90,000 + $20,000 = **$570,000**.",
+      "text": "1. **Keep the ordinary payables.** Accounts payable of $400,000 and salaries for the last week of December of $60,000: both will be paid from current resources.\n2. **Keep the grant advance.** The eligibility requirements are not met, so the $90,000 is unearned revenue, a liability.\n3. **Keep only the matured compensated absences.** $20,000 owed to employees who have retired. The other $800,000 - $20,000 = $780,000 is reported only government-wide.\n4. **Drop the accrued bond interest.** It is not due until February 1, Year 3, so it is not a fund liability.\n5. **Drop the unavailable taxes.** The $150,000 is offset by a deferred inflow, not a liability.\n6. **Add.** $400,000 + $60,000 + $90,000 + $20,000 = $570,000.\n\nThe answer is $570,000.\n\nOn the exam, label each item as a liability, a deferred inflow, or government-wide only before adding. Each wrong choice here moves one item into the wrong group.",
       "followups": [
         "What total deferred inflows does the general fund report?",
         "How do governmental activities report compensated absences?",
         "Are the December salaries a Year 2 expenditure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00867.mcq-explain-choices": 1,
-    "MCQ-BAR-00867.mcq-concept": 2,
-    "MCQ-BAR-00867.mcq-steps": 2
+    "MCQ-BAR-00867.mcq-concept": 3,
+    "MCQ-BAR-00867.mcq-steps": 3
   }
 }

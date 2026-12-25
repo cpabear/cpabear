@@ -3,45 +3,45 @@
   "hash": "17165d08fa82",
   "answers": [
     {
-      "id": "TBS-FAR-00023.tbs-concept.v2",
+      "id": "TBS-FAR-00023.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A transfer of receivables is a sale only if the company gives up control. Otherwise it is a secured borrowing: the receivables stay on the books and the cash is a liability.\n\n- **Legal isolation.** The receivables must be beyond the reach of the company and its creditors, even in bankruptcy.\n- **Free to pledge or exchange.** The buyer must be able to do so, with no restriction that gives the seller more than a trivial benefit.\n- **No effective control.** The seller must not keep effective control. It does keep it, for example, if an agreement both entitles and obligates it to repurchase the receivables before they mature.\n\nRecourse alone does not block a sale. It adds a liability at fair value. Here, run these tests on each transfer. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "text": "A company can turn receivables into cash early in two ways: sell them, or borrow against them. The documents may use either word, so ASC 860 looks at control instead. If the company has given the receivables up, it has a sale. If it has not, the cash is a loan and the receivables stay on its books.\n\nA transfer is a sale only if all three conditions hold:\n\n- **Legal isolation.** The receivables are beyond the reach of the company and its creditors, even if it goes bankrupt.\n- **Freedom to pledge or exchange.** The buyer can do what it likes with them. A restriction that stops it, and gives the seller more than a trivial benefit, fails this condition.\n- **No effective control.** The seller has not kept control in another form, such as an agreement that both entitles and obligates it to buy the receivables back before they mature.\n\nWho bears the bad debts is a different question. **Recourse** means that the seller must make good any account that is not collected. By itself it does not fail any of the three conditions. When the transfer is a sale, the obligation is a liability at fair value, and it makes the loss larger.\n\nThe measurement follows from there. In a sale, the factor's fee is a cost and so is part of the loss. A holdback is money the factor still owes the seller. In a borrowing, the cost is interest over the life of the loan. An **assignment** pledges named receivables as collateral and moves them to an account of their own.\n\nFor Brightwater, test each transfer against the three conditions, using counsel's letter for the two that were made and the stated terms for the five proposed. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
       "followups": [
-        "How does factoring with recourse affect the loss?",
-        "What is a factor's holdback?",
-        "How does assigning receivables differ from factoring them?"
+        "How does pledging receivables differ from assigning them?",
+        "How is a note receivable discounted at a bank?",
+        "How is a lender's fee on an assignment recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00023.tbs-steps.v2",
+      "id": "TBS-FAR-00023.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **March 1 sale (entry 1).** All three control tests are met with no recourse, so remove the receivables. The 3% fee is a loss, $6,000. The 6% holdback, $12,000, is Due from factor. Cash is $200,000 - $6,000 - $12,000 = $182,000.\n\n```journal\nDr. Cash[a] 182,000\nDr. Due from factor[a] 12,000\nDr. Loss on sale of receivables[lo] 6,000\nCr. Accounts receivable[a] 200,000\n```\n\n2. **June 30 sale (entry 2).** Counsel confirms the control tests, so recourse leaves it a sale. The fee is $150,000 × 2% = $3,000 and the holdback is $150,000 × 5% = $7,500. Cash is $150,000 - $3,000 - $7,500 = $139,500. Record the $2,500 recourse liability, which makes the loss $3,000 + $2,500 = $5,500.\n\n```journal\nDr. Cash[a] 139,500\nDr. Due from factor[a] 7,500\nDr. Loss on sale of receivables[lo] 5,500\nCr. Accounts receivable[a] 150,000\nCr. Recourse liability[l] 2,500\n```\n\n3. **Lakeshore assignment (entry 3).** This is a loan, because the receivables are only collateral and Brightwater keeps them. Debit Cash and credit Notes payable for $90,000. Also move $120,000 from Accounts receivable to Accounts receivable assigned, as policy requires.\n4. **September payment (entry 4).** Collections were already recorded. Debit Notes payable $50,000 and Interest expense $900, which is $90,000 × 12% × 1/12, and credit Cash $50,900.\n5. **No recourse (B2).** Control passes and no recourse remains: Sale, with no liability recorded.\n6. **With recourse (B3).** The control tests are met: Sale, with a recourse liability recorded.\n7. **Repurchase (B4).** The right and duty to repurchase mean Secured borrowing: Brightwater keeps effective control.\n8. **Bankruptcy doubt (B5).** Counsel cannot conclude that Brightwater's creditors could not reach the receivables, so the isolation test fails. Choose Secured borrowing: the receivables are not legally isolated.\n9. **Pledge ban (B6).** The factor may not sell or pledge the receivables, and that restriction benefits Brightwater. Choose Secured borrowing: the transferee cannot pledge or exchange the receivables.",
+      "text": "1. **March 1 transfer (entry 1).** Counsel's letter says the receivables are isolated, Ferro may sell or pledge them, and Brightwater cannot reacquire them. It is a sale without recourse. The fee is $200,000 × 3% = $6,000, a loss. The holdback is $200,000 × 6% = $12,000, which Ferro still owes. Cash is $200,000 - $6,000 - $12,000 = $182,000.\n\n```journal\nDr. Cash[a] 182,000\nDr. Due from factor[a] 12,000\nDr. Loss on sale of receivables[lo] 6,000\nCr. Accounts receivable[a] 200,000\n```\n\n2. **June 30 transfer (entry 2).** The letter says that recourse does not change its conclusions, so this is a sale too. The fee is $150,000 × 2% = $3,000, and the holdback is $150,000 × 5% = $7,500. Cash is $150,000 - $3,000 - $7,500 = $139,500. The recourse obligation is a $2,500 liability, so the loss is $3,000 + $2,500 = $5,500.\n\n```journal\nDr. Cash[a] 139,500\nDr. Due from factor[a] 7,500\nDr. Loss on sale of receivables[lo] 5,500\nCr. Accounts receivable[a] 150,000\nCr. Recourse liability[l] 2,500\n```\n\n3. **Lakeshore assignment (entry 3).** The receivables are only collateral, so the cash is a loan. There is no fee and no discount. The controller's policy moves the assigned accounts to an account of their own.\n\n```journal\nDr. Cash[a] 90,000\nDr. Accounts receivable assigned[a] 120,000\nCr. Notes payable[l] 90,000\nCr. Accounts receivable[a] 120,000\n```\n\n4. **September 30 payment (entry 4).** The $50,000 collected goes to the note. Interest is on the balance at the start of the month: $90,000 × 12% × 1/12 = $900. The collections were already recorded, so do not credit the assigned receivables again.\n\n```journal\nDr. Notes payable[l] 50,000\nDr. Interest expense[x] 900\nCr. Cash[a] 50,900\n```\n\n5. **Ferro, $300,000 (B2).** All three conditions are met, and there is no recourse. The holdback is an asset, not a liability. Select **Sale, with no liability recorded**.\n6. **Tallis, $250,000 (B3).** Control passes, and Brightwater must cover uncollected accounts. Select **Sale, with a recourse liability recorded**.\n7. **Tallis, $180,000 (B4).** Brightwater has both the right and the duty to repurchase before maturity. Select **Secured borrowing: Brightwater keeps effective control**. The lack of recourse does not matter.\n8. **Ferro, $200,000 (B5).** Counsel cannot conclude that creditors could not reach the receivables. Select **Secured borrowing: the receivables are not legally isolated**.\n9. **The restricted factor, $120,000 (B6).** The factor may not sell or pledge what it holds, and the ban benefits Brightwater. Select **Secured borrowing: the transferee cannot pledge or exchange the receivables**.",
       "followups": [
-        "Why is the holdback not part of the loss?",
-        "Why does a repurchase agreement keep effective control?",
-        "What if Lakeshore had charged a fee on the loan?"
+        "What entry is made when Ferro pays the holdback?",
+        "What if Lakeshore had kept a 1% fee?",
+        "What if the June 30 transfer had failed the isolation test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00023.tbs-exhibits.v1",
+      "id": "TBS-FAR-00023.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Receivables Financing, Year 2.** Use it for all four entries. For each Ferro sale, take the face amount, fee rate, holdback rate, and recourse terms. For Lakeshore, take the amount assigned, the loan, the interest rate, and how monthly payments work. You can skip the 45-day payment term and the total receivables.\n\n**Letter from Legal Counsel.** Check what it concludes about isolation, Ferro's freedom to sell or pledge, and any repurchase right or duty. Use these facts to decide how to treat the March 1 and June 30 transfers.\n\n**Email from Controller.** The assignment policy shapes entry 3. The September collection amount drives entry 4, and the email says it is already recorded.",
+      "text": "**Receivables Financing, Year 2.** This gives the amounts for all four entries.\n\n- **The two Ferro rows.** From each, take the face amount, the fee rate, and the holdback rate. Then compare the two on one point: who bears the loss if a customer does not pay. For the holdback, ask whether Brightwater will ever see that money.\n- **The Lakeshore row.** Note what role the receivables play in the deal, how much was lent, and whether anything was held back or charged. The last sentence says how each month-end payment is worked out, and on which balance interest runs.\n- **The note under the table.** The payment term and the year-end total change no answer.\n\n**Letter from Legal Counsel.** This decides whether the two Ferro transfers are sales. Match its sentences to the three conditions for giving up control: one is about creditors and bankruptcy, one about what Ferro may do, and one about reacquiring the receivables. Then read what counsel says about recourse. The letter covers only the transfers already made. For the five proposals, use the terms in the response table, and look for the condition that each one meets or breaks.\n\n**Email from Controller.** This is for the two Lakeshore entries.\n\n- **The policy.** It names the account that assigned receivables go to, so check which accounts the September 1 entry has to touch besides the loan.\n- **The September collections.** The amount feeds the month-end payment. Notice what has already been recorded, so that you do not record it twice.",
       "followups": [
-        "What are the three conditions for a sale?",
-        "What makes receivables legally isolated?",
-        "How is a secured borrowing recorded?"
+        "What three conditions make a transfer a sale?",
+        "What does factoring without recourse mean?",
+        "Why does a repurchase agreement matter in a transfer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00023.tbs-concept": 2,
-    "TBS-FAR-00023.tbs-steps": 2,
-    "TBS-FAR-00023.tbs-exhibits": 1
+    "TBS-FAR-00023.tbs-concept": 3,
+    "TBS-FAR-00023.tbs-steps": 3,
+    "TBS-FAR-00023.tbs-exhibits": 2
   }
 }

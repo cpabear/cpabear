@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00527.mcq-concept.v2",
+      "id": "MCQ-FAR-00527.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "An entity is a **principal** if it **controls** the good or service before the customer gets it. Otherwise it is an **agent**. Signs of control:\n\n- primary responsibility for fulfilling the promise\n- **inventory risk**\n- **discretion to set the price**\n\nA principal reports the gross amount. An agent reports only its fee. The test applies to each line separately: Cub is an agent for listed tickets and a principal for the concert tickets.\n\nSee [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
+      "text": "When another party helps provide goods or services to a customer, the entity must decide whether it is the **principal** or an **agent**. The key test is whether the entity **controls** the specified good or service **before** it is transferred to the customer. Indicators of control are that the entity:\n\n- is **primarily responsible** for fulfilling the promise,\n- bears **inventory risk**, and\n- has **discretion to set the price**.\n\n| Role | Controls the good or service first? | Revenue |\n|---|---|---|\n| Principal | Yes | Full consideration from the customer (gross) |\n| Agent | No; it arranges for another party to provide it | Fee or commission (net) |\n\nThe test is applied to each specified good or service, so one company can be an agent in one line of business and a principal in another. Cub has both:\n\n- **Listed tickets.** Other sellers set the prices, and Cub never controls the tickets. Cub is an agent and reports its 15% commission: $75,000.\n- **Concert tickets.** Cub bought them, could not return them, and set the resale prices. Cub is the principal and reports the $200,000 it charged, with $150,000 of cost of sales.\n\nRevenue is $75,000 + $200,000 = $275,000. See [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
       "followups": [
         "Does gross or net reporting change Cub's gross profit?",
         "How does an agent record a sale on its platform?",
         "Is primary responsibility alone enough to make Cub a principal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00527.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00527.mcq-explain-choices": 1,
-    "MCQ-FAR-00527.mcq-concept": 2,
+    "MCQ-FAR-00527.mcq-concept": 3,
     "MCQ-FAR-00527.mcq-steps": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "8240ea9ba4e7",
   "answers": [
     {
-      "id": "TBS-BAR-00022.tbs-concept.v1",
+      "id": "TBS-BAR-00022.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Choosing how to finance a purchase means weighing higher earnings per share (EPS) against the limits that lenders set. Borrowing avoids new shares, but it adds interest and required repayments.\n\n- **Debt-to-equity.** Total funded debt divided by stockholders' equity, here right after the financing.\n- **Times interest earned.** EBIT divided by interest expense. It ignores principal.\n- **Debt service coverage.** EBITDA divided by interest plus scheduled principal.\n- **EPS indifference point.** The EBIT at which two plans give equal EPS. Above it, the plan with more debt gives the higher EPS.\n\nBrightwater's board wants the highest EPS among alternatives that pass every covenant. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
+      "text": "Financing a purchase is a choice between two costs. Borrowing brings interest and repayments, but the existing owners keep all of the remaining profit. Selling stock brings no required payments, but the profit is divided among more shares. Lenders add a third consideration: limits that the borrower must stay within.\n\n- **Earnings per share (EPS).** Subtract interest from EBIT (earnings before interest and taxes), take off the tax, and divide by the shares outstanding under that plan. Debt changes the interest, and stock changes the share count.\n- **The indifference point.** This is the EBIT at which two plans give the same EPS. Above it, the plan with more debt earns more for each share, because interest does not grow with profit. Below it, that same fixed interest hurts. Interest on debt that already exists is paid under every plan.\n- **Debt-to-equity.** It shows how much of the business rests on borrowed money. New stock raises the denominator, and new debt raises the numerator.\n- **Times interest earned.** EBIT ÷ interest expense. It asks whether profit covers interest, and nothing else.\n- **Debt service coverage.** EBITDA ÷ (interest + scheduled principal). Principal is not an expense, so the income statement never shows it, but it takes cash. Depreciation is added back because it takes none.\n- **Breach.** Missing one covenant is a default, even if every payment is on time. The lender may then demand the full balance.\n\nFor Brightwater, build each ratio from the agreement's own definition, with the old debt and the new debt together. Then follow the board's rule in order: rule out any alternative that breaks a covenant, and only then compare EPS among those that are left. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
       "followups": [
-        "Why can times interest earned pass while coverage fails?",
-        "What happens when a borrower breaches a covenant?",
-        "How does financial leverage affect earnings per share?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00022.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Debt-to-equity (B2, C2).** Alternative A adds only debt: $12,000,000 + $9,000,000 = $21,000,000, and $21,000,000 ÷ $16,000,000 = 1.31. C makes debt $12,000,000 + $4,500,000 = $16,500,000 and equity $16,000,000 + 150,000 × $30 = $20,500,000, so $16,500,000 ÷ $20,500,000 = 0.80.\n2. **Times interest earned (B3, C3).** The new loan is outstanding in full all year, so add 8% of it to the existing $720,000. A's interest is $720,000 + $9,000,000 × 8% = $1,440,000, so $6,000,000 ÷ $1,440,000 = 4.17. C's is $720,000 + $4,500,000 × 8% = $1,080,000, so $6,000,000 ÷ $1,080,000 = 5.56.\n3. **Debt service coverage (B4, C4).** EBITDA is $6,000,000 + $1,500,000 = $7,500,000. Debt service adds interest, old principal, and new principal. A's is $1,440,000 + $1,600,000 + $3,000,000 = $6,040,000, so $7,500,000 ÷ $6,040,000 = 1.24. C's is $1,080,000 + $1,600,000 + $1,500,000 = $4,180,000, so $7,500,000 ÷ $4,180,000 = 1.79.\n4. **Earnings per share (B5, C5).** Deduct interest, then 25% tax, then divide by shares. A: ($6,000,000 - $1,440,000) × 75% = $3,420,000, over 1,200,000 shares, is $2.85. C: ($6,000,000 - $1,080,000) × 75% = $3,690,000, over 1,200,000 + 150,000 = 1,350,000 shares, is $2.73.\n5. **Indifference EBIT (second table, B2).** Set the EPS of A and B equal: (EBIT - $1,440,000) × 75% ÷ 1,200,000 = (EBIT - $720,000) × 75% ÷ 1,500,000. Solving gives $4,320,000.\n6. **Covenant breached (B3).** A breaches minimum debt service coverage, because 1.24 is below 1.25.\n7. **Choice (B4).** Choose Alternative C, half term loan and half common stock. A has the highest EPS but breaches a covenant. C's $2.73 beats B's $2.64 from the Treasurer's memo.",
-      "followups": [
-        "How do you solve for the EPS indifference point?",
-        "Why does principal matter if it isn't an expense?",
-        "Which alternative wins if EBIT falls below the indifference level?"
+        "How is debt classified after a covenant violation?",
+        "How is the degree of financial leverage computed?",
+        "How do affirmative and negative covenants differ?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00022.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Loan Agreement Excerpt.** Take each ratio's definition and limit from section 7.1. Note when debt-to-equity is tested and which ratios include principal. Section 8.1 shows why a breach matters. The reporting deadline changes no answer.\n\n**Treasury Projections for Year 3.** These are the starting figures before any new financing: debt, equity, shares, EBIT, depreciation and amortization, existing interest and principal, tax rate, and share price. Add each alternative's effects to them. You can skip the credit rating.\n\n**Financing Alternatives Memo.** Use each alternative's loan amount, interest rate, yearly principal, and new shares. The staff's figures for Alternative B are needed for the board's choice. The last paragraph states the two-part test for that choice.",
+      "id": "TBS-BAR-00022.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Debt-to-equity (first table, B2 and C2).** Section 7.1 tests it right after the financing. Alternative A adds only debt: $12,000,000 + $9,000,000 = $21,000,000, and $21,000,000 ÷ $16,000,000 = **1.31**. Alternative C adds both. Debt is $12,000,000 + $4,500,000 = $16,500,000, and equity is $16,000,000 + (150,000 × $30) = $20,500,000: $16,500,000 ÷ $20,500,000 = **0.80**.\n2. **Times interest earned (B3 and C3).** The first repayment is on December 31, so the full loan is outstanding all year. A: interest is $720,000 + ($9,000,000 × 8%) = $1,440,000, and $6,000,000 ÷ $1,440,000 = **4.17**. C: interest is $720,000 + ($4,500,000 × 8%) = $1,080,000, and $6,000,000 ÷ $1,080,000 = **5.56**.\n3. **Debt service coverage (B4 and C4).** EBITDA is $6,000,000 + $1,500,000 = $7,500,000. Debt service is interest, plus $1,600,000 of old principal, plus the new principal. A: $1,440,000 + $1,600,000 + $3,000,000 = $6,040,000, and $7,500,000 ÷ $6,040,000 = **1.24**. C: $1,080,000 + $1,600,000 + $1,500,000 = $4,180,000, and $7,500,000 ÷ $4,180,000 = **1.79**.\n4. **Earnings per share (B5 and C5).** A: ($6,000,000 - $1,440,000) × 75% = $3,420,000, over the existing 1,200,000 shares, is **$2.85**. C: ($6,000,000 - $1,080,000) × 75% = $3,690,000, over 1,200,000 + 150,000 = 1,350,000 shares, is **$2.73**.\n5. **Indifference point for A and B (second table, B2).** Alternative B has only the existing $720,000 of interest and 1,200,000 + 300,000 = 1,500,000 shares. The 75% after tax is on both sides, so it cancels: (EBIT - $1,440,000) ÷ 1,200,000 = (EBIT - $720,000) ÷ 1,500,000. Multiply both sides by 1,500,000 to get 1.25 × EBIT - $1,800,000 = EBIT - $720,000. So 0.25 × EBIT = $1,080,000, and EBIT is **$4,320,000**. Both plans then give EPS of $1.80. Leaving out the existing interest would give a wrong answer of $3,600,000.\n6. **The covenant that A breaches (B3).** Compare A with each limit: 1.31 is under 1.50, 4.17 is over 3.00, but 1.24 is under 1.25. Choose **Minimum debt service coverage**. Its interest looks comfortable, but $3,000,000 of new principal each year takes the cash.\n7. **The board's choice (B4).** Alternative A has the highest EPS, but a breach is an event of default, so it is out. B and C both comply. C's $2.73 beats the $2.64 that the memo gives for B: **Alternative C: half term loan and half common stock**.",
       "followups": [
-        "What counts as debt service?",
-        "Why is EBITDA used to measure debt service coverage?",
-        "How do new shares affect earnings per share?"
+        "Which plan has the highest EPS if EBIT is $4,000,000?",
+        "Could Brightwater ask the bank to change the covenant?",
+        "How would convertible bonds compare with these alternatives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00022.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Loan Agreement Excerpt.** This gives the definitions and the limits.\n\n- **Section 7.1(a).** Note when the ratio is tested. That tells you which balances to use, before or after the financing.\n- **Section 7.1(b) and (c).** Both start from earnings, but the numerators and denominators differ. Copy each definition exactly, and mark which one includes principal.\n- **The limits.** One is a maximum and two are minimums, so check which side of each number is allowed.\n- **Section 8.1.** It says how serious a breach is, which bears on the final choice.\n- **Section 7.2.** The reporting deadline changes no answer.\n\n**Treasury Projections for Year 3.** These are the amounts before any new financing.\n\n- **Debt, equity, and shares.** They are the starting balances. Add each alternative's loan or shares.\n- **EBIT and depreciation and amortization.** Both already include the molding line, so they are the same whichever way it is financed.\n- **Existing interest and principal.** They are owed under every alternative, so they belong in each ratio and in EPS.\n- **Tax rate.** It is for EPS. Check whether the covenants use a measure before or after tax.\n- **Credit rating.** It changes no answer.\n\n**Financing Alternatives Memo.** This gives what each alternative adds, and the rule for choosing.\n\n- **Loan terms.** Take the amount, the rate, and the yearly principal. The date of the first repayment tells you what balance bears interest in Year 3.\n- **New shares.** Take the number and the price. They change equity and the share count, for the whole year.\n- **Alternative B.** Its results are given, so you need its terms only for the EBIT question. Compare its figures with your own at the end.\n- **The last paragraph.** The board's test has two parts. Apply the covenant part first and the EPS part second.",
+      "followups": [
+        "What does debt service coverage below 1.0 mean?",
+        "Why do lenders often base debt service coverage on EBITDA?",
+        "How does new debt affect the current ratio over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00022.tbs-concept": 1,
-    "TBS-BAR-00022.tbs-steps": 2,
-    "TBS-BAR-00022.tbs-exhibits": 1
+    "TBS-BAR-00022.tbs-concept": 2,
+    "TBS-BAR-00022.tbs-steps": 3,
+    "TBS-BAR-00022.tbs-exhibits": 2
   }
 }

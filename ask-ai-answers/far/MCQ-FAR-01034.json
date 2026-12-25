@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01034.mcq-steps.v1",
+      "id": "MCQ-FAR-01034.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the carrying amount.** $800,000 at January 1, Year 2.\n2. **Add the share of net income.** 40% × $250,000 = $100,000, so $800,000 + $100,000 = $900,000.\n3. **Subtract the share of the OCI loss.** 40% × $50,000 = $20,000, so $900,000 - $20,000 = $880,000.\n4. **Subtract the dividends received.** 40% × $60,000 = $24,000, so $880,000 - $24,000 = $856,000.\n5. **Ignore fair value.** The $910,000 is not used under the equity method.\n\nThe investment is $856,000. On the exam, take the investor's percentage of each investee amount before you add or subtract it.",
+      "text": "1. **Share of net income.** Under the equity method, the investment follows Grizzly's share of Panda's equity. Panda's income raises that equity: 40% × $250,000 = $100,000, so $800,000 + $100,000 = $900,000.\n2. **Share of the OCI loss.** The translation loss lowers Panda's equity too: 40% × $50,000 = $20,000, so $900,000 - $20,000 = $880,000. Grizzly reports this loss in its own OCI, not in net income.\n3. **Dividends received.** They return part of the investment and are not income: 40% × $60,000 = $24,000, so $880,000 - $24,000 = **$856,000**.\n4. **Check.** Panda's equity grew by $250,000 - $50,000 - $60,000 = $140,000, and 40% × $140,000 = $56,000, the increase in the investment.\n5. **Fair value.** The $910,000 stays out, because the equity method does not follow market price.\n\nThe most common slip is to leave out the OCI loss, which gives $876,000. Subtracting all $60,000 of the dividends, instead of Grizzly's share, gives $820,000.",
       "followups": [
-        "How does the $20,000 loss appear in Grizzly's statements?",
+        "What entries record these changes in the investment?",
         "What if Panda paid no dividends in Year 2?",
-        "Why is the investment's fair value ignored here?"
+        "What if Grizzly had elected the fair value option?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01034.mcq-explain-choices": 1,
     "MCQ-FAR-01034.mcq-concept": 1,
-    "MCQ-FAR-01034.mcq-steps": 1
+    "MCQ-FAR-01034.mcq-steps": 2
   }
 }

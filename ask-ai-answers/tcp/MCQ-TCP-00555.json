@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00555.mcq-steps.v1",
+      "id": "MCQ-TCP-00555.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the rate.** Federal short-term rate 5% + 3 points = 8% a year.\n2. **Find the period.** From the September 15 due date to the November 27 payment: 73 days, which ends before the return's April 15, 2027, due date.\n3. **Set up the formula.** Shortfall × rate × days/365: $50,000 × 8% × 73/365.\n4. **Compute.** $50,000 × 8% = $4,000 a year; $4,000 × 73/365 = $4,000 × 0.2 = $800.\n\nAnswer: $800.\n\n73 days is exactly one-fifth of a 365-day year, a handy shortcut. Watch the end date: the earlier of payment or the return's original due date.",
+      "text": "1. **Rate.** The penalty works like interest on a loan from the government. The yearly rate is the federal short-term rate plus 3 points: 5% + 3% = 8%.\n2. **Period.** It runs from the installment's due date to the earlier of the payment date or the return's original due date, April 15, 2027. Bear paid on November 27, 2026, so the period is 73 days.\n3. **Base.** Only the $50,000 that was late counts. The other installments were full and on time.\n4. **Penalty for a full year.** $50,000 × 8% = $4,000.\n5. **Penalty for the period.** $4,000 × 73/365 = **$800**. The arithmetic is easy, because 73 days is one-fifth of the year.\n\nThe most common slip is to use the 5% rate alone, which gives $500. Running the penalty to April 15, 2027, gives $2,323, as if Bear had never caught up. Skipping the day count gives $4,000.",
       "followups": [
-        "What if the shortfall were paid April 30, 2027?",
-        "Does paying the shortfall erase the penalty already owed?",
-        "What if the shortfall had been $100,000?"
+        "What if the shortfall were paid on April 30, 2027?",
+        "Could last year's tax have allowed a smaller installment?",
+        "How is a late payment applied when several installments are short?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00555.mcq-explain-choices": 1,
     "MCQ-TCP-00555.mcq-concept": 1,
-    "MCQ-TCP-00555.mcq-steps": 1
+    "MCQ-TCP-00555.mcq-steps": 2
   }
 }

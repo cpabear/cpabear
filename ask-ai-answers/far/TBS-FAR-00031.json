@@ -3,45 +3,45 @@
   "hash": "7f7bdc4aa3e5",
   "answers": [
     {
-      "id": "TBS-FAR-00031.tbs-concept.v2",
+      "id": "TBS-FAR-00031.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Equity securities held without significant influence are generally carried at fair value, and the changes go to net income. How you find the carrying amount depends on whether a market price is readily available.\n\n- **Listed shares.** Remeasure to the closing price at each balance sheet date. The year's change is measured from the last carrying amount, not from original cost.\n- **Measurement alternative.** Shares without a readily determinable fair value may be carried at cost, adjusted for observable price changes in orderly transactions for identical or similar securities of the same issuer, less impairment.\n- **Dividends.** Both kinds report dividends as dividend income.\n\nHarrowgate holds two listed stocks and two private ones, so sort each investee first. See [Equity Securities](/far/assets/investments#equity-securities).",
+      "text": "When a company owns stock but has no significant influence over the investee, what matters is what the shares are worth now. So these investments are measured at fair value where a market price exists, and every change goes to net income. Equity securities have no available-for-sale class, so nothing goes to other comprehensive income.\n\n- **Shares with a readily determinable fair value.** Remeasure them to the market price at each balance sheet date. The year's gain or loss is the change since the last remeasurement. Original cost no longer matters, because earlier changes were already in net income. A sale works the same way: the gain or loss is the proceeds less the last carrying amount.\n- **The measurement alternative.** Private company shares often have no market price. The company may choose to carry them at cost, adjusted for observable price changes in orderly transactions for the identical or a similar security of the same issuer. An orderly transaction is one between willing parties, not a forced sale. The company's own valuation model is not a transaction.\n- **Impairment under the alternative.** At each reporting date, the company makes a qualitative assessment, asking whether events suggest a loss in value. If the shares are impaired, they are written down to fair value, and the loss goes to net income.\n- **Dividends.** They are dividend income under both methods, and they do not change the carrying amount.\n\nFor Harrowgate, first ask whether each investee's stock trades on an exchange. For a listed stock, look for the right closing price and for shares sold during the year. For a private one, look for a transaction in the same company's stock, and for signs of trouble. See [Equity Securities](/far/assets/investments#equity-securities).",
       "followups": [
-        "What counts as an observable price change?",
-        "How is an impairment spotted under the measurement alternative?",
-        "When does the equity method apply instead?"
+        "When does owning stock give significant influence?",
+        "What happens when a 15% stake grows to 25%?",
+        "How do debt securities differ from equity securities here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00031.tbs-steps.v2",
+      "id": "TBS-FAR-00031.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Corvane (B2, C2 in the first table).** The shares are listed, so use the December 31, Year 2, price from Year 2 Investment Activity: 8,000 × $47.00 = $376,000. Income gets only this year's change from the $42.00 carrying price: 8,000 × ($47.00 - $42.00) = $40,000.\n2. **Pellbrook (B3, C3).** After selling 2,000 of 5,000 shares, 3,000 remain at $58.00, for $174,000. The shares sold were carried at $60.00, so selling at $55.00 lost 2,000 × $5.00 = $10,000. The shares kept fell 3,000 × $2.00 = $6,000. Enter -16,000.\n3. **Tarnwell (B4, C4).** The Email from Treasurer reports an arm's-length September sale of the same class at $15.00. That is an observable price, while Harrowgate's own $17.00 model is not. The carrying amount is 20,000 × $15.00 = $300,000. The rise from $250,000 adds $50,000 to income.\n4. **Quillfeather (B5, C5).** The qualitative assessment shows impairment, so write the shares down to the $110,000 fair value. The loss is $180,000 - $110,000 = $70,000, so enter -70,000.\n5. **Dividend income (B2 in the second table).** All cash dividends count: $12,000 from Corvane, $2,400 from Pellbrook, and $10,000 from Tarnwell, for $24,400.",
+      "text": "1. **Corvane (first table, B2 and C2).** The schedule shows a listed stock at fair value, so use the December 31, Year 2, closing price from the custodian's report: 8,000 × $47.00 = **$376,000**. Income takes only the change since the last remeasurement, at $42.00: 8,000 × ($47.00 - $42.00) = **$40,000**. Measuring from the $310,000 original cost would give $66,000 and count earlier years' gains again. The $44.00 price is from February, Year 3, after the balance sheet date.\n2. **Pellbrook (B3 and C3).** Harrowgate sold 2,000 of its 5,000 shares, so 3,000 remain: 3,000 × $58.00 = **$174,000**. Income has two parts, both measured from the $60.00 carrying price:\n   - The shares sold at $55.00 lost 2,000 × $5.00 = $10,000.\n   - The shares kept lost 3,000 × ($60.00 - $58.00) = $6,000.\n\n   Together they reduce income by $16,000, so enter **-16,000**. Using the $52.00 original cost would turn the loss on the sale into a gain of $6,000.\n3. **Tarnwell (B4 and C4).** The shares are private and carried under the measurement alternative. The treasurer's email says that Tarnwell sold new shares of the same class at $15.00 in an arm's-length sale, which is an observable price. The carrying amount becomes 20,000 × $15.00 = **$300,000**. The increase, $300,000 - $250,000 = **$50,000**, goes to income. The $17.00 value comes from Harrowgate's own model, with inputs that no market shows, so it cannot be used.\n4. **Quillfeather (B5 and C5).** The email says that the qualitative assessment indicates impairment, so write the shares down to their fair value of **$110,000**. The loss is $180,000 - $110,000 = $70,000, so enter **-70,000**. Leaving the investment at cost because no shares were traded would ignore the impairment step.\n5. **Dividend income (second table, B2).** Add the three dividends in the custodian's report: $12,000 from Corvane, $2,400 from Pellbrook, and $10,000 from Tarnwell. The total is **$24,400**. The $110,000 of cash from the Pellbrook sale is not a dividend. Tarnwell's dividend counts too, because the measurement alternative changes how the shares are carried, not how dividends are reported.",
       "followups": [
-        "Why isn't Pellbrook's original cost used?",
-        "Why doesn't the February price change Year 2?",
-        "What if Tarnwell had sold a similar class of stock?"
+        "What entry records the sale of the Pellbrook shares?",
+        "What if Harrowgate sold the Corvane shares for $49.00 in Year 3?",
+        "What if Quillfeather had shown no signs of impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00031.tbs-exhibits.v1",
+      "id": "TBS-FAR-00031.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Equity Investment Schedule.** This gives your starting point for every row: shares held, the December 31, Year 1, carrying amount, and how each stock is measured. Year 2 changes are measured from here. Decide whether the older purchase prices for Corvane and Pellbrook still matter.\n\n**Year 2 Investment Activity.** Use the Pellbrook sale for the shares remaining and any realized result. Use the dividend rows for the second table. The price table has two dates, so decide which belongs to the December 31, Year 2, balance sheet.\n\n**Email from Treasurer.** This drives the Tarnwell and Quillfeather rows. For Tarnwell, check whether the share sale and the model value are observable prices. For Quillfeather, note the impairment assessment and the fair value estimate.",
+      "text": "**Equity Investment Schedule.** This gives the starting point for every row of the first table.\n\n- **Security.** Note which stocks are listed and which are privately held. That decides where you look for a year-end value.\n- **Shares held.** These are the shares at the start of Year 2, so check the other exhibits for any that were sold.\n- **Carrying amount and measurement.** Use the December 31, Year 1, amounts, and the price per share for the listed stocks.\n- **The note under the table.** It gives older purchase prices for Corvane and Pellbrook. Decide whether a gain or loss in Year 2 should be measured from them. The lack of influence confirms that the equity method does not apply.\n\n**Year 2 Investment Activity.** This covers the sale, the dividends, and the market prices.\n\n- **The Pellbrook sale.** Split the 5,000 shares into those sold and those kept. Each group has its own effect on income.\n- **The dividend rows.** These are for the second table. Decide whether any of them should reduce an investment instead.\n- **The closing prices.** There are two dates, and one of them falls after year-end. Decide which date the balance sheet needs.\n\n**Email from Treasurer.** This is for the two private companies.\n\n- **Tarnwell.** It gives two values per share, one from a sale to another investor and one from Harrowgate's model. Test each against the rule on observable prices. Also check that the class of stock is the same.\n- **Quillfeather.** Read what the assessment concluded, then find the amount the rule calls for in that case. The lost customer and the covenant breach explain the conclusion but give you no number.",
       "followups": [
-        "What is the measurement alternative?",
-        "Where do changes in fair value of equity securities go?",
-        "How are dividends on equity securities reported?"
+        "What does a readily determinable fair value mean?",
+        "Can the measurement alternative be chosen for one investment only?",
+        "Where are unrealized gains on equity securities reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00031.tbs-concept": 2,
-    "TBS-FAR-00031.tbs-steps": 2,
-    "TBS-FAR-00031.tbs-exhibits": 1
+    "TBS-FAR-00031.tbs-concept": 3,
+    "TBS-FAR-00031.tbs-steps": 3,
+    "TBS-FAR-00031.tbs-exhibits": 2
   }
 }

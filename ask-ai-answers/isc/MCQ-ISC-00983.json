@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00983.mcq-concept.v2",
+      "id": "MCQ-ISC-00983.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ask whether a difference affects a control, and if so, whether the documented control would address the risk if performed. A well-designed control not performed is a **deviation**. If no control addresses the risk by design, it is a **control gap**. An acceptable change with the risk covered is a **documentation update**, and cost without control is an **inefficiency**.\n\nStep 4 requires matching every invoice and would stop payment for goods not received. Clerks skip it for 80% of invoices by count (23.1% by value), so it is a deviation. The manager's informal agreement explains the cause, but no one assessed the risk, which is now uncovered.\n\nSee [The Walkthrough Notes](/isc/data-management/reconciling-and-improving-processes#the-walkthrough-notes).",
+      "text": "The question tests how to classify a difference found by comparing the narrative with walkthrough notes. The classification turns on two questions. Does the difference affect a control? If so, would the control as documented address the risk if people performed it?\n\n- If the control is well designed but not performed, or not as designed, it is a **deviation**, a failure in operation.\n- If no control addresses the risk by design, it is a **control gap**.\n- If the process changed for an acceptable reason and the risk is still covered, it is a **documentation update**.\n- If the step adds cost but no control, it is an **inefficiency**.\n\nStep 4 of Polar Inc.'s narrative requires a three-way match of every invoice. Note 2 shows the clerks match only invoices over $5,000, under an informal agreement made when volume grew. The match is a control, and as documented it would address the risk of paying for goods not received. It is simply skipped for 80% of invoices by count and 23.1% by value. That is a deviation. The informal agreement explains the cause but does not turn the change into a documentation update, because no one approved it formally or assessed its risk, and the risk is no longer covered.\n\nSee [The Walkthrough Notes](/isc/data-management/reconciling-and-improving-processes#the-walkthrough-notes).",
       "followups": [
         "What would make a process change acceptable?",
         "Why measure a deviation by both count and value?",
         "What recommendation fixes the partial match?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00983.mcq-explain-choices": 1,
-    "MCQ-ISC-00983.mcq-concept": 2
+    "MCQ-ISC-00983.mcq-concept": 3
   }
 }

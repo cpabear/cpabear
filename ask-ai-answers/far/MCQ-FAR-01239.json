@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01239.mcq-steps.v1",
+      "id": "MCQ-FAR-01239.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Record the reacquisition at cost.** 6,000 × $30 = $180,000 debit to treasury stock.\n2. **Remove the reissued shares at cost.** 2,000 × $30 = $60,000 credit to treasury stock.\n3. **Send the excess to APIC.** Cash of $70,000 (2,000 × $35) - cost of $60,000 = $10,000 to APIC (Treasury Stock).\n4. **Compute the balance.** $180,000 - $60,000 = $120,000.\n5. **Check by shares.** 4,000 shares still held × $30 = $120,000.\n\nTreasury stock is $120,000. On the exam, credit treasury stock at cost, never at the reissue price, and check the balance as shares held times cost.",
+      "text": "1. **Shares reacquired.** The cost method records treasury stock at what Bear paid to get the shares back: 6,000 × $30 = $180,000.\n2. **Shares reissued.** They leave treasury stock at the same $30 at which they went in, whatever the new price: 2,000 × $30 = $60,000.\n3. **Excess over cost.** Bear receives 2,000 × $35 = $70,000, which is $10,000 more than cost. A company does not earn income by dealing in its own stock, so the $10,000 goes to APIC (Treasury Stock).\n4. **Balance.** $180,000 - $60,000 = **$120,000**.\n5. **Check.** Bear still holds 4,000 shares, and 4,000 × $30 = $120,000.\n6. **Other prices.** The $18 original issue price and the $5 par stay out, because the cost method looks only at the reacquisition price.\n\nThe most common slip is to credit treasury stock for the full $70,000 received, which gives $110,000. Valuing the 4,000 shares at par gives $20,000, the amount under the par value method.",
       "followups": [
         "What if the 4,000 shares were reissued at $26?",
-        "Where does the $10,000 excess appear on the balance sheet?",
-        "How would the par value method report treasury stock here?"
+        "What entry records the reissuance at $35?",
+        "How does treasury stock affect total stockholders' equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01239.mcq-explain-choices": 1,
     "MCQ-FAR-01239.mcq-concept": 1,
-    "MCQ-FAR-01239.mcq-steps": 1
+    "MCQ-FAR-01239.mcq-steps": 2
   }
 }

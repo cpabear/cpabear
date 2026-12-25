@@ -3,33 +3,33 @@
   "hash": "93a4eba950ad",
   "answers": [
     {
-      "id": "MCQ-AUD-00008.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00008.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the relationship is evaluated for threats, with safeguards applied as needed. A first cousin is neither immediate family nor a close relative, so no specific rule applies and the conceptual framework does.\n\n**It is evaluated for threats, with safeguards applied as needed.** This is the answer. The close bond with Bear's controller creates a familiarity threat. The firm judges how significant it is and, if needed, acts, for example by moving the senior off the engagement.\n\n**It impairs independence, because the controller holds a key position.** The key-position rules reach only immediate family and close relatives, not cousins.\n\n**It does not affect independence, because no rule addresses cousins.** No rule does not mean permission. It sends the relationship to the conceptual framework.\n\n**It does not affect independence unless the cousin owns Bear stock.** The financial interest test is for close relatives. A cousin's tie is evaluated whether or not the cousin owns stock.",
+      "text": "The answer is that the relationship is evaluated for threats, with safeguards applied as needed. A first cousin is neither immediate family nor a close relative, so no specific rule addresses the relationship, and the firm applies the conceptual framework.\n\n**It is evaluated for threats, with safeguards applied as needed.** This is the answer. The senior and her cousin grew up together and see each other often, and the cousin is now Bear's controller, so the relationship creates a familiarity threat. The firm evaluates its significance and, if needed, applies a safeguard, such as moving the senior off the engagement.\n\n**It impairs independence, because the controller holds a key position.** The controller does hold a key position, but the key-position rules reach only a covered member's immediate family (spouse, spousal equivalent, and dependents) and, for a team member and certain other covered members, close relatives (parents, siblings, and nondependent children). A cousin is neither, so no rule makes this an automatic impairment.\n\n**It does not affect independence, because no rule addresses cousins.** This reads the absence of a rule as permission. The absence of a specific rule is exactly what sends the relationship to the conceptual framework, and a close tie to the client's controller can still create a threat that must be evaluated.\n\n**It does not affect independence unless the cousin owns Bear stock.** This borrows the close-relative test for financial interests and applies it to someone who is not a close relative. The relationship is evaluated under the framework whether or not the cousin owns stock.\n\nThe senior's telling the engagement partner about the relationship is what lets the firm apply the framework, but it does not settle the threat by itself.",
       "followups": [
         "What if the controller were the senior's sister?",
         "Who counts as a close relative under the Code?",
         "Which safeguards could reduce this familiarity threat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00008.mcq-concept.v3",
+      "id": "MCQ-AUD-00008.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The family rules cover two groups:\n\n- **Immediate family** (spouse, spousal equivalent, dependents) is treated almost like the covered member.\n- **Close relatives** (parents, siblings, nondependent children) of a team member impair independence with a key position at the client, or a financial interest that is known to be material to them or gives them significant influence over the client.\n\nCousins fall outside both, but not outside the Code. The member applies the conceptual framework: identify the threat (here familiarity), judge its significance as a reasonable, informed third party would, apply safeguards, and decline or end the service if nothing works.\n\nSo the firm evaluates the senior's tie to Bear's controller and safeguards it if needed. See [The Conceptual Framework Approach](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach).",
+      "text": "This question tests what happens when a relationship falls between the Code's specific rules.\n\nThe family rules reach two groups. **Immediate family** (spouse, spousal equivalent, and dependents) is treated almost like the covered member, and an immediate family member in a key position at an attest client impairs independence. **Close relatives** (parents, siblings, and nondependent children) are treated more leniently: a close relative of an engagement team member impairs independence by holding a key position at the client, or through a financial interest that is known to be material to the relative or that gives the relative significant influence over the client. Everyone else, including cousins, in-laws, and friends, is outside the specific rules.\n\nOutside the rules does not mean outside the Code. When no rule addresses a relationship, the member applies the conceptual framework:\n\n1. Identify the threat, here familiarity.\n2. Evaluate its significance: would a reasonable and informed third party conclude that compliance is compromised?\n3. Apply safeguards to eliminate the threat or reduce it to an acceptable level.\n4. If nothing works, decline or end the service.\n\nThe senior and her cousin grew up together and see each other often, and the cousin is now Bear's controller, a position that shapes the financial statements. The firm must judge how significant that familiarity threat is and apply a safeguard, such as moving the senior off the engagement, if it is needed. So the relationship is evaluated for threats, with safeguards applied as needed. See [The Conceptual Framework Approach](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach).",
       "followups": [
         "What makes a position at the client a key position?",
         "Is a brother-in-law treated the same way as a cousin?",
         "How does the firm judge whether a threat is significant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00008.mcq-explain-choices": 3,
-    "MCQ-AUD-00008.mcq-concept": 3,
+    "MCQ-AUD-00008.mcq-explain-choices": 4,
+    "MCQ-AUD-00008.mcq-concept": 4,
     "MCQ-AUD-00008.mcq-remember": 1
   }
 }

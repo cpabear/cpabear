@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01301.mcq-steps.v1",
+      "id": "MCQ-FAR-01301.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the liability.** Kodiak recognized none of the benefit, so the liability is the full $50,000.\n2. **Identify the trigger.** The Year 3 examination and settlement is an effective settlement, so the position is resolved in Year 3.\n3. **Remove the liability.** Debit the liability for $50,000.\n4. **Record the payment.** Credit cash for the $20,000 paid.\n5. **Recognize the rest.** $50,000 - $20,000 = $30,000, credited to income tax expense.\n\nThe settlement reduces Year 3 income tax expense by $30,000. On the exam, the benefit is the liability removed less whatever is paid to settle it.",
+      "text": "1. **Starting liability.** Kodiak took the deduction on its return, but the position was not more likely than not to be sustained. The books recognized none of the benefit, so the liability is the full $50,000.\n2. **Triggering event.** The benefit is recognized in the first period in which the position meets the threshold, is effectively settled, or the statute of limitations expires. The settlement came first, in Year 3, so Year 5 no longer matters.\n3. **Payment.** The $20,000 settles part of the liability. It adds no expense, because the liability already covered it.\n4. **Benefit.** Kodiak no longer owes the rest: $50,000 - $20,000 = **$30,000**, which reduces Year 3 income tax expense.\n\nThe most common slip is to report the $20,000 paid as the reduction. The benefit is what the payment leaves over. Waiting for the statute to expire gives $0.",
       "followups": [
         "What if Kodiak had recognized $30,000 of the benefit originally?",
         "Are the Year 1 financial statements restated?",
         "What if the settlement came after year-end but before issuance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01301.mcq-explain-choices": 1,
     "MCQ-FAR-01301.mcq-concept": 1,
-    "MCQ-FAR-01301.mcq-steps": 1
+    "MCQ-FAR-01301.mcq-steps": 2
   }
 }

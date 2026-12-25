@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00588.mcq-concept.v2",
+      "id": "MCQ-FAR-00588.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the equity method, the investor books its share of the investee's income. Tax applies only when dividends arrive. So the undistributed share is taxable later, which creates a deferred tax liability.\n\nIf a dividends-received deduction applies, only the taxable part counts: here 35%.\n\nThe **indefinite reversal** exception skips this liability for earnings reinvested indefinitely. It covers only foreign subsidiaries and essentially permanent foreign corporate joint ventures. Kodiak is domestic, so Grizzly records the liability. See [Investee Undistributed Earnings](/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings).",
+      "text": "This question tests the deferred tax on an equity-method investee's undistributed earnings.\n\nUnder the equity method, the investor records its share of the investee's income as book income, and the investment account grows by that share. For tax, only the dividends it receives are income. The earnings the investee keeps are book income now and taxable later, when they come back as dividends, so they are a taxable temporary difference that creates a deferred tax liability.\n\nThe chapter's basic formula is the undistributed earnings times the tax rate. When a dividends-received deduction applies, only the taxable portion of the undistributed earnings goes into it:\n\n| Step | Computation | Amount |\n|---|---|--:|\n| Grizzly's share of Kodiak's income | 30% × $500,000 | $150,000 |\n| Less dividends received (taxed in Year 1) | 30% × $200,000 | (60,000) |\n| Undistributed earnings | | $90,000 |\n| Taxable after the 65% deduction | $90,000 × 35% | $31,500 |\n| Deferred tax liability | $31,500 × 21% | $6,615 |\n\nOne exception does not apply here. The **indefinite reversal** exception lets a company skip this liability when it can show the earnings will be reinvested indefinitely, but only for foreign subsidiaries and foreign corporate joint ventures that are essentially permanent. Kodiak is a domestic equity-method investee, so Grizzly records the liability. See [Investee Undistributed Earnings](/far/special-topics-and-transactions/accounting-for-income-taxes#investee-undistributed-earnings).",
       "followups": [
         "What entry records this deferred tax liability?",
         "How would a foreign subsidiary's earnings be treated?",
         "What happens to the liability when Kodiak pays the dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00588.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00588.mcq-explain-choices": 1,
-    "MCQ-FAR-00588.mcq-concept": 2,
+    "MCQ-FAR-00588.mcq-concept": 3,
     "MCQ-FAR-00588.mcq-steps": 1
   }
 }

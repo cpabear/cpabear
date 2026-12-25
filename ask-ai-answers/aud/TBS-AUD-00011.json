@@ -3,45 +3,45 @@
   "hash": "4d58b92f0aa4",
   "answers": [
     {
-      "id": "TBS-AUD-00011.tbs-concept.v1",
+      "id": "TBS-AUD-00011.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A risk and control matrix pairs each thing that could go wrong with the control that stops or catches it, and with the assertion at risk.\n\n- **Match directly.** Pick the control that acts on that error itself. A reconciliation of two records cannot see an error that both records share, or that neither records.\n- **Gaps count.** If no control addresses a risk, record that. The gap is itself a finding.\n- **Assertions.** Occurrence means a recorded transaction happened. Completeness means everything that happened was recorded. Accuracy concerns the amount, and cutoff the period. Valuation concerns the amount at which a balance is carried.\n\nFernhallow's narrative covers order entry through month-end close, so trace each risk to the step where it would arise. See [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
+      "text": "A risk and control matrix links each thing that could go wrong to the control that would stop or catch it, and to the assertion that would be misstated. It shows where a process is protected and where it is not.\n\n**Choosing the control.** Look for the one that acts on that very error.\n\n- A **preventive** control stops the error before it is recorded. A **detective** control finds it afterward by comparing two things.\n- A comparison can find only a difference. If both records carry the same mistake, or both leave the item out, they agree and nothing shows. So ask what is compared with what.\n- A control that only sounds related does not count. Ask what would happen if the error occurred tomorrow, and which control would notice.\n- A risk with no control is a result too. The matrix records the gap, and the auditor plans more substantive work there.\n\n**Choosing the assertion.** Ask what would be wrong with the account.\n\n- **Occurrence:** something recorded did not happen.\n- **Completeness:** something that happened was not recorded.\n- **Accuracy:** it happened, but the amount is wrong.\n- **Cutoff:** it happened, but the period is wrong.\n- **Classification:** it is in the wrong account.\n- **Existence, rights, and valuation** are about balances. Is the asset there, does the company own it, and is it carried at the right amount?\n\nThe account matters as much as the error. Judge the assertion for the account that the risk names, not for the one it brings to mind.\n\nFor Fernhallow, find the step in the narrative where each error would happen, then see what stands in its way. See [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
       "followups": [
-        "How does occurrence differ from existence?",
-        "What does cutoff mean for shipments?",
-        "Why can't a reconciliation catch every revenue error?"
+        "How does the auditor choose which controls to test?",
+        "What makes a control effectively designed?",
+        "What does the auditor do when a control is missing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00011.tbs-steps.v1",
+      "id": "TBS-AUD-00011.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The facts below come from the Revenue Process Narrative.\n\n1. **Wrong prices (B2, C2).** Choose RC-1 Price master, because every order line is priced from it and clerks cannot override a price. The sale happened but at the wrong amount, so the assertion is Accuracy.\n2. **Over-limit shipments (B3, C3).** Choose RC-2 Credit limit hold, which stops the order until the credit manager releases it. The concern is whether receivables will be collected, so the assertion is Accuracy, valuation and allocation.\n3. **Sales never shipped (B4, C4).** Choose RC-3 Invoicing from shipment confirmation, because an invoice can be created only when a shipment is confirmed. A sale with no shipment did not happen, so the assertion is Occurrence.\n4. **Shipments not recorded (B5, C5).** Choose RC-4 Unbilled shipments review, which follows up bills of lading that have no invoice. A missing sale is a Completeness problem.\n5. **January shipments in Year 2 (B6, C6).** Choose RC-3 Invoicing from shipment confirmation, since each invoice carries the shipment date. A real sale in the wrong period is Cutoff.\n6. **Credits without returns (B7, C7).** Choose No control in the narrative addresses this risk. Credit memos post as soon as a clerk saves them, with no approval or comparison with the dock's return log. A return that never happened is Occurrence.",
+      "text": "The control facts all come from the Revenue Process Narrative.\n\n1. **Wrong prices (B2 and C2).** The ERP prices every order line from the price master, clerks cannot override a price, and only the pricing manager can change the file: **RC-1 Price master**. The receivables reconciliation would not help, because the subledger and the ledger would agree on the same wrong amount. The sale did happen, but at the wrong amount: **Accuracy**.\n2. **Shipments over the credit limit (B3 and C3).** The ERP holds any order that would take a balance over its limit, and only the credit manager can release it: **RC-2 Credit limit hold**. It acts before the goods leave, while cash application and the reconciliation come after the sale. The risk names accounts receivable, and the worry is whether the money will be collected: **Accuracy, valuation and allocation**.\n3. **Sales of goods never shipped (B4 and C4).** The ERP creates an invoice only when a shipment is confirmed, and there is no other way to create one: **RC-3 Invoicing from shipment confirmation**. A recorded sale with no shipment behind it never happened: **Occurrence**.\n4. **Shipments with no sale recorded (B5 and C5).** Every bill of lading is numbered, and each morning the billing supervisor follows up those with no invoice: **RC-4 Unbilled shipments review**. The reconciliation is the tempting choice, but an unbilled sale is in neither the subledger nor the ledger, so the two still agree. Something that happened was left out: **Completeness**.\n5. **January shipments in Year 2 (B6 and C6).** The invoice takes the shipment date, so goods shipped on January 2 cannot carry a December date: **RC-3 Invoicing from shipment confirmation** again. RC-4 looks for shipments without bills, not for bills in the wrong period. Planning Notes give the terms as FOB shipping point, so the sale belongs to the period of shipment: **Cutoff**.\n6. **Credits for goods never returned (B7 and C7).** Step 5 of the narrative has no RC number. A credit memo posts as soon as a clerk saves it, with no approval. The dock's log of returns is filed in the warehouse, and nobody compares it with the credits. Distributors get no statements that would let them notice. So choose **No control in the narrative addresses this risk**. The account here is sales returns, and a recorded return that never took place is **Occurrence**.",
       "followups": [
-        "Why doesn't the receivables reconciliation catch wrong prices?",
-        "What control could address unsupported credit memos?",
-        "Why does FOB shipping point matter for cutoff?"
+        "What control could Fernhallow add over credit memos?",
+        "What if clerks could override the prices on an order?",
+        "How should the audit respond to the credit memo gap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00011.tbs-exhibits.v1",
+      "id": "TBS-AUD-00011.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Revenue Process Narrative.** This supplies every control choice. For each risk, find the step where the error would happen. Then check what the control compares, who can override it, and whether it acts before or after recording. Read every step, including those with no RC number.\n\n**Planning Notes.** The FOB shipping point term helps you judge which period a sale belongs to. The significant assertions and the presumed fraud risk give you the vocabulary for column C. The customer count, revenue forecast, materiality, ERP testing plan, and new product line change no answer.",
+      "text": "**Revenue Process Narrative.** Every choice in column B comes from here. Read all seven steps, including any that carry no RC number.\n\n- **Order entry and credit approval.** For each, note what the system does by itself, who can change the setting, and whether anyone can get around it.\n- **Shipping and billing.** Look for what triggers an invoice, where its quantity, price, and date come from, and whether an invoice can arise in any other way.\n- **Unbilled shipments.** Note which two records are compared, and which way the comparison runs.\n- **Returns and credits.** Follow a credit memo from the clerk to the ledger. Ask who approves it and what it is compared with.\n- **Cash receipts and month-end close.** Before you choose either control, ask whether the error in question would leave a difference for it to find.\n\n**Planning Notes.** This is mostly for column C.\n\n- **Shipping terms.** They tell you which date decides the period of a sale.\n- **Significant assertions.** They show which assertions belong to revenue transactions and which to the receivables balance. Use that to match each assertion with the account the risk names.\n- **The number of distributors, forecast revenue, materiality, the ERP testing, and the new product line.** They matter for planning the audit, but they change no answer here.\n\nFor every row, read the risk in column A word by word. It names the account, and it says whether something was recorded wrongly or not recorded at all.",
       "followups": [
-        "Which assertions apply to revenue transactions?",
-        "What makes a control preventive or detective?",
-        "How do general IT controls support automated controls?"
+        "Why do automated controls depend on general IT controls?",
+        "How do preventive and detective controls work together?",
+        "What information belongs in each row of the matrix?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00011.tbs-concept": 1,
-    "TBS-AUD-00011.tbs-steps": 1,
-    "TBS-AUD-00011.tbs-exhibits": 1
+    "TBS-AUD-00011.tbs-concept": 2,
+    "TBS-AUD-00011.tbs-steps": 2,
+    "TBS-AUD-00011.tbs-exhibits": 2
   }
 }

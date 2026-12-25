@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00211.mcq-concept.v2",
+      "id": "MCQ-BAR-00211.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The benefit-cost ratio, also called the profitability index, shows the present value you get back for each dollar spent.\n\nBenefit-cost ratio = present value of benefits ÷ present value of costs\n\nAbove 1 means NPV is positive and the project beats the required return. Exactly 1 means NPV is zero, and below 1 means NPV is negative. The ratio does not show the size of the gain.\n\nGrizzly's benefits are an ordinary annuity, and its cost is paid today.\n\nSee [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits).",
+      "text": "This question tests the benefit-cost ratio, also called the profitability index, one of the measures the chapter uses to read a cost-benefit analysis.\n\nThe idea: NPV says how many dollars of value a project creates. The benefit-cost ratio says the same thing per dollar invested. It answers the question \"for every $1 we spend today, how much do we get back in today's dollars?\"\n\nThe rule:\n\nBenefit-cost ratio = Present value of the benefits ÷ Present value of the costs\n\nA ratio above 1 means the same thing as a positive NPV: the project earns more than the required return. A ratio of exactly 1 means NPV is zero, and a ratio below 1 means NPV is negative.\n\nFor Grizzly, the cost is paid today, so its present value is $400,000. The benefits are an ordinary annuity: $125,000 × 3.790787 = $473,848. The ratio is $473,848 ÷ $400,000 = 1.18, and the NPV is $73,848, so both measures say the project is worth doing.\n\nThe chapter's Bear Co. automation project has the same 1.18 ratio ($710,773 ÷ $600,000) with a larger NPV of $110,773, a reminder that the ratio measures value per dollar invested, not the size of the gain. See [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits).",
       "followups": [
         "Why must the benefits be discounted first?",
         "What would make Grizzly's ratio fall below 1?",
         "How does the ratio treat costs paid in later years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00211.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00211.mcq-explain-choices": 1,
-    "MCQ-BAR-00211.mcq-concept": 2,
+    "MCQ-BAR-00211.mcq-concept": 3,
     "MCQ-BAR-00211.mcq-steps": 1
   }
 }

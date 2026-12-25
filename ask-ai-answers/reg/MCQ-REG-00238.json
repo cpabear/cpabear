@@ -3,33 +3,33 @@
   "hash": "a8cb2898ddc9",
   "answers": [
     {
-      "id": "MCQ-REG-00238.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00238.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 1; March 10. Title to identified goods that need not be moved passes at contracting. Risk, when a merchant sells with no carrier, passes when the buyer receives the goods.\n\n**March 1; March 1.** Risk does not follow title. A merchant seller keeps it until receipt.\n\n**March 1; March 5.** Risk passing on the notice that goods are ready applies only to a non-merchant seller. Bear deals in machine tools.\n\n**March 1; March 10.** This is the answer. The specific lathe was identified on March 1, and Polar received it on March 10.\n\n**March 10; March 10.** Title passes on physical delivery when the seller is to move goods. Here Polar picks the lathe up itself.",
+      "text": "The answer is March 1; March 10. Title and risk of loss follow separate rules. Title to identified goods that are not to be moved passes when the contract is made, and risk, with no carrier and a merchant seller, passes when the buyer receives the goods.\n\n**March 1; March 1.** This gets title right but lets risk follow it. Under the UCC, risk of loss does not follow title. A merchant seller keeps the risk until the buyer receives the goods.\n\n**March 1; March 5.** This passes the risk on tender, the March 5 notice that the lathe was ready. That rule applies only when the seller is not a merchant. Bear deals in used machine tools, so it is a merchant, and it kept the risk until Polar picked up the lathe.\n\n**March 1; March 10.** This is the answer. The lathe was a specific machine on display in Bear's showroom, so it was identified when the contract was made, and Bear was not to move it. With no document of title, title passed on March 1. Risk passed when Polar, buying from a merchant, received the lathe on March 10.\n\n**March 10; March 10.** This passes title on physical delivery. That rule applies when the seller is to move the goods, at the carrier or the destination. Here Polar picks the lathe up itself and no document of title is involved, so title passed when the contract was made.\n\nThe $18,000 price is there to distract; neither rule uses it.",
       "followups": [
         "What if Bear had been a non-merchant selling its own lathe?",
         "What if the lathe had been stored in a warehouse?",
         "Who bears the loss if the lathe burned on March 7?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00238.mcq-concept.v2",
+      "id": "MCQ-REG-00238.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Title is who owns the goods. Risk of loss is who bears a loss no one caused. The two can pass at different times. A merchant still holding the goods is better placed to guard and insure them, so it keeps the risk.\n\nWith no carrier, no document of title, and goods not to be moved:\n\n| Question | Rule | Bear and Polar |\n|---|---|---|\n| When does title pass? | When the contract is made, if the goods are identified | March 1: a specific lathe in the showroom |\n| When does risk pass? | Merchant seller: on the buyer's receipt. Non-merchant seller: on tender of delivery | March 10: Bear is a merchant, and Polar picked up then |\n\nSo the March 5 notice moved neither. See [Passage of Title](/reg/business-law/sales-article-of-the-ucc#passage-of-title).",
+      "text": "This question tests a point that surprises many candidates: under the UCC, title and risk of loss pass at different times, by different rules.\n\nTitle answers who owns the goods. Risk of loss answers who absorbs the loss if they are destroyed through no one's fault. Ownership does not settle the risk. The reasoning is practical: a merchant seller still holding the goods is better placed than the buyer to guard and insure them, so it keeps the risk until the buyer actually has them.\n\n| Question | Rule when the goods are not to be moved and there is no carrier or document of title | Bear and Polar |\n|---|---|---|\n| When does title pass? | When the contract is made, provided the goods are identified | March 1: the lathe was a specific machine in the showroom |\n| When does risk pass? | Merchant seller: when the buyer receives the goods. Non-merchant seller: when the seller tenders delivery | March 10: Bear deals in machine tools, and Polar picked up the lathe then |\n\nThe March 5 notice was a tender, which would pass the risk only from a non-merchant seller. So title passed on March 1, and risk on March 10. See [Passage of Title](/reg/business-law/sales-article-of-the-ucc#passage-of-title).",
       "followups": [
         "When does title pass in a destination contract?",
         "Can the parties agree to pass title at another time?",
         "Why does a merchant seller keep the risk longer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00238.mcq-explain-choices": 2,
-    "MCQ-REG-00238.mcq-concept": 2,
+    "MCQ-REG-00238.mcq-explain-choices": 3,
+    "MCQ-REG-00238.mcq-concept": 3,
     "MCQ-REG-00238.mcq-remember": 1
   }
 }

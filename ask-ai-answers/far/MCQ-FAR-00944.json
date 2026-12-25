@@ -3,33 +3,33 @@
   "hash": "5bb13743e45a",
   "answers": [
     {
-      "id": "MCQ-FAR-00944.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00944.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Overstated; overstated.\" The conveyor still had book value of $40,000 - $34,000 = $6,000. With no entry, the ledger keeps that value and records no loss.\n\n**No effect; no effect.** This would fit a fully depreciated asset. This conveyor still had $6,000 of book value.\n\n**Overstated; no effect.** Writing off the $6,000 book value is a loss, so leaving it out also affects net income.\n\n**Overstated; understated.** Leaving out a loss makes net income higher, not lower.\n\n**Overstated; overstated.** This is the answer. Net PP&E and Year 2 net income are each $6,000 too high.",
+      "text": "The answer is \"Overstated; overstated.\" Scrapping an asset removes its cost and accumulated depreciation, and when nothing is received, its book value becomes a loss. The conveyor's book value was $40,000 - $34,000 = $6,000, and without the entry, both that book value and the loss are missing from the right places.\n\n**No effect; no effect.** This would be right for a fully depreciated asset, like the forklift in the chapter's exercise, whose cost and accumulated depreciation offset. The conveyor still had a $6,000 book value when it was scrapped, so leaving it in the ledger does change both net PP&E and income.\n\n**Overstated; no effect.** This sees the leftover book value but not the missing loss. Writing off the conveyor's $6,000 book value is a Year 2 loss, so leaving it out affects net income.\n\n**Overstated; understated.** This sees the leftover book value but runs the income effect the wrong way. The missing entry is a loss, and leaving out a loss makes net income higher than it should be, not lower.\n\n**Overstated; overstated.** This is the answer. The ledger still carries the conveyor's $6,000 book value in net PP&E, and the $6,000 loss on scrapping it was never recorded, so Year 2 net income is $6,000 too high. The missing entry:\n\n```journal\nNov 30, Year 2\nDr. Accumulated depreciation[ca] 34,000\nDr. Loss on disposal of equipment[lo] 6,000\nCr. Equipment[a] 40,000\n```\n\nDepreciation expense is not affected: depreciation through November was posted from the register before the conveyor was scrapped.",
       "followups": [
         "What if Grizzly had received $4,000 for the conveyor?",
         "Would Year 2 depreciation expense be misstated too?",
         "How would the ledger compare with the register here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00944.mcq-concept.v2",
+      "id": "MCQ-FAR-00944.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When an asset is scrapped, remove its cost and accumulated depreciation. Any book value left, less proceeds, is a loss.\n\nWithout the entry:\n\n| | Effect |\n|---|---|\n| Equipment (cost) | Overstated by $40,000 |\n| Accumulated depreciation | Overstated by $34,000 |\n| Net PP&E | Overstated by $6,000 |\n| Loss on disposal | Missing $6,000, so net income is overstated by $6,000 |\n\nA fully depreciated asset would have no net effect, but this one still had $6,000 of book value.\n\nSee [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
+      "text": "This question tests what a missing disposal entry does to the balance sheet and the income statement, and why the answer depends on the asset's book value.\n\nWhen an asset is scrapped, the entry removes its cost and its accumulated depreciation, and any book value left, less any proceeds, is a loss. The rule follows from the definition of book value: it is the part of the cost not yet expensed, so when the asset leaves, the rest is expensed at once.\n\nFor the conveyor, cost $40,000 less accumulated depreciation $34,000 leaves a $6,000 book value, and nothing was received, so the loss is $6,000. Without the entry:\n\n| | Effect |\n|---|---|\n| Equipment (cost) | Overstated by $40,000 |\n| Accumulated depreciation | Overstated by $34,000 |\n| Net PP&E | Overstated by $6,000 |\n| Loss on disposal | Missing $6,000, so net income is overstated by $6,000 |\n\nCompare the forklift in the chapter's exercise. It was fully depreciated, so its cost and accumulated depreciation offset, and leaving it in the ledger had no effect on net PP&E or income. The error was still worth fixing, because cost and accumulated depreciation were each overstated, but nothing net moved.\n\nThe conveyor is different because it still had book value, so the answer is \"Overstated; overstated.\" See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
       "followups": [
         "How does a sale differ from scrapping in the entry?",
         "Why didn't the forklift's missing entry change net income?",
         "What document should trigger the ledger's disposal entry?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00944.mcq-explain-choices": 2,
-    "MCQ-FAR-00944.mcq-concept": 2,
+    "MCQ-FAR-00944.mcq-explain-choices": 3,
+    "MCQ-FAR-00944.mcq-concept": 3,
     "MCQ-FAR-00944.mcq-remember": 1
   }
 }

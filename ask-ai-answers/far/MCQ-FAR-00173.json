@@ -3,33 +3,33 @@
   "hash": "a9b69af2e529",
   "answers": [
     {
-      "id": "MCQ-FAR-00173.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00173.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Credit losses, where a material near-term change is reasonably possible.\" An estimate is disclosed when a change is at least reasonably possible within one year and its effect would be material.\n\n**Warranty costs, where a material change in the estimate is remote.** A remote change is less likely than reasonably possible, so no disclosure is needed.\n\n**Inventory obsolescence, where a near-term change is possible but immaterial.** The effect of the change must be material, and here it is not.\n\n**Asset retirement costs, where a material change is possible after five years.** Near term means within one year. A change five years away is too distant.\n\n**Credit losses, where a material near-term change is reasonably possible.** This is the answer. It meets the likelihood, timing, and materiality tests.",
+      "text": "The answer is \"Credit losses, where a material near-term change is reasonably possible.\" ASC 275 requires disclosure of a significant estimate when it is at least reasonably possible that the estimate will change in the near term, within one year of the date of the financial statements, and the effect of the change would be material.\n\n**Warranty costs, where a material change in the estimate is remote.** This fails the likelihood test. Disclosure requires that a near-term change be at least reasonably possible, and a remote change falls short, however material it would be.\n\n**Inventory obsolescence, where a near-term change is possible but immaterial.** This fails the materiality test. A reasonably possible change that would be immaterial needs no disclosure.\n\n**Asset retirement costs, where a material change is possible after five years.** This fails the timing test. The near term is within one year from the date of the financial statements, and a change expected only years later does not qualify.\n\n**Credit losses, where a material near-term change is reasonably possible.** This is the answer. It meets every condition: a change is reasonably possible, it could happen within one year, and its effect would be material. Kodiak discloses the nature of the uncertainty in its allowance for credit losses and that a change in the near term is reasonably possible.\n\nEach wrong choice fails exactly one condition, which makes the question a checklist. Every set of statements, including Kodiak's, still states that preparing them requires estimates and that actual results could differ.",
       "followups": [
         "How is this different from the use-of-estimates disclosure?",
         "What are common examples of significant estimates?",
         "What would Kodiak's credit loss disclosure say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00173.mcq-concept.v2",
+      "id": "MCQ-FAR-00173.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every set of financial statements says it uses estimates. Some estimates could change soon in a way that matters, and ASC 275 has the notes single those out.\n\nDisclose the nature of the uncertainty when both are true:\n\n1. It is **reasonably possible** that the estimate will change in the **near term**, within one year of the date of the financial statements.\n2. The effect of the change would be **material**.\n\nOnly Kodiak's credit losses meet both. The other three each fail one test. See [Risks and Uncertainties (ASC 275)](/far/financial-statement-presentation/notes-to-financial-statements#risks-and-uncertainties-asc-275).",
+      "text": "This question tests the significant estimates disclosure under ASC 275.\n\nAll financial statements rest on estimates, and every set of GAAP statements must say so in a general use-of-estimates statement. But some estimates are fragile: they could change soon, and the change would matter. The significant estimates disclosure singles those out so readers know which numbers might move.\n\nThe rule: an entity discloses the nature of the uncertainty when both of these are true:\n\n1. It is **reasonably possible** that the estimate will change in the **near term**, meaning within one year of the date of the financial statements.\n2. The effect of the change would be **material**.\n\nCommon examples are the allowance for credit losses, inventory obsolescence, warranty obligations, valuation allowances for deferred tax assets, Level 3 fair values, and litigation accruals.\n\n| Estimate | Reasonably possible? | Within one year? | Material? | Disclose? |\n|---|---|---|---|---|\n| Warranty costs | No (remote) | | Yes | No |\n| Inventory obsolescence | Yes | Yes | No | No |\n| Asset retirement costs | Yes | No (after five years) | Yes | No |\n| Credit losses | Yes | Yes | Yes | Yes |\n\nOnly the credit loss estimate meets every condition, so it is the one Kodiak must disclose as a significant estimate. The others are still covered by the general use-of-estimates statement. See [Risks and Uncertainties (ASC 275)](/far/financial-statement-presentation/notes-to-financial-statements#risks-and-uncertainties-asc-275).",
       "followups": [
         "What must every use-of-estimates statement say?",
         "What else does ASC 275 require besides estimates?",
         "Would a Level 3 fair value need this disclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00173.mcq-explain-choices": 2,
-    "MCQ-FAR-00173.mcq-concept": 2,
+    "MCQ-FAR-00173.mcq-explain-choices": 3,
+    "MCQ-FAR-00173.mcq-concept": 3,
     "MCQ-FAR-00173.mcq-remember": 1
   }
 }

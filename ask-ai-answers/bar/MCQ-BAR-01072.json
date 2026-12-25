@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01072.mcq-concept.v2",
+      "id": "MCQ-BAR-01072.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The components describe what net position is made of. Spending restricted cash on a capital asset swaps one resource for another. The amount moves between components, and total net position does not change.\n\nA restricted grant with all eligibility requirements met is revenue, and the unspent cash is restricted net position. Once spent on capitalized improvements with no related debt, it becomes net investment in capital assets.\n\nSo the $1,500,000 splits into $600,000 unspent and $900,000 in bridges. See [A Restricted Grant](/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant).",
+      "text": "This question tests how one transaction can move an amount from one component of net position to another without changing the total.\n\nThe idea: the components describe what net position is made of. Restricted cash is one kind of resource; a bridge the government owns outright is another. When the government spends restricted cash on a capital asset, it swaps one resource for the other, so the amount moves between components while total net position stays the same.\n\nThe rule: a restricted grant with all eligibility requirements met is revenue, and the cash it brings in is restricted net position. Spending it on improvements that are capitalized moves that amount from restricted net position to net investment in capital assets.\n\n```journal\nDr. Cash[a] 1,500,000\nCr. Grant Revenue[r] 1,500,000\n```\n\n```journal\nDr. Infrastructure (Bridges)[a] 900,000\nCr. Cash[a] 900,000\n```\n\n| | Restricted | Net investment in capital assets | Total |\n|---|--:|--:|--:|\n| Grant received | $1,500,000 | | $1,500,000 |\n| $900,000 spent on capitalized improvements | (900,000) | $900,000 | 0 |\n| December 31, Year 2 | $600,000 | $900,000 | $1,500,000 |\n\nThe two components together equal the $1,500,000 increase in total net position, which is the check that nothing was counted twice. See [A Restricted Grant](/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant).",
       "followups": [
         "Why does the grant revenue not raise unrestricted net position?",
         "What if $50,000 of grant payables were outstanding?",
         "How does depreciation affect net investment later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01072.mcq-steps.v2",
+      "id": "MCQ-BAR-01072.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Record the grant.** It is revenue restricted to bridge repairs, so restricted net position rises $1,500,000.\n2. **Move what was spent.** The $900,000 of capitalized improvements leaves restricted net position and enters net investment in capital assets. No debt or depreciation changes that figure.\n3. **Compute what stays restricted.** $1,500,000 - $900,000 = $600,000.\n4. **Check the total.** $600,000 + $900,000 = $1,500,000, the grant.\n\nThe answer is **$600,000; $900,000**.",
+      "text": "1. **Record the receipt.** The $1,500,000 grant is revenue, and the cash is restricted to bridge repairs: restricted net position rises by $1,500,000.\n2. **Record the spending.** $900,000 of restricted cash becomes capitalized infrastructure with no related debt: restricted net position falls by $900,000, and net investment in capital assets rises by $900,000.\n3. **Check for other adjustments.** No liabilities are payable from the grant, and no depreciation has been recorded, so nothing else changes either component.\n4. **Compute the balances.** Restricted: $1,500,000 - $900,000 = $600,000. Net investment in capital assets: $900,000.\n5. **Check the total.** $600,000 + $900,000 = $1,500,000, the increase in total net position.\n\nThe answer is $600,000; $900,000.\n\nOn the exam, a quick total check catches double counting: the changes in the components must add up to the change in total net position.",
       "followups": [
         "How would $100,000 of depreciation change the answer?",
         "What if the improvements were repairs that were not capitalized?",
         "Which component would bond-financed repairs affect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01072.mcq-explain-choices": 1,
-    "MCQ-BAR-01072.mcq-concept": 2,
-    "MCQ-BAR-01072.mcq-steps": 2
+    "MCQ-BAR-01072.mcq-concept": 3,
+    "MCQ-BAR-01072.mcq-steps": 3
   }
 }

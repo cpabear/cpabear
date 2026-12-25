@@ -3,45 +3,45 @@
   "hash": "03342fa9ea83",
   "answers": [
     {
-      "id": "TBS-FAR-00043.tbs-concept.v1",
+      "id": "TBS-FAR-00043.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A loss contingency is accrued, disclosed, or left out according to how likely the loss is and whether it can be estimated.\n\n- **Probable and estimable.** Accrue the best estimate in the range. If no amount is better, accrue the minimum.\n- **Reasonably possible.** Disclose it, with an estimate or a statement that none can be made. Do not accrue.\n- **Gain contingency.** Recognize nothing until it is realized.\n- **Guarantee.** Record a liability for standing ready to pay, even if default is remote.\n- **Commitments and general risks.** Disclose unperformed contracts. Accrue nothing for possible future storms.\n\nEach passage in Corvane's draft note turns on one of these rules. See [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
+      "text": "A contingency is a condition that already exists but whose outcome is not known yet, such as a lawsuit over something that happened this year. Waiting for certainty would hide losses from readers, while recording every fear would make the statements useless. So the rules turn on two questions: how likely is the loss, and can it be estimated?\n\n- **Probable and estimable.** Accrue it. In a range, use the best estimate, or the minimum if no amount is better than any other. Disclose any reasonably possible loss above the accrual.\n- **Reasonably possible.** Disclose the matter, with an estimate or range of the loss, or say that no estimate can be made. Accrue nothing.\n- **Unasserted claims.** Ask first whether someone is likely to make a claim. If so, apply the same tests to the outcome.\n- **Gains.** The rule is stricter here. A gain is not recognized until it is realized, however likely it looks.\n- **Guarantees.** A guarantor must stand ready to pay from the first day, so it recognizes that obligation at fair value even when default is remote. A fee charged at arm's length measures it. The note also gives the most the guarantor could have to pay.\n- **Commitments.** A signed contract that neither side has performed yet is disclosed, not recorded.\n- **General business risks.** The chance of a future fire or storm is not a contingency, because nothing has happened.\n\nRead each part of Corvane's note with these in mind. Look for three things: the word counsel uses for the likelihood, the event and its date, and whether an amount is an estimate or only a claim. See [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
       "followups": [
-        "When is an unasserted claim accrued?",
-        "Why is a gain contingency treated differently from a loss?",
-        "What must a guarantor disclose?"
+        "How likely is reasonably possible, compared with remote?",
+        "How does an expected insurance recovery affect an accrual?",
+        "When may a gain contingency be disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00043.tbs-steps.v1",
+      "id": "TBS-FAR-00043.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Bayline (first passage).** The Letter from Counsel calls the loss probable and names $450,000 as most likely. So accrue $450,000 and disclose the reasonably possible excess: $700,000 - $450,000 = $250,000.\n2. **Boat owner (second passage).** The loss is only reasonably possible. Replace the passage with the one that accrues nothing and discloses the range of $200,000 to $600,000.\n3. **Float switch (third passage).** The Board Minutes show claims are probable once owners notice, and the Company would likely be liable. Accrue the cost for the 600 affected pumps: 600 × $150 = $90,000.\n4. **Hallam (fourth passage).** A favorable outcome, even if probable, is not yet realized. Use the passage saying no receivable or gain is recorded until the claim is realized.\n5. **Guarantee fee (fifth passage).** The arm's-length $36,000 fee is the guarantee's fair value, so it starts as a liability. It runs off evenly over 36 months. Three have passed, leaving $36,000 - $3,000 = $33,000.\n6. **Maximum payments (sixth passage).** Keep the original text. The maximum is the full $1,200,000 principal, not reduced by the equipment, even though default is remote.\n7. **Testing facility (seventh passage).** Keep the original text. The unperformed contract is only disclosed, and the deposit is already recorded: $2,400,000 - $400,000 = $2,000,000 remains.\n8. **Hurricane reserve (eighth passage).** Delete the text. No damage condition existed at year-end, so nothing is accrued, whatever the board directs.",
+      "text": "1. **\"The Company has accrued $300,000\".** Counsel's letter calls the Bayline loss probable and names $450,000 as the most likely amount. The minimum is only for a range with no better amount. Choose the version that accrues **$450,000**, with a possible excess of $700,000 - $450,000 = **$250,000**. The $500,000 midpoint is never used just because it is in the middle.\n2. **\"Because counsel considers a loss reasonably possible\".** Reasonably possible is not enough to accrue. Choose the version that gives the range of $200,000 to $600,000 with **no amount accrued**. The choice that says no estimate can be made is wrong, because counsel made one.\n3. **\"Because no claims have been asserted\".** In the board minutes, counsel says claims are probable once owners notice the defect, and that the Company would likely be liable. The pumps are already sold, so the event has happened. Accrue 600 × $150 = **$90,000**. The $135,000 choice covers all 900 pumps, but 300 have a different switch.\n4. **\"The Company has recorded a receivable\".** Here Corvane is the one suing. The trial is not until June, Year 3, so nothing is realized. Choose **no receivable or gain**. Deferring the gain would still put an asset on the books that Corvane does not have.\n5. **\"Because a default by Seaward\".** The agreement summary shows an arm's-length fee of $36,000, which is the fair value of the duty to stand ready. It is a liability first and is earned over the 36 months to September 30, Year 5. Three months have passed: $36,000 × 3/36 = $3,000, and $36,000 - $3,000 = **$33,000**. Remote default does not remove the liability.\n6. **\"The maximum potential amount\".** **Keep the original text.** The guarantee covers the $1,200,000 principal and no interest. The $400,000 of equipment is a possible recovery, which the note describes separately and does not deduct.\n7. **\"The remaining commitment\".** **Keep the original text.** The minutes show a $400,000 deposit, already in construction in progress: $2,400,000 - $400,000 = $2,000,000 is left. The rest of the contract is still to be performed, so it is disclosed and no liability is recorded.\n8. **\"In December, Year 2, the board directed\".** **Delete the text.** No storm has struck, so no loss exists at year-end. The $250,000 choice fails for the same reason, and so does writing down plants that are not damaged. The board can appropriate retained earnings if it wants to signal the risk.",
       "followups": [
-        "Why isn't the midpoint of Bayline's range accrued?",
-        "How does the guarantee liability change over time?",
-        "Can the board set funds aside for hurricanes?"
+        "What if Bayline settles for $500,000 on March 6?",
+        "What if Corvane had charged Seaward no fee?",
+        "What entry recognizes three months of the guarantee fee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00043.tbs-exhibits.v1",
+      "id": "TBS-FAR-00043.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Letter from Counsel.** Use it for the Bayline, boat owner, and Hallam passages. For each suit, note the likelihood counsel gives, any range, and any most likely amount. Also note who is suing whom. The amounts claimed in the lawsuits are not necessarily what to record.\n\n**Board Minutes.** The float switch item is for the replacement passage: note how many pumps are affected and the cost per pump. The testing facility item gives the contract price and deposit. Compare the hurricane item with the last passage. Ask whether a condition existed at year-end.\n\n**Guarantee Agreement Summary.** It covers the two guarantee passages. Use the fee, the dates, the principal, and the straight-line policy. Decide how default risk and the collateral affect what is recorded and disclosed.",
+      "text": "**Letter from Counsel.** This decides the three litigation passages. The letter is dated just before the statements are available to be issued, so it is current.\n\n- **Bayline.** Note the likelihood, both ends of the range, and whether counsel prefers any amount within it. The passage has two figures to test, the accrual and the possible excess.\n- **Ortega.** Compare the likelihood with the one for Bayline, and ask what that difference does. Check whether counsel gives an estimate.\n- **Hallam.** Look at who is suing whom, and at what stage the case has reached.\n- **The amounts sought.** What a plaintiff demands is not an estimate of the loss.\n\n**Board Minutes.** Items 1, 3, and 4 each go with one passage.\n\n- **Float switch.** Answer two questions from what counsel said: will claims come, and would they succeed? For the amount, find how many pumps have the defect and the cost of fixing one.\n- **Hurricane season.** Ask what had happened by December 31, and whether a board's instruction can take the place of an event.\n- **Testing facility.** Set the contract price beside what has been paid, and see how that payment was recorded. Then decide whether the rest is a liability or a commitment.\n- **Seaward guarantee.** The item only confirms that the guarantee exists. The terms are in the next exhibit.\n\n**Guarantee Agreement Summary.** This is for the two guarantee passages.\n\n- **Fee, dates, and accounting policy.** Together they give the amount recognized at the start and what is left at year-end. Count the months.\n- **Guaranteed obligation.** It says what the guarantee covers and what it does not, which you need for the most Corvane could have to pay.\n- **Recourse, collateral, and status.** Decide whether they change an amount or are only described in the note.",
       "followups": [
-        "What likelihood level requires an accrual?",
-        "Are commitments recorded or only disclosed?",
-        "How does recourse affect a guarantee disclosure?"
+        "What does the note on a guarantee have to include?",
+        "What happens if a case settles before the statements are issued?",
+        "Why does the auditor's letter to counsel leave out some claims?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00043.tbs-concept": 1,
-    "TBS-FAR-00043.tbs-steps": 1,
-    "TBS-FAR-00043.tbs-exhibits": 1
+    "TBS-FAR-00043.tbs-concept": 2,
+    "TBS-FAR-00043.tbs-steps": 2,
+    "TBS-FAR-00043.tbs-exhibits": 2
   }
 }

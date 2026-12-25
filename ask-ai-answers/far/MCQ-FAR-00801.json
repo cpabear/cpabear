@@ -3,33 +3,33 @@
   "hash": "34269ae30f41",
   "answers": [
     {
-      "id": "MCQ-FAR-00801.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00801.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Recording inventory as an asset until it is sold.\" A modification to the cash basis needs **substantial support**, which generally means applying the GAAP treatment.\n\n**Capitalizing office salaries and amortizing them.** GAAP expenses office salaries as employees earn them, so capitalizing them has no support.\n\n**Recognizing revenue when a customer places an order.** GAAP does not record revenue until the company performs.\n\n**Recording inventory as an asset until it is sold.** This is the answer. It matches GAAP.\n\n**Revaluing equipment to its appraised value each year.** GAAP carries equipment at cost less depreciation, not at appraised value.",
+      "text": "The answer is \"Recording inventory as an asset until it is sold.\" A modification to the cash basis has substantial support when it generally applies the GAAP treatment to the item, and only this one does.\n\n**Capitalizing office salaries and amortizing them.** GAAP expenses office salaries as employees earn them. Capitalizing an ordinary operating cost is not a GAAP treatment, so it lacks substantial support. It would also push current costs into later years.\n\n**Recognizing revenue when a customer places an order.** GAAP does not recognize revenue when an order is placed, because the company has not yet performed. A modification is meant to move the cash basis toward a GAAP treatment, not to recognize revenue earlier than GAAP would.\n\n**Recording inventory as an asset until it is sold.** This is the answer. Carrying inventory as an asset and expensing it as cost of goods sold when it is sold is the GAAP treatment. It is one of the common modifications, along with capitalizing and depreciating long-lived assets, recording borrowings as liabilities, accruing income taxes, and recognizing significant prepaids and deferred revenue.\n\n**Revaluing equipment to its appraised value each year.** GAAP carries equipment at cost less accumulated depreciation. Writing it up to appraised value departs from GAAP, so it lacks substantial support. Capitalizing the equipment at cost and depreciating it would qualify.",
       "followups": [
         "Must every modified cash basis entity record inventory?",
         "Can Grizzly accrue income taxes but not payroll?",
         "Where does Grizzly describe the modifications it chose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00801.mcq-concept.v2",
+      "id": "MCQ-FAR-00801.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The pure cash basis can distort results: a $50,000 truck would be expensed all in one year. The modified cash basis adds selected accrual treatments.\n\nEach must have **substantial support**, generally meaning it follows GAAP. Common ones are:\n\n- Capitalizing long-lived assets and depreciating them\n- Recording borrowings as liabilities\n- Recording inventory as an asset and expensing it as cost of goods sold\n- Accruing income taxes, and sometimes interest or payroll\n- Recognizing significant prepaids and deferred revenue\n\nAn entity applies its choices consistently and describes them in the notes. See [Cash Basis and Modified Cash Basis](/far/specialized-reporting/modified-cash-basis#cash-basis-and-modified-cash-basis).",
+      "text": "This question tests what makes a modification to the cash basis acceptable.\n\nThe pure cash basis records revenue when cash comes in and expenses when cash goes out. That is simple and objective, but it can distort performance badly: buy a $50,000 truck, and the whole $50,000 is an expense in one year, with nothing in the years the truck is used. The modified cash basis fixes the worst distortions by adding selected accrual treatments.\n\nThe rule is that each modification must have **substantial support**, which generally means it applies the GAAP treatment to that item. The common ones are:\n\n- Capitalizing long-lived assets and depreciating them\n- Recording borrowings as liabilities\n- Recording inventory as an asset and expensing it as cost of goods sold\n- Accruing income taxes, and sometimes interest or payroll\n- Recognizing significant prepaids and deferred revenue\n\nAn entity chooses which of these to adopt, applies its choices consistently, and describes them in the notes. What it cannot do is adopt a treatment GAAP would not allow.\n\nFor Grizzly, recording inventory as an asset until it is sold is on the list, so it has substantial support. Capitalizing salaries, recognizing revenue at the order, and writing equipment up to appraised value all depart from GAAP, so none of them qualifies. See [Cash Basis and Modified Cash Basis](/far/specialized-reporting/modified-cash-basis#cash-basis-and-modified-cash-basis).",
       "followups": [
         "Why does the pure cash basis distort performance?",
         "How do loan proceeds appear on the modified cash basis?",
         "How does the modified cash basis differ from the tax basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00801.mcq-explain-choices": 2,
-    "MCQ-FAR-00801.mcq-concept": 2,
+    "MCQ-FAR-00801.mcq-explain-choices": 3,
+    "MCQ-FAR-00801.mcq-concept": 3,
     "MCQ-FAR-00801.mcq-remember": 1
   }
 }

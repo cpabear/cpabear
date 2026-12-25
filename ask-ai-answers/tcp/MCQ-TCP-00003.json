@@ -3,28 +3,28 @@
   "hash": "37ff4bc2de45",
   "answers": [
     {
-      "id": "MCQ-TCP-00003.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00003.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $36,000; $60,000. ISO treatment covers only $100,000 of stock, valued at grant, that first becomes exercisable in a year. Emery's options cover $160,000, so the excess is nonqualified.\n\n**$0; $96,000.** This treats all 8,000 options as ISOs: 8,000 × ($32 - $20) = $96,000. Calling them ISOs does not override the $100,000 limit.\n\n**$36,000; $60,000.** This is the answer. At the $20 grant value, $100,000 ÷ $20 = 5,000 shares are ISOs and 3,000 are nonqualified. The bargain element is $32 - $20 = $12 a share. Wages are 3,000 × $12 = $36,000. Because Emery still holds the ISO shares, the AMT adjustment is 5,000 × $12 = $60,000.\n\n**$58,500; $37,500.** This applies the limit at the $32 exercise-date value, giving 3,125 ISO shares and 4,875 nonqualified. The limit uses the grant-date value.\n\n**$96,000; $0.** This treats every option as nonqualified. Only the options above $100,000 lose ISO treatment.",
+      "text": "The answer is $36,000; $60,000. ISO treatment covers only $100,000 of stock, valued at the grant date, that first becomes exercisable in a year. Emery's options cover $160,000 of stock, so part are ISOs and part are nonqualified.\n\n**$0; $96,000.** This treats all 8,000 options as ISOs: 8,000 × ($32 - $20) = $96,000 of AMT adjustment and no wages. Kodiak's designation does not override the $100,000 limit, and options on stock worth $160,000 at grant are $60,000 over it.\n\n**$36,000; $60,000.** This is the answer. The limit covers $100,000 ÷ $20 = 5,000 shares as ISOs; the other 3,000 are nonqualified. The bargain element is $32 - $20 = $12 per share. The 3,000 nonqualified options give 3,000 × $12 = $36,000 of wages at exercise. The 5,000 ISOs give no regular income, but because Emery still holds the shares at year end, they give a 5,000 × $12 = $60,000 positive AMT adjustment.\n\n**$58,500; $37,500.** This measures the limit at the $32 value on the exercise date: $100,000 ÷ $32 = 3,125 ISO shares and 4,875 nonqualified. That gives 4,875 × $12 = $58,500 of wages and 3,125 × $12 = $37,500 of AMT adjustment. The limit uses the stock's value on the grant date, not at exercise.\n\n**$96,000; $0.** This treats every option as nonqualified because the grant exceeds the limit. Going over the limit does not disqualify the whole grant; only the options over $100,000 lose ISO treatment.\n\nThe limit is tested for 2026, the year the options first become exercisable, not 2025, the year of the grant. Kodiak deducts the $36,000 of wages.",
       "followups": [
         "What if half the options first became exercisable in 2027?",
         "What is Emery's basis in the nonqualified shares?",
         "How would a later sale of the ISO shares be taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00003.mcq-concept.v3",
+      "id": "MCQ-TCP-00003.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An employee gets ISO treatment on only so much stock each year. The limit is $100,000 of stock, valued at the grant date, that first becomes exercisable in a calendar year. The excess, taken in the order granted, is treated as nonqualified options.\n\nEach part then follows its own rules at exercise:\n\n- **ISOs:** no regular income, but a positive AMT adjustment if the shares are held at year end.\n- **Nonqualified options:** wages equal to the bargain element, which the employer deducts.\n\nEmery's $160,000 of stock at grant splits into 5,000 ISO shares and 3,000 nonqualified shares.\n\nSee [ISO Qualification Requirements](/tcp/individual-compliance-and-tax-planning/#iso-qualification-requirements).",
+      "text": "This question tests the $100,000 limit on ISOs and what happens to the options above it.\n\nIn plain English, the Code caps how much stock an employee can get ISO treatment on each year. The cap looks at the stock that first becomes exercisable for the employee in a calendar year, valued at the grant date. Options within the cap are ISOs. The options over it are not lost; they are simply taxed as nonqualified options.\n\nThe rules:\n\n1. Value the stock covered by options that first become exercisable in the year, at its value on the grant date.\n2. Up to $100,000 of that value is ISO stock. The excess, taken in the order granted, is covered by nonqualified options.\n3. Each part then follows its own rules at exercise. ISOs give no regular income, but a positive AMT adjustment if the shares are held at year end. Nonqualified options give wages equal to the bargain element, and the employer deducts the same amount.\n\n| Emery's options | Shares | Bargain element at $12 | Treatment |\n|---|---:|---:|---|\n| ISOs, $100,000 ÷ $20 | 5,000 | $60,000 | AMT adjustment |\n| Nonqualified, the rest | 3,000 | $36,000 | Wages |\n\nThat is why Emery reports $36,000 of compensation income and a $60,000 AMT adjustment. Valuing the stock at the $32 exercise price, or treating the whole grant as one kind, gives a wrong split. See [ISO Qualification Requirements](/tcp/individual-compliance-and-tax-planning/#iso-qualification-requirements).",
       "followups": [
         "Why is the limit measured at the grant date?",
         "What if Emery had sold all the shares in 2026?",
         "Which ISO requirements depend on the employee's own facts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00003.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00003.mcq-explain-choices": 3,
-    "MCQ-TCP-00003.mcq-concept": 3,
+    "MCQ-TCP-00003.mcq-explain-choices": 4,
+    "MCQ-TCP-00003.mcq-concept": 4,
     "MCQ-TCP-00003.mcq-steps": 2
   }
 }

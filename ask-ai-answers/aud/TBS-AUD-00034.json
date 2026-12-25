@@ -3,45 +3,45 @@
   "hash": "a5adaa9f927e",
   "answers": [
     {
-      "id": "TBS-AUD-00034.tbs-concept.v1",
+      "id": "TBS-AUD-00034.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A misstatement can be material because of its nature, even when its amount is below materiality.\n\n- **Types.** Factual means there is no doubt. Judgmental comes from a management estimate the auditor finds unreasonable. Projected is the auditor's estimate for a whole population from a sample.\n- **Accumulation.** The auditor accumulates all misstatements except those that are clearly trivial.\n- **Qualitative factors.** A misstatement that hides a loan covenant breach can be material whatever its size.\n\nFor Larchmont, carry each item to the summary at the right amount, then test both income and the current ratio. See [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors).",
+      "text": "At the end of an audit, the auditor adds up what management would not correct and asks whether a reasonable user would decide differently because of it. Size is only half of that question.\n\n- **Factual misstatements.** There is no doubt about them. An amount on the wrong line counts too, even though it changes no total.\n- **Judgmental misstatements.** They arise when management's estimate is outside what the auditor considers reasonable. When the auditor has a range, the misstatement is the distance to the nearest end, because any amount inside would be acceptable.\n- **Projected misstatements.** They are the auditor's best estimate for a whole population, based on a sample. The errors found in the sample are already part of the projection.\n- **What goes on the summary.** Everything that is uncorrected and not clearly trivial. An item that management has corrected no longer affects the statements.\n- **Materiality first.** Before judging the total, the auditor reassesses materiality using actual results.\n- **Nature as well as size.** A small misstatement can be material because of what it does, for example if it hides a covenant breach, turns a loss into a profit, triggers a bonus, or results from fraud.\n\nA misstatement can also matter to one measure and not to another. One that leaves income alone may still change a balance or a ratio that someone relies on.\n\nFor Larchmont, find the type and the income effect of each finding, then rebuild the balances the lender uses. Judge the total against materiality and against what the loan agreement requires. See [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors).",
       "followups": [
-        "What makes a misstatement judgmental rather than factual?",
-        "When is a misstatement clearly trivial?",
-        "What other qualitative factors matter?"
+        "What does the auditor do when management declines a correction?",
+        "Can one misstatement offset another?",
+        "What opinion follows if material misstatements stay uncorrected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00034.tbs-steps.v1",
+      "id": "TBS-AUD-00034.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Roof repair (B2, C2).** The misstatement is factual, because the work was done in December and the invoice fixes the amount. Leaving out the expense overstates Year 2 income by $46,000.\n2. **Inventory (B3, C3).** The misstatement is projected, because it comes from a sample. Carry the $72,000 population estimate, which already includes the $9,000 found, as an overstatement.\n3. **Warranty (B4, C4).** It is judgmental. Management's $180,000 is below the team's range, so measure to the nearest end: $215,000 - $180,000 = $35,000.\n4. **Note payable (B5, C5).** Reporting the $150,000 due in June as long-term is a factual classification error. No revenue or expense changes, so enter 0 for income.\n5. **Supplies (B6, C6).** The $4,000 is below the $13,000 clearly trivial threshold in the Materiality Memo, so it is not accumulated on the summary. Enter 0, even though the item would overstate income.\n6. **Corrected ratio (B2 of the second table).** Current assets are $4,100,000 - $72,000 = $4,028,000. Current liabilities are $3,200,000 plus the $46,000 payable, $35,000 warranty, and $150,000 note: $3,431,000. Dividing gives 1.17. Freight-in is already corrected.\n7. **Conclusion (B3).** The income effect is $46,000 + $72,000 + $35,000 = $153,000, below materiality of $260,000. But the ratio drops under the 1.25 covenant, so the misstatements are material.",
+      "text": "The first table uses the Misstatements Identified exhibit.\n\n1. **Roof repair (B2, C2).** The work was finished on December 19, Year 2, and the invoice gives the amount, so there is no doubt: Factual. The expense belongs in Year 2, not in January when it was paid. Leaving it out overstates income by **$46,000**.\n2. **Inventory overpricing (B3, C3).** The amount is estimated for the population from a sample: Projected. Overstated ending inventory understates cost of goods sold, so income is overstated by **$72,000**. The workpaper says that this includes the $9,000 found. Adding it again would give $81,000, and carrying only the $9,000 would ignore the items not tested.\n3. **Warranty liability (B4, C4).** Management's $180,000 is outside the team's range of $215,000 to $250,000: Judgmental. Measure to the nearest end: $215,000 - $180,000 = **$35,000**, an overstatement of income.\n4. **Note payable (B5, C5).** The $150,000 due on June 30, Year 3, is certainly current, so reporting it as long-term is Factual. Moving it between two liabilities changes no revenue or expense: **0**. It still goes on the summary, because it changes current liabilities.\n5. **Office supplies (B6, C6).** The $4,000 is below the $13,000 threshold set at year end. Choose Clearly trivial: not accumulated, and enter **0**, because nothing is carried to the summary.\n\nThe second table uses the loan exhibit.\n\n6. **Corrected current ratio (B2).** Start from the balance sheet totals and correct each item on the summary.\n   - Current assets: $4,100,000 - $72,000 = $4,028,000.\n   - Current liabilities: $3,200,000 + $46,000 + $35,000 + $150,000 = $3,431,000. The warranty is current because claims are paid within 12 months.\n   - Ratio: $4,028,000 ÷ $3,431,000 = **1.17**.\n\n   The $58,000 of freight-in is left out, since management corrected it and the totals already reflect that.\n7. **Conclusion (B3).** The effect on income is $46,000 + $72,000 + $35,000 = $153,000. That is below materiality of $260,000, and below performance materiality of $195,000, so size alone would not decide it. But the loan agreement requires at least 1.25. As reported, the ratio is 1.28, and corrected it is 1.17. The misstatements hide a breach, which is an event of default, and the bank tests the covenant from these statements. Choose Material: correcting them would put Larchmont in breach of its current ratio covenant.",
       "followups": [
-        "Why isn't the freight-in error on the summary?",
-        "Why use the nearest end of the range?",
-        "How does a covenant breach affect materiality?"
+        "What if management corrected only the note payable?",
+        "What could management's refusals suggest about bias?",
+        "What must the auditor tell those charged with governance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00034.tbs-exhibits.v1",
+      "id": "TBS-AUD-00034.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Materiality Memo.** Use the year-end figures, not the planning ones, to judge each item and the total. The clearly trivial threshold decides what goes on the summary. The last paragraph shows who relies on the statements.\n\n**Misstatements Identified.** This feeds Part 1. For each of the first five findings, ask how certain the amount is and whether it rests on a sample or an estimate. Then decide whether it touches income. Note management's response to each, including the one item corrected.\n\n**Loan Agreement and Balance Sheet Totals.** Use the current ratio rule and the totals for Part 2. Start from these balances, then adjust them for your summary.",
+      "text": "**Materiality Memo.** This gives the yardsticks.\n\n- **Planning and year-end amounts.** There are two sets. Decide which one applies when misstatements are being evaluated.\n- **Clearly trivial threshold.** Compare each finding with it before you give the finding a type.\n- **Performance materiality and materiality.** They do different jobs. Decide which one the total is judged against.\n- **Other considerations.** The first sentence tells you that nothing carries over from Year 1. The second tells you who uses these statements, and for what.\n\n**Misstatements Identified.** The first five findings are the rows of the first table.\n\n- **Type.** Ask how the amount is known: from a document, from a sample, or from a view about an estimate.\n- **Amount.** Finding 2 has two amounts and finding 3 has a range. For finding 2, read how the workpaper describes the larger one. For finding 3, decide which end of the range to measure from.\n- **Income.** For each finding, decide whether correcting it would change an expense, or only move an amount within the balance sheet.\n- **Balance sheet.** Note which findings touch current assets or current liabilities. You need this for the ratio, whatever the income effect.\n- **Finding 6.** Read management's response, and compare it with the heading of the balance sheet totals.\n\n**Loan Agreement and Balance Sheet Totals.** This is for the second table.\n\n- **The covenant.** Note the minimum ratio, the date it is tested, which statements it uses, and what a breach means.\n- **The totals.** They are after one correction and before the others, so start here and adjust for what is on your summary, and for nothing else.\n- **The reported ratio.** Compare your corrected ratio with it and with the minimum.",
       "followups": [
-        "How are projected misstatements carried to the summary?",
-        "Which errors affect the current ratio but not income?",
-        "What makes a misstatement material by its nature?"
+        "What other qualitative factors can make a misstatement material?",
+        "When can a large classification error be immaterial?",
+        "Why does the auditor track corrected misstatements too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00034.tbs-concept": 1,
-    "TBS-AUD-00034.tbs-steps": 1,
-    "TBS-AUD-00034.tbs-exhibits": 1
+    "TBS-AUD-00034.tbs-concept": 2,
+    "TBS-AUD-00034.tbs-steps": 2,
+    "TBS-AUD-00034.tbs-exhibits": 2
   }
 }

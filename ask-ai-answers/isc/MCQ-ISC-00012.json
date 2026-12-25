@@ -3,33 +3,33 @@
   "hash": "9b8d2a56d1d8",
   "answers": [
     {
-      "id": "MCQ-ISC-00012.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00012.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar must oversee each provider's settings and reports separately. Nothing about one provider covers the other, so the oversight work multiplies.\n\n**Polar can rely on the first provider's SOC report to cover both providers.** A SOC report covers only the system of the provider it describes. Polar needs the second provider's own report too.\n\n**Responsibility for Polar's data and access will shift to the providers.** Protecting data and managing access stay with the customer under every service model. A second provider adds a second place to do both.\n\n**Polar must oversee each provider's settings and reports separately.** This is the answer. Each provider has its own split of responsibilities, security settings, identity system, contract, service level agreement, and SOC reports. Polar must manage each.\n\n**Polar's environment becomes a hybrid cloud with private and public parts.** A hybrid cloud combines private and public clouds. Polar uses two public providers, so it is multi-cloud.",
+      "text": "The answer is that Polar must oversee each provider's settings and reports separately. Multi-cloud lets Polar use each provider's strongest services, but it doubles the oversight work, because nothing about one provider covers the other.\n\n**Polar can rely on the first provider's SOC report to cover both providers.** A SOC report covers only the system of the provider it describes. The ERP provider's report says nothing about the data warehouse provider's controls, so Polar needs the second provider's own report too.\n\n**Responsibility for Polar's data and access will shift to the providers.** Data protection and identity and access management stay with the customer under every service model, with every provider. Adding a provider adds a second place where Polar must protect its data and manage access; it does not move those duties.\n\n**Polar must oversee each provider's settings and reports separately.** This is the answer. Each provider has its own shared responsibility split, its own security settings and identity system, its own contract and service level agreement, and its own SOC reports. Polar must understand, configure, monitor, and review each one. Misconfigurations also become easier to make when staff must master two providers' consoles.\n\n**Polar's environment becomes a hybrid cloud with private and public parts.** Hybrid requires a private cloud combined with a public one. Polar uses two public providers and no private cloud, so it is multi-cloud, not hybrid.\n\nPolar's reason for the move, using each provider's strongest services, is a real benefit of multi-cloud. The question asks about its cost.",
       "followups": [
         "Which SOC report should Polar get from each provider?",
         "Why are misconfigurations more likely with several providers?",
         "What would make Polar's environment hybrid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00012.mcq-concept.v2",
+      "id": "MCQ-ISC-00012.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Multi-cloud means using cloud services from two or more providers. Organizations do it to use each one's strengths, meet data location rules, or depend less on any one provider. The cost is more oversight, because nothing about one provider carries over to another.\n\nFor each provider, Polar must handle its split of responsibilities, security settings and identity system, contract and service level agreement, and SOC reports. Governance questions, such as provider risk and data location, are asked of each too.\n\nPolar's own duties to protect data and manage access do not change. See [Multi-Cloud](/isc/information-systems/it-infrastructure#multi-cloud).",
+      "text": "This question tests what multi-cloud does to the customer's oversight responsibilities.\n\nMulti-cloud means using cloud services from two or more providers. Organizations choose it to use each provider's strongest services, to meet data location rules in different countries, or to limit their dependence on any one provider. The chapter stresses the cost: multi-cloud multiplies the work of oversight, because nothing about one provider carries over to another.\n\nFor each provider, Polar now has its own:\n\n- shared responsibility split to understand,\n- security settings and identity system to configure and monitor,\n- contract and service level agreement,\n- SOC reports to obtain and review.\n\nThe governance questions in COSO's guidance on cloud computing, such as provider risk, data location, and contract terms, must also be asked of each provider separately.\n\nTwo things do not change. Polar's own duties, protecting its data and managing who has access, stay with Polar however many providers it uses. And the environment is not hybrid, because hybrid means mixing public and private deployment models, and both of Polar's providers are public.\n\nSo management should expect to oversee each provider's settings and reports separately. The chapter's Panda Industries example shows what that looks like in practice: a separate configuration baseline for each provider and a yearly review of each provider's SOC 2 report. See [Multi-Cloud](/isc/information-systems/it-infrastructure#multi-cloud).",
       "followups": [
         "What governance questions should Polar ask each provider?",
         "How do data location rules push companies toward multi-cloud?",
         "Who protects Polar's data in each provider's cloud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00012.mcq-explain-choices": 2,
-    "MCQ-ISC-00012.mcq-concept": 2,
+    "MCQ-ISC-00012.mcq-explain-choices": 3,
+    "MCQ-ISC-00012.mcq-concept": 3,
     "MCQ-ISC-00012.mcq-remember": 1
   }
 }

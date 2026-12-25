@@ -3,45 +3,45 @@
   "hash": "5efeff78a704",
   "answers": [
     {
-      "id": "TBS-AUD-00001.tbs-concept.v2",
+      "id": "TBS-AUD-00001.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A firm judges a matter by the threat it creates to independence, then by what the Code requires about it.\n\n- **Self-review and management participation.** Auditing your own work is self-review. The firm may prepare records it will audit only if a qualified client employee oversees it. Doing management's job, such as authorizing payments, is management participation, and no safeguard cures it.\n- **Self-interest.** A direct financial interest held by a covered member or immediate family impairs independence, however small. An inherited one does not if it is disposed of promptly, within 30 days.\n- **Familiarity.** A team member whose close relative holds a key position at the client impairs independence.\n- **Adverse interest.** It arises when the firm's interests oppose the client's. A lawsuit naming both as defendants does not by itself create it.\n\nEach matter turns on who is involved and what that person holds or does. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "text": "Independence questions are answered in two steps: name the threat, then find what the Code says to do about it. The second step does not follow from the first. Some threats can be cured by a safeguard, some have their own rule with its own condition, and some cannot be cured at all.\n\n- **Services for an audit client.** A firm that prepares a figure and then audits it is checking its own work. The Code still allows many such services, if the client makes the decisions and names someone with suitable skill, knowledge, or experience to oversee the work and accept responsibility for it. What the firm may never do is management's own job, such as authorizing transactions or having custody of client assets.\n- **Financial interests.** A direct interest held by a covered member or by the member's spouse impairs independence at any amount. One that arrives unasked, by gift or inheritance, gets a short time limit instead, counted from when the holder learns of it and can sell it.\n- **Relatives at the client.** Two facts decide this: whether the relative's job is a key position, and what part the covered member plays in the audit. When the rule reaches only people on the engagement team, who is on the team matters.\n- **Lawsuits.** Ask whether the firm and the client are opponents. A suit by management over the audit work puts them on opposite sides. So does a suit by the firm that accuses management of fraud.\n\nFor each Corvane matter, note who is involved, what that person holds or would do, and whether a specific rule covers it. See [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
       "followups": [
-        "What makes someone a covered member?",
-        "Which nonattest services can an auditor never provide?",
-        "Who counts as a close relative?"
+        "Which partners count as covered members?",
+        "When does the conceptual framework apply instead of a rule?",
+        "What if a former firm employee became the controller?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00001.tbs-steps.v1",
+      "id": "TBS-AUD-00001.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Depreciation schedule (B2, C2).** The Independence Matters Memo shows that the firm would compute depreciation and then audit it, which is self-review. The firm may do this only if Corvane takes management responsibility and names someone with suitable skill, knowledge, or experience to oversee it. The untrained clerk does not qualify, so require such a person.\n2. **Inherited shares (B3, C3).** A spouse's direct interest counts as the partner's own, so this is self-interest, even though $18,000 is not material. Because the shares were inherited, dispose of the interest no later than 30 days after learning of it and gaining the right to sell it. January 12 plus 30 days is February 11, Year 3.\n3. **New controller (B4, C4).** Paul's sister will hold a key position, and a sister is a close relative, which creates familiarity. Remove Paul from the attest engagement team. The firm does not need to withdraw, because removing him solves the problem.\n4. **Class action (B5, C5).** The lawsuit names the firm and Corvane together, with no cross-claims and no defense claiming management fraud or deceit. Select that the matter by itself does not threaten independence. No action is needed.\n5. **Payments (B6, C6).** Approving invoices and signing checks are management's job, so this is management participation. Decline the service, because no safeguard would make it acceptable.",
+      "text": "1. **Depreciation schedule (B2 and C2).** The memo says that the firm would compute depreciation and prepare the rollforward that its own team will then audit. Evaluating your own firm's work is **Self-review**. Corvane chose the method and the 10-year life, so the firm would not be making those decisions. What is missing is a qualified overseer, because the clerk has no accounting training. **Require the client to designate an individual with suitable skill, knowledge, or experience to oversee the service**. Declining goes too far, because the Code permits the service once that person is in place.\n2. **Inherited shares (B3 and C3).** A spouse is immediate family, so his shares count as the partner's own. The partner could gain from an interest in the client: **Self-interest**. The $18,000 not being material is no defense, because a direct interest impairs independence at any amount. But the shares were inherited, so independence survives if they are sold in time: **Dispose of the interest no later than 30 days after learning of it and gaining the right to sell it**. Both happened on January 12, so the last day is February 11, Year 3. The buy-back agreement means that he can sell at any time.\n3. **New controller (B4 and C4).** A controller holds a key position, and a sister is a close relative. Paul might accept her work too easily: **Familiarity**. Engagement Information shows that Paul is the senior on the team, and the rule turns on that role. **Remove the individual from the attest engagement team**, before she starts on February 2. Withdrawing is not needed, because taking Paul off the team solves the problem.\n4. **Shareholder class action (B5 and C5).** Adverse interest is the tempting choice, but it describes a firm and a client on opposite sides. Here, shareholders are suing both, and the two are defending together. Neither has a claim against the other, and the firm's defense does not accuse management of fraud or deceit. Select **None; the matter by itself does not threaten independence** and **No action needed; independence is not impaired**.\n5. **Approving and signing payments (B6 and C6).** Approving invoices and signing checks means authorizing transactions and controlling the client's cash. That is management's job, so the threat is **Management participation**. An overseer at Corvane would not help, because the activity itself is the problem, even for six weeks: **Decline the service; no safeguard would make it acceptable**.",
       "followups": [
-        "Would a cross-claim change the lawsuit answer?",
-        "Why isn't the depreciation service simply declined?",
-        "What if the shares had been bought, not inherited?"
+        "Would a cross-claim by Corvane change the lawsuit answer?",
+        "What if Paul's sister had taken a job in marketing?",
+        "What if the husband had bought the shares himself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00001.tbs-exhibits.v1",
+      "id": "TBS-AUD-00001.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Independence Matters Memo.** Each row of the table comes from one numbered matter. For the depreciation schedule, note who chose the method and life, and who would review the work. For the shares, note how and when the husband got them and whether he can sell them. For the controller, note her relationship to a team member and his role. For the lawsuit, look at who is being sued and whether any cross-claim or fraud defense exists. For the payments, note exactly what the staff would do.\n\n**Engagement Information.** Note that Corvane is a nonissuer, so the AICPA Code applies, and that the firm performs no other services. The team list shows which people in the memo are on the engagement. You can skip the fees and the expected report date, which none of the five matters turns on.",
+      "text": "**Independence Matters Memo.** Each numbered matter is one row of the table, and each row needs both a threat and an action.\n\n- **Depreciation schedule.** Separate who makes the decisions (the method and the life) from who does the arithmetic. Then look at the person offered to sign the schedule and ask whether that person could judge the result.\n- **Inherited shares.** Look for whose shares they are, how they were obtained, when the holder learned of them, and when they can be sold. Decide whether the sentence about materiality matters for this kind of interest.\n- **New controller.** Note the job, the family tie, and the part the relative plays in the audit.\n- **Shareholder lawsuit.** Work out who is suing whom. Then read the sentences about cross-claims and the firm's defense, which are there so that you can test the exceptions.\n- **Accounts payable coverage.** Ask what the staff member would actually do, and whose job that is. The length of the leave changes no answer.\n\n**Engagement Information.** This settles which rules apply and to whom.\n\n- **Client.** Corvane is a nonissuer, so the AICPA Code governs rather than the SEC and PCAOB rules.\n- **Engagement.** The firm audits Corvane and performs no other services for it, so no other service adds to these threats.\n- **Engagement team.** Check each firm member named in the memo against this list. For one matter, the action depends on it.\n- **Fees and the expected report date.** One of the possible actions is about unpaid fees. The dates let you check whether any fee is old enough to matter. No matter in the memo turns on them.",
       "followups": [
-        "What is the difference between self-review and management participation?",
-        "Whose financial interests count against the firm's independence?",
-        "When does a lawsuit threaten independence?"
+        "Who counts as immediate family under the Code?",
+        "When do unpaid fees impair independence?",
+        "What does the undue influence threat look like?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00001.tbs-concept": 2,
-    "TBS-AUD-00001.tbs-steps": 1,
-    "TBS-AUD-00001.tbs-exhibits": 1
+    "TBS-AUD-00001.tbs-concept": 3,
+    "TBS-AUD-00001.tbs-steps": 2,
+    "TBS-AUD-00001.tbs-exhibits": 2
   }
 }

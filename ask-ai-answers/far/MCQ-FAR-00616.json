@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00616.mcq-concept.v2",
+      "id": "MCQ-FAR-00616.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Rent paid ahead for next year is prepaid rent, an asset, until the months pass. Expensing it all at once puts cost in the wrong year. One year gets too much and the next too little. So the error reverses, and retained earnings is right after the second year closes.\n\nOnly December, $2,000, belonged to Year 1. So Year 1 income was too low, Year 2's too high, and December 31, Year 2, retained earnings is correct. See [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
+      "text": "This question tests a counterbalancing error caused by a missed deferral.\n\nWhen Bear pays rent in advance, part of the payment buys use of the warehouse in the next year. Under the accrual basis, that part is prepaid rent, an asset, until the months arrive. Charging the whole payment to expense moves cost into the wrong year. One year bears too much expense and the next too little, so the misstatement of income reverses, and retained earnings is right again once the second year is closed.\n\n| Item | Year 1 | Year 2 |\n|---|---|---|\n| Rent expense | Overstated $22,000 | Understated $22,000 |\n| Net income | Understated $22,000 | Overstated $22,000 |\n| Retained earnings, end of year | Understated $22,000 | Correct |\n| Prepaid rent, end of year | Understated $22,000 | Correct |\n\nBear's payment covered December, Year 1, through November, Year 2. Only $24,000 × 1/12 = $2,000 belonged to Year 1; the other $22,000 belonged to Year 2. With no adjustment, Year 2 recorded none of its rent, so Year 2 net income is overstated, and by the end of Year 2 that has cancelled the Year 1 understatement in retained earnings. See [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
       "followups": [
         "How would comparative statements for Years 1 and 2 show this?",
         "Does a missed accrual counterbalance the same way?",
         "When does an error not counterbalance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00616.mcq-explain-choices": 1,
-    "MCQ-FAR-00616.mcq-concept": 2,
+    "MCQ-FAR-00616.mcq-concept": 3,
     "MCQ-FAR-00616.mcq-remember": 1
   }
 }

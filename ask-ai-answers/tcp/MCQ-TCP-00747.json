@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00747.mcq-concept.v2",
+      "id": "MCQ-TCP-00747.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In a like-kind exchange, gain is recognized only up to the boot received. Boot includes cash, other property, and debt the other party takes over, netted against debt the client takes on and cash the client pays. Exchange expenses reduce the realized gain, and Form 8824 also subtracts them from net boot, though not below zero.\n\n| Bear's exchange | Amount |\n|---|---:|\n| FMV of office building received | $780,000 |\n| Mortgage relief | 120,000 |\n| Exchange expenses | (30,000) |\n| Amount realized | $870,000 |\n| Adjusted basis of warehouse | (350,000) |\n| Realized gain | $520,000 |\n| Net boot received: $120,000 - $30,000 | $90,000 |\n| Gain recognized: lesser of the two | $90,000 |\n\nThe other $430,000 is deferred, so the new building's basis is $780,000 - $430,000 = $350,000. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
+      "text": "This question tests how boot is measured on Form 8824 when liabilities and exchange expenses are involved.\n\nIn a like-kind exchange, realized gain is recognized only to the extent of boot received. Boot includes cash, other property, and liabilities the other party assumed or paid off at closing, netted against liabilities the client assumed and cash it paid. Exchange expenses, such as commissions and closing costs, reduce the realized gain, and Form 8824 also subtracts them from the net boot received, though not below zero.\n\n| Bear's exchange | Amount |\n|---|---:|\n| FMV of office building received | $780,000 |\n| Mortgage relief | 120,000 |\n| Exchange expenses | (30,000) |\n| Amount realized | $870,000 |\n| Adjusted basis of warehouse | (350,000) |\n| Realized gain | $520,000 |\n| Net boot received: $120,000 - $30,000 | $90,000 |\n| Gain recognized: lesser of the two | $90,000 |\n\nThe other $430,000 is deferred, so the new building's basis is its FMV less the deferred gain, $780,000 - $430,000 = $350,000. The reviewer ties the boot and the expenses to the closing statements for both properties and checks that the depreciation schedule shows the carryover basis rather than the price. The answer is $90,000. See [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824).",
       "followups": [
         "What deadlines apply in a deferred exchange?",
         "What extra filing does a related-party exchange need?",
         "Why does the new building's basis ignore its price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00747.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00747.mcq-explain-choices": 1,
-    "MCQ-TCP-00747.mcq-concept": 2,
+    "MCQ-TCP-00747.mcq-concept": 3,
     "MCQ-TCP-00747.mcq-steps": 1
   }
 }

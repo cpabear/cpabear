@@ -3,16 +3,16 @@
   "hash": "e649f45099f4",
   "answers": [
     {
-      "id": "MCQ-ISC-00956.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00956.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $7,500. `ORDER BY` sorts ascending unless `DESC` is stated, so `TOP 3` keeps the three smallest payments.\n\n**$7,500.** This is the answer. The smallest three are $900, $2,600, and $4,000: $900 + $2,600 + $4,000 = $7,500.\n\n**$17,400.** This takes the first three rows as stored. The database sorts first, then keeps three.\n\n**$34,700.** This is the three largest, which would take `ORDER BY Amount DESC`.\n\n**An error, because `TOP` is not standard SQL.** `TOP` is SQL Server's form of `LIMIT`, and this query runs in SQL Server.",
+      "text": "The answer is $7,500. `ORDER BY` sorts ascending unless `DESC` is stated, and `TOP 3` keeps the first three rows of the sorted result, so the query returns the three smallest payments.\n\n**$7,500.** This is the answer. Sorted ascending, the amounts run $900, $2,600, $4,000, $7,200, $12,500, $15,000. The top three are $900 + $2,600 + $4,000 = $7,500.\n\n**$17,400.** This is the first three rows as stored, $4,000 + $12,500 + $900, as if `TOP` picked its rows before the sort. The database sorts first and then keeps the first three rows of the sorted result. Without any `ORDER BY`, which three rows came back would not be defined at all.\n\n**$34,700.** This is what the analyst wanted, $15,000 + $12,500 + $7,200. It assumes the sort runs from largest to smallest. That takes `ORDER BY Amount DESC`; with no direction, `ORDER BY` sorts ascending.\n\n**An error, because `TOP` is not standard SQL.** `TOP` is Microsoft SQL Server's form, and other databases write `LIMIT 3` or `FETCH FIRST 3 ROWS ONLY`. In SQL Server the query runs. Dialect differences change the wording, not the logic.\n\n| Payment | Amount | Ascending rank |\n|---|---:|---:|\n| 703 | $900 | 1 |\n| 706 | $2,600 | 2 |\n| 701 | $4,000 | 3 |\n| 704 | $7,200 | 4 |\n| 702 | $12,500 | 5 |\n| 705 | $15,000 | 6 |\n\nA reviewer who tests these as the three largest payments is testing the three smallest, which is why a query that keeps only the first rows needs its `ORDER BY`, direction included, read as carefully as its `WHERE`.",
       "followups": [
         "How would I write this with LIMIT instead of TOP?",
         "What happens with TOP 3 and no ORDER BY?",
         "Does sorting ever change which rows a query returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-ISC-00956.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00956.mcq-steps.v1",
+      "id": "MCQ-ISC-00956.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check that the query runs.** `TOP` is SQL Server's way of keeping the first rows, so there is no error.\n2. **Note the sort direction.** `ORDER BY Amount` with no `DESC` sorts ascending, smallest first.\n3. **Sort the amounts.** $900, $2,600, $4,000, $7,200, $12,500, $15,000.\n4. **Keep the first three of the sorted result.** `TOP 3` takes $900, $2,600, and $4,000.\n5. **Add.** $900 + $2,600 + $4,000 = $7,500.\n\nThe answer is $7,500. On the exam, whenever a query keeps only the first rows, check the `ORDER BY` and its direction before anything else.",
+      "text": "1. **Does it run?** Yes. `TOP` is SQL Server's way of keeping the first rows, and the analyst is working in SQL Server.\n2. **What happens first.** The rows are sorted before `TOP` keeps any of them, so the order in which the table stores them does not matter.\n3. **Sort direction.** `ORDER BY Amount` names no direction, and the default is ascending, smallest first: $900, $2,600, $4,000, $7,200, $12,500, $15,000.\n4. **Rows kept.** The first three are payments 703, 706, and 701, the three smallest.\n5. **Total.** $900 + $2,600 + $4,000 = **$7,500**.\n\nThe most tempting slip is to read `TOP` as \"largest\", which gives $34,700. That is the total the analyst wanted, but it takes `ORDER BY Amount DESC`. Taking the first three rows as stored gives $17,400. No message warns the analyst, so a reviewer could test the three smallest payments and believe they were the largest.",
       "followups": [
-        "What would ORDER BY Amount DESC return?",
         "What would TOP 3 return with no ORDER BY?",
-        "How is TOP written in standard SQL?"
+        "How is TOP written in standard SQL?",
+        "What other SQL differences does SQL Server have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00956.mcq-explain-choices": 2,
+    "MCQ-ISC-00956.mcq-explain-choices": 3,
     "MCQ-ISC-00956.mcq-concept": 1,
-    "MCQ-ISC-00956.mcq-steps": 1
+    "MCQ-ISC-00956.mcq-steps": 2
   }
 }

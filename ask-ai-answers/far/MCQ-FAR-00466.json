@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00466.mcq-concept.v2",
+      "id": "MCQ-FAR-00466.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Giving away an asset is like selling it at fair value and paying out the cash. So, on the declaration date:\n\n1. **Remeasure the asset to fair value,** with the gain or loss in income.\n2. **Record the dividend at fair value:** debit retained earnings and credit Property Dividends Payable, a liability.\n\nDistribution later removes the asset and the liability. Kodiak has a $60,000 gain and a $200,000 dividend. See [Property Dividends](/far/equity/stockholders-equity#property-dividends).",
+      "text": "This question tests property dividends: dividends paid with noncash assets instead of cash.\n\nThe idea: giving away land is economically like selling it at fair value and paying the cash out as a dividend. So the company first recognizes the gain or loss it would have had on a sale, then records the dividend at what the stockholders actually receive, the asset's fair value.\n\nThe rule has two steps, both on the declaration date:\n\n1. **Remeasure the asset to fair value,** with the gain or loss recognized in income.\n2. **Record the dividend at fair value,** debiting retained earnings and crediting Property Dividends Payable, a liability.\n\nOn the distribution date, Property Dividends Payable is debited and the asset credited.\n\nFor Kodiak:\n\n| Step | Amount | Where it goes |\n|---|---:|---|\n| Write the land up: $200,000 - $140,000 | $60,000 | Gain in Year 2 income |\n| Record the dividend at fair value | $200,000 | Debit to retained earnings |\n\nRetained earnings falls by a net $140,000, the land's old carrying amount, once the gain closes into it. But the gain and the dividend are reported separately: the income statement shows $60,000 of gain, and the dividend is $200,000. That is why the answer is $60,000; $200,000. See [Property Dividends](/far/equity/stockholders-equity#property-dividends).",
       "followups": [
         "Why is the remeasurement gain reported in income?",
         "Is the property dividends payable a liability before distribution?",
         "How does a property dividend differ from a stock dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00466.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00466.mcq-explain-choices": 1,
-    "MCQ-FAR-00466.mcq-concept": 2,
+    "MCQ-FAR-00466.mcq-concept": 3,
     "MCQ-FAR-00466.mcq-steps": 1
   }
 }

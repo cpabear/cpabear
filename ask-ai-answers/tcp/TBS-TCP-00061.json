@@ -3,45 +3,45 @@
   "hash": "0740081cdb8a",
   "answers": [
     {
-      "id": "TBS-TCP-00061.tbs-concept.v2",
+      "id": "TBS-TCP-00061.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The deductions for tips, overtime, car loan interest, and seniors all reduce taxable income after AGI. A couple gets them whether they itemize or take the standard deduction.\n\n- **Tips.** Only voluntary tips in a listed tipped occupation, reported to the employer or on a tax form, qualify.\n- **Overtime.** Only the extra premium the Fair Labor Standards Act requires counts.\n- **Car loan interest.** The loan must be taken out after 2024, be secured by the vehicle, and buy a new, personal-use vehicle assembled in the United States.\n- **Senior.** Each spouse 65 or older gets $6,000.\n- **Phase-outs.** On a joint return, tips and overtime start to shrink at modified AGI of $300,000, car loan interest at $200,000, and the senior deduction at $150,000.\n\nHere, each item of pay and each loan must be tested before you apply the limits. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "text": "Congress created four deductions for 2025 through 2028, for tips, overtime, car loan interest, and older taxpayers. Each has a narrow definition and shrinks as income rises, so test every amount in two stages: does it qualify, and how much survives the phase-out?\n\n- **Tips.** They must be voluntary, earned in an occupation on Treasury's list, and reported on a form such as a W-2. The limit is $25,000 a return.\n- **Overtime.** Only the premium that the Fair Labor Standards Act requires counts, not the whole overtime check. The limit is $25,000 on a joint return.\n- **Car loan interest.** The loan must date from after 2024, be secured by the vehicle, and pay for a new personal-use vehicle with final assembly in the United States. The limit is $10,000.\n- **Senior deduction.** It is $6,000 for a person who is at least 65 at the end of the year.\n- **Phase-outs.** All use modified AGI, which here means AGI plus certain excluded foreign and possessions income. On a joint return, tips and overtime shrink above $300,000, by $100 for each $1,000. Car loan interest shrinks above $200,000, by $200 for each $1,000 or part of it. The senior deduction shrinks above $150,000, by 6% of the excess.\n- **Filing status.** Some of the four are lost when a married couple files separate returns, so check each one.\n\nTheir place on the return matters as well. AGI is the base for many other limits, so settle whether these deductions come before or after it, and how they relate to itemizing.\n\nFor the Vollbrechts, sort each type of pay and each loan before you turn to income. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
       "followups": [
-        "How does each of the four deductions phase out?",
-        "What is modified AGI for these deductions?",
-        "Which deductions can married people filing separately claim?"
+        "Are the limits on these deductions adjusted for inflation?",
+        "Which tipped businesses are shut out of the tips deduction?",
+        "What must the return show to claim each deduction?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00061.tbs-steps.v2",
+      "id": "TBS-TCP-00061.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **AGI and MAGI (B2, B3).** Add both box 1 wages from the pay summaries to the interest and dividends: $48,300 + $147,000 + $3,100 + $5,600 = $204,000. Municipal interest is excluded. They have no excluded foreign or possession income, so MAGI is also $204,000.\n2. **Tips (B4).** Only the $22,600 that diners chose to leave qualifies. The service charge is compulsory, so it is not a tip. The tips are under the $25,000 limit, and MAGI is under the $300,000 threshold, so nothing is lost.\n3. **Overtime (B5).** At time and a half, one-third of the overtime pay is the required premium: $36,000 ÷ 3 = $12,000. The holiday premium comes from the union contract, not the Act, so it does not qualify.\n4. **Car interest (B6).** Only the new pickup qualifies, because the SUV was used. The deduction falls by $200 for each $1,000 of MAGI over $200,000. MAGI is $4,000 over, so it falls by 4 × $200 = $800: $3,900 - $800 = $3,100.\n5. **Senior deduction (B7).** Only Fenella is 65 or older at year-end. Her $6,000 falls by 6% of MAGI over $150,000: 6% × ($204,000 - $150,000) = $3,240. That leaves $6,000 - $3,240 = $2,760.\n6. **Taxable income (B8).** The standard deduction, $32,200 + $1,650 = $33,850, beats $24,700 of itemized deductions. Subtract it and the four deductions: $204,000 - $33,850 - $22,600 - $12,000 - $3,100 - $2,760 = $129,690.\n7. **Both spouses 65 (second table, B2).** Each spouse's deduction is reduced separately, so the total is 2 × $2,760 = $5,520.\n8. **Separate returns (B3).** Choose \"Only the car loan interest deduction,\" because the other three require a joint return.\n9. **Effect on AGI (B4).** They reduce taxable income but not AGI, whether or not the couple itemizes.",
+      "text": "1. **AGI (first table, B2).** Add box 1 of both pay summaries to the taxable interest and the dividends: $48,300 + $147,000 + $3,100 + $5,600 = **$204,000**. Municipal interest is excluded, and the 401(k) deferrals have already been left out of box 1.\n2. **Modified AGI (B3).** The notes say that there is no foreign income, so it is also **$204,000**. Adding back the $2,800 of municipal interest is wrong, because these deductions do not call for it.\n3. **Tips (B4).** Only the **$22,600** that diners chose to leave qualifies. The banquet charge is on every bill, so it is wages, not a tip. The amount is under $25,000, and income is under $300,000.\n4. **Overtime (B5).** At 1.5 times the regular rate, the required extra half is one-third of the pay: $36,000 ÷ 3 = **$12,000**. Half of the pay, $18,000, would be too much. The holiday premium comes from the union contract, not from the Act.\n5. **Car loan interest (B6).** The pickup passes every test. The SUV fails because it was used when they bought it. Income is $4,000 over $200,000, so the reduction is 4 × $200 = $800: $3,900 - $800 = **$3,100**.\n6. **Senior deduction (B7).** Fenella is 66 at the end of 2026, and Benedikt is 63. The reduction is 6% × ($204,000 - $150,000) = $3,240: $6,000 - $3,240 = **$2,760**.\n7. **Taxable income (B8).** The standard deduction with Fenella's addition is $32,200 + $1,650 = $33,850, more than the $24,700 of itemized deductions. Subtract it and all four deductions: $204,000 - $33,850 - $22,600 - $12,000 - $3,100 - $2,760 = **$129,690**. Union dues are not deductible.\n8. **If Benedikt were also 65 (second table, B2).** Each spouse's $6,000 is reduced by the same $3,240: 2 × $2,760 = **$5,520**. Taking $3,240 only once, for $8,760, is not how the limit works.\n9. **Separate returns (B3).** Choose **only the car loan interest deduction**. The other three require a married couple to file jointly.\n10. **Effect on AGI (B4).** They reduce **taxable income but not AGI**, and they are allowed **whether or not the couple itemizes**. That is why step 7 takes them on top of the standard deduction.",
       "followups": [
-        "Are qualified tips still subject to social security tax?",
-        "Why is only one-third of the overtime pay deductible?",
-        "What is the most car loan interest anyone can deduct?"
+        "What if Benedikt had deferred $5,000 more to the 401(k)?",
+        "What if the couple's modified AGI had been $320,000?",
+        "What if Benedikt's overtime had been paid at double time?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00061.tbs-exhibits.v1",
+      "id": "TBS-TCP-00061.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Projected 2026 Pay Summaries.** Box 1 of each summary feeds AGI. For the tips row, check who decides whether each amount is paid. For the overtime row, check which extra pay federal law requires. Note the 401(k) line when deciding what box 1 already reflects.\n\n**Client Organizer Notes.** Birth dates drive the senior deduction. The investment list drives AGI. For each vehicle, check whether it was new, its assembly, its lien, and its use. The itemized total is for the taxable income row. The notes' last line matters for MAGI.\n\n**2026 Amounts.** These are for taxable income: compare the standard deduction, with any age additions, against the itemized total.",
+      "text": "**Projected 2026 Pay Summaries.** This is for AGI and for the tips and overtime rows.\n\n- **Box 1 totals.** Use them for AGI. Look at which lines are already added or subtracted in reaching them, so that nothing is counted twice.\n- **Fenella's lines.** For each kind of pay beyond hourly wages, ask whether the diner had a choice about paying it. The sentence on Treasury's list settles the occupation test.\n- **Benedikt's lines.** For each kind of extra pay, ask what requires it: the federal Act or the union contract. Then work out how much of the amount is the premium, rather than pay for the hours themselves.\n- **Union dues.** Decide whether an employee may still deduct a cost like this.\n\n**Client Organizer Notes.** This is for AGI, the car loan and senior rows, and the choice between itemizing and the standard deduction.\n\n- **Birth dates.** Work out each spouse's age on the last day of 2026.\n- **Investment income.** Decide which of the three amounts belong in AGI.\n- **The two vehicles.** Make the same list for each: when the loan was taken out, what secures it, whether the vehicle was new, and where it was assembled.\n- **Itemized deductions.** The $24,700 is after every limit, so it is ready to compare.\n- **The last line.** It tells you whether modified AGI differs from AGI.\n\n**2026 Amounts.** This is for the taxable income row.\n\n- **Standard deduction.** Start with the joint amount.\n- **The addition for age.** It applies to each spouse who qualifies, and it is separate from the senior deduction.\n- **What is not here.** The limits and phase-outs of the four deductions are fixed by law, so bring those from the chapter.",
       "followups": [
-        "What makes a tip qualified?",
-        "Which vehicle loans qualify for the interest deduction?",
-        "How does age affect the standard deduction?"
+        "Are qualified tips still subject to Social Security tax?",
+        "Can a self-employed worker deduct tips?",
+        "How could bunching gifts help a couple who rarely itemize?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00061.tbs-concept": 2,
-    "TBS-TCP-00061.tbs-steps": 2,
-    "TBS-TCP-00061.tbs-exhibits": 1
+    "TBS-TCP-00061.tbs-concept": 3,
+    "TBS-TCP-00061.tbs-steps": 3,
+    "TBS-TCP-00061.tbs-exhibits": 2
   }
 }

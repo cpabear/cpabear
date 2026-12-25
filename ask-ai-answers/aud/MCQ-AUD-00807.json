@@ -3,33 +3,33 @@
   "hash": "e3ce4c8ac2d6",
   "answers": [
     {
-      "id": "MCQ-AUD-00807.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00807.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the December, Year 1, sale recorded twice. The test is whether the condition existed at the balance sheet date.\n\n**A customer that was current at year-end goes bankrupt after a February fire.** A bankruptcy is often recognized because weak finances already existed. Here the customer was fine at year-end, and the fire caused the trouble. Disclose it, but do not adjust.\n\n**Equity securities lose 20% of their market value in February.** They stay at December 31 fair value. A later decline is a new condition, disclosed if material.\n\n**A December, Year 1, sale was recorded twice.** This is the answer. The error overstated year-end balances, so finding it is a recognized event. Kodiak corrects Year 1.\n\n**A customer sues over an injury from a product bought in January, Year 2.** The sale and injury came after year-end, so no claim existed on December 31. Disclose if material.",
+      "text": "The answer is the December, Year 1, sale that was recorded twice. Every subsequent event is sorted by one question: did the condition exist at the balance sheet date? Only the double-recorded sale passes that test.\n\n**A customer that was current at year-end goes bankrupt after a February fire.** A customer's bankruptcy is usually a recognized event, because the weak finances behind it were already there at year-end. Not here: the customer was current on December 31, and its trouble began with the fire in February. The condition arose after the balance sheet date, so Kodiak discloses the bankruptcy and does not adjust for it.\n\n**Equity securities lose 20% of their market value in February.** The securities are measured at their December 31 fair value. A later market decline is a new condition, not better evidence about the year-end price, so the year-end measurement stands and the decline is disclosed if material.\n\n**A December, Year 1, sale was recorded twice.** This is the answer. The error was already in the year-end balances, overstating Year 1 sales. Finding it in February is evidence about a condition that existed at the balance sheet date, so it is a recognized subsequent event, and Kodiak corrects its Year 1 statements.\n\n**A customer sues over an injury from a product bought in January, Year 2.** The sale and the injury both came after year-end, so no claim existed on December 31. A lawsuit about an event after the balance sheet date is a nonrecognized event: Kodiak discloses it if material but records nothing in Year 1.",
       "followups": [
         "When is a customer's bankruptcy a recognized event?",
         "Would discovering a year-end fraud also be adjusted?",
         "What must the note on a nonrecognized event say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00807.mcq-concept.v2",
+      "id": "MCQ-AUD-00807.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "ASC 855 sorts subsequent events with one question: did the condition exist at the balance sheet date?\n\n| | Recognized (Type 1) | Nonrecognized (Type 2) |\n|---|---|---|\n| Condition existed at year-end? | Yes | No, it arose afterward |\n| Treatment | Adjust the statements | Disclose if material; do not adjust |\n| Typical examples | Bankruptcy of a customer already in trouble, settlement of a lawsuit over a pre-year-end event, discovery of an error in year-end balances | Casualty loss, new stock or debt, business combination, market decline, lawsuit over a post-year-end event |\n\nAll four happen in February, but only the double-recorded December sale reaches back into Year 1: the year-end balances were already wrong. The fire, the market fall, and the injury are new conditions.\n\nSee [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events).",
+      "text": "This question tests the line between the two types of subsequent events. Events between the balance sheet date and the auditor's report date can tell us more about the past or bring something new. ASC 855 sorts them with one question: did the condition exist at the balance sheet date?\n\n| | Recognized (Type 1) | Nonrecognized (Type 2) |\n|---|---|---|\n| Condition existed at year-end? | Yes | No, it arose afterward |\n| Treatment | Adjust the statements | Disclose if material; do not adjust |\n| Typical examples | Bankruptcy of a customer already in trouble, settlement of a lawsuit over a pre-year-end event, discovery of an error in year-end balances | Casualty loss, new stock or debt, business combination, market decline, lawsuit over a post-year-end event |\n\nThe key is to look at the condition behind the event, not the date the event happens. Each of Kodiak's four events happens in February, but only one reaches back into Year 1. A sale recorded twice in December means the year-end balances were wrong on December 31, so its discovery is a recognized event. The customer was healthy at year-end and was ruined by a February fire, the market fell in February, and the injury happened in January, Year 2: all three are new conditions, disclosed if material.\n\nSo the double-recorded sale is the event that requires Kodiak to adjust its Year 1 statements. See [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events).",
       "followups": [
         "Why isn't the bankruptcy recognized in this question?",
         "How would a lawsuit over a December accident be treated?",
         "Through what date does Kodiak evaluate subsequent events?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00807.mcq-explain-choices": 2,
-    "MCQ-AUD-00807.mcq-concept": 2,
+    "MCQ-AUD-00807.mcq-explain-choices": 3,
+    "MCQ-AUD-00807.mcq-concept": 3,
     "MCQ-AUD-00807.mcq-remember": 1
   }
 }

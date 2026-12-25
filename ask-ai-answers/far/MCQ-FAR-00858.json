@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00858.mcq-steps.v1",
+      "id": "MCQ-FAR-00858.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute net sales.** $2,100,000 - $70,000 - $30,000 = $2,000,000.\n2. **Compute gross profit.** $2,000,000 - $1,300,000 = $700,000.\n3. **Divide by net sales.** $700,000 ÷ $2,000,000 = 35.0%.\n4. **Leave out operating expenses.** The $460,000 comes after gross profit, so it affects the net profit margin instead.\n5. **Check with the cost ratio.** $1,300,000 ÷ $2,000,000 = 65.0% of net sales went to cost of goods sold, and 100% - 65.0% = 35.0%.\n\nOn the exam, a margin is always a profit measure divided by net sales. A choice that divides by cost of goods sold or by gross sales is a trap.",
+      "text": "1. **Net sales.** Returns, allowances, and discounts are amounts Kodiak never gets to keep, so margins are measured on what is left: $2,100,000 - $70,000 - $30,000 = $2,000,000.\n2. **Gross profit.** Subtract only the cost of the goods sold: $2,000,000 - $1,300,000 = $700,000.\n3. **Gross profit margin.** $700,000 ÷ $2,000,000 = **35.0%**. Kodiak keeps 35 cents of each sales dollar to cover its other costs and profit.\n4. **Operating expenses.** The $460,000 stays out. It is deducted after gross profit, so it affects the operating and net profit margins.\n5. **Check.** Cost of goods sold took $1,300,000 ÷ $2,000,000 = 65.0% of net sales, and 100% - 65.0% = 35.0%.\n\nThe most common slip is to work from gross sales, $800,000 ÷ $2,100,000 = 38.1%. Another is to divide gross profit by cost of goods sold, which gives the markup on cost, 53.8%.",
       "followups": [
         "What if sales discounts were $130,000?",
-        "Why don't operating expenses affect gross profit?",
+        "What was Kodiak's operating margin for Year 2?",
         "How would a 10% price increase change the margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00858.mcq-explain-choices": 1,
     "MCQ-FAR-00858.mcq-concept": 1,
-    "MCQ-FAR-00858.mcq-steps": 1
+    "MCQ-FAR-00858.mcq-steps": 2
   }
 }

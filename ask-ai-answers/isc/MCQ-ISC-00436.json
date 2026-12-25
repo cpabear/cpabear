@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00436.mcq-concept.v2",
+      "id": "MCQ-ISC-00436.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Most social engineering uses a message or a conversation. **Baiting** uses an object: the attacker leaves infected media, such as USB drives, where people will find them. Curiosity, sharpened by a label like \"bonuses\", gets one plugged in, and the malware installs.\n\n| Attack | How it reaches the victim |\n|---|---|\n| Baiting | Infected media left where someone will find it |\n| Pretexting | A believable story to win trust and extract information |\n| Spear phishing | A targeted email using personal details |\n| Tailgating (a physical attack) | Following an authorized person through a secured door |\n\nThe clerk plugged in a drive found in the parking lot, and no one had contacted her, so it is baiting.\n\nDefenses: train employees never to plug in found media, and block unknown USB storage devices.\n\nSee [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
+      "text": "This question tests baiting, the social engineering attack that uses an object instead of a message or a conversation.\n\nSocial engineering manipulates people rather than exploiting technology. Most forms reach the victim through a message or a conversation: phishing and its relatives by email, vishing by phone, smishing by text, pretexting through an invented story. Baiting is the physical one. The attacker leaves infected media, such as USB drives, where people will find it, and relies on curiosity, often sharpened by a label like \"bonuses\" or \"layoffs\", to get it plugged in. Once it is, the malware installs itself.\n\n| Attack | How it reaches the victim |\n|---|---|\n| Baiting | Infected media left where someone will find it |\n| Pretexting | A believable story to win trust and extract information |\n| Spear phishing | A targeted email using personal details |\n| Tailgating (a physical attack) | Following an authorized person through a secured door |\n\nAt Grizzly, several USB drives labeled \"Executive Bonuses - Confidential\" were left in the parking lot. A clerk picked one up, plugged it into her computer, and gave an outside attacker remote access. No one contacted her and no one entered the building, so it is not pretexting, spear phishing, or tailgating. It is baiting.\n\nBecause the attack works on curiosity, the defenses are training employees never to plug in found media, backed by technical controls that block unknown USB storage devices. See [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
       "followups": [
         "Why do baiting attacks use labels like \"bonuses\"?",
         "What physical attacks exploit an organization's premises?",
         "How does security awareness training address baiting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00436.mcq-explain-choices": 1,
-    "MCQ-ISC-00436.mcq-concept": 2,
+    "MCQ-ISC-00436.mcq-concept": 3,
     "MCQ-ISC-00436.mcq-remember": 1
   }
 }

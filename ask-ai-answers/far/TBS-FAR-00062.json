@@ -3,45 +3,45 @@
   "hash": "bd9257019b09",
   "answers": [
     {
-      "id": "TBS-FAR-00062.tbs-concept.v1",
+      "id": "TBS-FAR-00062.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A government picks a fund by the source of the money, what it may be used for, and whom it belongs to. The fund's category then sets how it is measured.\n\n- **Governmental funds.** General, special revenue, capital projects, debt service and permanent funds use current financial resources and modified accrual.\n- **Proprietary funds.** Enterprise and internal service funds use economic resources and accrual. Law that requires fees to recover full costs, including capital costs, requires an enterprise fund.\n- **Fiduciary funds.** Trust and custodial funds hold resources for others, and also use economic resources and accrual.\n\nFor each Larrabee activity, look for restrictions, charges to users, trust terms and any county obligation. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "text": "Each activity needs two decisions, and the second follows from the first. The source of the money, its limits, and its owner decide the fund. The fund's category then decides the measurement focus and basis of accounting.\n\n- **General fund first.** It reports everything that no law, contract, or standard sends to another fund. A government keeps the number of other funds to the minimum it needs.\n- **Governmental funds.** Besides the general fund, these are special revenue (revenue restricted or committed to a purpose other than debt service or capital projects), capital projects, debt service, and permanent funds (only the earnings may be spent, on the government's own programs). They show what is available to spend, so they use current financial resources and modified accrual.\n- **Proprietary funds.** They charge users for a service. An internal service fund bills other departments for its cost. An enterprise fund bills the public, and is required when law makes fees recover costs, including capital costs. They show whether charges cover the full cost, so they use economic resources and accrual.\n- **Fiduciary funds.** They hold resources for others. If a trust makes contributions irrevocable, dedicates the assets to the beneficiaries, and protects them from creditors, a trust fund is used, and if not, a custodial fund. These also use economic resources and accrual.\n- **Special assessment debt.** If the government is obligated in some manner, it reports the debt service as its own. If it is not obligated at all, it only passes money from the owners to the bondholders.\n\nFor Larrabee County, check who pays for each activity, whether anyone is billed, whose money it is, and what the county has promised. See [The Three Fund Categories](/far/specialized-reporting/governmental-accounting#the-three-fund-categories).",
       "followups": [
-        "What is modified accrual accounting?",
-        "When is an internal service fund used?",
-        "How does a permanent fund differ from a private-purpose trust?"
+        "When is revenue available under modified accrual?",
+        "What if a donor lets the government spend the principal?",
+        "Which activities are reported as business-type activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00062.tbs-steps.v1",
+      "id": "TBS-FAR-00062.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **911 dispatch (B2).** The state surcharge is restricted to dispatch and supplies about 85% of the center's resources, so the county reports it in a Special revenue fund.\n2. **Justice center (B3).** Bonds and a grant restricted to construction go in a Capital projects fund.\n3. **Cedar Run (B4).** The county must advance money if assessments are delinquent, so it is obligated. Use a Debt service fund.\n4. **IT department (B5).** The department charges other departments nothing, so it is not an internal service fund. The property tax pays for it, and nothing requires a separate fund. Use the General fund.\n5. **Landfill (B6).** State law requires fees to recover full costs, including depreciation, so use an Enterprise fund.\n6. **Selwyn bequest (B7).** The will keeps the principal intact and lets only income maintain the county's own park. A gift like that goes in a Permanent fund.\n7. **Court fines (B8).** The money belongs to the state and no trust covers it, so use a Custodial fund.\n8. **Pension plan (B9).** The county administers a plan held in a qualifying trust, so use a Pension trust fund.\n9. **Governmental funds (C2, C3, C4, C5, C7).** The special revenue, capital projects, debt service, general and permanent funds all use Current financial resources; modified accrual.\n10. **Proprietary and fiduciary funds (C6, C8, C9).** The landfill, court fines and pension funds use Economic resources; accrual.",
+      "text": "1. **911 dispatch (B2).** The memo says the surcharge supplies about 85% of the center's resources, and excerpt 1 limits it to running and equipping dispatch centers. Restricted revenue that supports most of an activity goes in a **Special revenue fund**. The rest comes in as a transfer from the general fund.\n2. **Juvenile justice center (B3).** Bonds of $12,000,000 and a $3,000,000 grant pay to build a general facility: **Capital projects fund**. The row asks only about construction, not about repaying the bonds.\n3. **Cedar Run assessments (B4).** Excerpt 3 makes the county advance its own money if owners fall behind, so it is obligated in some manner for the bonds. Use a **Debt service fund**. A custodial fund is tempting because the owners pay, but it is only for a government with no obligation at all.\n4. **Information technology (B5).** An internal service fund bills other departments for its cost. This department bills no one, the general tax levy pays for it, and nothing requires a separate fund, so it stays in the **General fund**. Its 42 employees do not matter.\n5. **Landfill (B6).** The public pays a fee, and excerpt 2 requires fees to recover full cost, including depreciation. A law that makes fees recover capital costs requires an **Enterprise fund**.\n6. **Selwyn bequest (B7).** Excerpt 4 keeps the principal intact and spends the income on the county's own park: **Permanent fund**. A private-purpose trust fund holds resources for others, and a gift to the county is the county's own.\n7. **Court fines (B8).** The money belongs to the state, the clerk only remits it, and no trust covers it: **Custodial fund**. It is never county revenue.\n8. **Deputies' pension plan (B9).** The county administers the plan. Under excerpt 5, contributions are irrevocable, and the assets are dedicated to benefits and protected from creditors. Use a **Pension trust fund**.\n9. **Governmental funds (C2, C3, C4, C5, and C7).** The special revenue, capital projects, debt service, general, and permanent funds are all governmental. Choose **Current financial resources; modified accrual** for each. The permanent fund is easy to miss, because it holds an endowment.\n10. **Proprietary and fiduciary funds (C6, C8, and C9).** The enterprise fund is proprietary, and the custodial and pension trust funds are fiduciary. Choose **Economic resources; accrual** for each. The choice \"No measurement focus; accrual\" fits only the agency funds of earlier rules, not the custodial fund for court fines.",
       "followups": [
-        "What if the county had no obligation on Cedar Run?",
-        "Why are the court fines not county revenue?",
-        "Where does the new justice center appear as an asset?"
+        "What if the IT department began billing departments at cost?",
+        "Which fund would repay the justice center bonds?",
+        "Are the pension plan's assets in the government-wide statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00062.tbs-exhibits.v1",
+      "id": "TBS-FAR-00062.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Finance Director.** Its eight numbered activities match the rows of the table. For each one, note where the money comes from, how much of it is restricted, and whether anyone is charged. For items 4 and 7, the way the activity is financed or held decides the fund. You can skip the county's budget total and bond rating.\n\n**Document Excerpts.** Excerpt 1 is about the surcharge, for the dispatch row. Excerpt 2 sets how landfill fees must be fixed. Excerpt 3 tells you what the county must do if Cedar Run owners fall behind. Excerpt 4 separates the bequest's principal from its income and names the use. Excerpt 5 gives the pension trust's terms. Check each against the fund types you are considering.",
+      "text": "**Memo from Finance Director.** Its eight numbered items are the eight rows, in order.\n\n- **Items 1 and 2.** Note where the money comes from, how much of it is restricted, and what it may be spent on. Item 2 asks about building the center, not about repaying the bonds.\n- **Item 3.** The property owners repay these bonds, but read excerpt 3 before you decide what part the county plays.\n- **Item 4.** Read how the department is paid for and whether it bills anyone. The number of employees changes no answer.\n- **Item 5.** Note who pays the tipping fee, then go to excerpt 2.\n- **Items 6 and 8.** These only point you to excerpts 4 and 5.\n- **Item 7.** Ask whose money the clerk collects, and weigh the sentence about a trust agreement.\n- **The last paragraph.** The general fund budget and the bond rating change no answer.\n\n**Document Excerpts.** These hold the legal terms that decide five of the rows.\n\n- **Excerpt 1.** Find the purpose allowed for the surcharge and who set the limit.\n- **Excerpt 2.** List the costs that the fees must recover, and look for capital costs among them.\n- **Excerpt 3.** Find what the county must do if owners do not pay, and decide what that says about its obligation.\n- **Excerpt 4.** Separate the part of the gift that can never be spent from the part that can, and note whose park it is.\n- **Excerpt 5.** Three terms count: whether contributions can be taken back, what the assets may be used for, and whose creditors are kept away from them.\n\nNeither exhibit states the measurement focus or the basis of accounting. Once you have named the fund, its category gives you the answer for the last column.",
       "followups": [
-        "What are the three categories of government funds?",
-        "What makes a government obligated for special assessment debt?",
-        "What features must a pension trust have?"
+        "What does current financial resources mean?",
+        "When is a special assessment bond not a county liability?",
+        "How does a permanent fund differ from a private-purpose trust fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00062.tbs-concept": 1,
-    "TBS-FAR-00062.tbs-steps": 1,
-    "TBS-FAR-00062.tbs-exhibits": 1
+    "TBS-FAR-00062.tbs-concept": 2,
+    "TBS-FAR-00062.tbs-steps": 2,
+    "TBS-FAR-00062.tbs-exhibits": 2
   }
 }

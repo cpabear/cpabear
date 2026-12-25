@@ -3,45 +3,45 @@
   "hash": "f2430f35465a",
   "answers": [
     {
-      "id": "MCQ-TCP-01168.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01168.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $40,000. Section 1244 gives ordinary loss, up to $50,000 for a single filer, only on stock issued for money or property, not services.\n\n**$0.** This disqualifies every share. Each block is tested separately, and the 400 cash shares qualify.\n\n**$40,000.** This is the answer. The cash shares become worthless, a $40,000 loss within the $50,000 limit.\n\n**$50,000.** This adds the services shares' $25,000 loss and caps the total. Those shares never qualified.\n\n**$65,000.** This makes the whole loss ordinary. The services shares do not qualify, and the ordinary limit is $50,000.",
+      "text": "The answer is $40,000. Section 1244 makes a loss on small business stock ordinary, up to $50,000 a year for a single filer, but only for stock issued for money or property, not for services.\n\n**$0.** This disqualifies all of Alex's shares because some were issued for services. Each block is tested on its own terms. The 400 shares Alex bought for $40,000 in cash were issued for money, directly to Alex, by a domestic corporation with $600,000 of capitalization, so they qualify.\n\n**$40,000.** This is the answer. The cash shares produce a $40,000 loss when they become worthless, which is treated as a sale on December 31, 2027. That loss is within the $50,000 single limit, so all of it is ordinary.\n\n**$50,000.** This treats both blocks as §1244 stock, adds the $25,000 loss on the services shares to get $65,000, and caps the total at the single limit. The services shares never qualified, so only the $40,000 loss counts, and it is under the cap.\n\n**$65,000.** This treats the whole loss as ordinary with no limit. It makes two mistakes: the services shares do not qualify, and even a qualifying loss is ordinary only up to $50,000 a year for a single filer, with the rest treated as a capital loss.\n\nThe $25,000 loss on the services shares, whose basis is the $25,000 Alex reported as income, is a long-term capital loss. It offsets capital gains first, then up to $3,000 of ordinary income, with the rest carried forward.",
       "followups": [
         "What if Alex filed a joint return?",
         "Would shares bought from another shareholder qualify?",
         "What if Sloth's capitalization had been $1,500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01168.mcq-concept.v3",
+      "id": "MCQ-TCP-01168.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A loss on stock is normally a capital loss, usable against capital gains plus $3,000 of ordinary income. Section 1244 makes it ordinary, up to **$50,000** a year (**$100,000** on a joint return). Any excess is capital.\n\nThe issuer must be a domestic C or S corporation that had received no more than $1,000,000 for its stock. The stock must be issued for money or property, **not services**, to an individual or partnership that got it directly from the company. The company must meet an active business test.\n\nOnly Alex's cash shares pass, so the $25,000 loss on the services shares is a long-term capital loss. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3).",
+      "text": "The question tests §1244, which softens the blow when a small corporation fails. Normally a loss on stock is a capital loss, usable only against capital gains plus $3,000 a year of ordinary income. Section 1244 turns it into an ordinary loss, up to an annual limit, so it can offset salary and other income right away.\n\nThe rule has several requirements. The issuer must be a domestic corporation, C or S, whose total money and property received for stock did not exceed $1,000,000 when the stock was issued. The stock must be issued for money or property, not services. Only an individual (or a partnership) who acquired the stock directly from the corporation qualifies, and the corporation must pass the active business test. The ordinary loss is capped at $50,000 a year ($100,000 on a joint return), and any loss above the cap is capital.\n\nApplied to Alex: the 400 shares bought for $40,000 in cash meet every requirement. When Sloth's stock becomes worthless, it is treated as sold on the last day of 2027, so Alex has a $40,000 ordinary loss, within the $50,000 single limit. The 250 shares received for consulting services fail the consideration test, so the $25,000 loss on them is a long-term capital loss.\n\nSee [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3) for §1244 stock.",
       "followups": [
         "How is the $25,000 capital loss deducted?",
         "Can an S corporation issue §1244 stock?",
         "Why does a later buyer of the shares not qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01168.mcq-steps.v3",
+      "id": "MCQ-TCP-01168.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Split the shares.** 400 bought for $40,000 cash; 250 received for services, with a $25,000 basis.\n2. **Test the cash shares.** They meet every §1244 requirement.\n3. **Test the services shares.** Services do not qualify.\n4. **Measure the losses.** Both are worthless on December 31, 2027: $40,000 and $25,000.\n5. **Apply the limit.** $40,000 is within $50,000, so it is all **ordinary**. The $25,000 is a long-term capital loss.",
+      "text": "1. **Split the shares by what was paid for them.** 400 shares for $40,000 in cash; 250 shares for services, with a $25,000 basis (the income Alex reported).\n2. **Test the cash shares.** Domestic corporation, $600,000 of capitalization (not over $1,000,000), issued directly to Alex for money, active business: §1244 stock.\n3. **Test the services shares.** Issued for services, so not §1244 stock.\n4. **Measure the losses.** Worthless stock is treated as sold for $0 on December 31, 2027. Cash shares: $0 - $40,000 = ($40,000). Services shares: $0 - $25,000 = ($25,000).\n5. **Apply the limit.** The single limit is $50,000, and the $40,000 loss is within it, so all $40,000 is ordinary.\n6. **The rest.** The $25,000 loss is a long-term capital loss.\n\nThe answer is $40,000. On the exam, check how and from whom each block of stock was acquired before applying the dollar limit.",
       "followups": [
         "What if the cash shares had cost $70,000?",
         "How much of the capital loss can Alex deduct in 2027?",
         "Is the $50,000 limit applied each year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01168.mcq-explain-choices": 3,
-    "MCQ-TCP-01168.mcq-concept": 3,
-    "MCQ-TCP-01168.mcq-steps": 3
+    "MCQ-TCP-01168.mcq-explain-choices": 4,
+    "MCQ-TCP-01168.mcq-concept": 4,
+    "MCQ-TCP-01168.mcq-steps": 4
   }
 }

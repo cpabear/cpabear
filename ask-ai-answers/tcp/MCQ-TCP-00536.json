@@ -3,28 +3,28 @@
   "hash": "c68d4d5db2d3",
   "answers": [
     {
-      "id": "MCQ-TCP-00536.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00536.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $480,000. Electing out leaves $700,000 - $100,000 = $600,000 before the NOL, and a post-2017 NOL can offset 80% of it.\n\n**$160,000.** This keeps bonus depreciation: $700,000 - $500,000 = $200,000, and 80% of that is $160,000.\n\n**$480,000.** This is the answer. The $100,000 MACRS deduction replaces the $500,000 bonus, and 80% × $600,000 = $480,000, within the $900,000 carryforward.\n\n**$560,000.** This is 80% × $700,000, forgetting that the $100,000 of MACRS comes off first.\n\n**$600,000.** This lets the NOL wipe out all the income. A 2023 NOL is capped at 80%.",
+      "text": "The answer is $480,000. Electing out of bonus depreciation leaves $700,000 - $100,000 = $600,000 of taxable income before the NOL, and an NOL that arose after 2017 can offset 80% of it: 80% × $600,000 = $480,000.\n\n**$160,000.** This is the NOL deduction if Kodiak keeps bonus depreciation. The full $500,000 is deducted in 2026, leaving $700,000 - $500,000 = $200,000, and 80% × $200,000 = $160,000. The question asks about electing out, which leaves more income for the NOL to absorb.\n\n**$480,000.** This is the answer. Electing out does not remove depreciation for 2026; it replaces the $500,000 bonus deduction with the $100,000 regular MACRS deduction. Taxable income before the NOL is $600,000, and the 80% limit allows $480,000, well within the $900,000 carryforward.\n\n**$560,000.** This takes 80% of the $700,000 figure, which is before any depreciation on the equipment: 80% × $700,000 = $560,000. Electing out of bonus depreciation still leaves the $100,000 of MACRS depreciation, which comes off first.\n\n**$600,000.** This lets the NOL wipe out all $600,000 of income. Kodiak's NOL arose in 2023, after 2017, so it can offset at most 80% of taxable income, and $120,000 stays taxable.\n\nThe trade-off: Kodiak pays tax on $120,000 instead of $40,000 in 2026, but it uses $320,000 more of the NOL now and keeps $400,000 of depreciation on the equipment for later years.",
       "followups": [
         "How much NOL carries to 2027 after electing out?",
         "Why would Kodiak want to pay tax on more income now?",
         "Can Kodiak elect out for only some classes of property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00536.mcq-concept.v2",
+      "id": "MCQ-TCP-00536.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A post-2017 NOL can offset only 80% of taxable income before the NOL deduction. A large deduction such as 100% bonus depreciation shrinks that income, so less NOL can be used.\n\nA corporation can elect out of bonus depreciation, class by class, and take regular MACRS. The rest of the equipment's cost is deducted in later years, while more NOL is used now.\n\nHere electing out raises income before the NOL from $200,000 to $600,000, so the 80% cap rises with it. See [Net Operating Losses](/tcp/entity-tax-planning/tax-planning-for-c-corporations#net-operating-losses).",
+      "text": "This question tests how a corporation gets more out of an NOL by managing its other deductions. An NOL is worth the tax it saves, the deduction times 21%. Because an NOL that arose after 2017 can offset only 80% of taxable income, a large deduction such as 100% bonus depreciation shrinks the income the NOL can absorb that year. The unused NOL just waits, when the depreciation could have waited instead.\n\nThe rules:\n\n1. The deduction for a post-2017 NOL is limited to 80% of taxable income before the NOL deduction.\n2. Bonus depreciation is 100%, but a corporation can elect out, class by class, and take regular MACRS instead.\n\n| Kodiak's 2026 | Bonus taken | Elect out |\n|---|---:|---:|\n| Income before depreciation on the equipment | $700,000 | $700,000 |\n| Depreciation on the equipment | (500,000) | (100,000) |\n| Taxable income before the NOL | $200,000 | $600,000 |\n| NOL deduction (80%) | 160,000 | 480,000 |\n| Taxable income | $40,000 | $120,000 |\n| NOL carried forward | 740,000 | 420,000 |\n\nElecting out uses $320,000 more of the NOL now and saves $400,000 of depreciation for later years, when it can shelter income the NOL no longer reaches. With the election, the NOL deduction is $480,000. See [Net Operating Losses](/tcp/entity-tax-planning/tax-planning-for-c-corporations#net-operating-losses).",
       "followups": [
         "How much tax does the $480,000 deduction save?",
         "What other planning helps use an NOL sooner?",
         "Does electing out cost Kodiak anything in 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00536.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00536.mcq-explain-choices": 2,
-    "MCQ-TCP-00536.mcq-concept": 2,
+    "MCQ-TCP-00536.mcq-explain-choices": 3,
+    "MCQ-TCP-00536.mcq-concept": 3,
     "MCQ-TCP-00536.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "d619a32752c1",
   "answers": [
     {
-      "id": "MCQ-TCP-00840.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00840.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,900. A personal casualty loss is deductible only if it comes from a declared disaster, after a $100 floor per casualty and then a reduction of 10% of AGI.\n\n**$6,900.** This is the answer. The flood loss is the $25,000 drop in value (under the $200,000 basis) minus $10,000 of insurance: $15,000. Subtract the $100 floor and 10% of AGI, $8,000, to get $6,900.\n\n**$7,000.** This leaves out the $100 floor: $15,000 - $8,000 = $7,000.\n\n**$9,800.** This adds the car accident. After each $100 floor, the flood is $14,900 and the car is $2,900, less $8,000 of AGI reduction. The accident was not a declared disaster, so it can only offset casualty gains, and Alex has none.\n\n**$14,900.** This stops after the $100 floor: $15,000 - $100 = $14,900. The $8,000, which is 10% of AGI, must also come off.",
+      "text": "The answer is $6,900. A personal casualty loss is deductible only if it comes from a declared disaster, and then only after a $100 floor per casualty and a reduction of 10% of AGI.\n\n**$6,900.** This is the answer. The flood loss is the $25,000 drop in value (less than the $200,000 basis) minus the $10,000 insurance payment: $15,000. Subtract the $100 floor to get $14,900, then 10% of AGI, $8,000, to get $6,900.\n\n**$7,000.** This leaves out the $100 floor: $15,000 - $8,000 = $7,000. The floor comes off each casualty loss before the 10% of AGI reduction.\n\n**$9,800.** This also counts the car accident: ($15,000 - $100) + ($3,000 - $100) - $8,000 = $9,800. The accident was not part of a declared disaster, and a loss outside a disaster is deductible only against casualty gains. Alex has none, so the car loss is not deductible.\n\n**$14,900.** This subtracts the $100 floor but stops there. The loss is deductible only to the extent it exceeds 10% of AGI, so $8,000 more comes off.\n\n| Step | Amount |\n|---|---|\n| Decline in value | $25,000 |\n| Less insurance | (10,000) |\n| Loss | 15,000 |\n| Less $100 floor | (100) |\n| Less 10% of $80,000 AGI | (8,000) |\n| Deduction | $6,900 |\n\nStarting in 2026, losses from state-declared disasters qualify too, under the same floors.",
       "followups": [
         "Would a state-declared disaster loss be deductible in 2026?",
         "What if insurance had paid the full $25,000?",
         "Is the casualty loss an itemized deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00840.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00840.mcq-steps.v1",
+      "id": "MCQ-TCP-00840.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the flood loss.** The decline in value, $25,000, is less than the $200,000 basis, so use $25,000. Subtract insurance: $25,000 - $10,000 = $15,000.\n2. **Subtract the $100 floor.** $15,000 - $100 = $14,900.\n3. **Compute 10% of AGI.** 10% × $80,000 = $8,000.\n4. **Subtract it.** $14,900 - $8,000 = $6,900.\n5. **Screen out the car loss.** It was not from a declared disaster, and Alex has no casualty gains, so it is not deductible.\n\nAlex deducts $6,900. On the exam, first ask whether each loss came from a declared disaster, then apply the $100 and 10% floors in that order.",
+      "text": "1. **Which losses count.** With no casualty gains, a personal casualty loss is deductible only if it comes from a declared disaster. The flood qualifies. The car accident does not, so its $3,000 stays out.\n2. **Size of the flood loss.** Use the lesser of the decline in value, $25,000, and the home's basis, $200,000: $25,000.\n3. **Insurance.** Only the part Alex bears is a loss: $25,000 - $10,000 = $15,000.\n4. **$100 floor.** It applies to each casualty: $15,000 - $100 = $14,900.\n5. **10% of AGI.** Only the loss above this amount is deductible: $80,000 × 10% = $8,000.\n6. **Deduction.** $14,900 - $8,000 = **$6,900**.\n\nThe most common slip is to stop after the $100 floor, which gives $14,900. Deducting the car loss too adds $3,000 - $100 = $2,900 and gives $9,800. Forgetting the $100 floor gives $7,000.",
       "followups": [
         "What if Alex's AGI were $150,000?",
         "How would a casualty gain change the car loss?",
         "What if the home's basis were only $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00840.mcq-explain-choices": 2,
+    "MCQ-TCP-00840.mcq-explain-choices": 3,
     "MCQ-TCP-00840.mcq-concept": 1,
-    "MCQ-TCP-00840.mcq-steps": 1
+    "MCQ-TCP-00840.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01366.mcq-steps.v1",
+      "id": "MCQ-FAR-01366.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each expense by what it was for.**\n   - Veterinary and kennel staff: program services.\n   - Executive director: management and general.\n   - Bookkeeping and payroll: management and general.\n   - Donor lists and gift requests: fundraising.\n   - Adoption flyers with no donation request: program services.\n   - Office insurance: management and general.\n2. **Add the management and general items.** $90,000 + $25,000 + $15,000 = $130,000.\n3. **Check the total.** Program services $308,000 + management and general $130,000 + fundraising $12,000 = $450,000, which equals all six expenses.\n\nManagement and general expense is $130,000. On the exam, classify every line before adding, and make the three functions add up to total expenses.",
+      "text": "1. **Program services.** These carry out the mission, caring for animals and finding them homes. The veterinary and kennel staff belong here, and so do the adoption flyers, because they ask for no donations: $300,000 + $8,000 = $308,000.\n2. **Fundraising.** Donor lists and mailed requests for gifts exist to raise money: $12,000.\n3. **Management and general.** This is what it costs to run the organization as a whole, whatever its programs. The executive director, the bookkeeping and payroll, and the office insurance belong here: $90,000 + $25,000 + $15,000 = **$130,000**.\n4. **Check.** The three functions should cover every expense: $308,000 + $12,000 + $130,000 = $450,000, the total of the table.\n\nThe most common slip is to put every cost that is not animal care in management and general. Adding the donor lists and gift requests gives $142,000, and adding the flyers gives $138,000. Moving the executive director to program services gives $40,000.",
       "followups": [
-        "What is Bear Haven's fundraising expense here?",
+        "What are Bear Haven's total supporting services?",
         "Would a donation request change the flyers' classification?",
         "Where does the natural classification of these expenses appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01366.mcq-explain-choices": 1,
     "MCQ-FAR-01366.mcq-concept": 1,
-    "MCQ-FAR-01366.mcq-steps": 1
+    "MCQ-FAR-01366.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "d62ca2fed620",
   "answers": [
     {
-      "id": "MCQ-BAR-00551.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00551.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. For nonqualified options, the deferred tax asset is the compensation cost to date × the tax rate, and the share price does not adjust it. Total cost is 6,000 × $10 = $60,000. Two of three years have passed, so cost to date is $60,000 × 2/3 = $40,000, and the asset is $40,000 × 25% = $10,000.\n\n**$10,000.** This is the answer: two years of cost, times the 25% rate.\n\n**$15,000.** This uses the full cost: $60,000 × 25% = $15,000. Only two of the three years of cost have been recognized.\n\n**$18,000.** This uses current intrinsic value, ($38 - $20) × 6,000 = $108,000, taking two-thirds and then 25%. The asset follows cost, not share price.\n\n**$27,000.** This applies 25% to the whole $108,000 possible deduction. Any extra benefit is recognized only at exercise.",
+      "text": "The answer is $10,000. For nonqualified options, the deferred tax asset equals the compensation cost recognized so far times the tax rate, and it is not adjusted for changes in the share price. Cost recognized through Year 2 is 6,000 × $10 × 2/3 = $40,000, and $40,000 × 25% = $10,000.\n\n**$10,000.** This is the answer: two of the three years of cost, $20,000 a year, times 25%.\n\n**$15,000.** This applies the rate to the full $60,000 grant-date fair value (6,000 × $10): $60,000 × 25% = $15,000. The deferred tax asset builds up as the cost is recognized, and only two years of cost have been recognized by December 31, Year 2.\n\n**$18,000.** This measures the asset from the options' current intrinsic value: ($38 - $20) × 6,000 = $108,000, × 2/3 = $72,000, × 25% = $18,000. The deferred tax asset is based on the cost recognized, not on the share price.\n\n**$27,000.** This applies the rate to the whole $108,000 deduction Panda would get if the options were exercised today: $108,000 × 25% = $27,000. That deduction may never happen at that amount, and its extra benefit is recognized only at exercise, as an excess tax benefit in income tax expense.\n\nThe $38 share price is there to distract. It hints at a large future deduction, but the deferred tax asset ignores it until the options are exercised.",
       "followups": [
         "What happens if the options expire unexercised?",
         "Would incentive stock options create a deferred tax asset?",
         "How is the excess benefit recorded at exercise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00551.mcq-concept.v2",
+      "id": "MCQ-BAR-00551.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Books and tax differ on timing. Panda expenses the option over vesting, but a nonqualified option is deducted only at exercise, at its intrinsic value. So the expense creates a deductible temporary difference and a deferred tax asset.\n\n- The asset is cost recognized × tax rate. Share price changes do not adjust it.\n- At settlement, any excess tax benefit lowers income tax expense, and any shortfall raises it. Neither goes to APIC.\n- Incentive stock options ordinarily give no deduction, so no deferred tax asset.\n\nSo the $38 price has no tax accounting effect until exercise. See [Income Tax Effects](/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects).",
+      "text": "This question tests the income tax effects of a share-based award while it vests.\n\nThe idea: the books and the tax return disagree on timing and amount. Panda recognizes compensation cost over the vesting period, but for a nonqualified option it deducts the option's intrinsic value only when the employee exercises it. Because the award ordinarily produces a deduction later, the cost recognized now is a deductible temporary difference, and Panda records a deferred tax asset as it goes.\n\nThe rule:\n\n- Deferred tax asset = compensation cost recognized × tax rate.\n- It is **not** adjusted for later changes in the share price.\n- At settlement, the actual deduction is compared with the cost recognized. Any excess tax benefit reduces income tax expense; any shortfall increases it. Neither goes to APIC.\n- Incentive stock options ordinarily produce no deduction, so no deferred tax asset is recognized for them.\n\nFor Panda, cost is 6,000 × $10 = $60,000, or $20,000 a year, and each year's entry is:\n\n```journal\nDec 31, Year 1\nDr. Deferred Tax Asset[a] 5,000\nCr. Income Tax Benefit[cx] 5,000\n```\n\nAfter two years, the asset is $40,000 × 25% = $10,000. The $38 share price suggests the eventual deduction will be larger, but that effect waits for exercise. See [Income Tax Effects](/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects).",
       "followups": [
         "What if the share price fell below $20 instead?",
         "When is the deduction measured for an RSU?",
         "Why isn't the excess benefit credited to APIC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00551.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00551.mcq-explain-choices": 2,
-    "MCQ-BAR-00551.mcq-concept": 2,
+    "MCQ-BAR-00551.mcq-explain-choices": 3,
+    "MCQ-BAR-00551.mcq-concept": 3,
     "MCQ-BAR-00551.mcq-steps": 1
   }
 }

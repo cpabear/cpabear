@@ -3,45 +3,45 @@
   "hash": "301806a3bbe3",
   "answers": [
     {
-      "id": "MCQ-TCP-00390.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00390.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. Pat's §743(b) adjustment is outside basis less the share of inside basis, with liabilities in both.\n\n**($10,000).** This leaves Pat's $30,000 share of liabilities out of outside basis, which is $90,000 + $30,000 = $120,000.\n\n**$20,000.** This is the answer. Pat's share of inside basis is 25% × $400,000 = $100,000, so the adjustment is $120,000 - $100,000 = $20,000.\n\n**$50,000.** This nets the liabilities out of inside basis but not outside basis. Liabilities must be on both sides or neither.\n\n**$80,000.** This is Kodiak's whole built-in gain. Pat bought 25%, so Pat gets only that share of it.",
+      "text": "The answer is $20,000. Pat's §743(b) adjustment is his outside basis less his share of inside basis, and both sides must include the liabilities: $120,000 - $100,000.\n\n**($10,000).** This leaves Pat's $30,000 share of the liabilities out of his outside basis: $90,000 - $100,000 = ($10,000). A buyer's outside basis is the price paid plus the share of partnership liabilities he takes on, $90,000 + $30,000 = $120,000.\n\n**$20,000.** This is the answer. Pat's outside basis is $90,000 + $30,000 = $120,000. His share of Kodiak's inside basis is 25% × $400,000 = $100,000. The adjustment is $120,000 - $100,000 = $20,000, which equals his 25% share of the $480,000 - $400,000 = $80,000 by which the assets' FMV exceeds their basis.\n\n**$50,000.** This compares Pat's $120,000 outside basis, which includes his share of the liabilities, with a share of inside basis net of the liabilities: 25% × ($400,000 - $120,000) = $70,000, so $120,000 - $70,000 = $50,000. Inside basis is the basis of the assets, which the liabilities helped pay for, so the comparison must include the liabilities on both sides or neither.\n\n**$80,000.** This is Kodiak's whole built-in gain. Pat bought 25% of Kodiak, so his adjustment reflects only his 25% share of it, $20,000.\n\nA quick check: Kodiak's net equity at FMV is $480,000 - $120,000 = $360,000, and 25% of it is $90,000, exactly the cash Pat paid.",
       "followups": [
         "How is the $20,000 spread among Kodiak's assets?",
         "What if Kodiak had no §754 election?",
         "What does the seller's amount realized include here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00390.mcq-concept.v3",
+      "id": "MCQ-TCP-00390.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A buyer's outside basis reflects the price, but inside basis does not change. With a §754 election, §743(b) gives the buyer alone an adjustment:\n\n**§743(b) adjustment = buyer's outside basis - buyer's share of inside basis**\n\nOutside basis is the price plus the share of liabilities taken over. Inside basis is the basis of all assets, including those the debt paid for.\n\nFor Pat that is $120,000 against $100,000, matching a 25% share of the built-in gain. Under §755 it is allocated among Kodiak's assets by Pat's share of each one's gain. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
+      "text": "This question tests the §743(b) adjustment when the partnership has liabilities.\n\nWhen a buyer pays for an interest, his outside basis reflects the price, while the partnership's basis in its assets stays the same. With a §754 election in effect, §743(b) gives the buyer alone an adjustment equal to the difference:\n\n**§743(b) adjustment = buyer's outside basis - buyer's share of inside basis**\n\nLiabilities enter on both sides. The buyer's outside basis starts at the price paid plus his share of partnership liabilities, which he takes over from the seller. The partnership's inside basis is the basis of all its assets, including those the liabilities paid for. Leave the liabilities in both or the comparison is lopsided.\n\n| Pat's computation | Amount |\n|---|---:|\n| Cash paid | $90,000 |\n| Share of liabilities taken over | 30,000 |\n| Outside basis | $120,000 |\n| Share of inside basis: 25% × $400,000 | (100,000) |\n| §743(b) adjustment | $20,000 |\n\nThe result matches Pat's share of the built-in gain, 25% × ($480,000 - $400,000) = $20,000, which is what he paid for and should not be taxed on again. Under §755 it is allocated among Kodiak's assets by his share of the gain in each, and it benefits Pat alone. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
       "followups": [
         "Why does the adjustment benefit only Pat?",
         "Could the adjustment ever be negative?",
         "How does the adjustment help when Kodiak sells assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00390.mcq-steps.v2",
+      "id": "MCQ-TCP-00390.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find Pat's outside basis.** $90,000 cash + $30,000 share of liabilities = $120,000.\n2. **Find his share of inside basis.** 25% × $400,000 = $100,000. Use total inside basis, not basis net of liabilities.\n3. **Compute the adjustment.** $120,000 - $100,000 = $20,000.\n4. **Check it against the built-in gain.** Kodiak's FMV exceeds its basis by $480,000 - $400,000 = $80,000, and Pat's 25% share is $20,000. The two agree.\n\nAnswer: $20,000.\n\nIf the adjustment does not equal the buyer's share of the built-in gain or loss (when the price matches FMV), recheck how the liabilities were handled.",
+      "text": "1. **What the adjustment does.** Pat paid for a share of Kodiak's appreciation, but Kodiak's basis in its assets did not change. The §743(b) adjustment closes that gap, so that he is not taxed on gain he already paid for.\n2. **Pat's outside basis.** Count the cash and the liabilities he takes over: $90,000 + $30,000 = $120,000.\n3. **His share of inside basis.** Use the total basis of the assets, not the basis net of debt, because his outside basis includes the debt too: $400,000 × 25% = $100,000.\n4. **Adjustment.** $120,000 - $100,000 = **$20,000**.\n5. **Check.** Kodiak's built-in gain is $480,000 - $400,000 = $80,000, and Pat's share is $80,000 × 25% = $20,000.\n\nThe most common slip is to count the liabilities on only one side. Leaving them out of outside basis gives ($10,000). Leaving them out of inside basis gives $50,000. The whole built-in gain, $80,000, belongs to all the partners.",
       "followups": [
         "What if Pat paid $100,000 of cash?",
         "What if Pat bought a 10% interest at the same value?",
         "What if Kodiak's inside basis were $500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00390.mcq-explain-choices": 3,
-    "MCQ-TCP-00390.mcq-concept": 3,
-    "MCQ-TCP-00390.mcq-steps": 2
+    "MCQ-TCP-00390.mcq-explain-choices": 4,
+    "MCQ-TCP-00390.mcq-concept": 4,
+    "MCQ-TCP-00390.mcq-steps": 3
   }
 }

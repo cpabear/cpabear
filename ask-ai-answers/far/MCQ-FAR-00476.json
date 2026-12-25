@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00476.mcq-steps.v1",
+      "id": "MCQ-FAR-00476.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the shares issued.** 300,000 rights exercised ÷ 10 rights per share = 30,000 shares.\n2. **Compute the cash received.** 30,000 × $24 exercise price = $720,000.\n3. **Credit Common Stock for par.** 30,000 × $1 = $30,000.\n4. **Credit APIC for the rest.** $720,000 - $30,000 = $690,000.\n5. **Check the other events.** Issuing the rights on March 1 was a memo entry, and the 100,000 rights that expired need no entry.\n\nBear credits APIC for $690,000.\n\nOn the exam, convert rights to shares before multiplying by a price. Rights-per-share ratios are an easy place to slip by a factor of ten.",
+      "text": "1. **Issue of the rights.** Bear received nothing for them on March 1, so it makes only a memo entry. No equity account changes yet.\n2. **Shares issued.** It takes ten rights to buy one share: 300,000 ÷ 10 = 30,000 shares.\n3. **Cash received.** Holders paid the price set in the rights: 30,000 × $24 = $720,000.\n4. **Common stock.** It is credited for par: 30,000 × $1 = $30,000.\n5. **Additional paid-in capital.** The rest of the cash goes here: $720,000 - $30,000 = **$690,000**.\n6. **Market price and expired rights.** The $30 stays out, because Bear records the cash it received, not what the shares were trading for. The 100,000 rights that expired need no entry.\n\nThe most common slip is to use the $30 market price, which gives $870,000. Another is to assume that all 400,000 rights were exercised, which gives $920,000. Crediting the whole $720,000 forgets the par value.",
       "followups": [
         "What if only 200,000 rights were exercised?",
         "How many shares are outstanding after June 30?",
         "What if the par value were $5?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00476.mcq-explain-choices": 1,
     "MCQ-FAR-00476.mcq-concept": 1,
-    "MCQ-FAR-00476.mcq-steps": 1
+    "MCQ-FAR-00476.mcq-steps": 2
   }
 }

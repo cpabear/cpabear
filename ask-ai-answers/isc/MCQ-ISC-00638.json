@@ -3,33 +3,33 @@
   "hash": "ecacbbae8071",
   "answers": [
     {
-      "id": "MCQ-ISC-00638.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00638.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an outside hotline that sends anonymous reports to the audit committee. A separate communication line must work when the normal channel, the shift supervisor, fails or is the problem.\n\n**A new ticket category for control concerns in the same operations system.** Supervisors still log these reports, so a worry about a supervisor still goes to that supervisor.\n\n**A monthly meeting at which each shift supervisor asks staff for any concerns.** This is the normal channel again, with no anonymity or way around the supervisor.\n\n**A rule that supervisors forward every report they receive to the COO each week.** Only what supervisors pass on moves up. A supervisor involved could leave a report out.\n\n**An outside hotline that sends anonymous reports to the audit committee.** This is the answer. It bypasses the chain of command, allows anonymity, and reaches a body independent of supervisors.",
+      "text": "The answer is an outside hotline that sends anonymous reports to the audit committee. A separate communication line is a fail-safe that still works when the normal channel, here the shift supervisor, is not working or is itself the problem.\n\n**A new ticket category for control concerns in the same operations system.** Supervisors still log the reports, so a staff member who suspects a supervisor would still have to report to that supervisor. This organizes the normal channel differently; it does not add a separate one.\n\n**A monthly meeting at which each shift supervisor asks staff for any concerns.** The supervisor runs the meeting, so this is the normal channel held in a room. It offers neither anonymity nor a way around the supervisor.\n\n**A rule that supervisors forward every report they receive to the COO each week.** This sends reports higher, but only the reports supervisors pass along. A supervisor involved in the problem could leave a report out, so the line depends on the very people it is meant to back up.\n\n**An outside hotline that sends anonymous reports to the audit committee.** This is the answer. It meets each test of a separate line: it sits outside the chain of command, it lets staff report anonymously, and it reaches the audit committee, which is independent of the supervisors. It still works when a supervisor is the person being reported.\n\nBear Co.'s 210 staff and three shifts are there to distract. A large workforce spread over several shifts may seem to call for more channels, but its size does not change what makes a line separate.",
       "followups": [
         "Must a separate line allow anonymous reports?",
         "Who besides the audit committee could receive hotline reports?",
         "How should Bear Co. tell staff the hotline exists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00638.mcq-concept.v2",
+      "id": "MCQ-ISC-00638.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Ordinary channels can fail when they matter most. The communication criteria CC2.2 and CC2.3 include points of focus on separate lines, such as whistleblower hotlines, that let people report anonymously or confidentially when normal channels are inoperative or ineffective.\n\nA separate line works only if:\n\n- reports reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, directly or through an outside hotline provider;\n- the people who might use it know it exists; and\n- they trust that using it will not bring retaliation.\n\nBear Co.'s reports all run through shift supervisors, so only the outside hotline is truly separate. See [Separate Communication Lines](/isc/soc-engagements/planning-and-performing-soc-engagements#separate-communication-lines).",
+      "text": "This question tests what makes a reporting channel a separate communication line.\n\nThe idea: ordinary channels can fail exactly when they matter most. An employee who sees a supervisor bypass a control may not report it to that supervisor. So the organization needs a backup channel that does not run through the people who might be the problem.\n\nThe rule: the points of focus for the communication criteria, CC2.2 for personnel and CC2.3 for external parties, include separate communication lines, such as whistleblower hotlines, that serve as a fail-safe and let people report anonymously or confidentially when normal channels are inoperative or ineffective. A separate line works only if:\n\n- reports reach someone outside the chain of command they may concern, such as the audit committee or the chief compliance officer, directly or through an outside hotline provider;\n- the people who might use it know it exists; and\n- they trust that using it will not bring retaliation.\n\nApplied to Bear Co.: every report now runs through a shift supervisor. A new ticket category, a supervisor-run meeting, and a forwarding rule all still depend on supervisors, so a concern about a supervisor could be lost at the first step. An outside hotline that takes anonymous reports and sends them to the audit committee bypasses the supervisors entirely, so it is the separate line. To understand it, the service auditor would inspect the hotline policy and where it is communicated to staff, ask who receives the reports and how they are escalated, and inspect the hotline log and the follow-up on each report. See [Separate Communication Lines](/isc/soc-engagements/planning-and-performing-soc-engagements#separate-communication-lines).",
       "followups": [
         "Do separate lines matter for customers as well as staff?",
         "Why does fear of retaliation undermine a hotline?",
         "Could the chief compliance officer receive the reports instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00638.mcq-explain-choices": 2,
-    "MCQ-ISC-00638.mcq-concept": 2,
+    "MCQ-ISC-00638.mcq-explain-choices": 3,
+    "MCQ-ISC-00638.mcq-concept": 3,
     "MCQ-ISC-00638.mcq-remember": 1
   }
 }

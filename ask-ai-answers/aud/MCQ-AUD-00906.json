@@ -3,16 +3,16 @@
   "hash": "a545336651a3",
   "answers": [
     {
-      "id": "MCQ-AUD-00906.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00906.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion. The auditor lacks evidence on receivables, and the possible effects are material but not pervasive, whoever caused the limitation.\n\n**A qualified opinion.** This is the answer. Removal was requested, governance informed, and alternative procedures failed. The basis section gives the reasons.\n\n**An adverse opinion.** An adverse opinion requires a material, pervasive misstatement. Here the auditor found none; it lacks evidence.\n\n**A disclaimer of opinion.** A disclaimer or withdrawal fits pervasive possible effects, which these are not.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** That paragraph points to a properly presented matter. It cannot make up for evidence the auditor could not get.",
+      "text": "The answer is a qualified opinion. The auditor cannot obtain sufficient appropriate evidence about the receivables, and the possible effects are material but not pervasive, so the opinion is qualified. Who imposed the limitation does not change that.\n\n**A qualified opinion.** This is the answer. The auditor has followed the steps for a limitation imposed by management: it asked management to remove it, informed those charged with governance when management refused, and tried alternative procedures. They failed, so the opinion turns on the possible effects. Receivables that are material but make up 8% of total assets give possible effects that are material but not pervasive, which leads to a qualified opinion, with the reasons for the inability stated in the Basis for Qualified Opinion section.\n\n**An adverse opinion.** An adverse opinion is for statements that are materially and pervasively misstated. The auditor has not found a misstatement in the receivables; it could not obtain evidence about them.\n\n**A disclaimer of opinion.** A disclaimer, or withdrawal where practicable, fits a limitation whose possible effects are pervasive. These are material but not pervasive, so the grid points to a qualified opinion instead.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points to a matter that is properly presented and supported. It cannot make up for evidence the auditor could not obtain.\n\nThe fact that management imposed the limitation can make a disclaimer feel deserved, but the opinion follows the size of the possible effects, not the source of the limitation.",
       "followups": [
         "What would make the possible effects pervasive here?",
         "What does the Basis for Qualified Opinion section state?",
         "When may the auditor withdraw instead of disclaiming?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-AUD-00906.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00906.mcq-explain-choices": 2,
+    "MCQ-AUD-00906.mcq-explain-choices": 3,
     "MCQ-AUD-00906.mcq-concept": 1,
     "MCQ-AUD-00906.mcq-remember": 1
   }

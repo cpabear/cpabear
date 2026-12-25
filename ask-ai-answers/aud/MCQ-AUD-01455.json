@@ -3,32 +3,32 @@
   "hash": "5440aa318571",
   "answers": [
     {
-      "id": "MCQ-AUD-01455.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01455.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is its frequency, its type, and the evidence it leaves. The draft row lacks details needed to evaluate and test the control.\n\n**Its frequency, its type, and the evidence it leaves.** This is the answer. For example, the review might be daily, manual and detective, with an initialed report as evidence.\n\n**The sample size for testing operation.** Sample size belongs to the auditor's later test, not to the description of the control.\n\n**Prior-year revenue.** Revenue may help set materiality, but it says nothing about how the control works.\n\n**Management's written representation.** That is inquiry. The row needs facts on how the control works, confirmed in a walkthrough.",
+      "text": "The answer is its frequency, its type, and the evidence it leaves. A risk and control matrix describes each control well enough to evaluate and test, and the draft row is missing most of that description.\n\n**Its frequency, its type, and the evidence it leaves.** This is the answer. A matrix row records who performs the control, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. The draft names the risk, the assertion, the performer, and the action. It should add that the review is daily, manual, and detective, and that the supervisor initials the report in a review log. Those facts tell the auditor how to judge the design and what to inspect.\n\n**The sample size for testing operation.** A sample size belongs to the auditor's own test of operating effectiveness, decided later and recorded against the row. It does not describe how the control works, and the auditor may never test the control at all if it does not plan to rely on it.\n\n**Prior-year revenue.** Revenue may help set materiality, but it says nothing about the control. Adding it confuses the size of the account with the description of the control over it.\n\n**Management's written representation.** A representation is a form of inquiry. The row needs facts about how the control actually operates, which the walkthrough confirms, not management's assurance that it works.\n\nA useful habit: write each row so another auditor could pick it up and know exactly what to look at and how often the control happens.",
       "followups": [
         "Why describe a control as it operates, not as documented?",
         "What if no control addresses an assertion?",
         "Can one control appear on several rows?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01455.mcq-concept.v2",
+      "id": "MCQ-AUD-01455.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each row of a risk and control matrix links what could go wrong, and its assertion, to a control. It must describe the control well enough to evaluate and test:\n\n- who performs it\n- how often\n- whether it is automated or manual, and preventive or detective\n- what evidence it leaves\n\nConclusions on design, implementation, and any testing are recorded against the row.\n\nPolar's draft names the risk, assertion, performer, and action, but not frequency, type, or evidence.\n\nSee [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
+      "text": "The question tests what a risk and control matrix contains and why.\n\nThe idea: the matrix is where the auditor pulls the process work together. Each row links something that could go wrong, and the assertion it affects, to the control that addresses it. Because the auditor will later judge the control's design and may test it, the row has to say enough about the control for that work to be planned.\n\nThe rule: each row describes the control by who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. The conclusions on design and implementation, and any later tests of operating effectiveness, are recorded against the row. Two habits make the matrix useful: every relevant assertion has at least one control mapped to it, or a note that none exists, and each control is described as it actually operates.\n\nApplied to Polar: the draft row says shipments might never be billed, ties that to completeness of revenue, and names the billing supervisor's review of the shipments-not-invoiced report. It still needs the frequency (daily), the type (manual and detective, using an ERP report), and the evidence (an initialed report in a review log). With those, the auditor knows what a sound design looks like, what to inspect in the walkthrough, and how many occurrences a test would need.\n\nSee [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
       "followups": [
         "How does the Bear Co. matrix describe this control?",
         "What is the difference between preventive and detective?",
         "Why does the report itself need testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01455.mcq-explain-choices": 2,
-    "MCQ-AUD-01455.mcq-concept": 2
+    "MCQ-AUD-01455.mcq-explain-choices": 3,
+    "MCQ-AUD-01455.mcq-concept": 3
   }
 }

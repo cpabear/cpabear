@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00225.mcq-concept.v2",
+      "id": "MCQ-AUD-00225.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "If procedures aimed only at misstatements as large as overall materiality, several smaller ones could slip through and add up to a material total. So **performance materiality** is set below overall materiality, to reduce to an appropriately low level the chance that uncorrected and undetected misstatements together exceed it.\n\nIt is set lower when:\n\n- Prior audits found many misstatements\n- More misstatements are expected this year\n- The auditor knows the entity less well, as in a first-year audit\n\nPanda meets the first and third. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
+      "text": "This question tests why performance materiality sits below overall materiality, and what moves it. If every procedure were designed to catch only misstatements as large as overall materiality, several smaller ones could each slip through and add up to a material total. So performance materiality is set below overall materiality to reduce to an appropriately low level the probability that uncorrected and undetected misstatements, in total, exceed materiality.\n\nThe gap between the two amounts is a cushion for what the audit misses. In the chapter's example, Grizzly's overall materiality is $500,000, and performance materiality of $350,000 (70%) leaves a $150,000 cushion.\n\nThe cushion should grow with the misstatement the auditor expects. Performance materiality is set lower when:\n\n- Prior audits found many misstatements\n- More misstatements are expected this year\n- The auditor's understanding of the entity is limited, as in a first-year audit\n\nPanda meets the first and third at once, so Honeycomb would set performance materiality at the low end of its range. Bear Co. is the opposite case and supports the high end. Polar's benchmark and Grizzly's sampling method are not on the list: one sets overall materiality, and the other measures risk within a single test.\n\nSo Panda Industries is the client most likely to get performance materiality near 50%. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
       "followups": [
         "Which amount evaluates the uncorrected misstatements at the end?",
         "What does the $150,000 cushion protect against?",
         "Do effective controls let the auditor raise performance materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00225.mcq-explain-choices": 1,
-    "MCQ-AUD-00225.mcq-concept": 2,
+    "MCQ-AUD-00225.mcq-concept": 3,
     "MCQ-AUD-00225.mcq-remember": 1
   }
 }

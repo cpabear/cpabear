@@ -3,33 +3,33 @@
   "hash": "cabe2e2a8fc5",
   "answers": [
     {
-      "id": "MCQ-ISC-00036.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00036.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is authenticating each trading partner that sends documents. The fake orders carry Polar's customer number and approved products, so only checking who sent them stops them.\n\n**Authenticating each trading partner that sends documents.** This is the answer. Authentication confirms that a document really comes from the partner it claims, so the outsider's orders are rejected.\n\n**Checking each order against the customer master file and price list.** Bear already does this, and the fake orders pass because the details are copied correctly.\n\n**Encrypting each transmission between Bear and its trading partners.** Encryption protects a message's contents. It does not establish who sent it.\n\n**Logging every document Bear sends and receives.** A log records fake orders too. It helps an investigation but does not stop acceptance.",
+      "text": "The answer is authenticating each trading partner that sends documents. The outsider's orders carry Polar's real customer number and approved products, so they look valid in every detail. Only a control that confirms who sent them can keep them out.\n\n**Authenticating each trading partner that sends documents.** This is the answer. Authentication confirms that a document really comes from the partner it claims to come from. Orders from the outsider fail it, so they are rejected before they become sales orders in Bear's ERP system.\n\n**Checking each order against the customer master file and price list.** Bear already performs this validity check, and the fictitious orders pass it. A validity check asks whether the details are acceptable, and the impostor copied acceptable details: Polar's customer number and products on the approved price list.\n\n**Encrypting each transmission between Bear and its trading partners.** Encryption keeps documents confidential and protects them from tampering in transit. It protects what is inside a message; it does not establish who sent it.\n\n**Logging every document Bear sends and receives.** A log records the fictitious orders along with the real ones. It helps a later investigation, but it does not stop Bear from accepting the orders.\n\nBear's existing validity check is the key fact in the stem: it shows that checking content cannot stop an impostor who copies valid content.",
       "followups": [
         "What does a trading partner agreement add here?",
         "Why is a log still worth keeping?",
         "Which control would catch an order lost in transit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00036.mcq-concept.v2",
+      "id": "MCQ-ISC-00036.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "With EDI, an order becomes a sales order automatically, with little human review. So fictitious transactions are a main risk, and the controls must be built into the exchange.\n\nKeep two questions apart. A validity check asks whether an order's details are acceptable, and an impostor can copy acceptable details. Authentication asks whether it really came from that partner, which copying details cannot fake.\n\nThe outsider passes validity checks but cannot prove they are Polar. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
+      "text": "This question tests the risk of fictitious transactions in EDI, and the control that addresses who sent a document rather than what it says.\n\nEDI lets orders flow from a customer's system into Bear's ERP system with little human review. With paper orders, a clerk might notice something odd about an order; with EDI, an order becomes a sales order automatically. So the chapter lists unauthorized or fictitious transactions as a main EDI risk, and the controls must be built into the exchange itself.\n\nTwo questions are easy to blur:\n\n| Question | Control | Can an impostor beat it by copying details? |\n|---|---|---|\n| Are the order's details acceptable? | Validity check against the customer master file and price list | Yes |\n| Did the order come from the partner it claims? | Authentication of each trading partner | No |\n\nEncryption answers a third question, whether the document stayed confidential and unaltered in transit, and logs and acknowledgments help detect problems afterward. None of them establishes the sender.\n\nAt Bear, the outsider uses Polar's real customer number and approved products, so the validity check passes every fake order. What the outsider cannot supply is proof of being Polar. Authentication rejects the orders before they become sales orders, which is why authenticating each trading partner is the best preventive control here. See [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
       "followups": [
         "What other risks does EDI create besides fictitious orders?",
         "How does a value-added network fit into EDI?",
         "Can validity checks still catch some fake orders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00036.mcq-explain-choices": 2,
-    "MCQ-ISC-00036.mcq-concept": 2,
+    "MCQ-ISC-00036.mcq-explain-choices": 3,
+    "MCQ-ISC-00036.mcq-concept": 3,
     "MCQ-ISC-00036.mcq-remember": 1
   }
 }

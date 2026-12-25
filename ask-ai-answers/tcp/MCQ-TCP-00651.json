@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00651.mcq-concept.v3",
+      "id": "MCQ-TCP-00651.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "In a direct conversion, you receive similar property in place of yours, with no cash in between. There was never money to take out, so deferral is automatic and the old basis carries over. No election is needed.\n\nIf you receive insurance or an award instead, you could keep the cash. Deferring then requires reinvesting and electing under §1033. Without the election, all the realized gain is taxed.\n\nThe city gave Polar a garage, not cash. So Polar recognizes none of its $220,000 gain and keeps the old $300,000 basis. See [Direct Conversion versus Proceeds Received](/tcp/property-transactions/nontaxable-disposition-of-assets#direct-conversion-versus-proceeds-received).",
+      "text": "This question tests the difference between a direct conversion and a conversion into cash.\n\nIn a direct conversion, the owner's property is replaced with other property, with no cash in between. The owner's investment has simply changed form, and there was never any money to take out. So the Code defers the gain automatically and carries the old basis over. When the owner instead receives insurance or a condemnation award, it could keep the cash, so deferral depends on the owner choosing to reinvest and electing §1033.\n\n| Conversion | Gain recognized | Basis of the replacement |\n|---|---|---|\n| Direct (property received instead of cash) | None; mandatory | The old property's basis |\n| Proceeds received, §1033 elected | The lesser of realized gain or proceeds not reinvested | Cost - deferred gain |\n| Proceeds received, no election | All of the realized gain | Cost |\n\nThe city gave Polar a garage worth $520,000 in place of its garage with a $300,000 basis. That is a direct conversion: Polar realizes a $220,000 gain, recognizes none of it, and takes the old garage's $300,000 basis, which is the $520,000 value less the $220,000 deferred gain. The words \"makes no election\" do not matter here. See [Direct Conversion versus Proceeds Received](/tcp/property-transactions/nontaxable-disposition-of-assets#direct-conversion-versus-proceeds-received).",
       "followups": [
         "When must an owner make the §1033 election?",
         "Is a sale under threat of condemnation covered too?",
         "What replacement standard applies to a condemned garage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00651.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00651.mcq-explain-choices": 2,
-    "MCQ-TCP-00651.mcq-concept": 3,
+    "MCQ-TCP-00651.mcq-concept": 4,
     "MCQ-TCP-00651.mcq-steps": 2
   }
 }

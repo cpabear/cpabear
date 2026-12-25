@@ -3,45 +3,45 @@
   "hash": "d879d0361af2",
   "answers": [
     {
-      "id": "TBS-AUD-00063.tbs-concept.v1",
+      "id": "TBS-AUD-00063.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Related parties are those who can control or significantly influence the company, or who are tied closely to someone who can. Their transactions may not be at arm's length.\n\n- **Who counts.** Principal owners, management (including directors), their immediate family, and entities these people control or significantly influence.\n- **Unidentified parties.** When the auditor finds one, find all its transactions, ask why controls missed it, and reassess the risk of others.\n- **Intent.** Omission that appears intentional points to fraud risk.\n- **Indicators.** A data match is a clue to resolve, not proof.\n\nHere, test each counterparty's link to owners and management before deciding the response. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
+      "text": "A related party is someone who can control or significantly influence the company, or who is closely tied to someone who can. A deal with that party may not be at arm's length. Management knows these ties better than the auditor does and may leave some out, so the auditor tests its list against other evidence.\n\n- **Who counts.** Principal owners, with more than 10% of the voting interests. Management, which takes in directors and the officers in charge of principal functions, not every employee. The immediate families of both. Companies that any of these people control or significantly influence.\n- **What settles it.** The test is the relationship, meaning who could influence whom. A fair price or an ordinary purpose does not make a related party unrelated, and an odd-looking deal does not make a stranger related.\n- **Clues are not conclusions.** A shared address or bank account is a reason to look further. The answer depends on whose it is, what else links the two, and what supports the payments.\n- **After finding an undisclosed party.** The auditor finds all the transactions with it, asks why the controls missed it, tests those transactions, and reconsiders whether there are others.\n- **Significant transactions.** Reading the agreement shows the terms. The auditor also asks whether there is a business purpose and whether the right people approved it.\n- **Intent.** An omission that looks deliberate raises the question of fraud and of how far management's other statements can be trusted.\n\nFor Thornapple, ask of each name who stands behind it, what position that person holds, and whether the CFO's list mentions it. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
       "followups": [
-        "What makes a related party transaction significant and unusual?",
-        "How does an auditor find undisclosed related parties?",
-        "What must related party disclosures include?"
+        "What must a company disclose about related party transactions?",
+        "Can management claim that a transaction was at arm's length?",
+        "Are transactions with a consolidated subsidiary disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00063.tbs-steps.v2",
+      "id": "TBS-AUD-00063.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "In the first table:\n\n1. **Foundation (B2).** The CEO chairs it, and management's list includes the contribution. Related party transaction that management identified.\n2. **Okehurst (B3).** A director runs the firm, and directors are part of management. Not voting does not remove the relationship, and the list omits it. Related party transaction that management did not identify.\n3. **Wyncote (B4).** Payments go to the purchasing vice president's home address. That officer is part of management and steered purchases there. This is an indicator of a related party transaction that management did not identify.\n4. **Corvell Bay (B5).** A receiving clerk is not management. Yet payments go to the clerk's account, unsupported and self-approved. Not a related party; investigate as a possible fictitious vendor.\n5. **Ravelle (B6).** Only the street address matches. The units are different, and receiving reports support the invoices. This is a false positive needing no further related party work.\n6. **Gorsefield (B7).** The CFO signed as the borrower's managing member, so a member of management controls it. The CFO's list leaves it out, so management did not identify it.\n7. **Haverleigh (B8).** The owner is the CEO's son, who is immediate family whether or not he works at Thornapple. The list leaves it out, so management did not identify it.\n\nIn the second table:\n\n8. **Note evidence (B2).** Read the note, evaluate its business purpose and terms, and determine whether the board authorized and approved it. Confirming with the CFO's own company adds little.\n9. **CFO's omission (B3).** The CFO signed both sides of the note and still left it off the list. Evaluate whether that was intentional and its implications for fraud and other representations, and inform those charged with governance.\n10. **Other three parties (B4).** Ask management to identify all their transactions and why controls missed them, then reassess the risk of other undisclosed parties.\n11. **Corvell Bay (B5).** Determine whether the vendor exists and services were received, and evaluate possible fraud.",
+      "text": "1. **Foundation (first table, B2).** The CFO's list says the CEO, who owns 58%, chairs it, and it includes the $50,000. Being a charity does not take it outside the definition: **Related party transaction that management identified**.\n2. **Okehurst (B3).** The February minutes show that a director is the firm's managing partner, and directors are part of management. Staying out of the vote deals with the conflict but leaves the relationship. The list omits it: **Related party transaction, or an indicator of one, that management did not identify**.\n3. **Wyncote (B4).** The data match sends $1,940,000 to the home address of the vice president of purchasing. An officer in charge of a principal function is management, and he moved the purchases there himself. This is also one **that management did not identify**.\n4. **Corvell Bay (B5).** A receiving clerk is not management, so there is no related party. But the clerk's own bank account receives payments that he approves, with no receiving reports: **investigate it as a possible fictitious vendor**.\n5. **Ravelle (B6).** Only the building matches: Suite 400 and Apartment 12 are different units. The supplier has eight years of history and invoices matched to receiving reports: **a false positive needing no further related party work**.\n6. **Gorsefield (B7).** The CFO signed the note as the borrower's managing member, so an officer controls the borrower. The CFO's own list leaves it out: a related party transaction **that management did not identify**.\n7. **Haverleigh (B8).** The CEO's son owns it. He is immediate family whether or not he works at Thornapple, and only this customer gets 60 days. Again, one **that management did not identify**.\n8. **Evidence on the note (second table, B2).** An unsecured demand loan at 1% to an officer's company is outside normal business, and the minutes never mention it. **Read the note, evaluate its business purpose and terms, and determine whether the board authorized and approved it**. A confirmation would come back from the CFO.\n9. **The CFO's omission (B3).** The CFO signed both sides, so forgetting is hard to believe. **Evaluate whether the omission was intentional and its implications for fraud and for management's other representations, and inform those charged with governance**. Another statement from the CFO cannot cure it.\n10. **Okehurst, Wyncote, and Haverleigh (B4).** **Ask management to identify all transactions with these parties and why its controls missed them, then reassess the risk of other undisclosed related parties**. Withdrawing is premature, and an emphasis-of-matter paragraph does not replace disclosure.\n11. **Corvell Bay (B5).** **Determine whether the vendor exists and whether the services were received, and evaluate the matter as a possible fraud**. The evidence should come from outside the clerk's control.",
       "followups": [
-        "Why can't a CFO's representation fix the omission?",
-        "Does a director abstaining change anything?",
-        "What makes Corvell Bay look fictitious?"
+        "What if the board had approved the Gorsefield note?",
+        "How could the auditor judge whether Gorsefield can repay the loan?",
+        "What opinion follows if management refuses to disclose these parties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00063.tbs-exhibits.v1",
+      "id": "TBS-AUD-00063.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Management's Related Party List.** Use it to decide, in the first table, whether management named each item. Note who owns the voting shares, since that decides whose family and entities matter.\n\n**Board Minutes Excerpts.** Check the February entry for the Okehurst director's role. Use the September entry for who steered produce purchases. Decide for each whether it shows a link to management.\n\n**Vendor and Employee Data Match.** For each match, weigh the field matched, the employee's position, and the invoice support under the table. These drive the Wyncote, Corvell Bay, and Ravelle rows.\n\n**Loan Agreement and Confirmation.** For the note, look at who signed for each side, its terms, and the board's silence. For Haverleigh, look at who owns it and its payment terms. Materiality of $850,000 is given; do not use it to decide whether a relationship exists.",
+      "text": "**Management's Related Party List.** This is the statement that the other three exhibits test.\n\n- **The three numbered items.** Note exactly which parties and transactions are named, because the first table asks whether management identified each one.\n- **The ownership in item 1.** It tells you whose family and companies matter. The other shareholders' small holdings show that there is no second principal owner.\n- **The sender.** Remember who prepared the list when you reach the loan agreement.\n\n**Board Minutes Excerpts.** Use these for who is connected to whom, and for what the board knew.\n\n- **February 16.** Look at the director's two roles, then decide what abstaining does and does not change.\n- **September 13.** Note who made the change in suppliers and who reported on it.\n- **June 21 and December 6.** The warehouse and the budget change no answer in the tables. Still, check all four meetings for what is missing about the note.\n\n**Vendor and Employee Data Match.** For each match, ask three things: what matched exactly, what position the employee holds, and what supports the vendor's invoices.\n\n- **The paragraph under the table.** It describes the paperwork for two of the vendors and who approves one of them. Read it before you judge either.\n- **The payments.** Their size does not decide what kind of matter each one is.\n\n**Loan Agreement and Confirmation.** This is for the Gorsefield and Haverleigh rows and for two of the responses.\n\n- **The note.** Compare the two signatures. Then consider the interest rate, the security, the repayment terms, and the line on the minutes, and ask what evidence would explain them.\n- **The confirmation.** The balance agrees, so look past it to who signed, how that person is related to Thornapple, and how the payment terms compare with other customers'.\n- **Overall materiality.** It changes no answer, because an amount does not decide whether a relationship exists.",
       "followups": [
-        "Who counts as immediate family?",
-        "When is a data match a false positive?",
-        "What should an auditor read in a loan agreement?"
+        "Which other records could reveal undisclosed related parties?",
+        "What are the signs of a related party with dominant influence?",
+        "What do conflict-of-interest questionnaires tell an auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00063.tbs-concept": 1,
-    "TBS-AUD-00063.tbs-steps": 2,
-    "TBS-AUD-00063.tbs-exhibits": 1
+    "TBS-AUD-00063.tbs-concept": 2,
+    "TBS-AUD-00063.tbs-steps": 3,
+    "TBS-AUD-00063.tbs-exhibits": 2
   }
 }

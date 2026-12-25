@@ -3,45 +3,45 @@
   "hash": "72ed76354dec",
   "answers": [
     {
-      "id": "TBS-REG-00070.tbs-concept.v2",
+      "id": "TBS-REG-00070.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A partnership separates what it deducts in ordinary income from items partners treat themselves, and payments to partners follow their own rules.\n\n- **Guaranteed payments.** Fixed payments for services or capital, regardless of income, are deductible by the partnership. Partner health premiums count as payments for services.\n- **Separately stated.** Portfolio income, capital and Section 1231 items, and contributions stay out of ordinary income and pass to each partner on their own lines.\n- **Self-employment.** General partners include their ordinary income and service payments. A limited partner's share of income is excluded, and so is a payment for the use of capital.\n- **Distributions.** They are not deductions.\n\nHere, read the agreement to classify each payment before fixing the draft. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "text": "Money can go from a partnership to a partner for three different reasons, and each has its own tax treatment. It may pay for work, pay for the use of capital, or hand over profit. The agreement tells you which, and the label used in a ledger or by a preparer does not.\n\n- **Guaranteed payments.** A payment for services or for capital that is fixed without regard to income is deducted by the partnership and is ordinary income to the partner. Services and capital have separate lines on Schedule K because they differ for self-employment tax. Health insurance premiums paid for a partner's services are guaranteed payments too, since a partner is not an employee.\n- **Distributions.** A payment that depends on profits or on the partners' decision to share them is not deductible.\n- **Ordinary business income.** It leaves out anything a partner must limit or net personally: interest, capital gains, losses on business equipment, and charitable gifts. Fines, and half of business meals, are deductible by nobody and are reported as nondeductible expenses.\n- **Self-employment income.** A general partner counts the share of ordinary business income plus guaranteed payments for services. A limited partner counts only guaranteed payments for services.\n\nFor Hollowstone, settle the kind of each payment first, because one wrong label spreads through several lines: ordinary income, Schedule K, and Hana's K-1. Then test each preparer's note against the agreement. A diagnostic that has been explained has not necessarily been fixed. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
       "followups": [
-        "What makes a payment guaranteed?",
-        "Why are contributions separately stated?",
-        "How do nondeductible expenses affect partner basis?"
+        "Can a partner deduct health premiums the partnership paid?",
+        "How do guaranteed payments affect the QBI deduction?",
+        "What happens to a partner's basis when expenses are nondeductible?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00070.tbs-steps.v1",
+      "id": "TBS-REG-00070.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Ordinary income (B2).** From the General Ledger Summary, deduct wages, the payments for services with Hana's premium, Lorna's capital payment, rent, depreciation, and half the meals: $1,240,000 - $410,000 - $134,000 - $6,000 - $66,000 - $38,000 - $4,000 = $582,000.\n2. **Services payments (B3).** Payments for services that do not depend on income are guaranteed, including Hana's health premium: $72,000 + $48,000 + $14,000 = $134,000.\n3. **Capital payment (B4).** Lorna receives a fixed return on capital whether or not there is income: 6% × $100,000 = $6,000.\n4. **Contributions (B5).** The partnership cannot deduct them, so report the $5,000 here for the partners to use.\n5. **Self-employment (B6).** General partners include their 90% of ordinary income, 90% × $582,000 = $523,800, plus their service payments of $134,000, for $657,800.\n6. **Nondeductible (B7).** Add the disallowed half of meals, $4,000, to the $2,500 fine, giving $6,500.\n7. **Distributions (B8).** Report only the $150,000 of profit distributions, because Lorna's $6,000 is a guaranteed payment.\n8. **Hana's income (B9).** Hana's box 1 is her 45% share of ordinary income: 45% × $582,000 = $261,900.\n9. **Hana's self-employment (B10).** Add her guaranteed payments for services to her share of income: $261,900 + $72,000 + $14,000 = $347,900.",
+      "text": "1. **Ordinary business income (B2).** Start with the ledger's $1,240,000 of receipts. Subtract wages, $410,000; guaranteed payments for services, $134,000 (step 2); the guaranteed payment for capital, $6,000 (step 3); rent, $66,000; depreciation, $38,000; and half of the $8,000 of meals, $4,000. The result is **$582,000**. You can check it from the draft. Remove the $12,200 of interest and capital gain, deduct Lorna's $6,000, and add back $15,500 of the $19,500 in other deductions (half the meals, the fine, the contribution, and the truck loss): $584,700 - $12,200 - $6,000 + $15,500 = $582,000.\n2. **Guaranteed payments for services (B3).** The agreement pays Hana, Stefan, and Hana's insurer whether or not there is income: $72,000 + $48,000 + $14,000 = **$134,000**. The draft put the premium with employee benefits, but a partner is not an employee.\n3. **Guaranteed payments for capital (B4).** Lorna's payment is fixed the same way, but it is for her capital: 6% × $100,000 = **$6,000**.\n4. **Cash contributions (B5).** A partnership takes no charitable deduction. The whole **$5,000** passes to the partners here, where the draft shows zero.\n5. **Self-employment earnings (B6).** Hana and Stefan are general partners with 90% between them: 90% × $582,000 = $523,800. Add the guaranteed payments for services: $523,800 + $134,000 = **$657,800**. Nothing of Lorna's counts. She is a limited partner who performs no services, and the preparer's point that the business is surveying does not change that.\n6. **Nondeductible expenses (B7).** Add the other half of the meals and the state fine: $4,000 + $2,500 = **$6,500**.\n7. **Distributions (B8).** Use the ledger's **$150,000**. The preparer added Lorna's $6,000, but that is the guaranteed payment from step 3. The warning about the ledger was right.\n8. **Hana's box 1 (B9).** Her share is 45%: $582,000 × 45% = **$261,900**. Her guaranteed payments go in box 4a, not here.\n9. **Hana's box 14A (B10).** Add her guaranteed payments for services, premium included: $261,900 + $72,000 + $14,000 = **$347,900**. Leaving out the premium gives $333,900. Even if she deducts it for income tax, it still counts here.",
       "followups": [
-        "Why is Hana's premium not an employee benefit?",
-        "Why is Lorna's share not self-employment income?",
-        "Why is the truck loss left out of ordinary income?"
+        "What if Lorna were paid for preparing the payroll?",
+        "How does the $14,000 premium affect Hana's own tax return?",
+        "What if Hollowstone had sold the truck at a gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00070.tbs-exhibits.v1",
+      "id": "TBS-REG-00070.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Partnership Agreement Excerpts.** These classify the payments to partners. Note each partner's role and percentage, the services pay, the health premium, Lorna's return, and whether each depends on income. Distributions of profits follow a separate clause.\n\n**General Ledger Summary.** This supplies the amounts. Decide for each account whether it is in ordinary income, separately stated, nondeductible, or a distribution. The employee count and interest expense change no response.\n\n**Draft Form 1065 Summary.** Compare each line with the two other exhibits. The preparer's notes explain the staff accountant's choices about Lorna, and you must test each one. The schedules diagnostic about total receipts changes no response.",
+      "text": "**Partnership Agreement Excerpts.** Read this first, because it decides what each payment to a partner is.\n\n- **Paragraph 1.** Note who is a general partner and who is a limited partner, and the percentages. You need both for the self-employment lines and for Hana's K-1.\n- **Paragraphs 2, 3, and 4.** For each payment, ask two questions. Is it for services or for capital? Does it depend on income? Compare the answers with where the draft put the amount.\n- **Paragraph 5.** This payment works differently from the other three. The contrast helps you decide what belongs on the distributions line.\n\n**General Ledger Summary.** This supplies every amount. Give each account one treatment: ordinary business income, a line of its own on Schedule K, nondeductible, or a distribution.\n\n- **Interest, stock gain, truck loss, and contribution.** Ask whether each partner has to limit or net the item personally.\n- **Meals and fine.** Decide how much of each is deductible and where the rest is reported.\n- **The note under the table.** The number of employees and the interest limitation change no answer.\n\n**Draft Form 1065 Summary.** Treat this as a list of claims to test, not as a source of amounts.\n\n- **Lines 7, 10, 19, and 21 of page 1.** The descriptions in parentheses show what the preparer put in each line. Check whether each item belongs on page 1 at all.\n- **The diagnostics about line 19a and line 14a.** Each comes with a note about Lorna. Test the reason it gives against the agreement.\n- **The diagnostic about Schedules L, M-1, and M-2.** No line in the task depends on it.",
       "followups": [
-        "What is the difference between a guaranteed payment and distribution?",
-        "How are a limited partner's earnings treated?",
-        "What happens to a Section 1231 loss?"
+        "Is Lorna's guaranteed payment qualified business income?",
+        "What is the difference between Schedule K and Schedule K-1?",
+        "What costs can a partnership never deduct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00070.tbs-concept": 2,
-    "TBS-REG-00070.tbs-steps": 1,
-    "TBS-REG-00070.tbs-exhibits": 1
+    "TBS-REG-00070.tbs-concept": 3,
+    "TBS-REG-00070.tbs-steps": 2,
+    "TBS-REG-00070.tbs-exhibits": 2
   }
 }

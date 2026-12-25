@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00211.mcq-steps.v1",
+      "id": "MCQ-TCP-00211.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the rate on qualified dividends.** 15% for Quinn, not the 32% ordinary rate.\n2. **Add the NIIT.** Quinn owes it, and dividends are net investment income: 15% + 3.8% = 18.8%.\n3. **Find what Quinn keeps.** 1 - 0.188 = 0.812.\n4. **Compute the after-tax yield.** 4.0% × 0.812 = 3.248%, or 3.25%.\n5. **Compare with the bond, if you want.** 5.5% × (1 - 0.32 - 0.038) = 5.5% × 0.642 = 3.53%.\n\nAnswer: 3.25%.\n\nExam tip: list every tax that reaches the income before you multiply. The NIIT is easy to forget because it sits outside the regular rate schedule.",
+      "text": "1. **Kind of income.** The stock pays qualified dividends, which are taxed at the lower capital gain rates, 15% for Quinn. The 32% rate is for ordinary income, such as the bond's interest.\n2. **Net investment income tax.** The 3.8% tax reaches dividends as well as interest, and it comes on top: 15% + 3.8% = 18.8%.\n3. **What Quinn keeps.** 1 - 0.188 = 0.812 of each dollar.\n4. **After-tax yield.** 4.0% × 0.812 = 3.248%, which rounds to **3.25%**.\n5. **The bond.** Its yield does not enter the answer. For comparison, it leaves 5.5% × (1 - 0.32 - 0.038) = 3.53%. The bond still pays more after tax, but its lead is much smaller than the stated yields suggest.\n\nThe most common slip is to forget the 3.8% tax, because it sits outside the regular rate schedule. That gives 3.40%. Taxing the dividends at the 32% ordinary rate gives 2.57%.",
       "followups": [
-        "What if Quinn did not owe the NIIT?",
         "What if Quinn's dividend rate were 20%?",
-        "What would the bond yield without the NIIT?"
+        "What would the bond yield after tax without the NIIT?",
+        "What municipal bond yield would match the stock's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00211.mcq-explain-choices": 1,
     "MCQ-TCP-00211.mcq-concept": 1,
-    "MCQ-TCP-00211.mcq-steps": 1
+    "MCQ-TCP-00211.mcq-steps": 2
   }
 }

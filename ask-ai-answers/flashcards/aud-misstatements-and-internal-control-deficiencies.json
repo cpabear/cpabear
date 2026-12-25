@@ -6,37 +6,37 @@
       "hash": "7a12dcf9d9bf",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain.v2",
-          "preset": "card-plain",
-          "text": "The types show how the auditor knows something is wrong.\n\n**Factual:** plainly wrong, such as an invoice booked twice. **Judgmental:** the auditor finds management's estimate or policy unreasonable or inappropriate. **Projected:** errors found in a sample are used to estimate the errors in the whole population.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The three types differ in how the auditor knows that something is wrong, and so in how sure the amount is.\n\n- **Factual.** The right answer is not open to debate. An invoice was booked twice, or a cost was recorded in the wrong year. The amount is known, and management can usually fix it with one entry.\n- **Judgmental.** The dispute is about a judgment that management made. Either an estimate falls outside what the evidence supports, or an accounting policy does not suit the transaction. The auditor often develops a range of reasonable amounts for an estimate. A figure inside the range is not treated as misstated. A figure outside it is misstated by the distance to the **nearest end** of the range, because any amount within the range would be reasonable.\n- **Projected.** The auditor tested a sample, found errors, and used them to estimate the error in the whole population. The estimate carries sampling risk, so the true amount could be larger.\n\nAll three go on the auditor's summary and count toward the total. The type does not decide whether a misstatement is material. It tells the auditor how much confidence to place in the amount, and what kind of conversation to have with management.\n\nWatch for two traps. One is measuring a judgmental misstatement to the midpoint or the far end of the range. The other is recording only the errors found in the sample and leaving out the projection.",
           "followups": [
-            "Which type is the least certain?",
-            "How is a judgmental misstatement measured?",
-            "Do all three count toward the total?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example.v1",
-          "preset": "card-example",
-          "text": "Koala Co.'s auditor lists three findings:\n\n- A $12,000 freight bill was posted to Year 2 although the goods arrived in Year 1. **Factual.**\n- Management's allowance for credit losses is $80,000. The auditor's reasonable range runs from $130,000 to $170,000, so the allowance is short by $130,000 - $80,000 = $50,000, measured to the nearest end of the range. **Judgmental.**\n- Pricing errors of $6,000 in a sample of sales invoices suggest about $45,000 for all of them. **Projected.**\n\nManagement can fix the first with one entry. The second needs a discussion, and the third needs someone to go and find the actual errors.",
-          "followups": [
-            "What if management's allowance had been $140,000?",
+            "What if management's estimate falls inside the auditor's range?",
             "How does management correct a projected misstatement?",
-            "Which of these carries sampling risk?"
+            "What happens when the accumulated total nears materiality?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Knowing the type tells you how to argue about it. A CFO can't dispute a double-posted invoice. On an estimate, the CFO can bring new evidence. On a projection, the true figure may be larger than the auditor's best estimate, so a total just under materiality is less safe than it looks.\n\nAuditors who record only what is certain leave out the last two. If $6,000 of errors in a sample projects to $45,000 for the population, the list shows only the $6,000, and the lender is told that the statements are fair on the strength of that.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co.'s auditor lists three findings:\n\n- A $12,000 freight bill for goods that arrived in Year 1 was posted to Year 2. The date is not in doubt, so this is **factual**.\n- Management's allowance for credit losses is $80,000. The evidence supports a range of $130,000 to $170,000. The shortfall is measured to the nearest end: $130,000 - $80,000 = $50,000. This is **judgmental**.\n- Pricing errors of $6,000 in a sample of sales invoices suggest about $45,000 for all invoices. The amount to list is the $45,000, and it is **projected**.\n\nEach needs a different response. One entry fixes the freight bill. The allowance calls for a discussion of the evidence. For the invoices, someone has to go through the population and find the actual errors before they can be corrected.\n\nNow change one fact. Suppose management's allowance had been $140,000. That sits inside the range, so there is no misstatement to list. The auditor would still note where in the range the figure falls, and watch for a pattern of bias across Koala's other estimates.",
           "followups": [
-            "What happens as the total approaches materiality?",
-            "When is an estimate inside the range still a concern?",
-            "Is an inappropriate policy factual or judgmental?"
+            "What must the auditor do after management examines the invoices?",
+            "Is an inappropriate accounting policy factual or judgmental?",
+            "Do all three types go to those charged with governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Sorting misstatements by type keeps the auditor from leaving out the ones that are not certain. A list of proven errors alone would understate what the audit actually learned.\n\nTake a sample of Polar Inc.'s receivables that turns up $8,000 of overstatements, which project to $120,000 for the whole balance. Materiality is $150,000, and $60,000 of other overstatements are already on the list. If the auditor records only the $8,000 it can point to, the total is $68,000 and looks safe. With the projection, it is $180,000, which is above materiality. Receivables and income are overstated by a material amount, the auditor signs a clean opinion, and a bank lends against customers' balances that are not worth what the statements say.\n\nThe type also shows how much comfort a total gives. A total of $140,000 made up of double-posted invoices is what it says. The same total made up of projections may be larger in truth, so it calls for more caution as it nears materiality.\n\nIt shapes the talk with management as well. A chief financial officer cannot dispute a duplicate entry, but can fairly bring new evidence about an estimate.",
+          "followups": [
+            "How is a judgmental misstatement measured against a range?",
+            "Can the auditor ask management to examine the whole receivables balance?",
+            "Which misstatements are too small to list at all?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain": 2,
-        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters": 2
+        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters": 3,
+        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-detail": 2
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "2bb4aa70957a",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-plain.v1",
-          "preset": "card-plain",
-          "text": "It feels like a fact, because the auditor is sure that the policy is wrong. But ask what the disagreement is about. The purchase price is not in doubt, and neither is the date. What is disputed is management's choice of how to spread the cost, and choices like that are judgments.\n\n\"Factual\" is kept for errors that nobody could defend, such as a wrong date or an amount entered twice. Here management has an argument, even if a poor one, and the auditor's view is that the choice does not suit the asset or the rules.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A dispute over an accounting policy is a dispute over a choice that management made, and choices are judgments. That is why it is not factual, even when the auditor is quite sure that the policy is wrong.\n\nIt helps to ask what the two sides disagree about. The asset's cost is not in question, and neither is the date it was bought. What they dispute is how to spread that cost over the years: the method, or how the policy sets the life. Management has reasons, even if they are weak ones, and the auditor's view is that the choice does not suit the asset or the framework.\n\nThe judgmental type therefore has two halves:\n\n- **Estimates** that the auditor considers unreasonable, such as a warranty liability far below what the claims support.\n- **Policies** that the auditor considers inappropriate, such as a depreciation method that does not match how an asset is used up.\n\n\"Factual\" is for errors that nobody could defend: an amount typed wrong, an invoice booked twice, a purchase recorded in the wrong year. If the policy is fine but someone applied it with bad arithmetic, that error is factual too.\n\nA trap to watch for is to reason that a policy either complies with GAAP or does not, so a wrong one must be a fact. The other is to link \"judgmental\" with estimates alone and forget the second half.",
           "followups": [
-            "What makes a policy inappropriate rather than just unusual?",
-            "What if the policy is right but the math is wrong?",
-            "How is the amount of this misstatement worked out?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-example.v1",
-          "preset": "card-example",
-          "text": "Cub Co. buys delivery scooters that wear out in about three years. Its policy is to depreciate all vehicles over ten. The auditor considers that inappropriate for scooters and computes the difference: **judgmental misstatement**.\n\nOn another page, a clerk typed the cost of one scooter as $54,000 instead of $4,500, so depreciation on it is far too high. Management's policy has nothing to do with that. It is a slip that nobody would defend: **factual misstatement**.\n\nBoth go on the summary. The first leads to a conversation about how long scooters last, and the second to a quick correction.",
-          "followups": [
-            "What if Cub had evidence that scooters last ten years?",
-            "Would changing the life be a change in estimate?",
-            "Does the type affect whether it must be corrected?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-matters.v1",
-          "preset": "card-matters",
-          "text": "A mislabeled item gets handled badly. Call a policy dispute \"factual,\" and the auditor walks into the meeting expecting a quick fix, then finds management with a memo, a consultant, and a long argument.\n\nThe bigger risk is leaving it off the list. A staff member may think that only bad estimates are judgmental and that a policy is management's own affair. The depreciation stays too low, income stays too high, and a lender sees assets carried at amounts they will never return. An inappropriate policy misstates the accounts every year until someone objects.",
-          "followups": [
+            "How does the auditor measure the amount of a judgmental misstatement?",
             "What if management refuses to change the policy?",
-            "How is an acceptable but less suitable policy treated?",
-            "Can a wrong policy affect several years at once?"
+            "Does the type affect whether a misstatement must be accumulated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. buys delivery scooters that wear out in about three years, but its policy is to depreciate every vehicle over ten.\n\n1. The scooters cost $90,000, with no residual value. Under Cub's policy, depreciation is $90,000 ÷ 10 = $9,000 a year.\n2. The auditor's evidence, including how often Cub replaces its scooters, supports three years: $90,000 ÷ 3 = $30,000.\n3. Depreciation for the first full year is short by $30,000 - $9,000 = **$21,000**, and income is overstated by the same amount.\n\nThis is a **judgmental** misstatement. The two sides agree on the cost and disagree on how the policy spreads it.\n\nOn another page, a clerk typed the cost of one scooter as $54,000 instead of $4,500. The policy has nothing to do with it, and nobody would defend it, so it is **factual**.\n\nNow suppose Cub shows records of similar scooters still in service after ten years. Then the policy may suit the asset after all. New evidence can remove a judgmental misstatement, but it could not rescue the typing error.",
+          "followups": [
+            "Would both misstatements go on the auditor's summary?",
+            "What if Cub declines to correct the depreciation?",
+            "How does the $21,000 build up if it stays uncorrected for years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The label matters most because of what gets left out when it is misunderstood. A staff member who thinks that \"judgmental\" covers only estimates may decide that a policy is management's own business and never put it on the list.\n\nSuppose Grizzly Inc. depreciates $2,000,000 of equipment over 20 years when the evidence supports 8. Depreciation is $100,000 a year when it should be $250,000, so income is overstated by $150,000 every year. Nothing in the ledger looks like an error, since each entry follows the policy exactly. After four years, equipment is carried $600,000 above what it should be. A lender who takes that equipment as security is relying on value that has already been used up, and the statements will show a large loss when the assets are finally retired.\n\nThe label also prepares the auditor for the conversation. A factual error ends with a correcting entry. A policy dispute needs evidence about how long the assets last and how they are used, because management can be expected to argue its side. If it still refuses, the misstatement stays on the summary and is evaluated with the others.",
+          "followups": [
+            "What reasons might management give for refusing to correct it?",
+            "How do uncorrected amounts from earlier years enter the evaluation?",
+            "Could a pattern of such choices point to management bias?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-detail": 2
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "da109955c65d",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Keep everything except the crumbs. An error worth a few dollars can be dropped. Anything bigger goes on the list, even if it looks harmless, because small errors add up and you cannot add what you did not write down.\n\nThen ask for all of it to be fixed. Management may say, \"That one isn't material.\" It may be right, but immaterial means that the auditor could live with it, not that it is correct. The fix usually takes one entry, and every error corrected is one less to worry about in the total.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor keeps a list of nearly everything it finds, and asks for all of it to be fixed. Two separate thresholds are easy to confuse here.\n\n- **Clearly trivial** decides what goes on the list. It means an amount so small that it would not matter alone or added to others like it, judged by size, nature, or circumstances. Firms often set it at 5% of materiality or less.\n- **Material** decides what the uncorrected total does to the opinion. It is a far higher bar.\n\nEverything between the two is accumulated. An error of a tenth of materiality is harmless on its own, but ten of them are not, and the auditor cannot add up what it never wrote down.\n\nThe request for correction covers the whole list, for a simple reason: immaterial does not mean right. It means only that the statements could still be fair with the error in them. The auditor communicates the misstatements to the appropriate level of management on a timely basis, while there is still time to fix them. Each correction also shrinks the total left to evaluate.\n\nManagement may refuse some items. That does not remove them from the list. They become **uncorrected misstatements**, which the auditor evaluates later.\n\nA wrong choice on the exam may say to ask only for corrections of material misstatements, or treat \"clearly trivial\" as another way to say \"immaterial.\"",
           "followups": [
-            "How is the clearly trivial threshold set?",
-            "What if management refuses some corrections?",
-            "Is the board told about the uncorrected ones?"
+            "What should the auditor find out if management refuses?",
+            "Why keep a record of misstatements that were corrected?",
+            "Who besides management hears about uncorrected misstatements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-example.v2",
           "preset": "card-example",
-          "text": "Materiality for Bear Co. is $400,000, and the auditor sets clearly trivial at $16,000, which is 4% of it. During the audit it finds:\n\n- a $900 error in petty cash: dropped;\n- a $22,000 unrecorded repair bill: on the list;\n- a $75,000 overstatement of inventory: on the list;\n- a $430,000 error in revenue: on the list.\n\nOnly the last exceeds materiality, but the auditor asks Bear to correct the last **three**. Bear corrects two and declines the $22,000. That one stays on the summary as uncorrected, and the other two are recorded as corrected.",
+          "text": "Materiality for Bear Co. is $400,000, and the auditor sets the clearly trivial threshold at 4% of it: $400,000 × 4% = $16,000. During the audit it finds four errors:\n\n| Error | Amount | On the list? |\n|---|---:|---|\n| Petty cash count | $900 | No, clearly trivial |\n| Unrecorded repair bill | $22,000 | Yes |\n| Inventory overstated | $75,000 | Yes |\n| Revenue error | $430,000 | Yes |\n\nOnly the last exceeds materiality, yet the auditor asks Bear to correct the last **three**. Bear corrects the inventory and the revenue and declines the repair bill. The $22,000 stays on the summary as uncorrected, and the other two are recorded as corrected.\n\nNow change one fact: the $900 is missing because an employee took it. \"Clearly trivial\" is judged by nature and circumstances as well as size, so the auditor would not drop it on its amount alone. A theft may say something about controls over cash that a counting slip would not.",
           "followups": [
-            "Why keep a record of the two corrected errors?",
-            "What if a $900 error were caused by theft?",
-            "How does the auditor evaluate the $22,000?"
+            "What does the auditor ask Bear about the declined correction?",
+            "Do the corrected errors say anything about Bear's controls?",
+            "How is the $22,000 evaluated at the end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the team notes only errors above materiality. It could find nine of $60,000 each, call each immaterial, and write none down. Together they come to $540,000, enough to change a bank's decision, and nobody would ever see the sum.\n\nAsking only for the large corrections does a smaller harm: the client gets used to living with known errors, and each year's leftovers roll into the next. Then the auditor faces a choice about a total that could have been avoided with a few entries.",
+          "text": "A misstatement that is never written down can never be added up. The low bar for the list exists so that small errors are seen together before anyone decides that they do not matter.\n\nSuppose the team on Polar Inc.'s audit notes only errors above materiality of $500,000. Over the engagement it finds nine overstatements of income of $60,000 each. Every staff member calls the one in hand immaterial, and nobody records it. Together they come to 9 × $60,000 = $540,000. Income is materially overstated, the opinion says otherwise, and a bank that would have asked questions renews the loan. No single person on the team ever saw the problem.\n\nAsking for only the large corrections does a slower kind of harm. Known errors stay in the accounts, and many of them carry into the next year, where they join a fresh set. The auditor may then face a difficult evaluation that a few routine entries would have avoided.\n\nThe full request also gives information. When management agrees to fix everything, the statements get better. When it picks and chooses, the auditor learns which errors it prefers to keep, and can ask why.",
           "followups": [
-            "What happens when the total nears materiality?",
-            "How do prior-year errors enter the total?",
-            "Can small errors point to a control problem?"
+            "What pattern of refusals would suggest management bias?",
+            "What if the accumulated total comes close to materiality?",
+            "How do last year's uncorrected errors enter this year's total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.accumulate-and-request-correction.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "bc1a0065f62b",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Fixing the error cleans up the number. It does not explain how the error got there.\n\nIf a cook keeps sending out undercooked chicken and the waiter catches it each time, no customer gets sick, but the kitchen has a problem. The corrected errors are what the waiter caught. They show where the company's own checks failed, how badly, and whether more are likely to be out there on plates that nobody looked at.\n\nSo the auditor keeps the list. One use is the letter about controls, and another is deciding whether it has tested enough.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Correcting an error repairs the number, but it does not explain how the error got into the books. The auditor keeps the corrected ones on record because each may say something about the company's controls, and about errors not yet found.\n\n1. **Control deficiency.** Several corrected errors of the same kind, or from the same place, suggest that a control is missing or is not being performed. One isolated slip says little. A pattern says more.\n2. **Material weakness.** The entity's own controls are supposed to prevent or catch material misstatements. If the auditor finds one that those controls would have missed, that is an indicator of a material weakness. The correction does not change this, because it came from the audit and not from the entity's system.\n3. **Audit plan.** The kind and number of errors may show that others probably exist. The auditor may then need larger samples, or tests in areas it had planned to cover lightly.\n\nTwo questions have to be kept apart. \"Are the financial statements misstated?\" The answer may be no once everything is corrected, and then the opinion on them is not modified for those errors. \"Did the controls work?\" The answer to that can still be no.\n\nAn answer choice that says a corrected misstatement needs no further attention, because it no longer affects the statements, is wrong for this reason.",
           "followups": [
             "Who is told about corrected misstatements?",
-            "Does a corrected error affect the opinion?",
-            "What counts as a pattern?"
+            "What other findings are indicators of a material weakness?",
+            "How is a material weakness reported to a nonissuer's board?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s auditor finds five sales recorded in the wrong month, $900,000 in all, against materiality of $700,000. Polar corrects every one by dinner time.\n\nThe statements are now right, but the list still leads somewhere:\n\n- All five came from one regional office where nobody checks shipping dates. That is a **control deficiency**.\n- Together they were material, and Polar's controls missed them, an indicator of a **material weakness**.\n- The auditor had tested only part of that office's December sales. It now **tests the rest**, and finds two more.\n\nHad the five been crossed off as \"fixed,\" the last two would still be in revenue.",
+          "text": "Polar Inc.'s auditor finds five January sales recorded in December, $900,000 in all, against materiality of $700,000. Polar corrects every one the same day.\n\nRevenue is now right, but the auditor follows the list further:\n\n- All five came from one regional office, where nobody compares sales entries with shipping dates. That is a **control deficiency**.\n- Together they were material, and nothing at Polar would have caught them. That is an indicator of a **material weakness**.\n- The auditor had tested only part of that office's December sales. It now **tests the rest** and finds two more January sales.\n\nHad the five been crossed off as fixed, the last two would still be in revenue.\n\nNow suppose instead that Polar's own monthly review of shipping dates had caught and corrected all five before the auditor arrived. The amounts are the same, but the meaning is reversed: the control detected and corrected the errors on time. There would be no indicator of a material weakness in that.",
           "followups": [
-            "Would Polar's audit committee be told?",
-            "What does this mean for the opinion on ICFR?",
-            "What if the errors came from five different offices?"
+            "Would these findings go to Polar's audit committee?",
+            "How does the auditor judge how severe the deficiency is?",
+            "What if the errors had come from five different offices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Clients like to hear that a corrected error is closed. If the auditor agrees, the board gets a clean bill of health on a department that made a material mistake and did not notice. Next quarter's figures, which come out without an audit, pass through the same department.\n\nThe investor who relies on those has been let down by what the auditor knew and did not say. And there may be a cost in the current year as well: where there were fourteen errors there is often a fifteenth, and the opinion covers it whether or not anyone looked.",
+          "text": "The people who rely on a company need its next set of figures to be right, not only this one. Much of what a company reports between audits, such as monthly results sent to a bank, is never checked by an auditor. If the system behind it lets large errors through, readers of those reports are exposed.\n\nTake Grizzly Industries. Its auditor finds 14 revenue misstatements totaling $380,000, more than materiality, and management corrects all of them. Suppose the auditor treats the matter as closed. The board hears nothing about the revenue department and leaves it as it is. The next quarter, the same department overstates revenue again, this time with no auditor to notice. The bank reads a healthy report, extends more credit, and learns the truth months later, when the annual audit begins.\n\nThere is a risk in the current year as well. Fourteen errors in one area make a fifteenth quite likely. If the plan is not revised, that one stays in revenue under a clean opinion. The record of corrected items is what prompts the auditor to look again before signing.",
           "followups": [
-            "How does the auditor decide on extra procedures?",
-            "What makes an error an indicator of a material weakness?",
-            "Are corrected errors listed in the representation letter?"
+            "How might the auditor revise the plan for revenue?",
+            "Must the auditor tell the board in writing about weak controls?",
+            "Does correcting all 14 errors change the audit opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.why-track-corrected-misstatements.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "9266474bd993",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The list holds only the errors that were found. An audit tests samples, so there are almost certainly some it did not find.\n\nThink of a bridge that can hold ten tons. You have weighed nine tons of trucks on it, and you know that you couldn't weigh them all. You would not wave the next one through.\n\nAs the known total creeps up to the limit, the room left for the unknown ones shrinks to nothing. So the auditor makes room: test more, or have management comb through the area and correct what it finds.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The list shows only the errors that were found, and an audit does not look at everything. Most work is done on samples, so some misstatements will probably remain undetected. The question near the end of the audit is whether there is enough room for them.\n\nThat room is the gap between the accumulated total and materiality. When the total is small, undetected errors would have to be large to matter. As the total climbs, a modest undetected amount is enough to push it over. The known total can be below materiality while the risk that the real total is above it has become too high to accept.\n\nThe auditor has two ways to respond, and may use both:\n\n- **Perform more procedures**, such as testing more items in the areas where the errors came from. This reduces the chance that something was missed.\n- **Ask management to examine the area**, find the actual misstatements, and correct them. This reduces the total itself. The auditor must then test the area again, because management's own check does not show that it is right.\n\nThere is no fixed percentage at which this begins. It is a judgment that depends on how much was tested, where the errors came from, and whether projections, which could be low, are part of the total.\n\nThe trap is a choice that accepts the statements because the total is still \"below materiality.\"",
           "followups": [
-            "How close is too close?",
-            "What must the auditor do after management examines the area?",
-            "Do projected misstatements count in the total?"
+            "Does correcting the known errors solve the problem by itself?",
+            "Why could a projected misstatement be too low?",
+            "Can the auditor revise materiality at this stage?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-example.v2",
           "preset": "card-example",
-          "text": "Materiality for Grizzly Inc. is $500,000. With two weeks to go, uncorrected misstatements total $440,000, all overstating income, mostly in inventory.\n\nThe gap is $500,000 - $440,000 = $60,000. The auditor tested only a fifth of the inventory. Could the untested part hold another $60,000? Easily.\n\nSo it does not sign on the ground that $440,000 is less than $500,000. It asks Grizzly to reprice the whole inventory. Grizzly finds and corrects $310,000 of errors, including the inventory errors already on the list. The auditor tests the repriced figures, and the total drops to a level that leaves plenty of room.",
+          "text": "Materiality for Grizzly Inc. is $500,000. Two weeks before the report is due, uncorrected misstatements total $440,000. All of them overstate income, and most are in inventory.\n\n1. The remaining room is $500,000 - $440,000 = **$60,000**.\n2. The auditor tested only a fifth of the inventory. Another $60,000 of errors in the other four fifths is quite possible.\n3. The auditor therefore does not sign on the ground that $440,000 is less than $500,000. It asks Grizzly to reprice the whole inventory.\n4. Grizzly finds and corrects $310,000 of errors, including the inventory errors already on the list.\n5. The auditor tests the repriced figures and finds them right. The total that remains leaves plenty of room.\n\nNow change one fact: uncorrected misstatements total $50,000. The room is $450,000, and undetected errors would have to be very large to use it up. No extra work is needed for this reason alone.",
           "followups": [
-            "What if Grizzly had refused to reprice?",
-            "Would correcting the errors on the list be enough?",
-            "Why does the direction of the errors matter?"
+            "What if Grizzly refused to reprice its inventory?",
+            "Why must the auditor test the repriced figures?",
+            "What if some of the errors understated income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"We're under the line\" is a dangerous comfort. A lender who receives a clean opinion takes it to mean that the statements are not materially wrong. If $480,000 of errors are known against a $500,000 limit, one missed shipment makes that opinion untrue, and the auditor had every reason to expect one.\n\nThe time pressure is greatest then, since the total peaks in the last days before the report is due. A firm that skips the extra work saves a weekend. If the borrower fails, the summary in its own file shows how thin the margin was.",
+          "text": "A clean opinion tells a lender that the statements are not materially wrong. An auditor that knows of errors just under the limit, in an area it only sampled, has good reason to doubt that statement.\n\nSay Kodiak Co.'s uncorrected misstatements overstate income by $480,000 against materiality of $500,000. The team is tired, the deadline is close, and the total is under the line, so the partner signs. The untested part of receivables holds another $70,000 of overstatement. Income is really overstated by $550,000. The bank reads a clean report, keeps its interest rate low, and renews the loan. When Kodiak misses payments, the auditor's own summary shows that the margin was only $20,000 and that nobody tried to widen it.\n\nThe pressure to stop is strongest at exactly this point, because the total usually peaks in the last days of fieldwork. The rule takes the decision out of that mood. It turns a comfortable comparison, known errors against the limit, into the right one: known errors plus what may have been missed.",
           "followups": [
-            "Can the auditor lower materiality at the end?",
-            "What if qualitative factors apply as well?",
-            "What does the board hear about the total?"
+            "What qualitative factors could make a smaller total material?",
+            "What must the board be told about uncorrected misstatements?",
+            "What happens if management will not correct any of them?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.total-approaching-materiality.card-detail": 1
       }
     },
     {
@@ -241,46 +246,47 @@
       "hash": "3c40ebc08b63",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management made the errors in the first place, and now it says that it has fixed them. Maybe so. But the auditor has seen only the promise, not the result.\n\nA teacher who hands back an essay and says \"correct the spelling\" still reads the second version. Here too: the auditor picks some of the reworked items and checks them. If they are right, good. If errors turn up again, the examination was not thorough and the matter is still open.\n\nManagement's effort helps, because it corrects a lot at once. It is not evidence by itself.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Management's review can correct a lot of errors at once, but it does not give the auditor evidence that none are left. For that, the auditor has to do some testing of its own.\n\nThe sequence usually runs like this:\n\n1. The errors found suggest a wider problem, such as sample errors that project to a large amount.\n2. The auditor asks management to examine the whole class of transactions, balance, or disclosure, find the cause, work out the actual misstatement, and correct it.\n3. Management does so and reports the result.\n4. The auditor **performs additional procedures** to see whether misstatements remain.\n\nThe last step is required for two reasons. The people who did the review work for the entity whose records were wrong, and may be the same people who made the errors. And the auditor's evidence was about the old population. After the corrections the population is different, and nobody independent has looked at it.\n\nThe additional work does not mean repeating the whole examination. The auditor might test a selection of the reworked items, compare them with outside documents, and look at how management found and explained the errors. If the tests turn up more errors, the matter is still open.\n\nWrong answers may accept management's total, or accept a written representation that the area is now correct.",
           "followups": [
-            "When would the auditor ask management to examine an area?",
-            "What if the retest finds more errors?",
-            "Can internal audit do the recheck?"
+            "What kind of finding leads the auditor to ask for this?",
+            "What if management declines to examine the area?",
+            "How do the corrections affect the summary of misstatements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example.v2",
+          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example.v3",
           "preset": "card-example",
-          "text": "A sample suggests Panda Industries left out about $250,000 of payables. Panda's staff reviews January and February payments and records $215,000 of missed invoices.\n\nThe auditor tests its own selection and finds an $18,000 December invoice that staff set aside as unclear. So it checks the other set-aside items before concluding. Management's review alone does not close the matter.",
+          "text": "A sample suggests that Panda Industries left out about $250,000 of accounts payable at year-end. At the auditor's request, Panda's staff goes through all the payments made in January and February and records $215,000 of missed December invoices.\n\n1. The auditor does not compare $215,000 with $250,000 and stop there. The projection was only an estimate, so a different actual figure proves nothing either way.\n2. It picks its own selection of January and February payments and traces them to the suppliers' invoices.\n3. It finds an $18,000 invoice for December goods that the staff had set aside as unclear.\n4. So misstatements **remain**. The auditor checks the other items that were set aside and asks Panda to record what belongs in December.\n\nNow change one fact: the selection turns up nothing, and the explanations for the set-aside items hold up. The auditor then has its own evidence that the area is right, and can take the corrected balance as its conclusion.",
           "followups": [
-            "What happens to the $18,000?",
-            "Why ask management instead of testing everything itself?",
-            "Does this suggest a control deficiency?"
+            "Does the missed invoice suggest a control deficiency?",
+            "What if Panda refuses to record the $18,000?",
+            "Why does the auditor keep a record of the $215,000 corrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skipping the recheck means giving an opinion on management's word in the very area where its work has just been shown to be poor. The people doing the examination may be tired, rushed, or the ones who made the errors. One of them may be hiding something, and an honest-looking cleanup is a fine place to bury it.\n\nA buyer who later finds $300,000 of unpaid bills will ask who checked. \"The client told us it was fixed\" gives the answer away: nobody outside the company had.",
+          "text": "The request goes to management in the area where its records have just proved unreliable. If the auditor accepts the answer without a check, its opinion rests on the work of the people whose errors started the problem.\n\nSuppose errors in a sample of Polar Inc.'s sales invoices project to a $140,000 overstatement of revenue. Polar's staff reprices the year's invoices and corrects $125,000. The figure is close to the projection, so it seems reasonable, and the auditor closes the file. In fact the staff used an old price list for one large customer, and another $200,000 of overstatement was never touched. Revenue and receivables are still materially wrong. An investor who values the company on its sales pays too much, and the audit file holds nothing but a note that management fixed it.\n\nAn honest mistake is only one possibility. A review done by insiders is also a convenient place to leave out an error that someone would rather not explain. A modest test of the reworked items protects against both.",
           "followups": [
-            "How much additional testing is enough?",
-            "What if management refuses to examine the area?",
-            "How do the corrected amounts affect the summary?"
+            "What does the auditor do if its own test finds more errors?",
+            "When does the auditor revise the audit plan?",
+            "How does a high projected error affect the running total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example": 2,
-        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example": 3,
+        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-detail": 2
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "2e42ff60104e",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A \"no\" is information. It might come with a good reason: new evidence that the auditor had not seen, or an amount too small to reopen the books for. Or it might come with a poor one, such as \"we've already told the bank.\"\n\nSo the auditor asks why, and then looks at the answers together. One refusal says little. A manager who accepts every correction that makes profit bigger and turns down every one that makes it smaller is saying a lot, whatever reason is given for each.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When management says no to a correction, the auditor has to understand **why** before deciding what the refusal means. The amount stays on the summary of uncorrected misstatements either way. The reason affects how the auditor weighs it.\n\nReasons vary in quality:\n\n- **New evidence.** Management may show the auditor something that it had not seen, and the item may turn out not to be a misstatement at all.\n- **Immaterial.** This may well be true, but it is the auditor's evaluation that decides it, not management's opinion.\n- **Convenience.** \"We have already told the bank our results\" is a reason to want a number, not a reason that the number is right.\n\nThe auditor then looks at the answers as a set. One refusal says little. A pattern in which each correction that raises income is recorded, and each one that lowers it is turned down, is an indicator of possible **management bias**: a leaning in judgments toward a result that management wants.\n\nBias is different from a proven misstatement. It does not add an amount to the list. It is weighed along with the amounts when the auditor decides whether the statements as a whole are free from material misstatement, and it casts doubt on other judgments by the same people.\n\nAn answer that says the auditor must withdraw, or must accept the refusal because the amount is small, goes wrong at one extreme or the other.",
           "followups": [
-            "What if management says the amount is immaterial?",
-            "What does the auditor do about possible bias?",
-            "Must management put its position in writing?"
+            "What if the declined corrections are material together?",
+            "Are those charged with governance told about the refusals?",
+            "What does management state in writing about uncorrected misstatements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor asks Kodiak Co. to correct four misstatements:\n\n| Correction | Effect on income | Kodiak's answer |\n|---|---:|---|\n| Unbilled services | +$30,000 | Recorded |\n| Overaccrued bonus | +$25,000 | Recorded |\n| Warranty liability too low | -$35,000 | \"Immaterial\" |\n| Obsolete stock | -$28,000 | \"Immaterial\" |\n\nAll four are about the same size. Kodiak found the ones that help income worth recording and the ones that hurt it not worth the trouble. The amounts are far below materiality, but the pattern is an indicator of possible bias. The auditor weighs it along with the $63,000 left uncorrected and looks again at Kodiak's other estimates.",
+          "text": "The auditor asks Kodiak Co. to correct four misstatements, each far below materiality of $600,000:\n\n| Correction | Effect on income | Kodiak's answer |\n|---|---:|---|\n| Unbilled services | +$30,000 | Recorded |\n| Overaccrued bonus | +$25,000 | Recorded |\n| Warranty liability too low | -$35,000 | Declined as immaterial |\n| Obsolete stock | -$28,000 | Declined as immaterial |\n\n1. Uncorrected misstatements overstate income by $35,000 + $28,000 = **$63,000**. By size alone, that is small.\n2. The stated reason does not hold together. If $35,000 is too small to record, so is $25,000, which Kodiak did record.\n3. What separates the two groups is the direction of the effect. That pattern is an indicator of possible bias.\n4. The auditor weighs it along with the $63,000 and looks again at Kodiak's other estimates.\n\nNow suppose that Kodiak had declined all four and given the same reason. Then the refusals would follow size and not direction, and they would not suggest bias. All four would stay on the summary.",
           "followups": [
-            "Does bias make the $63,000 material?",
-            "Is Kodiak's board told about the two refusals?",
-            "What if all four had been declined?"
+            "Could the $63,000 be material for a qualitative reason?",
+            "Will Kodiak's board hear about the declined corrections?",
+            "What kinds of estimates would the auditor look at again?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who wants to steer the result does not need one big lie. A string of small choices will do, each of them defensible. If the auditor writes \"immaterial, declined\" and moves on, it has recorded the evidence of bias without noticing it.\n\nThe same person set the allowance, the warranty liability, and the useful lives, and those run to millions. A bank relying on that income has been given the hopeful version of everything. Asking why, and lining up the answers, is a cheap way to find out whom you are dealing with.",
+          "text": "A company's income can be steered without one large lie. A series of small choices will do it, each easy to defend on its own. The auditor sees such a pattern only by asking for reasons and comparing the answers.\n\nSuppose Bear Co. has declined five corrections over the audit, all reducing income, $20,000 each. The auditor notes \"immaterial, declined\" beside each and moves on. The total of $100,000 is well under materiality, so nothing seems wrong. But the same managers also set the credit loss allowance, the warranty liability, and the useful lives of the equipment, and those run to millions. Each was set at the hopeful end. Because no one connected the refusals to the estimates, the estimates got no second look. Income and assets are overstated, a bank sets loan terms on them, and the first bad year brings large write-downs.\n\nThe evidence of a leaning was in the auditor's own file. Asking why, and setting the answers side by side, takes little time and tells the auditor how far management's other judgments can be trusted.",
           "followups": [
-            "How else can management bias show itself?",
-            "Can bias change the auditor's fraud risk assessment?",
-            "What does the representation letter say about uncorrected items?"
+            "How does the auditor judge an estimate that seems too optimistic?",
+            "What if management gives good evidence for refusing?",
+            "How is the board asked to deal with uncorrected misstatements?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.management-declines-to-correct.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "29f5122ea51b",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-plain.v1",
-          "preset": "card-plain",
-          "text": "You cannot say whether an error is too big until you know the size of the thing it is in.\n\nAt planning time, the auditor guessed. The year wasn't over, so it used a forecast or a few months' results to set the limit. If the year ended much worse than expected, a limit built on the rosy forecast is too generous, and errors that seemed fine under it may not be.\n\nSo before judging the list of errors, check the ruler. If the real figures call for a shorter one, use it.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before the auditor can say whether the uncorrected misstatements are too big, it has to be sure that the measure is still right. Materiality was set during planning, before the year's results were known, often from a forecast or a few months of figures. By the end of the audit, the actual results are available.\n\nThe order matters:\n\n1. **Reassess materiality** using the actual results, and revise it if necessary.\n2. **Then evaluate** the uncorrected misstatements against it, individually and in the aggregate, by size and by nature.\n\nIf the steps are reversed, the auditor may accept errors against a limit that no longer fits the entity. The danger is greatest when results come in well below forecast. A limit built on the higher forecast is too generous, and errors that looked small under it may matter to a reader of the real figures.\n\nReassessing does not always lead to a change. If actual results are close to what was expected, the auditor may confirm the original amount. If materiality does come down, the auditor also considers whether the work done was enough, since the extent of testing was planned around the higher figure.\n\nA wrong choice may say that materiality is fixed at planning and cannot be changed, or that the auditor raises it so that the errors found fit under it. The reason for a revision is the entity's results, never the size of the list.",
           "followups": [
-            "What if the revised materiality is lower?",
-            "Can materiality be revised upward?",
-            "What comes after this step?"
+            "What does the auditor do if the errors exceed the revised amount?",
+            "Which uncorrected misstatements are part of the aggregate?",
+            "Can a misstatement below the revised materiality still be material?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-example.v2",
           "preset": "card-example",
-          "text": "In September, Cub Co. expects pretax income of $4,000,000, and the auditor sets materiality at 5%, or $200,000. Uncorrected misstatements later come to $130,000, which looks safe.\n\nThen the actual results come in. A big customer left in the fall, and pretax income is $2,000,000. At 5%, materiality would be $100,000.\n\nJudged against the old figure, $130,000 passes. Judged against the revised one, it does not. The auditor asks Cub to correct the errors and considers whether testing planned around $200,000 went far enough. If it had skipped this step, it would have accepted a material misstatement as a small one.",
+          "text": "In September, Cub Co. expects pretax income of $4,000,000 for the year. The auditor sets materiality at 5% of it: $4,000,000 × 5% = $200,000. By the end of fieldwork, uncorrected misstatements overstate income by $130,000.\n\n1. The actual results arrive. A large customer left in the fall, and pretax income is $2,000,000.\n2. On the same basis, materiality is now $2,000,000 × 5% = **$100,000**.\n3. The $130,000 would have passed against the old figure. It exceeds the new one.\n4. The auditor asks Cub to correct the errors, and considers whether tests planned around $200,000 went far enough.\n\nIf the auditor had skipped the first step, it would have accepted a material misstatement as a small one.\n\nNow change one fact: actual pretax income is $3,900,000. Then 5% is $195,000, close to the planning figure. The auditor would probably leave materiality where it is and evaluate the $130,000 against it, with qualitative factors still to consider.",
           "followups": [
-            "Would earlier tests have to be redone?",
-            "What if Cub refuses to correct the errors?",
-            "What if actual income had been higher than expected?"
+            "What if Cub refuses to correct the $130,000?",
+            "What qualitative factors would the auditor consider next?",
+            "Why might $130,000 against $195,000 still call for more work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-matters.v2",
           "preset": "card-matters",
-          "text": "A bad year is when lenders look hardest at the statements, and also when a limit set in better times is most wrong. An error of $130,000 means little to a company earning $4,000,000. For one that is barely breaking even, it can be the difference between a profit and a loss.\n\nIf the auditor keeps the old limit, the opinion says \"in all material respects\" about a company that no longer exists. A bank that renews the loan on a small reported profit might have refused if it had seen the small loss.",
+          "text": "The planning figure is most likely to be wrong in the years when readers most need the statements to be right. A company that ends the year far below its forecast has nervous lenders, tight covenants, and managers under pressure. It also has a materiality level that was set for a healthier business.\n\nTake Sloth Bear Co., which planned for pretax income of $3,000,000, with materiality of $150,000. The year goes badly, and it reports $60,000. The auditor holds to $150,000 and accepts $120,000 of uncorrected overstatement. Without those errors, Sloth Bear would have reported a loss: $60,000 - $120,000 = a $60,000 loss. The bank sees a small profit, takes it as a sign that the worst is over, and renews a credit line that it would have reduced. The auditor has said that the statements are fair in all material respects, when the one thing readers wanted to know, profit or loss, was wrong.\n\nChecking the measure first makes the auditor look at the company as it turned out, not as it was expected to be.",
           "followups": [
-            "How is materiality set at the planning stage?",
-            "Do qualitative factors still apply afterward?",
-            "Are corrected errors part of that evaluation?"
+            "Is turning a loss into a profit a qualitative factor?",
+            "How do prior-year uncorrected errors affect the evaluation?",
+            "What opinion follows if material errors stay uncorrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.reassess-materiality-first.card-detail": 1
       }
     },
     {
@@ -382,46 +390,47 @@
       "hash": "0d4f574fcdd2",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Errors that were left alone last year do not vanish on New Year's Day. Some are still sitting in the opening balances and will affect this year too.\n\nIf last December's bills were left out, last year's expense was too low, and this year's is too high when the bills are paid. If a liability was short and is still short, the balance sheet carries the old gap plus whatever was added.\n\nSo the auditor's total is like a credit card statement: this month's purchases, and also the balance you brought forward.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Errors left uncorrected last year do not end with the year. Many carry into the current year's figures, so the auditor adds their effect to the errors found this year before judging the total.\n\nThey carry forward in two main ways:\n\n- **They reverse.** Suppose $20,000 of December bills were left out of Year 1. Year 1 expense was too low. If the bills are expensed when they are paid in Year 2, Year 2 expense is too high by the same amount, although no one made a new mistake.\n- **They stay and build up.** A liability that was too small at the end of Year 1, and is still too small, leaves the Year 2 balance sheet short by the old gap plus any new one.\n\nIn the first case the effect is on Year 2 income. In the second it is mainly on the balance sheet, and Year 2 income shows only the growth in the gap. That is why the auditor looks at the effect on particular accounts as well as at one total.\n\nThe fact that last year's auditor judged an error immaterial settled only last year's question. This year it is weighed again, together with everything else. Those charged with governance are also told about the effect of prior-period uncorrected misstatements.\n\nThe trap is a question that gives this year's errors, adds a sentence about an old one, and offers this year's total alone as a choice.",
           "followups": [
-            "Does an old error always repeat in the same direction?",
-            "What are the other steps in evaluating the aggregate?",
-            "Is the board told about prior-period errors?"
+            "What does the auditor do before evaluating the aggregate?",
+            "Can offsetting errors cancel a material misstatement?",
+            "Are classification errors added to the income total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. understates its liability for unused vacation. In Year 1 the shortfall was $70,000, and management left it uncorrected as immaterial. In Year 2 it grows by another $65,000. Materiality is $120,000.\n\nLook only at Year 2's new error, and $65,000 is well under the limit. But the liability on the Year 2 balance sheet is short by $70,000 + $65,000 = **$135,000**, which is above it.\n\nThe auditor includes the amount carried over from Year 1 and asks Koala to correct the full $135,000. The error grew material one harmless-looking year at a time.",
+          "text": "Koala Co. understates its liability for unused vacation. At the end of Year 1 the shortfall was $70,000, and management left it uncorrected as immaterial. In Year 2 it grows by another $65,000. Materiality is $120,000.\n\n1. This year's new error is $65,000, well under the limit.\n2. The liability on the Year 2 balance sheet is short by both amounts: $70,000 + $65,000 = **$135,000**.\n3. That is above materiality, so the liability is materially misstated even though neither year's slice was.\n4. The auditor asks Koala to correct the full $135,000, not only the $65,000.\n\nNow change one fact. Suppose Koala had corrected the $70,000 before its Year 1 statements were issued. Then nothing carries over from Year 1. The shortfall at the end of Year 2 would be $65,000 alone, below materiality, and the auditor would go on to consider whether any qualitative factor makes it matter.",
           "followups": [
-            "How would Koala record the correction?",
-            "What was the auditor's duty in Year 1?",
-            "What if the Year 1 shortfall had reversed by itself?"
+            "What if Koala agrees to correct only the $65,000?",
+            "Must the auditor tell the board about the Year 1 shortfall?",
+            "What if materiality had been revised down during Year 2?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave out the old errors, and a company can walk past materiality in small steps. Each year's slice is acceptable, each year's report is clean, and the balance sheet drifts further from the truth. One day a new CFO or a buyer adds it up, and the company takes a large charge that belongs to five earlier years.\n\nThe people who invested during those years paid too much, and the auditor cannot claim that it didn't know, because each slice is in its own files. Bringing the old amounts forward forces the question while it is still small.",
+          "text": "A company can drift a long way from the truth in small steps if each year is judged alone. Looking back closes that path.\n\nSuppose Panda Industries underaccrues its warranty liability by $40,000 every year, and materiality is $150,000. Each year the auditor sees a $40,000 error, calls it immaterial, and moves on. After five years, the liability is short by 5 × $40,000 = $200,000. The balance sheet is materially wrong, and no year's file says so. Then a buyer does its own review of Panda before a purchase, finds the gap, and cuts its offer. The owners feel misled, and the bank that lent against the earlier balance sheets learns that Panda owed more than it was told. When the correction is finally made, five years of cost arrives at once.\n\nThe auditor cannot say that it did not know, because each slice was in its own working papers. Bringing the old amounts forward raises the question in the fourth year, when the total reaches $160,000, or sooner, when the correction is still small.",
           "followups": [
-            "Where does the auditor keep track of these errors?",
-            "Do prior-period errors affect income or only the balance sheet?",
-            "What if management corrects only this year's part?"
+            "Where does the auditor list uncorrected misstatements?",
+            "Why should small errors be corrected in the year they arise?",
+            "What if management keeps declining the same correction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.aggregate-includes-prior-periods.card-detail": 1
       }
     },
     {
@@ -429,46 +438,47 @@
       "hash": "3b571dc85217",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Three mistakes, but only two of them change the profit.\n\nCount too much inventory at year-end, and it looks as if less was sold, so costs are too low and profit is too high. Forget some wages, and an expense is missing, so profit is too high again. Those two push the same way, so they add up.\n\nThe third is a cost sitting in the wrong drawer. It was subtracted once, as it should be, only under the wrong heading. Moving it changes gross profit but leaves the final figure alone.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only misstatements that change pretax income belong in the income total, so each one has to be tested for its effect before anything is added.\n\n- **Ending inventory.** Cost of goods sold is what was available for sale less what is left. Count too much as left, and cost of goods sold is too low, so income is too high. Assets are overstated by the same amount.\n- **Wages not accrued.** An expense of the year is missing, so income is too high. Here liabilities are understated.\n- **Selling expense in cost of sales.** The expense was deducted, only on the wrong line. Gross profit is too low and selling expense is too low by the same amount, so pretax income is right.\n\nThe first two push income in the same direction, so they add. If one of them had understated income, the auditor would net it, but would still look at each on its own. A misstatement that is material by itself is unlikely to be excused by another that happens to offset it.\n\nLeaving the classification error out of the total does not mean ignoring it. It stays on the summary with an income effect of zero, and the auditor judges it by the lines it affects and by any subtotal, ratio, or covenant that depends on them.\n\nRemember the direction of the inventory effect. Overstated **ending** inventory overstates income. Overstated **beginning** inventory does the opposite, because it raises cost of goods sold.",
           "followups": [
-            "What would the classification error do to gross profit?",
-            "What if one error had understated income?",
-            "Is $85,000 material?"
+            "What are the total effects on assets and liabilities?",
+            "How is the $90,000 classification error judged for materiality?",
+            "What does the auditor do with this total next?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps.v2",
+          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Inventory:** overstated ending inventory makes cost of goods sold too low, so income is **$60,000 too high**.\n2. **Wages:** unrecorded expense makes income **$25,000 too high**.\n3. **Classification:** $90,000 sits in the wrong expense line, so the income effect is **$0**. Evaluate it against those lines.\n4. **Total:** $60,000 + $25,000 = **$85,000 overstated**.\n\nThe common slip is adding all three.",
+          "text": "1. **Inventory.** Ending inventory is subtracted in computing cost of goods sold. Overstating it by $60,000 makes cost of goods sold $60,000 too low, so pretax income is **$60,000 too high**.\n2. **Wages.** The $25,000 was earned by employees this year but never recorded. Expense is $25,000 too low, so pretax income is **$25,000 too high**.\n3. **Classification.** The $90,000 was deducted once, as it should be, but in cost of sales. Moving it lowers one expense line and raises another: -$90,000 + $90,000 = **$0** effect on pretax income.\n4. **Total.** Both effects go the same way, so add them: $60,000 + $25,000 = **$85,000 overstated**.\n5. **Set the $90,000 aside, not away.** Gross profit is reported $90,000 too low, so evaluate that error against gross profit and the two expense lines.\n\nAn easy mistake is adding all three: $60,000 + $25,000 + $90,000 = $175,000. Another is netting the wages against the inventory, $60,000 - $25,000 = $35,000, as if a missing expense made income too low.",
           "followups": [
-            "What are the effects on assets and liabilities?",
             "What if beginning inventory had been overstated instead?",
-            "How is the $90,000 judged for materiality?"
+            "Which columns does the auditor's summary usually have?",
+            "Is $85,000 material if a covenant depends on income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-matters.v2",
           "preset": "card-matters",
-          "text": "A summary that adds everything together gives the wrong answer in both directions. At $175,000, the auditor might tell a client that its income is materially wrong when it isn't, and start a fight over nothing. If the two real errors were hidden inside a list of reclassifications, it might miss that income is overstated.\n\nKeeping the $90,000 out of the total is not the same as forgetting it. It makes gross profit look $90,000 worse than it is, and a buyer who prices the company on its gross margin could walk away for no good reason.",
+          "text": "The total is the number that the auditor compares with materiality, so what goes into it can decide whether the opinion is right.\n\nSuppose materiality for this company is $150,000. Add all three items, and the total is $175,000. The auditor tells management that income is materially misstated and threatens a modified opinion, when income is really off by $85,000. The company spends its last week before the deadline on a problem that does not exist, or its lender receives a qualified report that it did not deserve.\n\nThe opposite mistake is just as easy. If the summary is a long list of reclassifications, someone may decide that \"none of these affect income\" and pass over the inventory and the wages. Pretax income then stays $85,000 too high, and a bank that sets a loan limit on earnings lends too much.\n\nThe $90,000 can hurt someone too. It makes gross profit look $90,000 lower than it is. A buyer who values the business on its gross margin would offer less, and the owners would lose by an error that never touched the bottom line. That is why the auditor keeps it on the summary and judges it separately.",
           "followups": [
-            "Which columns does the auditor's summary have?",
-            "When does a classification error become material?",
-            "Does the direction of each error matter?"
+            "When does a classification misstatement become material?",
+            "Could the $85,000 be material even though it is below $150,000?",
+            "Why are corrected misstatements listed as well?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps": 2,
-        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps": 4,
+        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-detail": 1
       }
     },
     {
@@ -476,46 +486,47 @@
       "hash": "051ca35bfa16",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Size is only the first question. The second is, \"What does this error do?\"\n\nThis one hands money to the people who prepare the statements. Without it, no bonus. That makes a small number interesting: perhaps it was an accident, or perhaps someone needed $45,000 more income and found it.\n\nA sprinter who wins by a hundredth of a second after starting early did not gain much time, but the result is wrong all the same. The amount sits on the exact spot where it changes an outcome, so its small size is no excuse.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Materiality asks whether a misstatement would affect the judgment of someone relying on the statements. Size is a good first test, but it cannot be the only one, because a small error can sit on exactly the spot where it changes an outcome.\n\nHere the outcome is pay. Without the $45,000, the managers miss the target. With it, they are paid. So the error benefits the very people who prepare the statements, and that raises the question of whether it was an accident.\n\nOther circumstances can have the same effect. The most commonly tested are these:\n\n- **Compliance:** the error keeps the entity from violating a debt covenant or another requirement.\n- **Trends:** it turns a loss into a profit or hides a fall in earnings.\n- **Segments:** it is small for the entity but large for a reportable segment.\n- **Fraud:** it was intentional, which puts management's integrity in question.\n\nThese factors work in one direction in most questions: they make a small amount material. Finding one does not end the auditor's judgment, and a bonus effect does not prove fraud. It does mean that the auditor cannot dismiss the error with a comparison of $45,000 to $300,000.\n\nThe exam pattern is easy to recognize. The question gives an amount well below materiality and then adds one fact. That fact is usually the point.",
           "followups": [
-            "What are the other qualitative factors?",
-            "Does the bonus make this fraud?",
-            "What happens to the opinion if it isn't corrected?"
+            "What happens to the opinion if the error is not corrected?",
+            "How does an effect on a debt covenant change the evaluation?",
+            "Can a misstatement above materiality ever be immaterial?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example.v2",
+          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries' materiality is $600,000, and two $50,000 errors remain.\n\nOne is freight recorded as office expense. It changes no pay, covenant, or key ratio, so it is immaterial. The other records revenue a week early, turning a $20,000 loss into a $30,000 profit. That changes what investors see, so it can be material despite its size.",
+          "text": "Panda Industries' materiality is $600,000. Two uncorrected errors remain, each $50,000.\n\n1. **Freight recorded as office expense.** Both lines are operating expenses. Income, pay, covenants, and key ratios are all unchanged, and the amount is small for each line. The auditor can conclude that it is immaterial.\n2. **Revenue recorded a week early.** Without this error, Panda would report a loss of $20,000. With it, Panda reports -$20,000 + $50,000 = $30,000 of profit. Turning a loss into a profit is a qualitative factor, so the error **can be material** at one twelfth of materiality.\n\nThe amounts are the same. What separates them is what each one changes.\n\nNow change one fact: before the errors, Panda's income was $4,000,000. The early revenue makes it $4,050,000. No loss is hidden, no trend changes, and suppose that no bonus or covenant is close to its limit. The $50,000 is then a small error that the auditor would still ask Panda to correct, but would probably judge immaterial if it stayed.",
           "followups": [
-            "What if the second error was intentional?",
-            "How would a covenant change the first error?",
-            "Why aren't the two errors added together?"
+            "What if the early revenue had been recorded on purpose?",
+            "Why ask for correction of an error judged immaterial?",
+            "Would the freight error be added to the income total?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-matters.v2",
           "preset": "card-matters",
-          "text": "Managers who know the auditor's limit know how much they can get away with. If size alone decided, there would be an allowance of just under $300,000 a year to spend on bonuses, covenants, and beating last year.\n\nShareholders pay for it twice: the bonus itself, and the false picture that earned it. Looking at what the error accomplishes takes that allowance away. It also tells the auditor how far to trust the rest, since the same people who gained from this one signed the representation letter and chose every other estimate.",
+          "text": "If size alone decided, managers who knew the auditor's materiality would have a free allowance. They could misstate income by a little less than the limit each year and spend it wherever it did the most good for them.\n\nFollow this case. The managers' plan pays out if income reaches a target, and income falls $45,000 short. Someone records $45,000 of revenue early. The auditor compares it with $300,000, calls it small, and signs. The shareholders lose twice. The company pays a bonus of, say, $400,000 that was never earned, and the board believes that managers met a goal they missed, so it renews their contracts and raises the next target from a false base. The cost to the company is many times the size of the error.\n\nThe auditor loses something as well. The people who gained from this entry also made the other estimates in the statements and will sign the representation letter. An auditor who waves the error through has missed a signal about how far their word can be trusted, and about where else in the accounts to look.",
           "followups": [
-            "Should the auditor tell the board about the bonus?",
-            "Does this change the auditor's view of fraud risk?",
-            "Can an error above materiality ever be immaterial?"
+            "What would the auditor tell those charged with governance?",
+            "Would a pattern of errors favoring income suggest bias?",
+            "What if management agrees to correct the $45,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example": 2,
-        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example": 3,
+        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-detail": 1
       }
     },
     {
@@ -523,46 +534,47 @@
       "hash": "b8c7315b8417",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Management has been asked to fix something important and has said no. The auditor cannot change the statements, but it can change what it says about them.\n\nHow much it says depends on how far the damage spreads. If the error is shut in one room, the report says that the house is sound except for that room. If it runs through the walls, there is no \"except for\": the house is not sound.\n\n\"Except for\" is a qualified opinion. \"Do not present fairly\" is an adverse one.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When management will not correct a material misstatement, the statements are materially misstated, and the auditor has to say so. How strongly depends on one more question: is the effect **pervasive**?\n\n- **Qualified opinion.** The effect is material but contained. The report says that the statements are presented fairly **except for** the effects of the matter it describes. A reader can set that part aside and use the rest.\n- **Adverse opinion.** The effect is material and pervasive. The report says that the statements are **not presented fairly**. An effect is pervasive when, for example, it reaches many parts of the statements, or a large share of them, so that no exception would leave something useful behind.\n\nThe auditor reaches this point only after the earlier steps. It has asked for the corrections, reassessed materiality, and evaluated what is left, individually and in the aggregate, by size and by nature. So the opinion can be modified even when the uncorrected total is below materiality, if a qualitative factor such as a covenant makes it material.\n\nManagement can still avoid the modification by correcting the statements before the report is issued.\n\nTwo distinctions are tested often. A misstatement never leads to a **disclaimer**, which is for an auditor that could not obtain enough evidence. And a misstatement that is not material needs no modification at all, though the auditor still asks for the correction.",
           "followups": [
-            "What makes an effect pervasive?",
-            "What if the errors are immaterial?",
-            "Where does the report explain the misstatement?"
+            "What would make a small misstatement material here?",
+            "Is the board told before the opinion is modified?",
+            "Does a material weakness in controls change this opinion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Two private companies refuse to correct material misstatements.\n\n**Bear Co.** will not write down $900,000 of outdated stock. Inventory, cost of sales, taxes, and equity are affected, and the rest of the statements can be relied on. **Qualified.**\n\n**Grizzly Inc.** has kept its books on a cash basis but says that its statements follow GAAP. Receivables, payables, revenue, nearly every expense, and equity are wrong, by large amounts. No list of exceptions would leave anything useful behind. **Adverse.**\n\nIf either company corrected its books before the report was issued, the misstatement would be gone and the opinion would be unmodified.",
+          "text": "Honeycomb & Hollow LLP audits two private companies, and each refuses to correct a material misstatement.\n\n**Bear Co.** will not write down $900,000 of outdated stock. Inventory, cost of sales, income tax, and equity are wrong. Cash, receivables, debt, revenue, and the other notes can be relied on. The effect is confined to a few accounts, so the opinion is **qualified**.\n\n**Grizzly Inc.** has kept its books on a cash basis but says that its statements follow GAAP. Receivables, payables, accrued liabilities, revenue, nearly every expense, and equity are wrong by large amounts. No list of exceptions would leave a usable set of statements, so the opinion is **adverse**.\n\nNow change one fact: Bear records the $900,000 write-down two days before the report is issued. The misstatement is gone, and on this point the opinion is **unmodified**. The auditor still considers why Bear's own controls did not raise the problem, and whether that is a material weakness.",
           "followups": [
-            "How would Bear's opinion paragraph read?",
-            "Could several small errors lead to a qualified opinion?",
-            "What if the auditor couldn't get evidence instead?"
+            "Could several smaller errors together lead to a qualified opinion?",
+            "What does the auditor tell Bear's board about uncorrected errors?",
+            "How would the auditor report a material weakness at Bear?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-matters.v2",
           "preset": "card-matters",
-          "text": "The choice tells a lender what to do with the pages. A qualified opinion says, \"Adjust this line and carry on.\" An adverse one says, \"Put these down.\"\n\nSay \"qualified\" about statements that are wrong throughout, and the lender corrects one figure, trusts the rest, and lends against a business it does not understand. Say \"adverse\" about one bad inventory number, and a decent company may lose its credit line over a problem that a reader could have handled with a pencil. The auditor answers for either, since the label is the auditor's own.",
+          "text": "The opinion tells readers what they can still do with the statements. A qualified opinion says that one part needs adjusting and the rest can be used. An adverse opinion says that none of it should be relied on as it stands. The wrong choice sends them in the wrong direction.\n\nSuppose Kodiak Co. has left a subsidiary's large debts and losses out of its statements and refuses to fix them. The omission reaches assets, liabilities, revenue, expenses, and equity. If the auditor issues a qualified opinion, the bank adjusts for the point described, trusts the rest, and lends to a business that owes far more than the pages show. When Kodiak cannot pay, the bank finds that almost nothing it relied on was right.\n\nThe other error does harm too. Suppose Kodiak's only fault is one overstated inventory line. An adverse opinion tells the bank that the whole set is unreliable. It may call the loan of a sound company over a figure that a reader could have adjusted from the auditor's description.\n\nThe threat of either opinion has a use of its own. Most managers would rather record the correction than explain the report.",
           "followups": [
-            "Does the auditor tell the board before modifying?",
-            "How do qualitative factors affect this decision?",
-            "Why isn't a disclaimer an option here?"
+            "What steps come before the auditor modifies the opinion?",
+            "What reasons might management give for not correcting?",
+            "How is a reader told about material misstatements that remain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.uncorrected-material-opinion.card-detail": 1
       }
     },
     {
@@ -570,46 +582,47 @@
       "hash": "bdbba0074c76",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A classification error moves an amount from one line to another. The total stays the same, so comparing it with a limit built for income does not tell you much.\n\nWhat you want to know is whether anyone reads the line it left or the line it went to. Moving $500,000 between two large, similar asset lines may change nothing that a reader cares about. Moving $100,000 out of current liabilities may make a struggling company look able to pay its bills.\n\nSo ask what the error changes: a loan condition, a subtotal, a ratio. Then decide.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A classification misstatement puts an amount on the wrong line without changing the total that the two lines share. Overall materiality is usually built from a total such as pretax income, so comparing the two sizes does not say much. What matters is whether anyone relies on the lines, subtotals, or ratios that the error moves.\n\nThe auditor looks at three things:\n\n- **Contracts.** Does the error affect a debt covenant or another requirement? Debt due within a year shown as long-term is the classic case, because it raises the current ratio.\n- **Lines and subtotals.** Is the amount large next to the lines it left and entered? Does it change gross profit, operating income, or total current liabilities?\n- **Key ratios.** Would a reader's view of liquidity or profitability change?\n\nThe judgment can go either way. A misclassification larger than materiality may be immaterial if it moves between two large, similar lines and changes no subtotal, income figure, or key ratio. One smaller than materiality is material if it hides a breach of a loan agreement.\n\nA classification misstatement still goes on the auditor's summary, but it is not added to the misstatements that change income.\n\nWatch for two wrong answers. One says that such an error is never material because net income is right. The other says that it is material whenever it exceeds the materiality amount.",
           "followups": [
-            "Is a classification error still added to the summary?",
-            "Which ratios matter most?",
-            "Can an intentional misclassification be immaterial?"
+            "What are some examples of classification misstatements?",
+            "Does management have to be asked to correct an immaterial one?",
+            "What opinion follows if a material one stays uncorrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-example.v2",
           "preset": "card-example",
-          "text": "Materiality for Kodiak Co. is $300,000. Two amounts are on the wrong lines.\n\n**$420,000** of computer equipment is reported with furniture, two lines of $9,000,000 and $6,000,000 within property and equipment. The subtotal, income, and every ratio are unchanged. The auditor can conclude that it is **immaterial**, though it exceeds $300,000.\n\n**$110,000** of cost of sales is reported as administrative expense. Gross profit goes from $1,950,000 to $2,060,000, and Kodiak's license from a major brand requires gross profit of at least $2,000,000. The error hides a breach, so it is **material** at about a third of the limit.",
+          "text": "Materiality for Kodiak Co. is $300,000. Two amounts are on the wrong lines.\n\n**$420,000 of computer equipment is reported with furniture.** The lines are $9,000,000 and $6,000,000, both within property and equipment. The amount is under 10% of either line. The subtotal, income, and every key ratio are the same. The auditor can conclude that it is **immaterial**, although it exceeds $300,000.\n\n**$110,000 of cost of sales is reported as administrative expense.** Reported gross profit is $2,060,000. Classified correctly, it is $2,060,000 - $110,000 = $1,950,000. Kodiak's license from a major brand requires gross profit of at least $2,000,000. The error hides a breach, so it is **material** at about a third of the limit.\n\nNow change one fact: the license requires gross profit of $1,500,000. Both figures pass, so no contract depends on the error. The auditor would look at whether a 5% or so change in gross profit matters to readers in some other way, and might well conclude that it does not.",
           "followups": [
-            "Would the first error still be sent to management?",
-            "What if there were no license requirement?",
-            "How would the second error affect the opinion?"
+            "Would the auditor still ask Kodiak to correct the first error?",
+            "How does the second error affect pretax income?",
+            "What if Kodiak misclassified the $110,000 on purpose?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Judge by size alone and you get it wrong in both directions. A big, harmless swap between two asset lines holds up the report for a week. A small one that keeps a company inside its loan agreement slips through as \"below materiality.\"\n\nThe bank is the loser in the second case. It agreed to certain ratios so that it would be warned early, while it could still ask for security or stop lending. A shift of $110,000 from one line to another switches off the warning, and the bank finds out when the money is gone.",
+          "text": "Many decisions rest on lines and ratios, not on net income. Lenders watch the current ratio, and buyers watch the gross margin. An error that leaves the total alone can still mislead the people who look at the parts.\n\nTake Grizzly Industries, whose loan agreement requires a current ratio of at least 1.5. It has current assets of $3,800,000 and reports current liabilities of $2,500,000, for a ratio of 1.52. But $250,000 of debt due within the year is shown as long-term. An auditor who compares $250,000 with materiality of $400,000 passes it. Correctly classified, current liabilities are $2,750,000 and the ratio is 1.38, which breaks the covenant. The bank asked for that ratio so that it would be warned early, while it could still ask for security or stop lending. It gets no warning, and it finds out when the money is short.\n\nJudging by size alone also wastes effort on harmless items. A large amount on the wrong one of two similar asset lines could hold up a report, or lead to a modified opinion, although no reader's decision depends on it.",
           "followups": [
-            "Can a covenant be affected without changing net income?",
-            "What does the auditor ask management to do?",
-            "Is this evaluated with the income misstatements?"
+            "What other qualitative factors can make a small error material?",
+            "Who must be told if Grizzly does not correct the debt?",
+            "Is this error added to the errors that change income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-detail": 2
       }
     },
     {
@@ -617,46 +630,47 @@
       "hash": "9533b353dbfb",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The bank said, \"Keep $2 of short-term assets for every $1 of bills due soon.\" The company seems to pass, but only because one of those bills was put in the long-term pile.\n\nPut the $60,000 back where it belongs and there is only $1.80 for every $1. The company has broken its promise, and the bank may be entitled to call the loan.\n\nSo it doesn't help that $60,000 is less than $100,000. The error turns a \"no\" into a \"yes\" on the one question the bank asked.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-detail.v2",
+          "preset": "card-detail",
+          "text": "The error is material because it changes the answer to the one question the lender asked: does the company keep at least $2.00 of current assets for each $1.00 of current liabilities? As reported, it does. With the $60,000 of debt where it belongs, it does not.\n\nThe amounts explain why such a small error has so much effect. A 2.0 ratio with $900,000 of current assets allows current liabilities of $900,000 ÷ 2.0 = $450,000. The company reports $440,000, so it has only $10,000 of room. Any misclassified debt above $10,000 would hide a violation, and this one is six times that.\n\nThree points about the evaluation:\n\n- **Size does not decide it.** The $60,000 is below materiality of $100,000, but a classification error is judged by its effect on contracts, lines, and ratios, not by that comparison alone.\n- **Net income is right.** The debt was recorded, only in the wrong section. Total liabilities are right too. Neither fact makes the error harmless.\n- **The violation has consequences.** A lender may gain the right to demand payment, and a reader would want to know that.\n\nThe wrong answers to watch for say that the error is immaterial because it is below $100,000, or because it does not affect income. A question of this kind gives a covenant for a reason, so compute the ratio both ways before choosing.",
           "followups": [
-            "Does this error change net income?",
-            "What if the corrected ratio were exactly 2.0?",
-            "What if the covenant required only 1.5?"
+            "What if the covenant required a current ratio of only 1.5?",
+            "What other contracts might depend on classification?",
+            "Must the error be communicated to the board if it is corrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps.v2",
+          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Ratio as reported:** current assets ÷ current liabilities = $900,000 ÷ $440,000 = 2.05, which passes.\n2. **Correct the liabilities:** add the omitted current debt: $440,000 + $60,000 = $500,000. Current assets do not change.\n3. **Ratio corrected:** $900,000 ÷ $500,000 = **1.8**, below 2.0.\n4. **Judge the effect:** it hides a covenant violation, so it is **material**, even though $60,000 is below the $100,000 materiality.",
+          "text": "1. **Ratio as reported.** The covenant is tested on current assets ÷ current liabilities: $900,000 ÷ $440,000 = 2.045, or about **2.05**. That is above 2.0, so the company appears to comply.\n2. **Correct current liabilities.** The $60,000 is due within a year, so it belongs in current liabilities: $440,000 + $60,000 = **$500,000**.\n3. **Check current assets.** Moving debt between two liability sections does not change any asset, so they stay at $900,000.\n4. **Ratio as corrected.** $900,000 ÷ $500,000 = **1.8**, below the required 2.0. The covenant is violated.\n5. **Judge the misstatement.** It turns a violation into apparent compliance, so it is **material**, even though $60,000 is less than the $100,000 materiality.\n\nAn easy mistake is to stop after comparing $60,000 with $100,000 and never compute a ratio. Among those who do compute one, an easy slip is to subtract the debt instead of adding it: $440,000 - $60,000 = $380,000, and $900,000 ÷ $380,000 is about 2.37, which seems to show no problem at all.",
           "followups": [
-            "How small an error would still break this covenant?",
-            "What if current assets were misclassified too?",
-            "What opinion follows if management won't correct it?"
+            "How large an error would just break this covenant?",
+            "What if a current asset had been misclassified as well?",
+            "What opinion follows if management will not correct it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "The lender built this ratio into the contract as an alarm. If the debt stays in the wrong place, the alarm never sounds. The bank keeps lending, perhaps advances more, and gives up the months in which it could have asked for collateral.\n\nOther readers are misled too. A supplier deciding whether to ship on credit sees a company that covers its short-term bills twice over, when it does not. If the auditor passes the error as small, its report tells both of them that nothing important is wrong, and that is the point they will raise.",
+          "text": "A covenant is a lender's early warning. It lets the bank step in while the borrower can still recover, or while there is still something to collect. A misclassified $60,000 switches the warning off without changing income or total debt, so nothing else in the statements gives it away.\n\nSuppose the auditor passes the error because it is below materiality. The bank receives statements that show a ratio of 2.05 and an unmodified report. It keeps the rate, advances another $200,000, and does not ask for collateral. In fact the company has only $1.80 of short-term assets for each $1.00 due soon. Six months later it cannot meet its payments, and the bank has lent more on the strength of a test that the company had already failed.\n\nA supplier can be hurt in the same way. It reads the balance sheet, sees short-term bills covered more than twice, and ships goods on credit.\n\nThe auditor is exposed as well. The covenant was in the loan agreement, the debt's due date was in the same file, and one division would have shown the problem. \"It was only $60,000\" does not explain why nobody did it.",
           "followups": [
-            "What other contracts might depend on ratios?",
-            "Would the auditor tell the board about this error?",
-            "Could the misclassification have been intentional?"
+            "How does management's motive affect the auditor's evaluation?",
+            "Could this misclassification point to a control deficiency?",
+            "What does the auditor ask management to do first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps": 2,
-        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps": 4,
+        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-detail": 2
       }
     },
     {
@@ -664,37 +678,37 @@
       "hash": "026794ab9778",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Ask two things about a broken control. Could it really let an error through? And would the error be a big one?\n\nTwo yeses make a material weakness. If the chance is only remote, or the most that could go wrong is small change, it isn't one.\n\nThat does not end the matter. There is a middle category for problems that are not disastrous but that the board should hear about, the way a mechanic mentions tires that will need replacing by spring. Whether something belongs there is a judgment, with no formula.",
-          "followups": [
-            "What does \"more than remote\" mean in practice?",
-            "How do compensating controls fit in?",
-            "Who must be told about each kind?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-example.v1",
-          "preset": "card-example",
-          "text": "Three broken controls at Koala Co., a private company with materiality of $400,000:\n\n- No one checks the prices loaded into the billing system, which handles $25,000,000 of sales. An error is quite possible and could be large. Both conditions are met: **material weakness**.\n- Expense reports under $100 are paid without receipts. Errors are likely, but they total about $15,000 a year. The size is missing: at most a **significant deficiency**.\n- Approvals of write-offs are sometimes undocumented, but the chief executive reviews every one each month. The likelihood is low. Koala's auditor thinks the board should know: **significant deficiency**.\n\nNo misstatement has been found in any of the three.",
-          "followups": [
-            "What if the billing errors had already happened?",
-            "Could the second and third combine into something worse?",
-            "Must Koala's auditor report all three in writing?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters.v2",
-          "preset": "card-matters",
-          "text": "The label decides who acts and how fast. \"Material weakness\" gets a board's attention, and at a public company with an integrated audit it means an adverse public opinion on internal control. Call a billing flaw that may misprice thousands of invoices a significant deficiency to spare feelings, and it goes on a list for next year while invoices go out.\n\nCall everything a material weakness, and boards stop listening and public companies' shares may drop over missing receipts. Two questions, likelihood and size, keep the label tied to the harm that could be done.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-detail.v2",
+          "preset": "card-detail",
+          "text": "Severity is measured by two questions about a control that does not work: how likely is it to let a misstatement through, and how large could that misstatement be?\n\n- **Likelihood.** \"Reasonable possibility\" means more than remote. It does not mean probable, so a chance well short of likely can be enough.\n- **Size.** The potential misstatement has to be material. The auditor thinks about the amounts and the volume of transactions that pass through the control, not only about errors already found.\n\nA **material weakness** needs both. If one is missing, the auditor asks a third question: is the matter important enough to deserve the attention of those charged with governance? If so, it is a **significant deficiency**. If not, it is a deficiency and no more. There is no formula for that line.\n\nThree things affect the answer:\n\n- **Compensating controls.** Another control that would catch the error can lower the severity.\n- **Combinations.** Deficiencies that affect the same account or assertion may be a material weakness together, though none is alone.\n- **What could happen, not what did.** A year without errors does not show that the control works.\n\nMixing up the terms is a trap to watch for. Watch for a choice that requires an actual misstatement, or one that says \"probable\" where the definition says \"reasonable possibility.\" Another trap is to treat a significant deficiency as a smaller amount, when it is really a judgment about importance.",
           "followups": [
             "What findings are indicators of a material weakness?",
-            "Does a material weakness change the audit opinion?",
-            "When is a deficiency neither of these?"
+            "Which of these must be communicated in writing?",
+            "How does a material weakness affect an issuer's audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-example.v2",
+          "preset": "card-example",
+          "text": "Koala Co. is a private company with materiality of $400,000. Its auditor finds three broken controls and no misstatements.\n\n- **Billing prices.** No one checks the prices loaded into the system, which bills $25,000,000 a year. A wrong price is quite possible, and an error of only 2% would be $500,000. Both conditions are met: **material weakness**.\n- **Small expense reports.** Reports under $100 are paid without receipts. Errors are likely, but the total is about $15,000 a year. The size is missing, so this is at most a **significant deficiency**.\n- **Write-off approvals.** They are sometimes not documented, but the chief executive reviews every write-off each month. A large error is unlikely to get through. The auditor thinks that Koala's board should know, so it is a **significant deficiency**.\n\nNow change one fact: a sales manager compares each price loaded with the approved price list every week, and the auditor's tests show that this works. A material billing error is then much less likely, and the first item would no longer be a material weakness.",
+          "followups": [
+            "Must the auditor report all three to Koala's board in writing?",
+            "Could two of these deficiencies combine into something worse?",
+            "Does it matter that no misstatement was found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The label decides who hears about the problem and how quickly they act. If it is wrong in either direction, the wrong people relax or the wrong people worry.\n\nSuppose Honeycomb & Hollow LLP finds that nobody at Polar Inc. checks changes to customer credit limits, in a business with $30,000,000 of receivables and materiality of $1,000,000. To avoid a hard conversation, the team calls it a significant deficiency. The board reads it as something to fix next year. In the meantime, a salesperson raises limits for customers who cannot pay, and Polar is slow to notice that $2,000,000 will not be collected. Receivables and income are overstated, and lenders extend credit against them. Had it been called a material weakness, the board would probably have acted within weeks.\n\nAt an issuer with an integrated audit, the label also decides the public report: a material weakness means an adverse opinion on internal control.\n\nOveruse does harm of its own. If every missing signature is called a material weakness, boards and investors cannot tell a serious gap from a housekeeping item, and they stop paying attention. Two set questions keep the label tied to the harm that could follow.",
+          "followups": [
+            "How does the auditor judge deficiencies in combination?",
+            "When must a nonissuer's written communication be made?",
+            "Does a material weakness mean the statements are misstated?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -702,8 +716,9 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters": 2
+        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters": 3,
+        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-detail": 2
       }
     },
     {
@@ -711,46 +726,47 @@
       "hash": "4fb62cb7ac7c",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-plain.v1",
-          "preset": "card-plain",
-          "text": "One person opens the mail, deposits the checks, writes up the books, and compares the books with the bank. If money went missing, the only one who could notice is the one who took it.\n\n\"But nothing has ever been stolen\" is no answer, for two reasons. First, how would anyone know? Second, the question is about the lock, not about last night's burglars.\n\nLarge sums pass through this person's hands and nobody looks over their shoulder, so a big loss or error could go unseen. That is what makes a weakness material.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Controls over cash normally depend on two people having to agree. One handles the money, and another keeps the records or compares them with the bank. Here one person does everything, so the check that would reveal a theft or an error is done by the person who made it.\n\nRun the two severity questions:\n\n- **How likely?** At least a reasonable possibility. A mistake may go unnoticed for lack of a second look, and a theft can be hidden in the records and in the reconciliation.\n- **How large?** Large receipts pass through this person's hands, so the amount could be material.\n\nBoth conditions are met. The remaining question is whether a **compensating control** lowers the risk, such as an owner who reviews the bank statement each month. The card says that no one reviews the work, so nothing does.\n\nThat no loss has been found changes nothing. The definition asks what could happen, and with this arrangement an undiscovered loss would look exactly like no loss.\n\nThis is a deficiency in **design**: the control would not work even if everyone followed the procedures, because the procedures give one person incompatible duties.\n\nLook for the facts that would change the answer. Small receipts could take away the size condition, and an effective independent review could take away the likelihood. The employee's honesty or long service would do neither.",
           "followups": [
-            "What would a compensating control look like here?",
-            "Which duties should be separated?",
-            "What if the receipts were small?"
+            "To whom must the auditor communicate this material weakness?",
+            "What is the difference between a design and an operating deficiency?",
+            "How does this weakness change the auditor's own testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-example.v2",
           "preset": "card-example",
-          "text": "At Cub Camps, a private company, Lee takes in $3,000,000 of camp fees a year, records them, issues refunds, and reconciles the bank account. Nobody checks. Materiality is $90,000. The auditor confirms balances, tests refunds, and finds no error.\n\nIt still reports a **material weakness**: theft or error above $90,000 is reasonably possible, and nothing would catch it.\n\nNow change one fact. The owner receives the bank statement unopened, compares deposits with the list of enrolled campers every month, and asks about gaps. If the auditor tests that review and finds it careful enough to catch a large shortfall, the deficiency is less severe.",
+          "text": "At Cub Camps, a private company, Lee takes in $3,000,000 of camp fees a year, records them, issues refunds, and reconciles the bank account. Nobody checks the work. Materiality is $90,000. The auditor confirms balances with families, tests refunds, and finds no misstatement.\n\n1. Likelihood: a skipped deposit or a false refund could be hidden by the person who made it, so the possibility is more than remote.\n2. Size: $90,000 is only 3% of the fees that Lee handles, so a material amount could go missing.\n3. Compensating controls: there are none.\n4. The auditor reports a **material weakness**, although its tests found nothing wrong.\n\nNow change one fact. The owner receives the bank statement unopened, compares deposits with the list of enrolled campers every month, and follows up on gaps. If the auditor tests that review and finds that it would catch a large shortfall, the deficiency is less severe, perhaps a significant deficiency.",
           "followups": [
-            "How does this weakness change the auditor's testing?",
-            "Who would the auditor tell about Lee's duties?",
-            "Is it a deficiency in design or in operation?"
+            "Must this communication be in writing for a private company?",
+            "How would the auditor change its tests of cash receipts?",
+            "What if the owner reviewed the statement only once a year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-matters.v2",
           "preset": "card-matters",
-          "text": "Small companies and charities lose money this way all the time, usually to someone trusted and long-serving. If the auditor waits for a loss before using the strong word, the owner hears about the risk only after paying for it.\n\nIt is unfair to the employee, too. If cash ever comes up short, the only suspect is the one with all the keys, and nothing in the records can clear them. Splitting two duties, or an owner's half hour a month with the bank statement, protects the money and the person handling it.",
+          "text": "A weakness reported before a loss gives the owner a chance to prevent it. If auditors waited for a loss, the report would come only after the money was gone.\n\nSuppose the auditor of a small charity, which collects $800,000 a year in donations, sees that one trusted bookkeeper handles every step. The tests find no error, so the auditor mentions the matter in passing and does not call it a material weakness. The board does nothing. Over the next three years, the bookkeeper keeps $5,000 a month of checks that are never recorded: $5,000 × 36 = $180,000. Contribution revenue is understated each year, programs are cut for lack of money, and donors learn that their gifts never arrived. The bank reconciliation agreed every month, because the bookkeeper prepared it.\n\nThe arrangement is unfair to an honest employee as well. If cash ever comes up short, there is one suspect and no record that could clear that person.\n\nThe repair is usually cheap. Splitting two duties, or having the owner or a board member review the bank statement each month, removes most of the risk. But someone has to be told clearly that it is needed.",
           "followups": [
-            "What if the company is too small to split duties?",
-            "Does a clean audit show that the control works?",
-            "When must this be communicated in writing?"
+            "What counts as an effective compensating control?",
+            "Does an unmodified opinion mean that controls are effective?",
+            "When must the written communication reach the board?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.one-employee-all-cash-duties.card-detail": 1
       }
     },
     {
@@ -758,46 +774,47 @@
       "hash": "7d26bdc1ed36",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A journal entry can change any number in the books with a few keystrokes. Usually a second person looks at it. Here nobody does, and the one making the entries is the person in charge of the books.\n\nSo the auditor becomes the second look. It checks more entries, because it cannot count on anyone else having checked. It looks across all twelve months, since someone who knows that auditors study December would do it in May. And it goes for the odd ones, such as round amounts or strange account pairs, because routine entries are where nothing happens.",
+          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A journal entry can change any balance in the books, and it does not need an invoice, a shipment, or a payment behind it. That is why companies have a second person review them. Without the review, the controller can override every other control by posting an entry.\n\nWhen a control does not work, the auditor changes the nature, timing, and extent of its own work. For journal entries, each change answers a particular risk:\n\n- **More entries (extent).** The auditor cannot count on anyone at the company having caught an error, so it needs more evidence of its own.\n- **Throughout the year (timing).** Year-end is where auditors are expected to look. An unreviewed entry could be posted in any month.\n- **Nonstandard entries by the controller (selection).** Routine entries, such as the monthly depreciation, carry little risk. Unusual ones deserve attention: round amounts, odd pairs of accounts, entries with little explanation, or entries posted at strange hours.\n\nJournal entries are tested in every audit, because override of controls is always a risk. The weakness does not create the step. It makes the step larger and more pointed.\n\nWatch for two wrong answers. One has the auditor test more year-end entries only, which leaves the other months open. The other has the auditor report the weakness and leave the tests as planned. Reporting is required if the weakness is severe enough, but it does not replace the extra work.",
           "followups": [
-            "What makes an entry nonstandard?",
-            "Is this a material weakness?",
-            "What is management override?"
+            "How would the auditor judge the severity of this weakness?",
+            "What other substantive work changes when a control fails?",
+            "Would this weakness have to be communicated in writing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-example.v2",
           "preset": "card-example",
-          "text": "At Polar Boats, the auditor had planned to test 25 journal entries, all from December. It then learns that no one reviews what the controller posts.\n\nThe new plan covers 80 entries from **every month**, chosen by looking for the controller's user ID, entries made at night or on weekends, round amounts, and unusual pairs of accounts.\n\nOne of them, from June 30, moves $210,000 from repairs to equipment with the note \"per discussion.\" The auditor asks for the invoices. They are for painting and patching. Under the original plan, which looked only at December, that entry would not have been seen.",
+          "text": "At Polar Boats, the auditor had planned to test 25 journal entries, all from December. It then learns that no one reviews what the controller posts.\n\n1. It raises the number to 80, because no one else has checked the entries.\n2. It spreads them over **all twelve months**.\n3. It selects by risk: the controller's user ID, entries made at night or on weekends, round amounts, and unusual pairs of accounts.\n4. One entry, dated June 30, moves $210,000 from repairs expense to equipment with the note \"per discussion.\" The auditor asks for the invoices. They are for painting and patching, so the cost belongs in expense, and pretax income is overstated by about $210,000, less any depreciation taken on it.\n\nThe original plan looked only at December and would never have reached that entry.\n\nNow change one fact: a finance director independent of the controller reviews each entry with its support every week, and the auditor finds that this works. The original risk is much lower, and a smaller test may be enough.",
           "followups": [
-            "What happens to the $210,000?",
-            "Is the controller's entry evidence of fraud?",
-            "Whom should the auditor tell first?"
+            "What happens next with the $210,000 misstatement?",
+            "Does this entry prove that the controller committed fraud?",
+            "Why isn't the finance director's review enough on its own?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-matters.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-matters.v2",
           "preset": "card-matters",
-          "text": "Large frauds have often been carried out with plain journal entries: revenue raised a little each quarter, expenses moved to an asset account. They need no forged invoice, only someone with access and no reviewer. This company has both.\n\nIf the auditor sticks to its usual December sample, it is checking the one month that a careful person would keep clean. The statements go to a lender with inflated income, and the auditor had been told about the gap. Knowing about a weakness and testing as before is harder to defend than never having found it.",
+          "text": "Large misstatements can be made with ordinary journal entries: revenue raised a little each quarter, or expenses moved into an asset account. They need only someone with access and nobody looking over the entries. A company in this position has both.\n\nSuppose the auditor of Sloth Bear Co. learns about the gap in October, writes it down for the control letter, and tests its usual sample of December entries. The controller has capitalized $50,000 of ordinary repairs in each of ten earlier months: 10 × $50,000 = $500,000. December is clean, because that is the month auditors test. Expenses are understated and equipment and income are overstated by about $500,000. The bank renews its loan on profits that were never earned, and the write-off arrives when the scheme can no longer be kept up.\n\nThe auditor's position is worse than if it had never noticed the gap. Its own file shows that it knew no one reviewed the entries, and that it tested as if someone did. Finding a weakness is useful only if the remaining work changes because of it.",
           "followups": [
-            "How else can the auditor respond to override risk?",
-            "Does this affect tests other than journal entries?",
-            "How would the weakness be reported?"
+            "How does a failed control affect the assessed level of control risk?",
+            "Who would the auditor tell about this weakness?",
+            "What if the controller explains each entry convincingly?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-example": 1,
-        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-matters": 1
+        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-example": 2,
+        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-matters": 2,
+        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-detail": 2
       }
     }
   ]

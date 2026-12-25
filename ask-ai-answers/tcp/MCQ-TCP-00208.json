@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00208.mcq-concept.v2",
+      "id": "MCQ-TCP-00208.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A traditional IRA defers tax, but not forever. At the \"applicable age,\" the owner must start taking required minimum distributions each year. Birth year sets that age:\n\n| Born | Applicable age |\n|---|---|\n| 1951 through 1959 | 73 |\n| 1960 or later | 75 |\n\n- The first RMD is due by **April 1 of the year after** the owner reaches that age.\n- Later RMDs are due by December 31, so delaying the first one puts two in the same year.\n- The still-working delay covers only a current employer's plan, and Roth IRAs have no lifetime RMDs.\n\nSam has retired and moved the 401(k) into an IRA, so no delay applies. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "text": "This question tests when required minimum distributions begin from a traditional IRA.\n\nIn plain English, a traditional IRA lets money grow tax-deferred for decades, but not forever. Once the owner reaches the \"applicable age,\" the account must start paying out each year so the deferred income is eventually taxed. SECURE 2.0 raised the age in steps, so the owner's birth year decides it, and the first year has a short grace period.\n\nThe rules from the chapter:\n\n| Born | Applicable age |\n|---|---|\n| 1951 through 1959 | 73 |\n| 1960 or later | 75 |\n\n- RMDs must begin by **April 1 of the year after** the owner reaches the applicable age.\n- Later RMDs are due by December 31 each year, so delaying the first one into April means two RMDs in that year.\n- The still-working delay covers only the current employer's plan, and Roth IRAs have no lifetime RMDs.\n\nSam was born in 1961, so his applicable age is 75. He turns 75 in 2036, so his first RMD is for 2036 and may wait until April 1, 2037. His 401(k) is now in a traditional IRA and he has retired, so no delay applies; his Roth IRA needs no RMDs at all. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
       "followups": [
         "What is the applicable age for someone born in 1955?",
         "Do Roth 401(k) accounts require lifetime RMDs?",
         "What if Sam still worked for Bear Co.?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00208.mcq-explain-choices": 1,
-    "MCQ-TCP-00208.mcq-concept": 2,
+    "MCQ-TCP-00208.mcq-concept": 3,
     "MCQ-TCP-00208.mcq-remember": 1
   }
 }

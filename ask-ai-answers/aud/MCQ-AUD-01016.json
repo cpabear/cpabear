@@ -3,33 +3,33 @@
   "hash": "0da65152c5ec",
   "answers": [
     {
-      "id": "MCQ-AUD-01016.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01016.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unqualified; adverse. One opinion covers whether the statements, as finally presented, are fairly stated; the other covers controls at year-end.\n\n**Unqualified; adverse.** This is the answer. Management corrected the overstatement, so the statements are fair. The control failure and auditor-detected misstatement point to a material weakness.\n\n**Unqualified; qualified.** There is no qualified ICFR opinion. A material weakness makes it adverse.\n\n**Unqualified; unqualified.** Correcting the misstatement fixes the statements, not the control, which failed at year-end.\n\n**Qualified; adverse.** A material weakness does not force a modified statement opinion. After correction, the statements are fairly presented.",
+      "text": "The answer is unqualified; adverse. The two opinions answer different questions: whether the statements, as finally presented, are fairly stated, and whether controls were effective as of year-end.\n\n**Unqualified; adverse.** This is the answer. Management corrected the revenue overstatement, and the expanded substantive procedures support the rest, so the financial statements are fairly presented and that opinion is unqualified. But the cutoff controls failed, and a material misstatement that the company's controls did not catch, found by the auditor, is an indicator of a material weakness. The auditor concluded a material weakness existed at December 31, Year 2, so the ICFR opinion is adverse.\n\n**Unqualified; qualified.** The financial statement half is right, but there is no qualified opinion on ICFR. ICFR is either effective or it is not, and one material weakness at year-end makes it ineffective.\n\n**Unqualified; unqualified.** This treats the correction as fixing everything. Correcting the misstatement fixes the financial statements, not the control. The cutoff control still failed in the fourth quarter, and the weakness existed at year-end.\n\n**Qualified; adverse.** The ICFR half is right, but this assumes a material weakness forces a modified opinion on the financial statements. It does not. The financial statement opinion depends on whether the statements themselves are fairly presented, and after the correction and the expanded procedures, they are.\n\nAn unqualified opinion on the statements with an adverse opinion on ICFR is a common combination.",
       "followups": [
         "What if management had refused to correct the overstatement?",
         "How does the auditor expand substantive procedures after a weakness?",
         "Must Panda's management also report ICFR as not effective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01016.mcq-concept.v3",
+      "id": "MCQ-AUD-01016.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A material weakness means controls could fail to prevent or detect a material misstatement. It does not mean the statements are wrong. The auditor responds with revised substantive procedures.\n\n| Opinion on ICFR | Opinion on financial statements | Possible? |\n|---|---|---|\n| Unqualified | Unqualified | Yes, the most common outcome |\n| Adverse | Unqualified | Yes, if expanded substantive procedures support it |\n| Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |\n\nPanda's corrected statements are supported by expanded procedures, but the weakness existed at year-end, so it fits the second row.\n\nSee [How the Two Opinions Relate](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate).",
+      "text": "This question tests how the opinion on the financial statements and the opinion on ICFR relate in an integrated audit. They are related, but separate.\n\nThe idea: a material weakness means controls *could* fail to prevent or detect a material misstatement. It does not mean the statements are wrong. The auditor responds by revisiting the nature, timing, and extent of its substantive procedures. If those procedures show that the statements are fairly presented, the financial statement opinion is unqualified, even though the ICFR opinion is adverse.\n\n| Opinion on ICFR | Opinion on financial statements | Possible? |\n|---|---|---|\n| Unqualified | Unqualified | Yes, the most common outcome |\n| Adverse | Unqualified | Yes, if expanded substantive procedures support it |\n| Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |\n\nPanda's facts fit the second row. The revenue overstatement was material, Panda's controls did not detect it, and the auditor found it, an indicator of a material weakness. The auditor concluded that a material weakness existed at December 31, Year 2, so the ICFR opinion is adverse. But management corrected the overstatement, and the expanded procedures support the statements, so no material misstatement remains and the financial statement opinion is unqualified. See [How the Two Opinions Relate](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#how-the-two-opinions-relate).",
       "followups": [
         "When would both opinions be adverse?",
         "Does an adverse ICFR opinion require a separate report?",
         "Why is unqualified with adverse a common combination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01016.mcq-explain-choices": 3,
-    "MCQ-AUD-01016.mcq-concept": 3,
+    "MCQ-AUD-01016.mcq-explain-choices": 4,
+    "MCQ-AUD-01016.mcq-concept": 4,
     "MCQ-AUD-01016.mcq-remember": 1
   }
 }

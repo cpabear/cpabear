@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00081.mcq-concept.v2",
+      "id": "MCQ-BAR-00081.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each job's cost sheet collects direct materials, direct labor, and applied overhead. The job's status decides its account:\n\n| Job status | Account |\n|---|---|\n| Unfinished | Work in process |\n| Finished, not yet delivered | Finished goods |\n| Delivered to the customer | Cost of goods sold |\n\nHere overhead is 150% of **direct labor cost**, not of materials. Only Jobs 17 and 18 are unfinished. Job 16 stays in finished goods until delivery.\n\nSee [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet).",
+      "text": "This question tests how job cost sheets support the inventory accounts. Each job's cost sheet collects its own costs, and the job's status decides which account holds them.\n\n| Job status | Account |\n|---|---|\n| Unfinished | Work in process |\n| Finished, not yet delivered | Finished goods |\n| Delivered to the customer | Cost of goods sold |\n\nEach sheet carries the job's direct materials, its direct labor, and overhead applied at the predetermined rate. When the rate is a percentage of direct labor cost, applied overhead is that percentage times the job's actual direct labor dollars, the same base the rate was built on.\n\nFor Cub:\n\n| Job | Direct materials | Direct labor | Overhead at 150% of labor | Total |\n|---|---:|---:|---:|---:|\n| 17 | $8,000 | $4,000 | $6,000 | $18,000 |\n| 18 | 5,000 | 2,000 | 3,000 | 10,000 |\n| **Work in process** | | | | **$28,000** |\n| 16 (finished goods) | $9,000 | $4,800 | $7,200 | $21,000 |\n\nOnly Jobs 17 and 18 are unfinished, so work in process is $28,000. Job 16 is finished, and its cost waits in finished goods until the boat is delivered. See [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet).",
       "followups": [
         "How does a job's cost move into finished goods?",
         "Why would Cub base overhead on labor cost?",
         "What if Job 17 were finished by year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00081.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00081.mcq-explain-choices": 1,
-    "MCQ-BAR-00081.mcq-concept": 2,
+    "MCQ-BAR-00081.mcq-concept": 3,
     "MCQ-BAR-00081.mcq-steps": 1
   }
 }

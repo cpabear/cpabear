@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00652.mcq-concept.v2",
+      "id": "MCQ-FAR-00652.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Noncontrolling shareholders are owners of the group, so cash flows with them are financing:\n\n- dividends paid to them,\n- cash received when the parent sells subsidiary shares and keeps control, and\n- cash paid to buy shares from them.\n\nCash paid to first obtain control is investing. Dividends paid to the parent are eliminated. Dividends from an equity method investee, like Kodiak, are operating inflows.\n\nSee [Cash Flows and the Noncontrolling Interest](/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest).",
+      "text": "The noncontrolling interest is part of consolidated equity. The noncontrolling shareholders are owners of the group, just as Bear's own stockholders are, so the group's cash flows with them are treated the same way: as financing activities.\n\nThe rule: these are financing activities in the consolidated statement of cash flows:\n\n- dividends paid to the noncontrolling shareholders,\n- cash the parent receives when it sells some of its subsidiary's shares and keeps control, and\n- cash the parent pays to buy shares from the noncontrolling shareholders.\n\nBuying more shares of a subsidiary the parent already controls is a transaction between owners, not an investment, so it is financing. Paying cash to obtain control in the first place is investing.\n\n| Financing outflow | Amount |\n|---|---:|\n| Paid for another 10% of Polar | $150,000 |\n| Polar's dividends to noncontrolling shareholders | 15,000 |\n| Bear's dividends to its stockholders | 200,000 |\n| Net cash used in financing activities | $365,000 |\n\nThe $35,000 of dividends Polar paid to Bear stays inside the group and is eliminated. Kodiak is not part of the group. It is a 30%-owned equity method investee, so its dividends are cash the group receives from an outside investment, an operating inflow. See [Cash Flows and the Noncontrolling Interest](/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest).",
       "followups": [
         "Why are Kodiak's dividends operating rather than investing?",
         "Where does consolidated operating cash flow start?",
         "Does Bear recognize a gain when it buys Polar shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00652.mcq-steps.v2",
+      "id": "MCQ-FAR-00652.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Count the share purchase.** $150,000.\n2. **Count dividends to noncontrolling shareholders.** $15,000.\n3. **Count Bear's dividends.** $200,000.\n4. **Add.** $150,000 + $15,000 + $200,000 = **$365,000**.\n\nLeave out Polar's $35,000 paid to Bear (eliminated) and Kodiak's dividends (operating).",
+      "text": "1. **List every cash flow with an owner of the group.** Bear's stockholders and Polar's noncontrolling shareholders are both owners of the consolidated entity.\n2. **Payment for Polar's shares.** Bear already controlled Polar, so the $150,000 is financing.\n3. **Dividends to noncontrolling shareholders.** $15,000, financing. The other $50,000 - $15,000 = $35,000 went to Bear and is eliminated.\n4. **Bear's own dividends.** $200,000, financing.\n5. **Set aside Kodiak.** The $24,000 of dividends received is an operating inflow.\n6. **Add the financing outflows.** $150,000 + $15,000 + $200,000 = $365,000.\n\nNet cash used in financing activities is $365,000.\n\nOn the exam, ask \"does this cash leave or enter the group, and is the other party an owner?\" Cash with any owner of the group, the parent's or the subsidiary's outside shareholders, is financing; cash between members of the group is eliminated.",
       "followups": [
         "What if Bear had sold 10% of Polar for $150,000?",
         "How are dividends to noncontrolling shareholders shown in equity?",
         "How is Bear's investment in Kodiak reported on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00652.mcq-explain-choices": 1,
-    "MCQ-FAR-00652.mcq-concept": 2,
-    "MCQ-FAR-00652.mcq-steps": 2
+    "MCQ-FAR-00652.mcq-concept": 3,
+    "MCQ-FAR-00652.mcq-steps": 3
   }
 }

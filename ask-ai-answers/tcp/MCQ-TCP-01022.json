@@ -3,16 +3,16 @@
   "hash": "250c77a86987",
   "answers": [
     {
-      "id": "MCQ-TCP-01022.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01022.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $91,000. An inherited interest takes its value at death, plus the heir's share of liabilities, minus income in respect of a decedent (Reg. §1.742-1).\n\n**$66,000.** This omits Dana's $25,000 share of liabilities. The $70,000 value is equity after debts.\n\n**$91,000.** This is the answer: $70,000 + $25,000 - $4,000 = $91,000.\n\n**$95,000.** This leaves in the $4,000 of uncollected fees. They are income in respect of a decedent and get no step-up.\n\n**$120,000.** This carries over her father's basis, as for a gift. Inherited property takes a basis from value at death, even when lower.",
+      "text": "The answer is $91,000. An inherited partnership interest takes a new basis: its FMV at death, plus the successor's share of partnership liabilities, minus the value attributable to income in respect of a decedent (Reg. §1.742-1).\n\n**$66,000.** This subtracts the $4,000 of income in respect of a decedent from the $70,000 value but forgets the liabilities. The value at death is the value of the father's equity, after Kodiak's debts, while outside basis includes a share of those debts, so Dana adds her $25,000 share.\n\n**$91,000.** This is the answer: $70,000 + $25,000 - $4,000 = $91,000.\n\n**$95,000.** This adds the liabilities but leaves the uncollected fees in basis. Kodiak uses the cash method, so its uncollected fees are income in respect of a decedent, which never gets a new basis. Dana will report that income as Kodiak collects it, so the $4,000 comes out.\n\n**$120,000.** This carries over her father's basis, the rule for a gift. Property acquired from a decedent takes a basis drawn from its value at death, whether that is higher or lower than the decedent's basis. Here it is lower, a step down of $29,000.\n\nBecause Kodiak has no §754 election, the new basis stops at the interest; Kodiak's basis in its own assets does not change. A reviewer who sees a schedule built from the estate's valuation checks for both adjustments, the liabilities and the income in respect of a decedent.",
       "followups": [
         "How would a §754 election change Kodiak's inside basis?",
         "What does item L show for Dana's interest?",
         "What if Kodiak used the accrual method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-01022.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-01022.mcq-steps.v2",
+      "id": "MCQ-TCP-01022.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with the FMV at death.** $70,000.\n2. **Add the share of partnership liabilities.** $70,000 + $25,000 = $95,000.\n3. **Subtract income in respect of a decedent (IRD).** The cash-method fees are IRD: $95,000 - $4,000 = $91,000.\n4. **Ignore the decedent's basis.** His $120,000 drops out; the value at death controls, up or down.\n5. **Check for a §754 election.** Kodiak has none, so the new basis stops at the interest and Kodiak's asset bases do not change.\n\nThe answer is $91,000. On the exam, write the formula FMV + liabilities - IRD and check each piece against the facts.",
+      "text": "1. **Value at death.** An inherited interest takes a new basis, drawn from what it was worth at death: $70,000.\n2. **Her father's basis.** The $120,000 drops out. Death resets basis down as well as up.\n3. **Liabilities.** The $70,000 is the father's equity, after Kodiak's debts. Outside basis includes a share of those debts, so add the share Dana takes over: $70,000 + $25,000 = $95,000.\n4. **Income in respect of a decedent.** The uncollected fees have not been taxed yet, so they get no new basis. Take out the value they represent: $95,000 - $4,000 = **$91,000**.\n5. **Section 754.** With no election, Kodiak's basis in its own assets stays as it was.\n\nThe most common slip is to leave the uncollected fees in, which gives $95,000. Forgetting the liabilities gives $66,000. Carrying over $120,000 is the rule for a gift.",
       "followups": [
         "What if the interest were worth $150,000?",
-        "Would Dana's basis change with a §754 election?",
-        "How would a gift of the interest differ?"
+        "What would a §754 election do for Dana?",
+        "Who reports the $4,000 when the fees are collected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01022.mcq-explain-choices": 3,
+    "MCQ-TCP-01022.mcq-explain-choices": 4,
     "MCQ-TCP-01022.mcq-concept": 2,
-    "MCQ-TCP-01022.mcq-steps": 2
+    "MCQ-TCP-01022.mcq-steps": 3
   }
 }

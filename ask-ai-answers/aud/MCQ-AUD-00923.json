@@ -3,33 +3,33 @@
   "hash": "5267f3036e57",
   "answers": [
     {
-      "id": "MCQ-AUD-00923.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00923.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion because of a scope limitation. A scope paragraph beginning \"Except as discussed above\" is the sign: AS 3105 requires a scope limitation to be referred to there as well as in the opinion paragraph.\n\n**A qualified opinion because of a departure from GAAP.** The heading and the explanatory paragraph fit. But the audit was performed as planned, so the scope paragraph has no exception.\n\n**An adverse opinion because of a departure from GAAP.** The same heading and paragraph fit, but again the audit was completed, so the scope paragraph is unchanged.\n\n**A qualified opinion because of a scope limitation.** This is the answer. The auditor could not perform every procedure it considered necessary, so the scope paragraph carries an exception.\n\n**A disclaimer of opinion because of a scope limitation.** A disclaimer renames the first section Disclaimer of Opinion on the Financial Statements and drops the description of the audit. This report keeps the heading.",
+      "text": "The answer is a qualified opinion because of a scope limitation. \"Except as discussed above\" in the scope paragraph is the fingerprint: AS 3105 requires a scope limitation to be referred to both in the opinion paragraph and in the Basis for Opinion section.\n\n**A qualified opinion because of a departure from GAAP.** This report also keeps the heading Opinion on the Financial Statements and explains the matter in a paragraph after the opinion paragraph, so it matches the first two clues. But the auditor performed the audit as planned, so its scope paragraph begins \"We conducted our audits in accordance with the standards of the PCAOB,\" with no exception.\n\n**An adverse opinion because of a departure from GAAP.** An adverse report matches the first two clues too: same heading, explanatory paragraph after the opinion. But the auditor completed the audit, so nothing in Basis for Opinion is qualified.\n\n**A qualified opinion because of a scope limitation.** This is the answer. The opinion says \"except for the effects of the adjustments, if any, as might have been determined to be necessary,\" a paragraph after it describes what the auditor could not examine, and the scope paragraph begins \"Except as discussed above,\" because the auditor could not perform every procedure it considered necessary.\n\n**A disclaimer of opinion because of a scope limitation.** An issuer disclaimer is also caused by a scope limitation, but it renames the first section Disclaimer of Opinion on the Financial Statements and omits the description of the audit. It has no \"we conducted our audits\" paragraph to qualify, and the stem says the heading was kept.",
       "followups": [
         "What does the issuer opinion sentence say for a scope limitation?",
         "Does the nonissuer report use \"Except as discussed above\"?",
         "Which issuer report keeps critical audit matters?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00923.mcq-concept.v2",
+      "id": "MCQ-AUD-00923.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Each modified issuer report changes different parts:\n\n| Issuer report | First heading | Paragraph after opinion | Scope paragraph |\n|---|---|---|---|\n| Qualified, GAAP departure | Opinion on the Financial Statements | Yes | Unchanged |\n| Qualified, scope limitation | Opinion on the Financial Statements | Yes | \"Except as discussed above\" |\n| Adverse | Opinion on the Financial Statements | Yes | Unchanged |\n| Disclaimer | Disclaimer of Opinion... | Yes | No audit description |\n\nOnly a scope limitation puts an exception into the scope paragraph. A GAAP problem is found by a properly completed audit. Polar's kept heading and exception point to a qualified opinion for a scope limitation. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
+      "text": "This question tests how to identify an issuer opinion from the marks it leaves in the report. Each modified issuer report changes different parts:\n\n| Issuer report | First section's heading | Paragraph after the opinion | Scope paragraph in Basis for Opinion |\n|---|---|---|---|\n| Qualified, departure from GAAP | Opinion on the Financial Statements | Yes | Unchanged |\n| Qualified, scope limitation | Opinion on the Financial Statements | Yes | Begins \"Except as discussed above\" |\n| Adverse | Opinion on the Financial Statements | Yes | Unchanged |\n| Disclaimer | Disclaimer of Opinion on the Financial Statements | Yes, the reasons | No description of the audit at all |\n\nThe logic behind the scope column: a departure from GAAP or an adverse opinion is a problem with the financial statements, found by an audit performed as the standards require. A scope limitation is a problem with the audit itself, so the statement that the audit followed PCAOB standards needs an exception. AS 3105 requires the limitation to be referred to in two places, the opinion and the scope paragraph.\n\nPolar's report keeps the standard heading, which rules out a disclaimer, has an explanatory paragraph after the opinion, which fits every modified report, and qualifies its scope paragraph, which only a scope limitation does. So it is a qualified opinion because of a scope limitation. See [Comparing the Reports](/aud/completing-the-audit-and-reporting/sample-audit-reports#comparing-the-reports).",
       "followups": [
         "Why doesn't a nonissuer report qualify its GAAS statement?",
         "What signal words mark each type of opinion?",
         "How does the issuer disclaimer's first section read?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00923.mcq-explain-choices": 2,
-    "MCQ-AUD-00923.mcq-concept": 2,
+    "MCQ-AUD-00923.mcq-explain-choices": 3,
+    "MCQ-AUD-00923.mcq-concept": 3,
     "MCQ-AUD-00923.mcq-remember": 1
   }
 }

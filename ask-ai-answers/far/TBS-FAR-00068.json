@@ -3,45 +3,45 @@
   "hash": "53608028f671",
   "answers": [
     {
-      "id": "TBS-FAR-00068.tbs-concept.v2",
+      "id": "TBS-FAR-00068.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A not-for-profit records contribution revenue when a gift or promise is unconditional and belongs to it. Restrictions affect the class of net assets, not the timing.\n\n- **Condition.** A barrier plus a right of release means no revenue until the barrier is overcome.\n- **Agent.** A pass-through for a named beneficiary is a liability, unless the recipient has variance power (the right to redirect the gift) or is financially interrelated with the beneficiary.\n- **Services.** Recognize them only if they create a nonfinancial asset, or need specialized skills that would otherwise be bought.\n- **Nonfinancial gifts.** Report them at fair value on their own line.\n\nSorrelwood's gifts each set their own terms, so classify them one at a time. See [Conditional Promises](/far/specialized-reporting/not-for-profit-accounting#conditional-promises).",
+      "text": "A gift becomes revenue when it truly belongs to the charity, and three things can stand in the way: a condition, a beneficiary who is someone else, or a gift that does not qualify for recognition at all. A limit on how the money is used is not one of them. It decides only the class of net assets.\n\n- **Conditional promises.** A promise is conditional if it has a barrier and a right of return or release. Revenue follows as the barrier is overcome, which can happen a little at a time. Until then, cash received is a refundable advance, and an unpaid promise is only disclosed.\n- **Gifts for someone else.** When a donor names another entity as beneficiary, the recipient is usually an agent with a liability. The exceptions are variance power, meaning that the donor lets the recipient redirect the gift, and a recipient that is financially interrelated with the beneficiary.\n- **Multi-year pledges.** They are recorded at present value. The discount is added back by the interest method, and it keeps the character of the pledge it came from.\n- **Donated services.** They count if they create or enhance a nonfinancial asset. They also count if they need special skills, come from people who have them, and would typically have to be bought.\n- **Other gifts in kind.** Goods and the free use of property are measured at fair value, not at the donor's cost. The statements must let readers see how much support did not come as cash.\n\nFor each of Sorrelwood's gifts, look for a barrier, a named beneficiary, a power to redirect, and what Sorrelwood would otherwise have paid for. See [Contributions: General Rules](/far/specialized-reporting/not-for-profit-accounting#contributions-general-rules).",
       "followups": [
-        "How is a restriction different from a condition?",
-        "What does financially interrelated mean?",
-        "How are pledge discounts accreted?"
+        "What makes two entities financially interrelated?",
+        "Is an intention to give recorded as revenue?",
+        "How are donated works of art reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00068.tbs-steps.v2",
+      "id": "TBS-FAR-00068.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Matching promise (B2).** New-donor gifts are the barrier, and the Foundation is released from any amount not matched, so the promise is conditional. Choose Contribution revenue as the barrier is overcome.\n2. **Brantwood and Ostbergs (B3, B6).** A program limit is only a restriction: Contribution revenue when received or promised. The Ostberg gift names a beneficiary with no redirect power: Liability to the specified beneficiary.\n3. **Auxiliary and Neighbors (B4, B5).** The license is a barrier: Not recognized; disclosed as a conditional promise. The Neighbors Fund form lets Sorrelwood redirect any gift, which is variance power: Contribution revenue when received or promised.\n4. **Marketing (B7).** Sorrelwood would not have bought it, so choose Not recognized as revenue or as an asset.\n5. **Abbotsley amounts (second table, B2, B3).** New-donor gifts give $180,000 of revenue. Less $120,000 paid, the receivable is $60,000.\n6. **Brantwood release (second table, B4).** The $55,000 spent on the diabetes program meets the purpose restriction, so release that amount.\n7. **Dorrance (second table, B5, B6).** The accretion is the opening present value at the discount rate: $259,883 × 6% = $15,593. Add it and subtract the installment collected to get the receivable: $259,883 + $15,593 - $75,000 = $200,476.\n8. **Services (second table, B7).** The dentists have specialized skills that Sorrelwood would otherwise buy, so only their hours count: 320 × $140 = $44,800.\n9. **Nonfinancial total (second table, B8).** Add the dentists' $44,800, building use of 12 × $4,000 = $48,000 and supplies at $26,000 fair value: $118,800.\n10. **Accretion class (third table, B2).** Installments are due later, so it is Contribution revenue, with donor restrictions.\n11. **Presentation (third table, B3).** Contributed nonfinancial assets are shown separately, so choose On their own line, apart from contributions of cash and other financial assets.",
+      "text": "1. **Matching promise (first table, B2).** The Gift and Grant Summary ties each match to new-donor gifts and releases the Foundation from any amount not matched. Every new gift overcomes the barrier for an equal amount, so choose **Contribution revenue as the barrier is overcome**.\n2. **Brantwood gift (B3).** The letter limits the money to one program but sets no barrier and no right of return. Choose **Contribution revenue when received or promised**. Spending the gift releases the restriction. It does not create the revenue.\n3. **Auxiliary promise (B4).** The license is a barrier that has not been overcome, and nothing has been paid. Choose **Not recognized; disclosed as a conditional promise**. With no cash in hand, there is no refundable advance.\n4. **Neighbors Fund (B5).** The gift form lets Sorrelwood redirect any gift. That is variance power, so choose **Contribution revenue when received or promised**, even though the donors named Harlowe Street.\n5. **Ostberg gift (B6).** Here Sorrelwood cannot redirect the money, and the clinics are not financially interrelated. Choose **Liability to the specified beneficiary**.\n6. **Marketing (B7).** The work takes skill, but Sorrelwood would not have bought it. Choose **Not recognized as revenue or as an asset**.\n7. **Abbotsley amounts (second table, B2 and B3).** New-donor gifts of $180,000 are below the $250,000 limit, so revenue is **$180,000**. The receivable is $180,000 - $120,000 = **$60,000**. The rest of the promise is still conditional.\n8. **Brantwood release (B4).** Only the amount spent on the program is released: **$55,000**.\n9. **Dorrance pledge (B5 and B6).** Apply the rate to the present value, not to the $300,000 promised: $259,883 × 6% = **$15,593**. The receivable is $259,883 + $15,593 - $75,000 = **$200,476**.\n10. **Contributed services (B7).** Only the dentists qualify: 320 × $140 = **$44,800**. Greeting patients needs no special skill.\n11. **Nonfinancial assets (B8).** Add the building, 12 × $4,000 = $48,000, and the supplies at their $26,000 wholesale price, not Wickersham's $9,000 cost: $44,800 + $48,000 + $26,000 = **$118,800**.\n12. **Accretion (third table, B2).** The remaining installments are due in later years, so the pledge is restricted by time, and its accretion is too. Choose **Contribution revenue, with donor restrictions**. It is never interest income.\n13. **Presentation (B3).** Gifts in kind are kept apart from cash gifts and are not netted against expenses. Choose **On their own line, apart from contributions of cash and other financial assets**.",
       "followups": [
-        "Why are supplies not valued at Wickersham's cost?",
-        "Why is Abbotsley's receivable not discounted?",
-        "Why is the pledge accretion not interest income?"
+        "How does Harlowe Street record the Ostberg gift?",
+        "What entry records the free use of the building?",
+        "What if the Auxiliary had paid before the license was granted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00068.tbs-exhibits.v1",
+      "id": "TBS-FAR-00068.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Gift and Grant Summary.** The first table's first five rows come from items 1 to 5. In each, look for a barrier and release, a restriction, a named beneficiary and redirect power. Item 1 also supplies the matching gifts, payments and cap. Item 2's program costs drive the release. Item 6 and the discount factors are for the Dorrance rows; the Dorrances' board seat affects no amount.\n\n**Donated Services and Goods.** Decide for each row whether it qualifies as recognized services or as another nonfinancial gift. Use the quantities with the values listed, and check which value is fair value for the supplies. The marketing row answers the sixth item in the first table.",
+      "text": "**Gift and Grant Summary.** This holds the facts for most of the task. Read the terms of each gift before its amounts.\n\n- **Abbotsley and Fairleigh.** Look for an event that must happen and for what frees the donor if it does not. Then ask how much of that event had happened by December 31. For Abbotsley, keep the amount earned apart from the amount paid, and check the limit.\n- **Brantwood.** Decide whether the words in the letter set a condition or a restriction. You need the amount spent for one row of the second table.\n- **Neighbors Fund and Ostbergs.** Both name the same beneficiary. Compare what each donor lets Sorrelwood do with the money, and note how the two clinics are related.\n- **Dorrance.** Start from the present value on December 31, Year 1, and take the year's events in order. The factors let you check your answer by valuing the payments that remain.\n- **What to skip.** The family's seat on the board and the month that construction starts change no answer.\n\n**Donated Services and Goods.** Ask two questions of every row: does it qualify, and what is its fair value?\n\n- **The three services.** Test each for special skills and for whether Sorrelwood would have bought the work. An hourly rate in the table does not mean that the work is recorded.\n- **Building.** Decide whether the free use of a building is a service or another kind of gift. Its value comes from what the space would rent for.\n- **Supplies.** Two amounts are given. Choose the one that shows what the goods are worth.\n- **Two rows, two scopes.** One row of the second table asks for services only. Another asks for every kind of nonfinancial gift, so it uses more of this exhibit.",
       "followups": [
-        "Which services can a not-for-profit recognize?",
-        "How is donated use of a building measured?",
-        "When is a transfer only an agency transaction?"
+        "What if a donor keeps the right to redirect a gift?",
+        "Which skills count as specialized?",
+        "How is a donated building recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00068.tbs-concept": 2,
-    "TBS-FAR-00068.tbs-steps": 2,
-    "TBS-FAR-00068.tbs-exhibits": 1
+    "TBS-FAR-00068.tbs-concept": 3,
+    "TBS-FAR-00068.tbs-steps": 3,
+    "TBS-FAR-00068.tbs-exhibits": 2
   }
 }

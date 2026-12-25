@@ -3,33 +3,33 @@
   "hash": "3593f8e5dab4",
   "answers": [
     {
-      "id": "MCQ-ISC-00497.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00497.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a site-to-site VPN between the two networks. It connects whole networks, so no employee has to start anything.\n\n**A remote access VPN client installed on each branch computer.** This connects one device at a time, and each user must start it. It suits people working from home.\n\n**A site-to-site VPN between the two networks.** This is the answer. The encrypted tunnel runs between the branch and headquarters networks, so every branch device uses it automatically.\n\n**Split tunneling for the branch's internet traffic.** This is a VPN setting that lets some traffic bypass the tunnel. It creates no connection and weakens protection.\n\n**A separate guest Wi-Fi network at the branch.** A guest network keeps visitors off the corporate network. It neither connects to headquarters nor encrypts internet traffic.",
+      "text": "The answer is a site-to-site VPN between the two networks. Grizzly wants the branch's whole network connected to headquarters through an encrypted tunnel all day, without each employee starting a connection, and connecting two whole networks is what a site-to-site VPN does.\n\n**A remote access VPN client installed on each branch computer.** A remote access VPN connects one user's device at a time, and each employee would have to start the connection. It suits people working from home, not a whole office of 30 people using headquarters' systems all day.\n\n**A site-to-site VPN between the two networks.** This is the answer. A site-to-site VPN connects two whole networks, such as headquarters and a branch office. The tunnel runs between the networks themselves, so every device at the branch reaches headquarters through it without any action by employees.\n\n**Split tunneling for the branch's internet traffic.** Split tunneling is a VPN setting that lets some traffic go straight to the internet instead of through the tunnel. It does not create a connection at all, and by letting traffic bypass corporate defenses it weakens the protection Grizzly wants.\n\n**A separate guest Wi-Fi network at the branch.** A guest network keeps visitors off the corporate network. It neither connects the branch to headquarters nor encrypts traffic across the internet.\n\nThe two requirements in the stem sort the choices: \"all traffic between the branch's network and headquarters' network\" calls for a network-to-network connection, and \"without each employee having to start a connection\" rules out a per-user client.",
       "followups": [
         "What makes a VPN's encryption strong?",
         "Would branch employees working from home need a remote access VPN?",
         "Why is split tunneling a risk for remote users?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00497.mcq-concept.v2",
+      "id": "MCQ-ISC-00497.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A VPN sends traffic through an encrypted tunnel across a public network, usually the internet. The two kinds differ in what sits at each end:\n\n| Kind | What it connects | Who starts it | Example |\n|---|---|---|---|\n| Remote access VPN | An individual user's device to the organization's network | The user, from the device | An employee working from home |\n| Site-to-site VPN | Two whole networks | No one: it runs between the networks | Headquarters and a branch office |\n\nGrizzly wants all branch traffic to headquarters encrypted all day, with no action by employees. Only a site-to-site VPN does that. A client on each computer would require each user to connect. See [Virtual Private Networks (VPNs)](/isc/security/mitigation#virtual-private-networks-vpns).",
+      "text": "This question tests the two kinds of virtual private network.\n\nA VPN creates an encrypted tunnel across a public network, usually the internet, so that traffic can cross it without being read or changed. The chapter distinguishes two kinds by what sits at each end of the tunnel:\n\n| Kind | What it connects | Who starts it | Example |\n|---|---|---|---|\n| Remote access VPN | An individual user's device to the organization's network | The user, from the device | An employee working from home |\n| Site-to-site VPN | Two whole networks | No one: it runs between the networks | Headquarters and a branch office |\n\nVPN security depends on strong encryption protocols (such as IPsec or TLS), multi-factor authentication for every VPN login, prompt removal of departed users, and attention to split tunneling.\n\nGrizzly's new branch has 30 employees who will use the accounting system at headquarters throughout the day. It wants all traffic between the two networks to cross the internet encrypted, and it does not want each employee to start a connection. A remote access client on every computer would encrypt the traffic but would need each employee to connect. Split tunneling and a guest network are not connections at all. A site-to-site VPN joins the branch's network to headquarters' network, so every device at the branch uses the tunnel automatically. See [Virtual Private Networks (VPNs)](/isc/security/mitigation#virtual-private-networks-vpns).",
       "followups": [
         "Which VPN suits an employee traveling for work?",
         "How should Grizzly protect the branch's Wi-Fi?",
         "What happens to VPN access when an employee leaves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00497.mcq-explain-choices": 2,
-    "MCQ-ISC-00497.mcq-concept": 2,
+    "MCQ-ISC-00497.mcq-explain-choices": 3,
+    "MCQ-ISC-00497.mcq-concept": 3,
     "MCQ-ISC-00497.mcq-remember": 1
   }
 }

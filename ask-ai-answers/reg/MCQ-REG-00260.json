@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00260.mcq-concept.v2",
+      "id": "MCQ-REG-00260.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "\"FOB Polar's warehouse\" alone would pass the risk to Ava when Polar gave the copier to the carrier. But her right to try it and return it makes this a sale on approval, and that rule controls.\n\n| | Sale on approval | Sale or return |\n|---|---|---|\n| Buyer takes the goods to | Try them | Resell them |\n| Title and risk | Stay with the seller until the buyer approves | Pass to the buyer on delivery |\n| Return | At the seller's risk and expense | At the buyer's risk and expense |\n\nAva is an accountant, not a reseller, and had not approved the copier when it burned. So Polar bears the $6,000 loss. See [Sale on Approval and Sale or Return](/reg/business-law/sales-article-of-the-ucc#sale-on-approval-and-sale-or-return).",
+      "text": "This question combines two risk-of-loss rules and asks which one wins: the FOB shipping point rule and the sale on approval rule.\n\nOn its own, \"FOB Polar's warehouse\" makes this a shipment contract, and the risk would pass to Ava when Polar delivered the copier to the carrier. But the contract also let Ava use the copier for 30 days and return it if she was not satisfied. That makes it a sale on approval, and a sale on approval has its own rule: title and risk stay with the seller until the buyer approves. That rule controls over the delivery term.\n\nThe difference between the two kinds of returnable sale turns on why the buyer took the goods:\n\n| | Sale on approval | Sale or return |\n|---|---|---|\n| Buyer takes the goods to | Try them | Resell them |\n| Title and risk | Stay with the seller until the buyer approves | Pass to the buyer on delivery |\n| Return | At the seller's risk and expense | At the buyer's risk and expense |\n\nAva is an accountant who took the copier to use in her practice, not to resell, so this is a sale on approval. On the tenth day she had not yet decided, and using the copier during the trial is not acceptance. The risk was still Polar's when lightning destroyed the copier, so Polar bears the $6,000 loss. See [Sale on Approval and Sale or Return](/reg/business-law/sales-article-of-the-ucc#sale-on-approval-and-sale-or-return).",
       "followups": [
         "When does a buyer on approval accept the goods?",
         "Who pays to ship the copier back if Ava returns it?",
         "What if Ava were a copier dealer buying to resell?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00260.mcq-explain-choices": 1,
-    "MCQ-REG-00260.mcq-concept": 2,
+    "MCQ-REG-00260.mcq-concept": 3,
     "MCQ-REG-00260.mcq-remember": 1
   }
 }

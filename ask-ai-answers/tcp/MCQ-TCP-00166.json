@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00166.mcq-concept.v2",
+      "id": "MCQ-TCP-00166.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The two taxes share one rate schedule but measure different bases.\n\n- The **estate tax is tax-inclusive**. It is figured on the whole estate, including the money used to pay the tax.\n- The **gift tax is tax-exclusive**. It is figured only on what the recipient gets.\n\nSo for a donor with no exclusion left, a lifetime gift passes more than a bequest. The catch: gift tax on a gift made within 3 years of death is added back to the estate.\n\nSee [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
+      "text": "This question tests the difference between how the gift tax and the estate tax measure their base. Both use the same rate schedule, but:\n\n- The **estate tax is tax-inclusive.** It is figured on the whole estate, including the dollars that will go to pay the tax.\n- The **gift tax is tax-exclusive.** It is figured only on what the donee receives. The dollars the donor uses to pay it are never taxed themselves.\n\nSo for a donor who has used up the basic exclusion amount, a taxable gift costs less transfer tax than leaving the same property at death, even at the same 40% rate.\n\n| Dana's $700,000 | Gift now | Kept until death |\n|---|---:|---:|\n| Tax base | $500,000 | $700,000 |\n| Tax at 40% | (200,000) | (280,000) |\n| Daughter receives | $500,000 | $420,000 |\n\nWith the gift, the gift and its tax together must fit in the $700,000: gift × 1.40 = $700,000, so the gift is $500,000. At death, the tax base is the whole $700,000.\n\nThere is a backstop: gift tax paid on a gift made within 3 years of death is added to the gross estate, which takes the saving away. See [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
       "followups": [
         "Is the gift itself added back if Dana dies soon?",
         "How much does the chapter's $1,400,000 example save?",
         "Why does the 3-year rule exist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00166.mcq-steps.v1",
+      "id": "MCQ-TCP-00166.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the relationship.** Gift + tax = $700,000, and tax = 40% × gift.\n2. **Combine.** Gift × 1.40 = $700,000.\n3. **Solve.** $700,000 ÷ 1.40 = $500,000.\n4. **Check.** Tax: $500,000 × 40% = $200,000. $500,000 + $200,000 = $700,000.\n\nAnswer: $500,000.\n\nWhen a donor pays the gift tax out of a fixed fund, divide the fund by 1 plus the rate. Subtracting 40% of the fund gives the estate tax result instead.",
+      "text": "1. **How the tax is figured.** Gift tax falls only on what the daughter receives. The dollars Dana uses to pay the tax are not taxed themselves.\n2. **No shelter left.** Dana has used her basic exclusion amount and this year's annual exclusion for her daughter. So every dollar of the gift bears 40%.\n3. **Set up the total.** The gift plus 40% of the gift must use up the fund, so the gift × 1.40 = $700,000.\n4. **Solve.** $700,000 ÷ 1.40 = **$500,000**.\n5. **Check.** The tax is $500,000 × 40% = $200,000, and $500,000 + $200,000 = $700,000.\n\nThe most common slip is to take 40% off the whole $700,000, which gives $420,000. The estate tax works that way, because it also taxes the dollars that pay the tax. A $420,000 gift would bear only $168,000 of gift tax and leave $112,000 of the fund unused. Answering $280,000 gives the 40% itself, and $700,000 leaves nothing to pay the tax.",
       "followups": [
-        "How much does the daughter get if Dana keeps the cash?",
         "What if Dana had $1,000,000 to spend instead?",
-        "Would Dana file Form 709 for this gift?"
+        "What if Dana died within 3 years of the gift?",
+        "What if Dana still had some annual exclusion left?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00166.mcq-explain-choices": 1,
-    "MCQ-TCP-00166.mcq-concept": 2,
-    "MCQ-TCP-00166.mcq-steps": 1
+    "MCQ-TCP-00166.mcq-concept": 3,
+    "MCQ-TCP-00166.mcq-steps": 2
   }
 }

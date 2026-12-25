@@ -3,33 +3,33 @@
   "hash": "500a9f3ca3a1",
   "answers": [
     {
-      "id": "MCQ-AUD-00984.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00984.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the budgetary comparison schedule for the general fund. It is required supplementary information (RSI): the GASB requires it to accompany the basic financial statements without making it part of them. Since GASB 103, this schedule is always RSI.\n\n**The notes to Bear City's basic financial statements.** The notes are part of the basic financial statements and are audited.\n\n**The government-wide statement of net position at year-end.** This is one of the basic financial statements, covered by the opinion.\n\n**The schedule of expenditures of federal awards for its single audit.** This is supplementary information that the single audit calls for, not the GASB, so it is not RSI.\n\n**The budgetary comparison schedule for the general fund.** This is the answer. Bear City legally adopts a budget for the general fund. The auditor applies limited procedures and gives no opinion or assurance.",
+      "text": "The answer is the budgetary comparison schedule for the general fund. Required supplementary information is information the GASB requires to accompany the basic financial statements without making it part of them, and since GASB 103, the budgetary comparison schedule for the general fund and each major special revenue fund with a legally adopted annual budget is always presented as RSI.\n\n**The notes to Bear City's basic financial statements.** The notes are an integral part of the basic financial statements, so the auditor audits them and they fall under the opinion. RSI accompanies the statements but is not part of them.\n\n**The government-wide statement of net position at year-end.** This is one of the basic financial statements, which the auditor audits and gives an opinion on.\n\n**The schedule of expenditures of federal awards for its single audit.** This is supplementary information, but the GASB does not require it, so it is not RSI. The single audit calls for the schedule, and the auditor reports on it in relation to the financial statements as a whole. The $2,000,000 of federal grants and the single audit are there to make this choice look required in the RSI sense; RSI means required by the accounting standard setter.\n\n**The budgetary comparison schedule for the general fund.** This is the answer. Bear City legally adopts an annual budget for its general fund, and since GASB 103 that schedule is presented as RSI rather than as a basic statement. The auditor applies limited procedures to it and gives no opinion or assurance on it.",
       "followups": [
         "What procedures does the auditor apply to the budget schedule?",
         "How does the auditor report on the federal awards schedule?",
         "Are pension schedules also required supplementary information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00984.mcq-concept.v2",
+      "id": "MCQ-AUD-00984.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A government's annual report has layers. The basic financial statements are audited. Some information must sit beside them without being part of them. That is RSI: information a designated standard setter, such as the GASB or FASB, requires to accompany the statements and considers essential context.\n\nFor state and local governments it includes:\n\n- management's discussion and analysis;\n- budgetary comparison schedules for the general fund and each major special revenue fund with a legally adopted annual budget; and\n- pension and OPEB schedules.\n\nInformation required only by another source, such as the single audit's federal awards schedule, is not RSI.\n\nSee [Required Supplementary Information](/aud/completing-the-audit-and-reporting/supplementary-information#required-supplementary-information).",
+      "text": "This question tests what counts as required supplementary information. The idea: a government's annual report holds several layers. Some are the financial statements, which the auditor audits. Some are required to sit beside them without being part of them. That middle layer is RSI.\n\nThe rule: RSI is information that a designated accounting standard setter, such as the GASB or the FASB, requires to accompany the basic financial statements. It is not part of the statements, but the standard setter considers it essential for placing them in context. For state and local governments it includes:\n\n- management's discussion and analysis;\n- budgetary comparison schedules for the general fund and each major special revenue fund with a legally adopted annual budget (since GASB 103, always RSI); and\n- pension and OPEB schedules.\n\nSorting Bear City's items:\n\n| Item | Category |\n|---|---|\n| Notes to the basic financial statements | Part of the basic financial statements, audited |\n| Statement of net position | A basic financial statement, audited |\n| Schedule of expenditures of federal awards | Supplementary information, reported on in relation to the statements |\n| Budgetary comparison schedule for the general fund | RSI, subject to limited procedures |\n\nBear City legally adopts an annual budget for its general fund, so its budgetary comparison schedule is the RSI. See [Required Supplementary Information](/aud/completing-the-audit-and-reporting/supplementary-information#required-supplementary-information).",
       "followups": [
         "Does every special revenue fund need a budgetary comparison schedule?",
         "Can a business have required supplementary information too?",
         "Does the audit opinion cover the budgetary comparison schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00984.mcq-explain-choices": 2,
-    "MCQ-AUD-00984.mcq-concept": 2,
+    "MCQ-AUD-00984.mcq-explain-choices": 3,
+    "MCQ-AUD-00984.mcq-concept": 3,
     "MCQ-AUD-00984.mcq-remember": 1
   }
 }

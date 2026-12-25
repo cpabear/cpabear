@@ -3,33 +3,33 @@
   "hash": "59547b5321da",
   "answers": [
     {
-      "id": "MCQ-ISC-00447.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00447.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is forwarding entries as written to a log server others administer. An attacker with administrator rights controls logs kept on the ERP server, but not copies already sent elsewhere.\n\n**Keeping the logs on the ERP server for 24 months instead of 12 months.** Retention controls routine purging. An attacker can still delete the logs.\n\n**Encrypting the activity log files stored on the ERP server.** Encryption keeps others from reading the logs, but an administrator can still delete the files.\n\n**Forwarding entries as written to a log server others administer.** This is the answer. Each entry reaches a server the ERP administrators do not control before anyone can delete it.\n\n**Reviewing the ERP server's logs weekly instead of monthly.** A review can only read logs that still exist.",
+      "text": "The answer is forwarding entries as written to a log server others administer. Logs kept only on the ERP server were under the attacker's control once the attacker had administrator rights; copies sent elsewhere as they are written are not.\n\n**Keeping the logs on the ERP server for 24 months instead of 12 months.** Retention sets how long logs are kept before they are routinely purged. It does nothing when an attacker with administrator rights deletes them. A month of deleted logs is gone whatever the retention period.\n\n**Encrypting the activity log files stored on the ERP server.** Encryption keeps the logs from being read by someone without the key. An attacker with administrator rights can still delete encrypted files, and deletion is what destroyed the evidence here.\n\n**Forwarding entries as written to a log server others administer.** This is the answer. Each entry goes to a central log server or SIEM as soon as it is written, under people the ERP administrators do not control, such as the security team. When the attacker deletes the server's local logs, the copies are already out of reach, and investigators can see which records were taken.\n\n**Reviewing the ERP server's logs weekly instead of monthly.** More frequent review might catch some activity sooner, but a review can only read logs that still exist. Logs deleted before the review leave nothing to review.\n\nThe 12-month retention and the IT manager's monthly review set up the two wrong choices that tinker with the existing process. The underlying problem is location: whoever controls a system controls its logs. Storage that cannot be changed once written, and alerts when a log is cleared or a system stops sending, would strengthen the control further.",
       "followups": [
         "Why should the security team run the log server?",
         "What alerts signal that an attacker is covering tracks?",
         "Why do synchronized clocks matter for investigations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00447.mcq-concept.v2",
+      "id": "MCQ-ISC-00447.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In the last stage, covering tracks, an attacker with administrator rights can delete or alter logs. Logs kept only on the system they describe are weak evidence.\n\nThe controls put logs out of reach:\n\n- Each system sends its entries, as they are written, to a central log server or SIEM run by different people, such as the security team rather than the server administrators.\n- Storage that cannot be changed once written, or hashes of each day's logs, shows whether anything was altered.\n- Alerts fire when a system stops sending logs or someone clears a log.\n- Synchronized clocks let investigators line up events from different logs into one timeline.\n\nLonger retention, encryption, or more reviews would leave Grizzly's logs on the same server.\n\nSee [Covering Tracks and Protecting Logs](/isc/security/threats-and-attacks#covering-tracks-and-protecting-logs).",
+      "text": "This question tests the covering tracks stage and the controls that protect logs from it.\n\nCovering tracks is the last stage of an attack, and it is aimed at the defender's memory. An attacker with administrator rights can delete or alter the logs on systems the attacker controls, turn logging off, or change file timestamps, so investigators cannot tell what was taken or how the attacker got in. The chapter's rule: logs kept only on the system they describe are weak evidence, because whoever controls the system controls its logs.\n\nThe controls take the logs out of the attacker's reach:\n\n- Each system sends its entries, as they are written, to a central log server or SIEM run by different people, such as the security team rather than the server administrators.\n- Storage that cannot be changed once written, or hashes of each day's logs, shows whether anything was altered.\n- Alerts fire when a system stops sending logs or someone clears a log.\n- Synchronized clocks let investigators line up events from different logs into one timeline.\n\nAt Grizzly, the attacker had administrator rights on the ERP server, copied customer records, and deleted a month of logs. Those logs lived only on the server, which the ERP administrators manage. Keeping them longer, encrypting them, or reviewing them more often all leave them on the same server, where an administrator can still delete them. Forwarding each entry as it is written to a server others administer is the only choice that puts a copy beyond the attacker's reach, so it would best have preserved the evidence. See [Covering Tracks and Protecting Logs](/isc/security/threats-and-attacks#covering-tracks-and-protecting-logs).",
       "followups": [
         "How do hashes show whether logs were altered?",
         "What is a SIEM, and who should run it?",
         "Why is clearing a log itself worth an alert?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00447.mcq-explain-choices": 2,
-    "MCQ-ISC-00447.mcq-concept": 2,
+    "MCQ-ISC-00447.mcq-explain-choices": 3,
+    "MCQ-ISC-00447.mcq-concept": 3,
     "MCQ-ISC-00447.mcq-remember": 1
   }
 }

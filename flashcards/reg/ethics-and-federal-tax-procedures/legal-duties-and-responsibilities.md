@@ -173,7 +173,7 @@ Client tax information: disclosures allowed without consent
 - Sharing within the firm with those **working on the return**
 - An ethics investigation or **peer review**
 
-Any other disclosure needs the client's **written** consent.
+Most other disclosures need the client's **written** consent.
 
 ## safeguards-rule
 title: Safeguarding client data

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00267.mcq-concept.v2",
+      "id": "MCQ-FAR-00267.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A held-to-maturity bond's balance sheet amount takes two adjustments:\n\n1. **Amortized cost.** Interest income is carrying amount × yield. Cash interest above that income amortizes a premium, moving the amount down toward face.\n2. **Allowance.** Under the current expected credit loss (CECL) model, lifetime expected credit losses are recorded as an allowance, through net income.\n\nFair value plays no part. See [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
+      "text": "This question tests the two adjustments that turn a held-to-maturity bond's price into its balance sheet amount: amortizing the premium and recording the allowance for credit losses.\n\n**Amortized cost.** Panda paid $417,318 for bonds that will repay $400,000. Under the effective interest method, interest income is the carrying amount times the 5% yield, and the excess of the 6% cash interest over that income amortizes the premium, moving the carrying amount down toward face.\n\n**The allowance.** Held-to-maturity securities are financial assets at amortized cost, so they follow the CECL model in ASC 326-20. An allowance for lifetime expected credit losses is recorded through net income and adjusted at each reporting date, as with trade receivables:\n\n```journal\nDec 31, Year 1\nDr. Credit loss expense[x] 4,000\nCr. Allowance for credit losses (HTM)[ca] 4,000\n```\n\nPutting the two together:\n\n| Item | Amount |\n|---|---:|\n| Price, January 1, Year 1 | $417,318 |\n| Less premium amortization ($24,000 cash - $20,866 income) | (3,134) |\n| Amortized cost, December 31, Year 1 | $414,184 |\n| Less allowance for credit losses | (4,000) |\n| Reported amount | $410,184 |\n\nFair value plays no part, which is why the $405,000 is not used. See [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
       "followups": [
         "What if expected credit losses rise next year?",
         "When is a held-to-maturity allowance first recorded?",
         "What entry records Year 1 interest and amortization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00267.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00267.mcq-explain-choices": 1,
-    "MCQ-FAR-00267.mcq-concept": 2,
+    "MCQ-FAR-00267.mcq-concept": 3,
     "MCQ-FAR-00267.mcq-steps": 1
   }
 }

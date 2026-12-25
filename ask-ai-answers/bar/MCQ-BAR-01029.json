@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01029.mcq-concept.v2",
+      "id": "MCQ-BAR-01029.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Blending treats the component unit as part of the primary government. So its funds become funds of the government, each with its own fund type, not merged and not in a separate column. The one exception is its general fund, which becomes a **special revenue fund**, because the primary government's general fund stays the only one.\n\nSo the Authority's debt service and capital projects funds keep their types, and its general fund does not. The blended funds appear in both the fund and government-wide statements.\n\nSee [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
+      "text": "This question tests how a blended component unit's funds are reported.\n\nThe idea: blending treats the component unit as though it were part of the primary government. So its funds are neither shown in a separate column nor merged into the county's; each becomes a fund of the primary government, with its own fund type. The one exception is the general fund, because a government reports only one.\n\nThe rule: a blended component unit's funds are reported as funds of the primary government, usually as special revenue, debt service, capital projects, or enterprise funds. The primary government's general fund remains the only general fund. If a blended component unit has its own general fund, that fund is reported as a special revenue fund.\n\n| Building Authority's fund | Reported by Grizzly County as |\n|---|---|\n| General fund | Special revenue fund |\n| Debt service fund | Debt service fund |\n| Capital projects fund | Capital projects fund |\n\nBecause the Authority is treated as part of the county, it appears in both sets of statements: as these funds in the fund statements, and combined with the county's governmental activities in the government-wide statements. A discretely presented component unit, by contrast, appears only in the government-wide statements, in separate columns and rows. See [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
       "followups": [
         "What if the Authority also had an enterprise fund?",
         "How are balances between the county and the Authority reported?",
         "Where would a discretely presented unit's general fund go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01029.mcq-explain-choices": 1,
-    "MCQ-BAR-01029.mcq-concept": 2,
+    "MCQ-BAR-01029.mcq-concept": 3,
     "MCQ-BAR-01029.mcq-remember": 1
   }
 }

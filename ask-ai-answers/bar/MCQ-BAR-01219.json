@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01219.mcq-concept.v2",
+      "id": "MCQ-BAR-01219.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Government-wide expenses start from fund expenditures. Only the items where the two bases differ are adjusted:\n\n- Remove capital outlay and debt principal.\n- Add depreciation.\n- Adjust interest for the change in accrued interest. A decrease is subtracted.\n- Add the increase in unmatured compensated absences.\n\nUnder the consumption method, supplies need **no** adjustment, because the fund already records the amount used. See [Converting Fund Expenditures to Government-Wide Expenses](/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses).",
+      "text": "This question tests the conversion of governmental fund expenditures to government-wide expenses.\n\nThe idea: the fund measured what it spent from current financial resources. Government-wide, each item must measure the cost of resources used up instead. So start from the fund's total and adjust only the items where the two bases differ.\n\n| Adjustment | Amount | Reason |\n|---|--:|---|\n| Total fund expenditures | $4,110,000 | |\n| Remove capital outlay | (500,000) | Capitalized as an asset |\n| Add depreciation | 220,000 | Cost of capital assets used up |\n| Remove debt principal | (300,000) | Reduces the liability |\n| Subtract the decrease in accrued interest | (5,000) | Interest expense is $90,000 - $5,000 = $85,000 |\n| Add the increase in unmatured compensated absences | 35,000 | Leave earned but not yet matured |\n| Supplies | 0 | Consumption method already reports supplies used |\n| Government-wide expenses | $3,560,000 | |\n\nTwo adjustments run in the direction that trips candidates up. Accrued interest fell, so some of the interest paid this year was last year's expense, and the adjustment is subtracted. And because the fund uses the consumption method, the supplies figure needs no adjustment at all; the change in inventory matters only under the purchase method.\n\nThe result is $3,560,000. See [Converting Fund Expenditures to Government-Wide Expenses](/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses).",
       "followups": [
         "What adjustments does a governmental fund lease require?",
         "Why isn't the $20,000 of retiree leave removed?",
         "How would a decrease in compensated absences be handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-01219.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01219.mcq-explain-choices": 1,
-    "MCQ-BAR-01219.mcq-concept": 2,
+    "MCQ-BAR-01219.mcq-concept": 3,
     "MCQ-BAR-01219.mcq-steps": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "3a3ba60e5157",
   "answers": [
     {
-      "id": "TBS-REG-00064.tbs-concept.v2",
+      "id": "TBS-REG-00064.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Gain or loss is the amount realized minus basis, and how property was acquired sets both the basis and the holding period.\n\n- **Gifts.** The donor's basis carries over for a gain. If the value at the gift was lower, that value is the basis for a loss, and a sale in between gives neither. The donor's holding period is added only when the donor's basis is used.\n- **Inheritances.** Basis is generally value at death, and the holding period is always long-term.\n- **Related sales.** A loss on a sale to a sibling is not deductible.\n- **Home and personal use.** A qualifying single seller may exclude up to $250,000 of home gain. A personal car's loss is not deductible.\n\nHere, trace how Philippa got each asset before trusting the draft. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
+      "text": "Gain or loss is what the seller receives, after selling costs, minus basis. How the seller got the property decides the basis, and the basis often decides the holding period too, so a return can have every price right and still be wrong.\n\n- **Gifts worth at least the donor's basis.** The donee takes the donor's basis, and the donor's holding period comes with it.\n- **Gifts worth less than the donor's basis.** There are two figures: the donor's basis for a gain, and the value at the gift for a loss. A price between them gives neither. If the value at the gift is used, the holding period starts with the gift. This stops a donor from passing a built-in loss to someone else.\n- **Inheritances.** Basis is the value at the date of death, or at the alternate valuation date if the executor elects it. What the decedent paid no longer matters. The result is always long-term.\n- **Sales to relatives.** A loss on a sale to a related person, such as a brother or sister, is not deductible, even at a fair price, because the property stays in the family.\n- **Personal-use property.** A loss on it is not deductible. For a main home, a single seller who owned and lived in it for at least two of the five years before the sale may exclude up to $250,000 of gain.\n\nFor Philippa, ask of each line how she got the property, who bought it, and what she used it for, and only then check the draft's basis and part. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
       "followups": [
-        "When does the dual basis rule apply?",
-        "Why does inherited property get long-term treatment?",
-        "What happens to a disallowed related-party loss?"
+        "How does gift tax paid by a donor affect basis?",
+        "Does the dual basis rule apply between spouses?",
+        "How does an improvement change a home's basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00064.tbs-steps.v2",
+      "id": "TBS-REG-00064.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Tenwick (first table, B2).** Sold at a gain, so use the aunt's basis from the Gift and Estate Records: $34,000 - $18,000 = $16,000.\n2. **Ossian (B3).** The value at the gift, $36,000, was below the uncle's basis, $50,000. The $41,000 sale price falls between them, so there is no gain or loss: enter 0.\n3. **Delmore (B4).** The sale was below the $20,000 gift value, so that is the basis: $14,000 - $20,000 = -$6,000.\n4. **Land (B5).** The basis is the value at death, $210,000. Proceeds net of costs are $228,000 - $13,000 = $215,000, so the gain is $5,000.\n5. **Pellworth (B6).** The $12,000 loss on a sale to her brother is disallowed, so enter 0.\n6. **Tenwick holding (second table, B2).** Long-term: the donor's holding period is added, because the carryover basis is used.\n7. **Delmore holding (B3).** Short-term: the holding period starts on the gift date, September 15, 2025, because the gift value is the basis.\n8. **Land holding (B4).** Inherited property is long-term, whatever the holding period.\n9. **House (third table, B2).** From the Client Questionnaire, the amount realized is $705,000 - $35,000 = $670,000. The gain is $670,000 - $360,000 = $310,000. She owned and lived in the house for at least two of the last five years, so she may exclude $250,000, which leaves $60,000.\n10. **Line 16 (B3).** Add the long-term gains: $16,000 + $5,000 + $60,000 = $81,000. Subtract the $6,000 short-term loss: $75,000.",
+      "text": "1. **Tenwick (first table, B2).** The gift was worth more than the aunt's basis, so Philippa takes that basis, $18,000: $34,000 - $18,000 = **$16,000**. The draft used the $30,000 value at the gift, which can only ever measure a loss.\n2. **Ossian Labs (B3).** The $36,000 value was below the uncle's $50,000 basis, so there are two figures. The $41,000 price is not above $50,000 and not below $36,000. Enter **0**, not the draft's $9,000 loss.\n3. **Delmore (B4).** The value at the gift, $20,000, was again below the uncle's basis, $25,000, and the shares sold for less than either. A loss is measured from the value: $14,000 - $20,000 = -$6,000. Enter **-6,000**.\n4. **Kestwick County land (B5).** Inherited land takes its value at the date of death, $210,000. The amount realized is $228,000 - $13,000 = $215,000, so the gain is $215,000 - $210,000 = **$5,000**. The draft used the father's $90,000 cost and overstated the gain by $120,000.\n5. **Pellworth (B6).** The $28,000 - $40,000 = -$12,000 loss came from a sale to her brother, so none of it is deductible, although the price was the market value. Enter **0**.\n6. **Tenwick's holding period (second table, B2).** The aunt's basis was used, so her time since March 2012 counts: **Long-term: the donor's holding period is added**.\n7. **Delmore's holding period (B3).** The value at the gift was used, so time runs from September 15, 2025, to August 3, 2026, less than a year: **Short-term: the holding period starts on the gift date**.\n8. **The land's holding period (B4).** Inherited property is **Long-term, whatever the holding period**. The dates of death and transfer of title do not matter.\n9. **The house (third table, B2).** The questionnaire gives $705,000 - $35,000 = $670,000 realized and a $360,000 cost, so the gain is $670,000 - $360,000 = $310,000. Philippa owned and lived in it from 2018 to 2026, so she may exclude $250,000: $310,000 - $250,000 = **$60,000**. The preparer's note was wrong to leave the sale off.\n10. **Schedule D line 16 (B3).** The long-term items are $16,000 + $0 + $5,000 + $0 + $60,000 = $81,000. The only short-term item is Delmore's $6,000 loss. The net is $81,000 - $6,000 = **$75,000**. The car's $9,000 loss stays off, because she used the car personally.",
       "followups": [
-        "Why is the car's loss ignored?",
-        "What basis does Leandro take in the Pellworth shares?",
-        "What if Ossian had sold for less than $36,000?"
+        "What if Delmore had sold for $27,000?",
+        "What if Philippa had been married filing jointly?",
+        "What if the executor had elected the alternate valuation date?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00064.tbs-exhibits.v1",
+      "id": "TBS-REG-00064.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Form 8949 Summary.** Use it for each line's proceeds and dates, but check its basis and part against the records. The preparer's note names two sales left off, and you must decide each.\n\n**Gift and Estate Records.** For each gift, compare the donor's basis with the value at the gift date, then with the sale price. Note each gift and purchase date. For the land, find the value at death, the date of death, and the selling costs.\n\n**Client Questionnaire.** The house answer gives price, costs, dates, and use, for the gain on the house. The relative answer affects Pellworth. Check how the car was used. Wages and the niece's cash change no response.",
+      "text": "**Draft Form 8949 Summary.** This is the work to check, so treat its figures as claims, not facts.\n\n- **Proceeds and sale dates.** You can rely on these. The note says that proceeds are already net of selling costs.\n- **Basis and Part.** Test every one against the other exhibits. For gifts and inheritances, ask whose basis or value the preparer picked, and which date the holding period runs from.\n- **Schedule D lines.** They change whenever a line above changes, so rebuild line 16 from your own amounts.\n- **The preparer's note.** It names two sales left off and gives a reason for each. Test each reason separately.\n\n**Gift and Estate Records.** This decides the first four lines and the holding periods.\n\n- **The three gifts.** For each, compare the donor's basis with the value at the gift. Then set the sale price against both to see which figure applies. The donor's purchase date and the date of the gift matter only once you know that. No gift tax was paid, so nothing is added to basis.\n- **The executor's letter.** Look for the value that the law uses for an heir, and note that no alternate date was elected. The letter also gives the 1999 cost and the date title passed. Decide whether either one matters. The sale price and costs are at the end.\n\n**Client Questionnaire.** This brings in facts that the draft missed.\n\n- **The home.** Use the cost, the price, and the selling costs for the gain. The dates and the answers about use and earlier exclusions tell you whether she meets the tests, and her filing status sets the limit.\n- **The sale to a relative.** Read it with the Pellworth line of the draft, and decide whether the buyer changes the result.\n- **The vehicle.** Note what she used it for.\n- **Wages and the gift to her niece.** They change no answer.",
       "followups": [
-        "What tests apply to the home sale exclusion?",
-        "Who counts as a related person for losses?",
-        "How does a gift's date affect holding period?"
+        "Which relatives count as related persons for loss sales?",
+        "When may an executor elect the alternate valuation date?",
+        "What happens to basis when a joint owner dies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00064.tbs-concept": 2,
-    "TBS-REG-00064.tbs-steps": 2,
-    "TBS-REG-00064.tbs-exhibits": 1
+    "TBS-REG-00064.tbs-concept": 3,
+    "TBS-REG-00064.tbs-steps": 3,
+    "TBS-REG-00064.tbs-exhibits": 2
   }
 }

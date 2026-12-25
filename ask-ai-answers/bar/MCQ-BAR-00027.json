@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00027.mcq-concept.v2",
+      "id": "MCQ-BAR-00027.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Working capital is current assets **minus** current liabilities, so equal changes on both sides cancel.\n\nThe current ratio is current assets **divided by** current liabilities. Taking the same amount from both pushes it further from 1.0:\n\n- A ratio above 1.0 rises.\n- A ratio below 1.0 falls.\n- A ratio of exactly 1.0 stays put.\n\nCub starts at 0.80, so paying its payables makes the ratio worse.\n\nSee [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
+      "text": "This question tests why a transaction that changes current assets and current liabilities by the same amount moves the current ratio but not working capital.\n\nThe idea: working capital is a difference, current assets minus current liabilities, so equal changes on both sides cancel. The current ratio is a quotient, and a quotient responds to proportions. Taking the same amount from the top and the bottom pushes the ratio away from 1.0: a ratio above 1.0 rises, and one below 1.0 falls. Only a ratio of exactly 1.0 stays put.\n\nThe rule: a transaction that changes current assets and current liabilities by the same amount leaves working capital unchanged but moves the current ratio, unless the ratio is exactly 1.0.\n\n| | Polar Inc. (above 1.0) | Cub (below 1.0) |\n|---|---:|---:|\n| Before | $240,000 ÷ $150,000 = 1.60 | $160,000 ÷ $200,000 = 0.80 |\n| Pays payables of | $50,000 | $40,000 |\n| After | $190,000 ÷ $100,000 = 1.90 | $120,000 ÷ $160,000 = 0.75 |\n| Working capital | $90,000, unchanged | Negative $40,000, unchanged |\n\nThe same kind of payment helps Polar's ratio and hurts Cub's. So for Cub the answer is \"Decrease; no effect.\"\n\nThis matters for window dressing. A company with a ratio above 1.0 can flatter it by paying down payables just before the balance sheet date. For a company already below 1.0, the same move makes the ratio look worse. See [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
       "followups": [
         "Why does a ratio of exactly 1.0 stay the same?",
         "How does window dressing flatter a current ratio?",
         "Would borrowing short-term cash raise Cub's current ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00027.mcq-explain-choices": 1,
-    "MCQ-BAR-00027.mcq-concept": 2,
+    "MCQ-BAR-00027.mcq-concept": 3,
     "MCQ-BAR-00027.mcq-remember": 1
   }
 }

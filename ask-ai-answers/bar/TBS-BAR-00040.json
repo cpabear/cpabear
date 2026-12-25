@@ -3,45 +3,45 @@
   "hash": "2f179c8f621f",
   "answers": [
     {
-      "id": "TBS-BAR-00040.tbs-concept.v1",
+      "id": "TBS-BAR-00040.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A pay-fixed swap on variable-rate debt, designated as a cash flow hedge, turns floating interest into a fixed cost.\n\n- **The swap.** It is carried at fair value, as an asset or liability.\n- **OCI.** While the hedge is highly effective, the whole change in fair value goes to other comprehensive income and builds in AOCI.\n- **Reclassification.** When the hedged interest affects earnings, the related AOCI moves into interest expense.\n- **The debt.** It stays at its carrying amount and is not adjusted for fair value.\n\nAshgrove's swap costs nothing at the start, then changes in value as SOFR moves. See [Example: Polar Inc. Hedges Variable-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt).",
+      "text": "A company that borrows at a variable rate does not know what its future interest will cost. A pay-fixed, receive-variable swap removes that doubt. When rates rise, the swap pays the company about what the loan costs it in extra interest, and when they fall, the company pays the swap what it saves on the loan. Hedge accounting makes the income statement show that result.\n\n- **Fair value.** Every derivative is carried at fair value. The swap is an asset when the company expects to receive money on balance, and a liability when it expects to pay. Entries follow changes in that value and movements of cash.\n- **Other comprehensive income (OCI).** Without hedge accounting, each change in value would hit earnings at once, long before the interest it offsets. In a cash flow hedge that is documented at inception and highly effective, the whole change goes to OCI and builds up in accumulated OCI (AOCI). The exception is a component left out of the effectiveness assessment.\n- **Net settlement.** The cash exchanged is the difference between the two rates, times the notional amount. It settles part of the swap, so it changes the swap's balance and is no new gain or loss.\n- **Reclassification.** When a hedged interest payment affects earnings, the amount in AOCI that relates to it moves to earnings, in the same line as the hedged item.\n- **The loan.** It is not adjusted, because the hedge covers its cash flows, not its fair value.\n\nFor Ashgrove, watch which SOFR applied to each year, whether a quote was taken before or after the settlement, and which part of the loan's rate the swap covers. See [Example: Polar Inc. Hedges Variable-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt).",
       "followups": [
-        "How does a cash flow hedge differ from a fair value hedge?",
-        "What happens if a hedge stops being highly effective?",
-        "Why is the loan's spread not hedged?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00040.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Inception (entry 1).** The Hedge Documentation shows a fair value of zero, and no cash changes hands at the start. There is nothing to record yet: No Entry Required.\n2. **Year 1 change (entry 2).** SOFR rose above the fixed rate, and the dealer quote shows a $92,971 asset. Debit Interest rate swap and credit Other comprehensive income for that change.\n3. **Year 2 change (entry 3).** Just before settlement the swap is worth $25,845, a fall of $67,126. Because this is a cash flow hedge, debit OCI and credit the swap.\n4. **Settlement (entry 4).** Ashgrove receives the 5% SOFR and pays 4% fixed: (5% - 4%) × $5,000,000 = $50,000. Debit Cash and credit Interest rate swap.\n5. **Reclassification (entry 5).** The hedged Year 2 interest has now reached earnings, so move the matching amount out of AOCI. Debit OCI and credit Interest expense for $50,000.\n6. **Interest expense (B2).** The loan charges SOFR of 5% plus 1%, so interest is 6% × $5,000,000 = $300,000. The $50,000 reclassification reduces it to $250,000.\n7. **OCI and AOCI (B3, B4).** Year 2 OCI combines two decreases, $67,126 + $50,000 = $117,126, so enter -117,126. AOCI began Year 2 at $92,971 and ends at a $24,155 debit, so enter -24,155.\n\n```journal\nDr. Interest rate swap[a] 92,971\nCr. Other comprehensive income[oci] 92,971\n```\n\n```journal\nDr. Other comprehensive income[oci] 67,126\nCr. Interest rate swap[a] 67,126\n```\n\n```journal\nDr. Cash[a] 50,000\nCr. Interest rate swap[a] 50,000\n```\n\n```journal\nDr. Other comprehensive income[oci] 50,000\nCr. Interest expense[x] 50,000\n```",
-      "followups": [
-        "Why is the swap a liability at the end of Year 2?",
-        "Why is interest expense effectively 5%?",
-        "When does the remaining AOCI reach earnings?"
+        "How is a hedge of fixed-rate debt accounted for?",
+        "What happens to AOCI when hedge accounting stops?",
+        "When can a company use the shortcut method?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00040.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Loan Agreement Summary.** Use the principal, the SOFR-plus-spread rate, and the annual reset to work out the loan's interest for Year 2. That feeds the interest expense row.\n\n**Swap Confirmation.** The notional amount, the fixed rate Ashgrove pays, the floating rate it receives, and the annual net settlement drive the settlement entry. The upfront payment term matters for the inception entry.\n\n**Hedge Documentation and Market Data.** The type of hedge designated decides where changes in the swap's value go. Use each date's SOFR and swap quote, noting whether a quote is an asset or liability and whether it is before or after settlement. The 6.2% borrowing rate changes no answer.",
+      "id": "TBS-BAR-00040.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Inception (entry 1).** The Swap Confirmation shows no upfront payment and a fair value of zero. No cash moves and there is no balance to carry, so check **No Entry Required**. The documentation makes hedge accounting possible, but it is not a transaction.\n2. **Year 1 change (entry 2).** The market data show the swap going from $0 to a $92,971 asset. SOFR was reset to 5.00%, above the 4.00% Ashgrove pays, so it now expects to receive money. The swap is a highly effective cash flow hedge with no component excluded, so the whole change goes to OCI. A gain in earnings would be right only without hedge accounting.\n\n```journal\nDr. Interest rate swap[a] 92,971\nCr. Other comprehensive income[oci] 92,971\n```\n\n3. **Year 2 change (entry 3).** Use the quote taken just before the settlement: $92,971 - $25,845 = $67,126, a decrease. Going straight to the $24,155 liability would count the cash settlement as a loss in value.\n\n```journal\nDr. Other comprehensive income[oci] 67,126\nCr. Interest rate swap[a] 67,126\n```\n\n4. **Net settlement (entry 4).** The SOFR for Year 2 is the 5.00% set on December 31, Year 1. The 3.50% set a year later is for Year 3. Ashgrove receives (5.00% - 4.00%) × $5,000,000 = $50,000. This takes the swap from $25,845 to $25,845 - $50,000 = -$24,155, which matches the dealer's quote after the settlement.\n\n```journal\nDr. Cash[a] 50,000\nCr. Interest rate swap[a] 50,000\n```\n\n5. **Reclassification (entry 5).** The Year 2 interest on the loan has now affected earnings, so the $50,000 that relates to it leaves AOCI. It goes to interest expense, the line that holds the hedged interest.\n\n```journal\nDr. Other comprehensive income[oci] 50,000\nCr. Interest expense[x] 50,000\n```\n\n6. **Net interest expense (B2).** The Loan Agreement adds 1.00% to SOFR: (5.00% + 1.00%) × $5,000,000 = $300,000. Less the reclassification, $300,000 - $50,000 = **$250,000**. That is 5% of the principal: the 4% swap rate plus the 1% spread, which the swap does not cover.\n7. **OCI for Year 2 (B3).** Two entries reduced it: -$67,126 - $50,000 = **-$117,126**. The settlement in entry 4 touched only cash and the swap.\n8. **AOCI at the end of Year 2 (B4).** Start with the Year 1 balance: $92,971 - $117,126 = **-$24,155**, a debit balance. It equals the swap's liability, because all that is left in AOCI relates to the Year 3 payment.",
       "followups": [
-        "How is a swap's net settlement computed?",
-        "Why must hedge documentation be prepared at inception?",
-        "Where do cash flow hedge gains and losses go?"
+        "What entries will Ashgrove make for the swap in Year 3?",
+        "How would Year 2 earnings look without hedge accounting?",
+        "What if the hedge stopped being highly effective in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00040.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Loan Agreement Summary.** This gives the hedged item, and it supplies the loan interest behind the interest expense row.\n\n- **Principal and interest rate.** You need both for Year 2 interest. The rate has two parts, SOFR and a spread. Compare each with the swap's terms to see which part the swap covers.\n- **The reset.** SOFR set on one December 31 applies to the following year. Keep that in mind whenever you pick a rate.\n- **Interest payments.** The date tells you when hedged interest reaches earnings, which is what the last entry depends on.\n- **Maturity and the bar on prepayment.** These support the hedge but change no answer.\n\n**Swap Confirmation.** This gives the terms behind the first and fourth entries.\n\n- **Upfront payment.** Read it with the fair value at inception, and decide whether January 1 leaves anything to record.\n- **Notional amount and the two rates.** For the settlement, take the rate Ashgrove receives for Year 2 and the rate it pays, and apply the difference to the notional amount. Settlement is net, so only one amount of cash moves.\n- **Trade and termination dates.** They match the loan's dates and change no answer.\n\n**Hedge Documentation and Market Data.** This tells you where changes in the swap's value go and how large they are.\n\n- **The designation.** The type of hedge decides which account takes the other side of each change in fair value. Check too whether any component is excluded and whether the hedge stayed highly effective.\n- **The SOFR column.** Each rate is labeled with the year it is for. Match it to the year you are working on.\n- **The fair value column.** The second and third entries come from comparing one quote with the one before it. Note whether each quote is an asset or a liability, and whether it was taken before or after the settlement. Use the last quote to check the swap's balance once the settlement is recorded.\n- **The 6.2% borrowing rate.** It is what a fixed-rate loan would have cost, and it changes no answer.",
+      "followups": [
+        "What must hedge documentation include at inception?",
+        "How often must hedge effectiveness be assessed?",
+        "How do pay-fixed and receive-fixed swaps differ in purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00040.tbs-concept": 1,
-    "TBS-BAR-00040.tbs-steps": 2,
-    "TBS-BAR-00040.tbs-exhibits": 1
+    "TBS-BAR-00040.tbs-concept": 2,
+    "TBS-BAR-00040.tbs-steps": 3,
+    "TBS-BAR-00040.tbs-exhibits": 2
   }
 }

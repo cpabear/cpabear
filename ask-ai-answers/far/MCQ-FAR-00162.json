@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00162.mcq-concept.v2",
+      "id": "MCQ-FAR-00162.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Union contracts are riskiest when they come up for renewal, when a strike or costly settlement can follow.\n\nWhen a union labor concentration must be disclosed, the note gives two percentages, both of the **whole labor force**:\n\n1. Employees covered by a collective bargaining agreement.\n2. Employees covered by an agreement expiring within one year.\n\nFor Grizzly these are 60.0% and, for the question asked, 16.0% (400 ÷ 2,500). Wages do not enter either one. See [Labor and Foreign Operations Concentrations](/far/financial-statement-presentation/notes-to-financial-statements#labor-and-foreign-operations-concentrations).",
+      "text": "This question tests the labor concentration disclosure under ASC 275.\n\nA workforce covered by union contracts is a concentration that can make an entity vulnerable to a severe near-term impact, such as a strike or a costly settlement. The risk is greatest when a contract is up for renewal, because that is when negotiations can break down.\n\nThe rule: when a concentration of labor under collective bargaining agreements meets the disclosure criteria, the note gives two percentages, each measured against the whole labor force:\n\n1. The percentage of the labor force covered by a collective bargaining agreement.\n2. The percentage of the labor force covered by an agreement that will expire within one year.\n\nThe second figure is the one that shows the near-term risk.\n\nFor Grizzly at December 31, Year 2:\n\n| Percentage | Computation | Result |\n|---|---|---:|\n| Covered by any agreement | 1,500 ÷ 2,500 | 60.0% |\n| Covered by an agreement expiring within one year | 400 ÷ 2,500 | 16.0% |\n\nThe 400-employee agreement expires October 31, Year 3, within a year, while the 1,100-employee agreement runs to Year 5. The question asks for the second percentage, so the answer is 16.0%. The wages under the expiring agreement do not enter either figure. See [Labor and Foreign Operations Concentrations](/far/financial-statement-presentation/notes-to-financial-statements#labor-and-foreign-operations-concentrations).",
       "followups": [
         "What are the criteria for disclosing a concentration?",
         "Is it always reasonably possible a customer will be lost?",
         "What other concentrations does ASC 275 list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00162.mcq-steps.v2",
+      "id": "MCQ-FAR-00162.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Take the base.** The whole labor force, 2,500.\n2. **Find agreements expiring by December 31, Year 3.** Only the 400-employee one.\n3. **Divide.** 400 ÷ 2,500 = **16.0%**.\n\nIgnore the $24 million of wages. The percentages count employees.",
+      "text": "1. **Find the base.** Both labor percentages use the whole labor force: 2,500 employees.\n2. **Identify the agreements expiring within one year.** The balance sheet date is December 31, Year 2, so the window ends December 31, Year 3. The 400-employee agreement expires October 31, Year 3, inside the window. The 1,100-employee agreement expires December 31, Year 5, outside it.\n3. **Compute the percentage.** 400 ÷ 2,500 = 0.16, or 16.0%.\n4. **Compute the companion figure, for the note.** All union employees: 1,500 ÷ 2,500 = 60.0%.\n5. **Ignore the wages.** The $24 million describes the agreement, but the percentages count employees.\n\nThe answer is 16.0%.\n\nOn the exam, when a question gives a subset of a subset, check which total the disclosure uses. Both labor percentages divide by the entire labor force, never by the union workforce.",
       "followups": [
         "What if the workforce had 3,000 employees?",
         "What if both agreements expired in Year 3?",
         "Which date starts the one-year window?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00162.mcq-explain-choices": 1,
-    "MCQ-FAR-00162.mcq-concept": 2,
-    "MCQ-FAR-00162.mcq-steps": 2
+    "MCQ-FAR-00162.mcq-concept": 3,
+    "MCQ-FAR-00162.mcq-steps": 3
   }
 }

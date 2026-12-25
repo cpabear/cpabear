@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00043.mcq-concept.v2",
+      "id": "MCQ-REG-00043.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "No national body issues a CPA license, so none sets the rules for earning one. Each board of accountancy sets its own requirements, including the **credit window**: the period in which a candidate must pass all four sections of the exam.\n\n- NASBA's model rule is a **rolling 30 months**, and some boards allow longer. A model rule is a template the boards may adopt or change, not a requirement.\n- A section passed outside the window loses its credit and must be retaken.\n\nSo Leah should check the rule of the board where she plans to be licensed. See [Licensing Requirements](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#licensing-requirements).",
+      "text": "This question tests who sets the credit window for the CPA Exam.\n\nIn plain English, no national body issues a CPA license, so no national body sets the rules for earning one. Each board of accountancy decides its own licensing requirements, and the time a candidate has to pass all four sections is one of them.\n\nThe rules:\n\n- The **credit window** is the period in which a candidate must pass all four sections of the exam. Each board sets its own.\n- NASBA's model rule is a **rolling 30 months**, and some boards allow longer. A model rule is a template the boards may adopt or change, not a requirement.\n- A section passed outside the window loses its credit and must be retaken.\n\n| Body | Role in the credit window |\n|---|---|\n| Leah's board of accountancy | Sets the window that applies to her |\n| NASBA | Wrote the model rule, a rolling 30 months |\n| AICPA | Does not set the window |\n\nApplied to Leah: no national body fixes her deadline, so she should check the rule of the board where she plans to be licensed. So the answer is that her board sets the window, and NASBA's model rule is a rolling 30 months. See [Licensing Requirements](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#licensing-requirements).",
       "followups": [
         "How many boards of accountancy are there?",
         "What are the three Es of licensure?",
         "Is sitting for the exam the same as being licensed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00043.mcq-explain-choices": 1,
-    "MCQ-REG-00043.mcq-concept": 2,
+    "MCQ-REG-00043.mcq-concept": 3,
     "MCQ-REG-00043.mcq-remember": 1
   }
 }

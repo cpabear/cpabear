@@ -3,33 +3,33 @@
   "hash": "7bddd24c3c38",
   "answers": [
     {
-      "id": "MCQ-REG-00078.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00078.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the court decides for itself what the statute means, without deferring to Treasury. In 2024, *Loper Bright Enterprises v. Raimondo* overruled the *Chevron* doctrine.\n\n**It must defer to the regulation if Treasury's reading of the statute is reasonable.** This was the *Chevron* rule, which is no longer law.\n\n**It must follow the regulation, because final regulations bind every court.** Final regulations carry great weight, but they do not bind a court on what a statute means. The Code controls.\n\n**It decides for itself what the statute means, without deferring to Treasury.** This is the answer. The regulation may still persuade. Congress gave Treasury no express authority to define this term.\n\n**It must follow any revenue ruling on the issue rather than the regulation.** Revenue rulings rank below regulations and do not bind courts.",
+      "text": "The answer is that the court decides for itself what the statute means, without deferring to Treasury. In *Loper Bright Enterprises v. Raimondo* (2024), the Supreme Court overruled the *Chevron* doctrine, so courts no longer defer to an agency's reasonable reading of an ambiguous statute.\n\n**It must defer to the regulation if Treasury's reading of the statute is reasonable.** This states the *Chevron* doctrine, which was the rule before 2024. *Loper Bright* overruled it, so it should not be described as current law.\n\n**It must follow the regulation, because final regulations bind every court.** Final regulations carry the most weight among administrative sources, and courts respect them, but they do not bind a court on what a statute means. The Code controls over any regulation that conflicts with it, and the court decides what the Code says.\n\n**It decides for itself what the statute means, without deferring to Treasury.** This is the answer. The regulation may still persuade the court, and courts still respect regulations where Congress expressly gave Treasury the authority to fill in details. Congress gave no such authority for the term at issue here, so the court reads the statute itself.\n\n**It must follow any revenue ruling on the issue rather than the regulation.** This turns the administrative hierarchy upside down. Revenue rulings carry less weight than regulations. They bind the IRS and can be relied on by taxpayers with the same facts, but they do not bind courts.",
       "followups": [
         "What weight do temporary regulations carry?",
         "Who can rely on a revenue ruling?",
         "What if Congress had expressly delegated the definition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00078.mcq-concept.v2",
+      "id": "MCQ-REG-00078.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under the old **Chevron** doctrine, courts accepted an agency's reasonable reading of an ambiguous statute. **Loper Bright** ended that in 2024. Now the court decides what the statute means.\n\nA Treasury regulation can still persuade, and courts respect one where Congress expressly gave Treasury authority to fill in details. Here Congress did not, so the court reads the statute itself and gives no deference. See [Authoritative Hierarchy](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy).",
+      "text": "This question tests how courts treat Treasury regulations after *Loper Bright Enterprises v. Raimondo* (2024).\n\nIn plain English, when a statute is ambiguous, someone has to decide what it means. For decades, under the *Chevron* doctrine, courts let the agency decide, as long as its reading was reasonable. In 2024 the Supreme Court overruled *Chevron*. Now the courts decide for themselves.\n\n| | Under *Chevron* (before 2024) | After *Loper Bright* |\n|---|---|---|\n| Who decides what an ambiguous statute means | The agency, if its reading is reasonable | The court |\n| Role of a Treasury regulation | Deferred to | May persuade, but does not bind the court on the statute's meaning |\n\nRegulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details. They also still sit high in the authoritative hierarchy: the Code controls over any regulation or ruling that conflicts with it, final regulations carry the most weight among administrative sources, then temporary regulations, and revenue rulings carry less.\n\nGrizzly's case turns on a final regulation interpreting an ambiguous Code provision, and Congress did not expressly authorize Treasury to define the term. So the court reads the statute itself, giving the regulation whatever persuasive weight it earns, and no deference. See [Authoritative Hierarchy](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy).",
       "followups": [
         "Do proposed regulations bind anyone?",
         "Does a private letter ruling bind other taxpayers?",
         "What counts as authority for substantial authority?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00078.mcq-explain-choices": 2,
-    "MCQ-REG-00078.mcq-concept": 2,
+    "MCQ-REG-00078.mcq-explain-choices": 3,
+    "MCQ-REG-00078.mcq-concept": 3,
     "MCQ-REG-00078.mcq-remember": 1
   }
 }

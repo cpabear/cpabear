@@ -3,33 +3,33 @@
   "hash": "6b1f51f02eb5",
   "answers": [
     {
-      "id": "MCQ-AUD-00495.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00495.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Obtain evidence about significant changes and decide what more is needed.\" AU-C 330 requires both when interim tests support the whole period.\n\n**Nothing more, because the interim tests found no deviations.** Those tests say nothing about October through December, which the auditor also relies on.\n\n**Repeat the full interim sample on fourth-quarter purchase orders.** A full repeat is not required. The extra evidence depends on risk, interim results, and the remaining time.\n\n**Obtain evidence about significant changes and decide what more is needed.** This is the answer. The auditor checks for changes in process, people, or systems, then gathers what is needed.\n\n**Obtain a written representation that the control did not change.** A representation is only management's word. It does not replace evidence about operation.",
+      "text": "The answer is obtain evidence about significant changes and decide what more is needed. When controls are tested at an interim date and relied on for the whole period, AU-C 330 requires those two steps for the remaining period.\n\n**Nothing more, because the interim tests found no deviations.** The interim tests cover January through September. They say nothing about October through December, and the auditor plans to rely on the control for all of Year 1, so it needs evidence that reaches year-end. A clean interim result is a good start, not the whole answer.\n\n**Repeat the full interim sample on fourth-quarter purchase orders.** Testing more purchase orders may well be part of the response, but the standard does not require repeating the full sample. How much more evidence is needed depends on factors such as the significance of the assessed risks, the controls tested and the interim results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment. Three months with no changes may need only a small additional sample.\n\n**Obtain evidence about significant changes and decide what more is needed.** This is the answer. The auditor finds out whether the approval process, the people, or the systems changed after September, and then determines what additional evidence the remaining three months require. Together, these roll the interim conclusion forward to December 31.\n\n**Obtain a written representation that the control did not change.** A written representation does not replace evidence about how a control operated. The auditor needs evidence such as inquiry combined with inspection of change logs, or further testing.",
       "followups": [
         "What factors decide how much fourth-quarter testing is needed?",
         "How does the auditor find out whether the control changed?",
         "What if the remaining period were six months instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00495.mcq-concept.v2",
+      "id": "MCQ-AUD-00495.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Testing at an interim date leaves a gap before year-end, so the results must be **rolled forward**. AU-C 330 requires the auditor to:\n\n1. Obtain evidence about significant changes to the controls after the interim date.\n2. Determine what additional evidence is needed for the remaining period.\n\nThe second step is judgment. Higher risk, a longer remaining period, or a bigger planned cut in substantive work calls for more. The interim results and the control environment also matter.\n\nThe auditor tested through September, so it must cover October through December this way.\n\nSee [Testing at an Interim Date](/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date).",
+      "text": "This question tests how the auditor carries interim test results forward to year-end.\n\nTesting controls before year-end spreads the work out, but it leaves a gap. The auditor usually relies on a control for the whole year, and a test of January through September says nothing about October through December. So the interim results must be **rolled forward**.\n\nAU-C 330 requires two steps:\n\n1. Obtain evidence about any **significant changes** to the controls after the interim date.\n2. Determine what **additional evidence** is needed for the **remaining period**.\n\nThe second step is a judgment. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment. A long remaining period, a higher risk, or a large planned reduction in substantive work calls for more evidence.\n\nThe chapter's example shows the pattern. After testing Bear Co.'s credit approvals through September with no deviations, the auditor asks the credit manager whether the process, the people, or the credit limits changed, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales.\n\nFor Polar, the interim sample found no deviations, but that covers only nine months. The auditor must obtain evidence about significant changes after September and decide what more the last three months need. That rules out doing nothing, does not require repeating the full sample, and cannot rest on a written representation. See [Testing at an Interim Date](/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date).",
       "followups": [
         "Why does the control environment affect the roll-forward?",
         "What if the approval process changed in November?",
         "Is inquiry enough to show nothing changed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00495.mcq-explain-choices": 2,
-    "MCQ-AUD-00495.mcq-concept": 2,
+    "MCQ-AUD-00495.mcq-explain-choices": 3,
+    "MCQ-AUD-00495.mcq-concept": 3,
     "MCQ-AUD-00495.mcq-remember": 1
   }
 }

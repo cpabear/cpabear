@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01455.mcq-concept.v2",
+      "id": "MCQ-BAR-01455.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A **nominal** amount is in the dollars of its own year. A **real** amount removes inflation, so years can be compared.\n\nTo state an amount in base-year dollars, divide by the price index, with the base year at 1.00. Then compute growth.\n\nPolar's nominal sales grew 32%, but prices rose 20%, so real growth is 10%. Only the Year 1 and Year 3 index values matter. See [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
+      "text": "The question tests the difference between nominal and real amounts.\n\nIn plain English, a nominal amount is stated in the dollars of its own year. A real amount removes the effect of inflation, so amounts from different years measure the same purchasing power. If prices in general rose 20% and a company's sales also rose 20%, it is not selling more in real terms; it is just charging higher prices.\n\nThe rule: to state an amount in base-year dollars, divide the nominal amount by the price index, with the base year at 1.00. For rates, the exact Fisher relationship is (1 + nominal rate) = (1 + real rate) × (1 + inflation rate), and the approximation, real rate ≈ nominal rate - inflation rate, works best when rates are small.\n\nApplied to Polar: the CPI was 100 in Year 1, so Year 1 is the base, and Year 3's index of 120 becomes 1.20. Year 3 sales of $5,280,000 are worth $5,280,000 ÷ 1.20 = $4,400,000 in Year 1 dollars. Compared with $4,000,000 in Year 1, real sales grew 10%. Nominal sales grew 32%, but much of that growth reflects the 20% rise in prices; the exact check is 1.32 ÷ 1.20 - 1 = 10%.\n\nSee [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
       "followups": [
         "How does the CPI differ from the GDP deflator?",
         "How do I find an exact real rate of return?",
         "What would real growth be if the index reached 132?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01455.mcq-steps.v1",
+      "id": "MCQ-BAR-01455.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set the base.** Year 1's index is 100, so Year 1 is the base year, at 1.00. Year 3's index of 120 becomes 1.20.\n2. **Deflate Year 3 sales.** $5,280,000 ÷ 1.20 = $4,400,000 in Year 1 dollars.\n3. **Compare with Year 1.** $4,400,000 - $4,000,000 = $400,000.\n4. **Turn it into a rate.** $400,000 ÷ $4,000,000 = 10%.\n5. **Cross-check.** Nominal sales grew by a factor of $5,280,000 ÷ $4,000,000 = 1.32. Real growth is 1.32 ÷ 1.20 - 1 = 10%.\n\nReal sales grew 10.0%. On the exam, divide by the index to remove inflation; never subtract the percentage.",
+      "text": "1. **Price index.** Year 1 is the base at 100, so Year 3's 120 means that prices are 1.20 times what they were.\n2. **Year 3 sales in Year 1 dollars.** Each Year 3 dollar buys less, so divide by the index to put both years in the same dollars: $5,280,000 ÷ 1.20 = $4,400,000.\n3. **Real growth.** $4,400,000 - $4,000,000 = $400,000, and $400,000 ÷ $4,000,000 = **10.0%**.\n4. **Check.** Nominal sales grew by a factor of $5,280,000 ÷ $4,000,000 = 1.32, and 1.32 ÷ 1.20 = 1.10.\n5. **Year 2's index.** The 108 stays out, because only Years 1 and 3 are compared.\n\nThe most common slip is to subtract the 20% inflation from the 32% nominal growth, which gives 12.0%. Subtracting is only an approximation, and it drifts further off as inflation grows. Cutting Year 3 sales by 20% instead of dividing by 1.20 gives 5.6%.",
       "followups": [
         "What if the question asked for Year 3 dollars?",
-        "Why does the Year 2 index not matter here?",
+        "What were real Year 2 sales if nominal sales were $4,320,000?",
         "What Year 3 sales would mean 12% real growth?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01455.mcq-explain-choices": 1,
-    "MCQ-BAR-01455.mcq-concept": 2,
-    "MCQ-BAR-01455.mcq-steps": 1
+    "MCQ-BAR-01455.mcq-concept": 3,
+    "MCQ-BAR-01455.mcq-steps": 2
   }
 }

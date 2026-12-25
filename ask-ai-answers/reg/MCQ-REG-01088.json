@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01088.mcq-steps.v1",
+      "id": "MCQ-REG-01088.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the salary.** $80,000.\n2. **Test the parking against the monthly limit.** $400 - $340 = $60 a month above the limit.\n3. **Annualize the excess.** $60 × 12 = $720 included.\n4. **Test the standby seats.** A no-additional-cost service in Jun's line of business: excluded, $0.\n5. **Test the health insurance.** Excluded under §106: $0.\n6. **Add.** $80,000 + $720 = $80,720.\n\nThe answer is $80,720. On the exam, list each benefit, name the section that excludes it, and apply any monthly or annual limit before adding.",
+      "text": "1. **Rule.** Anything an employer provides is pay unless a specific provision excludes it. Start with the $80,000 salary, then test each benefit.\n2. **Parking.** Qualified parking is excluded up to $340 for each month, so only the excess is income: $400 - $340 = $60 a month.\n3. **Parking for the year.** $60 × 12 = $720.\n4. **Standby seats.** They are a no-additional-cost service, excluded with no dollar limit. The seats would have flown empty, so they cost Kodiak nothing substantial, and flights are the line of business Jun works in.\n5. **Health insurance.** Employer-paid premiums are excluded in full under §106.\n6. **Total.** $80,000 + $720 = **$80,720**.\n\nThe most common slip is to tax all of the parking once it passes the limit, which gives $84,800. Taxing the standby seats as well as the excess parking gives $81,920, and taxing the premiums gives $92,720.",
       "followups": [
         "What if the parking were worth $300 a month?",
         "What if Jun worked in Kodiak's hotel business instead?",
         "Is group-term life insurance excluded too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01088.mcq-explain-choices": 1,
     "MCQ-REG-01088.mcq-concept": 1,
-    "MCQ-REG-01088.mcq-steps": 1
+    "MCQ-REG-01088.mcq-steps": 2
   }
 }

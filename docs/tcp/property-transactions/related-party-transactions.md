@@ -697,7 +697,13 @@ The forgone interest on a demand loan is computed at the short-term AFR: \$150,0
 
 A term loan that is not a gift loan is taxed differently from a demand loan: the whole benefit of the low rate is counted on the day the loan is made, and the interest is spread over the term. On the loan date, the lender is treated as transferring to the borrower the excess of the amount loaned over the present value of the required payments, discounted at the AFR for the loan's term. On a loan to a shareholder, that excess is a dividend (to the extent of E&P) in the year the loan is made. The same excess is original issue discount, which the lender reports as interest income as it accrues over the term at a constant yield: each year's interest is the AFR times the loan's balance at the start of the year, a balance that grows as interest accrues.
 
-> **Example:** On January 1, 2027, Panda Industries, a C corporation with ample E&P, lends \$500,000 to Reese, who owns 80% of its stock. The loan is interest-free, and the whole amount is due on December 31, 2029. The short-term AFR is 4%, compounded annually for simplicity, and the present value of \$1 for three periods at 4% is 0.888996. The payment's present value is \$500,000 × 0.888996 = \$444,498, so Reese has a \$55,502 dividend in 2027. Panda reports interest income of \$444,498 × 4% = \$17,780 in 2027, \$18,491 in 2028, and \$19,231 in 2029, which add up to the \$55,502. Reese is treated as paying that interest, deductible only if it qualifies.
+> **Example:** On January 1, 2027, Panda Industries, a C corporation with ample E&P, lends \$500,000 to Reese, who owns 80% of its stock. The loan is interest-free, and the whole amount is due on December 31, 2029. The short-term AFR is 4%, compounded annually for simplicity, and the present value of \$1 for three periods at 4% is 0.888996.
+>
+> 1. **Present value of the payment:** \$500,000 × 0.888996 = \$444,498
+> 2. **Reese's dividend in 2027:** \$500,000 - \$444,498 = **\$55,502**
+> 3. **Panda's interest income:** \$444,498 × 4% = \$17,780 in 2027, \$18,491 in 2028, and \$19,231 in 2029, which add up to the \$55,502
+>
+> Reese is treated as paying that interest, deductible only if it qualifies.
 
 <MultipleChoice id="MCQ-TCP-00800">
 

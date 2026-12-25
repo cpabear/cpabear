@@ -3,33 +3,33 @@
   "hash": "3ae00bdc68dc",
   "answers": [
     {
-      "id": "MCQ-AUD-00785.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00785.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer of opinion because of the scope limitation. Management will not let the auditor communicate with Cub's lawyer, no other evidence is available, and the possible effects are material and pervasive.\n\n**Unmodified, relying on management's written representation.** Representations supplement the lawyer's response and cannot replace it.\n\n**Unmodified with an emphasis-of-matter paragraph on the lawsuit.** That paragraph points to a matter properly presented and supported. It cannot make up for missing evidence.\n\n**Qualified, because of a scope limitation imposed by management.** Qualified fits material but not pervasive effects. Damages exceeding total equity are pervasive.\n\n**Disclaimer because of the scope limitation.** This is the answer. AU-C 501 points to a disclaimer or, when practicable, withdrawal. The auditor does not withdraw.",
+      "text": "The answer is a disclaimer of opinion because of the scope limitation. Management's refusal to let the auditor communicate with Cub's lawyer is a scope limitation imposed by management. The auditor cannot get the evidence another way, the possible effects are material and pervasive, and the auditor does not withdraw, so it disclaims an opinion.\n\n**Unmodified, relying on management's written representation.** Management's representations supplement the lawyer's response; they do not replace it. Without independent corroboration, the auditor lacks sufficient appropriate evidence about the lawsuit.\n\n**Unmodified with an emphasis-of-matter paragraph on the lawsuit.** An emphasis-of-matter paragraph points to a matter that is properly presented and supported by evidence. It cannot make up for evidence the auditor was not allowed to obtain.\n\n**Qualified, because of a scope limitation imposed by management.** The reason is right, but the degree is wrong. A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Damages that could exceed Cub's total equity are pervasive, as the auditor concluded.\n\n**Disclaimer because of the scope limitation.** This is the answer. When management will not let the auditor communicate with its lawyer and alternative procedures cannot supply the evidence, the opinion must be modified. With material and pervasive possible effects, AU-C 501 points to a disclaimer or, when practicable, withdrawal from the engagement. The auditor does not withdraw, which leaves the disclaimer.",
       "followups": [
         "How would the opinion change for a smaller lawsuit?",
         "How is this different from a lawyer refusing to respond?",
         "Would the lawsuit also raise going concern questions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00785.mcq-concept.v2",
+      "id": "MCQ-AUD-00785.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The letter of audit inquiry is the main way to corroborate management's litigation information. Without it or another procedure, the auditor lacks sufficient appropriate evidence. Material but not pervasive effects call for a qualified opinion, and material and pervasive effects call for a disclaimer.\n\nBecause management imposed the limitation here, AU-C 501 points to a disclaimer or, when practicable, withdrawal. Cub's possible damages exceed total equity, so the effects are pervasive. See [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#effect-on-the-auditors-report).",
+      "text": "This question tests how a scope limitation over legal matters affects the opinion.\n\nThe letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation. When the auditor cannot get that corroboration and no other procedure can supply it, the auditor lacks sufficient appropriate evidence, and the opinion depends on how far the possible effects reach:\n\n| Possible effects of the missing evidence | Opinion |\n|---|---|\n| Material but not pervasive | Qualified |\n| Material and pervasive | Disclaimer |\n\nWho caused the limitation matters too. When management refuses to send the inquiry letter or will not let the auditor communicate with the lawyer, the limitation is imposed by management, and AU-C 501 points to a disclaimer or, when practicable, withdrawal from the engagement.\n\nApplied to Cub: management will not let the auditor talk to outside counsel, the auditor cannot obtain the evidence by other means, and the possible damages exceed Cub's total equity, so the effects are material and pervasive. Management's representation cannot fill the gap, and an emphasis-of-matter paragraph is only for matters that are properly presented and supported. Since the auditor does not withdraw, it expresses a disclaimer of opinion. See [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#effect-on-the-auditors-report).",
       "followups": [
         "What if the lawyer, not management, refused to respond?",
         "When is an emphasis-of-matter paragraph used for litigation?",
         "How did the chapter's Polar investigation example end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00785.mcq-explain-choices": 2,
-    "MCQ-AUD-00785.mcq-concept": 2,
+    "MCQ-AUD-00785.mcq-explain-choices": 3,
+    "MCQ-AUD-00785.mcq-concept": 3,
     "MCQ-AUD-00785.mcq-remember": 1
   }
 }

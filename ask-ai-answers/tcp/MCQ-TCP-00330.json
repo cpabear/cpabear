@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00330.mcq-concept.v2",
+      "id": "MCQ-TCP-00330.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A shareholder can deduct a pass-through loss only up to basis: stock basis first, then debt basis from direct loans to the corporation. Basis cannot go below zero, so order matters.\n\nBasis is adjusted for income (including tax-exempt), then distributions, then nondeductible expenses, then losses. So a distribution is tested before the loss uses up basis.\n\nHere $20,000 + $4,000 - $15,000 leaves $9,000 for the loss. The other $21,000 carries forward indefinitely until Sam has basis. It does not pass to a buyer of his stock.\n\nSee [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "text": "This question tests the basis limitation on S corporation losses, and the order in which stock basis is adjusted.\n\nA shareholder can deduct a pass-through loss only up to his basis: stock basis first, then debt basis from loans he made directly to the corporation. Basis cannot go below zero, so when a year has both a distribution and a loss, the order decides how much of the loss is allowed:\n\n1. Increases: contributions and all income items, tax-exempt income included\n2. Distributions that are not dividends\n3. Nondeductible expenses\n4. Losses and deductions\n\nPutting distributions ahead of losses means a distribution is tested before the year's losses use up basis, so it stays tax-free when beginning basis and income cover it. The cost is that the loss gets only what is left.\n\n| Sam's stock basis | Amount |\n|---|---:|\n| Beginning | $20,000 |\n| Plus tax-exempt interest | 4,000 |\n| Less distribution | (15,000) |\n| Basis available for the loss | $9,000 |\n\nSam deducts $9,000 of the $30,000 loss, and his basis falls to zero. The other $21,000 is suspended and carries forward indefinitely until he has basis again. It is personal to Sam and would not pass to a buyer of his stock. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
       "followups": [
         "How does debt basis come in after stock basis?",
         "What other limits apply after the basis limit?",
         "Can a buyer of Sam's stock use his suspended loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00330.mcq-steps.v2",
+      "id": "MCQ-TCP-00330.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with stock basis.** $20,000. Sam has no debt basis.\n2. **Add the tax-exempt interest.** $20,000 + $4,000 = $24,000.\n3. **Subtract the distribution.** $24,000 - $15,000 = $9,000.\n4. **Apply the loss.** Only $9,000 of the $30,000 loss is deductible, leaving zero basis.\n5. **Carry forward the rest.** $30,000 - $9,000 = $21,000.\n\nThe answer is **$9,000**.",
+      "text": "1. **Start with beginning stock basis.** $20,000. Sam has made no loans, so he has no debt basis.\n2. **Add income items.** Tax-exempt interest increases basis: $20,000 + $4,000 = $24,000.\n3. **Subtract the distribution.** Panda has never been a C corporation, so it has no AE&P, and the $15,000 is tax-free because basis covers it: $24,000 - $15,000 = $9,000.\n4. **Subtract nondeductible expenses.** There are none.\n5. **Apply the loss.** The $30,000 loss is limited to the $9,000 of basis left. Sam deducts $9,000, and his basis falls to zero.\n6. **Carry the rest forward.** $30,000 - $9,000 = $21,000 is suspended until Sam has basis again.\n\nAnswer: $9,000.\n\nWrite the four steps of the basis order in the margin before you start. Most wrong answers on these questions come from taking the loss before the distribution.",
       "followups": [
         "What if Panda's distribution had been $30,000?",
         "What if Sam had lent Panda $10,000?",
         "Is any of the $15,000 distribution taxable to Sam?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-TCP-00330.mcq-explain-choices": 1,
-    "MCQ-TCP-00330.mcq-concept": 2,
-    "MCQ-TCP-00330.mcq-steps": 2
+    "MCQ-TCP-00330.mcq-concept": 3,
+    "MCQ-TCP-00330.mcq-steps": 3
   }
 }

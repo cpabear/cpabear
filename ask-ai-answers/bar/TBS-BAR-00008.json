@@ -3,45 +3,45 @@
   "hash": "eb98d5369e05",
   "answers": [
     {
-      "id": "TBS-BAR-00008.tbs-concept.v1",
+      "id": "TBS-BAR-00008.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Job order costing gathers costs job by job. Under normal costing, materials and labor are actual, but overhead is applied using a rate set before the year begins.\n\n- **Rate.** Estimated overhead divided by the estimated driver, here direct labor hours.\n- **Applied overhead.** The rate times the actual driver quantity.\n- **Overhead costs.** Factory costs that no single job can be charged with. Selling and office costs are excluded.\n- **Balance.** Actual overhead less applied. An immaterial amount can be closed to cost of goods sold.\n\nA job's status at year-end decides whether its cost sits in work in process, finished goods, or cost of goods sold. See [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate).",
+      "text": "In a custom shop every job is different, so each one needs its own cost. Materials and labor can be traced to a job from requisitions and time records. Overhead cannot, because shop rent or a supervisor's wages serve every job at once. Normal costing solves this by charging overhead at a rate set in advance.\n\n- **The predetermined rate.** Divide the overhead estimated for the year by the estimated amount of the base, such as labor hours. It is set before the year starts because jobs need costs long before actual overhead is known.\n- **Applied overhead.** Multiply that rate by the actual amount of the base that the jobs used.\n- **Actual overhead.** This is every factory cost that cannot be traced to a job. Selling, delivery, and office costs are period costs, not part of any job.\n- **Overtime premium.** This is only the extra pay for overtime. It is usually overhead, because the total volume of work causes it. The exception is a rush order, where one customer causes it.\n- **Overapplied or underapplied.** The two overhead amounts rarely match. If more was spent than applied, the jobs were charged too little. An immaterial difference can go to cost of goods sold, while a material one is spread over the accounts that hold the jobs.\n\nA job's cost follows its status. Unfinished jobs are work in process, finished jobs not yet delivered are finished goods, and delivered jobs are cost of goods sold.\n\nFor Ashgrove, classify each cost first, then build each job from its materials and hours. Remember that a job started last year brings its earlier cost with it. See [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate).",
       "followups": [
-        "Why is overhead applied with a predetermined rate?",
-        "When is overtime premium charged to a specific job?",
-        "What if underapplied overhead were material?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-BAR-00008.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **Rate (B2).** The rate comes from the worksheet's estimates for the year: $1,080,000 of overhead ÷ 36,000 labor hours = $30 per hour.\n2. **Actual overhead (B3).** Add indirect wages, overtime premium, shop supplies, shop depreciation, utilities, and rent and insurance: $1,146,000. The overtime premium counts because the busy season caused it, not any one job. Sales, office, and delivery costs stay out.\n3. **Applied (B4).** Normal costing applies the preset rate to the actual hours worked on jobs: 37,500 × $30 = $1,125,000.\n4. **Underapplied (B5).** Actual overhead is $21,000 more than the amount applied, so it is underapplied. Enter 21,000 as a positive number.\n5. **Work in process (B6).** Each hour carries $28 of labor and $30 of overhead, or $58. Job 802 is $64,000 + 2,200 × $58 = $191,600, and Job 806 is $31,000 + 1,000 × $58 = $89,000. Together they are $280,600.\n6. **Finished goods (B7).** Job 805 is done but not delivered. Its materials plus $58 an hour are $52,000 + 1,600 × $58 = $144,800.\n7. **Cost of goods sold (B8).** Job 711 includes its Year 1 cost: $46,000 + $18,000 + 900 × $58 = $116,200. The other delivered jobs cost $1,215,000 + 31,800 × $58 = $3,059,400. Add the $21,000 of underapplied overhead: $3,196,600.\n8. **Jobs completed (entry 1).** Move the cost of every job finished this year, delivered or not: $3,175,600 delivered plus $144,800 for Job 805.\n\n```journal\nDr. Finished Goods[a] 3,320,400\nCr. Work in Process[a] 3,320,400\n```\n\n9. **Closing overhead (entry 2).** The immaterial debit balance goes to cost of goods sold.\n\n```journal\nDr. Cost of Goods Sold[x] 21,000\nCr. Manufacturing Overhead[clr] 21,000\n```",
-      "followups": [
-        "How does cost of goods manufactured tie to these jobs?",
-        "How would overapplied overhead change cost of goods sold?",
-        "Which costs are period costs here?"
+        "Why not apply overhead at a new rate each month?",
+        "When would a plant use departmental overhead rates?",
+        "How is a material overhead balance prorated?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00008.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Overhead Rate Worksheet.** Use the estimated overhead and labor hours for the rate. The estimated labor cost is not needed, since overhead is applied on hours. The note on closing over- or underapplied overhead is for the second entry and cost of goods sold.\n\n**Year 2 Cost Records.** Decide for each line whether it is direct labor, manufacturing overhead, or a selling or office cost. Think carefully about the overtime premium and the note that no job was a rush order.\n\n**Job Cost Summary.** Each job's materials, hours, and status tell you its cost and where it sits at year-end. Job 711 also has a cost carried from Year 1. The paragraph below gives the labor rate charged to jobs and confirms the opening balances.",
+      "id": "TBS-BAR-00008.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **Overhead rate (B2).** The worksheet applies overhead on direct labor hours, so divide estimate by estimate: $1,080,000 ÷ 36,000 = **$30** per hour. The actual 37,500 hours play no part in setting the rate.\n2. **Actual overhead (B3).** From the Year 2 cost records, add every shop cost that no single job caused: indirect wages $336,000 + overtime premium $26,000 + shop supplies $104,000 + equipment depreciation $310,000 + utilities $214,000 + rent and insurance $156,000 = **$1,146,000**. The premium belongs here because the busy season caused it, not a rush order. The $1,050,000 is direct labor. Commissions, office depreciation, and delivery freight are period costs.\n3. **Applied overhead (B4).** Actual hours at the preset rate: 37,500 × $30 = **$1,125,000**.\n4. **Underapplied overhead (B5).** $1,146,000 - $1,125,000 = **$21,000**, a positive number because more was spent than applied. Leaving out the overtime premium would make it look $5,000 overapplied.\n5. **Work in process (B6).** Each hour adds $28 of labor and $30 of overhead, or $58. Two jobs in the summary are still in process. Job 802 is $64,000 + 2,200 × $58 = $191,600, and Job 806 is $31,000 + 1,000 × $58 = $89,000. Together, $191,600 + $89,000 = **$280,600**.\n6. **Finished goods (B7).** Job 805 is complete but not delivered: $52,000 + 1,600 × $58 = **$144,800**.\n7. **Cost of goods sold (B8).** Job 711 brings $46,000 from Year 1: $46,000 + $18,000 + 900 × $58 = $116,200. The other delivered jobs are $1,215,000 + 31,800 × $58 = $3,059,400. That is $116,200 + $3,059,400 = $3,175,600 before the adjustment. Add the underapplied overhead: $3,175,600 + $21,000 = **$3,196,600**.\n8. **Jobs completed (entry 1).** Every finished job leaves Work in Process, delivered or not: $3,175,600 + $144,800 = $3,320,400. The accounts agree. Beginning work in process plus the year's materials, labor, and applied overhead, less ending work in process, is $46,000 + $1,380,000 + $1,050,000 + $1,125,000 - $280,600 = $3,320,400.\n\n```journal\nDr. Finished Goods[a] 3,320,400\nCr. Work in Process[a] 3,320,400\n```\n\n9. **Closing the overhead balance (entry 2).** Manufacturing Overhead has a $21,000 debit balance. Ashgrove's policy closes it to cost of goods sold because it is immaterial, so a credit brings the account to zero.\n\n```journal\nDr. Cost of Goods Sold[x] 21,000\nCr. Manufacturing Overhead[clr] 21,000\n```",
       "followups": [
-        "How do you decide whether a cost is overhead?",
-        "What goes on a job cost sheet?",
-        "Which account holds finished but undelivered jobs?"
+        "What if the overtime had been for one rush order?",
+        "What if Ashgrove applied overhead on direct labor cost?",
+        "How would closing overapplied overhead affect income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-BAR-00008.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Overhead Rate Worksheet.** This is for the rate and for the second entry.\n\n- **Estimated overhead and estimated hours.** They were set before the year began, and the rate is built from them.\n- **Estimated labor cost.** Compare it with the sentence that names the base Ashgrove uses, and decide whether you need it.\n- **The policy on the balance.** It says where any over- or underapplied overhead goes, which affects the last row of the table as well as an entry.\n\n**Year 2 Cost Records.** This is for actual overhead. Sort every line into one of three groups: direct labor, manufacturing overhead, or period cost.\n\n- **Cabinetmakers' pay.** It is for hours worked on jobs, at the regular rate.\n- **Overtime premium.** The words in parentheses tell you what caused the overtime. Use them to decide who should bear it.\n- **Wages, supplies, depreciation, utilities, rent, and insurance.** For each, ask whether it arose in the shop, and whether it could be traced to one job.\n- **The last three lines.** Ask whether they have anything to do with making the products.\n\n**Job Cost Summary.** This is for the three balances and the first entry.\n\n- **Status.** It decides which account holds each job at year-end. Read the difference between completed, delivered, and awaiting delivery.\n- **Materials and hours.** The hours do two things: they bring in labor at the regular rate, and overhead at the rate you computed.\n- **Cost brought forward.** One job has an amount from Year 1. It is part of that job's total cost, but not of the costs added this year.\n- **The total row.** Use it to check that the job costs you assign add up to all of the costs charged to jobs.\n- **The note below the table.** It confirms that there were no finished jobs on hand at the start, so no other opening balance is missing.",
+      "followups": [
+        "What does a job cost sheet show?",
+        "Is idle time direct labor or overhead?",
+        "How do prime cost and conversion cost differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00008.tbs-concept": 1,
-    "TBS-BAR-00008.tbs-steps": 2,
-    "TBS-BAR-00008.tbs-exhibits": 1
+    "TBS-BAR-00008.tbs-concept": 2,
+    "TBS-BAR-00008.tbs-steps": 3,
+    "TBS-BAR-00008.tbs-exhibits": 2
   }
 }

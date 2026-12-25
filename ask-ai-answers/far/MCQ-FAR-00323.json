@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00323.mcq-concept.v2",
+      "id": "MCQ-FAR-00323.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "On a discounted note, the bank charges interest up front by lending less than the amount due. The $6,000 difference is interest for six months.\n\nRecord the note at face with a contra-liability, **discount on notes payable**. Amortize the discount to interest expense over the term, so the carrying amount (face less unamortized discount) rises toward $100,000. Straight-line is acceptable for a short note when the result is close to the interest method.\n\nSee [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest).",
+      "text": "This question tests a note that states no interest, often called a discounted note.\n\nIn plain English: the bank charges interest up front by lending less than Grizzly must repay. Grizzly signs for $100,000 and receives $94,000, and the $6,000 difference is the interest for six months. As time passes, that interest is earned by the bank and becomes Grizzly's expense, so the liability grows toward the $100,000 it will repay.\n\nThe rule: record the note at its face amount with a contra-liability, **discount on notes payable**, and amortize the discount to interest expense over the term. The carrying amount is face less unamortized discount. Straight-line amortization is acceptable for a short note when the result is close to the interest method.\n\n```journal\nOct 1, Year 1\nDr. Cash[a] 94,000\nDr. Discount on notes payable[cl] 6,000\nCr. Notes payable[l] 100,000\n```\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 3,000\nCr. Discount on notes payable[cl] 3,000\n```\n\nAt December 31, the unamortized discount is $6,000 - $3,000 = $3,000, so the note is reported at $100,000 - $3,000 = $97,000. At maturity on April 1, Year 2, the rest of the discount is amortized and Grizzly repays $100,000. See [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest).",
       "followups": [
         "Why is the real interest cost above 12%?",
         "What entry does Grizzly make on April 1, Year 2?",
         "How does this differ from an interest-bearing note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00323.mcq-steps.v1",
+      "id": "MCQ-FAR-00323.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the discount.** $100,000 face - $94,000 received = $6,000. (Check: $100,000 × 12% × 6/12 = $6,000.)\n2. **Count the months elapsed.** October 1 to December 31 is 3 of the 6 months.\n3. **Amortize straight-line.** $6,000 × 3/6 = $3,000 of interest expense in Year 1.\n4. **Find the unamortized discount.** $6,000 - $3,000 = $3,000.\n5. **Compute the carrying amount.** $100,000 - $3,000 = $97,000.\n\nThe answer is $97,000. On the exam, a note that \"states no interest\" or is \"discounted\" carries its interest inside the face amount. Do not add interest on top of the face.",
+      "text": "1. **Discount.** The note states no interest, but the bank took the interest out in advance: $100,000 - $94,000 = $6,000. That agrees with $100,000 × 12% × 6/12 = $6,000.\n2. **Starting carrying amount.** Grizzly received only $94,000, so that is what it owes on October 1. The $6,000 is interest for time that has not passed yet.\n3. **Interest for Year 1.** October 1 to December 31 is 3 of the 6 months: $6,000 × 3/6 = $3,000. Amortizing the discount moves this amount to interest expense and adds it to the note.\n4. **Carrying amount.** $94,000 + $3,000 = **$97,000**.\n5. **Check from the face amount.** The other $3,000 of discount is still unamortized: $100,000 - $3,000 = $97,000.\n\nThe most common slip is to add three months of interest to the face amount, which gives $103,000. The face amount already includes the interest. Leaving the note at the cash received, $94,000, ignores the three months that have passed.",
       "followups": [
-        "What would the carrying amount be at March 31?",
+        "What would the carrying amount be at February 28?",
         "How much interest expense does Grizzly record in Year 2?",
         "Would the interest method give a different amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00323.mcq-explain-choices": 1,
-    "MCQ-FAR-00323.mcq-concept": 2,
-    "MCQ-FAR-00323.mcq-steps": 1
+    "MCQ-FAR-00323.mcq-concept": 3,
+    "MCQ-FAR-00323.mcq-steps": 2
   }
 }

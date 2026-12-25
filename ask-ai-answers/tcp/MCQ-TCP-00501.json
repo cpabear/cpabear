@@ -3,33 +3,33 @@
   "hash": "5229cf2bddaf",
   "answers": [
     {
-      "id": "MCQ-TCP-00501.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00501.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a multi-member LLC. It passes losses through, gives basis for nonrecourse debt, allows any owner, and protects every member.\n\n**A C corporation.** It allows any owner and protects them, but its losses stay inside as NOLs.\n\n**A general partnership.** Losses and debt basis pass through, but every partner is personally liable.\n\n**An S corporation.** A nonresident alien and a C corporation cannot be shareholders. Also, the corporation's own mortgage borrowing gives shareholders no basis.\n\n**A multi-member LLC.** This is the answer. By default it is taxed as a partnership. Members' shares of the nonrecourse debt add to outside basis, usually by profit shares, supporting the losses, subject to at-risk and passive limits.",
+      "text": "The answer is a multi-member LLC. It is the only choice that lets the early losses pass through, gives the investors basis for the nonrecourse mortgages, accepts a nonresident alien and a corporation as owners, and protects every owner.\n\n**A C corporation.** A C corporation can have any kind of owner, and it protects all of them from its debts. But its losses stay in the corporation as NOLs; they never pass through to the owners, which defeats the investors' first goal.\n\n**A general partnership.** The tax results fit: losses pass through, and each partner's share of the mortgages adds to outside basis. But every general partner is personally liable for the partnership's debts, and the investors want no one to be.\n\n**An S corporation.** This fails on two counts. A nonresident alien and a corporation such as Kodiak Corp. cannot own S corporation stock, so the election is not available. And even if it were, S shareholders get basis only for loans they make to the corporation directly, not for its mortgage borrowing, so the losses would soon run out of basis.\n\n**A multi-member LLC.** This is the answer. An LLC with two or more members is taxed as a partnership unless it elects otherwise, so the losses pass through. Each member's share of the nonrecourse mortgages adds to outside basis, generally by profit shares, which lets the members deduct the early losses (subject to the at-risk and passive activity limits). And no member of an LLC is personally liable for its debts.",
       "followups": [
         "How are nonrecourse debts shared among LLC members?",
         "What if all four investors were U.S. citizens?",
         "Would the passive activity rules limit these losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00501.mcq-concept.v2",
+      "id": "MCQ-TCP-00501.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Choose an entity by applying the facts in order:\n\n- **Owners.** A nonresident alien or corporation rules out an S corporation.\n- **Early losses with borrowing.** They call for a pass-through, preferably a partnership form, since partners get basis from entity debt. A C corporation keeps its losses.\n- **Liability.** A general partnership protects no one. An LLC protects every member.\n\nThat leaves a multi-member LLC, taxed as a partnership by default. See [Decision Factors](/tcp/entity-tax-planning/formation-and-liquidation#decision-factors).",
+      "text": "This question tests the decision factors for choosing an entity, applied in order. The first factor that clearly applies usually drives the answer, and the rest narrow it down.\n\n| Question | If yes |\n|---|---|\n| Will any owner be a nonresident alien, a corporation, or a partnership? | An S corporation is not available |\n| Will the business have early losses? | Choose a pass-through; prefer a partnership if the entity will borrow, because partners get basis from entity debt |\n| Do the owners want limited liability? | Among partnership forms, an LLC protects every member; a general partnership protects no one |\n\nWalk the investors through it:\n\n1. **Owners.** One investor is a nonresident alien and another is a C corporation, so an S corporation is out.\n2. **Losses and borrowing.** The business expects early losses financed with nonrecourse mortgages. A C corporation keeps its losses, so a pass-through is needed, and a partnership form is better because each partner's share of entity debt, recourse or nonrecourse, adds to outside basis.\n3. **Liability.** A general partnership exposes every partner. An LLC protects all of its members, and with more than one member it is taxed as a partnership by default.\n\nThat leaves a multi-member LLC: partnership taxation for the losses and debt basis, and corporate-style protection from the business's debts. See [Decision Factors](/tcp/entity-tax-planning/formation-and-liquidation#decision-factors).",
       "followups": [
         "Why don't S shareholders get basis from corporate debt?",
         "When would a C corporation be the better choice?",
         "Could a limited partnership also work for these investors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-00501.mcq-explain-choices": 2,
-    "MCQ-TCP-00501.mcq-concept": 2,
+    "MCQ-TCP-00501.mcq-explain-choices": 3,
+    "MCQ-TCP-00501.mcq-concept": 3,
     "MCQ-TCP-00501.mcq-remember": 1
   }
 }

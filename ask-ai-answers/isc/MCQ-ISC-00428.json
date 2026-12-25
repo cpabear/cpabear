@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00428.mcq-concept.v2",
+      "id": "MCQ-ISC-00428.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Hackers are sometimes labeled by hat color, based on permission and intent:\n\n| Label | Permission from the owner? | Intent |\n|---|---|---|\n| White hat (ethical hacker) | Yes | Test the system, as a penetration tester does |\n| Gray hat | No | Not malicious |\n| Black hat | No | Gain or harm |\n\nOnly a white hat has permission. Anyone who probes without it is gray or black, and intent decides which.\n\nThe researcher never asked, so she is not a white hat, however helpful her report. She copied no data, asked for no payment, and reported the flaw, so she shows no malice. She promoted no cause, so she is not a hacktivist. That makes her a gray hat.\n\nSee [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "text": "This question tests how the chapter sorts hackers, which comes down to two facts: whether the person had the owner's permission, and what the person intended.\n\n\"Hacker,\" \"attacker,\" and \"adversary\" all mean someone who tries to compromise a system. Within that group, hackers are sometimes labeled by hat color:\n\n| Label | Permission from the owner? | Intent |\n|---|---|---|\n| White hat (ethical hacker) | Yes | Test the system, as a penetration tester does |\n| Gray hat | No | Not malicious |\n| Black hat | No | Gain or harm |\n\nPermission is the first fork. Only a white hat has it, so anyone who probes without it is either gray or black, and intent decides between those two.\n\nApply that to the researcher. She had no connection to Polar and never asked, so she cannot be a white hat, however helpful her report. Her conduct shows no malicious intent: she copied no data, asked for no payment, and sent a description of the flaw to Polar's security team so it could be fixed. That rules out black hat. She also promoted no cause, so she is not a hacktivist, a label defined by motivation rather than permission. Probing without permission but without malice makes her a gray-hat hacker. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
       "followups": [
         "Is a gray-hat hacker an internal or external threat?",
         "What motivates hacktivists compared with organized crime?",
         "How sophisticated are script kiddies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-ISC-00428.mcq-explain-choices": 1,
-    "MCQ-ISC-00428.mcq-concept": 2,
+    "MCQ-ISC-00428.mcq-concept": 3,
     "MCQ-ISC-00428.mcq-remember": 1
   }
 }

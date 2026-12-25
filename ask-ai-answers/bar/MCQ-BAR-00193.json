@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00193.mcq-steps.v1",
+      "id": "MCQ-BAR-00193.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the inputs.** Latest actual (March): $280,000. Latest forecast (March): $250,000. Smoothing constant: 0.4.\n2. **Weight the actual.** 0.4 × $280,000 = $112,000.\n3. **Weight the forecast.** (1 - 0.4) × $250,000 = 0.6 × $250,000 = $150,000.\n4. **Add.** $112,000 + $150,000 = $262,000.\n5. **Check with the error.** March's error was $280,000 - $250,000 = $30,000, and 0.4 × $30,000 = $12,000, so $250,000 + $12,000 = $262,000.\n\nThe answer is $262,000.\n\nOn the exam, the smoothing constant always goes on the latest actual result. Older actual sales in the stem are usually there to tempt you into a moving average.",
+      "text": "1. **Inputs.** Exponential smoothing needs three numbers: the latest actual result ($280,000), the latest forecast ($250,000), and the smoothing constant (0.4).\n2. **Weight on the actual.** The constant always goes on the latest actual result: 0.4 × $280,000 = $112,000.\n3. **Weight on the forecast.** The rest, 1 - 0.4 = 0.6, goes on the latest forecast: 0.6 × $250,000 = $150,000. That forecast already reflects January and February, so their sales stay out.\n4. **April forecast.** $112,000 + $150,000 = **$262,000**.\n5. **Check.** March sales beat the forecast by $30,000, and the new forecast moves 40% of the way toward them: $250,000 + 0.4 × $30,000 = $262,000.\n\nThe most common slip is to swap the two weights, which gives $268,000. Another is to average the three months of actual sales, which is a moving average and gives $260,000.",
       "followups": [
         "What if April's actual sales came in at $270,000?",
-        "How is a three-month moving average computed?",
-        "Which method follows a strong trend better?"
+        "Which method follows a strong trend better?",
+        "How would I measure whether these forecasts are accurate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00193.mcq-explain-choices": 1,
     "MCQ-BAR-00193.mcq-concept": 1,
-    "MCQ-BAR-00193.mcq-steps": 1
+    "MCQ-BAR-00193.mcq-steps": 2
   }
 }

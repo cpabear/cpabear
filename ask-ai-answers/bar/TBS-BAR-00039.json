@@ -3,45 +3,45 @@
   "hash": "bad0bc74443c",
   "answers": [
     {
-      "id": "TBS-BAR-00039.tbs-concept.v2",
+      "id": "TBS-BAR-00039.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Test whether an entity is a variable interest entity first. That decides which consolidation model applies.\n\n- **VIE conditions.** Any one is enough: too little equity at risk, or equity holders as a group lacking power, the duty to absorb losses, or the right to residual returns.\n- **VIE model.** The party that has both power over the key activities and potentially significant losses or benefits consolidates. If unrelated parties must all consent to the key decisions, no one has power alone.\n- **Voting model.** For other entities, majority voting control decides, unless others hold participating rights.\n\nHolloway's four entities each have different facts about equity, power, and returns. See [Variable Interests and VIEs](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies).",
+      "text": "Votes normally show who controls a company. Some entities, though, are set up so that the votes say little about who runs them or who bears the risk. U.S. GAAP therefore asks first whether an entity is a variable interest entity (VIE). The answer decides which test for consolidation applies.\n\n- **What makes a VIE.** Any one of these is enough. The equity at risk is too small to support the entity. Or the owners as a group cannot direct the activities that matter most, do not absorb the losses, or do not receive the residual returns.\n- **Equity at risk.** Money that the entity, or another party involved with it, lent or gave to an investor to buy the equity does not count. Less than 10% of total assets is presumed too little.\n- **The VIE test.** The primary beneficiary consolidates. It is the one party with both the power over the most significant activities and an exposure to losses or benefits that could be significant. If unrelated parties must all consent to those decisions, no single party has the power.\n- **The voting test.** For any other entity, a majority of the votes gives control. Rights that only protect the other owners from fundamental changes do not overcome it. Rights to take part in ordinary operating decisions do.\n- **First consolidation.** If a VIE is not a business, its identifiable assets and liabilities and the noncontrolling interest are measured at fair value. No goodwill is recorded, so any difference goes to earnings.\n\nFor Holloway, take the four entities one at a time, and ask the same questions in the same order: how much equity is really at risk, who decides, who bears losses, and who receives profits. Leave Holloway's own percentage until the end. See [Variable Interests and VIEs](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies).",
       "followups": [
-        "What is equity at risk?",
-        "How do protective rights differ from participating rights?",
-        "Why does a non-business VIE produce no goodwill?"
+        "What counts as a variable interest?",
+        "When must a company reconsider whether an entity is a VIE?",
+        "How does a balance sheet show a consolidated VIE's assets?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00039.tbs-steps.v2",
+      "id": "TBS-BAR-00039.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Larch (first table, B2, C2).** Bexley's $500,000 loan from Larch's own lender is not equity at risk. That leaves $3,000,000 - $500,000 = $2,500,000, or 6.25% of total assets. This is below Holloway's 10% guide, so equity is insufficient. Holloway has voting power and loss exposure through equity and its guarantee. Consolidate as primary beneficiary.\n2. **Quarry Road (B3, C3).** Equity is 30%, and members vote and share results normally. It is not a VIE. The others' blocking rights are only protective, so Holloway's 60% of the votes gives control. Consolidate under the voting model.\n3. **Delta (B4, C4).** Members' returns are capped at 8%, so they lack the residual returns. It is a VIE. Key decisions need both owners, so neither consolidates.\n4. **Fernbrook (B5, C5).** Kestrel, not the equity holders, holds power, and removal only for fraud is not substantive. Kestrel's subordinated note exposes it to losses, so Kestrel is primary beneficiary and Holloway does not consolidate.\n5. **Loss (second table, B2).** Consideration plus noncontrolling interest is $1,760,000 + $1,440,000 = $3,200,000. Net assets are $40,300,000 - $37,650,000 = $2,650,000. Larch is not a business, so the $550,000 excess is a loss in earnings, not goodwill. Enter -550,000.\n6. **Noncontrolling interest (B3).** Report the other members' 45% at fair value, $1,440,000, not a share of carrying amounts.",
+      "text": "1. **Larch, status (first table, B2).** Entity Profiles says that Bexley borrowed $500,000 of its investment from Larch's own lender, so that part is not at risk: $3,000,000 - $500,000 = $2,500,000. That is $2,500,000 ÷ $40,000,000 = 6.25% of total assets, below 10%. Choose **VIE: the equity investment at risk is insufficient**. The other conditions are not met, because the members direct Larch through its board and share its results.\n2. **Larch, accounting (C2).** Holloway's 55% of the votes gives it power over the board that runs the arrays. Its equity and its loan guarantee expose it to losses. It has both, so **Consolidate as the primary beneficiary**. The voting model is the tempting choice, but it does not apply to a VIE.\n3. **Quarry Road, status (B3).** Equity is $3,600,000 ÷ $12,000,000 = 30% of total assets, paid in cash with no outside financing. The members decide by vote and share results by units: **Not a VIE: the voting interest model applies**.\n4. **Quarry Road, accounting (C3).** Holloway holds 60% of the units. The others can block only a sale of substantially all of the assets or a change in the agreement, and those rights are protective: **Consolidate under the voting interest model**, at 100% of the assets and liabilities.\n5. **Delta, status (B4).** Equity is sufficient, and the members bear the losses and make the decisions. But their share of the profits stops at a return of 8% a year on their investment, and Wrenfield receives the rest: **VIE: the equity holders lack the right to receive expected residual returns**.\n6. **Delta, accounting (C4).** Every key decision needs both Holloway and Pinecrest, which are unrelated: **Do not consolidate: power is shared with an unrelated party**. Wrenfield has returns but no power, so it is not the primary beneficiary either.\n7. **Fernbrook, status (B5).** Kestrel makes the decisions about buying, leasing, and selling cars. Removal only for fraud is not a real power over it: **VIE: the equity holders as a group lack power**.\n8. **Fernbrook, accounting (C5).** Kestrel also holds the $8,000,000 subordinated note, so it has power and exposure: **Do not consolidate: another party is the primary beneficiary**. Holloway's 70% of the equity does not change this.\n9. **Gain or loss on Larch (second table, B2).** From the Valuation Memo, consideration plus the noncontrolling interest is $1,760,000 + $1,440,000 = $3,200,000. Identifiable net assets are $40,300,000 - $37,650,000 = $2,650,000. Larch is not a business, so the excess of $550,000 is a loss, not goodwill. Enter **-550,000**.\n10. **Noncontrolling interest (B3).** Use its fair value, **$1,440,000**. Taking 45% of Larch's $3,000,000 of recorded equity would give $1,350,000, but recorded amounts are not the basis here.",
       "followups": [
-        "Why doesn't Holloway's 70% of Fernbrook matter?",
-        "What would make Delta's power not shared?",
-        "What would change if Larch were a business?"
+        "What if Larch were a business?",
+        "What if Pinecrest handled only routine administration at Delta?",
+        "What must Holloway disclose about VIEs it does not consolidate?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00039.tbs-exhibits.v2",
+      "id": "TBS-BAR-00039.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Entity Profiles.** For each entity, check the equity as a share of total assets and who financed it. Then find who decides the activities that most affect results, whether consent is shared, and who takes losses and returns. Weigh each right to block or remove. For the second table, decide whether to use Larch's carrying figures or the memo's fair values.\n\n**Valuation Memo for Larch.** These figures build the second table. Note that Larch is not a business, which affects how any difference is treated. Use the consideration, the other members' fair value, and the identifiable assets and liabilities. Holloway had no earlier interest.",
+      "text": "**Entity Profiles.** This is for the whole first table. Read each profile for the same four things, and note them side by side.\n\n- **Larch Solar Holdings.** Work out equity as a share of total assets, but first read how each member paid for its interest. Then note who elects the board, and what Holloway took on besides its equity.\n- **Quarry Road Logistics.** Work out the same percentage and see where the cash came from. Sort the other members' rights: do they reach ordinary decisions, or only rare and fundamental ones?\n- **Delta Components JV.** Compare how the members share losses with how they share profits. Then read whose approval the key decisions need, and what role Wrenfield plays.\n- **Fernbrook Leasing Trust.** List who holds each layer of financing. Then find who makes the decisions that drive results, and under what conditions that party can be replaced.\n- **Holloway's percentages.** They are different in each profile. Do not let a large one settle the question before you know which model applies.\n\n**Valuation Memo for Larch.** This is for the second table only.\n\n- **The first bullet.** It says whether Larch is a business. That decides what happens to any difference between what was given up and what was received.\n- **Fair values of assets and liabilities.** Net them to get the identifiable net assets.\n- **Fair value of the 45% held by others.** Decide whether the noncontrolling interest is measured by this amount or by a share of something else.\n- **Consideration.** It is all cash, and Holloway had no earlier interest to remeasure.\n- **The last bullet.** It points back to Larch's carrying amounts. Ask whether the first consolidation of a VIE uses carrying amounts or fair values.",
       "followups": [
-        "What makes a party the primary beneficiary?",
-        "What rights can overcome majority voting control?",
-        "How is a non-business VIE first measured?"
+        "Is equity above 10% of total assets always enough?",
+        "Can a small equity holder be the primary beneficiary?",
+        "What are examples of substantive participating rights?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00039.tbs-concept": 2,
-    "TBS-BAR-00039.tbs-steps": 2,
-    "TBS-BAR-00039.tbs-exhibits": 2
+    "TBS-BAR-00039.tbs-concept": 3,
+    "TBS-BAR-00039.tbs-steps": 3,
+    "TBS-BAR-00039.tbs-exhibits": 3
   }
 }

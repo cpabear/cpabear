@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01113.mcq-steps.v1",
+      "id": "MCQ-BAR-01113.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Land.** Not depreciated: $3,000,000.\n2. **Buildings.** $20,000,000 - $6,000,000 = $14,000,000.\n3. **Infrastructure.** $40,000,000 - $12,000,000 = $28,000,000.\n4. **Construction in progress.** Not depreciated until placed in service: $2,500,000.\n5. **Lease asset.** $1,500,000 - $500,000 = $1,000,000.\n6. **Set aside the repairs.** The $700,000 is an expense.\n7. **Add the classes.** $3,000,000 + $14,000,000 + $28,000,000 + $2,500,000 + $1,000,000 = $48,500,000.\n8. **Check by totals.** Cost $67,000,000 - accumulated depreciation and amortization $18,500,000 = $48,500,000.\n\nThe answer is $48,500,000.\n\nOn the exam, list every class before subtracting anything, so construction in progress and lease assets are not forgotten.",
+      "text": "1. **Land.** Land is not used up, so it is never depreciated: $3,000,000.\n2. **Buildings and infrastructure.** Both wear out, so each is reported at cost less accumulated depreciation: $20,000,000 - $6,000,000 = $14,000,000, and $40,000,000 - $12,000,000 = $28,000,000.\n3. **Construction in progress.** An unfinished project is already a capital asset. Depreciation waits until it is placed in service, so take the full $2,500,000.\n4. **Lease asset.** The right to use leased equipment is a capital asset too, net of amortization: $1,500,000 - $500,000 = $1,000,000.\n5. **Total.** $3,000,000 + $14,000,000 + $28,000,000 + $2,500,000 + $1,000,000 = **$48,500,000**.\n6. **Repairs.** The $700,000 stays out. Routine repairs keep the buildings in working order without adding to them, so they are an expense.\n\nThe most common slip is to leave out construction in progress because it is unfinished, which gives $46,000,000. Leaving out the lease asset because the county does not own the equipment gives $47,500,000.",
       "followups": [
-        "What if the CIP project were placed in service at year-end?",
+        "What if the project were placed in service at year-end?",
         "Where would a capitalized art collection appear here?",
-        "What are the most common errors in this calculation?"
+        "How does the note show lease assets and owned assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01113.mcq-explain-choices": 1,
     "MCQ-BAR-01113.mcq-concept": 1,
-    "MCQ-BAR-01113.mcq-steps": 1
+    "MCQ-BAR-01113.mcq-steps": 2
   }
 }

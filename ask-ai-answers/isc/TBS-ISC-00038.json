@@ -3,45 +3,45 @@
   "hash": "1372aa41e043",
   "answers": [
     {
-      "id": "TBS-ISC-00038.tbs-concept.v2",
+      "id": "TBS-ISC-00038.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A security event is anything observable that may matter to security. It becomes an incident when it actually or imminently threatens information or systems, or violates a security policy. Under this plan, an event that the controls handle as designed, with no sign of compromise, is only logged and monitored.\n\n- **Severity.** Confirmed compromise of Restricted data, or of a production system with major business impact, is Severity 1. Likely attacker control without either is Severity 2. Suspicious activity or a policy violation is Severity 3.\n- **Preparation.** Getting ready before an incident happens.\n- **Detection and analysis.** Confirming an incident and finding its scope.\n- **Containment, eradication, and recovery.** Stopping the incident, removing its cause, and restoring systems.\n- **Post-incident activity.** Learning from the incident and making improvements.\n\nRate each log entry against the plan, and place each activity in its phase. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
+      "text": "Security tools record far more than anyone can act on, so an incident response plan sorts what they find. The sorting decides who is called and how fast, which is why it follows written criteria and not how alarming an entry sounds.\n\n**Event or incident.** An event is any observable occurrence that may matter to security. It becomes an incident when it actually or imminently threatens the confidentiality, integrity, or availability of information or systems, or when it breaks a security policy. A control that did its job, with no sign of compromise, leaves only an event to log. Related events are judged together, since each may look harmless alone.\n\n**Severity.** Tidewater's plan asks about three facts:\n\n- Has Restricted data, or a production system the business depends on, been compromised for certain?\n- Does an attacker control an account or a system, or is that likely?\n- If neither, is there still something suspicious, or a broken policy, to look into?\n\nConfirmed and likely are different words in the plan, and they lead to different levels.\n\n**The four phases.** NIST's Revision 2 model groups the work by its purpose:\n\n- **Preparation** makes the organization ready before anything happens.\n- **Detection and analysis** finds out what is happening and how far it reaches.\n- **Containment, eradication, and recovery** limits the damage, removes the cause, and returns systems to service. One phase covers all three, along with saving evidence while the team works.\n- **Post-incident activity** learns from the incident and improves the defenses.\n\nFor Tidewater, hold each log entry against the exact words of the plan. For each activity, ask what the team was trying to achieve at that moment. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
       "followups": [
-        "Can several related events make up one incident?",
-        "Why capture memory before disconnecting servers?",
-        "What happens in a lessons-learned review?"
+        "How do the Trust Services Criteria define a security incident?",
+        "How did Revision 3 of SP 800-61 change the model?",
+        "Is every security incident a breach?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00038.tbs-steps.v2",
+      "id": "TBS-ISC-00038.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Blocked scan (B2).** Choose security event: log and monitor. The firewall handled it as designed, with nothing getting through.\n2. **Payroll account (B3).** Choose Severity 2. Many failures then a foreign success suggest an attacker controls the account, but no payroll data was opened.\n3. **Quarantined attachment (B4).** Choose security event: log and monitor, since it was stopped before opening and scans were clean.\n4. **Cloud upload (B5).** Choose Severity 3. It violates the acceptable use policy, with no attacker and no Restricted data.\n5. **Ransomware (B6).** Choose Severity 1, because production servers are compromised and dispatchers cannot assign loads.\n6. **Exercise and retainer (second table, B2).** Choose Preparation, since both happened before any incident.\n7. **Correlating alerts (B3).** Choose Detection and analysis, because the team was confirming and scoping the attack.\n8. **Memory capture and disconnection (B4).** Choose Containment, eradication, and recovery, which covers preserving evidence and isolating systems.\n9. **Rebuild and restore (B5).** Choose the same phase, since removing malware and restoring from backups are eradication and recovery.\n10. **Review and updates (B6).** Choose Post-incident activity, because it applies lessons from the incident.",
+      "text": "1. **T-1, blocked connection attempts (first table, B2): Security event, log and monitor.** The firewall stopped all of the roughly 4,000 attempts, and nothing got through. The plan says that an event the controls handle as designed, with no sign of compromise, is not an incident. The large number does not change that.\n2. **T-2, payroll administrator's account (B3): Incident, Severity 2.** Read the events together: 2,500 failures in 10 minutes, then a success from a country where Tidewater has no staff. An attacker likely controls the account. Severity 1 is tempting because payroll data is Restricted, but the logs show none opened or downloaded, so there is no confirmed compromise. Severity 3 requires that there be no sign of attacker control.\n3. **T-3, quarantined attachment (B4): Security event, log and monitor.** Endpoint protection caught it before anyone opened it, and the follow-up scans were clean.\n4. **T-4, upload to personal storage (B5): Incident, Severity 3.** The plan counts a violation of the acceptable use policy as an incident, so this is more than an event. The slide decks are Internal data and no attacker is involved, which leaves the lowest level.\n5. **T-5, ransomware (B6): Incident, Severity 1.** The dispatch servers are production systems, and dispatchers cannot assign loads to trucks. That is a confirmed compromise with major business impact. Restricted data need not be involved.\n6. **A-1, tabletop exercise and retainer (second table, B2): Preparation.** Both took place on March 12, almost seven months before the attack.\n7. **A-2, correlating alerts (B3): Detection and analysis.** The analysts were confirming the attack and finding out which servers it had reached.\n8. **A-3, capturing memory and disconnecting servers (B4): Containment, eradication, and recovery.** Disconnecting the servers is containment. Saving the memory first belongs to the same phase, because it preserves evidence that would be lost at shutdown.\n9. **A-4, removing malware and restoring (B5): Containment, eradication, and recovery.** Removing the malware and disabling the stolen account is eradication. Rebuilding, restoring, and verifying is recovery.\n10. **A-5, lessons-learned review (B6): Post-incident activity.** Adding multi-factor authentication also prepares for the next attack, but here it comes out of the review of this one.",
       "followups": [
-        "What would raise the payroll case to Severity 1?",
-        "Why is a policy violation an incident?",
-        "Why is adding multi-factor authentication not Preparation here?"
+        "Who should be on the full response team?",
+        "What is the order of volatility?",
+        "Which CSF 2.0 functions match these phases?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00038.tbs-exhibits.v1",
+      "id": "TBS-ISC-00038.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Incident Response Plan (Excerpt).** This decides the first table. Use the two definitions to separate events from incidents, then the severity criteria. The classification sentence below the table says which data is Restricted.\n\n**Security Triage Log.** For each entry, check whether a control stopped the activity, whether an attacker has or likely has control, what data was touched, whether a policy was broken and whether business operations suffered.\n\n**Response Record.** This drives the second table. For each activity, note its date and time compared with the attack. Then decide what the team was trying to do with it: get ready, find out, stop and repair, or learn.",
+      "text": "**Incident Response Plan (Excerpt).** This decides the first table, so read its wording closely.\n\n- **The two definitions.** Note what the first one says about events that the controls handle. Note that the second gives more than one way for something to be an incident.\n- **The severity table.** Compare the levels by their key words: confirmed, likely, suspicious, and major business impact. The response times change no answer.\n- **The sentence under the table.** It tells you which data is Restricted and which is Internal. One of the levels depends on that.\n\n**Security Triage Log.** Each entry is one row of the first table. Ask the same questions of all five, in this order:\n\n- Did a control stop the activity, and is there any sign that something got past it?\n- Could an attacker be using an account or a system? Look at the whole sequence in the entry, not at one line of it.\n- What data was involved, and does the entry say that it was actually opened or taken?\n- Was a security policy broken?\n- Can the business still operate?\n\nThe dates and times change no answer in this table.\n\n**Response Record.** This is for the second table, where dates and times do matter.\n\n- Mark when the attack began, and set each activity before it, during it, or after it.\n- For those during the attack, decide what the team was doing: finding out what had happened, or acting on it. The two can be minutes apart.\n- Some entries describe two or three actions. Find the purpose they share, and use the full names of the four phases, since one of them covers several kinds of work.",
       "followups": [
-        "What are the plan's severity levels for?",
-        "Which data does Tidewater treat as Restricted?",
-        "What are the NIST incident response phases?"
+        "What should an incident response plan contain?",
+        "What helps decide whether to escalate an event?",
+        "How would a tester find incidents missing from the log?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00038.tbs-concept": 2,
-    "TBS-ISC-00038.tbs-steps": 2,
-    "TBS-ISC-00038.tbs-exhibits": 1
+    "TBS-ISC-00038.tbs-concept": 3,
+    "TBS-ISC-00038.tbs-steps": 3,
+    "TBS-ISC-00038.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e6e7584a6675",
   "answers": [
     {
-      "id": "MCQ-AUD-00342.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00342.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is using HR's termination records to trigger prompt removal of ERP access. Accounts stay open because removal waits for a manager to remember to ask.\n\n**Requiring password changes every 90 days.** This strengthens sign-in but leaves the account active. A former employee can change the password and keep using it.\n\n**Using HR's termination records to trigger removal.** This is the answer. HR always knows when someone leaves, so removal no longer depends on a manager's request.\n\n**Restricting the server room to IT staff with badges.** This protects the hardware. Former employees can reach the ERP from elsewhere with their credentials.\n\n**Multi-factor authentication for administrator accounts.** This protects administrator sign-ins. It does nothing about the 14 accounts that should be disabled.",
+      "text": "The answer is using HR's termination records to trigger prompt removal of ERP access. Polar's problem is that accounts stay open after people leave, because removal depends on a manager remembering to ask. Only this control fixes that.\n\n**Requiring password changes every 90 days.** Password rotation strengthens authentication, but it does not remove access that should not exist. A former employee whose account is still active can change the password like anyone else and keep using the account.\n\n**Using HR's termination records to trigger removal.** This is the answer. Prompt removal of access when employees leave or change jobs is one of the basic principles of access management. HR always knows when someone leaves, so tying removal to its termination records means removal no longer depends on a manager submitting a request. Periodic reviews of user lists, another access principle, would back it up by catching any account that slips through.\n\n**Restricting the server room to IT staff with badges.** Badge access is a physical access control over the hardware. Former employees do not need to enter the server room: they can reach the ERP from any device with their credentials, so the risk is logical access.\n\n**Multi-factor authentication for administrator accounts.** Stronger sign-in for administrators does nothing about the 14 ordinary user accounts that should have been disabled.\n\nThe two former accounts payable clerks make the risk concrete: their accounts could still be used to enter or change payables. Beyond recommending the control, the auditor considers whether any former employee's account was used after the employee left.",
       "followups": [
         "How would the auditor check whether those accounts were used?",
         "What should happen when an employee changes jobs?",
         "What are role-based permissions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00342.mcq-concept.v2",
+      "id": "MCQ-AUD-00342.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Managing access means controlling who can use systems and data and what they can do. Its main principles are:\n\n- **Least privilege:** only the access the job requires.\n- **Segregation:** no user holds incompatible access, such as creating vendors and approving payments.\n- **Privileged access:** administrator accounts are few and watched.\n- **Prompt removal** when people leave or change jobs.\n- **Periodic review:** managers confirm access is still appropriate.\n\nThe right control depends on which principle failed. At Polar it is removal, because IT waits to be asked. HR's records are a reliable trigger, and periodic reviews catch any account missed. See [Managing Access](/aud/internal-control/information-technology-controls#managing-access).",
+      "text": "This question tests the principles behind managing access, one of the three IT processes that general IT controls address. Access controls restrict who can use systems and data and what they can do. Logical access controls protect software and data; physical access controls protect the hardware.\n\nEffective access management rests on a few principles:\n\n- **Least privilege:** users get only the access their job requires.\n- **Segregation of incompatible access:** the same user cannot, for example, both create vendors and approve payments.\n- **Control of privileged access:** administrator accounts are few and watched.\n- **Prompt removal of access** when employees leave or change jobs.\n- **Periodic reviews** in which managers confirm that each user's access is still appropriate.\n\nEach principle answers a different risk, so the right control depends on which one has failed. At Polar, nobody has too much access for the job and no administrator is misbehaving. The failure is removal: 14 people who left during the year still have active accounts, two of them former accounts payable clerks, because IT acts only when a manager asks.\n\nThe fix is to drive removal from a source that always knows when someone leaves, HR's termination records, with periodic reviews to catch anything missed. Password rules, badge readers, and multi-factor authentication for administrators address other risks and leave the 14 accounts open. See [Managing Access](/aud/internal-control/information-technology-controls#managing-access).",
       "followups": [
         "What is the difference between logical and physical access controls?",
         "What does segregation of incompatible access look like in practice?",
         "Why do privileged accounts need extra controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00342.mcq-explain-choices": 2,
-    "MCQ-AUD-00342.mcq-concept": 2,
+    "MCQ-AUD-00342.mcq-explain-choices": 3,
+    "MCQ-AUD-00342.mcq-concept": 3,
     "MCQ-AUD-00342.mcq-remember": 1
   }
 }

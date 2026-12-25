@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00289.mcq-steps.v2",
+      "id": "MCQ-FAR-00289.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the carrying amount.** $150,000 - $60,000 = $90,000. Year 2 amortization is already included.\n2. **Treat the legal fees.** The defense failed, so expense the $25,000.\n3. **Write off the patent.** It is invalid and Panda will not appeal, so the $90,000 is a loss.\n4. **Total the Year 2 charge.** $25,000 + $90,000 = $115,000.\n5. **Read the balance sheet.** Nothing is left of the patent: **$0**.",
+      "text": "1. **Find the patent's carrying amount.** Cost $150,000 - accumulated amortization $60,000 = $90,000. The $60,000 already includes Year 2 amortization, so no more is needed.\n2. **Decide what to do with the legal fees.** Defense costs are capitalized only when the defense succeeds. The court ruled the patent invalid, so the $25,000 is expensed in Year 2.\n3. **Decide whether the patent survives.** An invalid patent gives no exclusive right and no future benefit, and Panda will not appeal. The $90,000 carrying amount is written off as a loss.\n4. **Total the Year 2 charge.** $25,000 + $90,000 = $115,000 against income.\n5. **Read the balance sheet.** Nothing is left of the patent: $0.\n\nOn the exam, read for the outcome of the lawsuit before you touch the numbers. \"Successfully defended\" and \"ruled invalid\" lead to opposite treatments of the same legal fees.",
       "followups": [
         "What journal entry removes the patent from the books?",
         "Does the $25,000 count as part of the loss?",
         "Would Panda record Year 2 amortization before the write-off?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00289.mcq-explain-choices": 1,
     "MCQ-FAR-00289.mcq-concept": 1,
-    "MCQ-FAR-00289.mcq-steps": 2
+    "MCQ-FAR-00289.mcq-steps": 3
   }
 }

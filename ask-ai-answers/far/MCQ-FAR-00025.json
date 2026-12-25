@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00025.mcq-concept.v2",
+      "id": "MCQ-FAR-00025.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Recognition means putting an item in the financial statements, in words and numbers, with its amount in the totals. A note is not a substitute.\n\nAn item is recognized when it meets three criteria:\n\n1. It meets the definition of an element, such as an asset or liability.\n2. It is measurable and has a relevant measurement attribute.\n3. It can be depicted and measured with faithful representation.\n\nAll three are subject to the cost constraint and materiality. An item is derecognized when it no longer meets any one of them.\n\nSee [Recognition and Derecognition](/far/introduction-and-conceptual-framework/conceptual-framework#recognition-and-derecognition).",
+      "text": "This question tests the recognition criteria in Chapter 5 of SFAC No. 8, issued in August 2023.\n\nRecognition means depicting an item in the financial statements in both words and numbers, with the amount included in the statement totals. Disclosing an amount in the notes is not a substitute for recognizing it.\n\nAn item is recognized when it meets three criteria:\n\n1. **Definitions:** it meets the definition of an element of financial statements, such as an asset or a liability.\n2. **Measurability:** it is measurable and has a relevant measurement attribute.\n3. **Faithful representation:** it can be depicted and measured with faithful representation.\n\nAll three are subject to the cost constraint and to materiality. Derecognition is the reverse: an item comes off the statements when it no longer meets any one of the criteria, as a receivable that has been collected no longer meets the definition of an asset.\n\nThe older SFAC No. 5 list had four criteria, with relevance as a separate one. Chapter 5 drops it, because an item that meets the three criteria is already relevant. Of the four choices, only measurability appears in the current list; the others borrow terms from the superseded criteria, the old element definitions, and the enhancing characteristics. See [Recognition and Derecognition](/far/introduction-and-conceptual-framework/conceptual-framework#recognition-and-derecognition).",
       "followups": [
         "How do the criteria apply to a lawsuit that cannot be estimated?",
         "What counts as a relevant measurement attribute?",
         "Why doesn't probability appear in the criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00025.mcq-explain-choices": 1,
-    "MCQ-FAR-00025.mcq-concept": 2,
+    "MCQ-FAR-00025.mcq-concept": 3,
     "MCQ-FAR-00025.mcq-remember": 1
   }
 }

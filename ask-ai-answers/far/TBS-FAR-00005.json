@@ -3,45 +3,45 @@
   "hash": "e4981152d280",
   "answers": [
     {
-      "id": "TBS-FAR-00005.tbs-concept.v2",
+      "id": "TBS-FAR-00005.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A debt is current if it is due, or can be demanded, within one year of the balance sheet date and will be paid with current assets. There are conditions and exceptions.\n\n- **Refinancing.** Short-term debt can be noncurrent if, before the statements are issued, it is refinanced long term, or a qualifying agreement shows the ability to do so. Intent alone is not enough.\n- **Covenant violations.** A loan that a violation makes callable is current, with two exceptions. The lender waives its demand right for more than one year from the balance sheet date, or the borrower will probably cure the violation within a grace period.\n- **Installments.** Only principal due within a year is current.\n- **Noncurrent funding.** Debt to be repaid from noncurrent assets stays noncurrent.\n\nTest each of Pellston's five debts against these. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "text": "A reader uses current liabilities to judge how much cash the company will need soon. So the test for a debt is not only when it matures. It is whether the company could have to pay it within one year of the balance sheet date (or the operating cycle, if longer), and whether it will pay with current assets.\n\n- **Installment debt.** Principal due within the year is the current portion. The rest is noncurrent.\n- **Short-term debt to be refinanced.** It can leave current liabilities only if the company intends to refinance it long term and shows, before the statements are issued, that it can. It shows this by actually refinancing, or by an agreement that clearly permits it. The amount moved cannot exceed what was refinanced, or what the agreement makes available. The agreement must also be one that the lender cannot cancel, except for a violation that can be measured objectively.\n- **Covenant violations.** If a violation at the balance sheet date lets the lender demand payment, long-term debt becomes current, whatever its schedule says. There are two ways out: a waiver for more than one year from the balance sheet date, or a grace period in which a cure is probable.\n- **Debt to be paid from noncurrent assets.** Money set aside in a sinking fund is not a current asset. Debt that the fund will retire does not use up working capital, so it stays noncurrent to the extent that the fund covers it.\n\nFor Pellston, take the debts one at a time. Ask when each could have to be paid, what was signed or done before March 12, Year 3, and where the money will come from. Each debt turns on one of the rules above, and the stated maturity alone will not settle all of them. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
       "followups": [
-        "What makes a financing agreement qualify for refinancing?",
-        "What is a subjective acceleration clause?",
-        "Why does a sinking fund matter?"
+        "How is debt payable on demand classified?",
+        "When does a subjective acceleration clause make debt current?",
+        "How does classification affect the current ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00005.tbs-steps.v1",
+      "id": "TBS-FAR-00005.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Kestrel (B2, C2).** The Email from Treasurer shows $350,000 of 5-year notes, issued before the financial statements were. Only that refinanced amount can be noncurrent, so choose Part current and part noncurrent. The rest was paid with Pellston's own cash and stays current: $500,000 - $350,000 = 150,000.\n2. **Orland (B3, C3).** Bryce may cancel the agreement on its own judgment of a material adverse change. The agreement therefore shows no ability to refinance, whatever Pellston intends. The whole note is a Current liability, so enter 300,000.\n3. **First Meridian (B4, C4).** The covenant was broken and there is no grace period, so the loan became callable. The Letter from First Meridian Bank waives demand only until July 1, Year 3, less than a year after year end. The whole loan is a Current liability of 800,000.\n4. **Granite (B5, C5).** The Debt Schedule shows that only one installment, due June 30, Year 3, falls within a year. Choose Part current and part noncurrent, and enter 100,000 as current.\n5. **Series B bonds (B6, C6).** The bonds mature within a year, but the sinking fund holds enough to retire them. That fund is a noncurrent asset, so the bonds are a Noncurrent liability with 0 current.",
+      "text": "1. **Kestrel Bank note (B2, C2).** It is due February 28, Year 3, within a year. The treasurer's email shows that Pellston issued $350,000 of 5-year notes on February 10, before the statements are issued on March 12, and used them to repay it. That proves both the intent and the ability to refinance, but only for the amount refinanced. The other $500,000 - $350,000 = $150,000 was paid from Pellston's own cash. Select **Part current and part noncurrent**, and enter **$150,000**.\n2. **Orland Savings note (B3, C3).** It is due April 1, Year 3, and Pellston intends to refinance it. Intent is not enough. The agreement with Bryce would have to let Pellston borrow whatever Bryce later thinks. Section 9.1 lets Bryce refuse an advance if, in its sole judgment, a material adverse change has occurred. That cannot be measured objectively, so the agreement does not show the ability to refinance. Select **Current liability**, and enter the whole **$300,000**. The $500,000 limit, the three-year term, and Bryce's strength do not cure this.\n3. **First Meridian term loan (B4, C4).** The current ratio at December 31 was 1.10, below the 1.25 the covenant requires, and the bank's letter says that this makes the entire principal callable. There is no grace period. The waiver lasts only to July 1, Year 3, about six months, and it would have to run for more than one year from December 31, Year 2. Select **Current liability**, and enter all **$800,000**. Entering $200,000 follows the payment schedule and overlooks the bank's right to demand the rest.\n4. **Granite Trust mortgage note (B5, C5).** The payments are on schedule and no covenant is broken, so the schedule decides. One installment, on June 30, Year 3, falls within a year. Select **Part current and part noncurrent**, and enter **$100,000**. The other $1,200,000 - $100,000 = $1,100,000 is noncurrent.\n5. **Series B bonds (B6, C6).** They mature on August 1, Year 3, which makes them look current. But the note under the debt schedule says that the trustee will retire them from the sinking fund, a noncurrent asset that holds the full $400,000. Paying them uses no current assets. Select **Noncurrent liability**, and enter **0**.\n\nTogether, the current amounts are $150,000 + $300,000 + $800,000 + $100,000 = $1,350,000 of the $3,200,000 total.",
       "followups": [
-        "What if the First Meridian waiver ran to January, Year 4?",
-        "How is the sinking fund reported?",
-        "Does the revolving credit limit matter for Orland?"
+        "What if the sinking fund held only $250,000?",
+        "What if First Meridian's waiver ran to February, Year 4?",
+        "What if a grace period made a cure probable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00005.tbs-exhibits.v1",
+      "id": "TBS-FAR-00005.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Debt Schedule.** This gives each debt's due date and terms. Note the First Meridian covenant, the Granite installment pattern, and the Series B maturity. The text below it covers the sinking fund and the date the statements are issued, which both matter.\n\n**Email from Treasurer.** Use it for the Kestrel and Orland rows. For Kestrel, check what was refinanced, when, and with whose money. For Orland, read Section 9.1 closely to decide whether the agreement shows the ability to refinance.\n\n**Letter from First Meridian Bank.** This is for the term loan row. Check the grace period, and how long the waiver lasts compared with one year after the balance sheet date.",
+      "text": "**Debt Schedule.** This gives the balance and terms of all five debts.\n\n- **Due dates.** Mark every principal payment that falls between December 31, Year 2, and December 31, Year 3. This is the first test for each debt, not the last.\n- **The First Meridian covenant.** Compare the required ratio with the one Pellston had at year-end.\n- **The Granite schedule.** Separate the installment or installments within a year from the rest.\n- **The sinking fund note.** Check how much the fund holds, where it is reported, and what the trustee will do with it. It bears on one debt only.\n- **The issue date.** Events up to March 12, Year 3, can count as evidence for a refinancing. Use this date to judge the treasurer's news.\n- **Interest rates and accrued interest.** They change no answer.\n\n**Email from Treasurer.** This is for the first two debts.\n\n- **Kestrel note.** Look at what replaced it, for how long, on what date, and for how much. Compare that amount with the balance, and see where the rest of the cash came from.\n- **Orland note.** Separate what Pellston plans from what it can make happen. Read Section 9.1 word by word: who decides, and by what measure? The size of the credit line and the lender's strength do not settle that question.\n- **First Meridian and Granite.** One paragraph gives the ratio to test against the covenant. The other tells you whether anything is overdue.\n\n**Letter from First Meridian Bank.** This is for the term loan. Find three facts: what the violation allows the bank to do, whether there is time to cure it, and how long the waiver lasts. Measure the waiver from the balance sheet date and not from the date of the letter. Then ask whether the bank's rights cover one installment or the whole balance.",
       "followups": [
-        "When can short-term debt be classified as noncurrent?",
-        "What happens when a loan covenant is violated?",
-        "What is the current portion of long-term debt?"
+        "When can short-term debt be reported as noncurrent?",
+        "How long must a covenant waiver last to matter?",
+        "What does a bond sinking fund do?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00005.tbs-concept": 2,
-    "TBS-FAR-00005.tbs-steps": 1,
-    "TBS-FAR-00005.tbs-exhibits": 1
+    "TBS-FAR-00005.tbs-concept": 3,
+    "TBS-FAR-00005.tbs-steps": 2,
+    "TBS-FAR-00005.tbs-exhibits": 2
   }
 }

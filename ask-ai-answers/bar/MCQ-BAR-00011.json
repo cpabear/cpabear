@@ -3,33 +3,33 @@
   "hash": "ff1440da38f6",
   "answers": [
     {
-      "id": "MCQ-BAR-00011.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00011.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A higher equity multiplier.\" DuPont analysis splits return on equity into profit margin, asset turnover, and the equity multiplier. Only the multiplier changed.\n\n**A higher net profit margin.** Net income did rise, but only as fast as revenue. The margin was 8% in both years.\n\n**A faster total asset turnover.** Revenue and average assets both grew 10%, so turnover stayed at 1.5 times.\n\n**A higher equity multiplier.** This is the answer. Average assets over average equity rose from $1,000,000 ÷ $600,000 = 1.67 to $1,100,000 ÷ $440,000 = 2.50.\n\n**A lower debt-to-equity ratio.** The ratio actually rose. Liabilities, assets less equity, went from $400,000 to $660,000. Debt-to-equity went from 0.67 to 1.50.",
+      "text": "The answer is \"A higher equity multiplier.\" Break ROE into its three DuPont terms for each year, and only the leverage term changed.\n\n| Term | Year 1 | Year 2 |\n|---|---:|---:|\n| Net profit margin | $120,000 ÷ $1,500,000 = 8% | $132,000 ÷ $1,650,000 = 8% |\n| Asset turnover | $1,500,000 ÷ $1,000,000 = 1.5 | $1,650,000 ÷ $1,100,000 = 1.5 |\n| Equity multiplier | $1,000,000 ÷ $600,000 = 1.67 | $1,100,000 ÷ $440,000 = 2.50 |\n| ROE | 8% × 1.5 × 1.67 = 20% | 8% × 1.5 × 2.50 = 30% |\n\n**A higher net profit margin.** Net income rose 10%, but revenue rose 10% too, so the margin stayed at 8%. Growing income is not the same as a growing margin.\n\n**A faster total asset turnover.** Revenue grew, but average assets grew by the same 10%, so turnover stayed at 1.5 times.\n\n**A higher equity multiplier.** This is the answer. Average assets rose while average equity fell, so the multiplier went from 1.67 to 2.50. More of Bear's assets are now financed with liabilities.\n\n**A lower debt-to-equity ratio.** This gets the direction wrong. Liabilities are assets minus equity: $400,000 in Year 1 and $660,000 in Year 2. Debt-to-equity rose from $400,000 ÷ $600,000 = 0.67 to $660,000 ÷ $440,000 = 1.50. A lower ratio would have pulled ROE down, not up.\n\nThe whole 10-point rise in ROE came from leverage, which also brings more financial risk.",
       "followups": [
         "Is a higher ROE from leverage a good sign?",
         "How does the equity multiplier relate to debt-to-equity?",
         "What would the five-component model add here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00011.mcq-concept.v2",
+      "id": "MCQ-BAR-00011.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The DuPont model shows *how* a company earned its return on equity (ROE).\n\n**ROE = Net profit margin × Asset turnover × Equity multiplier**\n\n- **Margin** (net income ÷ revenue): profit on each sales dollar.\n- **Turnover** (revenue ÷ average assets): sales from each asset dollar.\n- **Multiplier** (average assets ÷ average equity): how much the company relies on debt.\n\nBear's margin and turnover did not change, so the whole rise in ROE came from more borrowing. That is not better operations, and it adds risk.\n\nSee [Three-Component DuPont Model](/bar/business-analysis-historical/financial-statement-analysis#three-component-dupont-model).",
+      "text": "This question tests the three-component DuPont model, which splits return on equity into the three ways a company can raise it.\n\nThe idea: ROE tells you how much the owners earned, not how. A company can raise it by earning more on each dollar of sales (profitability), by generating more sales from its assets (efficiency), or by financing more of its assets with debt (leverage). Only the first two reflect better operations.\n\nThe rule:\n\nROE = Net profit margin × Asset turnover × Equity multiplier = (Net income ÷ Revenue) × (Revenue ÷ Avg total assets) × (Avg total assets ÷ Avg equity)\n\nRevenue and average assets cancel, leaving net income over average equity.\n\nFor Bear, the margin was 8% in both years and turnover 1.5 in both years. The equity multiplier rose from $1,000,000 ÷ $600,000 = 1.67 to $1,100,000 ÷ $440,000 = 2.50, which lifted ROE from 8% × 1.5 × 1.67 = 20% to 8% × 1.5 × 2.50 = 30%. So the answer is a higher equity multiplier.\n\nThe multiplier is 1 + debt-to-equity, because assets equal liabilities plus equity. Bear's debt-to-equity rose from 0.67 to 1.50, the same story told another way. An analyst would not call this an improvement without weighing the added risk: Bear's owners earn more per dollar because more of the dollars are borrowed. See [Three-Component DuPont Model](/bar/business-analysis-historical/financial-statement-analysis#three-component-dupont-model).",
       "followups": [
         "How did Bear's return on assets change between the years?",
         "What could have caused Bear's equity to fall?",
         "How do I convert debt-to-equity into the equity multiplier?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00011.mcq-explain-choices": 2,
-    "MCQ-BAR-00011.mcq-concept": 2,
+    "MCQ-BAR-00011.mcq-explain-choices": 3,
+    "MCQ-BAR-00011.mcq-concept": 3,
     "MCQ-BAR-00011.mcq-remember": 1
   }
 }

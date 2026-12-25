@@ -3,33 +3,33 @@
   "hash": "0e3f89063090",
   "answers": [
     {
-      "id": "MCQ-BAR-00855.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00855.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Permanent fund; nonspendable.\" Only the earnings may be spent, for a city program, so it is a permanent fund. Principal kept intact is nonspendable.\n\n**Permanent fund; nonspendable.** This is the answer. GASB 54 makes amounts legally or contractually required to stay intact nonspendable.\n\n**Permanent fund; restricted.** Principal that must stay intact is nonspendable, even with a donor restriction. The earnings are restricted.\n\n**Private-purpose trust fund; restricted.** That fund holds resources in trust for others. A donation to the city belongs in a governmental fund (GASB 84).\n\n**Special revenue fund; committed.** A permanent fund is needed. Committed means limited by the government's own highest decision-making authority, not a donor.",
+      "text": "The answer is \"Permanent fund; nonspendable.\" The gift is Bear City's own resource, and the donor lets the city spend only the earnings, which is what a permanent fund is for. Principal that must be kept intact is nonspendable fund balance.\n\n**Permanent fund; nonspendable.** This is the answer. A permanent fund reports resources legally restricted so that only the earnings, not the principal, may be spent, for the government's programs or its residents, and the public library is a city program. GASB 54 puts amounts that are legally or contractually required to stay intact, such as a permanent fund's principal, in nonspendable fund balance.\n\n**Permanent fund; restricted.** The fund is right, and the donor's terms are an external constraint, so \"restricted\" is a natural guess. But GASB 54 takes the principal out first: an amount that must be maintained intact is nonspendable, whoever imposed the requirement. Restricted fund balance here is the earnings, once the investments produce them, because the donor limits them to library books.\n\n**Private-purpose trust fund; restricted.** A private-purpose trust fund holds resources in trust for others, such as escheat property held for its owners. A donor's gift to the city comes from a voluntary nonexchange transaction, which GASB 84 excludes from fiduciary activities, so it belongs in a governmental fund. That would be true even if the earnings paid scholarships for students.\n\n**Special revenue fund; committed.** Both halves miss. Resources whose principal must be kept intact belong in a permanent fund, not a special revenue fund. And committed fund balance is constrained by formal action of the government's own highest decision-making authority, such as a council ordinance. A donor is an outside party, so its terms could never make an amount committed.",
       "followups": [
         "How are the earnings classified once they come in?",
         "What if the earnings paid for scholarships for students?",
         "Is a permanent fund always reported as a major fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00855.mcq-concept.v3",
+      "id": "MCQ-BAR-00855.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "An **endowment** keeps its principal forever and spends only the earnings. Donated to a government for its own programs, it goes in a **permanent fund**. A private-purpose trust fund is for resources held in trust for others, such as unclaimed property held for owners, never for a gift.\n\nGASB 54 ranks fund balance by how tightly it is constrained. **Nonspendable** covers amounts not in spendable form, or required to stay intact.\n\n| Part of Bear City's gift | Classification | Why |\n|---|---|---|\n| $1,000,000 principal | Nonspendable | Must be kept intact permanently |\n| Investment earnings, once received | Restricted | The donor limits them to library books |\n\nSee [The Five Governmental Fund Types](/bar/governmental-financial-statements/governmental-funds-financial-statements#the-five-governmental-fund-types).",
+      "text": "This question tests two decisions that are easy to blur: which fund holds an endowment, and how the endowment's principal shows in fund balance.\n\n**The fund.** An endowment keeps its principal forever and spends only what the principal earns. When a government receives one as a gift, the resources are its own: GASB 84 excludes donations, as voluntary nonexchange transactions, from fiduciary activities. So the government reports the endowment in a **permanent fund**, one of the five governmental fund types, whether the earnings support a library, a cemetery, parks, or scholarships for local students. A private-purpose trust fund is for resources held in trust for others, such as escheat property held for its owners, never for a gift.\n\n**The classification.** GASB 54 sorts fund balance by how tightly its use is constrained. Nonspendable is the tightest: amounts not in spendable form, such as inventories, or legally or contractually required to stay intact, such as a permanent fund's principal. Only amounts that can be spent move on to restricted, committed, assigned, or unassigned.\n\n| Part of Bear City's gift | Classification | Why |\n|---|---|---|\n| $1,000,000 principal | Nonspendable | Must be kept intact permanently |\n| Investment earnings, once received | Restricted | The donor limits them to library books |\n\nSo Bear City reports the gift in a permanent fund, with the $1,000,000 as nonspendable fund balance, which is why \"Permanent fund; nonspendable\" is the answer. See [The Five Governmental Fund Types](/bar/governmental-financial-statements/governmental-funds-financial-statements#the-five-governmental-fund-types).",
       "followups": [
         "Why isn't the donor's restriction enough to make it restricted?",
         "How does a special revenue fund differ from a permanent fund?",
         "What else counts as nonspendable fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00855.mcq-explain-choices": 3,
-    "MCQ-BAR-00855.mcq-concept": 3,
+    "MCQ-BAR-00855.mcq-explain-choices": 4,
+    "MCQ-BAR-00855.mcq-concept": 4,
     "MCQ-BAR-00855.mcq-remember": 2
   }
 }

@@ -240,7 +240,7 @@ No strategy is right for every company. Matching is the usual starting point. A 
 
 :::tip[Exam Tip]
 
-Rankings are predictable: the aggressive strategy has the highest expected return, the most risk, and the lowest current ratio and working capital; the conservative strategy is the reverse. The aggressive plan's cost advantage depends on short-term rates being below long-term rates, which is normal. When the yield curve is inverted, short-term debt costs more, and the aggressive plan adds risk without the saving.
+Rankings are predictable: the aggressive strategy has the highest expected return, the most risk, and the lowest current ratio and working capital; the conservative strategy is the reverse. The aggressive plan's cost advantage depends on short-term rates being below long-term rates, which is normal. When the yield curve is inverted, short-term debt costs more, so financing permanent assets with it raises interest cost as well as risk. The other source of the aggressive plan's return, holding fewer current assets, does not depend on the yield curve.
 
 :::
 
@@ -750,7 +750,7 @@ Grizzly Inc. follows the matching strategy. Its CFO proposes to move toward an a
 - A loan covenant setting a high minimum current ratio
   > An aggressive strategy lowers the current ratio, so a high minimum ratio could put Grizzly in default.
 - Short-term rates above long-term rates
-  > With an inverted yield curve, short-term debt costs more, so the aggressive strategy would add risk without its usual saving.
+  > With an inverted yield curve, short-term debt costs more, so financing permanent assets with short-term notes would raise Grizzly's interest cost as well as its risk.
 
 The aggressive strategy earns more because lean current assets and short-term debt cost less, but it adds refinancing, interest rate, stockout, and covenant risk. A company with stable demand, a strong credit rating, and dependable access to bank credit can bear those risks. Volatile sales, a weak balance sheet, a tight covenant, or an inverted yield curve all point the other way, toward matching or a conservative strategy.
 

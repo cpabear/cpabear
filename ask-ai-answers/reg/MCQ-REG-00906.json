@@ -3,16 +3,16 @@
   "hash": "8fd94e84c4cf",
   "answers": [
     {
-      "id": "MCQ-REG-00906.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00906.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $34,995. The penalty for not giving clients a copy has an annual cap, and the penalty for endorsing refund checks does not. So compute them separately and add.\n\n**$33,000.** This applies the cap to the checks too, but the cap covers only the $65 failures.\n\n**$33,195.** This caps the copy failures correctly but charges $65 for each check: 3 × $65 = $195. The rate for a check is $665.\n\n**$34,995.** This is the answer. The copy failures come to 620 × $65 = $40,300, capped at $33,000. The checks add 3 × $665 = $1,995, and $33,000 + $1,995 = $34,995.\n\n**$42,295.** This skips the cap and adds the full copy failures to the checks: $40,300 + $1,995 = $42,295.",
+      "text": "The answer is $34,995. The failures to furnish a copy of the return are penalized per failure with an annual cap, and the endorsed refund checks are penalized per check with no cap, so the two are figured separately and added.\n\n**$33,000.** This applies the $33,000 annual cap to the whole total, checks included. The cap applies to the per-failure penalties of subsections (a) through (e), such as failing to furnish copies. The penalty for endorsing a refund check has no annual cap.\n\n**$33,195.** This caps the copy failures correctly but charges the checks at $65 each: 3 × $65 = $195. Endorsing or negotiating a client's refund check carries the higher penalty, $665 per check for returns filed in 2027.\n\n**$34,995.** This is the answer. The copy failures come to 620 × $65 = $40,300, which the cap reduces to $33,000. The checks add 3 × $665 = $1,995. Total: $33,000 + $1,995 = $34,995.\n\n**$42,295.** This skips the annual cap: $40,300 + $1,995 = $42,295. The penalty for failing to furnish copies is limited to $33,000 a year for returns filed in 2027.\n\n| Failure | Computation | Penalty |\n|---|---|---|\n| No copy to 620 clients | 620 × $65 = $40,300, capped | $33,000 |\n| 3 refund checks endorsed | 3 × $665 | $1,995 |\n| Total | | $34,995 |\n\nA preparer must never endorse or cash a client's refund check, even to deposit it in a client trust account. The refund should go straight to the client.",
       "followups": [
         "What is the penalty for not signing a return?",
         "What other failures does §6695 penalize?",
         "How long must a preparer keep copies of returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00906.mcq-concept.v2",
@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00906.mcq-steps.v2",
+      "id": "MCQ-REG-00906.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Sort the failures.** Failing to furnish copies falls under §6695(a), with a per-failure amount and an annual cap. Endorsing refund checks falls under §6695(f), per check, with no cap.\n2. **Compute the copy failures.** 620 × $65 = $40,300.\n3. **Apply the cap.** $40,300 is more than $33,000, so this penalty is $33,000.\n4. **Compute the checks.** 3 × $665 = $1,995.\n5. **Add.** $33,000 + $1,995 = $34,995.\n\nThe total is $34,995. On the exam, apply each cap to its own category before adding, never to the grand total.",
+      "text": "1. **Two penalties.** Section 6695 has a separate penalty for each kind of failure, whether or not any tax is understated. Not giving a client a copy of the return is charged per failure, up to an annual cap (§6695(a)). Endorsing a client's refund check is charged per check, with no cap (§6695(f)).\n2. **Copies, before the cap.** 620 × $65 = $40,300.\n3. **Copies, after the cap.** $40,300 is more than $33,000, so this penalty stops at $33,000.\n4. **Checks.** 3 × $665 = $1,995.\n5. **Total.** $33,000 + $1,995 = **$34,995**.\n\nThe most common slip is to apply the cap to everything, which gives $33,000. The cap belongs only to the penalty it is written for, so apply it before adding. Forgetting it gives $42,295. Charging the checks at the $65 rate gives $33,195.",
       "followups": [
         "What if Jamie had furnished copies to all but 100?",
         "Does the cap start over each calendar year?",
         "What if she also left off her PTIN on 10 returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00906.mcq-explain-choices": 3,
+    "MCQ-REG-00906.mcq-explain-choices": 4,
     "MCQ-REG-00906.mcq-concept": 2,
-    "MCQ-REG-00906.mcq-steps": 2
+    "MCQ-REG-00906.mcq-steps": 3
   }
 }

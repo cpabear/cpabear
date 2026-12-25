@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00584.mcq-concept.v2",
+      "id": "MCQ-BAR-00584.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "How in-process R&D (IPR&D) was acquired decides the treatment:\n\n| How acquired | Treatment |\n|---|---|\n| Business combination | Fair value asset; indefinite-lived until completed (then amortized) or abandoned (then written off) |\n| Asset acquisition, no alternative future use | Expense immediately |\n| Asset acquisition, with alternative future use | Capitalize and amortize |\n\nSo Kodiak's project starts amortizing at completion, and the compound starts at purchase. See [Acquired In-Process R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd).",
+      "text": "This question tests how acquired in-process R&D is treated, which depends on how it was acquired, and how its amortization starts.\n\nThe idea: an unfinished research project bought as part of a whole business is recognized like any other identifiable asset of that business, at fair value. But until the project is finished, nobody knows how long it will produce benefits, so it is not amortized. An unfinished project bought on its own, outside a business combination, follows the ordinary R&D rule: expensed unless it has an alternative future use.\n\n| How IPR&D is acquired | Treatment |\n|---|---|\n| Business combination | Intangible asset at fair value; indefinite-lived until completed (then amortized) or abandoned (then written off) |\n| Asset acquisition, no alternative future use | Expense immediately as R&D |\n| Asset acquisition, with an alternative future use | Capitalize and amortize |\n\nGrizzly's two assets fall in different rows:\n\n| Asset | Year 1 | Year 2 | December 31, Year 2 |\n|---|--:|--:|--:|\n| Kodiak's project, $600,000 | Not amortized | $600,000 ÷ 5 = $120,000 | $480,000 |\n| Compound, $200,000 | $200,000 ÷ 4 = $50,000 | $50,000 | $100,000 |\n| Total | | | $580,000 |\n\nSee [Acquired In-Process R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd).",
       "followups": [
         "Why is in-process R&D from a combination indefinite-lived?",
         "How is in-process R&D tested for impairment before completion?",
         "Would Grizzly's later spending on the project be capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00584.mcq-steps.v2",
+      "id": "MCQ-BAR-00584.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Kodiak's project.** No amortization while in process. It was completed January 1, Year 2: $600,000 ÷ 5 = $120,000, leaving $480,000.\n2. **The compound.** $200,000 ÷ 4 = $50,000 a year, so after two years $200,000 - $50,000 × 2 = $100,000.\n3. **Add.** $480,000 + $100,000 = **$580,000**.",
+      "text": "1. **Identify how each asset was acquired.** Kodiak's project came in a business combination. The compound came in an asset acquisition and has an alternative future use.\n2. **Kodiak's project, Year 1.** Indefinite-lived while in process, so no amortization: $600,000 at the end of Year 1.\n3. **Kodiak's project, Year 2.** Completed January 1, Year 2, with a 5-year life: $600,000 ÷ 5 = $120,000. Carrying amount: $600,000 - $120,000 = $480,000.\n4. **The compound.** Capitalized because of its alternative future use and amortized from January 1, Year 1: $200,000 ÷ 4 = $50,000 a year. After two years: $200,000 - $50,000 × 2 = $100,000.\n5. **Add.** $480,000 + $100,000 = $580,000.\n\nThe answer is $580,000.\n\nOn the exam, start an amortization clock for each intangible only when it becomes finite-lived. For in-process R&D from a business combination, that is the completion date, not the acquisition date.",
       "followups": [
         "What if the project were completed on July 1, Year 2?",
         "What journal entry records Year 2 amortization on Kodiak's project?",
         "What if the compound's useful life were 5 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00584.mcq-explain-choices": 1,
-    "MCQ-BAR-00584.mcq-concept": 2,
-    "MCQ-BAR-00584.mcq-steps": 2
+    "MCQ-BAR-00584.mcq-concept": 3,
+    "MCQ-BAR-00584.mcq-steps": 3
   }
 }

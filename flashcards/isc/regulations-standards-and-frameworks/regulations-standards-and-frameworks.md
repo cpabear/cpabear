@@ -570,7 +570,7 @@ PCI DSS requirement broken?
 
 (a) Clerks share a login
 
-(b) Everyone sees full card numbers
+(b) Everyone can open the card data
 
 ???
 

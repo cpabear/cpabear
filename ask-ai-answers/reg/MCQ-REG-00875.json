@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00875.mcq-concept.v2",
+      "id": "MCQ-REG-00875.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A state taxes a formula share of a multistate corporation's business income, plus all the nonbusiness income allocated to it.\n\nState B's formula double-weights sales: add the property ratio, the payroll ratio, and twice the sales ratio, then divide by four. Grizzly's ratios are 20%, 10%, and 40%, giving (20% + 10% + 40% + 40%) ÷ 4 = 27.5%. That share of the business income is $825,000.\n\nRent from real property goes where the property is, so State B gets the $200,000. Dividends go to the commercial domicile, State A.\n\nSee [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
+      "text": "This question tests the full computation of state taxable income: apportion the business income, then add the nonbusiness income allocated to the state.\n\nIn plain English, a state taxes two pieces of a multistate corporation's income. It takes a formula share of the business income, which is earned across many states, and it takes all of any nonbusiness income that UDITPA assigns to it.\n\n| Piece | Rule | Grizzly's State B amount |\n|---|---|---:|\n| Business income | Apportioned by State B's formula | 27.5% × $3,000,000 = $825,000 |\n| Nonbusiness rent from real property | Allocated to the state where the property is located | $200,000 |\n| Nonbusiness dividends | Allocated to the commercial domicile, State A | $0 |\n| State B taxable income | | $1,025,000 |\n\nState B's formula double-weights sales: the sales ratio counts twice and the sum of the four is divided by four. Grizzly's ratios are 20% for property, 10% for payroll, and 40% for sales, so the percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%.\n\nThe rent comes from an office building in State B, so all of it is allocated to State B. The dividends go to State A, Grizzly's commercial domicile. See [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
       "followups": [
         "What would State A's taxable income include?",
         "How is the property factor valued?",
         "What if State B used a single sales factor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00875.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00875.mcq-explain-choices": 1,
-    "MCQ-REG-00875.mcq-concept": 2,
+    "MCQ-REG-00875.mcq-concept": 3,
     "MCQ-REG-00875.mcq-steps": 1
   }
 }

@@ -420,7 +420,14 @@ The kiddie tax applies to a child who, at the end of the year:
 
 The child's unearned income (interest, dividends, capital gains, and other investment income) is split into three layers. The first layer is offset by the child's standard deduction, the second is taxed at the child's own rates, and everything above that is **net unearned income** taxed at the parent's rate. Each of the first two layers is \$1,350 for 2026 (\$1,400 for 2027). Earned income, such as wages from a summer job, is always taxed at the child's rates.
 
-> **Example:** Dana's 16-year-old child has \$5,000 of taxable interest and no other income in 2026. The first \$1,350 is offset by the child's standard deduction, the next \$1,350 is taxed at the child's rate, and the remaining \$2,300 of net unearned income is taxed at Dana's marginal rate. If the child's rate is 10% and Dana's is 32%, the child's tax is 10% × \$1,350 = \$135 plus 32% × \$2,300 = \$736, a total of \$871.
+> **Example:** Dana's 16-year-old child has \$5,000 of taxable interest and no other income in 2026. The child's rate is 10%, and Dana's marginal rate is 32%.
+>
+> | Part of the interest | How it is taxed | Tax |
+> |---|---|---:|
+> | First \$1,350 | Offset by the child's standard deduction | \$0 |
+> | Next \$1,350 | At the child's rate, 10% | 135 |
+> | Remaining \$2,300 of net unearned income | At Dana's rate, 32% | 736 |
+> | Total | | **\$871** |
 
 The child normally reports the kiddie tax on the child's own return (Form 8615). If the child's only income is interest and dividends below an indexed ceiling, the parent can instead elect to include it on the parent's return (Form 8814), which avoids a separate return but can raise the parent's AGI and shrink the parent's AGI-based benefits.
 

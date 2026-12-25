@@ -3,16 +3,16 @@
   "hash": "117eaf669a08",
   "answers": [
     {
-      "id": "MCQ-TCP-00254.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00254.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $35,000. The loss goes back to 2023 first, but a carryback cannot create an NOL there. Only $15,000 is used, which was 2023's taxable income.\n\n**$10,000.** This uses $40,000 against the whole 2023 capital gain. That would turn 2023's $15,000 of income into a $25,000 loss, which a capital loss carryback cannot do.\n\n**$32,000.** This also deducts $3,000 from 2026 ordinary income. Only individuals can do that. A corporation's capital losses offset only capital gains.\n\n**$35,000.** This is the answer. 2023 absorbs $15,000, and 2024 and 2025 have no gains. So $50,000 - $15,000 = $35,000 carries forward.\n\n**$50,000.** This skips the carryback. A corporation must carry a net capital loss back 3 years, earliest first, before carrying it forward.",
+      "text": "The answer is $35,000. None of the $50,000 loss offsets 2026 ordinary income. It carries back 3 years, to 2023 first, but a carryback cannot create or increase an NOL in the carryback year. Grizzly's 2023 taxable income was only $15,000, so the carryback can absorb only $15,000 of the $40,000 gain. Nothing is used in 2024 or 2025, so $50,000 - $15,000 = $35,000 carries forward.\n\n**$10,000.** This uses $40,000 of the loss against the full 2023 net capital gain. Offsetting all $40,000 would turn 2023's $15,000 of taxable income into a $25,000 loss, creating an NOL, which a capital loss carryback cannot do.\n\n**$32,000.** This also deducts $3,000 against Grizzly's 2026 ordinary income, as an individual could. A corporation's capital losses offset only capital gains, so none of the loss is deductible against the $300,000.\n\n**$35,000.** This is the answer. The carryback absorbs $15,000 in 2023 and produces a refund of 21% × $15,000 = $3,150. The other $35,000 carries forward to 2027 through 2031 as a short-term capital loss.\n\n**$50,000.** This skips the carryback. A corporation's net capital loss goes back 3 years, earliest year first, before any of it carries forward.\n\nThe trap is that 2023 shows a $40,000 capital gain. The amount the carryback can use is the smaller of that gain and the year's taxable income.",
       "followups": [
         "Why can't the carryback create a 2023 NOL?",
         "What if 2023 taxable income had been $60,000?",
         "What character does the $35,000 have in 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-TCP-00254.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00254.mcq-explain-choices": 2,
+    "MCQ-TCP-00254.mcq-explain-choices": 3,
     "MCQ-TCP-00254.mcq-concept": 1,
     "MCQ-TCP-00254.mcq-steps": 1
   }

@@ -3,33 +3,33 @@
   "hash": "a608fc5c7d66",
   "answers": [
     {
-      "id": "MCQ-REG-00884.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00884.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a limited partnership. It alone gives one level of tax, passive investors with limited liability, and a profit split that need not follow capital.\n\n**A C corporation.** Its income is taxed twice: at the corporate level and again as dividends.\n\n**A general partnership.** It is taxed once, but every general partner may manage and is personally liable.\n\n**A limited partnership.** This is the answer. The partnership pays no income tax. The general partner manages, limited partners risk only their investment, and the agreement can give managers a larger profit share.\n\n**An S corporation.** It is taxed once, and 40 U.S. individuals are eligible shareholders. But it may have only one class of stock and splits income pro rata by shares, so managers cannot get a larger share.",
+      "text": "The answer is a limited partnership. It is the only choice that meets all three goals: one level of tax, managers who run the fund while the investors stay passive with limited liability, and a profit split that does not have to follow capital.\n\n**A C corporation.** This fails the first goal. A C corporation pays tax on its income, and the investors pay tax again when it distributes that income as dividends, so the fund's income would be taxed twice.\n\n**A general partnership.** This meets the first goal, since a partnership is taxed once, but it fails the second. Every general partner has a right to manage and is personally liable for the partnership's debts, so the 40 investors would be neither passive nor protected.\n\n**A limited partnership.** This is the answer. The partnership pays no entity-level income tax, so fund income is taxed once, to the partners. The general partner manages the fund and makes the investment decisions; the limited partners supply most of the capital, take no part in management, and risk only what they invest. And partnership allocations are flexible, so the partnership agreement can give the managers a share of profits larger than their share of the capital.\n\n**An S corporation.** This is the tempting choice. It is taxed once, and 40 individual U.S. citizens are eligible shareholders, well within the 100-shareholder limit, so it passes the first test. It fails the last one. An S corporation may have only one class of stock and allocates its income to shareholders pro rata by shares, so the managers could not receive a larger share of profits than their stock gives them.",
       "followups": [
         "Could an LLC taxed as a partnership work for the fund?",
         "Are a limited partner's losses from the fund passive?",
         "What does the fund's management company do?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00884.mcq-concept.v2",
+      "id": "MCQ-REG-00884.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Venture funds are usually partnerships because their sponsors want three things at once:\n\n| Goal | What delivers it |\n|---|---|\n| Income taxed once | Pass-through taxation |\n| Managers run the fund; investors stay passive | General and limited partners' roles |\n| Managers earn more than their capital would | Flexible allocations in the agreement |\n\nC corporations are taxed twice, general partnerships leave every partner personally liable, and S corporations split income by shares. So a limited partnership fits. The general partner makes investment decisions, and limited partners supply most of the capital.\n\nSee [Venture capital fund structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#venture-capital-fund-structure).",
+      "text": "This question tests why venture capital funds are usually organized as partnerships. A fund pools money from passive investors and puts it into startups, and its sponsors want three things that a partnership-style entity delivers together.\n\n| Goal | What delivers it |\n|---|---|\n| Income taxed once | Pass-through taxation: the partnership pays no income tax, and the partners report their shares |\n| Managers run the fund; investors stay passive and risk only their capital | The limited partnership's split between the general partner and the limited partners |\n| Managers earn more profit than their capital would | Flexible partnership allocations, set by the partnership agreement |\n\nThe other structures each miss a goal. A C corporation is taxed twice: once on its income and again on dividends. A general partnership is taxed once, but every general partner has a right to manage and is personally liable. An S corporation is taxed once, but with one class of stock its income is split pro rata by shares, so profit follows capital.\n\nIn a limited partnership, the general partner manages the fund and makes the investment decisions, often through an affiliated management company that receives a fee. The limited partners supply most of the capital and stay out of day-to-day operations. Because the agreement, not share ownership, divides the profits, it can give the managers the larger share the sponsors want.\n\nSo a limited partnership fits Kodiak Ventures' goals. See [Venture capital fund structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#venture-capital-fund-structure).",
       "followups": [
         "Why do limited partners stay out of management?",
         "How does the fund's income reach the investors' returns?",
         "Why are the startups the fund backs usually C corporations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00884.mcq-explain-choices": 2,
-    "MCQ-REG-00884.mcq-concept": 2,
+    "MCQ-REG-00884.mcq-explain-choices": 3,
+    "MCQ-REG-00884.mcq-concept": 3,
     "MCQ-REG-00884.mcq-remember": 1
   }
 }

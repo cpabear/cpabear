@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00704.mcq-concept.v2",
+      "id": "MCQ-REG-00704.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Outside basis is the partner's tax investment in the partnership. Under BASE (Beginning basis, Add, Subtract, Ending basis), taxed and tax-exempt income add to it. Distributions and nondeductible expenses reduce it. An increase in liability share is like contributing cash, and a decrease is like a distribution.\n\nJamie's beginning $40,000 already includes a $10,000 liability share, so add only the $6,000 increase: $40,000 + $28,000 + $2,000 + $6,000 - $30,000 - $1,000 = $45,000.\n\nSee [The BASE mnemonic](/reg/taxation-of-entities/general-partnership#the-base-mnemonic).",
+      "text": "This question tests how a partner's outside basis changes during the year, which the chapter sums up as BASE: Beginning basis, Add, Subtract, Ending basis.\n\nThe idea: outside basis tracks the partner's investment in the partnership measured in tax dollars. Income she is taxed on, and tax-exempt income that should stay untaxed, adds to it. Money she takes out, and amounts the partnership loses or spends without a deduction, reduce it. Because a partner's share of partnership liabilities is part of basis, a change in that share counts too: an increase is treated as a cash contribution and a decrease as a cash distribution.\n\n| BASE | Jamie's item | Amount |\n|---|---|---:|\n| Beginning | Includes her $10,000 share of liabilities | $40,000 |\n| Add | Ordinary business income | 28,000 |\n| Add | Tax-exempt interest | 2,000 |\n| Add | Increase in liability share, $16,000 - $10,000 | 6,000 |\n| Subtract | Cash distribution | (30,000) |\n| Subtract | Nondeductible expenses | (1,000) |\n| Ending | | $45,000 |\n\nTwo points decide this question. Tax-exempt income is added, so it is never taxed later as gain. And only the change in the liability share is added, because the beginning basis already includes the $10,000 she had at January 1. That is why the answer is $45,000. See [The BASE mnemonic](/reg/taxation-of-entities/general-partnership#the-base-mnemonic).",
       "followups": [
         "Does the order of the BASE adjustments matter?",
         "Do recourse and nonrecourse debts both count in basis?",
         "How does this differ from an S corporation shareholder's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00704.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00704.mcq-explain-choices": 1,
-    "MCQ-REG-00704.mcq-concept": 2,
+    "MCQ-REG-00704.mcq-concept": 3,
     "MCQ-REG-00704.mcq-steps": 1
   }
 }

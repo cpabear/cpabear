@@ -3,33 +3,33 @@
   "hash": "1a7d7d60271c",
   "answers": [
     {
-      "id": "MCQ-ISC-00020.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00020.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a file server. It provides central storage for documents, such as Bear's workpapers and report drafts, and controls who may open them.\n\n**An application server.** An application server runs business applications, such as ERP software. The shared folders hold saved documents, not a running application.\n\n**A database server.** A database server stores the data that applications use. That fits Bear's other computer, which keeps the ledger balances.\n\n**A web server.** A web server delivers web pages and web applications to users. Nothing here involves web pages.\n\n**A file server.** This is the answer. Its job is storing documents, and the chapter's example is financial reports and workpapers.",
+      "text": "The answer is a file server. Bear's shared folders hold documents (workpapers, spreadsheets, and report drafts) on a central computer that controls who may open each folder, and central storage for documents is a file server's job.\n\n**An application server.** An application server runs business applications such as ERP or CRM software, for example processing journal entries in the accounting module. The shared folders hold documents people save and open, not a running application.\n\n**A database server.** A database server stores and manages the data that applications use. That describes Bear's other computer, which holds the general ledger application's balances. The shared folders hold documents that people work on, not the data an application reads and writes.\n\n**A web server.** A web server delivers web pages and web applications to users, such as a customer ordering portal. Nothing in the facts involves web pages.\n\n**A file server.** This is the answer. A file server provides central storage for documents, and the chapter's own example is financial reports and workpapers, the very things Bear's accountants save. Access is controlled folder by folder.\n\nThe general ledger computer is there to make the database server tempting, since both computers hold accounting information. What separates them is what they hold: documents go on the file server, and an application's data goes on the database server.",
       "followups": [
         "What controls protect a file server's shared folders?",
         "What would a mail server hold for Bear?",
         "Could one physical machine host several of these servers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00020.mcq-concept.v2",
+      "id": "MCQ-ISC-00020.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A server is a computer, or a program, that provides data or services over a network, and it is named for its job.\n\n| Server type | Purpose | Example |\n|---|---|---|\n| Application server | Runs business applications such as ERP or CRM software | Processes journal entries in the accounting module |\n| Database server | Stores and manages the data that applications use | Holds the general ledger database |\n| Web server | Delivers web pages and web applications to users | Hosts the customer-facing ordering portal |\n| File server | Provides central storage for documents | Stores financial reports and workpapers |\n| Mail server | Sends, receives, and stores email | Handles company email |\n\nAsk what is stored or served. Documents go on a file server. The data an application uses, such as ledger balances, goes on a database server. See [Servers](/isc/information-systems/it-infrastructure#servers).",
+      "text": "This question tests the main types of servers and the job each one does.\n\nA server is a computer, or a program, that provides data or services to other computers over a network. Servers are usually named for the service they provide:\n\n| Server type | Purpose | Example |\n|---|---|---|\n| Application server | Runs business applications such as ERP or CRM software | Processes journal entries in the accounting module |\n| Database server | Stores and manages the data that applications use | Holds the general ledger database |\n| Web server | Delivers web pages and web applications to users | Hosts the customer-facing ordering portal |\n| File server | Provides central storage for documents | Stores financial reports and workpapers |\n| Mail server | Sends, receives, and stores email | Handles company email |\n\nThe way to work a question like this one is to identify what is stored or served, then find its row. Bear's accountants save workpapers, spreadsheets, and drafts of financial reports as documents in shared folders, and the computer controls who may open each folder. That is central storage for documents, nearly word for word the file server's row. The general ledger application's balances are a different kind of information, the data an application uses, so they sit on a database server.\n\nThe distinction matters for controls, because each server holds different information and needs access controls suited to it: folder permissions on the file server, and restricted, logged access to the database that holds the ledger. See [Servers](/isc/information-systems/it-infrastructure#servers).",
       "followups": [
         "Why do auditors care who can reach the database server?",
         "What does a web server do for Bear's customers?",
         "Is the DBMS on the database server middleware?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00020.mcq-explain-choices": 2,
-    "MCQ-ISC-00020.mcq-concept": 2,
+    "MCQ-ISC-00020.mcq-explain-choices": 3,
+    "MCQ-ISC-00020.mcq-concept": 3,
     "MCQ-ISC-00020.mcq-remember": 1
   }
 }

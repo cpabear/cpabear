@@ -3,33 +3,33 @@
   "hash": "1d557dda7e3b",
   "answers": [
     {
-      "id": "MCQ-AUD-00110.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00110.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to make no reference to the original audit engagement. After a justified change, the new report does not mention the original engagement, its procedures, or any scope limitation that led to the change.\n\n**Make no reference to the original audit engagement.** This is the answer. The review report is simply a review report.\n\n**Describe the audit procedures performed before the change.** Users might read more assurance into the review than it gives.\n\n**State that the audit was not completed at Panda's request.** The report does not mention that the engagement changed. The new written terms record that.\n\n**Refer to the audit only if a scope limitation caused the change.** The reason for the change does not matter. Even a scope limitation is not mentioned.",
+      "text": "The answer is to make no reference to the original audit engagement. When the auditor agrees to a justified change, the report for the new engagement does not mention the original engagement, any procedures performed under it, or any scope limitation that led to the change.\n\n**Make no reference to the original audit engagement.** This is the answer. Panda's bank now accepts reviewed statements, the firm agreed the change is justified, and the review report is simply a review report. The change itself is recorded in the new terms agreed in writing, not in the report.\n\n**Describe the audit procedures performed before the change.** Describing audit procedures in a review report could lead users to read more assurance into it than a review provides. The report does not mention procedures performed under the original engagement.\n\n**State that the audit was not completed at Panda's request.** The report does not mention the original engagement at all, including the fact that it was changed. The written agreement on the new terms is where the change is documented.\n\n**Refer to the audit only if a scope limitation caused the change.** The rule does not depend on why the engagement changed. Even when a scope limitation led to the change, the report for the new engagement does not mention it.\n\nThe clean results of the confirmations and the inventory observation are there to tempt. However good they were, they are audit procedures, and the review report leaves them out.",
       "followups": [
         "What makes a change from audit to review justified?",
         "Which standards govern the review after the change?",
         "When may the new report list earlier procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00110.mcq-concept.v2",
+      "id": "MCQ-AUD-00110.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A report should describe only the engagement actually completed. Mentioning audit work in a review report could suggest more assurance than a review gives.\n\nAfter a justified change, the auditor and management agree on the new terms in writing. The new report does **not** mention:\n\n- the original engagement;\n- any procedures performed under it; or\n- any scope limitation that led to the change.\n\nThe one exception is a change to agreed-upon procedures, where the report lists the procedures performed.\n\nPanda's change is to a review, so the report says nothing about the audit, despite its clean results.\n\nSee [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
+      "text": "This question tests what the report says after an audit is changed, with reasonable justification, to a lower level of service.\n\nThe idea in plain English: a report should describe the engagement that was actually completed, and nothing else. Once Panda's audit becomes a review, the work required and the report issued are those of a review. Mentioning the audit, even favorably, would muddy that: a reader seeing confirmations and inventory observation in a review report might think the statements had more assurance than a review gives.\n\nThe rule has three parts. After a justified change, the auditor and management agree on the new terms in writing, and the report for the new engagement does **not** mention:\n\n- the original engagement;\n- any procedures performed under it; or\n- any scope limitation that led to the change.\n\nThe rule holds whatever the reason for the change and however the earlier work turned out. Its one exception is a change to an agreed-upon procedures engagement, where the report lists the procedures performed because that is what such a report is.\n\nPanda's change is justified, because its only outside user now accepts reviewed statements, and the firm performs the review under the SSARSs. Its review report makes no reference to the original audit engagement. See [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
       "followups": [
-        "Why might mentioning audit work mislead a review report's users?",
         "How does the agreed-upon procedures exception work?",
-        "What if the change had been unjustified?"
+        "What if the change had been unjustified?",
+        "What must the firm consider before agreeing to Panda's request?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00110.mcq-explain-choices": 2,
-    "MCQ-AUD-00110.mcq-concept": 2,
+    "MCQ-AUD-00110.mcq-explain-choices": 3,
+    "MCQ-AUD-00110.mcq-concept": 4,
     "MCQ-AUD-00110.mcq-remember": 1
   }
 }

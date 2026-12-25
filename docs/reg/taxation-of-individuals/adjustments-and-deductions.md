@@ -78,7 +78,7 @@ Gwen is an eligible educator, so she deducts \$350 as an adjustment to income, a
 
 ## Student Loan Interest {/* #student-loan-interest */}
 
-A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range. It is not available to a taxpayer who files MFS or who can be claimed as someone else's dependent.
+A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range. It is not available to a taxpayer who files MFS or who is claimed as someone else's dependent.
 
 > **Example:** Marcus pays \$3,200 of interest on his federal student loans. His MAGI is below the phase-out range, so he deducts the \$2,500 maximum.
 
@@ -95,7 +95,7 @@ Marcus and Jill are married and file separate returns for 2026. Marcus pays \$3,
 - \$3,000
   > This deducts all of the interest. The deduction is capped at \$2,500, and in any case Marcus cannot claim it on a separate return.
 
-The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI (modified AGI, adjusted gross income with certain excluded foreign income added back), but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who can be claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
+The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI (modified AGI, adjusted gross income with certain excluded foreign income added back), but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who is claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
 
 </MultipleChoice>
 
@@ -983,9 +983,23 @@ Section 199A lets owners of sole proprietorships, partnerships, S corporations, 
 
 > **Example 2 (taxable income limit):** Cub Records, a sole proprietorship, produces \$200,000 of QBI, but its owner's taxable income before the deduction is only \$180,000. The deduction is the lesser of \$40,000 or \$36,000, so **\$36,000**.
 
-> **Example 3 (above the range):** In 2026, Alex and Jordan file jointly with taxable income of \$700,000, above the \$553,500 top of the joint phase-in range. Their manufacturing business (not an SSTB) has QBI of \$400,000, W-2 wages of \$60,000, and UBIA of \$2,000,000. The tentative deduction is 20% × \$400,000 = \$80,000. The wage and property limit is the greater of 50% × \$60,000 = \$30,000 or (25% × \$60,000) + (2.5% × \$2,000,000) = \$65,000. Their deduction is **\$65,000**, well under 20% of taxable income (\$140,000). If the business were an accounting practice, an SSTB, the deduction would be zero.
+> **Example 3 (above the range):** In 2026, Alex and Jordan file jointly with taxable income of \$700,000, above the \$553,500 top of the joint phase-in range. Their manufacturing business (not an SSTB) has QBI of \$400,000, W-2 wages of \$60,000, and UBIA of \$2,000,000.
+>
+> 1. **Tentative deduction:** 20% × \$400,000 = \$80,000
+> 2. **Limit on wages alone:** 50% × \$60,000 = \$30,000
+> 3. **Limit on wages and property:** (25% × \$60,000) + (2.5% × \$2,000,000) = \$65,000
+> 4. **Deduction:** the greater of the two limits, **\$65,000**, since it is below the tentative \$80,000. It is also well under 20% of taxable income (\$140,000)
+>
+> If the business were an accounting practice, an SSTB, the deduction would be zero.
 
-> **Example 4 (inside the range):** In 2026, Ursa, who files single, has taxable income of \$231,750 before the QBI deduction. That is \$30,000 into the \$75,000 single phase-in range, or 40% of the way through. Her furniture business, Bear Woodworks (not an SSTB), has QBI of \$150,000, W-2 wages of \$40,000, and no qualified property. Twenty percent of QBI is \$30,000, and the wage limit is 50% × \$40,000 = \$20,000, a shortfall of \$10,000. Only 40% of the shortfall applies, so the deduction is \$30,000 - (40% × \$10,000) = **\$26,000**, well under 20% of taxable income (\$46,350). If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000), and the same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
+> **Example 4 (inside the range):** In 2026, Ursa, who files single, has taxable income of \$231,750 before the QBI deduction. That is \$30,000 into the \$75,000 single phase-in range, or 40% of the way through. Her furniture business, Bear Woodworks (not an SSTB), has QBI of \$150,000, W-2 wages of \$40,000, and no qualified property.
+>
+> 1. **Tentative deduction:** 20% × \$150,000 = \$30,000
+> 2. **Wage limit:** 50% × \$40,000 = \$20,000, a shortfall of \$10,000
+> 3. **Part of the shortfall that applies:** 40% × \$10,000 = \$4,000
+> 4. **Deduction:** \$30,000 - \$4,000 = **\$26,000**, well under 20% of taxable income (\$46,350)
+>
+> If the business were an SSTB, only the remaining 60% of its QBI and wages would count (\$90,000 and \$24,000). The same steps would give \$18,000 - 40% × (\$18,000 - \$12,000) = **\$15,600**.
 
 :::tip[CPA Exam Strategy]
 

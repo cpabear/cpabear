@@ -3,33 +3,33 @@
   "hash": "6925cfe08e57",
   "answers": [
     {
-      "id": "MCQ-AUD-00837.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00837.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reviewing debt agreements for covenant violations. Such review goes straight to whether Panda can meet its obligations.\n\n**Observing the year-end physical count of inventory.** This tests existence and condition of inventory, not ability to pay debts.\n\n**Testing controls over the approval of cash disbursements.** A well-controlled company can still be running out of cash.\n\n**Vouching recorded equipment additions to vendor invoices.** This tests existence and cost of equipment, not ability to continue.\n\n**Reviewing debt agreements for covenant violations.** This is the answer. These agreements show defaults, violations, and near-term maturities, and a violation can let the lender demand early repayment.",
+      "text": "The answer is reviewing debt agreements for covenant violations. Going concern problems usually surface through procedures the auditor performs for other purposes, and the review of debt agreements goes straight to whether Panda can meet its obligations as they come due.\n\n**Observing the year-end physical count of inventory.** Observing the count gives evidence about the existence and condition of inventory. It is a test of a specific balance, not of whether Panda can pay its debts.\n\n**Testing controls over the approval of cash disbursements.** Tests of controls address whether disbursements are properly authorized. A well-controlled company can still be running out of cash, so this test says little about financial difficulty.\n\n**Vouching recorded equipment additions to vendor invoices.** Vouching additions tests the existence and cost of equipment. Like the other two, it addresses a specific assertion, not Panda's ability to continue.\n\n**Reviewing debt agreements for covenant violations.** This is the answer. Debt agreements reveal defaults, covenant violations, and maturities within the coming year, which are among the most common signs of going concern problems. A covenant violation can also let the lender demand repayment early, turning a long-term loan into an immediate one.\n\nThe other procedures that tend to bring going concern problems to light are analytical procedures (recurring losses, falling margins, weak liquidity ratios), the review of subsequent events, reading minutes, inquiries of the entity's lawyers, and confirming financial support arrangements.",
       "followups": [
         "Which analytical results point to going concern problems?",
         "How does a subsequent events review help here?",
         "Does finding a covenant violation mean substantial doubt exists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00837.mcq-concept.v2",
+      "id": "MCQ-AUD-00837.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The auditor rarely runs a separate search for going concern trouble. Under AS 2415, an issuer's auditor relies on procedures performed for other objectives. Under AU-C 570, a nonissuer's auditor considers going concern in risk assessment and stays alert. Signs surface through:\n\n- analytical procedures showing losses or weak liquidity\n- review of subsequent events\n- review of debt agreements for defaults, covenant violations, and maturities within the coming year\n- reading minutes\n- inquiry of the entity's lawyers\n- confirmation of financial support arrangements\n\nThese look at obligations, cash, and threats to them. Procedures aimed at one account's assertions rarely do, so only the debt agreement review fits.\n\nSee [Procedures That Surface Going Concern Problems](/aud/completing-the-audit-and-reporting/going-concern#procedures-that-surface-going-concern-problems).",
+      "text": "This question tests which audit procedures tend to reveal going concern problems.\n\nThe auditor rarely runs a separate search for going concern trouble. Under AS 2415, an issuer's auditor bases the evaluation on procedures performed for other objectives, and a nonissuer's auditor under AU-C 570 considers going concern during risk assessment and stays alert throughout the audit. Either way, the signs usually show up in work the auditor is already doing:\n\n- **Analytical procedures** that reveal recurring losses, falling margins, or deteriorating liquidity ratios\n- **Review of subsequent events**, such as a lost customer or a missed payment after year-end\n- **Review of debt agreements** for defaults, covenant violations, and maturities within the coming year\n- **Reading minutes** of the board and its committees\n- **Inquiry of the entity's lawyers** about litigation that could produce a judgment the entity cannot pay\n- **Confirmation** of arrangements with related or third parties to provide or maintain financial support\n\nWhat these share is that they look at the entity's obligations, its cash, and the threats to both. Procedures aimed at a single assertion about one account, such as observing a count, testing a control over disbursements, or vouching equipment additions, rarely do.\n\nOf the four choices, only reviewing debt agreements for covenant violations is on the list, so it is the procedure most likely to bring Panda's going concern problems to light. See [Procedures That Surface Going Concern Problems](/aud/completing-the-audit-and-reporting/going-concern#procedures-that-surface-going-concern-problems).",
       "followups": [
         "What does the auditor do once conditions are found?",
         "Why confirm financial support arrangements?",
         "Which conditions most often raise substantial doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00837.mcq-explain-choices": 2,
-    "MCQ-AUD-00837.mcq-concept": 2,
+    "MCQ-AUD-00837.mcq-explain-choices": 3,
+    "MCQ-AUD-00837.mcq-concept": 3,
     "MCQ-AUD-00837.mcq-remember": 1
   }
 }

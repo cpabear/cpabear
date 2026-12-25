@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00586.mcq-concept.v2",
+      "id": "MCQ-BAR-00586.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "In-process R&D from a business combination is an indefinite-lived intangible until completed or abandoned. It is tested at least annually, and sooner if events such as a competitor's breakthrough suggest impairment.\n\nThe test is one step: if carrying amount exceeds fair value, record the difference as a loss. There is no recoverability test with undiscounted cash flows, as ASC 360 has for finite-lived assets. The loss is never reversed.\n\nSpending to continue the project is R&D expense, so the asset stays at $1,000,000 before the test. See [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
+      "text": "This question tests two rules for in-process R&D while the project is still under way: how it is tested for impairment, and what happens to the buyer's later spending.\n\n**Impairment.** In-process R&D recognized in a business combination is an indefinite-lived intangible asset until the project is completed or abandoned. Like other indefinite-lived intangibles, it is tested at least annually, and sooner if events such as a competitor's breakthrough suggest it may be impaired. The test is one step: if the carrying amount exceeds fair value, recognize a loss for the difference. There is no recoverability step using undiscounted cash flows, as there is for finite-lived assets under ASC 360. The written-down amount becomes the new basis, and the loss is never reversed.\n\n**Later spending.** Recognizing the acquired project as an asset does not change the accounting for the buyer's own effort. Costs to continue or complete the project are R&D expense as incurred.\n\nFor Grizzly, the $250,000 spent in Year 2 is R&D expense, so the carrying amount stays $1,000,000. The competitor's launch is a triggering event, and the test compares $1,000,000 with the $600,000 fair value:\n\n```journal\nDec 31, Year 2\nDr. Impairment Loss (IPR&D)[lo] 400,000\nCr. In-Process R&D[a] 400,000\n```\n\nThe $1,400,000 of undiscounted cash flows plays no part. See [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
       "followups": [
         "What happens to the $600,000 when the project is completed?",
         "Could a failed clinical trial also trigger a test?",
         "What is Grizzly's total Year 2 expense from the project?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-BAR-00586.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00586.mcq-explain-choices": 1,
-    "MCQ-BAR-00586.mcq-concept": 2,
+    "MCQ-BAR-00586.mcq-concept": 3,
     "MCQ-BAR-00586.mcq-steps": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "8036931b4a02",
   "answers": [
     {
-      "id": "MCQ-ISC-00843.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00843.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 4. A gap is a number in the series that appears on no invoice. The series holds 200 documents, and the invoices cover 196 of them.\n\n**2.** This nets the duplicate the wrong way: 200 - 197 = 3, then 3 - 1 = 2. The repeated invoice covers no new document, so it adds a gap instead of removing one.\n\n**3.** This is 200 documents less 197 invoices. It overlooks that two invoices cite 8455, so only 196 different documents are covered.\n\n**4.** This is the answer. The series has 8600 - 8401 + 1 = 200 documents. The invoices cite 197 - 1 = 196 different ones, so the gaps are 200 - 196 = 4. Each could be a shipment never billed.\n\n**5.** This counts the duplicate as a gap. The check reports 5 exceptions, but only 4 are gaps. The other is a duplicate, possibly a shipment billed twice.",
+      "text": "The answer is 4. A sequence check lists every number missing from a series and every number that appears more than once, and it reports gaps and duplicates separately.\n\n**2.** This adjusts for the duplicate in the wrong direction: 200 - 197 = 3, then 3 - 1 = 2. The second invoice for shipping document 8455 bills no new shipment, so the invoices cover one fewer different document, which leaves one more number unbilled, not one fewer.\n\n**3.** This subtracts the 197 invoices from the 200 documents issued and stops. It treats each invoice as billing a different shipment, but two invoices cite 8455, so the invoices cover only 196 different documents.\n\n**4.** This is the answer. The series runs from 8401 through 8600, which is 8600 - 8401 + 1 = 200 documents. The 197 invoices cite 197 - 1 = 196 different documents, because 8455 appears twice. That leaves 200 - 196 = 4 numbers with no invoice, and each gap could be a shipment that was never billed.\n\n**5.** This adds the duplicate to the 4 gaps. The sequence check reports 5 exceptions in all, but only 4 of them are gaps; the fifth is a duplicate, which could be a shipment billed twice.\n\n| Item | Count |\n|---|---|\n| Documents issued (8401 through 8600) | 200 |\n| Different documents on invoices (197 - 1) | 196 |\n| Gaps | 4 |\n| Duplicates | 1 |",
       "followups": [
         "What should Panda do with each gap the check reports?",
         "How does a run-to-run total differ from a sequence check?",
         "Why might a gap in check numbers be a concern?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00843.mcq-concept.v2",
+      "id": "MCQ-ISC-00843.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sequence check is a processing control. It confirms that a series of prenumbered documents or system-assigned numbers has no gaps and no duplicates, and it reports the two separately.\n\nA gap in shipping document numbers may be a shipment that was never billed. A duplicate may be a shipment billed twice. The check helps only if someone investigates each one.\n\nTo count gaps, subtract the number of **different** documents that appear from the number in the series. A duplicate invoice uses up an invoice without covering a new number, which is why Panda has more gaps than a simple subtraction of invoices suggests.\n\nSee [Run-to-Run Totals and Sequence Checks](/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks).",
+      "text": "The question tests the sequence check, a processing control. A sequence check confirms that records are in order and that a series of prenumbered documents or system-assigned numbers has no gaps and no duplicates. Each kind of exception has a meaning: a gap in shipping document numbers may be a shipment that was never billed, and a duplicate may be a shipment billed twice. The check works only if someone investigates every gap and duplicate it reports.\n\nTo count gaps, compare the number of documents in the series with the number of different documents that appear. Panda's shipping system issued documents 8401 through 8600, which is 8600 - 8401 + 1 = 200 documents. The week's 197 invoices each cite one document, but 8455 appears on two of them, so they cover 196 different documents. The check reports 200 - 196 = 4 gaps and 1 duplicate.\n\nThe trap is to subtract invoices from documents (200 - 197 = 3) without noticing that a duplicate uses up an invoice without covering a new number. Panda's staff should trace each of the four missing documents to its shipment and bill it if it was never billed, and check whether shipment 8455 was billed twice.\n\nSee [Run-to-Run Totals and Sequence Checks](/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks).",
       "followups": [
         "How does a run-to-run total detect lost payroll records?",
         "Can a duplicate check replace a sequence check?",
         "Why must someone investigate every gap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00843.mcq-steps.v1",
+      "id": "MCQ-ISC-00843.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the series.** Documents 8401 through 8600 were issued: 8600 - 8401 + 1 = 200. Add the 1, since both ends count.\n2. **Count the different documents billed.** There are 197 invoices, but 8455 appears on two, so they cite 197 - 1 = 196 different documents.\n3. **Find the gaps.** 200 - 196 = 4 numbers appear on no invoice.\n4. **Report the duplicate separately.** Shipping document 8455 is 1 duplicate, not a gap.\n\nThe sequence check reports 4 gaps. On the exam, count the different numbers before subtracting, and keep gaps and duplicates apart.",
+      "text": "1. **Numbers issued.** A sequence check expects one invoice for every shipping document in the series. Both end numbers count, so add 1: 8600 - 8401 + 1 = 200.\n2. **Numbers billed.** A gap is a number that appears on no invoice, so count different numbers, not invoices. Document 8455 appears on two of the 197 invoices, and the second adds nothing new: 197 - 1 = 196.\n3. **Gaps.** 200 - 196 = **4**. Each may be a shipment that was never billed.\n4. **The duplicate.** The check reports 8455 too, but as a duplicate, since that shipment may have been billed twice.\n5. **What stays out.** The average of 40 documents a day plays no part, because the range already gives the count.\n\nThe most common slip is to subtract the invoices themselves, 200 - 197 = 3, which lets the second invoice for 8455 hide one missing number. Another is to add the duplicate to the gaps, which gives 5.",
       "followups": [
         "What if 8455 appeared on three invoices?",
         "How many exceptions should Panda investigate in total?",
         "What might a gap in check numbers mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00843.mcq-explain-choices": 2,
-    "MCQ-ISC-00843.mcq-concept": 2,
-    "MCQ-ISC-00843.mcq-steps": 1
+    "MCQ-ISC-00843.mcq-explain-choices": 3,
+    "MCQ-ISC-00843.mcq-concept": 3,
+    "MCQ-ISC-00843.mcq-steps": 2
   }
 }

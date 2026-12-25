@@ -3,33 +3,33 @@
   "hash": "af38c402e1c3",
   "answers": [
     {
-      "id": "MCQ-REG-00129.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00129.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear moved onto the lot with Polar's consent and paved it. Under part performance, most courts enforce an oral land contract if the buyer, with consent and in reliance, took possession and paid part of the price or made substantial improvements.\n\n**Bear paid Polar a $20,000 deposit, which Polar has kept.** Payment alone is usually not enough, because a court can simply order a refund.\n\n**Bear paid an architect $15,000 to design a building for the lot.** This was spent off the land, so it does not show a contract exists.\n\n**Bear moved onto the lot with Polar's consent and paved it.** This is the answer. Possession plus a substantial improvement points to a land contract. The usual remedy is specific performance.\n\n**Bear has two witnesses who heard Polar agree to the price.** This mistakes proof of the talk for a writing. However many witnesses testify, the statute requires a signed writing.",
+      "text": "The answer is that Bear moved onto the lot with Polar's consent and paved it. A contract to sell land falls within the Statute of Frauds, but under the part performance exception, most courts enforce an oral land contract when the buyer, relying on it and with the seller's consent, has taken possession and either paid part of the price or made substantial improvements.\n\n**Bear paid Polar a $20,000 deposit, which Polar has kept.** Paying part of the price alone is usually not enough. A court can protect Bear simply by ordering the $20,000 refunded, so it has no need to enforce the oral contract.\n\n**Bear paid an architect $15,000 to design a building for the lot.** This money was spent off the land, on a third party. A buyer might hire an architect before it has any deal at all, so the payment does not show that a contract for the land exists. Part performance looks to the buyer's acts on the land itself.\n\n**Bear moved onto the lot with Polar's consent and paved it.** This is the answer. Taking possession with the seller's consent, plus a substantial improvement, is conduct that can be explained only by a contract to buy the land. A court that enforces the contract usually orders specific performance, so Bear gets the lot.\n\n**Bear has two witnesses who heard Polar agree to the price.** The Statute of Frauds requires a writing signed by the party against whom enforcement is sought. Testimony that an oral agreement was made, however many witnesses give it, is not a writing.",
       "followups": [
         "What if Bear had moved in but made no improvements?",
         "Would paying the full price be enough without possession?",
         "What other exception excuses a missing writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00129.mcq-concept.v2",
+      "id": "MCQ-REG-00129.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A land contract normally needs a writing signed by the party against whom it is enforced. But sometimes the buyer's conduct proves the contract as well as a writing would.\n\nUnder **part performance**, most courts enforce an oral land contract if the buyer, relying on it and with the seller's consent, has taken possession and either:\n\n- paid part of the price, or\n- made substantial improvements.\n\nPayment alone is usually not enough, since the seller can refund it. Moving onto the lot and paving it shows both possession and improvement. A deposit, an architect's fee, or witnesses do not.\n\nSee [Exceptions to the Writing Requirement](/reg/business-law/contracts#exceptions-to-the-writing-requirement).",
+      "text": "This question tests the part performance exception to the Statute of Frauds.\n\nA contract to sell land normally must be evidenced by a writing signed by the party against whom enforcement is sought. But sometimes the buyer's own conduct proves the contract as well as a writing would. If the seller lets the buyer move onto the land and improve it, that conduct makes sense only if there is a contract.\n\nThe rule, as most courts apply it: an oral land contract is enforceable when the buyer, relying on the agreement and with the seller's consent, has taken possession of the land and either:\n\n- paid part of the price, or\n- made substantial improvements.\n\nPaying part of the price alone is usually not enough, because the seller can simply refund it.\n\n| Bear's act | Possession? | Payment or improvement? | Enough? |\n|---|---|---|---|\n| $20,000 deposit | No | Payment | No; a refund cures it |\n| $15,000 to an architect | No | Spending off the land | No |\n| Moving onto the lot and paving it | Yes | Improvement | Yes |\n| Two witnesses | No | Neither | No; testimony is not a writing |\n\nOnly moving in and paving meets the test, and a court would usually order specific performance, giving Bear the lot. See [Exceptions to the Writing Requirement](/reg/business-law/contracts#exceptions-to-the-writing-requirement).",
       "followups": [
         "What if Bear had moved in without Polar's consent?",
         "Why do courts order specific performance for land?",
         "What does \"explained only by the contract\" mean here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00129.mcq-explain-choices": 2,
-    "MCQ-REG-00129.mcq-concept": 2,
+    "MCQ-REG-00129.mcq-explain-choices": 3,
+    "MCQ-REG-00129.mcq-concept": 3,
     "MCQ-REG-00129.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00587.mcq-concept.v2",
+      "id": "MCQ-BAR-00587.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A business combination brings in every identifiable asset at fair value, including an unfinished project, even with no alternative future use.\n\n| Stage | Treatment |\n|---|---|\n| At acquisition | Intangible at fair value, indefinite-lived |\n| Under way | Not amortized; tested for impairment at least annually; buyer's later costs are R&D expense |\n| Completed | Finite-lived; amortized |\n| Abandoned | Written off |\n\nPanda finished on the last day of Year 1, so the asset is still $750,000. See [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
+      "text": "This question tests the life cycle of in-process R&D acquired in a business combination.\n\nThe idea: a business combination brings in every identifiable asset of the acquired company at fair value, including an unfinished research project, whether or not it could be used elsewhere. While the project is under way, its life is unknown, so it is not amortized. Once it is finished, the resulting technology has a useful life, and amortization begins.\n\nThe rule, stage by stage:\n\n| Stage | Treatment |\n|---|---|\n| At acquisition | Intangible asset at fair value, indefinite-lived, whether or not it has an alternative future use |\n| While under way | Not amortized; tested for impairment at least annually; the buyer's costs to continue or complete it are R&D expense |\n| On completion | Finite-lived; amortized over its useful life |\n| On abandonment | Carrying amount written off |\n\nFor Panda:\n\n- At acquisition, January 1, Year 1: $750,000 asset, even with no alternative future use.\n- During Year 1: the $200,000 spent to finish is R&D expense; no amortization.\n- On completion, December 31, Year 1: the asset becomes finite-lived, still at $750,000, and amortization of $750,000 ÷ 5 = $150,000 a year starts in Year 2.\n\nSo the carrying amount at December 31, Year 1, is $750,000. See [Impairment Testing and Costs to Complete](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#impairment-testing-and-costs-to-complete).",
       "followups": [
         "Why isn't in-process R&D amortized before completion?",
         "What if Panda had bought only the project, not the company?",
         "What entry records Year 2 amortization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00587.mcq-steps.v2",
+      "id": "MCQ-BAR-00587.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Capitalize at fair value.** The project is recorded at $750,000.\n2. **Expense the $200,000** spent to complete it.\n3. **Start amortization at completion.** Completion on December 31 leaves none in Year 1; $750,000 ÷ 5 = $150,000 a year starts in Year 2.\n4. **Carrying amount:** **$750,000**.",
+      "text": "1. **Classify the acquisition.** The project came in a business combination, so it is capitalized at its $750,000 fair value. Its lack of an alternative future use does not matter.\n2. **Treat it as indefinite-lived while under way.** No amortization during Year 1.\n3. **Expense the completion costs.** The $200,000 Panda spent to finish the project is R&D expense, not part of the asset.\n4. **Start amortization at completion.** The project was completed on December 31, Year 1, so amortization of $750,000 ÷ 5 = $150,000 a year starts in Year 2. Year 1 has none.\n5. **Carrying amount at December 31, Year 1.** $750,000.\n\nThe answer is $750,000.\n\nOn the exam, watch for a completion date on the last day of the year. It turns the asset finite-lived without leaving any time to amortize it in that year.",
       "followups": [
         "What if the technology had a 10-year useful life?",
         "What would Panda report if it abandoned the project instead?",
         "How much R&D expense does Panda report for Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00587.mcq-explain-choices": 1,
-    "MCQ-BAR-00587.mcq-concept": 2,
-    "MCQ-BAR-00587.mcq-steps": 2
+    "MCQ-BAR-00587.mcq-concept": 3,
+    "MCQ-BAR-00587.mcq-steps": 3
   }
 }

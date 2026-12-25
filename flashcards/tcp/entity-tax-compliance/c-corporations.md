@@ -230,7 +230,7 @@ Who is taxed, and on what?
 
 ???
 
-**Everyone.** Morgan has ordinary income equal to the stock's FMV. Services are not property, so Morgan's shares do not count toward control. The property transferors hold only 75%, short of 80%, so Section 351 fails and they recognize their entire realized gains or losses.
+**Everyone.** Morgan has ordinary income equal to the stock's FMV. Services are not property, so Morgan's shares do not count toward control. The property transferors hold only 75%, short of 80%, so Section 351 fails and they recognize their entire realized gains.
 
 ## transfer-to-existing-corporation
 title: Adding property to an existing corporation

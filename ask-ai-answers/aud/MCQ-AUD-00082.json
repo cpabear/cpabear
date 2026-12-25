@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00082.mcq-concept.v2",
+      "id": "MCQ-AUD-00082.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "AU-C 200 sets how much weight guidance carries: SASs must be complied with, interpretive publications considered, and everything else is an other auditing publication.\n\nOther publications, such as Audit Risk Alerts, journal articles, textbooks, audit programs, and checklists, have no authoritative status. They may help the auditor understand and apply GAAS, but first the auditor judges whether they are relevant and appropriate. They never replace a GAAS requirement.\n\nThe payroll article is one of these, so the senior's approach may be used if relevant and appropriate.\n\nSee [Interpretive Publications and Other Auditing Publications](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#interpretive-publications-and-other-auditing-publications).",
+      "text": "This question tests where a journal article sits among the sources of auditing guidance. An auditor of a nonissuer reads far more than the SASs, and AU-C 200 tells it how much weight each source carries: the SASs must be complied with, interpretive publications should be considered, and everything else is an other auditing publication.\n\nOther auditing publications have no authoritative status. They include other AICPA auditing publications, such as Audit Risk Alerts, articles in professional journals, continuing education materials, textbooks, audit programs, and checklists. They may help the auditor understand and apply GAAS, but before using their guidance the auditor judges whether it is relevant and appropriate to the audit. Using one never replaces a GAAS requirement: the audit must still meet every relevant one.\n\nThe chapter's example has the same shape. A staff member auditing Polar Inc. finds a magazine article describing a quicker way to test contract revenue, and the team uses the approach only if it judges the approach relevant and appropriate to Polar's audit.\n\nFor Grizzly, the senior's journal article is an other auditing publication. It is not a standard, and it is not on the list of interpretive publications. The firm may use its analytical approach to payroll expense once it judges the approach relevant and appropriate, so the answer is to treat it as nonauthoritative guidance, used if relevant and appropriate. See [Interpretive Publications and Other Auditing Publications](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#interpretive-publications-and-other-auditing-publications).",
       "followups": [
         "What must the firm document if it skips interpretive guidance?",
         "Is an AICPA Audit Risk Alert authoritative?",
         "What makes guidance relevant and appropriate to an audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-00082.mcq-explain-choices": 1,
-    "MCQ-AUD-00082.mcq-concept": 2,
+    "MCQ-AUD-00082.mcq-concept": 3,
     "MCQ-AUD-00082.mcq-remember": 1
   }
 }

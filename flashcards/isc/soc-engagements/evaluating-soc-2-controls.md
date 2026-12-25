@@ -167,7 +167,7 @@ Late access removals caused no harm: criterion met?
 
 ???
 
-**No.** Whether harm occurred is not the test. The service auditor weighs the deviation rate against the tolerable rate, along with factors such as privileged access, how long the failure lasted, intent, and whether a commitment failed.
+**Not for that reason.** Whether harm occurred is not the test. The service auditor weighs the deviation rate against the tolerable rate, along with factors such as privileged access, how long the failure lasted, intent, and whether a commitment failed.
 
 ## deviation-outside-the-sample
 title: Deviations outside the sample

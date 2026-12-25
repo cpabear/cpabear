@@ -3,33 +3,33 @@
   "hash": "a611f9eb7c3e",
   "answers": [
     {
-      "id": "MCQ-ISC-00189.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00189.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the database refuses it, because a primary key can never be NULL. A vendor with no TIN yet would have no key value.\n\n**Refuse it, because a primary key can never be NULL.** This is the answer. Clerks may then type placeholder TINs to get past the rule.\n\n**Assign it a temporary TIN until the Form W-9 arrives.** A database fills only fields built for that, such as a system-assigned key or a default. A TIN must be entered.\n\n**Accept it with a NULL TIN and flag it for follow-up.** A NULL key is never accepted, and databases do not flag rows.\n\n**Accept it, but treat its purchase orders as orphans.** The vendor cannot be saved at all, so its orders have nothing to point to.",
+      "text": "The answer is that the database refuses it, because a primary key can never be NULL. Entity integrity requires every record to have a key value, and a vendor whose TIN is not yet known has none.\n\n**Refuse it, because a primary key can never be NULL.** This is the answer. Entity integrity requires a primary key that is unique and never NULL. With TaxID as the key, a new vendor whose Form W-9 has not arrived cannot be saved at all, which pushes clerks toward typing placeholder TINs such as 00-0000000 to get past the rule. That turns missing data into wrong data.\n\n**Assign it a temporary TIN until the Form W-9 arrives.** A database supplies values only for fields designed to receive them, such as a system-assigned key or a field with a default. A natural key like a TIN has to be entered by someone.\n\n**Accept it with a NULL TIN and flag it for follow-up.** A primary key can never be NULL, so there is nothing to accept. And a database does not flag rows on its own; it saves them or refuses them.\n\n**Accept it, but treat its purchase orders as orphans.** An orphan is a child row whose foreign key matches no parent. Here the parent row, the vendor, cannot be saved, so its purchase orders have no vendor to point to and cannot be saved either.\n\nThe better design is a surrogate VendorID as the primary key, with the TIN declared `UNIQUE` and required before the vendor is approved for payment.",
       "followups": [
         "Why does a surrogate key avoid this problem?",
         "How would placeholder TINs show up in a data test?",
         "What other drawbacks do natural keys have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00189.mcq-concept.v2",
+      "id": "MCQ-ISC-00189.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "**Entity integrity** requires every primary key value to be unique and never NULL. A natural key such as a TIN can be missing when a record is created, which makes it a poor primary key. It can also change, and it may be confidential.\n\nSo a vendor without a Form W-9 could not be saved. Use a surrogate VendorID as the key instead, and declare the TIN `UNIQUE`, required before payment approval. Placeholder TINs typed to get past the rule would turn missing data into wrong data. See [Natural and Surrogate Keys](/isc/data-management/relational-databases#natural-and-surrogate-keys).",
+      "text": "This question joins two rules from the chapter: entity integrity, and why natural keys make poor primary keys.\n\n**Entity integrity:** every table has a primary key, and no primary key value is NULL or duplicated, so every record can be identified.\n\n**Natural and surrogate keys:** a natural key means something outside the system, such as a TIN; a surrogate key is a number the system assigns that means nothing except \"this record.\" The chapter gives three reasons natural keys make poor primary keys:\n\n1. They can change, and changing a primary key means changing every foreign key that points to it.\n2. They can be missing when the record is created, such as a new vendor whose Form W-9 has not arrived.\n3. Some are confidential, and a key is copied into every table that refers to the record.\n\nKodiak's plan runs into the second reason. Purchasing sets up vendors and issues purchase orders before the W-9 arrives. With TaxID as the primary key, the TIN is unknown, the key would be NULL, and entity integrity makes the database refuse the vendor. Clerks then type placeholders such as 00-0000000 to get past the rule.\n\nSo the database refuses the new vendor, because a primary key can never be NULL. A surrogate VendorID avoids this: every vendor can be saved at once, and the TIN, declared `UNIQUE`, is required before the vendor is approved for payment. See [Natural and Surrogate Keys](/isc/data-management/relational-databases#natural-and-surrogate-keys).",
       "followups": [
         "Does a UNIQUE TaxID accept vendors with no TIN?",
         "Why don't surrogate keys stop duplicate vendors?",
         "What harm does a placeholder TIN do later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00189.mcq-explain-choices": 2,
-    "MCQ-ISC-00189.mcq-concept": 2,
+    "MCQ-ISC-00189.mcq-explain-choices": 3,
+    "MCQ-ISC-00189.mcq-concept": 3,
     "MCQ-ISC-00189.mcq-remember": 1
   }
 }

@@ -6,37 +6,37 @@
       "hash": "ef7f5b38c4f4",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The partnership paid this partner in two ways: a share of the profit, and a fixed amount for work, much like a salary. The K-1 puts them in different boxes, and the person who prepared the draft copied only the first box.\n\nThe clue is a third box. It shows $150,000 of earnings from work, which is more than the $90,000 on the draft. Someone's figure has to be explained, and the $60,000 gap is the fixed pay. It is taxable income, and it also counts for the self-employed person's Social Security and Medicare tax.",
+          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The K-1 reports the same money in more than one place, and that lets a reviewer check one box against another. For a general partner, self-employment earnings are the share of ordinary business income plus guaranteed payments for services. So $150,000 - $90,000 = $60,000 of guaranteed payments should be sitting in their own boxes, and the preparer never entered them.\n\nA guaranteed payment is money the partnership owes the partner for work, whatever the profit is. It is not part of the $90,000, because the partnership deducted it before figuring ordinary business income.\n\nIt has three effects on the partner's return:\n\n- **Schedule E.** The $60,000 is ordinary income and is reported with the $90,000. Schedule E becomes $150,000.\n- **Schedule SE.** It is pay for services, so the base becomes $150,000 as well.\n- **Schedule 1 adjustments.** Self-employment tax rises, so the deduction for half of it rises too. AGI goes up by somewhat less than $60,000.\n\nCash distributions are not the missing amount. They have a separate box, they reduce basis, and they are not income.\n\nThe software usually flags only Schedule SE, because it can compare that line with the K-1. The exam trap is to correct the line in the message and stop there. The message points to a symptom. The cause is a box that was never entered, and it affects income first.",
           "followups": [
             "Which K-1 boxes hold guaranteed payments?",
-            "Are cash distributions part of the $150,000?",
-            "Would a limited partner's K-1 look the same?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Explain the gap.** $150,000 - $90,000 = **$60,000**, the guaranteed payments for services.\n2. **Correct Schedule E.** $90,000 + $60,000 = $150,000.\n3. **Correct Schedule SE.** It also becomes $150,000.\n4. **Refigure the deduction for half of self-employment tax.** Assume no wages and earnings under the wage base. Half of $150,000 × 92.35% × 15.3% is $10,597, and half of $90,000 × 92.35% × 15.3% is $6,358, so the deduction rises by $4,239.\n5. **Effect on AGI.** $60,000 - $4,239 = an increase of $55,761.\n\nFixing Schedule SE alone would clear the message and still leave $60,000 out of income.",
-          "followups": [
-            "How does the wage base change step 4?",
             "Is the $60,000 qualified business income?",
-            "What if the payments were for the use of capital?"
+            "Would a limited partner's K-1 show the same pattern?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters.v2",
-          "preset": "card-matters",
-          "text": "Tax software may flag only Schedule SE, which falls short of the K-1, but the bigger hole is in income. At a 24% rate, the missing $60,000 is $14,400 of income tax, and about $8,478 of self-employment tax goes with it. A preparer who corrects only Schedule SE leaves the larger part unpaid.\n\nThe IRS has the K-1, with each box reported separately, so the partner should expect a bill with interest, and perhaps a penalty for a large understatement. Comparing the K-1's self-employment earnings (box 14) with the return catches it before filing.",
+          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Explain the gap.** $150,000 - $90,000 = **$60,000**, the guaranteed payments for services.\n2. **Correct Schedule E.** $90,000 + $60,000 = **$150,000**. Income rises by $60,000.\n3. **Correct Schedule SE.** Its base also becomes **$150,000**.\n4. **Refigure half of self-employment tax.** Assume no wages and earnings under the wage base. Half of $150,000 × 92.35% × 15.3% is $10,597. Half of $90,000 × 92.35% × 15.3% is $6,358. The deduction rises by $10,597 - $6,358 = **$4,239**.\n5. **Find the change in AGI.** $60,000 - $4,239 = an increase of **$55,761**.\n\nAn easy mistake is to fix Schedule SE alone, since that is the line in the message. Then the only change to AGI is the larger deduction, so AGI *falls* by **$4,239** when it should rise by $55,761. The message goes away, and $60,000 is still missing from income.",
           "followups": [
-            "Why would software flag only Schedule SE?",
+            "How do W-2 wages change step 4?",
+            "What if the payments were for the use of capital?",
+            "Which deductions must be rechecked after AGI rises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters.v3",
+          "preset": "card-matters",
+          "text": "Guaranteed payments are easy to lose because they look like nothing else on the return. No W-2 is issued, no tax is withheld, and the amount sits in a K-1 box below the one that everybody reads.\n\nSuppose Dana is this partner, in the 24% bracket, with earnings under the wage base. With the $60,000 left out:\n\n- **Income tax is short by** 24% × $55,761 = $13,383, after the added deduction for half of self-employment tax.\n- **Self-employment tax is short by** $60,000 × 92.35% × 15.3% = $8,478.\n\nTogether that is $21,861. The IRS has its own copy of the K-1, with each box reported separately, so Dana should expect a bill with interest. The understatement is large enough that a penalty is possible.\n\nA preparer who answers the message by changing only Schedule SE collects the $8,478 and leaves the rest unpaid. The return now even contradicts itself: $150,000 of earnings on Schedule SE and $90,000 of partnership income on Schedule E.\n\nThe check takes a minute. Add box 1 and the guaranteed payments for services, and compare the total with self-employment earnings on the K-1 and with both schedules.",
+          "followups": [
             "What other K-1 items are often missed?",
-            "Which later deductions change when AGI rises?"
+            "Do cash distributions ever count as income?",
+            "Why would software flag only Schedule SE?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -44,8 +44,9 @@
       ],
       "versions": {
         "reg-reviewing-form-1040.guaranteed-payments-left-out.card-plain": 1,
-        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps": 1,
-        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters": 2
+        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps": 3,
+        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters": 3,
+        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-detail": 1
       }
     },
     {
@@ -53,46 +54,47 @@
       "hash": "319f0382e143",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-plain.v1",
-          "preset": "card-plain",
-          "text": "A health savings account gives one tax break for each dollar that goes in. For the $3,000 that went through payroll, the break has already happened: the money was left out of the wages on the W-2. The taxpayer was never taxed on it, so there is nothing left to deduct.\n\nThe other $2,000 came from the taxpayer's own bank account, out of pay that had been taxed. That is the part the return still has to fix, and the deduction does it. Add them up, and the whole $5,000 is untaxed, once.",
-          "followups": [
-            "What does Form 5498-SA show?",
-            "Does code W include my own payroll contributions?",
-            "How do I know the limit wasn't exceeded?"
-          ],
-          "model": "claude-code",
-          "written": "2026-12-24"
-        },
-        {
-          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-steps.v1",
-          "preset": "card-steps",
-          "text": "1. **Start with all contributions.** $5,000, the total on Form 5498-SA.\n2. **Take out what came through payroll.** Box 12, code W shows $3,000, which is already missing from box 1 wages.\n3. **Deduct the rest.** $5,000 - $3,000 = **$2,000**, on Form 8889 and Schedule 1.\n\nThe limit is tested against the full $5,000, not just the $2,000, because both parts count toward it.\n\nThe slip is to copy the $5,000 from the account's form. That form reports everything that went in, and it doesn't say who put it in or whether it was already excluded from pay.",
+          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A contribution to a health savings account is meant to escape income tax once. There are two ways to do that, and each dollar uses one of them.\n\n- **Through payroll.** The employer leaves the money out of box 1 wages and reports it in box 12 with code W. The worker was never taxed on it, so the return has nothing to fix. That covers $3,000.\n- **From the taxpayer's own account.** This money was taxed as wages first. The deduction on Schedule 1 gives the tax back. That covers $2,000.\n\nAfter both, all $5,000 is untaxed. Deducting $5,000 would remove $8,000 from income for $5,000 of contributions.\n\nCode W is called \"employer contributions,\" and the name misleads people. It includes amounts that the worker chose to have taken out of pay before tax through a cafeteria plan. The worker thinks of those as their own, and the W-2 calls them the employer's. For the return, only the W-2's view matters.\n\nThe yearly limit counts both parts. The full $5,000 is tested against it, though only $2,000 is deducted.\n\nThe deduction is an adjustment to income, so it does not depend on itemizing.\n\nIn a review question, the source document that tempts you is Form 5498-SA. It shows the total that went into the account and does not say how it got there. Compare it with box 12 of the W-2 before entering anything.",
           "followups": [
             "What if the employer had contributed all $5,000?",
-            "What if total contributions were over the limit?",
-            "Must the taxpayer itemize to deduct the $2,000?"
+            "Which form computes the HSA deduction?",
+            "Are 401(k) deferrals already out of box 1 too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-matters.v1",
-          "preset": "card-matters",
-          "text": "Deducting the $3,000 again lowers the tax bill by $660 in the 22% bracket, and it is easy for the IRS to see: code W is on the W-2 it already has, next to a deduction that equals the entire contribution. The client repays the tax with interest.\n\nPeople make this mistake honestly, because they chose the payroll contributions themselves and think of them as their own. The form calls all of them employer contributions if they were taken out before tax. A preparer who asks \"did any of this go through your paycheck?\" gets it right in one question.",
+          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Start with all contributions.** Form 5498-SA shows **$5,000**.\n2. **Find the part already excluded from wages.** W-2 box 12, code W shows **$3,000**. It was never in box 1.\n3. **Subtract.** $5,000 - $3,000 = **$2,000**, paid with money that had been taxed.\n4. **Test the limit with the total.** All $5,000 counts toward the yearly limit, and the facts say it is within it.\n5. **Report the result.** The $2,000 goes on Form 8889 and then on Schedule 1 as an adjustment to income.\n\nAn easy mistake is to copy the **$5,000** from Form 5498-SA to the deduction line, which counts $3,000 twice and lowers AGI by too much. The opposite mistake is to deduct **$0** because \"the W-2 already took care of it.\" That is true of the $3,000 only, and it costs the taxpayer a $2,000 deduction.",
           "followups": [
-            "Where do code W contributions show on the return?",
-            "Which form reports HSA distributions?",
-            "Are 401(k) deferrals double counted the same way?"
+            "What if total contributions were over the limit?",
+            "Must the taxpayer itemize to deduct the $2,000?",
+            "Does code W include my own payroll contributions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
+        },
+        {
+          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The rule gives one tax benefit for each dollar saved for medical costs. A return that gives two is easy for the IRS to spot, because both halves are on documents it already has.\n\nSuppose Riley is this taxpayer, in the 22% bracket, and the preparer deducts $5,000.\n\n- **Adjustments are too high** by $3,000, so AGI and taxable income are too low by $3,000.\n- **Tax is short by** 22% × $3,000 = $660.\n- **Other lines move too.** A lower AGI lowers the floors for medical expenses and gifts, so itemized deductions may also be overstated.\n\nRiley's W-2 shows code W of $3,000, and the return shows a deduction equal to every dollar that went into the account. The mismatch leads to a notice, and Riley pays the $660 with interest.\n\nIt is usually an honest mistake. Riley chose the payroll contributions during open enrollment and tells the preparer, \"I put in $5,000 this year.\" Every word of that is true.\n\nOne question settles it: \"How much of that came out of your paycheck?\" The answer should equal the code W amount less anything the employer added.",
+          "followups": [
+            "What does Form 5498-SA report?",
+            "Which other adjustments are often double counted?",
+            "Does an employer HSA contribution appear in income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.hsa-double-deduction.card-plain": 1,
-        "reg-reviewing-form-1040.hsa-double-deduction.card-steps": 1,
-        "reg-reviewing-form-1040.hsa-double-deduction.card-matters": 1
+        "reg-reviewing-form-1040.hsa-double-deduction.card-steps": 3,
+        "reg-reviewing-form-1040.hsa-double-deduction.card-matters": 2,
+        "reg-reviewing-form-1040.hsa-double-deduction.card-detail": 1
       }
     },
     {
@@ -100,46 +102,47 @@
       "hash": "5cd55a563651",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Most money in a traditional IRA has never been taxed, so all of it is taxed when it comes out. This $6,000 is different. The taxpayer earned too much to deduct it, so it went in after tax.\n\nThe account itself doesn't remember that. Years from now, the custodian will report withdrawals as if none of it had been taxed. The form is the taxpayer's receipt. It puts on record that $6,000 has already been taxed, so that part can come back out tax free, a little with each withdrawal.",
+          "id": "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Money usually goes into a traditional IRA before tax and is taxed when it comes out. This taxpayer's $6,000 took a different path. It was taxed as it was earned, and no deduction was allowed, because MAGI is above the phase-out. If it were also taxed at withdrawal, the same money would be taxed twice.\n\n**Basis** prevents that. It is the running total of after-tax money in the taxpayer's traditional IRAs, and Form 8606 is where it is recorded. Nobody else keeps this record. The custodian reports contributions and withdrawals, but it does not know which contributions were deducted.\n\nThree points complete the rule:\n\n- **The contribution is still allowed.** The phase-out limits the *deduction*, not the right to contribute to a traditional IRA.\n- **The phase-out depends on a workplace plan.** It applies when the taxpayer or a spouse is an active participant in an employer's plan. If neither is, the contribution is deductible at any income.\n- **Basis comes out gradually.** Each withdrawal is partly tax free, in proportion to basis over the total value of all traditional IRAs. The $6,000 cannot be taken out first.\n\nThe form is filed with the return for the year of the contribution, even though it changes no tax that year.\n\nOn the exam, the trap is a draft that looks finished because taxable income is right. \"No deduction taken\" is the clue that something else must be filed.",
           "followups": [
-            "How is the tax-free part of a withdrawal figured?",
-            "Does being covered by a plan at work matter?",
-            "When does the IRA deduction phase out?"
+            "When does the IRA deduction phase out for couples?",
+            "Who counts as an active participant?",
+            "Where does a deductible IRA contribution go on the return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-example.v1",
+          "id": "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-example.v2",
           "preset": "card-example",
-          "text": "In Year 1, Mira puts $7,000 into a traditional IRA. Mira's income is above the phase-out, so there is no deduction, and Mira files Form 8606 with the return. This is Mira's only IRA.\n\nIn Year 9, the account is worth $10,000, and Mira, now 61, withdraws all of it.\n\n- **With the form on file:** the basis is $7,000, so only $10,000 - $7,000 = **$3,000** is taxable.\n- **With no record of basis:** Form 1099-R shows a $10,000 distribution, and nothing on hand proves that any of it was already taxed. All $10,000 is likely to be.",
+          "text": "In Year 1, Mira puts $7,000 into a traditional IRA. Mira's income is above the phase-out, so there is no deduction, and Mira files Form 8606 with the return. This is Mira's only IRA.\n\nIn Year 9, Mira is 61, the account is worth $10,000, and Mira withdraws all of it.\n\n1. **Basis on file:** $7,000.\n2. **Tax-free part:** $7,000.\n3. **Taxable part:** $10,000 - $7,000 = **$3,000**, the earnings.\n\nWithout Form 8606, the Form 1099-R shows a $10,000 distribution, and nothing on hand proves that any of it was already taxed. All $10,000 is likely to be taxed.\n\n**Change one fact.** Mira withdraws only $5,000 of the $10,000. The basis does not come out first. The tax-free share is $7,000 ÷ $10,000 = 70%, so 70% × $5,000 = $3,500 is tax free and $1,500 is taxable. The remaining basis, $7,000 - $3,500 = $3,500, stays on Form 8606 for later withdrawals.",
           "followups": [
-            "What if Mira withdrew only $5,000?",
-            "What if Mira had another IRA?",
-            "How does the pro rata rule split a withdrawal?"
+            "What if Mira had a second, fully deductible IRA?",
+            "What if Mira had not been covered by a workplace plan?",
+            "Does Form 8606 change Year 1 taxable income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-matters.v1",
+          "id": "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without the record, the same $6,000 is taxed twice, first when it was earned and again when it comes out. In the 22% bracket, the second tax is $1,320, and it can arrive thirty years later, when nobody remembers the contribution.\n\nIt is easy to miss because the draft looks right. No deduction was claimed, so income is correct, and no message may appear. The loss is entirely in the future, and it falls on the client. A reviewer who sees an IRA contribution without a deduction should look for the form every time.",
+          "text": "The form protects a benefit that may not be used for decades. That is why it is skipped, and why skipping it costs so much.\n\nSuppose Sam makes this $6,000 contribution and does the same for 10 years, always without a deduction. The total after-tax money is $60,000. Each return is correct in every other way, and nobody files Form 8606.\n\nTwenty years later Sam starts taking withdrawals. The custodian's forms show the full amounts, and the software treats all of them as taxable. At 22%, the second tax on Sam's own $60,000 is 22% × $60,000 = $13,200. To avoid it, Sam would need ten old returns and ten contribution records, and most people have thrown those away.\n\nNo one warns Sam. The IRS has no reason to ask, because Sam is paying too much. The preparer who left out the form may have retired.\n\nThe error is also hard to see in a review. Income is right, no deduction was taken, and there may be no message. The only trace is a Form 5498 in the file that matches nothing on the return. A reviewer should ask of every IRA contribution: \"Is it on Schedule 1 or on Form 8606?\" It has to be on one of them.",
           "followups": [
-            "How does basis affect a Roth conversion?",
-            "Would a high income always block the deduction?",
-            "Who tells the preparer about IRA contributions?"
+            "What does Form 5498 show?",
+            "Can a contribution be partly deductible?",
+            "Which other carryforward records should a reviewer check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-plain": 1,
-        "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-example": 1,
-        "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-matters": 1
+        "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-example": 2,
+        "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-matters": 2,
+        "reg-reviewing-form-1040.nondeductible-ira-form-8606.card-detail": 1
       }
     },
     {
@@ -147,46 +150,47 @@
       "hash": "5aced2cd9368",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.flagged-but-correct.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The software noticed something unusual: business income with no matching deduction. It is like a smoke alarm. It tells you to go and look, and sometimes what you find is toast.\n\nHere the zero is right. The QBI deduction isn't available to people with high incomes from certain service businesses, and law is one of them. So the job is to check the facts, confirm that both conditions are met, and write down why nothing changed. Forcing in a number just to silence the message would turn a correct return into a wrong one.",
+          "id": "reg-reviewing-form-1040.flagged-but-correct.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A diagnostic message compares two lines and reports that they do not fit the usual pattern. It cannot say whether the return is wrong. Here the software sees business income on a K-1 and no deduction for it, which is often an omission. The reviewer has to test whether the zero has a reason.\n\nTwo conditions must both hold for zero to be right:\n\n- **The business is a specified service trade or business (SSTB).** Law is on the list, with accounting, health, consulting, and financial services.\n- **Taxable income before the deduction is above the phase-in range.** For 2026, a joint return is past the range above $553,500. Above it, SSTB income gives no deduction at all.\n\nIf income were below the range, the type of business would not matter, and the partner would have a deduction. Inside the range, there would be a partial one. So the reviewer needs a number, not only the word \"high.\"\n\nHaving confirmed both, the reviewer leaves the return alone and writes a note: what the message said, the facts checked, and why nothing changed.\n\nGuaranteed payments are never QBI, so that part of a partner's income would give no deduction at any income.\n\nAn exam question may include one message like this among several real errors. The wrong answers will offer a computed deduction, such as 20% of the partner's income. The right response is an explanation.",
           "followups": [
-            "Which other businesses are specified services?",
-            "What if the partner's income were lower?",
-            "What should the note say?"
+            "What if the partner's income were inside the range?",
+            "How do I work a diagnostic message step by step?",
+            "What else can be right even though it is flagged?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.flagged-but-correct.card-example.v1",
+          "id": "reg-reviewing-form-1040.flagged-but-correct.card-example.v2",
           "preset": "card-example",
-          "text": "Ben's S corporation had a loss, and the software says: \"Loss is reported as nonpassive, and Form 8582 was not completed. Confirm material participation.\"\n\nThe reviewer asks what Ben does there. Ben works about 2,000 hours a year in the business, far more than the 500 that one test requires. The loss is nonpassive, and Form 8582 is not needed, so the return **stays as it is**.\n\nThe note reads: \"Ben worked about 2,000 hours in Year 1, per the time records in the file. Material participation met, no Form 8582.\"\n\nIf Ben had only invested, the same message would have uncovered a real error.",
+          "text": "Ben owns part of an S corporation that had a loss. The software says: \"Loss is reported as nonpassive, and Form 8582 was not completed. Confirm material participation.\"\n\n1. **What is the message asking?** Whether Ben works in the business enough for the loss to be nonpassive.\n2. **What do the facts show?** Ben's time records show about 2,000 hours for the year. One of the tests needs more than 500.\n3. **What should change?** Nothing. The loss is nonpassive, and Form 8582 is not needed for it.\n4. **What goes in the file?** \"Ben worked about 2,000 hours in Year 1, per the time records. Material participation met. No Form 8582.\"\n\n**Change one fact.** Ben put in money and has never worked there. The same message has now found a real error. The loss is passive, Form 8582 is required, and Ben can deduct the loss only against passive income. The words on the screen are identical in both versions. Only the time records tell the reviewer which one this is.",
           "followups": [
-            "How are such messages worked step by step?",
             "What if Ben kept no time records?",
-            "Which other loss limits should be checked?"
+            "Which loss limits come before the passive test?",
+            "Should diagnostics be rerun after corrections?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.flagged-but-correct.card-matters.v1",
+          "id": "reg-reviewing-form-1040.flagged-but-correct.card-matters.v2",
           "preset": "card-matters",
-          "text": "Changing a correct item to please the software can be expensive. Suppose the partner's share of income is $300,000 and someone enters a 20% deduction. That removes $60,000 of taxable income and, at a 35% rate, understates the tax by $21,000. The partner pays it back with interest, and the preparer has to explain a deduction the law plainly denies.\n\nClearing the message silently has a cost as well. The next reviewer, or next year's preparer, meets the same flag and starts over, or assumes that it was missed. One sentence in the file saves that work and shows that somebody checked.",
+          "text": "The purpose of a review is a correct return, not an empty message list. A person who treats every flag as an error will put errors in.\n\nSuppose Ava is this law partner, with a $300,000 share of income, and an assistant enters 20% × $300,000 = $60,000 to clear the flag.\n\n- **Taxable income** falls by $60,000.\n- **Tax at 35%** is understated by $21,000.\n- **The message** disappears, so nobody looks again.\n\nAva signs a return that claims a deduction the law plainly denies for this kind of practice at this income. When the IRS disallows it, Ava pays $21,000 with interest, and the preparer has to explain why it was added.\n\nClearing the message *without a note* does less harm, but it still costs something. Next year's preparer meets the same flag, does not know whether anyone checked, and starts over. A partner at the firm who reviews the file may assume it was ignored.\n\nOne sentence prevents both: \"Law practice is an SSTB; taxable income before the deduction is above the range; no QBI deduction.\" It names the rule and the fact, so anyone can check it. If Ava's income drops next year, the note also tells the preparer what to test again.",
           "followups": [
-            "What if a message is hiding a real error?",
-            "When is suppressing a message acceptable?",
-            "Are guaranteed payments ever QBI?"
+            "What if a message hides a real error?",
+            "Are guaranteed payments ever QBI?",
+            "What should a note for a cleared message include?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.flagged-but-correct.card-plain": 1,
-        "reg-reviewing-form-1040.flagged-but-correct.card-example": 1,
-        "reg-reviewing-form-1040.flagged-but-correct.card-matters": 1
+        "reg-reviewing-form-1040.flagged-but-correct.card-example": 2,
+        "reg-reviewing-form-1040.flagged-but-correct.card-matters": 2,
+        "reg-reviewing-form-1040.flagged-but-correct.card-detail": 1
       }
     },
     {
@@ -194,46 +198,47 @@
       "hash": "44f8d6475bf6",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.offsetting-errors.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Two mistakes can hide each other. One line has $80,000 that should not be there, another is missing $75,000 that should, and the total is off by only a little. From a distance, the return looks fine.\n\nThat is why a reviewer doesn't trust totals. A total can be nearly right for the wrong reasons. The only way to see the problem is to go line by line and ask two things: where did this number come from, and is there a document that never made it onto the return?",
+          "id": "reg-reviewing-form-1040.offsetting-errors.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Total income can be nearly right when two of its parts are badly wrong. This draft has one of each kind of error:\n\n- **An excluded item is in.** Life insurance paid because of the insured's death is not income. In a lump sum, none of the $80,000 is taxable. The missing information return is a clue, because an insurer would report any taxable part, such as interest.\n- **A taxable item is out.** Guaranteed payments are ordinary income to the partner. The $75,000 appears on the K-1, in boxes other than ordinary business income.\n\nOne error adds $80,000, the other removes $75,000, and the total is only $5,000 too high.\n\nThis shows what an overall comparison can and cannot do. Comparing with last year is useful for finding a large, one-sided change. It says nothing when errors offset.\n\nTracing works in both directions, and each direction finds one of these:\n\n- **From the return back to the documents.** Every amount on the return needs a source. The life insurance has none.\n- **From the documents forward to the return.** Every box on every document needs a place. The guaranteed payments have none.\n\nA reviewer who does only the first finds the $80,000 and misses the $75,000.\n\nOn the exam, compute the effect of each error separately, with its sign, and net them last. A question may ask for either the net or the individual corrections.",
           "followups": [
-            "Why is life insurance excluded from income?",
-            "What documents show guaranteed payments?",
-            "What other errors tend to offset?"
+            "What if the life insurance had been paid in installments?",
+            "What else is often reported as other income by mistake?",
+            "Do these two corrections change AGI-based deductions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.offsetting-errors.card-steps.v1",
+          "id": "reg-reviewing-form-1040.offsetting-errors.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove what doesn't belong.** Life insurance paid as a lump sum at death is excluded, so the draft is too high by $80,000.\n2. **Add what is missing.** Guaranteed payments are taxable, so the draft is too low by $75,000.\n3. **Net the two.** $80,000 - $75,000 = **$5,000** overstated.\n\nThe corrections add up to $80,000 + $75,000 = $155,000 of wrong entries behind a $5,000 difference.\n\nThe slip is to treat the net figure as the size of the problem, or to \"fix\" the return with one $5,000 entry. Each error needs its own correction, on its own line, because each affects other parts of the return differently.",
+          "text": "1. **Remove what does not belong.** Lump-sum life insurance is excluded, so the draft is too high by **$80,000**.\n2. **Add what is missing.** Guaranteed payments are taxable, so the draft is too low by **$75,000**.\n3. **Net the two.** $80,000 - $75,000 = income overstated by **$5,000**.\n4. **Measure the entries that were wrong.** $80,000 + $75,000 = **$155,000**. That is the size of the problem on the return, though the total shows only $5,000.\n5. **Correct each line separately.** Take $80,000 off other income on Schedule 1, and add $75,000 to Schedule E. If the payments are for services, add them to Schedule SE as well.\n\nAn easy mistake is to add the two instead of netting them and report a misstatement of income of **$155,000**. Another is to get the direction backwards and call income understated by $5,000. A third is to \"fix\" the return with one $5,000 entry, which makes the total right and leaves both lines wrong.",
           "followups": [
-            "What other lines change once these are fixed?",
-            "What if the insurance was paid in installments?",
-            "How is income traced to its source?"
+            "How much does self-employment tax change here?",
+            "Which line does each correction go on?",
+            "What if the omitted item had been a gift?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.offsetting-errors.card-matters.v1",
+          "id": "reg-reviewing-form-1040.offsetting-errors.card-matters.v2",
           "preset": "card-matters",
-          "text": "The income tax may be nearly right, but other parts of the return are not. Guaranteed payments for services also bear self-employment tax. On $75,000, that is about $10,597 ($75,000 × 92.35% × 15.3%), assuming the partner is under the wage base, and the draft shows none of it.\n\nThe net figure also gives false comfort. A reviewer who sees income within $5,000 of last year's moves on, and the client signs a return with $155,000 of wrong entries. The IRS works from documents, not totals, so it will notice the missing payments even though the overall income looks normal.",
+          "text": "A total that looks reasonable ends many reviews too early. The person is busy, income is close to last year's, and the return is signed.\n\nSuppose Kai is the partner on this return. The two errors nearly cancel for *income* tax. They do not cancel for anything else.\n\n- **Self-employment tax.** Guaranteed payments for services bear it, and life insurance does not. If Kai is under the wage base, $75,000 × 92.35% × 15.3% = $10,597 is missing.\n- **AGI.** The deduction for half of that tax, $5,299, is missing too.\n- **Matching.** The IRS compares documents with lines, not totals. It sees $75,000 on the K-1 that is not on Schedule E. It has no document for the life insurance, so it does not know that $80,000 was reported by mistake.\n\nSo the notice that arrives proposes tax on another $75,000. At 24%, that is $18,000, plus the self-employment tax and interest. It is up to Kai to discover the $80,000 and claim it back on an amended return, within the time allowed.\n\nTwo errors that seemed harmless together become one bill now and one refund claim that Kai may never make. Tracing each line to its source would have fixed both before filing.",
           "followups": [
-            "Does the IRS notice income that is overstated?",
+            "Is comparing with last year ever useful?",
             "Which lines most often include excluded items?",
-            "Is comparing with last year ever useful?"
+            "What do offsetting errors in deductions look like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.offsetting-errors.card-plain": 1,
-        "reg-reviewing-form-1040.offsetting-errors.card-steps": 1,
-        "reg-reviewing-form-1040.offsetting-errors.card-matters": 1
+        "reg-reviewing-form-1040.offsetting-errors.card-steps": 3,
+        "reg-reviewing-form-1040.offsetting-errors.card-matters": 2,
+        "reg-reviewing-form-1040.offsetting-errors.card-detail": 1
       }
     },
     {
@@ -241,37 +246,37 @@
       "hash": "ae9635315599",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.agi-change-ripple.card-plain.v1",
-          "preset": "card-plain",
-          "text": "Some deductions have a hurdle: only the part of your spending above it counts. For medical bills, the hurdle is 7.5% of AGI, and for gifts to charity it is 0.5%. When AGI goes up, both hurdles get higher, while your spending stays the same. Less of it clears.\n\nWhy \"can only shrink or stay the same\"? If your medical bills were already below the hurdle, the deduction was zero and stays zero. The gifts here are also under the upper limits, which matters because those limits do grow with AGI.",
+          "id": "reg-reviewing-form-1040.agi-change-ripple.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both deductions have a floor that is a percentage of AGI, and only the spending above the floor counts. When a correction raises AGI, the floor rises and the spending does not.\n\n- **Medical expenses:** the floor is 7.5% of AGI. Each $1,000 of added AGI removes up to $75 of deduction.\n- **Charitable gifts:** the floor is 0.5% of AGI. Each $1,000 of added AGI removes up to $5.\n\n**Why \"or stay the same.\"** If medical expenses were already below the floor, the deduction was zero, and it cannot fall further. It stays at zero.\n\n**Why the card says \"gifts under the limits.\"** Charitable gifts also have an *upper* limit, a percentage of AGI. A higher AGI raises that limit. A taxpayer whose gifts were over it could deduct *more* after the correction. With gifts under the limits, only the floor matters.\n\nThese are not the only items that react. The cap on state and local taxes shrinks at high incomes, and the IRA deduction and other phase-outs depend on MAGI.\n\nThat explains the order of a review. Finish every correction to income and adjustments, settle AGI, and only then touch the deductions. Someone who checks Schedule A first will have to do it again.\n\nOn the exam, a question that gives a correction to income may ask for the change in *taxable income*. It is usually more than the correction itself.",
           "followups": [
-            "Which other deductions depend on AGI?",
-            "What if a correction lowers AGI?",
+            "What happens to these deductions if AGI falls?",
+            "How does the SALT cap react to higher AGI?",
             "Is mortgage interest affected by AGI?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.agi-change-ripple.card-example.v1",
+          "id": "reg-reviewing-form-1040.agi-change-ripple.card-example.v2",
           "preset": "card-example",
-          "text": "Sam itemizes. A correction raises AGI from $100,000 to $120,000. Sam has $10,000 of medical expenses and $5,000 of cash gifts to public charities.\n\n| | AGI $100,000 | AGI $120,000 |\n|---|---:|---:|\n| Medical floor (7.5%) | $7,500 | $9,000 |\n| Medical deduction | $2,500 | $1,000 |\n| Charitable floor (0.5%) | $500 | $600 |\n| Charitable deduction | $4,500 | $4,400 |\n\nThe two deductions fall by $1,500 and $100. So a $20,000 correction raises Sam's taxable income by $20,000 + $1,500 + $100 = **$21,600**.",
+          "text": "Sam itemizes. A correction raises AGI from $100,000 to $120,000. Sam has $10,000 of medical expenses and $5,000 of cash gifts to public charities.\n\n| | AGI $100,000 | AGI $120,000 |\n|---|---:|---:|\n| Medical floor (7.5%) | $7,500 | $9,000 |\n| Medical deduction | $2,500 | $1,000 |\n| Charitable floor (0.5%) | $500 | $600 |\n| Charitable deduction | $4,500 | $4,400 |\n\n1. **Medical** falls by $2,500 - $1,000 = $1,500.\n2. **Charitable** falls by $4,500 - $4,400 = $100.\n3. **Taxable income** rises by $20,000 + $1,500 + $100 = **$21,600**.\n\n**Change one fact.** Sam's medical expenses are only $6,000. They are below the floor at either AGI, so the medical deduction is $0 before and after. Only the charitable deduction moves, and taxable income rises by $20,000 + $100 = $20,100. The higher floor hurts only someone who was above the old one.",
           "followups": [
-            "What if medical expenses were only $6,000?",
             "Should Sam compare with the standard deduction again?",
-            "Does the state tax deduction change too?"
+            "What if the correction had lowered AGI by $20,000?",
+            "Do Sam's state taxes need to be rechecked too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.agi-change-ripple.card-matters.v2",
+          "id": "reg-reviewing-form-1040.agi-change-ripple.card-matters.v3",
           "preset": "card-matters",
-          "text": "Telling a client that \"we found $20,000 more income, so that's $4,800 at 24%\" gives them the wrong number. With $30,000 of medical bills, the higher floor alone takes away another $1,500 of deductions and adds $360 of tax.\n\nA reviewer who fixes income but leaves the old deductions in place files a return that contradicts itself, and the client pays the difference later with interest. The change can go further: once these deductions shrink, the standard deduction may be the larger one, so that comparison has to be made again as well.",
+          "text": "The floors limit these deductions to costs that are large *for that taxpayer's income*. So income and deductions cannot be reviewed separately.\n\nSuppose Dana's draft shows AGI of $200,000, with $30,000 of medical expenses and $10,000 of cash gifts. The reviewer finds $20,000 of omitted income and calls Dana: \"At 24%, that is $4,800 more.\"\n\nThe rest of the return says otherwise:\n\n- **Medical deduction:** the floor goes from $15,000 to $16,500, so the deduction falls by $1,500.\n- **Charitable deduction:** the floor goes from $1,000 to $1,100, so the deduction falls by $100.\n- **Taxable income:** it rises by $21,600, and the tax by 24% × $21,600 = $5,184.\n\nDana was told $384 too little. If only the income line is changed, the filed return shows AGI of $220,000 with floors based on $200,000. That can be spotted from the return alone, and Dana pays the difference later with interest.\n\nThere may be one more step. When itemized deductions shrink, the standard deduction may become the larger of the two. If the reviewer does not compare them again, Dana could lose money in the other direction.",
           "followups": [
-            "Why should AGI be reviewed first?",
-            "How does the SALT cap react to higher AGI?",
-            "Does the 0.5% floor apply to non-itemizers?"
+            "Which deductions do not depend on AGI?",
+            "Why should AGI be finished first?",
+            "Which adjustments can change when income is corrected?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -279,8 +284,9 @@
       ],
       "versions": {
         "reg-reviewing-form-1040.agi-change-ripple.card-plain": 1,
-        "reg-reviewing-form-1040.agi-change-ripple.card-example": 1,
-        "reg-reviewing-form-1040.agi-change-ripple.card-matters": 2
+        "reg-reviewing-form-1040.agi-change-ripple.card-example": 2,
+        "reg-reviewing-form-1040.agi-change-ripple.card-matters": 3,
+        "reg-reviewing-form-1040.agi-change-ripple.card-detail": 1
       }
     },
     {
@@ -288,46 +294,47 @@
       "hash": "bff906438040",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.wash-sale-code-w.card-plain.v1",
-          "preset": "card-plain",
-          "text": "The broker noticed that the client sold shares at a loss and soon bought the same ones back. So it reported two things: the $3,000 loss, and the fact that the loss doesn't count yet.\n\nThe return has to show both. It lists the sale with its real loss, then adds back $3,000 with a letter that explains why, and the result is zero. A simple total on the summary schedule has no room for that explanation, so the sale goes on the detailed form. The $3,000 isn't gone. It becomes part of the cost of the new shares.",
+          "id": "reg-reviewing-form-1040.wash-sale-code-w.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A wash sale happens when someone sells stock at a loss and buys substantially identical stock within 30 days before or after the sale. The seller ends up owning the same investment, so the tax law does not accept the loss yet. The broker's form reports both facts: a $3,000 loss, and $3,000 disallowed.\n\nThe return has to show both facts too.\n\n- **Form 8949** lists the sale with its real proceeds and basis. **Code W** says why there is an adjustment, and a *positive* $3,000 in the adjustment column brings the $3,000 loss to zero.\n- **Schedule D** then takes the total from Form 8949. Its shortcut line, for sales entered without Form 8949, is only for sales that need no adjustment. This one does.\n\n**Where the loss goes.** It is added to the basis of the replacement shares. When they are sold, the higher basis gives the $3,000 back as a larger loss or a smaller gain. The holding period of the old shares is added to that of the new ones.\n\nIf only some of the shares were replaced, only that part of the loss is disallowed, and the rest is deducted.\n\nEasy mistakes on the exam are to enter the adjustment as a negative number, which doubles the loss, and to reduce the new shares' basis instead of raising it. A loss that is disallowed now must make basis *higher*, or it could never come back.",
           "followups": [
-            "What is the window for a wash sale?",
-            "What if the broker didn't flag it?",
-            "What happens to the holding period?"
+            "What if the replacement shares were bought before the sale?",
+            "What if the broker did not report the wash sale?",
+            "Does a wash sale rule apply to gains?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.wash-sale-code-w.card-example.v1",
+          "id": "reg-reviewing-form-1040.wash-sale-code-w.card-example.v2",
           "preset": "card-example",
-          "text": "Ava sold 200 shares of Kodiak Inc. for $8,000. They cost $10,000, so the loss is $2,000. Ten days later, Ava bought back 100 shares for $4,100. Only half of the shares were replaced, so the broker reports $1,000 as disallowed.\n\nOn Form 8949, Ava enters proceeds of $8,000, basis of $10,000, code W, and an adjustment of $1,000. The result is a deductible loss of $2,000 - $1,000 = **$1,000**.\n\nThe 100 new shares have a basis of $4,100 + $1,000 = $5,100, so the rest of the loss waits there until Ava sells them.",
+          "text": "Ava sold 200 shares of Kodiak Inc. for $8,000. They cost $10,000. Ten days later, Ava bought back 100 shares for $4,100.\n\n1. **Loss on the sale:** $10,000 - $8,000 = $2,000, or $10 a share.\n2. **Part disallowed:** 100 of the 200 shares were replaced, so $10 × 100 = **$1,000**.\n3. **Form 8949:** proceeds $8,000, basis $10,000, code W, adjustment $1,000. The result is a deductible loss of $2,000 - $1,000 = **$1,000**.\n4. **Basis of the 100 new shares:** $4,100 + $1,000 = **$5,100**.\n\nIf Ava later sells the new shares for $5,100, there is no gain. Without the added basis, Ava would report a $1,000 gain.\n\n**Change one fact.** Ava buys back all 200 shares, for $8,200. Now the whole $2,000 is disallowed. The adjustment on Form 8949 is $2,000, the result is zero, and the basis of the new shares is $8,200 + $2,000 = $10,200.",
           "followups": [
-            "What if Ava had replaced all 200 shares?",
-            "Which sales can go straight to Schedule D?",
-            "Would a purchase in Ava's IRA count?"
+            "What if Ava had waited 31 days to buy?",
+            "When does the holding period of the new shares begin?",
+            "Which sales can go straight to Schedule D?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.wash-sale-code-w.card-matters.v1",
+          "id": "reg-reviewing-form-1040.wash-sale-code-w.card-matters.v2",
           "preset": "card-matters",
-          "text": "The IRS receives the same broker's form, with the disallowed amount in a box of its own. A return that sends the $3,000 loss straight to Schedule D claims something the broker has already said isn't allowed. In the 24% bracket, that is $720 of tax to give back, with interest.\n\nThe second half of the job protects the client. If nobody adds the $3,000 to the basis of the new shares, the loss is never used, and the later sale shows $3,000 of profit that was not real. The deduction would then be gone for good, when the law only meant to delay it.",
+          "text": "The rule stops people from claiming a loss on an investment they never really gave up. It delays the deduction but does not cancel it, so the reviewer has two jobs, one for this year and one for later.\n\nSuppose Mira has this sale and is in the 24% bracket.\n\n**This year.** The preparer puts the $3,000 loss on the shortcut line of Schedule D, and it is deducted. The broker has already told the IRS that the loss is disallowed. Mira pays back 24% × $3,000 = $720 with interest.\n\n**Later.** Suppose the preparer reports the wash sale correctly but never records the higher basis of the new shares. Mira paid $9,000 for them. The true basis is $9,000 + $3,000 = $12,000. Three years later Mira sells for $12,000 and reports a $3,000 gain that does not exist. The loss, which the law only meant to postpone, is gone for good.\n\nThe first mistake brings a letter. The second brings nothing, because Mira is paying too much.\n\nBrokers usually adjust the basis when both trades are in the same account. If Mira sold in one account and bought in another, the brokers may not connect them, and the job falls to the preparer. The $3,000 should be on the list of amounts carried to later years.",
           "followups": [
-            "Does the broker adjust the new shares' basis?",
-            "How much capital loss can be deducted in a year?",
-            "What if the replacement shares are sold later?"
+            "How much net capital loss can be deducted each year?",
+            "What other losses are never deductible?",
+            "What items should be recorded for next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.wash-sale-code-w.card-plain": 1,
-        "reg-reviewing-form-1040.wash-sale-code-w.card-example": 1,
-        "reg-reviewing-form-1040.wash-sale-code-w.card-matters": 1
+        "reg-reviewing-form-1040.wash-sale-code-w.card-example": 2,
+        "reg-reviewing-form-1040.wash-sale-code-w.card-matters": 2,
+        "reg-reviewing-form-1040.wash-sale-code-w.card-detail": 1
       }
     },
     {
@@ -335,46 +342,47 @@
       "hash": "66fe90e3cab0",
       "answers": [
         {
-          "id": "reg-reviewing-form-1040.loss-limit-forms.card-plain.v1",
-          "preset": "card-plain",
-          "text": "An S corporation's loss has to answer three questions before its owner can use it, and each has its own worksheet. Did you invest enough to cover it? How much of that could you truly lose? And do you work in the business, or only own part of it?\n\nThe forms are where those answers are written down. They also keep track of what was turned away, so that it can be used in a later year. An owner who works in the business has already answered the third question, so that form isn't needed for this loss.",
+          "id": "reg-reviewing-form-1040.loss-limit-forms.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An S corporation passes its loss to the shareholders, but each shareholder has to show that the loss is really theirs to use. Three tests do that, in a fixed order, and what passes one goes on to the next.\n\n- **Basis, Form 7203.** Did the shareholder invest enough? Basis is what was put into the stock, adjusted each year, plus money lent *directly* to the corporation. A guarantee of the corporation's bank loan adds nothing.\n- **At risk, Form 6198.** Could the shareholder really lose that investment? Money borrowed without personal liability, or otherwise protected, may be in basis and still not be at risk.\n- **Passive activity, Form 8582.** Does the shareholder work in the business? Without material participation, the loss is passive and can offset only passive income.\n\nAn owner who materially participates has a nonpassive loss, so the third form is not needed for it. The first two tests still apply.\n\nEach form also keeps the record of what was refused. The suspended part waits at the limit that stopped it: for more basis, for more at risk, or for passive income or a sale of the whole interest.\n\nFor large losses there is a fourth limit, on excess business losses.\n\nThe exam trap is to skip to the third test because a question says that the owner works full time. Full-time work does nothing for an owner with no basis.",
           "followups": [
-            "In what order are the limits applied?",
-            "What adds to a shareholder's basis?",
-            "Is there a fourth limit after these?"
+            "What adds to a shareholder's stock basis?",
+            "What hours show material participation?",
+            "What frees a loss suspended for lack of basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.loss-limit-forms.card-example.v1",
+          "id": "reg-reviewing-form-1040.loss-limit-forms.card-example.v2",
           "preset": "card-example",
-          "text": "Kai owns 30% of Panda Industries, an S corporation, and spends about 50 hours a year on it. Kai's share of the loss is $40,000. Kai's basis is $35,000, and $10,000 of it was borrowed on a loan that Kai isn't personally liable for, secured only by the stock.\n\n- **Form 7203 (basis):** $35,000 passes, and $5,000 is suspended.\n- **Form 6198 (at risk):** $35,000 - $10,000 = $25,000 passes, and $10,000 is suspended.\n- **Form 8582 (passive):** Kai doesn't materially participate and has no passive income, so nothing passes, and $25,000 is suspended.\n\nKai deducts **nothing** this year, and the forms record $5,000 + $10,000 + $25,000 = $40,000 for later.",
+          "text": "Kai owns 30% of Panda Industries, an S corporation, and spends about 50 hours a year on it. Kai's share of the loss is $40,000. Kai's basis is $35,000. Of that, $10,000 came from a loan for which Kai is not personally liable, secured only by the stock.\n\n1. **Form 7203, basis.** $35,000 passes, and $5,000 is suspended.\n2. **Form 6198, at risk.** The $10,000 loan does not count, so $35,000 - $10,000 = $25,000 passes, and $10,000 is suspended.\n3. **Form 8582, passive.** Kai does not materially participate and has no passive income, so nothing passes, and $25,000 is suspended.\n\nKai deducts **$0** this year. The forms record $5,000 + $10,000 + $25,000 = $40,000 for later.\n\n**Change one fact.** Kai works 600 hours in the business. The loss is now nonpassive, and Form 8582 is not needed for it. The first two limits are unchanged, so Kai deducts **$25,000**, and $15,000 stays suspended.",
           "followups": [
-            "What if Kai worked 600 hours?",
-            "What would free the $25,000?",
-            "Does a guarantee of corporate debt help Kai?"
+            "What would free the $10,000 suspended at the second step?",
+            "Does guaranteeing the corporation's loan help Kai?",
+            "What if Kai had $8,000 of passive income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.loss-limit-forms.card-matters.v2",
+          "id": "reg-reviewing-form-1040.loss-limit-forms.card-matters.v3",
           "preset": "card-matters",
-          "text": "A K-1 loss does not mean the owner may deduct it. A $50,000 loss with only $30,000 of basis overstates the deduction by $20,000, or $4,800 of tax at 24%. The forms also track suspended amounts, so the owner can prove and use them years later.",
+          "text": "A K-1 loss is an amount to be tested, not a deduction. The software will accept it as typed, and the forms are what force the tests to be made.\n\nSuppose Alex owns 40% of Grizzly Inc., an S corporation, and works there full time. The K-1 shows a $50,000 loss. Alex's basis is $30,000.\n\n- **Without Form 7203,** the preparer deducts $50,000.\n- **With it,** Alex deducts $30,000, and $20,000 is suspended.\n\nAt 24%, the first return understates tax by 24% × $20,000 = $4,800. The return asks whether a basis computation is attached, so the gap is visible to the IRS.\n\nThe second harm is to the record. If Alex's basis is not tracked, nobody knows that it is now zero. Next year Alex takes a $15,000 distribution and reports nothing, because distributions are \"never income.\" With no basis left and no new income, the $15,000 is taxable gain.\n\nAnd suppose the loss *was* limited to $30,000, but no form was filed. Three years later Alex has income and could use the suspended $20,000. Without a form that shows it, a new preparer will not know that it exists. It is worth $4,800 to Alex only if someone wrote it down.",
           "followups": [
-            "How is suspended loss tracked from year to year?",
             "When is Form 8582 not required?",
+            "How does a loan to the corporation add basis?",
             "What message appears if Form 7203 is missing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.loss-limit-forms.card-plain": 1,
-        "reg-reviewing-form-1040.loss-limit-forms.card-example": 1,
-        "reg-reviewing-form-1040.loss-limit-forms.card-matters": 2
+        "reg-reviewing-form-1040.loss-limit-forms.card-example": 2,
+        "reg-reviewing-form-1040.loss-limit-forms.card-matters": 3,
+        "reg-reviewing-form-1040.loss-limit-forms.card-detail": 1
       }
     }
   ]

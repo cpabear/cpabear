@@ -3,45 +3,45 @@
   "hash": "87c7b5b032b0",
   "answers": [
     {
-      "id": "TBS-TCP-00040.tbs-concept.v2",
+      "id": "TBS-TCP-00040.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Liquidating a subsidiary and forming a new entity each have their own nonrecognition rules.\n\n- **Subsidiary liquidation.** A parent that owns at least 80% recognizes nothing and takes carryover basis. The subsidiary recognizes gain only on property given to minority owners.\n- **Corporate formation.** It is generally tax-free if those who transfer property together own at least 80% of the stock right afterward. Services are not property. A transferor still has gain when the debt taken over exceeds the property's basis.\n- **Partnership formation.** No control test applies. A partner's basis includes a share of partnership debt, and a profits interest that meets the IRS safe harbor is not taxed on receipt.\n\nThe mortgage on the warehouse is what makes Larkin's two options differ. See [Comparing Formations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations).",
+      "text": "Moving property into or out of a business entity is taxed when it amounts to cashing out, and is usually not taxed when the owner has only changed the form of an investment. Each of these transactions has its own test for that, and its own way of keeping the untaxed gain alive in basis.\n\n- **Liquidating a subsidiary (§332).** When a parent corporation owns at least 80% of the vote and value, the assets stay in the same corporate family. Neither recognizes gain on what the parent receives, and the parent steps into the subsidiary's basis in each asset. Property that goes to a minority shareholder leaves the family, so the subsidiary recognizes gain on it, though not loss.\n- **Forming a corporation (§351).** The exchange is tax-free if those who transfer property own at least 80% of the stock right afterward. Services are not property. There is still gain to the extent of cash received, or of debt taken over in excess of the property's basis.\n- **Forming a partnership (§721).** There is no control test. A partner relieved of a debt also takes on a share of the partnership's debts, so only the net relief counts, and it is taxed only if it exceeds basis.\n- **Basis in the new interest.** Start with the basis of the property and subtract the debt the entity takes over. Then add any gain recognized and, for a partner only, the share of entity debt.\n- **Interests given for services.** Stock is ordinary income at its value. A partnership interest in future profits alone is generally not taxed on receipt, because it would bring nothing if the partnership were liquidated that day.\n\nFor Larkin, the first transaction supplies a figure the second one needs. After that, the mortgage is what separates the two options. See [Comparing Formations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations).",
       "followups": [
-        "When is stock received for services taxable?",
-        "Why does debt above basis create gain under section 351?",
-        "What makes a profits interest tax-free?"
+        "What if a contributor to the partnership received cash soon afterward?",
+        "When is an assumed debt treated entirely as boot?",
+        "How is a capital interest given for services taxed?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00040.tbs-steps.v2",
+      "id": "TBS-TCP-00040.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Tidewater's gain (B2).** From the Tidewater liquidation exhibit, only Strand's land counts, because Larkin is an 80% parent: $100,000 - $40,000 = $60,000.\n2. **Larkin's result (B3).** Larkin owns 90%, so choose no gain or loss with a carryover basis.\n3. **Warehouse basis (B4).** Larkin takes over Tidewater's adjusted basis in the warehouse, which is $480,000.\n4. **Corporation gain (second table, B2).** The Proposal for Harborline Logistics puts a $600,000 mortgage on the warehouse. Debt above basis is gain: $600,000 - $480,000 = $120,000.\n5. **LLC gain (C2).** Larkin's net debt relief is $600,000 - $408,000 = $192,000, which is treated as cash received. That is below Larkin's $480,000 basis, so enter 0.\n6. **Stock basis (B3).** Take the property basis, subtract the debt taken over, and add the gain recognized: $480,000 - $600,000 + $120,000 = 0.\n7. **LLC basis (C3).** Take the property basis, subtract the debt relieved, and add Larkin's debt share: $480,000 - $600,000 + $408,000 = $288,000.\n8. **Pruitt, corporation (B4).** Stock for services is ordinary income. The corporation's net assets are the warehouse and cash less the mortgage: $1,200,000 + $300,000 - $600,000 = $900,000. Pruitt's 10% is worth $90,000.\n9. **Pruitt, LLC (C4).** A profits interest within the IRS safe harbor is not taxed on receipt, so enter 0.\n10. **Section 351 (third table, B2).** Choose yes, because Larkin and Odell, who transfer property, together own 90% of the stock. Control needs 80%, and Pruitt's services are not property.",
+      "text": "1. **Tidewater's gain (first table, B2).** The liquidation exhibit shows Larkin with 90%, so §332 covers everything Larkin receives, and the warehouse and equipment produce no gain. The vacant land went to Eva Strand, a minority shareholder, so it is treated as sold: $100,000 - $40,000 = **$60,000**.\n2. **How Larkin is taxed (B3).** Choose no gain or loss, with a carryover of Tidewater's basis in each asset. Larkin has held at least 80% since 2015. Spreading the $350,000 stock basis over the assets is the tempting wrong choice: that basis simply disappears.\n3. **Warehouse basis (B4).** It carries over from the table: **$480,000**. Neither the $1,200,000 value nor the mortgage changes it.\n4. **Does §351 apply? (third table, B2).** Settle this before the corporation column. Larkin and Odell transfer property and own 60% + 30% = 90%, which is at least 80%, so choose the **Yes** that names those two. Pruitt gives only services, so that 10% does not count toward control, but it does not spoil the exchange.\n5. **Larkin's gain, corporation (second table, B2).** The Harborline proposal has the corporation take the warehouse subject to a $600,000 mortgage. The excess over basis is gain under §357(c): $600,000 - $480,000 = **$120,000**. The loan paid for an addition to the warehouse, so it had a business purpose and is not all treated as cash.\n6. **Larkin's gain, LLC (C2).** Larkin sheds $600,000 of debt but takes a $408,000 share of it back. The net relief, $192,000, counts as cash received. It is less than the $480,000 basis, so the gain is **0**.\n7. **Larkin's stock basis (B3).** $480,000 - $600,000 + $120,000 = **0**.\n8. **Larkin's LLC basis (C3).** $480,000 - $600,000 + $408,000 = **$288,000**. The share of debt stays in a partner's basis, which is why the same contribution leaves Larkin better off here.\n9. **Pruitt, corporation (B4).** Stock for services is ordinary income at its value. Net assets are $1,200,000 + $300,000 - $600,000 = $900,000, and 10% of that is **$90,000**. Using the $1,500,000 of gross assets would give $150,000 and ignore the mortgage.\n10. **Pruitt, LLC (C4).** The proposal says that Pruitt's interest is in future profits only and meets the IRS safe harbor, so nothing is taxed on receipt: **0**. Pruitt pays tax on a share of the profits as they are earned.",
       "followups": [
-        "Why would a loss on Strand's land be disallowed?",
-        "Why does the LLC avoid Larkin's gain?",
-        "What happens to Larkin's Tidewater stock basis?"
+        "How is Eva Strand taxed on receiving the land?",
+        "What would Harborline's basis in the warehouse be under each option?",
+        "What if Pruitt's share of the stock were 25%?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00040.tbs-exhibits.v2",
+      "id": "TBS-TCP-00040.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Tidewater Supply Inc.: Liquidation.** Use each asset's basis and value, who received it, and the ownership percentages. Decide whether the basis in the Tidewater stock plays any part. The mortgage carries into the new entity, so note why it was taken out. You can skip the dates of the plan and the distribution.\n\n**Proposal for Harborline Logistics.** Use the contributions, each owner's interest, and how Pruitt's differs between options. For the LLC, use Larkin's given mortgage share. The stock percentages matter for the control test. Note that no owner guarantees the mortgage, and check what Pruitt contributes.",
+      "text": "**Tidewater Supply Inc.: Liquidation.** This answers the first table and gives you the basis that Larkin brings to Harborline.\n\n- **Share of stock.** Compare each shareholder's percentage, and how long it has been held, with the test for a parent corporation. The two shareholders may not be in the same position.\n- **Distributed to.** Go down the assets and note who received each. That decides whether Tidewater is treated as having sold it.\n- **Tidewater's adjusted basis and value.** Use the difference only for an asset on which gain counts. For what Larkin receives, decide whether the old basis or the value carries on.\n- **Basis in the stock.** Decide whether Larkin's $350,000 has any part in the result. Eva Strand's $25,000 changes no answer, because nothing in the task asks about Strand's own gain.\n- **The mortgage.** Read why the money was borrowed. That matters later, when a new entity takes the warehouse subject to it.\n\n**Proposal for Harborline Logistics.** This is for the second and third tables.\n\n- **What each person puts in.** Sort Larkin, Odell, and Pruitt by whether they transfer property. Then add the stock of those who do and compare it with the control test.\n- **The mortgage.** For the corporation, compare it with Larkin's basis in the warehouse. For the LLC, use the $408,000 share the tax adviser gives, and find the change in what Larkin owes.\n- **Value of the assets.** To value stock given for services, use the assets less what the entity owes.\n- **Pruitt's two interests.** Compare what each would be worth if the business were wound up on its first day.\n- **Percentages in Option 2.** The capital and profit shares explain how the LLC is set up. The mortgage share is given, so you do not have to work it out from them.",
       "followups": [
-        "How is a subsidiary liquidation taxed?",
-        "What is the control test for a corporation?",
-        "How does partnership debt affect basis?"
+        "Why does §351 have a control test when §721 has none?",
+        "What tax attributes pass to a parent when it liquidates a subsidiary?",
+        "What makes a debt nonrecourse to the partners?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00040.tbs-concept": 2,
-    "TBS-TCP-00040.tbs-steps": 2,
-    "TBS-TCP-00040.tbs-exhibits": 2
+    "TBS-TCP-00040.tbs-concept": 3,
+    "TBS-TCP-00040.tbs-steps": 3,
+    "TBS-TCP-00040.tbs-exhibits": 3
   }
 }

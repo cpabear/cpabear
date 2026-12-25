@@ -3,33 +3,33 @@
   "hash": "8c19bc4b123c",
   "answers": [
     {
-      "id": "MCQ-ISC-00640.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00640.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to reject the proposal, since prior years' evidence cannot reduce Year 3 testing. A Type 2 opinion rests on evidence for its own period.\n\n**Reject it, since prior years' evidence cannot reduce Year 3 testing.** This is the answer. Prior-period results do not justify less testing, even with current evidence added. The sample should come from all of Year 3.\n\n**Accept it, since the review operated without deviations in each of the two prior years.** A clean history says nothing about whether the review ran in early Year 3.\n\n**Accept it if management represents in writing that the review has not changed since Year 1.** A representation is not evidence that the control operated, and prior results still cannot reduce testing.\n\n**Accept it if the fourth-quarter review turns out to have no deviations.** One quarter says nothing about the first three quarters of Year 3.",
+      "text": "The answer is to reject the proposal, since prior years' evidence cannot reduce Year 3 testing. A Type 2 report gives an opinion on how controls operated throughout its own period, and evidence about earlier periods does not reduce the testing that period needs.\n\n**Reject it, since prior years' evidence cannot reduce Year 3 testing.** This is the answer. Evidence from prior examinations about how controls operated in prior periods does not provide a basis for reducing testing in the current period, even when it is combined with current evidence. The senior's plan is exactly that combination: one quarter of current evidence topped up with two years of history. The service auditor instead draws its sample of Year 3 reviews from the whole year.\n\n**Accept it, since the review operated without deviations in each of the two prior years.** A clean history is good news about Year 1 and Year 2, but each Type 2 report covers its own period. The review could have been skipped in the first quarter of Year 3 however well it ran before.\n\n**Accept it if management represents in writing that the review has not changed since Year 1.** A representation is not evidence that the control operated. And even if the review truly has not changed, the rule does not bend: prior years' results cannot reduce current testing.\n\n**Accept it if the fourth-quarter review turns out to have no deviations.** One quarter's result says nothing about the first three quarters of Year 3. This is the senior's plan with a condition attached, and the condition does not fill the gap.\n\nThe proposal borrows an idea from financial statement audits, where the auditor may use evidence from earlier audits for some controls that have not changed. A SOC examination does not allow it: each control is tested across its own period, every time.",
       "followups": [
         "Can prior SOC reports still shape the service auditor's risk assessment?",
         "Does the same rule apply in a SOC 1® examination?",
         "What if the access review changed during Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00640.mcq-concept.v2",
+      "id": "MCQ-ISC-00640.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A Type 2 report tells users whether controls worked during a particular period. Year 3 users want to know about Year 3.\n\nSo evidence from prior examinations about prior periods does not justify reducing current testing, even when current evidence supplements it. This differs from a financial statement audit, where prior evidence can sometimes be used for unchanged controls. Each SOC Type 2 period stands on its own. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
+      "text": "This question tests the rule that each Type 2 period stands on its own evidence.\n\nThe idea: a Type 2 report tells users whether controls worked during a particular period. Users of the Year 3 report want to know about Year 3. How the control ran in Year 1 and Year 2 is history; it cannot show that someone performed the access review in the first quarter of Year 3.\n\nThe rule: testing covers the whole period, and evidence obtained in prior examinations about the operation of controls in prior periods does not provide a basis for reducing testing in the current period, even when it is supplemented with evidence obtained during the current period. That differs from a financial statement audit:\n\n| Setting | Can prior-period evidence reduce current tests of controls? |\n|---|---|\n| Financial statement audit | Yes, for some controls that have not changed |\n| SOC examination, Type 2 | No: each control is tested across its own period every time |\n\nApplied to Bear Co.: the quarterly user access review ran four times in Year 3. The senior's plan would test only the fourth-quarter review and cover the first three quarters with Year 1 and Year 2 results. That is prior-period evidence supplemented with current evidence, the combination the rule rejects. The service auditor draws its Year 3 sample from the whole year, so the proposal should be rejected. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
       "followups": [
         "How does a control's frequency affect the Year 3 sample?",
         "Can internal audit's testing reduce the service auditor's work?",
         "Is inquiry about the review ever enough on its own?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-ISC-00640.mcq-explain-choices": 2,
-    "MCQ-ISC-00640.mcq-concept": 2,
+    "MCQ-ISC-00640.mcq-explain-choices": 3,
+    "MCQ-ISC-00640.mcq-concept": 3,
     "MCQ-ISC-00640.mcq-remember": 1
   }
 }

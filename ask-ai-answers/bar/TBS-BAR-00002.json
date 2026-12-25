@@ -3,45 +3,45 @@
   "hash": "5c644a21a021",
   "answers": [
     {
-      "id": "TBS-BAR-00002.tbs-concept.v2",
+      "id": "TBS-BAR-00002.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A standard cost system compares what production did cost with what it should have cost. Each difference is split into a price part and a quantity part, which point to different causes.\n\n- **Price variances.** Actual quantity times the gap between actual and standard price. Here materials are measured when purchased.\n- **Quantity and efficiency variances.** The gap between actual quantity and the standard quantity allowed for actual output, at standard price.\n- **Sign.** Spending more than standard is unfavorable and is recorded as a debit. Spending less is a credit.\n- **Linked causes.** One decision can move several variances, so judge them together.\n\nHere a cheaper alloy and a union raise hit the same month, so sort out which variances each one caused. See [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "text": "A standard cost is what one unit should cost: how much of each input it should use, and what that input should cost. When the actual cost differs, there are only two reasons. The company paid a different price for the input, or it used a different amount. Splitting the gap into those two parts matters because different people and events lie behind them.\n\n- **Price and rate variances.** Actual quantity times the difference between the actual and the standard price. For materials, the quantity depends on when the company measures the variance: the amount bought or the amount used. Labor cannot be stored, so its rate variance always uses the hours worked.\n- **Quantity and efficiency variances.** The actual amount used less the amount allowed, times the standard price. The amount allowed is for the output actually made, not the output planned. Using the standard price keeps price changes out of this variance.\n- **Recording them.** Work in process receives only the standard cost of the output. The payable is recorded at the actual amount. The variance accounts take the difference: a debit when actual cost is above standard, a credit when it is below.\n- **Linked variances.** One decision can make one variance look good and others look bad. To judge the decision, add up every variance it caused, whichever department it appears in, and leave out those with another cause.\n\nFor Tilbury, two things changed on October 1: the supplier and the wage rate. Before you judge the supplier, decide which of the two lies behind each variance. See [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
       "followups": [
-        "Why is the price variance measured at purchase?",
-        "Why does the budgeted output not affect these variances?",
-        "Who is usually responsible for a materials quantity variance?"
+        "How do ideal and attainable standards differ?",
+        "What are variable overhead spending and efficiency variances?",
+        "How is output measured when work in process remains?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00002.tbs-steps.v2",
+      "id": "TBS-BAR-00002.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Materials price (B2).** The invoices give $69,000 ÷ 60,000 = $1.15 a pound. Against the $1.20 standard, 60,000 × $0.05 = $3,000 favorable, so enter -3,000.\n2. **Materials quantity (B3).** The 12,000 skillets should use 12,000 × 4.5 = 54,000 pounds. The extra 1,800 pounds, at $1.20, give $2,160 unfavorable.\n3. **Labor rate (B4).** The actual rate is $128,000 ÷ 5,000 = $25.60. The extra $0.60 on 5,000 hours is $3,000 unfavorable.\n4. **Labor efficiency (B5).** Standard hours are 12,000 × 0.4 = 4,800. The extra 200 hours at $25 are $5,000 unfavorable.\n5. **Supplier effect (second table, B2).** The plant manager blames the alloy for the extra pounds and hours. Add the two unfavorable usage variances and subtract the price saving: $2,160 + $5,000 - $3,000 = $4,160. Leave out the union's rate raise.\n6. **Conclusion (second table, B3).** Choose \"Return to the former supplier unless Ostrander's alloy improves\", because the extra alloy and labor cost more than the price saved.\n7. **Purchase (entry 1).** Raw materials go in at standard cost, 60,000 pounds × $1.20 = $72,000, and the payable at the invoice amount.\n\n```journal\nDr. Raw Materials[a] 72,000\nCr. Materials Price Variance[var] 3,000\nCr. Accounts Payable[l] 69,000\n```\n\n8. **Issue (entry 2).** Work in process gets the standard 54,000 pounds, while raw materials lose the 55,800 pounds issued, both at $1.20.\n\n```journal\nDr. Work in Process[a] 64,800\nDr. Materials Quantity Variance[var] 2,160\nCr. Raw Materials[a] 66,960\n```\n\n9. **Payroll (entry 3).** Work in process gets 4,800 standard hours at $25, and wages payable gets the actual payroll.\n\n```journal\nDr. Work in Process[a] 120,000\nDr. Labor Rate Variance[var] 3,000\nDr. Labor Efficiency Variance[var] 5,000\nCr. Wages Payable[l] 128,000\n```",
+      "text": "1. **Materials price (first table, B2).** The cost card says that this variance is recorded at purchase, so use the 60,000 pounds bought. The actual price is $69,000 ÷ 60,000 = $1.15 a pound: 60,000 × ($1.15 - $1.20) = **-$3,000**, favorable. The 55,800 pounds used would give only $2,790.\n2. **Materials quantity (B3).** The 12,000 skillets made should take 12,000 × 4.5 = 54,000 pounds. Production used 55,800: (55,800 - 54,000) × $1.20 = **$2,160** unfavorable. The 11,000 skillets budgeted do not matter, and neither does the $1.15 price.\n3. **Labor rate (B4).** The payroll gives $128,000 ÷ 5,000 = $25.60 an hour: 5,000 × ($25.60 - $25.00) = **$3,000** unfavorable.\n4. **Labor efficiency (B5).** Standard hours are 12,000 × 0.4 = 4,800: (5,000 - 4,800) × $25.00 = **$5,000** unfavorable.\n5. **Effect of the supplier (second table, B2).** The plant manager ties the lower price, the extra alloy, and the extra hours to Ostrander: -$3,000 + $2,160 + $5,000 = **$4,160** unfavorable. The labor rate variance comes from the union contract, so it stays out.\n6. **Conclusion (B3).** Choose **Return to the former supplier unless Ostrander's alloy improves: the extra alloy and labor cost more than the price saved**. The $3,000 saved brought $2,160 + $5,000 = $7,160 of extra cost. Blaming production for the scrap and the hours would credit purchasing for a choice that lost money.\n7. **Purchase (entry 1).** Raw materials are carried at standard, 60,000 × $1.20 = $72,000. The payable is the invoice amount.\n\n```journal\nDr. Raw Materials[a] 72,000\nCr. Materials Price Variance[var] 3,000\nCr. Accounts Payable[l] 69,000\n```\n\n8. **Issue (entry 2).** Raw materials give up the pounds issued, 55,800 × $1.20 = $66,960. Work in process takes only the pounds allowed, 54,000 × $1.20 = $64,800.\n\n```journal\nDr. Work in Process[a] 64,800\nDr. Materials Quantity Variance[var] 2,160\nCr. Raw Materials[a] 66,960\n```\n\n9. **Payroll (entry 3).** Work in process takes the hours allowed at the standard rate, 4,800 × $25.00 = $120,000. The liability is the actual payroll, and the two unfavorable variances are debits.\n\n```journal\nDr. Work in Process[a] 120,000\nDr. Labor Rate Variance[var] 3,000\nDr. Labor Efficiency Variance[var] 5,000\nCr. Wages Payable[l] 128,000\n```",
       "followups": [
-        "What if the price variance were measured when materials are used?",
-        "How are variances disposed of at period-end?",
-        "Why is raw materials inventory carried at standard cost?"
+        "How are these variances closed at the end of the year?",
+        "What would October's variable overhead variances show?",
+        "What if Tilbury had made only 11,000 skillets?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00002.tbs-exhibits.v2",
+      "id": "TBS-BAR-00002.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Standard Cost Card.** Take the standard pounds, price, hours, and wage rate. The note below says when the materials price variance is recorded and what goes into work in process. You can skip both overhead lines and the 11,000 budgeted skillets.\n\n**October Production and Cost Report.** Completed skillets set the standard quantity and hours allowed. Pounds purchased and the invoice total go with the price variance and the first entry. Pounds issued go with the quantity variance and the second entry. Hours and payroll serve the labor variances and the third entry. Skip variable overhead and the selling price.\n\n**Email from Plant Manager.** Use this for the second table. Note which extra usage and hours the manager ties to Ostrander's alloy. Also decide whether the union raise belongs to the supplier change.",
+      "text": "**Standard Cost Card.** This gives the \"should have been\" side of every variance.\n\n- **Materials and labor lines.** Take the standard quantity and the standard price from each. The quantity is for one skillet, so it must be scaled to an output. Decide which output.\n- **Overhead lines.** The task covers only materials and labor, so both overhead lines change no answer.\n- **The note under the table.** It settles two things: when the materials price variance is recorded, and the cost at which raw materials and work in process are carried. The first and second entries depend on both.\n- **Budgeted production.** Compare the 11,000 skillets with the number completed, and decide which one a variance of this kind should use.\n\n**October Production and Cost Report.** This gives the actual side.\n\n- **Skillets completed.** There was no work in process at either end of the month, so this is all of October's output.\n- **Pounds purchased and pounds issued.** They differ, and each goes with a different variance and a different entry.\n- **Invoice total and payroll.** Divide each by its quantity to get the actual price and the actual rate.\n- **Labor hours worked.** Compare them with the hours the output allows.\n- **Variable overhead and the selling price.** These change no answer.\n\n**Email from Plant Manager.** This is for the second table. It describes two changes made on the same day.\n\n- **The new supplier.** List each effect the manager puts down to the alloy, good and bad, and match it to a variance from the first table.\n- **The union contract.** Ask whether this would have happened with the former supplier. Compare the size of the raise with the actual rate you computed.\n- **The four conclusions.** Test each one against the net effect and against who made the decision.",
       "followups": [
-        "What is the standard quantity allowed for actual output?",
-        "How can a cheaper material affect labor variances?",
-        "Which price does the materials quantity variance use?"
+        "What does standard quantity allowed mean?",
+        "Why do many companies record price variances at purchase?",
+        "How can a cheaper material affect labor hours?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00002.tbs-concept": 2,
-    "TBS-BAR-00002.tbs-steps": 2,
-    "TBS-BAR-00002.tbs-exhibits": 2
+    "TBS-BAR-00002.tbs-concept": 3,
+    "TBS-BAR-00002.tbs-steps": 3,
+    "TBS-BAR-00002.tbs-exhibits": 3
   }
 }

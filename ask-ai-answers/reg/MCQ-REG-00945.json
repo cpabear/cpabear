@@ -3,16 +3,16 @@
   "hash": "f6921ecffcb0",
   "answers": [
     {
-      "id": "MCQ-REG-00945.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00945.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Hiring two sales clerks for the winter season.\" Implied authority covers what is reasonably necessary to carry out express authority, judged by custom and position.\n\n**Hiring two sales clerks.** This is the answer. Dana cannot sell equipment in the busy season without staff, and local ski shops customarily add clerks then.\n\n**Selling Bear's building.** This would end the business Dana was hired to manage. A decision that large belongs to Bear.\n\n**Borrowing $200,000 for a second shop.** Dana was hired to run the existing shop. Expanding the business is Bear's decision.\n\n**Guaranteeing a supplier's loan.** A guarantee makes Bear answer for another company's debt. It does nothing to help buy or sell equipment.",
+      "text": "The answer is \"Hiring two sales clerks for the winter season.\" Implied authority covers what is reasonably necessary to carry out the agent's express authority, judged by custom and the agent's position. Staffing a busy shop fits that test; the other three acts go well beyond running the shop's sales.\n\n**Hiring two sales clerks.** This is the answer. Dana's express authority is to buy ski equipment and sell it to customers. A shop cannot sell during its busiest season without enough staff, and ski shops in the area customarily add clerks for that season. Hiring them is reasonably necessary to what Bear expressly authorized, so it is within Dana's implied actual authority.\n\n**Selling Bear's building.** Disposing of the principal's real estate is not part of buying and selling ski equipment. It would end the very business Dana was hired to manage, and a decision that large belongs to Bear.\n\n**Borrowing $200,000 for a second shop.** Expanding the business is the principal's decision. Dana was hired to run the existing shop, and a large loan to open another one is not reasonably necessary to that.\n\n**Guaranteeing a supplier's loan.** A guarantee makes Bear answer for another company's debt. It does nothing to help Dana buy and sell equipment, so it cannot be implied from her express authority.\n\nA quick test for implied authority: ask whether the agent could do the job the principal gave her without the act. Dana cannot staff a busy shop without clerks, but she can run it without selling the building, borrowing for expansion, or guaranteeing anyone's debt.",
       "followups": [
         "What is the difference between express and implied authority?",
         "Could a store manager have implied authority to buy inventory?",
         "Would Bear be bound if Dana hired ten clerks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00945.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00945.mcq-explain-choices": 2,
+    "MCQ-REG-00945.mcq-explain-choices": 3,
     "MCQ-REG-00945.mcq-concept": 1
   }
 }

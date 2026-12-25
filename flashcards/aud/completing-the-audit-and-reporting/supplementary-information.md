@@ -26,15 +26,15 @@ Three limited procedures on RSI
 
 These procedures provide no assurance.
 
-## rsi-paragraph-content
-title: Report paragraph on RSI
+## rsi-section-content
+title: Report section on RSI
 section: reporting-on-rsi
 
 Nonissuer's RSI in order: what the report says
 
 ???
 
-An **other-matter paragraph** identifies the RSI and states that:
+A **separate section**, headed "Required Supplementary Information," identifies the RSI and states that:
 
 1. The framework requires it.
 2. The auditor applied certain **limited procedures**.
@@ -61,7 +61,7 @@ City omits MD&A: opinion on the basic statements
 
 ???
 
-**Unmodified.** RSI is not part of the basic financial statements, so a problem with it is never a reason to qualify the opinion on them. The other-matter paragraph describes the omission.
+**Unmodified.** RSI is not part of the basic financial statements, so a problem with it is never a reason to qualify the opinion on them. The report's section on RSI describes the omission.
 
 ## rsi-issuer-vs-nonissuer
 title: When the report mentions RSI
@@ -108,7 +108,7 @@ section: reporting
 
 ???
 
-1. An **other-matter paragraph** in the auditor's report on the financial statements.
+1. A **separate section** of the auditor's report on the financial statements, headed "Supplementary Information."
 2. A **separate report**.
 
 ## misstated-supplementary-information

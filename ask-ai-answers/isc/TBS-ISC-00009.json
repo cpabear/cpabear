@@ -3,45 +3,45 @@
   "hash": "19c2661e24f6",
   "answers": [
     {
-      "id": "TBS-ISC-00009.tbs-concept.v1",
+      "id": "TBS-ISC-00009.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Patches and system settings both need a standard to compare against, plus evidence that the standard was followed.\n\n- **Patching.** Deploy within the severity deadline, test in staging first, and confirm installation by scan before closing.\n- **Emergency patch.** An actively exploited critical flaw may be patched at once, with testing by the next business day.\n- **Exception.** A patch that cannot meet its deadline needs an approved, time-limited exception with compensating controls.\n- **Configuration.** Compare live settings with the approved baseline. Trace each difference to an approval, and decide new settings after upgrades.\n\nHere, measure each patch by its dates and records, and each setting against baseline and change records. See [Patch Management](/isc/information-systems/change-management#patch-management).",
+      "text": "Patches and system settings both change how a system behaves, so each needs an approved standard, a record of what was done, and a check that the two agree. When something cannot follow the standard, someone with authority has to decide that and write it down.\n\n- **Deadline.** Severity sets how long IT has, counted from the vendor's release. The more serious the flaw, the shorter the period.\n- **Testing.** A patch is tried in staging first, because a fix for one thing can break another. The emergency route for a flaw under attack changes the order and still requires the test.\n- **Validation.** Deploying a patch and having it installed are not the same. A scan shows whether it reached every server, so the ticket stays open until then.\n- **Exception.** When a patch cannot go in on time, the business owner accepts the remaining risk in writing, before the deadline, for a limited period and with compensating controls. Waiting without a decision is not an exception.\n- **Baseline.** This is the approved set of values for a system. A live value that differs from it may still be proper, so trace each difference to a change record before you judge it.\n- **Upgrades.** A new version can bring settings that did not exist before, at whatever value the vendor chose. Each one needs a decision by the company.\n\nFor Ferrell & Dunn, work out each patch's deadline, then check its test, its scan, and any exception. For each setting, ask who decided the live value, and when. See [Patch Management](/isc/information-systems/change-management#patch-management).",
       "followups": [
-        "What should an exception for an unpatched system contain?",
-        "Why scan after deploying a patch?",
-        "How can an upgrade change configuration settings?"
-      ],
-      "model": "claude-code",
-      "written": "2026-12-24"
-    },
-    {
-      "id": "TBS-ISC-00009.tbs-steps.v2",
-      "preset": "tbs-steps",
-      "text": "1. **P-0411 (first table, B2).** The Patch Log shows a staging test, deployment in 7 days against a 14-day limit, and a clean scan before closing, so it Complies with the standard.\n2. **P-0418 (B3).** A high patch is due within 30 days of release. April 21 plus 30 days is May 21, but it went in June 2: Deployed after the deadline.\n3. **P-0426 (B4).** It was closed with no scan, and the later routine scan does not replace validation: Ticket closed without confirming installation.\n4. **P-0429 (B5).** It is high severity with no active exploitation, so testing was required: Deployed without testing in staging.\n5. **P-0433 (B6).** No patch exists. The deadline was June 1, 14 days after May 18, and EX-07 was approved before then, has compensating controls, and expires within 180 days: Complies with the standard.\n6. **P-0440 (B7).** No exception was requested before the June 16 deadline: Not applied, with no approved exception.\n7. **P-0447 (B8).** It was actively exploited, deployed by emergency change, and tested the next day: Complies with the standard.\n8. **Price tolerance (second table, B2).** The Configuration Comparison Report shows that the live 2% equals the approved baseline, so choose No exception.\n9. **Second approval amount (B3).** CHG-3091 was approved before the change: Approved change that the baseline does not yet reflect.\n10. **Duplicate invoice check (B4).** No record supports weakening it: Changed without an approved change request.\n11. **Own journal approval (B5).** The upgrade left the vendor default and the review never happened: New setting left at its vendor default without a decision.",
-      "followups": [
-        "Why is a later routine scan not enough for P-0426?",
-        "What must happen to the baseline after CHG-3091?",
-        "Which compensating controls reduce the risk of an unpatched system?"
+        "Who should decide parameter values for purchased software?",
+        "What are the steps of patch management?",
+        "What is a virtual patch?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00009.tbs-exhibits.v1",
-      "preset": "tbs-exhibits",
-      "text": "**Patch Management Standard.** This is the yardstick for the first table. Note each severity's deadline, the testing rule and its emergency exception, the scan needed before closing, and what a written exception requires.\n\n**Patch Log.** For each ticket, count from the vendor release to deployment, then check testing, the scan, and the closing date. Where nothing was deployed, look for an exception, who approved it, when, and for how long.\n\n**Configuration Comparison Report.** It feeds the second table. Compare baseline and live values, then check the change record: its approval date and any ticket note. The last-changed column shows when and how each setting moved. The password row has no response.",
+      "id": "TBS-ISC-00009.tbs-steps.v3",
+      "preset": "tbs-steps",
+      "text": "1. **P-0411 (first table, B2).** The Patch Management Standard gives a critical patch 14 days. The Patch Log shows release on April 7, a staging test on April 9, deployment on April 14, and a scan of 12 of 12 servers before closing: **Complies with the standard**.\n2. **P-0418 (B3).** A high patch has 30 days: April 21 plus 30 is May 21. It went in on June 2, 42 days after release, with no exception: **Deployed after the deadline**.\n3. **P-0426 (B4).** It was tested and on time, but the ticket closed on May 12 with no scan: **Ticket closed without confirming installation**. The routine scan on June 9 found all 20 servers patched, but for four weeks nobody knew that.\n4. **P-0429 (B5).** It was on time and scanned, but had no staging test. Section 2.2 allows that order only for a critical flaw under attack, and this patch is rated high. The vendor's view of the risk is no exemption: **Deployed without testing in staging**.\n5. **P-0433 (B6).** No patch exists, so look at the exception. The deadline was May 18 plus 14 days, June 1. EX-07 was approved on May 26 by the business owner, isolates the scanners, blocks the service, and expires after 173 days, within 180: **Complies with the standard**.\n6. **P-0440 (B7).** Holding back a patch that breaks payroll may be sensible, but the deadline was June 16, and nobody asked for an exception: **Not applied, with no approved exception**. The IT manager is not the business owner, and waiting is not a compensating control.\n7. **P-0447 (B8).** This critical flaw was under attack, so it could go in at once, under CHG-3120. The staging test came the next day, and the scan covered both gateways before closing: **Complies with the standard**.\n8. **Match tolerance (second table, B2).** The Configuration Comparison Report shows 2% in both columns, with a change record behind it: **No exception**.\n9. **Second approval amount (B3).** The live $50,000 differs from $25,000, but the controller approved CHG-3091 on May 29, before the change on June 3: **Approved change that the baseline does not yet reflect**. The baseline is what needs updating.\n10. **Duplicate invoice check (B4).** It went from blocking to warning on June 20, and no change record exists: **Changed without an approved change request**. Every invoice since then has had a weaker check.\n11. **Own journal entries (B5).** The setting arrived with version 9.2 at the vendor's value, and the ticket puts the review off until later: **New setting left at its vendor default without a decision**. The upgrade had a ticket, but nobody chose this value.",
       "followups": [
-        "How are patch deadlines counted from release?",
-        "What is a baseline configuration?",
-        "When is a patch exception valid?"
+        "What should be done about duplicate payments since June 20?",
+        "What happens to EX-07 when it expires?",
+        "What could reduce the timekeeping server's risk for now?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
+    },
+    {
+      "id": "TBS-ISC-00009.tbs-exhibits.v2",
+      "preset": "tbs-exhibits",
+      "text": "**Patch Management Standard.** This is the yardstick for the first table.\n\n- **2.1.** Turn each severity into a last day by counting from the vendor's release.\n- **2.2.** Note the normal order, and both conditions for the emergency route.\n- **2.3.** It says what has to happen before a ticket may be closed.\n- **2.4.** List the parts of a valid exception: who approves it, by when, what it states, and how long it can last.\n\n**Patch Log.** Test every patch in the same order.\n\n- **Vendor release and production deployment.** Count the days and compare them with the limit for its severity.\n- **Staging test.** Look at the date and the result. Where there is none, ask whether 2.2 excuses it.\n- **Scan and status.** Compare the date of the scan with the date the ticket was closed.\n- **The two patches not deployed.** Read the reason, then look for an exception and check it against each part of 2.4.\n- **The names of the systems.** The kind of server changes no answer.\n\n**Configuration Comparison Report.** This is for the second table.\n\n- **Baseline and live values.** Compare them first, and note whether each live value is tighter or looser than the approved one.\n- **Last changed and change record.** Use these to learn how the live value came about. Ask whether a record exists, who approved it, and whether the approval came before the change.\n- **The setting that is not in the baseline.** Ask how it came to be there and what the ticket note says about it.\n- **Minimum password length.** No row asks about it, so it changes no answer.",
+      "followups": [
+        "Which vendor defaults most often weaken controls?",
+        "What does a system component inventory list?",
+        "How often should live settings be compared with the baseline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00009.tbs-concept": 1,
-    "TBS-ISC-00009.tbs-steps": 2,
-    "TBS-ISC-00009.tbs-exhibits": 1
+    "TBS-ISC-00009.tbs-concept": 2,
+    "TBS-ISC-00009.tbs-steps": 3,
+    "TBS-ISC-00009.tbs-exhibits": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "759d3f9968cc",
   "answers": [
     {
-      "id": "MCQ-AUD-01002.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01002.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an accelerated filer that is not an emerging growth company. SOX 404(a) requires management's assessment of ICFR at every public company. 404(b) adds the auditor's opinion only for accelerated and large accelerated filers that are not emerging growth companies.\n\n**A non-accelerated filer on a national exchange.** It is public, so management assesses ICFR, but non-accelerated filers are exempt from 404(b).\n\n**An emerging growth company in its second year after its IPO.** Emerging growth companies are exempt from 404(b) while they keep that status.\n\n**A privately held manufacturer that borrows heavily from banks.** SOX applies to public companies. A nonissuer may choose an integrated audit under AU-C 940, but SOX does not require it.\n\n**An accelerated filer that is not an emerging growth company.** This is the answer. Its auditor opines on ICFR in an integrated audit under AS 2201.",
+      "text": "The answer is an accelerated filer that is not an emerging growth company. SOX has two layers: Section 404(a) requires management's assessment of ICFR at every public company, and Section 404(b) adds the auditor's opinion only for accelerated and large accelerated filers that are not emerging growth companies.\n\n**A non-accelerated filer on a national exchange.** Trading on an exchange makes it a public company, so management must assess and report on ICFR under Section 404(a). But non-accelerated filers are exempt from Section 404(b), so they file management's assessment without an auditor's opinion. The exchange listing is there to make the company sound big enough; filer status, not where the shares trade, decides.\n\n**An emerging growth company in its second year after its IPO.** Emerging growth companies are exempt from Section 404(b) while they keep that status, and this one still has it. Management reports on ICFR, but the auditor does not attest.\n\n**A privately held manufacturer that borrows heavily from banks.** SOX applies to public companies, and heavy borrowing does not make a company public. A nonissuer may engage its auditor for an integrated audit under AU-C 940 if it wants one, but SOX does not require it.\n\n**An accelerated filer that is not an emerging growth company.** This is the answer. It falls in the group Section 404(b) covers and in neither exempt group, so its auditor must express an opinion on ICFR in an integrated audit under AS 2201.",
       "followups": [
         "What does management's Section 404(a) report have to include?",
         "Why would a nonissuer choose an integrated audit under AU-C 940?",
         "How does the ICFR opinion differ from the financial statement opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01002.mcq-concept.v2",
+      "id": "MCQ-AUD-01002.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every public company owes investors its own evaluation of internal control over financial reporting (ICFR), but only the larger ones also need an outside opinion.\n\n- **SOX 404(a):** management of every public company assesses ICFR each year, using a suitable framework (almost always COSO).\n- **SOX 404(b):** the auditor attests to ICFR only for accelerated and large accelerated filers. Non-accelerated filers and emerging growth companies are exempt.\n\nNonissuers have no SOX duty, though they may engage an integrated audit under AU-C 940.\n\nSee [When an Integrated Audit Is Required](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#when-an-integrated-audit-is-required).",
+      "text": "This question tests who must have an auditor's opinion on internal control over financial reporting (ICFR). The idea is that every public company owes investors its own evaluation of its controls, but only the larger ones must also pay for an outside opinion on them.\n\nThe rule comes in two parts of SOX:\n\n- **Section 404(a):** the management of every public company assesses and reports on the effectiveness of ICFR each year, using a suitable framework (almost always COSO).\n- **Section 404(b):** the company's auditor also attests to ICFR, but only for accelerated filers and large accelerated filers. Non-accelerated filers and emerging growth companies give management's assessment without an auditor's opinion.\n\n| Company | Management's assessment | Auditor's opinion on ICFR |\n|---|---|---|\n| Accelerated or large accelerated filer, not an emerging growth company | Required | Required (AS 2201) |\n| Non-accelerated filer | Required | Not required |\n| Emerging growth company | Required | Not required |\n| Nonissuer | Not required by SOX | Optional (AU-C 940) |\n\nOf the four companies, only the accelerated filer that is not an emerging growth company lands in the first row, so it is the one whose auditor must express an opinion on ICFR. See [When an Integrated Audit Is Required](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#when-an-integrated-audit-is-required).",
       "followups": [
         "What is an integrated audit, exactly?",
         "Does management use the same framework as the auditor?",
         "Are banks subject to FDICIA required to have integrated audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01002.mcq-explain-choices": 2,
-    "MCQ-AUD-01002.mcq-concept": 2,
+    "MCQ-AUD-01002.mcq-explain-choices": 3,
+    "MCQ-AUD-01002.mcq-concept": 3,
     "MCQ-AUD-01002.mcq-remember": 1
   }
 }

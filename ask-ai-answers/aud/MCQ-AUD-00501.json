@@ -3,33 +3,33 @@
   "hash": "deffe3976c7f",
   "answers": [
     {
-      "id": "MCQ-AUD-00501.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00501.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Equal to inherent risk, because control risk is at the maximum.\" With no tests of operating effectiveness, control risk is at the maximum, so the combined risk is just the moderate inherent risk.\n\n**Below inherent risk, because the controls are designed well and implemented.** Design and implementation show a control could work, not that it did. Only testing can lower control risk.\n\n**Above inherent risk, because untested controls must be treated as deficient.** Skipping tests is an efficiency choice, not a finding of deficiency. It cannot push the risk above inherent risk.\n\n**At the maximum, whatever inherent risk is.** Control risk is at the maximum, but the combined risk still reflects inherent risk.\n\n**Equal to inherent risk, because control risk is at the maximum.** This is the answer. Controls give no reduction, so substantive procedures are designed for a moderate risk.",
+      "text": "The answer is equal to inherent risk, because control risk is at the maximum. Under SAS 145, the auditor assesses inherent risk and control risk separately. Without tests of operating effectiveness, control risk is at the maximum, and the risk of material misstatement equals inherent risk, here moderate.\n\n**Below inherent risk, because the controls are designed well and implemented.** Design and implementation show that a control exists and could work, not that it worked over the period. Only tests of operating effectiveness can support control risk below the maximum, and Honeycomb chose not to perform them.\n\n**Above inherent risk, because untested controls must be treated as deficient.** Choosing not to test controls is not a finding that they are deficient. It is an efficiency decision. Control risk at the maximum leaves the risk of material misstatement equal to inherent risk; it cannot push it above.\n\n**At the maximum, whatever inherent risk is.** This confuses control risk with the combined risk. Control risk is at the maximum, but the risk of material misstatement still reflects inherent risk, which Honeycomb assessed as moderate. A moderate inherent risk does not become a maximum risk of material misstatement because controls went untested.\n\n**Equal to inherent risk, because control risk is at the maximum.** This is the answer. With no tests of controls, control risk is at the maximum and adds no reduction, so the risk of material misstatement for payroll is the moderate inherent risk. Substantive procedures carry the full load and are designed for that level.",
       "followups": [
         "How does Honeycomb design substantive payroll procedures for moderate risk?",
         "When is a substantive approach more efficient than testing controls?",
         "Why evaluate payroll controls at all if Honeycomb won't test them?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00501.mcq-concept.v2",
+      "id": "MCQ-AUD-00501.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The risk of material misstatement has two parts, assessed separately. **Inherent risk** is how likely an assertion is to be misstated before controls. **Control risk** is the risk that controls will not prevent or detect the misstatement.\n\nControl risk drops below the maximum only with evidence that controls worked. Without tests, it is at the maximum, and the risk of material misstatement equals inherent risk.\n\nFor Panda's payroll, that is moderate. Evaluating design and implementation alone does not lower it.\n\nSee [Using the Results: Control Risk and Substantive Testing](/aud/audit-evidence-and-procedures/tests-of-controls#using-the-results-control-risk-and-substantive-testing).",
+      "text": "This question tests how a substantive approach affects the risk of material misstatement.\n\nUnder SAS 145, the auditor assesses the two parts of the risk of material misstatement separately. **Inherent risk** is the susceptibility of an assertion to misstatement before considering controls. **Control risk** is the risk that the entity's controls will not prevent or detect that misstatement. Controls can only lower the combined risk, and only if the auditor has evidence that they worked.\n\n| Test results | Assessed control risk | Effect on substantive procedures |\n|---|---|---|\n| Controls operated effectively, deviations within the tolerable rate | Below maximum | May be reduced |\n| Deviations exceed the tolerable rate | Maximum or close to it | Expanded to compensate |\n| Controls not tested (substantive approach) | Maximum | Full substantive procedures; risk of material misstatement equals inherent risk |\n\nHoneycomb is in the bottom row. It evaluated the design and implementation of Panda's payroll controls, which every audit requires, but that does not support a lower control risk. Without tests of operating effectiveness, control risk is at the maximum, and the risk of material misstatement for payroll equals the moderate inherent risk. Untested does not mean deficient, so the risk is not pushed above inherent risk, and it is not raised to the maximum either. Honeycomb designs its substantive procedures for a moderate risk. See [Using the Results: Control Risk and Substantive Testing](/aud/audit-evidence-and-procedures/tests-of-controls#using-the-results-control-risk-and-substantive-testing).",
       "followups": [
         "What evidence would let Honeycomb assess control risk below maximum?",
         "What changes if Honeycomb decides to rely on the controls?",
         "Can effective controls ever eliminate substantive payroll tests?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00501.mcq-explain-choices": 2,
-    "MCQ-AUD-00501.mcq-concept": 2,
+    "MCQ-AUD-00501.mcq-explain-choices": 3,
+    "MCQ-AUD-00501.mcq-concept": 3,
     "MCQ-AUD-00501.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "23f643a707d7",
   "answers": [
     {
-      "id": "MCQ-BAR-00735.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00735.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is operating, because it is judged against the machine itself. A sublessor classifies a sublease by looking at the underlying asset, not at its own right-of-use asset.\n\n**Sales-type, because it runs for the rest of the head lease.** The lease-term test compares the term with the machine's remaining life. The sublease covers 4 of 12 - 2 = 10 years, only 40%.\n\n**Sales-type, because it recovers nearly all of the right-of-use asset.** The 96% compares with the wrong amount. Against the machine's fair value, the payments are only 30%.\n\n**Operating, because a sublease cannot be a sales-type lease.** A sublease can be sales-type or direct financing if it meets the tests. This one meets none.\n\n**Operating, because it is judged against the machine itself.** This is the answer. The sublease meets none of the five criteria, and with no residual guarantee it also fails the direct financing test.",
+      "text": "The answer is operating, because it is judged against the machine itself. An intermediate lessor classifies a sublease by reference to the underlying asset, not its right-of-use asset, and measured against the machine, the sublease meets no test.\n\n**Sales-type, because it runs for the rest of the head lease.** This compares the sublease with the head lease. The lease-term criterion compares it with the machine's remaining economic life. On January 1, Year 3, the machine has 12 - 2 = 10 years left, and four years is 4 ÷ 10 = 40% of that, well short of a major part.\n\n**Sales-type, because it recovers nearly all of the right-of-use asset.** This applies the present value test to the wrong base. The 96% of the right-of-use asset's carrying amount is there to distract. The test compares the sublease payments with the fair value of the machine, and 30% is far from substantially all.\n\n**Operating, because a sublease cannot be a sales-type lease.** The conclusion is right but the reason is wrong. A sublease can be sales-type or direct financing when, judged against the underlying asset, it meets the tests. This one is operating only because it meets none of them.\n\n**Operating, because it is judged against the machine itself.** This is the answer. Against the machine, the sublease covers 40% of the remaining economic life and 30% of fair value. There is no ownership transfer, purchase option, or specialized asset, and with no residual value guarantee, the direct financing test fails as well.\n\nAs an operating sublessor, Grizzly keeps its right-of-use asset and lease liability from the head lease and recognizes sublease income straight-line.",
       "followups": [
         "What if the sublease ran for eight of the ten remaining years?",
         "Does the head lease's classification affect the sublease?",
         "What does Grizzly do with its lease liability now?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00735.mcq-concept.v2",
+      "id": "MCQ-BAR-00735.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A sublessor is still a lessee under the head lease and is now also a lessor. It classifies the sublease **by reference to the underlying asset**, not its right-of-use asset.\n\n| Test | Against the right-of-use asset (wrong) | Against the machine (right) |\n|---|---|---|\n| Term | 4 of 4 years: 100% | 4 of 10 years: 40% |\n| Present value | 96% of carrying amount | 30% of fair value |\n\nSo Grizzly's sublease is operating. Unless released from the head lease, Grizzly keeps the right-of-use asset and lease liability and records the sublease income straight-line.\n\nSee [Subleases](/bar/technical-accounting-combinations-and-reporting/leases#subleases).",
+      "text": "This question tests how an intermediate lessor classifies a sublease.\n\nThe idea: when a lessee leases the asset on to someone else, it wears two hats. It is still a lessee under the head lease, and it is now a lessor under the sublease. The two are accounted for separately unless the original lessor releases it from the head lease.\n\nThe rule: the intermediate lessor classifies the sublease **by reference to the underlying asset**, not to its right-of-use asset. The five criteria and the direct financing test compare the sublease with the asset's remaining economic life and fair value. The reason is practical: measured against the right-of-use asset, almost any sublease for the rest of the head lease would look like a sale of it.\n\n| Test | Measured against the right-of-use asset | Measured against the machine |\n|---|---|---|\n| Term | 4 of 4 remaining years: 100% | 4 of 10 remaining years: 40% |\n| Present value | 96% of carrying amount | 30% of fair value |\n\nOnly the right-hand column counts. With no criterion met and no guarantee to help in the direct financing test, the sublease is operating. Grizzly keeps the right-of-use asset and the lease liability from the head lease and recognizes sublease income straight-line. That is why the answer is operating, because it is judged against the machine itself. See [Subleases](/bar/technical-accounting-combinations-and-reporting/leases#subleases).",
       "followups": [
         "What would Grizzly record if the sublease were sales-type?",
         "Why does the lease liability stay either way?",
         "How is sublease income recognized each year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-00735.mcq-explain-choices": 2,
-    "MCQ-BAR-00735.mcq-concept": 2,
+    "MCQ-BAR-00735.mcq-explain-choices": 3,
+    "MCQ-BAR-00735.mcq-concept": 3,
     "MCQ-BAR-00735.mcq-remember": 1
   }
 }

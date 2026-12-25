@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00970.mcq-concept.v2",
+      "id": "MCQ-FAR-00970.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A rollforward starts with the beginning balance, adds increases, and subtracts decreases. The key is knowing what changes the total and what only moves cost around inside it:\n\n| Item | Effect on net PP&E |\n|---|---|\n| Equipment bought | Increase, by its cost |\n| Construction costs added to construction in progress | Increase, by the cost spent |\n| Transfer from construction in progress to buildings | None: one class down, another up |\n| Depreciation | Decrease |\n| Sale of a machine | Decrease, by its book value, not its proceeds |\n\nConstruction in progress is part of property, plant, and equipment, so the transfer does not change the total. For the sale, remove the machine's book value of $12,000. The $15,000 of proceeds is cash, and the $3,000 difference is a gain. See [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
+      "text": "This question tests the net property, plant, and equipment rollforward: beginning balance, plus increases, less decreases, equals ending balance, with each line from its own source.\n\nThe key is knowing what changes the total and what only moves cost around inside it:\n\n| Item | Effect on net PP&E |\n|---|---|\n| Equipment bought | Increase, by its cost |\n| Construction costs added to construction in progress | Increase, by the cost spent |\n| Transfer from construction in progress to buildings | None: one class down, another up |\n| Depreciation | Decrease |\n| Sale of a machine | Decrease, by its book value, not its proceeds |\n\nThe transfer is the trap. Construction in progress is part of property, plant, and equipment, so when a completed project moves to buildings, total cost does not change. The chapter's cost rollforward by class shows this with Grizzly's warehouse addition: a transfers row that sums to zero.\n\nThe sale removes the machine's cost and accumulated depreciation, $40,000 - $28,000 = $12,000 of book value. The $15,000 of proceeds is cash, and the $3,000 difference is a gain.\n\n| Net property, plant, and equipment | Amount |\n|---|---:|\n| Balance, January 1 | $500,000 |\n| Add: equipment bought | 90,000 |\n| Add: construction costs | 60,000 |\n| Less: depreciation | (48,000) |\n| Less: book value of machine sold | (12,000) |\n| Balance, December 31 | $590,000 |\n\nSee [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
       "followups": [
         "When does the transferred project start depreciating?",
         "Why remove book value instead of proceeds?",
         "How would an impairment fit into this rollforward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-FAR-00970.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00970.mcq-explain-choices": 1,
-    "MCQ-FAR-00970.mcq-concept": 2,
+    "MCQ-FAR-00970.mcq-concept": 3,
     "MCQ-FAR-00970.mcq-steps": 1
   }
 }

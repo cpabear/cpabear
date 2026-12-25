@@ -3,33 +3,33 @@
   "hash": "79c7b30b69f4",
   "answers": [
     {
-      "id": "MCQ-AUD-00873.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00873.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline, because a piecemeal opinion is not permitted with a disclaimer. A report that disclaims on the statements as a whole may not also give an unmodified opinion on specific accounts.\n\n**Include the opinion, since the evidence supports both accounts.** Good evidence is not enough. A clean opinion beside a disclaimer would contradict it and seem to outweigh it.\n\n**Include the opinion in an other-matter paragraph after the disclaimer.** Moving it does not change that the report contains it.\n\n**Replace the disclaimer with a qualified opinion.** The possible effects are material and pervasive, which calls for a disclaimer. A qualified opinion is for effects that are material but not pervasive.\n\n**Decline, because a piecemeal opinion is not permitted with a disclaimer.** This is the answer. A piecemeal opinion is an unmodified opinion on a single statement or specific items in a report that disclaims or is adverse on the whole.",
+      "text": "The answer is to decline, because a piecemeal opinion is not permitted with a disclaimer. When the auditor disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on specific elements, accounts, or items.\n\n**Include the opinion, since the evidence supports both accounts.** Sufficient evidence about cash and accounts payable does not make an opinion on them acceptable here. Beside a disclaimer on the statements as a whole, a clean opinion on two accounts would contradict the overall conclusion and appear to outweigh it.\n\n**Include the opinion in an other-matter paragraph after the disclaimer.** Moving the opinion to another paragraph does not change what it is. The report would still contain an unmodified opinion on specific accounts beside a disclaimer.\n\n**Replace the disclaimer with a qualified opinion.** The possible effects of the missing evidence are material and pervasive, which calls for a disclaimer. A qualified opinion is for possible effects that are material but not pervasive.\n\n**Decline, because a piecemeal opinion is not permitted with a disclaimer.** This is the answer. A piecemeal opinion is an unmodified opinion on a single statement or on specific elements, accounts, or items, in a report that expresses an adverse opinion or disclaims an opinion on the statements as a whole. The standards do not allow it.\n\nThe flood and the good evidence on two accounts are there to make Sloth's request sound reasonable. The rule turns on what the report would say, not on the quality of the evidence for the two accounts.",
       "followups": [
         "Could a separate report cover Sloth's cash balance?",
         "Does the piecemeal rule apply to adverse opinions too?",
         "Why is a disclaimer right here instead of a qualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00873.mcq-concept.v2",
+      "id": "MCQ-AUD-00873.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A report with an adverse opinion or disclaimer on the statements as a whole may not include an unmodified opinion on a single statement or specific elements, accounts, or items. It would contradict the overall conclusion and appear to outweigh it.\n\nThis differs from separate opinions on separate statements, such as an unmodified balance sheet and a disclaimed income statement. There, no opinion covers the statements as a whole.\n\nSo Sloth's auditor declines, wherever the paragraph would sit. A separate report on a specific element is a different engagement, allowed only under strict conditions. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
+      "text": "This question tests the ban on piecemeal opinions.\n\nThe rule: when the auditor expresses an adverse opinion or disclaims an opinion on the financial statements as a whole, the same report may not include an unmodified opinion on a single statement or on specific elements, accounts, or items of the statements. Such a piecemeal opinion would contradict the overall conclusion and appear to outweigh it. A reader who sees a disclaimer next to a statement that cash and accounts payable are fairly presented may take away the second message and miss the first.\n\nThe rule is easy to confuse with separate opinions on separate statements, which are allowed:\n\n| Situation | Allowed? |\n|---|---|\n| Unmodified on the balance sheet, disclaimer on the income statement, as with unverified opening inventory | Yes: no opinion covers the statements as a whole |\n| Disclaimer on the statements as a whole, plus an unmodified opinion on specific accounts in the same report | No: a piecemeal opinion |\n\nSloth's auditor will disclaim on the statements as a whole because the possible effects of the destroyed records are material and pervasive. Adding an unmodified opinion on cash and accounts payable to that report would be a piecemeal opinion, wherever in the report it sits. So the auditor declines. A separate report on a specific element is a different engagement, allowed only under strict conditions. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
       "followups": [
         "Why would a piecemeal opinion mislead readers?",
         "Is the first-year inventory case a piecemeal opinion?",
         "Does the rule cover a whole statement, not just accounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00873.mcq-explain-choices": 2,
-    "MCQ-AUD-00873.mcq-concept": 2,
+    "MCQ-AUD-00873.mcq-explain-choices": 3,
+    "MCQ-AUD-00873.mcq-concept": 3,
     "MCQ-AUD-00873.mcq-remember": 1
   }
 }

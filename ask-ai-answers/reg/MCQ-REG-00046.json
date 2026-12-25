@@ -3,33 +3,33 @@
   "hash": "12a32973485c",
   "answers": [
     {
-      "id": "MCQ-REG-00046.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00046.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Rowan may keep books for his clients, but not use the CPA title or issue reports. Revocation takes away the license, the title, and the right to issue audit, review, and compilation reports. Work open to anyone stays open to him.\n\n**Use the CPA title and keep all his clients, because the board's authority ended with the license.** Only licensees may use the title, and the board can enforce that against anyone, for example through a court injunction.\n\n**Use the CPA title on tax returns he prepares, but not on audit reports.** He may prepare returns for pay but may not use the title on any document.\n\n**Do no accounting work of any kind, because revocation bars all of it.** It ends only the right to practice as a CPA.\n\n**Keep books for his clients, but not use the CPA title or issue reports.** This is the answer. Bookkeeping is open to anyone.",
+      "text": "The answer is that Rowan may keep books for his clients, but not use the CPA title or issue reports. Revocation takes the license away, and with it the title and the right to issue audit, review, and compilation reports. Work that is open to anyone stays open to him.\n\n**Use the CPA title and keep all his clients, because the board's authority ended with the license.** The title belongs to licensees, so losing the license means losing the title. And the board's power to enforce the limits on the title and on reports does not depend on a license: it reaches anyone, for example through a court injunction. In many states, unlicensed use of the title is also a crime.\n\n**Use the CPA title on tax returns he prepares, but not on audit reports.** The title is reserved for licensees in every setting. Rowan may still prepare tax returns as a paid preparer, under the IRS's rules, but not as a CPA.\n\n**Do no accounting work of any kind, because revocation bars all of it.** This overshoots. Revocation ends the right to practice as a CPA, not all accounting work. Bookkeeping, tax preparation, and consulting are open to anyone who avoids the title and any wording that suggests an audit, review, or compilation.\n\n**Keep books for his clients, but not use the CPA title or issue reports.** This is the answer. With his license revoked, Rowan stands where a person who never held one stands: he may do work open to anyone, but the title and attest and compilation reports are reserved for licensees.\n\nThe facts that he holds no license elsewhere and that State X follows the UAA close off the escape routes. Without a license in good standing anywhere, he has no mobility privilege to fall back on, and the UAA reserves attest and compilation services for licensees.",
       "followups": [
         "Could Rowan prepare financial statements without issuing a report?",
         "What wording must Rowan avoid in his bookkeeping work?",
         "Does revocation stop Rowan from preparing tax returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00046.mcq-concept.v2",
+      "id": "MCQ-REG-00046.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Revocation does not ban a person from accounting. It leaves him where he would be if he had never been licensed.\n\n- **Reserved for licensees:** audit, review, and compilation reports, and the CPA title. A CPA practicing under the mobility privilege may also use the title.\n- **Open to anyone:** bookkeeping, tax preparation, consulting, and preparing financial statements without a report. The person must avoid the title and any wording that suggests an audit, review, or compilation.\n\nRowan holds no license anywhere, so he has no mobility privilege either. The board can enforce these limits even against people without a license. See [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title).",
+      "text": "This question combines the most severe sanction, revocation, with the rules on who may use the CPA title and issue reports.\n\nIn plain English, revocation does not ban a person from accounting. It puts him back where he would be if he had never been licensed.\n\nThe rules:\n\n- **Revocation** takes the license away. It is the most severe of the board's sanctions.\n- Only an individual who holds a license, or who practices under the mobility privilege, may use the CPA title. A person whose license has been revoked may not.\n- The UAA reserves **attest and compilation services** for licensees: only a licensee may issue an audit, review, or compilation report on another entity's financial statements.\n- Bookkeeping, tax preparation, consulting, and preparing financial statements without a report are open to anyone who avoids the title and any wording that suggests an audit, review, or compilation.\n- A board can enforce these limits even against people it never licensed, for example by asking a court for an injunction.\n\n| After revocation, Rowan may | Rowan may not |\n|---|---|\n| Keep books for his clients | Call himself a CPA, on any document |\n| Prepare tax returns as a paid preparer | Issue audit, review, or compilation reports |\n| Consult | Practice under mobility, since he holds no license anywhere |\n\nApplied to Rowan: he holds no license in any state, so neither a license of his own nor the mobility privilege gives him the title. He may keep books for his clients, but not use the CPA title or issue reports. See [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title).",
       "followups": [
         "What other sanctions could the board have chosen?",
         "Is unlicensed use of the CPA title a crime?",
         "Can a board discipline someone it never licensed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00046.mcq-explain-choices": 2,
-    "MCQ-REG-00046.mcq-concept": 2,
+    "MCQ-REG-00046.mcq-explain-choices": 3,
+    "MCQ-REG-00046.mcq-concept": 3,
     "MCQ-REG-00046.mcq-remember": 1
   }
 }

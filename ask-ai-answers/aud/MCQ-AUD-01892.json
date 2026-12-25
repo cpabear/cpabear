@@ -3,32 +3,32 @@
   "hash": "a31e34161816",
   "answers": [
     {
-      "id": "MCQ-AUD-01892.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01892.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to include the $7,500 in the projection and consider what it says about controls. U.S. standards treat an isolated-looking misstatement like any other.\n\n**Exclude it from the projection, because its cause is known and fixed.** The cause tells the auditor where to look, not what to leave out.\n\n**Include it in the projection, and consider what it says about controls.** This is the answer. The interface posted an invoice twice without anyone noticing, which suggests a missing or failing control.\n\n**Exclude it from the projection, and add it at its actual amount instead.** ISA 530 allows this for a proven anomaly, but U.S. standards do not.\n\n**Include it in the projection only if Bear declines to correct the posting.** Fixing one posting does not change the estimate of error in unexamined purchases.",
+      "text": "The answer is to include the $7,500 in the projection and consider what it says about controls. U.S. standards treat a misstatement that looks isolated like any other one found in a sample.\n\n**Exclude it from the projection, because its cause is known and fixed.** Knowing the cause tells the auditor where to look, not what to leave out. The sample's results include every misstatement in it.\n\n**Include it in the projection, and consider what it says about controls.** This is the answer. The $7,500 is projected to all purchases. And if an interface failure could post an invoice twice without anyone noticing, a control may be missing or may not have worked, so the auditor evaluates whether there is a deficiency.\n\n**Exclude it from the projection, and add it at its actual amount instead.** This is the treatment ISA 530, the international standard, allows for a proven anomaly. The Auditing Standards Board left it out of U.S. standards, partly to prevent misuse.\n\n**Include it in the projection only if Bear declines to correct the posting.** Correcting the duplicate fixes one posting. The projection is an estimate of the misstatement in the purchases the auditor did not examine, and that estimate does not change when one item is corrected.\n\nThe clean test of the weekend's other postings and the $90,000 performance materiality are both there to make the error look dismissible. Neither changes the answer.",
       "followups": [
         "How would the auditor evaluate the interface failure as a deficiency?",
         "What happens to the projection once Bear corrects the $7,500?",
         "Would the answer change if Bear were an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01892.mcq-concept.v2",
+      "id": "MCQ-AUD-01892.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Under AU-C 530, the auditor investigates the nature and cause of each misstatement and projects the sample's results to the population. None of these removes one from the projection:\n\n- a known cause, even a fixed one;\n- management's explanation;\n- a small amount;\n- the client's correction of the item.\n\nISA 530 has a narrow exception for a proven anomaly, but U.S. standards left it out so the exception could not be misused.\n\nThe cause does show which other items may be affected, and it says something about controls. Bear's clean weekend postings do not take the $7,500 out. It is small beside the $90,000 performance materiality, but the projected figure could be much larger, so the auditor projects first and compares afterward.\n\nSee [Misstatements That Look Isolated](/aud/audit-evidence-and-procedures/substantive-procedures#misstatements-that-look-isolated).",
+      "text": "This question tests what the auditor does with a sample misstatement that has a convincing one-time explanation.\n\n**The rule.** Under AU-C 530, the auditor investigates the nature and cause of each misstatement and projects the sample's results to the population. Nothing takes a misstatement out of the projection:\n\n- not a known cause, even one that has been fixed;\n- not management's explanation, spoken or written;\n- not a small amount;\n- not the client's correction of the item found.\n\nThe international standard, ISA 530, has a narrow exception for a proven anomaly. The Auditing Standards Board left it out so that sample misstatements would be treated like any others and the exception could not be misused.\n\n**What the cause does tell the auditor.** It shows which other items might be affected, and it says something about controls. Here the auditor already examined the weekend's other postings. It still asks why the system let an invoice post twice, and whether that is a control deficiency to communicate.\n\n**Applied to Bear.** The $7,500 duplicate is projected with any other misstatements in the sample. It is far below the $90,000 performance materiality on its own, but projected to a full year of purchases it could be much larger, which is why the auditor projects first and compares afterward.\n\nSee [Misstatements That Look Isolated](/aud/audit-evidence-and-procedures/substantive-procedures#misstatements-that-look-isolated).",
       "followups": [
         "How is a sample misstatement projected to the population?",
         "When does a substantive error reveal a material weakness?",
         "How do U.S. and international standards differ on sampling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-01892.mcq-explain-choices": 2,
-    "MCQ-AUD-01892.mcq-concept": 2
+    "MCQ-AUD-01892.mcq-explain-choices": 3,
+    "MCQ-AUD-01892.mcq-concept": 3
   }
 }

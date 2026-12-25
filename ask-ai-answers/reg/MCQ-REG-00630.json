@@ -3,33 +3,33 @@
   "hash": "65f7dc804422",
   "answers": [
     {
-      "id": "MCQ-REG-00630.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00630.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report $420 and document the bank's error in the file. When a corrected form does not arrive in time, the return reports the correct amount.\n\n**Report $4,200 now and amend the return when the corrected form arrives.** This taxes $4,200 - $420 = $3,780 of interest Bo never earned. A late correction means reporting the right amount now.\n\n**Leave the Form 1099-INT off the return until the corrected form arrives.** Bo did earn $420, and it must be reported. Leaving the form off guarantees a mismatch.\n\n**Report $4,200 and subtract $3,780 on Schedule B as a nominee distribution.** That procedure is for income belonging to someone else. No one earned this $3,780.\n\n**Report $420 and document the bank's error in the file.** This is the answer. The bank's statement and acknowledgment will answer any later IRS notice.",
+      "text": "The answer is to report $420 and document the bank's error in the file. When an information return is wrong and the corrected form does not arrive in time, the return reports the correct amount, and the file keeps the bank's statement and a note explaining the difference.\n\n**Report $4,200 now and amend the return when the corrected form arrives.** This reports $4,200 - $420 = $3,780 of interest Bo never earned. He would pay tax on it now and have to amend to get it back. The rule for a late correction is to report the correct amount, not the form's.\n\n**Leave the Form 1099-INT off the return until the corrected form arrives.** This omits the $420 Bo did earn and guarantees a mismatch with the IRS's copy of the form. Income is reported whether or not the form is right.\n\n**Report $4,200 and subtract $3,780 on Schedule B as a nominee distribution.** The nominee procedure is for income that belongs to someone else, such as interest earned on a relative's money in a joint account. Here no one earned the $3,780; the form is simply wrong.\n\n**Report $420 and document the bank's error in the file.** This is the answer. Schedule B shows $420. If the IRS later sends a mismatch notice based on the uncorrected form, the reviewer can answer it with the bank's statement and its acknowledgment of the error.",
       "followups": [
         "What should the file note say about the error?",
         "What if the corrected form arrives before Bo files?",
         "When does the nominee procedure apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00630.mcq-concept.v2",
+      "id": "MCQ-REG-00630.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "A mismatch between the information returns and the tax return has one of three fixes:\n\n| Mismatch | Fix |\n|---|---|\n| The form is wrong | Ask for a corrected form; if it is late, report the correct amount and document why |\n| The income belongs to someone else | Report the full amount, subtract a \"Nominee Distribution\" on Schedule B, and give the owner a Form 1099 |\n| There is no form | Report the income anyway |\n\nFor a wrong form, first ask the payer for a corrected one. Bo's bank agrees it keyed the figure wrong, so the difference is no one's income, and nominee treatment does not apply. With April 15 near, he reports the correct amount and keeps the bank's statement. See [Information Returns That Do Not Match](/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match).",
+      "text": "This question tests the first of the three mismatches the chapter names: the information return itself is wrong.\n\nThe set procedure has two steps. The taxpayer asks the payer for a corrected form, marked \"CORRECTED.\" If it does not arrive in time, the return reports the correct amount, and the reviewer documents the difference in the file. Leaving the form off guarantees a mismatch notice, and reporting the form's amount taxes income that does not exist.\n\nSet beside the other two mismatches:\n\n| Mismatch | Fix |\n|---|---|\n| The form is wrong | Ask for a corrected form; if it is late, report the correct amount and document why |\n| The income belongs to someone else | Report the full amount, subtract a \"Nominee Distribution\" on Schedule B, and give the owner a Form 1099 |\n| There is no form | Report the income anyway |\n\nBo's case is the first row. The bank agrees it keyed $4,200 instead of $420, so the $3,780 difference is no one's income, which rules out the nominee procedure. With the April 15 due date near and no corrected form, the return reports $420 on Schedule B. The file keeps the year-end statement and a note of the bank's acknowledgment, so a later IRS notice based on the uncorrected form can be answered. See [Information Returns That Do Not Match](/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match).",
       "followups": [
         "How does the IRS match forms against returns?",
         "Why not report $4,200 and amend later?",
         "What income must be reported with no form at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-REG-00630.mcq-explain-choices": 2,
-    "MCQ-REG-00630.mcq-concept": 2,
+    "MCQ-REG-00630.mcq-explain-choices": 3,
+    "MCQ-REG-00630.mcq-concept": 3,
     "MCQ-REG-00630.mcq-remember": 1
   }
 }

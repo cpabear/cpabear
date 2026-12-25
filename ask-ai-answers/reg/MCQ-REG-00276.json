@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00276.mcq-concept.v2",
+      "id": "MCQ-REG-00276.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Usually only property in the decedent's estate gets a new basis. Community property, as in California, Texas, or Arizona, gets a better rule. **Both halves** take the value at the first spouse's death, if at least half of the property's value is in that estate.\n\n| How the couple holds it | Surviving spouse's basis |\n|---|---|\n| Joint tenants with right of survivorship | Half of the original cost + half the value at death |\n| Community property | Full value at death |\n\nDana's shares were community property, so the whole $200,000 is basis. The $190,000 later value does not matter without the election. See [Property Owned Jointly by Spouses](/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses).",
+      "text": "This question tests the basis of community property when the first spouse dies.\n\nUsually the new basis at death reaches only the property included in the decedent's estate. Community property gets a better rule. In the community property states, such as California, Texas, and Arizona, both halves of a couple's community property take a basis equal to the fair market value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. The surviving spouse's own half is stepped up along with the inherited half.\n\nCompare the two ways a couple may hold property:\n\n| How the couple holds it | Surviving spouse's basis |\n|---|---|\n| Joint tenants with right of survivorship | Half of the original cost + half the value at death |\n| Community property | Full value at death |\n\nFor Dana, the community property row applies. Her husband's half was included in his estate, so both halves are stepped up, and her basis is the full $200,000. Held as joint tenants, the same shares would have given her $40,000 + $100,000 = $140,000. The $190,000 value six months later does not matter, because the executor did not elect the alternative valuation date. See [Property Owned Jointly by Spouses](/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses).",
       "followups": [
         "What condition must be met for both halves to step up?",
         "What if the shares had been worth $60,000 at his death?",
         "What if the executor had elected the alternative valuation date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00276.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00276.mcq-explain-choices": 1,
-    "MCQ-REG-00276.mcq-concept": 2,
+    "MCQ-REG-00276.mcq-concept": 3,
     "MCQ-REG-00276.mcq-steps": 1
   }
 }

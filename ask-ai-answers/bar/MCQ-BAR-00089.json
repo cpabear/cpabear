@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00089.mcq-concept.v2",
+      "id": "MCQ-BAR-00089.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The two methods differ only in how they treat **beginning work in process**:\n\n| | Weighted average | FIFO |\n|---|---|---|\n| Equivalent units | Completed + ending work in process, whenever the work was done | July's work only |\n| Costs divided | Beginning cost + July's costs | July's costs only |\n| Unit cost reflects | A blend of June and July | July alone |\n\nThe physical unit count is the same under both.\n\nSee [The Production Cost Report](/bar/business-analysis-historical/costing-methods#the-production-cost-report).",
+      "text": "This question tests the one thing that separates the weighted average and FIFO methods of process costing: how they treat beginning work in process.\n\nBoth methods follow the same five steps in the production cost report, and both count the same physical units. Beginning work in process is a batch of gallons that came into July partly done, carrying costs and work from June. The two methods disagree about whether that June work and cost belong in July's computation.\n\n| | Weighted average | FIFO |\n|---|---|---|\n| Equivalent units | Units completed + ending work in process: all the work in them, whenever done | Only the work done in July |\n| Numerator of the cost per unit | Beginning work in process cost + July's costs | July's costs only |\n| Cost per equivalent unit reflects | A blend of June and July | July alone |\n\nWeighted average treats beginning inventory's costs and work as if they belonged to July, so its cost per equivalent unit includes June's costs. FIFO keeps beginning inventory separate: it counts only the work done in July to finish those gallons, and divides only July's costs.\n\nThat is why the statement true of weighted average alone is that the cost per equivalent unit includes June's costs. The statements about counting only July's work and excluding June's costs describe FIFO, and both methods count the beginning gallons among the units completed in July. See [The Production Cost Report](/bar/business-analysis-historical/costing-methods#the-production-cost-report).",
       "followups": [
         "What are the five steps of a production cost report?",
         "How are the beginning gallons costed under FIFO?",
         "Which method better measures July's performance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00089.mcq-explain-choices": 1,
-    "MCQ-BAR-00089.mcq-concept": 2,
+    "MCQ-BAR-00089.mcq-concept": 3,
     "MCQ-BAR-00089.mcq-remember": 1
   }
 }

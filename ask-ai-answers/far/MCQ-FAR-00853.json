@@ -3,33 +3,33 @@
   "hash": "ae6d00200f43",
   "answers": [
     {
-      "id": "MCQ-FAR-00853.mcq-explain-choices.v2",
+      "id": "MCQ-FAR-00853.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Lower; higher.\" With rising prices, LIFO puts the newest, highest costs in cost of goods sold and leaves old, low costs in inventory.\n\n**Higher; higher.** The turnover half is right. But LIFO's lower inventory lowers current assets and the current ratio.\n\n**Higher; lower.** This reverses both effects. It would fit LIFO when prices are falling.\n\n**Lower; higher.** This is the answer. Lower inventory cuts the current ratio. Turnover rises because cost of goods sold is higher and average inventory lower.\n\n**Lower; lower.** The first half is right. But higher cost over lower inventory raises turnover.",
+      "text": "The answer is \"Lower; higher.\" With rising prices and quantities that are not falling, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in ending inventory. Both ratios follow from that.\n\n**Higher; higher.** The turnover half is right, but LIFO lowers the current ratio. Bear's inventory carries older, lower costs, so Bear has fewer current assets than Polar against the same current liabilities.\n\n**Higher; lower.** This reverses both effects. It would describe LIFO when prices are falling, when LIFO's ending inventory is the higher one and its cost of goods sold the lower one.\n\n**Lower; higher.** This is the answer. Lower inventory means lower current assets and a lower current ratio. Inventory turnover, cost of goods sold ÷ average inventory, is higher on both counts: the numerator is larger and the denominator is smaller.\n\n**Lower; lower.** The current ratio half is right, but LIFO raises inventory turnover. A higher cost of goods sold divided by a lower average inventory gives a larger ratio.\n\nThe stem says to ignore income taxes so that only the inventory and cost of goods sold effects count. Note too that Bear's higher turnover does not mean it manages inventory better. The difference comes from the cost flow assumption, which is why analysts restate a LIFO company to FIFO, using the LIFO reserve, before comparing it with FIFO companies.",
       "followups": [
         "How do LIFO and FIFO affect the gross profit margin?",
         "What happens to these ratios when prices fall?",
         "How do analysts restate LIFO inventory to FIFO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00853.mcq-concept.v2",
+      "id": "MCQ-FAR-00853.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "When prices rise and quantities do not fall, **LIFO** sends the newest, highest costs to cost of goods sold. **FIFO** keeps those costs in inventory.\n\nSo, compared with FIFO, LIFO gives:\n\n- higher cost of goods sold and lower ending inventory\n- a lower current ratio, since inventory is a current asset\n- higher inventory turnover (cost of goods sold ÷ average inventory)\n\nThe difference comes from accounting, not from selling faster. Analysts restate LIFO to FIFO using the LIFO reserve. See [Inventory Methods and the Ratios](/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios).",
+      "text": "This question tests how the inventory cost flow method changes the ratios of two companies whose operations are identical.\n\nWhen prices rise and quantities do not fall, each method sends different costs to each statement:\n\n- **LIFO** (last in, first out) charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in ending inventory.\n- **FIFO** (first in, first out) does the opposite: the older, lower costs go to cost of goods sold, and the newest, higher costs stay in inventory.\n\nSo, compared with Polar's FIFO, Bear's LIFO gives:\n\n| Item or ratio | Bear (LIFO) compared with Polar (FIFO) |\n|---|---|\n| Cost of goods sold | Higher |\n| Ending inventory | Lower |\n| Current ratio (current assets ÷ current liabilities) | Lower, because inventory is part of current assets |\n| Inventory turnover (cost of goods sold ÷ average inventory) | Higher: larger numerator, smaller denominator |\n\nThe answer is therefore \"Lower; higher.\" The chapter's table adds that LIFO also gives lower gross and net profit margins and fewer days in inventory.\n\nThe lesson for analysis is that the difference lies in the accounting, not the business. Bear does not sell its goods any faster than Polar; its higher turnover comes from the cost flow assumption. To compare the two fairly, an analyst restates Bear to FIFO using the LIFO reserve. See [Inventory Methods and the Ratios](/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios).",
       "followups": [
         "What is the LIFO reserve?",
         "Why does LIFO give fewer days in inventory?",
         "How does LIFO affect the net profit margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-FAR-00853.mcq-explain-choices": 2,
-    "MCQ-FAR-00853.mcq-concept": 2,
+    "MCQ-FAR-00853.mcq-explain-choices": 3,
+    "MCQ-FAR-00853.mcq-concept": 3,
     "MCQ-FAR-00853.mcq-remember": 1
   }
 }

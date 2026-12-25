@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01139.mcq-steps.v1",
+      "id": "MCQ-REG-01139.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the qualifying spouses.** Walt (68) and June (66) are both 65 or older, file jointly, and have SSNs on the return: two deductions.\n2. **Find the excess MAGI.** $190,000 - $150,000 = $40,000.\n3. **Compute the reduction.** 6% × $40,000 = $2,400.\n4. **Reduce each $6,000.** $6,000 - $2,400 = $3,600 per spouse.\n5. **Add them.** $3,600 × 2 = $7,200.\n\nTheir senior deductions total $7,200. On the exam, apply the reduction to each spouse's $6,000, not to the combined amount.",
+      "text": "1. **Who qualifies.** The deduction belongs to each person who is 65 or older by year-end. Walt and June both are, they file jointly, and both SSNs are on the return, so there are two deductions of $6,000.\n2. **MAGI over the threshold.** On a joint return, the reduction starts at $150,000: $190,000 - $150,000 = $40,000.\n3. **Reduction.** 6% × $40,000 = $2,400.\n4. **Deduction for each spouse.** The reduction applies to each $6,000: $6,000 - $2,400 = $3,600.\n5. **Total.** $3,600 × 2 = **$7,200**.\n6. **Extra facts.** The senior deduction is allowed with the standard deduction. It does not change how the $36,000 of Social Security benefits is taxed.\n\nThe most common slip is to subtract the $2,400 once from the combined $12,000, which gives $9,600. Allowing the deduction for one spouse only gives $3,600. Using the $75,000 threshold for other filers wipes the deduction out and gives $0.",
       "followups": [
         "What if their MAGI were $260,000?",
         "What would a single 70-year-old with this MAGI get?",
         "Is MAGI here the same as AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01139.mcq-explain-choices": 1,
     "MCQ-REG-01139.mcq-concept": 1,
-    "MCQ-REG-01139.mcq-steps": 1
+    "MCQ-REG-01139.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "87d43a5b8032",
   "answers": [
     {
-      "id": "MCQ-AUD-00078.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00078.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes; no. The SEC applies its investment rules to covered persons, and this partner is not one. The DOL treats every partner as a member of the firm.\n\n**Yes; yes.** The second half applies the SEC test to the plan. DOL rules reach all partners and the plan sponsor.\n\n**Yes; no.** This is the answer. The partner is not on the audit team or in the chain of command, gave no nonaudit services, and is not in the Chicago office. But any partner holding sponsor stock during the year impairs the plan audit.\n\n**No; yes.** This reverses the rules: the SEC limits its test to covered persons, while the DOL reaches every partner.\n\n**No; no.** The second half is right, but under SEC rules not every partner is a covered person. The DOL new-auditor exception does not help a continuing auditor.",
+      "text": "The answer is yes; no. Under the SEC's rules, a partner outside the lead partner's office with no role on the audit and no nonaudit work for Grizzly is not a covered person, so her shares do not impair independence. Under the DOL's rules, every partner is a member of the firm, and her holding in the plan sponsor impairs independence of the plan.\n\n**Yes; yes.** The first half is right. The second applies the SEC's covered person test to the plan. The DOL's rules reach every partner of the firm, wherever he or she works, and they reach the plan sponsor, so her Grizzly shares count for the plan audit.\n\n**Yes; no.** This is the answer. For Grizzly's audit, the Denver partner is not on the team, not in the chain of command, has provided no nonaudit services, and does not work in the Chicago office where the lead partner practices. For the plan's audit, she is a member of the firm simply because she is a partner, and she held a direct financial interest in the sponsor during the year.\n\n**No; yes.** This reverses the rules. The SEC limits its investment rules to covered persons, while the DOL reaches all partners.\n\n**No; no.** The second half is right, but the first treats every partner as a covered person under the SEC's rules. Only partners in the lead partner's office, along with the team, the chain of command, and people providing ten or more hours of nonaudit services, are covered.\n\nThe DOL's exception for a new auditor whose people sell publicly traded sponsor stock does not help: the firm has audited the plan for several years, so it is a continuing auditor.",
       "followups": [
         "What if the Denver partner had sold before the plan audit?",
         "Would a Denver staff accountant's shares affect the plan audit?",
         "Who is in the SEC's chain of command?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00078.mcq-concept.v2",
+      "id": "MCQ-AUD-00078.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Both rules decide whose investments count, but they treat partners differently.\n\n**SEC:** covered persons are the audit team, the chain of command, partners and managerial employees with ten or more hours of nonaudit services to the client, and partners in the lead partner's office. Other partners may own the client's stock.\n\n**DOL:** prohibitions reach the firm and every member, including all partners wherever they work. They also cover the plan sponsor and the period covered by the statements.\n\nSo the Denver partner is fine for Grizzly but not for the plan. The new-auditor exception does not apply to a continuing auditor.\n\nSee [Who Is a Member of the Firm](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-is-a-member-of-the-firm).",
+      "text": "This question combines the SEC's covered persons with the DOL's definition of a member of the firm. Both decide whose investments count, but they draw the circle differently for partners.\n\n**SEC (Grizzly, an issuer).** The investment rules apply to the firm and its covered persons: the audit engagement team, the chain of command, other partners and managerial employees who provide ten or more hours of nonaudit services to the client, and other partners in the office where the lead audit engagement partner primarily practices. A partner who fits none of these may own the client's stock.\n\n**DOL (the 401(k) plan).** The prohibitions reach the firm and every member of the firm, which includes all partners and shareholder employees, wherever they work and whether or not they have anything to do with the plan. They also reach the plan sponsor, and they apply during the period covered by the financial statements.\n\n| Test | The Denver tax partner | Result |\n|---|---|---|\n| SEC covered person? | Not on the team or in the chain of command, no nonaudit hours, not in the Chicago office | No, so independent of Grizzly |\n| DOL member of the firm? | A partner, so yes wherever she works | Her Grizzly shares impair independence of the plan |\n\nThe DOL's exception for a new auditor does not apply: Honeycomb & Hollow has audited the plan for several years.\n\nThe chapter's own example makes the same contrast: a partner of an issuer's auditor in another office with nothing to do with the audit may own the client's stock, but a partner of a plan's auditor is a member of the firm wherever he or she works. So the answer is yes; no. See [Who Is a Member of the Firm](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-is-a-member-of-the-firm).",
       "followups": [
         "Which professional employees are DOL members of the firm?",
         "Does the DOL look back over the whole year?",
         "What if the plan were a new audit client?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00078.mcq-explain-choices": 2,
-    "MCQ-AUD-00078.mcq-concept": 2,
+    "MCQ-AUD-00078.mcq-explain-choices": 3,
+    "MCQ-AUD-00078.mcq-concept": 3,
     "MCQ-AUD-00078.mcq-remember": 1
   }
 }

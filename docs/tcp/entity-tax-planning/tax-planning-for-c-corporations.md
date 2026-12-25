@@ -49,7 +49,13 @@ After an ownership change, §382 limits the annual use of pre-change NOLs to the
 | **Use built-in gains** | If the loss corporation has a net unrealized built-in gain, gains it recognizes within 5 years after the change increase the limitation |
 | **Watch built-in losses** | If it has a net unrealized built-in loss, losses it recognizes within 5 years (including depreciation on those assets) are limited like NOLs |
 
-> **Example:** Polar Inc. has \$2,000,000 of NOLs and is about to be acquired in a transaction that will be an ownership change. Its stock is worth \$5,000,000, and the long-term tax-exempt rate is 4%. The annual §382 limitation is \$5,000,000 × 4% = **\$200,000**, which saves at most 21% × \$200,000 = **\$42,000** a year. The NOLs will take at least 10 years to use, so the buyer should value them at the present value of \$42,000 a year, far less than 21% of \$2,000,000.
+> **Example:** Polar Inc. has \$2,000,000 of NOLs and is about to be acquired in a transaction that will be an ownership change. Its stock is worth \$5,000,000, and the long-term tax-exempt rate is 4%.
+>
+> 1. **Annual §382 limitation:** \$5,000,000 × 4% = **\$200,000**
+> 2. **Most the NOLs can save in a year:** 21% × \$200,000 = **\$42,000**
+> 3. **Time to use them:** at least \$2,000,000 ÷ \$200,000 = 10 years
+>
+> So the buyer should value the NOLs at the present value of \$42,000 a year, far less than 21% of \$2,000,000.
 
 <MultipleChoice id="MCQ-TCP-00537">
 
@@ -215,7 +221,11 @@ With most states relying on the sales factor alone, the rules that decide which 
 
 Sales of services are sourced one of two ways. The older **cost-of-performance** rule assigns all the receipts from a service to the state where the greater part of the costs of performing it is incurred. Most states now use **market-based sourcing**, which assigns receipts to the state where the customer receives the benefit. A service business with its staff in one state and customers everywhere has a large share in its home state under the first rule and a small share under the second.
 
-> **Example:** Bear Co. ships all its goods from State A, which uses a single sales factor. Of its \$10,000,000 of sales, \$3,000,000 go to customers in State A, \$5,000,000 to states where Bear files returns, and \$2,000,000 to State C, which cannot tax Bear. State A's sales factor is \$3,000,000 ÷ \$10,000,000 = 30% with neither rule, (\$3,000,000 + \$2,000,000) ÷ \$10,000,000 = 50% with throwback, and \$3,000,000 ÷ \$8,000,000 = 37.5% with throwout.
+> **Example:** Bear Co. ships all its goods from State A, which uses a single sales factor. Of its \$10,000,000 of sales, \$3,000,000 go to customers in State A, \$5,000,000 to states where Bear files returns, and \$2,000,000 to State C, which cannot tax Bear. State A's sales factor depends on its rule:
+>
+> - **Neither rule:** \$3,000,000 ÷ \$10,000,000 = **30%**
+> - **Throwback:** (\$3,000,000 + \$2,000,000) ÷ \$10,000,000 = **50%**
+> - **Throwout:** \$3,000,000 ÷ (\$10,000,000 - \$2,000,000) = **37.5%**
 
 <MultipleChoice id="MCQ-TCP-00543">
 
@@ -349,7 +359,14 @@ A sale of property with at least one payment due after the year of sale is repor
 
 Deferral is usually worth keeping, but not always. A corporation should elect out and recognize the whole gain now when rates are about to rise, or when it has a carryforward about to expire that the gain could absorb. When rates are about to fall, the installment method pushes gain into the lower-rate years.
 
-> **Example:** In 2026, Bear Co. sells land it held as an investment, with a basis of \$300,000, for \$1,000,000: \$200,000 at closing and \$200,000 in each of 2027 through 2030, with adequate interest. Its gross profit percentage is \$700,000 ÷ \$1,000,000 = 70%, so the installment method taxes \$140,000 of gain in 2026 and \$140,000 in each later year. Suppose the corporate rate rises from 21% to 28% in 2027. Electing out taxes all \$700,000 in 2026 at 21%, saving 7% × \$560,000 = **\$39,200**, at the cost of paying that tax years earlier.
+> **Example:** In 2026, Bear Co. sells land it held as an investment, with a basis of \$300,000, for \$1,000,000. It receives \$200,000 at closing and \$200,000 in each of 2027 through 2030, with adequate interest. Suppose the corporate rate rises from 21% to 28% in 2027.
+>
+> 1. **Gross profit percentage:** \$700,000 ÷ \$1,000,000 = 70%
+> 2. **Installment method:** 70% × \$200,000 = \$140,000 of gain in 2026 and in each later year
+> 3. **Electing out:** all \$700,000 of gain is taxed in 2026 at 21%
+> 4. **Tax saved by electing out:** 7% × \$560,000 = **\$39,200**, on the gain that would have been taxed after 2026
+>
+> The cost is paying that tax years earlier.
 
 <MultipleChoice id="MCQ-TCP-00548">
 
@@ -529,7 +546,14 @@ For the third installment, the first 6 months' income is annualized: \$250,000 �
 
 The annualized method lowers early installments, but the savings are borrowed, not forgiven. Once the annualized amount for an installment is larger than the regular installment, the corporation must pay the regular installment **plus** every reduction it took on earlier installments (§6655(e)(1)(B)). Put another way, the total paid by each due date only has to reach the smaller of the cumulative annualized amount or the cumulative regular amount. A corporation whose income arrives late can therefore pay little early in the year, but it catches up to the regular schedule as soon as its annualized income passes it.
 
-> **Example:** Kodiak Corp., which is not a large corporation, owed \$200,000 of tax last year, so its regular installments are \$50,000. It earns \$100,000 of taxable income in the first 3 months and \$500,000 in the first 6. Annualizing gives it first and second installments of \$21,000 each, \$29,000 below the regular amount each time. For the third installment, 6 months' income annualizes to \$1,000,000, so the annualized amount is 75% × (21% × \$1,000,000) - \$42,000 = \$115,500. The regular installment plus the earlier reductions is \$50,000 + \$29,000 + \$29,000 = \$108,000, which is smaller, so Kodiak pays **\$108,000**. Its payments then total \$150,000, exactly 75% of last year's tax.
+> **Example:** Kodiak Corp., which is not a large corporation, owed \$200,000 of tax last year, so its regular installments are \$50,000. It earns \$100,000 of taxable income in the first 3 months and \$500,000 in the first 6.
+>
+> 1. **First and second installments:** annualizing gives \$21,000 each, which is \$29,000 below the regular amount each time
+> 2. **Third installment, annualized:** 6 months' income annualizes to \$1,000,000, so the amount is 75% × (21% × \$1,000,000) - \$42,000 = \$115,500
+> 3. **Third installment, regular amount plus the earlier reductions:** \$50,000 + \$29,000 + \$29,000 = \$108,000
+> 4. **Third payment:** the smaller, **\$108,000**
+>
+> Kodiak's payments then total \$150,000, exactly 75% of last year's tax.
 
 <MultipleChoice id="MCQ-TCP-00554">
 

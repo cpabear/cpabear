@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00827.mcq-concept.v2",
+      "id": "MCQ-REG-00827.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "W-2 wages are wages paid to employees and reported on Forms W-2.\n\n- An S corporation shareholder who works in the business is an employee, so Dana's wages count.\n- A partner cannot be an employee. Jordan's pay is a guaranteed payment, so it does not count.\n\nSo Grizzly includes Dana's $80,000 and Kodiak leaves out Jordan's. Neither owner's pay is QBI to that owner, although the entity's deduction for it still reduces QBI. See [Section 199A information for the owners](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#section-199a-information-for-the-owners).",
+      "text": "This question tests what counts as W-2 wages, one of the figures a pass-through entity reports to its owners for the QBI deduction.\n\nIn plain English, W-2 wages are exactly what the name says: wages paid to employees and reported on Forms W-2. So the question is who counts as an employee.\n\n| Owner | Paid as | Employee? | W-2 wages? |\n|---|---|---|---|\n| Dana, S corporation shareholder | Wages through payroll | Yes | Yes |\n| Jordan, partner | Guaranteed payment | No | No |\n\nAn S corporation's shareholders who work in the business are its employees, so their wages go through payroll and count. A partner cannot be an employee of his own partnership, so a partnership never pays a partner wages; pay for services is a guaranteed payment instead.\n\nApply it:\n\n- Kodiak: $300,000 of employee wages. The $80,000 guaranteed payment is left out. W-2 wages are $300,000.\n- Grizzly: $300,000 of employee wages + $80,000 to Dana = $380,000.\n\nSeparately, neither owner's pay is QBI to that owner: an S corporation shareholder's reasonable compensation and a partner's guaranteed payments are excluded from the recipient's QBI, although the entity's deduction for them still reduces QBI. See [Section 199A information for the owners](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#section-199a-information-for-the-owners).",
       "followups": [
         "Does Jordan's guaranteed payment count as self-employment income?",
         "What else does the K-1 statement report for QBI?",
         "What if Kodiak had put Jordan on its payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "MCQ-REG-00827.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00827.mcq-explain-choices": 1,
-    "MCQ-REG-00827.mcq-concept": 2,
+    "MCQ-REG-00827.mcq-concept": 3,
     "MCQ-REG-00827.mcq-steps": 1
   }
 }

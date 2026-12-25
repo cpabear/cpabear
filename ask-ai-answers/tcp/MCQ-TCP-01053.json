@@ -3,45 +3,45 @@
   "hash": "5b3e032c5272",
   "answers": [
     {
-      "id": "MCQ-TCP-01053.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-01053.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $810,000. Each donor's gifts count only up to 2% of total support, but government and publicly supported charity grants count in full.\n\n**$470,000.** This also caps the two grants at $30,000 each. The 2% limit does not apply to them.\n\n**$810,000.** This is the answer. Total support is $1,500,000, so the cap is $30,000. Lee and Kim count $30,000 each, plus $350,000 of small gifts and $400,000 of grants.\n\n**$880,000.** This caps only the founder. Kim is capped too, so $70,000 too much is counted.\n\n**$1,060,000.** This adds the $250,000 of interest and dividends. They are part of total support, not public support.",
+      "text": "The answer is $810,000. Under the mechanical one-third test, gifts from any one donor count as public support only up to 2% of total support, grants from governmental units and other publicly supported charities count in full, and investment income counts only in total support.\n\n**$470,000.** This caps the grants as well: $30,000 + $30,000 + $350,000 + $30,000 + $30,000. The 2% limit applies to gifts from donors such as Lee and Kim. Grants from the county and from Bear Valley United Fund, a publicly supported charity, are not limited.\n\n**$810,000.** This is the answer. Total support is $1,500,000, so the 2% limit is $30,000. Lee's and Kim's gifts each count up to $30,000, and the small gifts and both grants count in full: $30,000 + $30,000 + $350,000 + $250,000 + $150,000 = $810,000.\n\n**$880,000.** This caps only the founder. The limit applies to every donor, not just the largest, so Kim's $100,000 counts only up to $30,000. Counting it in full adds $70,000 too much.\n\n**$1,060,000.** This adds the $250,000 of interest and dividends to public support. Gross investment income belongs in total support, where it raises the denominator, but it is not support from the public.\n\n| Item | Total support | Public support |\n|---|---:|---:|\n| Lee | $400,000 | $30,000 |\n| Kim | 100,000 | 30,000 |\n| Other individuals | 350,000 | 350,000 |\n| United fund grant | 250,000 | 250,000 |\n| County grant | 150,000 | 150,000 |\n| Interest and dividends | 250,000 | 0 |\n| Gain on securities | Excluded | Excluded |\n| Total | $1,500,000 | $810,000 |\n\nPublic support is 54% of total support, above one-third, so Panda is a public charity.",
       "followups": [
         "Why are gains on selling securities left out of total support?",
         "What if public support were only 20% of total support?",
         "How does the §509(a)(2) test treat admission fees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01053.mcq-concept.v3",
+      "id": "MCQ-TCP-01053.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "A public charity is one the public pays for, so the test limits how much any one donor can count. An organization passes if at least one-third of its total support over five years (the current and four prior) is public.\n\n- Gifts from one donor count only up to 2% of total support.\n- Grants from governmental units and publicly supported charities count in full.\n- Total support includes investment income but not capital gains.\n\nPanda's total support is $1,500,000, so Lee and Kim are each capped at $30,000. Public support of $810,000 is 54%, so it passes. See [The Public Support Test](/tcp/entity-tax-compliance/tax-exempt-organizations#the-public-support-test).",
+      "text": "The question tests the public support test, the mechanical way most charities prove they are public charities rather than private foundations.\n\nThe idea: a public charity is one the public pays for. A charity funded mainly by one or two wealthy donors looks like a private foundation, even if many small donors also give. So the test measures how broad the support is, and it limits how much any single donor can count.\n\nThe rule: an organization passes if at least one-third of its total support over a five-year computation period, the current year and the four before it, comes from the general public, governmental units, and other publicly supported charities. Gifts from any one donor count as public support only up to 2% of total support for the period. Grants from governmental units and other publicly supported charities are not limited. Total support includes gifts, grants, membership fees, and gross investment income, but not gains from selling capital assets.\n\nApplied to Panda: total support is $1,500,000, leaving out the $60,000 gain. The 2% limit is $30,000, so Lee's $400,000 and Kim's $100,000 each count as $30,000 of public support. The $350,000 of small gifts, the $250,000 grant from the united fund, and the $150,000 county grant count in full. Public support is $810,000, or 54%, so Panda clears one-third.\n\nThe chapter works a similar example in [The Public Support Test](/tcp/entity-tax-compliance/tax-exempt-organizations#the-public-support-test).",
       "followups": [
         "What happens if public support is between 10% and one-third?",
         "Why does investment income count in total support at all?",
         "Do churches and schools need to pass this test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01053.mcq-steps.v3",
+      "id": "MCQ-TCP-01053.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Find total support.** Leave out the $60,000 gain: $400,000 + $100,000 + $350,000 + $250,000 + $150,000 + $250,000 = $1,500,000.\n2. **Find the 2% limit.** 2% × $1,500,000 = $30,000.\n3. **Cap the large donors.** Lee and Kim count $30,000 each. The small gifts of $350,000 count in full.\n4. **Add the grants in full.** $250,000 + $150,000 = $400,000.\n5. **Total public support.** $30,000 + $30,000 + $350,000 + $400,000 = **$810,000**.",
+      "text": "1. **Find total support.** Add gifts, grants, and gross investment income, and leave out the gain on securities: $400,000 + $100,000 + $350,000 + $250,000 + $150,000 + $250,000 = $1,500,000.\n2. **Compute the 2% limit.** 2% × $1,500,000 = $30,000.\n3. **Cap each large donor.** Lee's $400,000 and Kim's $100,000 each count as $30,000. No other individual gave more than $5,000, so their $350,000 counts in full.\n4. **Add the grants in full.** The united fund is a publicly supported charity and the county is a governmental unit, so $250,000 + $150,000 = $400,000 counts without a cap.\n5. **Total the public support.** $30,000 + $30,000 + $350,000 + $400,000 = $810,000.\n6. **Check the ratio.** $810,000 / $1,500,000 = 54%, above one-third.\n\nPublic support is $810,000. On the exam, compute total support first, because the 2% cap depends on it.",
       "followups": [
         "What if Lee's gifts had been only $20,000?",
         "How would dropping the county grant change the answer?",
         "Is the 2% limit figured each year or over five years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-TCP-01053.mcq-explain-choices": 3,
-    "MCQ-TCP-01053.mcq-concept": 3,
-    "MCQ-TCP-01053.mcq-steps": 3
+    "MCQ-TCP-01053.mcq-explain-choices": 4,
+    "MCQ-TCP-01053.mcq-concept": 4,
+    "MCQ-TCP-01053.mcq-steps": 4
   }
 }

@@ -3,45 +3,45 @@
   "hash": "0946771dd17b",
   "answers": [
     {
-      "id": "TBS-AUD-00007.tbs-concept.v1",
+      "id": "TBS-AUD-00007.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The overall audit strategy sets the direction of the audit. The audit plan spells out the procedures.\n\n- **Strategy.** It covers the engagement's scope, the reporting objectives and timing, the significant factors that direct effort, and resources and supervision.\n- **Plan.** It covers risk assessment procedures, further procedures at the assertion level (control tests and substantive procedures), and other procedures GAAS requires.\n- **Updating.** Planning is iterative. When new information changes assessed risks, update the strategy and plan and document the changes and reasons.\n\nKestrel's decisions range from broad direction to specific tests, and the three-way match failure is new information. See [Overall Audit Strategy and Audit Plan](/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy-and-audit-plan).",
+      "text": "The overall audit strategy decides where the audit is going, and the audit plan lists the work that gets it there. The strategy comes first, because a team cannot choose sensible procedures until it knows what is covered, what is due when, and where the risks are.\n\n**The strategy has four parts here.**\n\n- **Scope.** What is being audited: the reporting framework that applies, and the companies or locations to be covered.\n- **Reporting objectives.** When reports are due, and when the team will talk with management and those charged with governance.\n- **Significant factors.** What should steer the team's attention: materiality, areas of higher risk, and important changes at the client.\n- **Resources.** Who does the work and when, and how they are directed, supervised, and reviewed.\n\n**The plan has three.**\n\n- **Risk assessment procedures.** Work done to understand the business, its systems, and its controls, so the auditor can see what could go wrong.\n- **Further audit procedures.** Work that answers an assessed risk for a particular assertion. It includes tests of whether controls worked and substantive tests of amounts.\n- **Other procedures.** Work that GAAS requires on every audit, whatever the risks.\n\nTo tell them apart, ask whether a decision sets direction or describes a procedure. If it is a procedure, ask whether its purpose is to learn, to test, or to meet a standing requirement.\n\nPlanning is also iterative. It continues for as long as new information changes the auditor's view of the risks. For Kestrel, ask which decisions rested on the three-way match, and what the audit file would have to show. See [Overall Audit Strategy and Audit Plan](/aud/audit-planning-and-risk-assessment/planning-the-audit#overall-audit-strategy-and-audit-plan).",
       "followups": [
-        "What factors direct the team's efforts?",
-        "How do risk assessment and further procedures differ?",
-        "What must be documented when the plan changes?"
+        "What happens before the auditor sets the strategy?",
+        "How does a higher risk change supervision and review?",
+        "What is a time budget used for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00007.tbs-steps.v1",
+      "id": "TBS-AUD-00007.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Consolidation and Canada (B2).** The framework and the components to be covered define the audit, so this is the strategy's scope of the engagement.\n2. **Bank deadline and meetings (B3).** Deadlines and meeting dates belong to the strategy's reporting objectives, timing, and communications.\n3. **Materiality and inventory risk (B4).** Materiality and higher-risk areas guide where the team works, so they are significant factors that direct the team's efforts.\n4. **ERP and new controller (B5).** A new system and a new controller are major changes. They are also significant factors that direct the team's efforts.\n5. **Staffing and review (B6).** Choosing specialists and timing the review are about the strategy's resources, and their direction, supervision, and review.\n6. **Walkthrough and inquiry (B7).** These procedures help the team understand the new system, so they are risk assessment procedures in the audit plan.\n7. **Three-way match tests (B8).** Testing whether a control works is a further audit procedure at the assertion level in the audit plan.\n8. **Reserve and price tests (B9).** These substantive tests respond to the inventory valuation risk, so they are also further audit procedures.\n9. **Representations and other information (B10).** GAAS require this work whatever the assessed risks, so these are other procedures required by GAAS.\n10. **Match failure (second table, B2).** The Email from Engagement Manager shows the control the team relied on failed in August and September. Update the strategy and the plan as necessary, and document the significant changes and the reasons.",
+      "text": "Start with the strategy rows. They set direction and name no procedure.\n\n1. **Consolidated statements and Kestrel Foods Canada (B2).** The framework, the components, and the statutory audit define what is covered: Scope of the engagement.\n2. **Bank deadline and committee meetings (B3).** These are due dates and dates for communication: Reporting objectives, timing, and communications.\n3. **Materiality and inventory valuation (B4).** Both tell the team where to concentrate: Significant factors that direct the team's efforts. The row names an area of risk but no test of it, so it is not yet a further procedure.\n4. **ERP conversion and new controller (B5).** Important changes at the client also steer the work: Significant factors. The words \"where it should focus\" mark this as direction, not as a risk assessment procedure.\n5. **Senior, IT specialist, and review timing (B6).** This is about who works where, and when the work is reviewed: Resources, and their direction, supervision, and review.\n\nThe next rows describe procedures, so they belong to the plan.\n\n6. **Walkthrough and inquiry of the IT manager (B7).** The purpose is to understand the new system and how the conversion was controlled: Risk assessment procedures.\n7. **Testing the three-way match (B8).** The purpose is to get evidence that a control worked from August through December. A test of controls answers an assessed risk: Further audit procedures at the assertion level.\n8. **Obsolescence reserve and later selling prices (B9).** These substantive tests answer the valuation risk in the $14.2 million of finished goods: Further audit procedures again.\n9. **Representations and other information (B10).** GAAS requires both whatever the assessed risks: Other procedures required by GAAS.\n\nThe second table uses the manager's email.\n\n10. **Failure of the match (B2).** Invoices could be paid without a receiving report until the setting was fixed on October 2. The team had planned to rely on the control and had assessed the risk for purchases and payables as if it worked. Both the risk and the response to it must be looked at again. Choose Update the strategy and the plan as necessary, and document the significant changes and the reasons for them. The strategy may change after it is set, so changing only the plan is wrong. Management does not approve the auditor's procedures, since that would let the client shape its own audit.",
       "followups": [
-        "Why are walkthroughs risk assessment procedures?",
-        "How does the match failure change substantive testing?",
-        "Does management approve the auditor's procedures?"
+        "What substantive tests could replace reliance on the match?",
+        "Which assertions do payments without receiving reports put at risk?",
+        "What would governance be told about the planned audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00007.tbs-exhibits.v1",
+      "id": "TBS-AUD-00007.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Background.** It gives the facts behind several planning decisions: the Canadian statutory audit, the bank deadline, committee dates, the ERP conversion, the new controller and the inventory concern. Each first-table decision is already stated in the table, so classify it by what it does. The lack of internal audit changes none of the answers.\n\n**Email from Engagement Manager.** This drives the second table. Note when the three-way match failed, when it was fixed, and that the risk assessment had assumed it worked. Decide what that new information means for both the overall strategy and the audit plan.",
+      "text": "**Client Background.** It gives the reasons behind the decisions in the first table. The table already states each decision, so use this to see what the decision is for.\n\n- **Kestrel Foods Canada.** Note who needs this company's own statements audited, and why.\n- **The loan agreement and the audit committee.** Look at what these facts consist of: a framework, an auditing standard, and several dates. Different facts can feed different rows.\n- **The ERP system and the new controller.** They appear behind several rows. For each row, ask what the team is doing about the change: noting it, staffing for it, learning about it, or testing it.\n- **Finished goods.** The size of the balance and the two slow product lines explain why inventory gets attention. One row names the concern and another describes work on it, so read their verbs.\n- **What to ignore.** With no internal audit function, there is no internal audit work to use, and this changes no row.\n\n**Email from Engagement Manager.** This is for the second table only.\n\n- **What failed, and when.** Note the two months, the effect of the error, and the date of the fix. Decide whether the control can be treated the same way for the whole period.\n- **What the team had planned.** The manager mentions two things: the plan to rely on the control, and the risk assessment that assumed it worked. Ask what each one affects.\n- **What the manager asks.** The question is about both the strategy and the plan. For each choice, test three points: whether the documents may change after planning, who decides, and what must be recorded.",
       "followups": [
-        "What belongs in the overall audit strategy?",
-        "What goes in the audit plan?",
-        "Why is planning called iterative?"
+        "What should be updated when starting from last year's plan?",
+        "How does the auditor choose locations to visit?",
+        "How long must audit documentation be kept?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00007.tbs-concept": 1,
-    "TBS-AUD-00007.tbs-steps": 1,
-    "TBS-AUD-00007.tbs-exhibits": 1
+    "TBS-AUD-00007.tbs-concept": 2,
+    "TBS-AUD-00007.tbs-steps": 2,
+    "TBS-AUD-00007.tbs-exhibits": 2
   }
 }

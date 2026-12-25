@@ -3,33 +3,33 @@
   "hash": "6a2d4ebdb0e8",
   "answers": [
     {
-      "id": "MCQ-AUD-00551.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00551.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is entries posted after January 10, Year 3, with effective dates in Year 2. These were entered after the close but dated back into Year 2.\n\n**Entries with effective dates after December 31, Year 2.** These affect Year 3, and the filter says nothing about when they were made.\n\n**Entries posted after January 10, Year 3, with effective dates in Year 2.** This is the answer. The posting date shows entry after the close, and the effective date shows it changed Year 2.\n\n**Entries posted after January 10, Year 3, with effective dates in Year 3.** These are ordinary Year 3 entries. They were made after the close but do not touch Year 2.\n\n**Entries posted before January 10, Year 3, with effective dates in Year 2.** These are normal Year 2 entries, including closing entries.",
+      "text": "The answer is entries posted after January 10, Year 3, with effective dates in Year 2. Those are entries entered after the books were closed but dated back into Year 2, so they changed Year 2 results after the fact. Finding them takes both dates.\n\n**Entries with effective dates after December 31, Year 2.** An entry effective after year-end affects Year 3, not Year 2. A filter on effective date alone finds entries for the wrong year and says nothing about when any entry was made.\n\n**Entries posted after January 10, Year 3, with effective dates in Year 2.** This is the answer. The posting date shows the entry was made after the close, and the effective date shows it reached back into Year 2. Post-closing entries are among the fraud characteristics the auditor looks for when testing journal entries for management override.\n\n**Entries posted after January 10, Year 3, with effective dates in Year 3.** These are ordinary Year 3 entries. They were made after the close, but they do not touch Year 2.\n\n**Entries posted before January 10, Year 3, with effective dates in Year 2.** These are the year's normal entries, including the closing entries made before the books were closed. They are not post-closing entries.\n\nThe user and amount fields are useful for other filters, such as entries by unusual users or in round amounts, but this objective turns on the two dates.",
       "followups": [
         "Why are post-closing entries a fraud characteristic?",
         "What other journal entry features suggest management override?",
         "Must the auditor test journal entries in every audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00551.mcq-concept.v2",
+      "id": "MCQ-AUD-00551.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "Every journal entry has two dates:\n\n- The **effective date**, the period it affects\n- The **posting date**, the day it was entered\n\nAn entry posted after the close but dated into the audited year changes that year's results after the fact. AU-C 240 requires testing journal entries in every audit for management override, and post-closing entries are a fraud characteristic.\n\nEither date alone is not enough:\n\n| Filter | What it catches |\n|---|---|\n| Effective date after year-end | Next year's entries |\n| Posting date after the close | Post-closing Year 2 entries mixed with ordinary Year 3 activity |\n| Posting date after the close **and** effective date in the year | Post-closing entries for the year |\n\nSee [Journal Entry Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics).",
+      "text": "This question tests the second of the two steps that make journal entry analytics trustworthy: using both dates on each entry.\n\nEvery journal entry carries two dates:\n\n- The **effective date**, the period the entry affects\n- The **posting date**, the day it was entered, often with the user and time\n\nThe combination that matters is an entry posted after the books were closed but dated back into the year under audit. It changes that year's results after the fact, and post-closing entries are among the fraud characteristics the auditor looks for. AU-C 240 requires the auditor to test the appropriateness of journal entries in every audit as a response to the risk of management override, and post-closing entries are a natural selection for that testing.\n\nA filter on either date alone cannot find these entries:\n\n| Filter | What it catches |\n|---|---|\n| Effective date after year-end | Next year's entries |\n| Posting date after the close | Post-closing Year 2 entries mixed with ordinary Year 3 activity |\n| Posting date after the close **and** effective date in the year | Post-closing entries for the year |\n\nGrizzly closed its Year 2 books on January 10, Year 3. The filter that isolates entries changing Year 2 after the close selects a posting date after January 10, Year 3, and an effective date in Year 2. See [Journal Entry Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics).",
       "followups": [
         "What must the auditor check before selecting any entries?",
         "How would a heat map help with journal entry testing?",
         "Why do the dates matter more than the amounts here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00551.mcq-explain-choices": 2,
-    "MCQ-AUD-00551.mcq-concept": 2,
+    "MCQ-AUD-00551.mcq-explain-choices": 3,
+    "MCQ-AUD-00551.mcq-concept": 3,
     "MCQ-AUD-00551.mcq-remember": 1
   }
 }

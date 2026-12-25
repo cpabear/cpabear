@@ -3,33 +3,33 @@
   "hash": "29c2bec67c7e",
   "answers": [
     {
-      "id": "MCQ-BAR-01092.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01092.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the formal action required to commit fund balance. GASB 54 requires the notes to name the highest decision-making authority and the action that creates, changes, or removes a commitment.\n\n**Projected unassigned fund balance at the end of next year.** The notes explain classifications and policies at the statement date. GASB 54 asks for no forecast.\n\n**Total general fund balance for each of the last ten years.** Ten-year trends belong in the statistical section of the annual report, not the notes.\n\n**The formal action required to commit fund balance.** This is the answer. For Bear City, the notes say the council commits by ordinance.\n\n**Investment earnings on resources in committed fund balance.** The disclosures describe how money gets committed, not what it earns.",
+      "text": "The answer is \"The formal action required to commit fund balance.\" GASB 54's fund balance disclosures explain how the government classifies fund balance, and for committed amounts that means naming the highest level of decision-making authority and the formal action, here an ordinance, that establishes, modifies, or rescinds a commitment.\n\n**Projected unassigned fund balance at the end of next year.** The notes describe the classifications at the statement date and the policies behind them. GASB 54 does not call for a forecast of future balances.\n\n**Total general fund balance for each of the last ten years.** Ten-year trend information belongs in the statistical section of an annual comprehensive financial report, not in the notes to the financial statements.\n\n**The formal action required to commit fund balance.** This is the answer. A reader cannot judge how firmly committed money is tied up without knowing who can commit it and how, since only the same body, through the same type of action, can undo a commitment. For Bear City, the council commits by ordinance, and the notes say so.\n\n**Investment earnings on resources in committed fund balance.** GASB 54 does not require earnings to be traced to fund balance classifications. Its disclosures describe how amounts are committed and assigned, not what they earn.\n\nThe facts about the finance director point to a companion disclosure: for assigned amounts, the notes name the body or official authorized to assign them and the policy under which the council gave that authority.",
       "followups": [
         "What must the notes say about assigned fund balance?",
         "Are stabilization arrangements disclosed even when unassigned?",
         "Must the notes give each major special revenue fund's purpose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01092.mcq-concept.v2",
+      "id": "MCQ-BAR-01092.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The notes explain the policies behind the fund balance classifications. GASB 54 requires disclosure of:\n\n- For committed: the highest decision-making authority and the formal action needed to establish, change, or remove a commitment.\n- For assigned: who may assign, and the policy granting that authority.\n- The spending order among restricted and unrestricted amounts.\n- Stabilization arrangements (even those reported as unassigned), significant encumbrances and other significant commitments, and the purpose of each major special revenue fund.\n\nForecasts and trends are not on the list. See [Minimum Fund Balance Policies and Disclosures](/bar/governmental-transactions-and-items/fund-balances-and-components#minimum-fund-balance-policies-and-disclosures).",
+      "text": "This question tests what GASB 54 requires the notes to say about fund balance.\n\nThe idea: the five classifications are labels, and a label means little unless the reader knows how it was earned. \"Committed\" tells a reader that the council acted formally, but not which body counts as the highest authority or what kind of action it takes. The notes fill that gap. They explain the classification policies, not the history or the future of the numbers.\n\nThe rule: GASB 54 requires these fund balance disclosures:\n\n- For committed fund balance, the government's highest level of decision-making authority and the formal action required to establish, modify, or rescind a commitment.\n- For assigned fund balance, the body or official authorized to assign amounts, and the policy under which the governing body gave that authority.\n- Whether restricted or unrestricted amounts are spent first, and the order in which committed, assigned, and unassigned amounts are spent.\n- For stabilization arrangements, even those reported as unassigned, the authority that established them, the requirements for additions, the conditions for spending, and the balance if the statements do not show it.\n- Significant encumbrances, along with other significant commitments, and the purpose of each major special revenue fund.\n\nBear City commits by council ordinance, so its notes must name the council and the ordinance as the formal action. Forecasts, ten-year trends, and earnings by classification are not on the list. See [Minimum Fund Balance Policies and Disclosures](/bar/governmental-transactions-and-items/fund-balances-and-components#minimum-fund-balance-policies-and-disclosures).",
       "followups": [
         "Where does a minimum fund balance policy get described?",
         "Why does the formal action matter to a reader?",
         "Which encumbrances must Bear City disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-BAR-01092.mcq-explain-choices": 2,
-    "MCQ-BAR-01092.mcq-concept": 2,
+    "MCQ-BAR-01092.mcq-explain-choices": 3,
+    "MCQ-BAR-01092.mcq-concept": 3,
     "MCQ-BAR-01092.mcq-remember": 1
   }
 }
