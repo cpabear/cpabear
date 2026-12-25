@@ -143,6 +143,8 @@ const table = (args, items, start, kind) => {
     return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
   });
   const columns = Math.max(...items.map((i) => cells(i.rest).length), heads ? cells(heads).length : 0);
+  // Bold is for the one figure to notice. Where a column has more than one bold cell, none stands out, so all of them are plain: black, against what is still faint, is enough.
+  const plain = Array.from({ length: columns }, (_, c) => c > 0 && items.filter((i) => !i.flags.total && !i.flags.double && !i.flags.label && (cells(i.rest)[c] ?? "").includes("**")).length > 1);
   const head = heads && `<thead><tr${fx(start, "fade")}>${Array.from({ length: columns }, (_, c) => cells(heads)[c] ?? "").map((c, i) => `<th${c.startsWith("<") || !onRight[i] ? ' class="l"' : ""}>${inline(c.replace(/^</, ""))}</th>`).join("")}</tr></thead>`;
   const times = step(items, start + (heads ? 0.25 : 0));
   const rows = items.map((item, n) => {
@@ -157,7 +159,8 @@ const table = (args, items, start, kind) => {
       const indent = c === 0 ? /^>+/.exec(raw)?.[0].length ?? 0 : 0;
       raw = raw.slice(indent).trim();
       const left = raw.startsWith("<");
-      const [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
+      let [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
+      if (plain[c]) rest = rest.replaceAll("**", "");
       const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n] })}</span>`;
       return `<td${left || !onRight[c] ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${c === 0 ? paint : ""}${rest || kind === "st" ? inner : ""}</td>`;
     }).join("");

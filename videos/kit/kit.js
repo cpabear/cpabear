@@ -83,7 +83,7 @@
     });
   }
   // Gray text on a highlight is hard to read, so it darkens as the highlight comes.
-  for (const el of document.querySelectorAll(".hl[data-t], mark > i[data-t]")) {
+  for (const el of document.querySelectorAll(".hl[data-t]:not(rect), mark > i[data-t]")) {
     const lit = el.matches("mark > i") ? [el.nextElementSibling] : [...el.closest("tr, .te, .dl").querySelectorAll("td, th, span, .sub, .q")];
     for (const part of lit) if (getComputedStyle(part).color === "rgb(96, 103, 112)") enter.ink(part, Number(el.dataset.t) + 0.1);
   }

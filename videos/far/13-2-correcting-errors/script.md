@@ -76,26 +76,26 @@ svg h=510
 <g><text x="640" y="34" font-weight="600">Year 1</text><text x="1220" y="34" font-weight="600">Year 2</text><path d="M0 62H1620" style="stroke:var(--text);stroke-width:2" /></g>
 <text x="0" y="118">Beginning inventory</text>
 <g data-at="bi1"><text x="640" y="118" class="ax">Right</text></g>
-<g data-at="bi"><text x="1220" y="118" font-weight="600">$20,000 too high</text></g>
+<g data-at="bi"><text x="1220" y="118">$20,000 too high</text></g>
 <path class="gr" d="M0 150H1620" style="stroke-width:1.5" />
 <text x="0" y="206">Ending inventory</text>
-<g data-at="ei"><text x="640" y="206" font-weight="600">$20,000 too high</text></g>
+<g data-at="ei"><text x="640" y="206">$20,000 too high</text></g>
 <g data-at="bi1"><text x="1220" y="206" class="ax">Right</text></g>
 <path class="gr" d="M0 238H1620" style="stroke-width:1.5" />
 <text x="0" y="294">Cost of goods sold</text>
-<g data-at="c1"><text x="640" y="294" font-weight="600">Too low</text></g>
-<g data-at="c2"><text x="1220" y="294" font-weight="600">Too high</text></g>
+<g data-at="c1"><text x="640" y="294">Too low</text></g>
+<g data-at="c2"><text x="1220" y="294">Too high</text></g>
 <path class="gr" d="M0 326H1620" style="stroke-width:1.5" />
 <text x="0" y="382">Net income</text>
-<g data-at="n1"><text x="640" y="382" font-weight="600">Too high</text></g>
-<g data-at="n2"><text x="1220" y="382" font-weight="600">Too low</text></g>
+<g data-at="n1"><text x="640" y="382">Too high</text></g>
+<g data-at="n2"><text x="1220" y="382">Too low</text></g>
 <path class="gr" d="M0 414H1620" style="stroke-width:1.5" />
 <text x="0" y="470">Retained earnings, year-end</text>
 <rect data-at="r2+0.4" data-fx="fade" data-hide="1" x="1202" y="426" width="130" height="60" rx="8" style="fill:var(--tint)" />
-<g data-at="r1"><text x="640" y="470" font-weight="600">Too high</text></g>
-<g data-at="r2"><text x="1220" y="470" font-weight="600">Right</text></g>
-<path data-at="bi" data-fx="draw" pathLength="1000" d="M940 193C1060 193 1070 105 1180 105" fill="none" style="stroke:var(--green);stroke-width:6;stroke-dasharray:1000 1000" />
-<path data-at="bi+1.1" data-fx="fade" d="M1168 92l18 13l-18 13" fill="none" style="stroke:var(--green);stroke-width:6;stroke-linejoin:round;stroke-linecap:round" />
+<g data-at="r1"><text x="640" y="470">Too high</text></g>
+<g data-at="r2"><text x="1220" y="470">Right</text></g>
+<path data-at="bi" data-fx="draw" pathLength="1000" d="M951 193C1072 193 1070 105 1190 105" fill="none" style="stroke:var(--green);stroke-width:4.5;stroke-dasharray:1000 1000" />
+<path data-at="bi+1.1" data-fx="fade" d="M1178 93.5l15.7 11.5l-15.7 11.5" fill="none" style="stroke:var(--green);stroke-width:4.5;stroke-linejoin:round;stroke-linecap:round" />
 --- @found
 # When you find it decides the entry
 timeline 0..3 pad=60
