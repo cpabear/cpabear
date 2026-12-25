@@ -139,7 +139,7 @@ You can also get to 37 directly, and some questions only give you enough to do i
 ## Where it shows up (report)
 
 ```screen
-# The $37,000 never touches net income
+# The $37,000 goes to OCI, not net income
 [left 46]
 image ski-shop 4:3 ;; A ski maker waxing new skis in a mountain workshop, while an exchange rate board on the wall flips to a lower number
 [right]

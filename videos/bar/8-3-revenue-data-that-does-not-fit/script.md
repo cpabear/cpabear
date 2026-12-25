@@ -27,7 +27,7 @@ small In millions, about $408 million in all, as the SEC found in May 2021
 text @pen A $9 million penalty, without admitting or denying the findings
 ```
 
-This is about Under Armour, the sportswear company. In 2021, the SEC found that it had been moving up orders. Customers had asked for the goods in a later quarter, and the company asked them to take them early. [u1] It was about $45 million in the third quarter of 2015. [u2] It did it again in the next quarter, [u3] and the next, [u4] and the next. [u5] It did it for six quarters in a row, [u6] and the last one was $172 million. The SEC didn't say that the revenue broke any accounting rule. The case was about what investors weren't told. [pen] Under Armour paid $9 million, without admitting or denying the findings. But think about what you'd have seen. The revenue line kept going up, and it looked like growth. [title] So never read the revenue line alone. In this video, we'll look at two companies with the same jump in revenue. Both numbers are wrong, and each one is wrong in its own way.
+This is about Under Armour, the sportswear company. In 2021, the SEC found that it had been moving up orders. Customers had asked for the goods in a later quarter, and the company asked them to take them early. [u1] It was about $45 million in the third quarter of 2015. [u2] It did it again in the next quarter, [u3] and the next, [u4] and the next. [u5] It did it for six quarters in a row, [u6] and the last one was $172 million. The SEC didn't say that the revenue broke any accounting rule. The case was about what investors weren't told. [pen] Under Armour agreed to pay $9 million, without admitting or denying the findings. But think about what you'd have seen. Every quarter beat the same quarter a year before, and it looked like growth. [title] So never read the revenue line alone. In this video, we'll look at two companies with the same jump in revenue. Both numbers are wrong, and each one is wrong in its own way.
 
 ## The same jump twice (two)
 
@@ -75,11 +75,11 @@ table | Quarter 3 | Quarter 4
 - @o Orders shipped | 40 | @o1 41
 - @r Receivables | $178,000 | $313,000
 - @v Revenue | $405,000 | $540,000
-- (hl@d1+0.6) @d Days to collect | 40 | @d1 53
+- (hl@d1+0.6) @d Days sales outstanding | 40 | @d1 53
 text @f Receivables ÷ revenue × 91 days
 ```
 
-Start with Kodiak. [rev] Here's its revenue for the first three quarters, [rec] and here are its receivables. [up1] In the fourth quarter, revenue goes up by $135,000. [up2] And so do the receivables. [ring] So none of the new revenue has been collected. That could still be fine, if Kodiak sold a lot in December. [days] So look at the orders. [o] It shipped 40 in the third quarter, [o1] and 41 in the fourth. There's no rush of new business here. [r] Now see how long the customers take to pay. [f] You divide the receivables [v] by the revenue, and multiply by the 91 days in a quarter. [d] It was 40 days, [d1] and now it's 53. Customers don't all start to pay late in the same quarter. It's more likely that some of these receivables aren't real yet.
+Start with Kodiak. [rev] Here's its revenue for the first three quarters, [rec] and here are its receivables. [up1] In the fourth quarter, revenue goes up by $135,000. [up2] And so do the receivables. [ring] So none of the new revenue has been collected. That could still be fine, if Kodiak sold a lot in December. [days] So look at the orders. [o] It shipped 40 in the third quarter, [o1] and 41 in the fourth. There's no rush of new business here. [r] Now see how long the customers take to pay. That's days sales outstanding. [f] You divide the receivables [v] by the revenue, and multiply by the 91 days in a quarter. [d] It was 40 days, [d1] and now it's 53. Customers don't all start to pay late in the same quarter. It's more likely that some of these receivables aren't real yet.
 
 ## The paper behind it (paper)
 
@@ -100,10 +100,10 @@ text @not Revenue that isn't there: $75,000 + $60,000 = **$135,000**
 table | On the books | Take out | Corrected
 - @f1 Revenue | $540,000 | ($135,000) | @f1a $405,000
 - @f2 Receivables | 313,000 | (135,000) | @f2a 178,000
-- (total) @f3 Days to collect | 53 | | ==@f3+0.8 40==
+- (total) @f3 Days sales outstanding | 53 | | ==@f3+0.8 40==
 ```
 
-A dashboard can't tell you that. It only tells you where to look. So go to the invoices from the last week of the year, and match them with the shipping records. [i1] This one is for $75,000. [i2] Kodiak billed it in December, but it shipped on January 4. The customer didn't have the goods yet, so it's next year's revenue. [j1] And this one is for $60,000. [j2] Kodiak shipped it to a customer that never ordered anything. There was no contract, so there's no revenue at all. [not] Together, that's $135,000. [fix] When you fix it, take it out of both places. [f1] Revenue comes back [f1a] to $405,000, [f2] and the receivables come back [f2a] to $178,000. [f3] Now the days are back to 40. On the exam, a wrong answer often corrects only one of the two.
+A dashboard can't tell you that. It only tells you where to look. So go to the invoices from the last week of the year, and match them with the shipping records. [i1] This one is for $75,000. [i2] Kodiak billed it in December, but it shipped on January 4. The customer didn't have the goods yet, so it's next year's revenue. That's a cutoff error. [j1] And this one is for $60,000. [j2] Kodiak shipped it to a customer that never ordered anything. There was no contract, so there's no revenue at all. [not] Together, that's $135,000. [fix] When you fix it, take it out of both places. [f1] Revenue comes back [f1a] to $405,000, [f2] and the receivables come back [f2a] to $178,000. [f3] Now the days are back to 40. On the exam, a wrong answer often corrects only one of the two.
 
 ## Grizzly's contract liability (grizzly)
 
@@ -142,7 +142,7 @@ Now Grizzly. [rev] For three quarters, it bills about as much as it earns, so th
 ## Refunds in January (memos)
 
 ```screen
-# A January credit can fix a December sale
+# A January credit can point to a December mistake
 table Credit given in January | December revenue
 - @m1 For goods that nobody ordered | @m1a Take it out
 - @m2 For normal returns, already estimated | @m2a No change
@@ -164,9 +164,9 @@ table What went wrong | What you'll see
 
 So here's what each one leaves behind. [r1] If somebody bills too early, [r1a] the receivables go up, and so do the days to collect. [r2] It's the same for a sale that nobody ordered, [r2a] and you may see a credit in January. [r3] If revenue is recorded before it's earned, [r3a] the contract liability goes down, and the bills don't move. [r4] And if the growth is real, [r4a] the orders and the bills go up too. Find the one that fits. Then go to the documents and prove it.
 
-## One from the practice set (question)
+## One from the book (question)
 
-Now try one from the practice set. It has a small dashboard, like the ones that you just read. Bear sells subscriptions, and it bills for the whole year at the start. Look for the line that moved with the revenue. [stop] Stop the video here, and work it out. [pause 8]
+Now try one from the book. It has a small dashboard, like the ones that you just read. Bear sells subscriptions, and it bills for the whole year at the start. Look for the line that moved with the revenue. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

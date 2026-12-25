@@ -58,7 +58,7 @@ journal Year 1
 eq @calc $60,000 ÷ 3 years **= $20,000 a year**
 ```
 
-In FAR, when a company paid for something with its stock, it usually got it on the same day. Here, it gets it slowly. [g] The options are granted on January 1. [s] Then the managers have to stay for three years. That's the service period. [v] At the end of it, they've earned the options, and we say that they vest. [x] After that, they can use them whenever they like. That's called exercising the option. Koala gets the work during those three years, so that's when it records the cost. [entry] [calc] $60,000 over three years is $20,000 a year. [dr] Debit compensation expense. [cr] And the credit isn't cash, and it isn't a liability. Koala will settle this with its own shares, so it goes to equity, in paid-in capital for stock options. The expense takes equity down by $20,000, and this brings it back up. So the total doesn't move, but net income is lower.
+In FAR, when a company paid for something with its stock, it usually got it on the same day. Here, it gets it slowly. [g] The options are granted on January 1. [s] Then the managers have to stay for three years. That's the service period. [v] At the end of it, they've earned the options, and we say that they vest. When they all vest on the same day, it's called cliff vesting. [x] After that, they can use them whenever they like. That's called exercising the option. Koala gets the work during those three years, so that's when it records the cost. [entry] [calc] $60,000 over three years is $20,000 a year. [dr] Debit compensation expense. [cr] And the credit isn't cash, and it isn't a liability. Koala will settle this with its own shares, so it goes to equity, in paid-in capital for stock options. The expense takes equity down by $20,000, and this brings it back up. So the total doesn't move, but net income is lower.
 
 ## When people leave (leave)
 
@@ -79,20 +79,20 @@ svg h=490
 eq @e1 $18,000 for Year 2 | @e2 - $2,000 from Year 1 | @e3 **= $16,000**
 ```
 
-In Year 2, a few managers quit, and they take nothing with them. They were holding 1,200 of the options. So let's split Year 1's cost. [y1a] $18,000 of it was for the people who stayed, [y1b] and $2,000 was for the people who left. The ones who left never earned their options, so Koala takes that part back. [back] It takes back $2,000, and no more. It never recorded the other two years for them, so there's nothing else to undo. [y2] And for the people who are still here, Year 2 costs another $18,000. [e1] So Year 2's expense is $18,000, [e2] minus the $2,000, [e3] and that's $16,000. [y3] In Year 3, nobody leaves, so it's $18,000 again. Now add up what's left. [sum] It's $54,000, and that's 10,800 options at $5 each.
+In Year 2, a few managers quit, and they take nothing with them. They were holding 1,200 of the options, and those are forfeited. So let's split Year 1's cost. [y1a] $18,000 of it was for the people who stayed, [y1b] and $2,000 was for the people who left. The ones who left never earned their options, so Koala takes that part back. [back] It takes back $2,000, and no more. It never recorded the other two years for them, so there's nothing else to undo. [y2] And for the people who are still here, Year 2 costs another $18,000. [e1] So Year 2's expense is $18,000, [e2] minus the $2,000, [e3] and that's $16,000. [y3] In Year 3, nobody leaves, so it's $18,000 again. Now add up what's left. [sum] It's $54,000, and that's 10,800 options at $5 each.
 
 ## Two ways to count people who leave (policy)
 
 ```screen
 # Koala could have guessed who would leave
-table Expense | As people leave | Estimated up front
+table Expense, with forfeitures | As they occur | Estimated up front
 - @p1 Year 1 | $20,000 | @p1a $19,000
 - @p2 Year 2 | 16,000 | @p2a 17,000
 - @p3 Year 3 | 18,000 | 18,000
 - (total) @p4 Total | $54,000 | $54,000
 ```
 
-That was one way to do it. Koala waited until somebody left. A company can also choose to estimate it up front, and the exam will tell you which one it picked. [p1] Say that on the first day, Koala expects to lose 600 options. That leaves 11,400, so the total cost is $57,000, [p1a] and Year 1 gets $19,000. [p2] Then the 1,200 leave in Year 2, and Koala changes its estimate. The total should be $54,000, so two years should be $36,000. It already has 19, [p2a] so Year 2 gets $17,000. [p3] Year 3 is the same. [p4] And so is the total. Either way, only the options that vest cost anything.
+That was one way to do it. Koala waited until somebody left. That's called accounting for forfeitures as they occur. A company can also choose to estimate them up front, and the exam will tell you which one it picked. [p1] Say that on the first day, Koala expects to lose 600 options. That leaves 11,400, so the total cost is $57,000, [p1a] and Year 1 gets $19,000. [p2] Then the 1,200 leave in Year 2, and Koala changes its estimate. The total should be $54,000, so two years should be $36,000. It already has 19, [p2a] so Year 2 gets $17,000. [p3] Year 3 is the same. [p4] And so is the total. Either way, only the options that vest cost anything.
 
 ## The day they buy the shares (exercise)
 
@@ -107,7 +107,7 @@ journal Year 5, all 10,800 options
 # If nobody uses the options, the expense stays
 journal If they expire
 - Dr Paid-in capital, stock options | 54,000
-- Cr Paid-in capital, expired options | 54,000
+- Cr Paid-in capital | 54,000
 ```
 
 In Year 5, the stock is at $35, and the managers use all 10,800 options. [j1] They pay $20 a share, so Koala gets $216,000. [j2] The options are gone, so take their $54,000 out of paid-in capital. [j3] Then issue the shares. The par value is $1 each, so that's $10,800. [j4] And the rest goes to ordinary paid-in capital. Where's the $35? It isn't there. It's a nice day for the managers, but Koala's cost was settled on the first day. There's no gain or loss here, and no more expense. [exp] And what if the stock had stayed under $20, and the options ran out? Koala still got three years of work. So the expense stays, and the $54,000 just moves over inside equity.
@@ -125,7 +125,7 @@ recap
 
 So here's the whole life of an option. [k1] On the grant date, [k1b] measure the fair value, one time. [k2] Over the service period, [k2b] spread that cost. [k3] If somebody leaves early, [k3b] take back what you recorded for them, and stop there. [k4] And when they use the options, [k4b] the cash and the options go into the price of the shares.
 
-## One from the practice set (question)
+## One from the book (question)
 
 Now you try one. Panda has 20,000 options worth $6 each, over four years, and some people leave in Year 2. Watch for one number that you don't need. [stop] Stop the video here, and work it out. [pause 8]
 

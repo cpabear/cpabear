@@ -84,7 +84,7 @@ table tight | Rand | Rate | Dollars
 - (total) @i5 Income so far | 1,000,000 | | $5,000
 ```
 
-Now the income statement. [i1] Revenue came in all year, so it gets the average, five and a half cents. [i4] So do the other expenses, like wages and rent. [i2] But cost of goods sold is fabric that Koala bought in January, so it gets 6 cents. [i3] And depreciation is a piece of those old machines, so it gets 8. [why] These two are the ones to remember. The expense follows the asset. [i5] In rand, Koala made a million. In dollars, it's only made $5,000 so far, because its costs were paid with rand that were worth more.
+Now the income statement. [i1] Revenue came in all year, so it gets the average, five and a half cents. [i4] So do the other expenses, like office pay and rent. [i2] But cost of goods sold is fabric that Koala bought in January, so it gets 6 cents. [i3] And depreciation is a piece of those old machines, so it gets 8. [why] These two are the ones to remember. The expense follows the asset. [i5] In rand, Koala made a million. In dollars, it's only made $5,000 so far, because its costs were paid with rand that were worth more.
 
 ## Find the gain (try)
 
@@ -101,7 +101,7 @@ table
 countdown
 ```
 
-You've done this part before. It's a plug again. [t5] Net assets are $440,000, so equity has to be 440. [t1] The common stock is 3 million rand, at the old 8 cents, so $240,000. [t2] Retained earnings started the year at $140,000, from last year's report. There weren't any dividends. [t3] And there's the $5,000. [t4] So what's missing? How much is it, and is it a gain or a loss? [stop] Stop the video here, and work it out. [pause 8]
+You've done this part before. It's a plug again. [t5] Net assets are $440,000, so equity has to be 440. [t1] The common stock is 3 million rand, at the old 8 cents, so $240,000. [t2] Retained earnings started the year at $140,000, from last year's report. There weren't any dividends. [t3] And there's the $5,000. [t4] So what's missing? You saw the number at the start. Now find it yourself, and say if it's a gain or a loss. [stop] Stop the video here, and work it out. [pause 8]
 
 ## Where the gain came from (gain)
 
@@ -156,7 +156,7 @@ recap
 - @r1 A fixed number of rand | @r1 Today's rate
 - @r2 A thing | @r2 The rate on day one
 - @r3 The cost of using it up | @r3 The same old rate
-- @r4 Sales, wages, rent | @r4 The average
+- @r4 Sales, office pay, rent | @r4 The average
 - @r5 Whatever is missing | @r5 Net income
 ```
 

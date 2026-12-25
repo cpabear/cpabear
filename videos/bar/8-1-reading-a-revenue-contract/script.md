@@ -96,7 +96,7 @@ stack @inv max=800 If Kodiak always sells that pair for $220,000
 - @inv+0.6 (hatch) 80 $80,000 off
 ```
 
-Now split it. For that, you need what Kodiak charges when it sells each one alone. That isn't in the contract, either. [s1] The finished software would be $500,000, [s2] the course is $60,000, [s3] and the support is $240,000. [s4] That's $800,000. But Panda's fixed price is $720,000, so it's paying 90%. [d1] Without other evidence, everybody gives up the same 10%. [d2] [d3] [d4] The bonus is different. [b1] It depends only on how fast the software runs, and it has nothing to do with the course or the support. So the software gets all of it. [r1] That's $480,000 for the software, [r2] [r3] [r4] and the other two don't change. [ev] But look through the file before you move on. [inv] Say that Kodiak's old invoices show the course and the support sold together, all the time, for $220,000. That's $80,000 off, and it's the whole discount in this deal. [full] And the software always sells at full price. Then the discount belongs to that pair, and the software keeps all of its $500,000. Kodiak's file doesn't show that, so we'll stay with 90%.
+Now split it. For that, you need the standalone selling prices. That's what Kodiak charges when it sells each one alone, and it isn't in the contract, either. [s1] The finished software would be $500,000, [s2] the course is $60,000, [s3] and the support is $240,000. [s4] That's $800,000. But Panda's fixed price is $720,000, so it's paying 90%. [d1] Without other evidence, everybody gives up the same 10%. [d2] [d3] [d4] The bonus is different. [b1] It depends only on how fast the software runs, and it has nothing to do with the course or the support. So the software gets all of it. [r1] That's $480,000 for the software, [r2] [r3] [r4] and the other two don't change. [ev] But look through the file before you move on. [inv] Say that Kodiak's old invoices show the course and the support sold together, all the time, for $220,000. That's $80,000 off, and it's the whole discount in this deal. [full] And the software always sells at full price. Then the discount belongs to that pair, and the software keeps all of its $500,000. Kodiak's file doesn't show that, so we'll stay with 90%.
 
 ## The line that people skip (when)
 
@@ -108,7 +108,7 @@ doc Agreement
 - (hl@can) If canceled, Panda pays for work to date
 [right]
 list ticks
-- (v@no) @no No other use ;; Made for Panda's robots
+- (v@no) @no No alternative use ;; Made for Panda's robots
 - (v@pay) @pay A right to payment ;; For the work done so far
 [full]
 eq @y $480,000 | @y2 × 75% | @y3 **= $360,000**
@@ -147,7 +147,7 @@ columns h=400 $ max=560000
 cap @two Paid only on delivery
 columns h=400 $ max=560000
 - @none! Year 1 | 0
-- @all gray Year 2 | 480000
+- @all! gray Year 2 | 480000
 ```
 
 Now let's change one line. [one] Here's what we have for the software, with Panda paying for the work to date. [two] Suppose the contract said this instead: if Panda cancels, it owes nothing until the system is delivered. It's the same software, the same price, and the same 75%. How much of it is Year 1 revenue? [pause 1.5] [none] None of it. There's still no other use for the system, but Kodiak has no right to be paid for what it's done. So it has to wait [all] until Panda gets control, in Year 2. One line moved $360,000 from one year to the next.
@@ -192,4 +192,4 @@ answers
 
 ## Where to go next (outro)
 
-So when somebody hands you a contract, don't stop at the price. The line that matters most may be the one at the bottom. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three more contracts to read. [next] In the next video, we'll look at three clauses that move revenue after you've already started to record it. [date] See you there.
+So when somebody hands you a contract, don't stop at the price. The line that matters most may be the one at the bottom. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with three more contracts to read. [next] In the next video, we'll look at three clauses that change how much revenue you record, or when. [date] See you there.

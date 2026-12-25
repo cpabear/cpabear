@@ -7,7 +7,7 @@ question: MCQ-BAR-00636
 links: Consolidated Financial Statements: the chapter, practice questions, and a simulation
 ---
 
-## Four years off the books (hook)
+## Off the books (hook)
 
 ```screen
 # Chewco paid $383 million, and nearly all of it was borrowed
@@ -168,7 +168,7 @@ Here's one from the book. This time, the company has enough equity at risk, so t
 # Look for owners who are missing something
 [left 40]
 table Do Kodiak's owners | 
-- @a Have equity at risk? | Yes
+- @a Have enough at risk? | Yes
 - @b (hl@ok) Direct it? | @b2 No
 - @c Win and lose with it? | Yes
 [right]

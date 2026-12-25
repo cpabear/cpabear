@@ -183,4 +183,4 @@ Start with the deal. [w1] The tax falls on a room, [w1b] and that's between a ho
 
 ## Where to go next (outro)
 
-So cash in the bank doesn't make it revenue. For every check, ask what it's for, and what still has to happen. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a county's taxes and grants. [next] In the next video, a small city sells bonds, puts up a building, and lets its workers save their vacation. We'll follow all three through two sets of books. [date] See you there.
+Cash in the bank doesn't make it revenue. For every check, ask what it's for, and what still has to happen. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a county's taxes and grants. [next] In the next video, a small city sells bonds, puts up a building, and lets its workers save their vacation. We'll follow all three through two sets of books. [date] See you there.

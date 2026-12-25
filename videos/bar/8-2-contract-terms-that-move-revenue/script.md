@@ -90,7 +90,7 @@ doc Cold room agreement ;; Polar and Koala
 - Service | Years 2 and 3
 - (hl@bon+0.6) @bon Bonus for power saved | Up to $80,000
 [full]
-text @rule Is a significant reversal ==@rule+2 unlikely==?
+text @rule Is it ==@rule+2 probable that no significant reversal== will come?
 --- @signs
 # Four signs that a bonus is not safe yet
 table What to look for | In this bonus
@@ -123,10 +123,10 @@ By the end of Year 2, Polar has a full year of power bills to look at, and it de
 table The clause | Ask | Then
 - @r1 A rebate on every unit | @r1a What do you expect now? | @r1b Catch up this quarter
 - @r2 An acceptance test | @r2a Could you run it first? | @r2b If not, wait
-- @r3 A bonus | @r3a Is a big reversal unlikely? | @r3b If not, leave it out
+- @r3 A bonus | @r3a Will it probably stay? | @r3b If not, leave it out
 ```
 
-So when you find one of these in a contract, ask its question. [r1] For a rebate that reaches back to every unit, [r1a] ask what you expect today. [r1b] If that changes, catch up in the same quarter. [r2] For an acceptance test, [r2a] ask if the seller could run it before shipping. [r2b] If it couldn't, wait for the customer. [r3] And for a bonus, [r3a] ask if a big reversal is unlikely. [r3b] If you can't say yes, leave it out, and look again next time.
+So when you find one of these in a contract, ask its question. [r1] For a rebate that reaches back to every unit, [r1a] ask what you expect today. [r1b] If that changes, catch up in the same quarter. [r2] For an acceptance test, [r2a] ask if the seller could run it before shipping. [r2b] If it couldn't, wait for the customer. [r3] And for a bonus, [r3a] ask if it'll probably stay. [r3b] If you can't say yes, leave it out, and look again next time.
 
 ## One from the practice set (question)
 

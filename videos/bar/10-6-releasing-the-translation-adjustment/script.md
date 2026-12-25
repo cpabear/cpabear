@@ -50,7 +50,7 @@ Go back to Year 1. Black Bear has net assets of 1 million pounds, and it pays ou
 statement Grizzly Inc. ;; Statement of comprehensive income | Year 1
 - @s1 Net income | $900,000
 - @s2 Other comprehensive income:
--   @s2 Translation adjustment | (50,000)
+- @s2 > Translation adjustment | (50,000)
 - (double) @s3 Comprehensive income | $850,000
 text @where Right after the income statement, or part of the same statement
 ```
@@ -69,7 +69,7 @@ table
 note @sense Grizzly paid $1,400,000, and sold for $1,500,000 ;; It really made $100,000
 --- @j1
 # The sale empties the account
-[left 50]
+[left 58]
 journal The sale
 - @j1 Dr Cash | 1,500,000
 - @j2 Cr Net assets | 1,300,000

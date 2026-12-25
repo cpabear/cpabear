@@ -113,7 +113,7 @@ Here's how you measure it. Add up three things. [c] The cash for the 40%, $220,0
 
 ```screen
 # Koala goes out, and an investment comes in
-[left 58]
+[left 62]
 journal Deal 3
 - @c Dr Cash | 220,000
 - @i Dr Investment in Koala | 110,000

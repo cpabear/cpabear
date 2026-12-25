@@ -53,9 +53,11 @@ So is the first deal a real sale? You know the test from revenue, in FAR. It's a
 # The leaseback is an operating lease
 stack max=100 Life: 25 years
 - @t1a green 20 5 years ;; 20%
+- @t1a (hatch) 80
 - (mark) @t1 75 75%
 stack max=100 Value: $500,000
 - @v green 34 $168,495 ;; 34%
+- @v (hatch) 66
 - (mark) @t2 90 90%
 text @f $40,000 × 4.212364 = $168,495
 ```

@@ -19,7 +19,7 @@ table The plan |
 - (hl@d) @c Income | @d! Down $108,000
 ```
 
-Panda Industries has a sales manager with a plan. [a] Give the stores 60 days to pay, not 30, and accept a few that we've been turning down. [b] Sales will go up 10%. That's another $3,650,000 a year. It sounds great, and the sales manager's right about the sales. [c] But at the end of the year, Panda would have [d] $108,000 less than it has now. So where does the money go? [title] In this video, we'll take that plan apart, one line at a time, and then you'll do the next one.
+Panda Industries has a sales manager with a plan. [a] Give the stores 60 days to pay, not 30, and accept a few that we've been turning down. [b] Sales will go up 10%. That's another $3,650,000 a year. It sounds great, and the sales manager's right about the sales. [c] But at the end of the year, Panda would have made [d] $108,000 less than it does now. So where does the money go? [title] In this video, we'll take that plan apart, one line at a time, and then you'll do the next one.
 
 ## Four knobs (policy)
 
@@ -180,7 +180,7 @@ table The change |
 - @c Bad debts | Go up
 [right]
 answers
-- @x1 Collection policy; increase ;; Nobody is being chased
+- @x1 Collection policy; increase ;; Late payers are treated the same
 - @x2 Credit terms; increase ;; Still net 30
 - @x3 Credit standards; decrease ;; Weaker customers default more
 - @ok Credit standards; increase

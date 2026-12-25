@@ -128,7 +128,7 @@ svg h=570
 <text data-at="bal" data-fx="fade" x="1284" y="564" text-anchor="middle" font-weight="500">It balances here</text>
 --- @calc
 # Five years of waiting, five times the change
-[left 66]
+[left 62]
 chart h=600 x=4..8 y=900000..1100000:50000 $ xt="4 4%, 5 5%, 6 6%, 7 7%, 8 8%" right=40
 - @ln line dark 4,1100000 8,900000 at=7.02,1040000 ;; Bond price
 - @d1 dot dark 6,1000000 at=6.1,1012000 ;; Yesterday
@@ -140,7 +140,7 @@ table The drop |
 note @short To lower the risk ;; Own shorter bonds, or hedge
 ```
 
-How far down? That depends on how long you have to wait for your money. Here are the payments on Polar's bonds. [early] A little interest every year, [last] and then the principal at the end of Year 6. [bal] If you put all of that on a board, by what it's worth today, it would balance at about 5 years. That's duration. It's the average wait. And it tells you how much the price moves. [calc] For each point that rates go up, the price drops by about 5%. [ln] It's a seesaw. Rates up, price down. [d1] At 6%, the bonds were worth $1,000,000. [e1] Rates went up 1 point, times 5, so that's 5%, [e2] and that's $50,000. [d2] There it is. Strictly, the formula uses modified duration, which is a little shorter, but a question usually gives you one number to use. [short] If the treasurer doesn't like this risk, shorter bonds have a shorter wait, and smaller drops.
+How far down? That depends on how long you have to wait for your money. Here are the payments on Polar's bonds. [early] A little interest every year, [last] and then the principal at the end of Year 6. [bal] If you put all of that on a board, by what it's worth today, it would balance just past Year 5. Let's call it 5. That's duration. It's the average wait. And it tells you how much the price moves. [calc] For each point that rates go up, the price drops by about 5%. [ln] It's a seesaw. Rates up, price down. [d1] At 6%, the bonds were worth $1,000,000. [e1] Rates went up 1 point, times 5, so that's 5%, [e2] and that's $50,000. [d2] There it is. Strictly, the formula uses modified duration, which is a little shorter, but a question usually gives you one number to use. [short] If the treasurer doesn't like this risk, shorter bonds have a shorter wait, and smaller drops.
 
 ## You try a shorter bond (try)
 
@@ -198,7 +198,7 @@ answers
 - @x3 $200,000 ;; The wrong direction
 ```
 
-Start with the rate. [a] The real rate doesn't change, [b] and expected inflation goes up a point. [c] So the nominal rate goes up a point. That's the Fisher equation. Bond prices follow the nominal rate. [d] Multiply by the duration of 4, and the price drops 4%. [e] On $5,000,000, [ok] that's a loss of $200,000. [x1] If you got a $50,000 loss, you took 1% and stopped, without the duration. [x2] Zero is there for anybody who saw that the real rate didn't change, and thought that nothing did. [x3] And a gain of $200,000 has the seesaw going the wrong way.
+Start with the rate. [a] The real rate doesn't change, [b] and expected inflation goes up a point. [c] So the nominal rate goes up a point. That's the Fisher equation. And it's the nominal rate that moves bond prices. [d] Multiply by the duration of 4, and the price drops 4%. [e] On $5,000,000, [ok] that's a loss of $200,000. [x1] If you got a $50,000 loss, you took 1% and stopped, without the duration. [x2] Zero is there for anybody who saw that the real rate didn't change, and thought that nothing did. [x3] And a gain of $200,000 has the seesaw going the wrong way.
 
 ## Where to go next (outro)
 

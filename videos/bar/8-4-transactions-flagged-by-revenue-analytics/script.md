@@ -54,7 +54,7 @@ table left Exhibit | What it's for
 table | Quarter 3 | Quarter 4
 - @q1 Revenue, in thousands | $5,100 | $6,480
 - @q2 Orders received | 398 | 405
-- @q3 Days to collect | 40 | 53
+- @q3 Days sales outstanding | 40 | 53
 text @cred Credit checks: all five customers **approved**
 ```
 
@@ -88,7 +88,7 @@ table To record a sale before it ships | Ardent
 - @c4 The seller can't use them | @c4a Yes
 ```
 
-Welcome back. The first one is Ardent. It bought 400 pumps, and they're still in Northgate's warehouse. That's a bill-and-hold sale, and you met it in FAR. The seller can record it before it ships, but only if four things are true. [c1] The customer needs a good reason to wait. [c1a] Ardent asked for this in a letter, because its new distribution center opens in March. [c2] The goods have to be set apart. [c2a] These have Ardent's name on them, in their own locked bay. [c3] They have to be ready to go, [c3a] and they were finished on December 15. [c4] And the seller can't use them, or give them to somebody else. [c4a] The contract says so. That's four out of four. So this sale was recorded correctly, [res] and the answer is the full $240,000. Did the January payment date bother you? It doesn't matter here. Control passed in December.
+Welcome back. The first one is Ardent. It bought 400 pumps, and they're still in Northgate's warehouse. Northgate sent the bill, but it's holding the goods. That's called bill-and-hold, and you met it in FAR. The seller can record the sale before it ships, but only if four things are true. [c1] The customer needs a good reason to wait. [c1a] Ardent asked for this in a letter, because its new distribution center opens in March. [c2] The goods have to be set apart. [c2a] These have Ardent's name on them, in their own locked bay. [c3] They have to be ready to go, [c3a] and they were finished on December 15. [c4] And the seller can't use them, or give them to somebody else. [c4a] The contract says so. That's four out of four. So this sale was recorded correctly, [res] and the answer is the full $240,000. Did the January payment date bother you? It doesn't matter here. Control passed in December.
 
 ## Belmont's valves go to other people (two)
 

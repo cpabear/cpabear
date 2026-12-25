@@ -152,10 +152,10 @@ chart h=540 x=1..1.2 y=150000..180000:10000 $ xt="1 $1.00 a euro, 1.08 $1.08, 1.
 table €150,000 |
 - @fw Forward | $162,000
 - @op Option floor | $159,000
-note @fu Need fuel instead? ;; Oil futures lock in that price
+note @fu Need oil instead? ;; Futures lock in that price
 ```
 
-[no] With no hedge, what Grizzly gets depends on the euro in 90 days. Now, it's going to have euros that it wants to get rid of. So it sells them today, for delivery in 90 days. That's a forward contract. [fw] At $1.08, that's $162,000, no matter what. If it needed euros instead, it would do the opposite, and buy them forward. Look at that line. It's flat, like the swap. And it has the same catch. [miss] If the euro goes to $1.20, Grizzly still gets $162,000. The other way is an option. For 2 cents a euro, or $3,000, Grizzly can buy the right to sell at $1.08. [op] If the euro falls, it uses the option, and it nets $159,000. If the euro goes up, it throws the option away, and sells at the market price. That's the cap all over again. You pay a premium, and you keep the upside. [fu] It even works for things you buy. If it's jet fuel that you're worried about, oil futures lock in that price the same way.
+[no] With no hedge, what Grizzly gets depends on the euro in 90 days. Now, it's going to have euros that it wants to get rid of. So it sells them today, for delivery in 90 days. That's a forward contract. [fw] At $1.08, that's $162,000, no matter what. If it needed euros instead, it would do the opposite, and buy them forward. Look at that line. It's flat, like the swap. And it has the same catch. [miss] If the euro goes to $1.20, Grizzly still gets $162,000. The other way is an option. For 2 cents a euro, or $3,000, Grizzly can buy the right to sell at $1.08. [op] If the euro falls, it uses the option, and it nets $159,000. If the euro goes up, it throws the option away, and sells at the market price. That's the cap all over again. You pay a premium, and you keep the upside. [fu] It even works for things you buy. If it's oil that you need to buy, futures contracts lock in that price the same way.
 
 ## Two questions (recap)
 
@@ -183,7 +183,7 @@ table In 90 days | Yen
 - @a Customers pay Sloth | ¥200,000,000
 - @b Suppliers get paid | (350,000,000)
 - (total) @c Net liability | (¥150,000,000)
-note @d What hurts? ;; A stronger yen, so buy it now
+note @d What hurts? ;; A stronger yen, so set the price now
 [right]
 answers
 - @ok Buy ¥150,000,000 forward

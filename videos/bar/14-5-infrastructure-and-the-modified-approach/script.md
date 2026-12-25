@@ -19,7 +19,7 @@ table Roads built for $60 million | Reported today
 - @s Sun Bear County | $60 million
 ```
 
-Ten years ago, two counties each built the same roads. They paid the same price, $60 million. [k] Today, Kodiak County reports its roads at $45 million. [s] Sun Bear County still reports its roads at $60 million, as if nobody had ever driven on them. You might think that somebody forgot to record depreciation. Nobody did. Sun Bear County is allowed to skip it, because it made a promise. [title] In this video, you'll see what that promise is, how a county proves that it's keeping it, and what happens when it can't.
+Ten years ago, two counties each built the same roads. They paid the same price, $60 million. [k] Today, Kodiak County reports its roads at $45 million. [s] Sun Bear County still reports its roads at $60 million, as if nobody had ever driven on them. You might think that somebody forgot to record depreciation. Nobody did. Sun Bear County is allowed to skip it, because it made a promise. [title] In this video, we'll look at that promise, how a county proves that it's keeping it, and what happens when it can't.
 
 ## If it never wears out, why depreciate it? (idea)
 
@@ -103,19 +103,13 @@ table Assessment | Promised | Score
 text @lv Remember **3 and 5**
 --- @sp
 # Then the last 5 years of spending
-[left 92]
-columns h=500 Repairs, in millions of dollars
-- (legend) gray Estimated
-- (legend) green Spent
-- @y1 Year 6 | 3.0 | 3.1
-- @y1 Year 7 | 3.0 | 2.9
-- @y1 Year 8 | 3.1 | 3.2
-- @y1 Year 9 | 3.2 | 3.2
-- @y1 Year 10 | 3.3 | 3.4
-[right]
+chart h=560 x=6..10 y=0..4:1 xt="6 Year 6, 7 Year 7, 8 Year 8, 9 Year 9, 10 Year 10"
+- @y1 line gray 6,3.0 7,3.1 8,3.2 9,3.3 10,3.4 at=8.6,2.6 ;; Estimated
+- @y2 line green 6,3.3 7,3.0 8,3.5 9,3.4 10,3.6 at=6.4,3.75 ;; Spent
+small Repairs, in millions of dollars
 ```
 
-How would somebody outside the county know if it's keeping the promise? They look in the required supplementary information, after the notes. There are two schedules, and the numbers to remember [lv] are 3 and 5. The first one has the last three assessments. [a1] Here they're from Year 4, [a2] Year 7, [a3] and Year 10. And you can compare each one to the promise. [sp] The second one covers the last five years. [y1] It puts what the county thought it would need next to what it really spent. If the green bars start coming up short, the score will probably be next.
+How would somebody outside the county know if it's keeping the promise? They look in the required supplementary information, after the notes. There are two schedules, and the numbers to remember [lv] are 3 and 5. The first one has the last three assessments. [a1] Here they're from Year 4, [a2] Year 7, [a3] and Year 10. And you can compare each one to the promise. [sp] The second one covers the last five years. [y1] It puts what the county thought it would need next to what it [y2] really spent. If the green line stays below the gray one, the score will probably be the next thing to drop.
 
 ## When the promise breaks (break)
 
@@ -190,4 +184,4 @@ The city met the rules until Year 6, and then it didn't. [w1] So the first five 
 
 ## Where to go next (outro)
 
-So neither county was wrong. One of them counts the wear, and the other one pays to stop it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a county's roads and bridges. [next] In the next video, a city's funds start paying each other, and we'll see which of those payments disappear when you look at the whole city. [date] See you there.
+As it turns out, neither county was wrong. One of them counts the wear, and the other one pays to stop it. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation about a county's roads and bridges. [next] In the next video, a city's funds start paying each other, and we'll see which of those payments disappear when you look at the whole city. [date] See you there.

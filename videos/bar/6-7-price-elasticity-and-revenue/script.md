@@ -62,7 +62,7 @@ table  | Commuter ticket | Sunset cruise
 note @why Can they do something else? ;; The more choices they have, the more elastic it is
 ```
 
-There's a number for who wins the fight. It's the price elasticity of demand. [p] You take the change in quantity, and you divide it by the change in price, both in percents. [q1] The commuters dropped 10%, so 10 over 20 [e1] is 0.5. [q2] The cruise dropped 30%, and 30 over 20 [e2] is 1.5. The real answers are negative, because one goes up and the other goes down, but people drop the sign and compare the number to 1. [n1] Under 1 is inelastic. People don't react very much, so a higher price brings in more. [n2] Over 1 is elastic. They react a lot, so a higher price brings in less. At exactly 1, revenue doesn't change at all. [why] And why are the commuters so calm about it? They have to get to work, and there's only one ferry. Nobody has to look at a sunset from a boat.
+There's a number for who wins the fight. It's the price elasticity of demand. [p] You take the change in quantity, and you divide it by the change in price, both in percents. [q1] The commuters dropped 10%, so 10 over 20 [e1] is 0.5. [q2] The cruise dropped 30%, and 30 over 20 [e2] is 1.5. The real answers are negative, because one goes up and the other goes down, but people drop the sign and compare the number to 1. [n1] Under 1 is inelastic. People don't react very much, so a higher price brings in more. [n2] Over 1 is elastic. They react a lot, so a higher price brings in less. At exactly 1, revenue doesn't change at all. [why] And why are the commuters so calm about it? They have to get to work, and there's no other quick way across. Nobody has to look at a sunset from a boat.
 
 ## Now go the other way (try)
 

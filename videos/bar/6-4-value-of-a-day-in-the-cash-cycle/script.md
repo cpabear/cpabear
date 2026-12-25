@@ -49,7 +49,7 @@ table  | Balance | One day | Days
 note @why Why not use sales for all three? ;; Inventory and payables are carried at cost
 ```
 
-Now where did those days come from? You take the balance, and you divide it by one day of something. The question is, a day of what? [r1] Receivables are what customers owe, and they owe Panda the selling price. [r2] So use a day of sales. That's $100,000, [r3] and you get 45 days. [i1] But the tents in the warehouse aren't on the books at the selling price. They're there at cost. [i2] So use a day of cost of goods sold. That's $70,000, [i3] and it's 90 days. [p1] And payables are what Panda owes for those same tents, [p2] so that's cost, too. [p3] 40 days. [why] If you use sales for all three, you'll get a number that looks fine, and it's wrong. [z] Add up the balances, and there's the $8,000,000.
+Now where did those days come from? You take the balance, and you divide it by one day of something. The question is, a day of what? [r1] Receivables are what customers owe, and they owe Panda the selling price. [r2] So use a day of sales. That's $100,000, [r3] and you get 45 days. [i1] But the tents in the warehouse aren't on the books at the selling price. They're there at cost. [i2] So use a day of cost of goods sold. That's $70,000, [i3] and it's 90 days. [p1] And payables are what Panda owes for those same tents, [p2] so that's cost, too. [p3] 40 days. [why] If you use sales for all three, you'll get a number that looks fine, and it's wrong. [z] Add the first two balances, take away the payables, and there's the $8,000,000.
 
 ## A strip for every day (wall)
 
@@ -145,11 +145,11 @@ svg h=570 w=820
 <rect data-at="perm" data-fx="fade" x="0" y="200" width="820" height="300" fill="var(--building)" />
 <path data-at="seas" data-fx="fade" d="M0 200C190 190 350 80 547 80C690 80 750 130 820 146V200Z" fill="var(--tint)" />
 <path d="M0 502H820" stroke="var(--text)" stroke-width="4" />
-<text data-at="perm" data-fx="fade" x="547" y="420" text-anchor="middle">Always there: $10,000,000</text>
+<text data-at="perm" data-fx="fade" x="547" y="420" text-anchor="middle">Always there</text>
 <text data-at="seas" data-fx="fade" x="547" y="156" text-anchor="middle">Seasonal</text>
-<path data-at="con!" data-fx="fade" d="M0 80H820" stroke="var(--text)" stroke-width="5" /><text data-at="con!" data-fx="fade" x="0" y="60" font-weight="500">Conservative</text>
-<path data-at="mat!" data-fx="fade" d="M0 200H820" stroke="var(--text)" stroke-width="5" /><text data-at="mat!" data-fx="fade" x="0" y="180" font-weight="500">Matching</text>
-<path data-at="agg!" data-fx="fade" d="M0 290H820" stroke="var(--text)" stroke-width="5" /><text data-at="agg!" data-fx="fade" x="20" y="270" font-weight="500">Aggressive</text>
+<path data-at="con!" data-fx="fade" d="M0 80H820" stroke="var(--text)" stroke-width="5" /><text data-at="con!" data-fx="fade" x="20" y="122" font-weight="500">Conservative</text>
+<path data-at="mat!" data-fx="fade" d="M0 200H820" stroke="var(--text)" stroke-width="5" /><text data-at="mat!" data-fx="fade" x="20" y="242" font-weight="500">Matching</text>
+<path data-at="agg!" data-fx="fade" d="M0 312H820" stroke="var(--text)" stroke-width="5" /><text data-at="agg!" data-fx="fade" x="20" y="354" font-weight="500">Aggressive</text>
 <text class="ax" x="0" y="552">First quarter</text><text class="ax" x="547" y="552" text-anchor="middle">Third</text><text class="ax" x="820" y="552" text-anchor="end">Fourth</text>
 [right]
 table  | Current ratio | Return on equity
@@ -158,7 +158,7 @@ table  | Current ratio | Return on equity
 - @agg2 Aggressive | 1.11 | 19.7%
 ```
 
-Whatever's still tied up, somebody has to finance it. [perm] Some of Panda's current assets are always there, even in its slowest quarter. [seas] The rest is seasonal. It builds up before the holidays, and then it turns back into cash. So how much of this should Panda cover with long-term money? [mat] The matching approach covers what's always there, and it borrows short term for the season. [mat2] That's Panda now. [con] A conservative company covers all of it with long-term money. [con2] It's very safe, and it pays for money that it doesn't always need. [agg] An aggressive company uses short-term loans even for some of what's always there. It runs leaner, and short-term money is usually cheaper, [agg2] so it earns the most. But some of that debt never gets paid off. It gets renewed. And one year, the bank could say no.
+Whatever's still tied up, somebody has to finance it. [perm] Some of Panda's current assets are always there, even in its slowest quarter. [seas] The rest is seasonal. It builds up before the holidays, and then it turns back into cash. So how much of this should Panda cover with long-term money? [mat] The matching approach covers what's always there, and it borrows short term for the season. [mat2] That's Panda now. [con] A conservative company covers all of it with long-term money. [con2] It's very safe, and it pays for money that it doesn't always need. [agg] An aggressive company uses short-term loans even for some of what's always there. It also keeps less cash and stock around to begin with. And short-term money is usually cheaper, [agg2] so it earns the most. But some of that debt never gets paid off. It gets renewed. And one year, the bank could say no.
 
 ## What a day is worth (recap)
 

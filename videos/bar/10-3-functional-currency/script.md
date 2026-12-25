@@ -124,7 +124,7 @@ note @c2 From that day forward ;; You do not restate earlier years
 note @c3 The old adjustment stays in equity ;; It is not a gain or loss today
 ```
 
-Can the functional currency change? [c1] Yes, but only if the facts really change. Say that a small sales office, paid for by the parent, grows into a business of its own. [c2] Then you use the new one from that day on, and you leave the earlier years alone. [c3] And if there's already a translation adjustment in equity, it stays there. Changing the currency isn't a reason to put it in net income.
+Can the functional currency change? [c1] Yes, but only if the facts really change. Say that a small sales office, paid for by the parent, grows into a business of its own. [c2] Then you use the new one from that day on, and you leave the earlier years alone. [c3] What if it goes the other way, and a local business turns into an arm of the parent? The translation adjustment that built up before then stays in equity. Changing the currency isn't a reason to put it in net income.
 
 ## Find the middle one first (recap)
 

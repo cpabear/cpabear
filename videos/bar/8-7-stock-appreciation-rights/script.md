@@ -134,7 +134,7 @@ recap
 
 So when you see one of these plans, [r1] ask how it's paid. [r1b] If it's cash, it's a liability. [r2] At the end of the year, find what's owed so far. [r2b] That's today's value, times the number of rights, times the part of the service that's done. [r3] Then compare it with last year. [r3b] The change is the expense, and it can go either way. [r4] And after they vest, [r4b] keep doing it until somebody gets paid.
 
-## One from the practice set (question)
+## One from the book (question)
 
 Now it's your turn. Bear has 9,000 of these rights, and the service period is four years. There are three values, and you only need two of them. [stop] Stop the video here, and work it out. [pause 8]
 
