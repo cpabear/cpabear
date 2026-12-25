@@ -61,13 +61,13 @@ Let's do it for State B. In an earlier video, Kodiak only asked for orders there
 svg h=430
 <g data-at="p1"><text x="0" y="64" font-weight="500">Property</text></g>
 <bar x="360" y="10" width="250" class="green" data-at="p1b" /><bar x="620" y="10" width="740" class="gray" data-at="p1" />
-<text data-at="p1b" x="1680" y="64" text-anchor="end" font-weight="500">25%</text>
+<text data-at="p1b" x="1500" y="64" text-anchor="end" font-weight="500">25%</text>
 <g data-at="p2"><text x="0" y="204" font-weight="500">Payroll</text></g>
 <bar x="360" y="150" width="150" class="green" data-at="p2b" /><bar x="520" y="150" width="840" class="gray" data-at="p2" />
-<text data-at="p2b" x="1680" y="204" text-anchor="end" font-weight="500">15%</text>
+<text data-at="p2b" x="1500" y="204" text-anchor="end" font-weight="500">15%</text>
 <g data-at="p3"><text x="0" y="344" font-weight="500">Sales</text></g>
 <bar x="360" y="290" width="500" class="green" data-at="p3b" /><bar x="870" y="290" width="490" class="gray" data-at="p3" />
-<text data-at="p3b" x="1680" y="344" text-anchor="end" font-weight="500">50%</text>
+<text data-at="p3b" x="1500" y="344" text-anchor="end" font-weight="500">50%</text>
 eq @p4 (25 + 15 + 50) ÷ 3 | @p4b **= 30%**
 ```
 
@@ -79,12 +79,12 @@ So here are all three. [p1] We have property, [p1b] at 25%. [p2] Next is payroll
 # If State C can't tax it, the sale goes back
 svg h=440
 <g data-at="c1"><icon name="factory" x="110" y="60" size="100" /><text x="110" y="216" text-anchor="middle" font-weight="500">State A</text></g>
-<road y="86" from="270" to="1400" data-at="c1" />
+<road y="74" from="270" to="1400" data-at="c1" />
 <g data-at="c1+0.8"><icon name="house" x="1560" y="60" size="100" /><text x="1560" y="216" text-anchor="middle" font-weight="500">State C</text></g>
-<text data-at="c1+0.8" x="835" y="50" text-anchor="middle">$500,000 of canoes</text>
+<text data-at="c1+0.8" x="835" y="30" text-anchor="middle">$500,000 of canoes</text>
 <text class="ax" data-at="c2" x="1560" y="264" text-anchor="middle">Protected</text>
-<road y="146" from="1400" to="270" class="green" data-at="c3" />
-<text data-at="c3" x="835" y="216" text-anchor="middle" style="fill:var(--green-text)" font-weight="500">Thrown back to State A</text>
+<road y="148" from="1400" to="270" class="green" data-at="c3" />
+<text data-at="c3" x="835" y="218" text-anchor="middle" style="fill:var(--green-text)" font-weight="500">Thrown back to State A</text>
 <g data-at="c4"><text x="0" y="370">Everywhere stays at $5,000,000</text></g>
 <g data-at="c5"><text x="0" y="430">Only if State A has this rule</text></g>
 ```

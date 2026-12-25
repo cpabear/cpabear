@@ -60,16 +60,16 @@ svg h=600
 <path d="M560 0c-22 40 22 80 0 120s22 80 0 120s22 80 0 120s22 80 0 120s22 80 0 110" fill="none" stroke="var(--text)" stroke-width="4" />
 <text x="0" y="36" font-weight="500">State A</text><text x="620" y="36" font-weight="500">State B</text>
 <g><icon name="factory" x="80" y="256" size="96" /><text x="80" y="404" text-anchor="middle" font-weight="500">Kodiak</text></g>
-<road y="130" from="200" to="900" data-at="m1" />
+<road y="130" from="200" to="516" data-at="m1" /><road y="130" from="620" to="900" data-at="m1" />
 <g data-at="m1"><icon name="user-round" x="980" y="94" size="72" /><text x="1050" y="144">Asks for orders</text></g>
 <text data-at="m1b" x="1680" y="144" text-anchor="end" font-weight="500">No income tax</text>
-<road y="265" from="200" to="900" data-at="m2" />
+<road y="265" from="200" to="516" data-at="m2" /><road y="265" from="620" to="900" data-at="m2" />
 <g data-at="m2"><icon name="truck" x="980" y="229" size="72" /><text x="1050" y="279">Shipping company</text></g>
 <text data-at="m2b" x="1680" y="279" text-anchor="end" font-weight="500">No income tax</text>
-<road y="400" from="200" to="900" data-at="m3" class="green" />
+<road y="400" from="200" to="516" data-at="m3" class="green" /><road y="400" from="620" to="900" data-at="m3" class="green" />
 <g data-at="m3"><icon name="wrench" x="980" y="364" size="72" /><text x="1050" y="414">Repairs a canoe</text></g>
 <text data-at="m3b" x="1680" y="414" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Income tax</text>
-<road y="535" from="200" to="900" data-at="m4" class="green" />
+<road y="535" from="200" to="516" data-at="m4" class="green" /><road y="535" from="620" to="900" data-at="m4" class="green" />
 <g data-at="m4"><icon name="warehouse" x="980" y="499" size="72" /><text x="1050" y="549">Stores canoes there</text></g>
 <text data-at="m4b" x="1680" y="549" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Income tax</text>
 ```
