@@ -627,12 +627,12 @@
     },
     {
       "question": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment",
-      "hash": "75629772bffd",
+      "hash": "0c4883fa4d88",
       "answers": [
         {
-          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-detail.v1",
+          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-detail.v2",
           "preset": "card-detail",
-          "text": "A bank may already have a claim on everything a company owns, now or later. A seller then supplies something new on credit. It seems fair for the seller to come first on the item it supplied, because without its credit the company would not have that item. The PMSI rules allow this, but only if the seller acts in time.\n\n**Equipment.** The seller has 20 days after the debtor receives the goods to perfect. A machine arrives once and stays, so a short delay in filing misleads few people. No notice to the bank is required.\n\n**Inventory.** Two things are needed, and there is no grace period.\n\n- The interest must be perfected *when the debtor receives the goods*.\n- The seller must notify the earlier secured party.\n\n**Why inventory is stricter.** Inventory comes and goes, and a bank often lends more each time the shelves fill up. It has to be warned before it advances money on goods where it does not come first.\n\n**What happens after a miss.** The seller does not lose its security interest. It loses only the special priority. The usual rule applies, the first to file or perfect, and the earlier bank wins.\n\nOn the exam, three facts matter: the class of the goods in the debtor's hands, the date the debtor *received* them, and the date of filing. The date of the sale contract does not start the 20 days. A filing 12 days after delivery is in time for a forklift and too late for bicycles held for resale.",
+          "text": "A bank may already have a claim on everything a company owns, now or later. A seller then supplies something new on credit. It seems fair for the seller to come first on the item it supplied, because without its credit the company would not have that item. The PMSI rules allow this, but only if the seller acts in time.\n\n**Equipment.** The seller has 20 days after the debtor receives the goods to perfect. A machine arrives once and stays, so a short delay in filing misleads few people. No notice to the bank is required.\n\n**Inventory.** Two things are needed, and there is no grace period.\n\n- The interest must be perfected *when the debtor receives the goods*.\n- The earlier secured party must have received the seller's notice before then.\n\n**Why inventory is stricter.** Inventory comes and goes, and a bank often lends more each time the shelves fill up. It has to be warned before it advances money on goods where it does not come first.\n\n**What happens after a miss.** The seller does not lose its security interest. It loses only the special priority. The usual rule applies, the first to file or perfect, and the earlier bank wins.\n\nOn the exam, three facts matter: the class of the goods in the debtor's hands, the date the debtor *received* them, and the date of filing. The date of the sale contract does not start the 20 days. A filing 12 days after delivery is in time for a forklift and too late for bicycles held for resale.",
           "followups": [
             "What makes a security interest a PMSI?",
             "What rule applies to a PMSI in consumer goods?",
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-example.v2",
+          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Bank has a perfected interest in all of Cub Co.'s inventory and equipment, now owned or later acquired. On June 1, Panda Supply delivers two things to Cub on credit and keeps a security interest in each: bicycles for resale and a forklift for the warehouse. Panda files on June 12 and notifies no one.\n\n1. **Forklift.** It is equipment, and Panda filed 11 days after delivery, within the 20 allowed. **Panda comes first.**\n2. **Bicycles.** They are inventory. Panda had to be perfected by June 1 and to have notified Bear Bank. It did neither. **Bear Bank comes first.**\n\nPanda is second on the bicycles. It gets something from them only if they bring more than Cub owes the bank.\n\n**Change one fact.** Suppose Panda had filed on May 30 but still told no one. It would be perfected in time for the bicycles, but one of the two conditions would be missing. Bear Bank would still come first on them.",
+          "text": "Bear Bank has a perfected interest in all of Cub Co.'s inventory and equipment, now owned or later acquired. On June 1, Panda Supply delivers two things to Cub on credit and keeps a security interest in each: bicycles for resale and a forklift for the warehouse. Panda files on June 12 and notifies no one.\n\n1. **Forklift.** It is equipment, and Panda filed 11 days after delivery, within the 20 allowed. **Panda comes first.**\n2. **Bicycles.** They are inventory. By June 1, Panda had to be perfected, and Bear Bank had to have its notice. It did neither. **Bear Bank comes first.**\n\nPanda is second on the bicycles. It gets something from them only if they bring more than Cub owes the bank.\n\n**Change one fact.** Suppose Panda had filed on May 30 but still told no one. It would be perfected in time for the bicycles, but one of the two conditions would be missing. Bear Bank would still come first on them.",
           "followups": [
             "What if Panda had filed on June 25?",
             "What if the bicycles were for Cub's employees to use at work?",
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-matters.v2",
+          "id": "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-matters.v3",
           "preset": "card-matters",
-          "text": "Suppliers on credit take a risk they often do not see. The customer's bank may already have a claim on whatever the customer owns, including the goods still on the supplier's truck.\n\nSuppose Sloth Bear Co. ships $50,000 of furniture to a store on credit and keeps a security interest. It files a week after delivery and never writes to the store's bank, which filed two years ago on all inventory \"now owned or later acquired.\" The store fails, owing the bank $400,000, and its inventory brings $300,000.\n\n- **The bank** comes first on all of it, Sloth Bear's furniture included, and is still short.\n- **Sloth Bear** gets nothing from the furniture it supplied. Its $50,000 receivable, reported as secured, is an unsecured claim.\n\nIn effect, Sloth Bear paid for $50,000 of extra security for the bank. A filing before delivery and one letter would have put it first on its own goods.\n\nThe notice protects the bank too. A bank that sees full shelves may lend more against them. The letter tells it which goods do not stand behind its loan, before it makes that mistake.",
+          "text": "Suppliers on credit take a risk they often do not see. The customer's bank may already have a claim on whatever the customer owns, including the goods still on the supplier's truck.\n\nSuppose Sloth Bear Co. ships $50,000 of furniture to a store on credit and keeps a security interest. It files a week after delivery and never writes to the store's bank, which filed two years ago on all inventory \"now owned or later acquired.\" The store fails, owing the bank $400,000, and its inventory brings $300,000.\n\n- **The bank** comes first on all of it, Sloth Bear's furniture included, and is still short.\n- **Sloth Bear** gets nothing from the furniture it supplied. Its $50,000 receivable, reported as secured, is an unsecured claim.\n\nIn effect, Sloth Bear paid for $50,000 of extra security for the bank. A filing and one letter, both before delivery, would have put it first on its own goods.\n\nThe notice protects the bank too. A bank that sees full shelves may lend more against them. The letter tells it which goods do not stand behind its loan, before it makes that mistake.",
           "followups": [
             "When does a supplier's interest attach to goods it ships?",
             "How do customers of the store fit into this?",
@@ -668,9 +668,9 @@
       ],
       "versions": {
         "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-plain": 1,
-        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-example": 2,
-        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-matters": 2,
-        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-detail": 1
+        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-example": 3,
+        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-matters": 3,
+        "reg-debtor-creditor-relationships.pmsi-inventory-vs-equipment.card-detail": 2
       }
     },
     {

@@ -3,9 +3,9 @@
   "hash": "a63554232638",
   "answers": [
     {
-      "id": "TBS-TCP-00009.tbs-concept.v2",
+      "id": "TBS-TCP-00009.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Self-employment tax is the self-employed person's version of the Social Security and Medicare taxes on wages. It applies to what a person earns by working on their own account, so the first job is to decide which income is that, and the second is to see how much of each limit wages have already used.\n\n- **What counts.** For pay, ask whether the payer employs the person in that role. For a partnership share, ask whether the partner is general or limited, and whether any of it is a guaranteed payment for services. For rent, ask what services the owner gives to the occupants.\n- **Whose tax it is.** The tax pays for one worker's own coverage. It is figured person by person, across all of that person's businesses.\n- **The base.** Only 92.35% of net profit is taxed, which stands in for the deduction that an employer gets for its half.\n- **Two parts.** The Social Security part stops at a yearly limit, and wages use up that limit first. The Medicare part has no limit.\n- **Half is deducted.** One-half of the tax is an adjustment in reaching AGI.\n- **Additional Medicare Tax.** This is a separate 0.9% tax on earnings over a threshold set by filing status. Medicare wages use up the threshold first. No half of it is deductible.\n\nFor Leona, sort five sources of income, then see what her hospital wages leave of each limit. For the Pruetts, start with who owns which business. See [Self-Employment Tax](/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax).",
+      "text": "Self-employment tax is the self-employed person's version of the Social Security and Medicare taxes on wages. It applies to what a person earns by working on their own account, so the first job is to decide which income is that, and the second is to see how much of each limit wages have already used.\n\n- **What counts.** For pay, ask whether the payer employs the person in that role. For a partnership share, ask whether the partner is general or limited, and whether any of it is a guaranteed payment for services. For rent, ask what services the owner gives to the occupants.\n- **Whose tax it is.** The tax pays for one worker's own coverage. It is figured person by person, across all of that person's businesses.\n- **The base.** Only 92.35% of net profit is taxed, because an employee pays no such tax on the half the employer pays.\n- **Two parts.** The Social Security part stops at a yearly limit, and wages use up that limit first. The Medicare part has no limit.\n- **Half is deducted.** One-half of the tax is an adjustment in reaching AGI.\n- **Additional Medicare Tax.** This is a separate 0.9% tax on earnings over a threshold set by filing status. Medicare wages use up the threshold first. No half of it is deductible.\n\nFor Leona, sort five sources of income, then see what her hospital wages leave of each limit. For the Pruetts, start with who owns which business. See [Self-Employment Tax](/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax).",
       "followups": [
         "Is an S corporation shareholder's profit share self-employment income?",
         "Does deferring business income to January save self-employment tax?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00009.tbs-concept": 2,
+    "TBS-TCP-00009.tbs-concept": 3,
     "TBS-TCP-00009.tbs-steps": 3,
     "TBS-TCP-00009.tbs-exhibits": 2
   }

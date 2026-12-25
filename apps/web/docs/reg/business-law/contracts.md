@@ -86,6 +86,8 @@ Under the common law **mirror image rule**, an acceptance must match the offer e
 
 Under the **mailbox rule**, an acceptance sent by an authorized means is effective when it is **dispatched**, not when it arrives. Every other communication (offers, revocations, rejections, and counteroffers) is effective only when **received**.
 
+The mailbox rule has three limits. An offer may say that an acceptance counts only when it arrives. An acceptance under an option contract takes effect on receipt. And when an offeree sends a rejection first and then an acceptance, whichever arrives first controls.
+
 > **Example:** On May 1, Grizzly Inc. mails an acceptance of Panda Industries' offer. On May 2, before the letter arrives, Panda phones to revoke the offer. A contract was formed on May 1, because the acceptance took effect when it was mailed and the revocation came too late.
 
 <MultipleChoice id="MCQ-REG-00121">
@@ -534,7 +536,7 @@ Compensatory damages put Panda where it would have been if Cub had performed, wh
 | Valid contract | Offer, acceptance, consideration, capacity, legality |
 | Offer ends | Revocation, rejection or counteroffer, lapse, death or incapacity |
 | Mirror image rule | Common law acceptance must match the offer exactly |
-| Mailbox rule | Acceptance effective on dispatch; everything else on receipt |
+| Mailbox rule | Acceptance generally effective on dispatch; everything else on receipt |
 | Consideration | Bargained-for legal value; not past consideration or a preexisting duty |
 | Defective assent | Fraud in the inducement, misrepresentation, mutual mistake, duress, undue influence make a contract voidable; fraud in the execution makes it void |
 | Statute of Frauds | MY LEGS contracts need a signed writing |

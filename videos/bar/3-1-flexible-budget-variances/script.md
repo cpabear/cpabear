@@ -154,7 +154,7 @@ Here's the whole thing on one screen. [r1] The static budget [r1b] has the plann
 
 ## Sun Bear's year (question)
 
-Here's one from the book. Sun Bear sold more than it planned, but for less money, and it spent more. All four answers are numbers that you can get from these facts, so decide which two columns you need before you start. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. Sun Bear sold more than it planned, but at a lower price, and it spent more. All four answers are numbers that you can get from these facts, so decide which two columns you need before you start. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

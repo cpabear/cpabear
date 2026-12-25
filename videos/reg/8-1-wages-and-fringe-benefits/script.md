@@ -79,7 +79,7 @@ table @l1
 eq @box Box 1 so far: | @tot $82,300 + $500 | @sum **= $82,800**
 ```
 
-Then there are the ones with a limit. [care] Koala pays $8,000 for her son's day care. [ex] The rule excludes $7,500, [tx] so the last $500 goes in box 1. That limit went up in 2026. It used to be $5,000, so don't let the old number catch you. Two more work the same way. [l1] Koala can pay up to $5,250 toward her tuition, or her student loans. [l2] And it can pay for a train pass, or for parking, up to a limit for each month. That last one goes up with inflation, so a question should give it to you. The other two, you should know. [box] For Maya, it's just the $500 of child care, [tot] [sum] so box 1 is at $82,800.
+Then there are the ones with a limit. [care] Koala pays $8,000 for her son's day care. [ex] The rule excludes $7,500, [tx] so the last $500 goes in box 1. That limit went up in 2026. It used to be $5,000, so don't let the old number catch you. Two more work the same way. [l1] Koala can pay up to $5,250 toward her tuition, or her student loans. [l2] And it can pay for a train pass, or for parking, up to a limit for each month. That one goes up with inflation, and starting in 2027, so does the $5,250. So a question should give you those two. The $7,500, you should know. [box] For Maya, it's just the $500 of child care, [tot] [sum] so box 1 is at $82,800.
 
 ## A discount (disc)
 
@@ -110,7 +110,7 @@ note @trap Ignore what Koala really pays ;; The IRS has a table, and it goes by 
 eq @box Box 1: | @tot $82,900 + $180 | @sum **= $83,080**
 ```
 
-And here's the one that the exam loves. [cov] Koala buys life insurance for the whole staff, and Maya's covered for $150,000. [f] The first $50,000 of coverage is free. [t] The other $100,000 isn't. But you don't put $100,000 in box 1. You put in what that coverage costs, [trap] and you don't ask Koala what it paid. You use a table from the IRS, which goes by age. Maya's 47, so for her, it's 15 cents a month, for each $1,000 of coverage. [u] $100,000 is 100 of those. [r] Times 15 cents, [m] times 12 months, [s] and that's $180. If she'd paid for some of it herself, after tax, you'd take that off. [box] [tot] Add it to box 1, [sum] and you've got $83,080.
+And here's the one that the exam loves. [cov] Koala buys life insurance for the whole staff, and Maya's covered for $150,000. [f] The first $50,000 of coverage is free. [t] The other $100,000 isn't. But you don't put $100,000 in box 1. You put in what that coverage costs, [trap] and you don't ask Koala what it paid. You use a table from the IRS, which goes by age. Maya's 47, so for her, it's 15 cents a month, for each $1,000 of coverage. [u] $100,000 is 100 of those. [r] Times 15 cents, [m] times 12 months, [s] and that's $180. If she'd paid for some of it herself, after tax, you'd take that off. [box] [tot] Add it to box 1, [sum] and you've got $83,080. It goes in boxes 3 and 5, too, because it counts for Social Security and Medicare tax.
 
 ## Now Ed's (try)
 

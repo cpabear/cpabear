@@ -45,7 +45,7 @@ table Volume variance | Change in units | Planned margin | Variance
 - (total) @d Together | | | $2,000 F
 ```
 
-Take the price first. [a] Every pair of snowshoes that went out the door brought in $5 less. And 960 went out the door. So that's $4,800, unfavorable. Use the units that sold, not the 600 in the plan. Nobody gave a discount on snowshoes that stayed on the shelf. Now the volume. [b] 360 more snowshoes than planned, at the planned margin of $30, is $10,800, favorable. [c] 160 fewer skis, at $55, is $8,800, unfavorable. [d] Together, $2,000, favorable. Why the planned margin, and not the $25 that Polar really made on snowshoes? Because we've already counted that $5. If you use the real margin, you count the price cut twice. And read the question closely here. Now and then, it wants the volume variance in revenue. Then you use the planned price instead.
+Take the price first. [a] Every pair of snowshoes that went out the door brought in $5 less. And 960 went out the door. So that's $4,800, unfavorable. Use the units that sold, not the 600 in the plan. Every pair that sold went for less, whether anybody planned on it or not. Now the volume. [b] 360 more snowshoes than planned, at the planned margin of $30, is $10,800, favorable. [c] 160 fewer skis, at $55, is $8,800, unfavorable. [d] Together, $2,000, favorable. Why the planned margin, and not the $25 that Polar really made on snowshoes? Because we've already counted that $5. If you use the real margin, you count the price cut twice. And read the question closely here. Now and then, it wants the volume variance in revenue. Then you use the planned price instead.
 
 ## The mix moved (mix)
 
@@ -74,7 +74,7 @@ table The volume variance | Variance
 - (total) @g Volume | $2,000 F
 ```
 
-Now the other half. Forget which ones they were. Polar sold 200 more units than it planned. What's one more unit worth? [a] The plan was $40,000 on 1,000 units, [b] so it's $40, on average, at the planned mix. [c] 200 of those [d] is $8,000, favorable. That's the sales quantity variance. [e] So the mix took $6,000, [f] the quantity added $8,000, [g] and there's our $2,000. If a question asks why a sales team hit its number of units and still came up short, the answer is nearly always the mix.
+Now the other half. Forget which ones they were. Polar sold 200 more units than it planned. What's one more unit worth? [a] The plan was $40,000 on 1,000 units, [b] so it's $40, on average, at the planned mix. [c] 200 of those [d] is $8,000, favorable. That's the sales quantity variance. [e] So the mix took $6,000, [f] the quantity added $8,000, [g] and there's our $2,000. If a sales team hits its number of units, at the planned prices, and still comes up short, look at the mix.
 
 ## Was it Polar, or was it the snow? (market)
 

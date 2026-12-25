@@ -3,6 +3,7 @@ number: 15.3
 title: Contributed services, gifts in kind, // and passing gifts through
 subtitle: When a gift is not money, or not yours
 bear: watering-can
+links: Not-for-Profit Accounting: the chapter, practice questions, and simulations
 ---
 
 ## Ten thousand hours (hook)
@@ -96,8 +97,10 @@ There's one exception you should know, and it's for collections, like art in a m
 # Whose contribution is it?
 svg h=420
 <g data-at="d1"><icon name="building-complex" x="192.8" y="30" size="129.6" /><text x="192" y="240" text-anchor="middle" style="font-weight: 500">Panda Industries</text><text x="192" y="288" text-anchor="middle" class="ax">The donor</text></g>
-<g data-at="d2"><path d="M330 96H684M666 82L684 96L666 110" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /><text x="506" y="66" text-anchor="middle">$50,000</text><icon name="warehouse" x="840.8" y="30" size="129.6" /><text x="840" y="240" text-anchor="middle" style="font-weight: 500">Polar Food Bank</text><text x="840" y="288" text-anchor="middle" class="ax">The recipient</text></g>
-<g data-at="d3"><path d="M978 96H1326" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-dasharray:14 12" /><path d="M1314 82L1332 96L1314 110" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /><text x="1154" y="66" text-anchor="middle">Pass it on</text><icon name="house" x="1488.8" y="30" size="129.6" /><text x="1488" y="240" text-anchor="middle" style="font-weight: 500">Koala Shelter</text><text x="1488" y="288" text-anchor="middle" class="ax">The beneficiary</text></g>
+<road y="96" from="342" to="690" data-at="d2" />
+<g data-at="d2"><text x="516" y="54" text-anchor="middle">$50,000</text><icon name="warehouse" x="840.8" y="30" size="129.6" /><text x="840" y="240" text-anchor="middle" style="font-weight: 500">Polar Food Bank</text><text x="840" y="288" text-anchor="middle" class="ax">The recipient</text></g>
+<road y="96" from="990" to="1338" data-at="d3" />
+<g data-at="d3"><text x="1164" y="54" text-anchor="middle">Pass it on</text><icon name="house" x="1488.8" y="30" size="129.6" /><text x="1488" y="240" text-anchor="middle" style="font-weight: 500">Koala Shelter</text><text x="1488" y="288" text-anchor="middle" class="ax">The beneficiary</text></g>
 text @who The food bank has the cash. Does it have **revenue**?
 --- @two
 # Two questions decide it

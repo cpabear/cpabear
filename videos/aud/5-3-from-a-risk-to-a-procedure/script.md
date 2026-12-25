@@ -3,6 +3,7 @@ number: 5.3
 title: From a risk // to the right procedure
 subtitle: Which test would find what you're worried about?
 bear: idea
+links: Risk Assessment Procedures: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00523
 ---
 

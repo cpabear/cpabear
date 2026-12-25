@@ -27,10 +27,9 @@ big @ans! $60,000
 # Cub buys half of Panda's share
 [left 50]
 svg h=520 w=830
-<path class="gr" d="M390 320V200" fill="none" style="stroke:var(--track);stroke-width:170" />
-<path class="gr" d="M120 440V80M390 440V320" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:170" />
-<path class="gr" data-at="half" data-fx="undraw" data-d="1" data-hide="" pathLength="1000" d="M390 320V200" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:170;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="half+0.7" data-fx="draw" data-d="1" data-hide="" pathLength="1000" stroke-dasharray="1000" d="M660 440V320" fill="none" style="stroke:var(--tint);stroke-width:170" />
+<column x="35" y="80" width="170" height="360" class="gray" /><column x="305" y="200" width="170" height="240" class="gray" />
+<rect data-at="half!" data-fx="fade" x="300" y="196" width="180" height="241" fill="#ffffff" /><g data-at="half!" data-fx="fade"><bar x="305" y="200" width="170" height="116" class="hatch" /><column x="305" y="320" width="170" height="120" class="gray" /></g>
+<column x="575" y="320" width="170" height="120" class="green" data-at="half+0.7" data-hide="1" data-fx="fade" />
 <path d="M0 440H790" fill="none" class="gr" style="stroke:var(--text);stroke-width:4" />
 <text x="120" y="62" text-anchor="middle" class="ax">$180,000</text>
 <text x="390" y="182" text-anchor="middle" class="ax">$120,000</text>
@@ -74,7 +73,7 @@ columns h=430 stacked bare
 - @e1 Cub // $80,000 | 80,000 | 0
 ```
 
-Now, say that Cub puts $100,000 into the partnership itself, for a 20% share. [tot] Add Cub's $100,000 to the $300,000 that was there, and total capital is $400,000. [twenty] Cub's 20% of that is $80,000. [put] But Cub paid $100,000, [extra] so that's $20,000 more than Cub gets. Under the bonus method, it's a bonus to the old partners. They built the business, and Cub is paying extra to get in. [entry] Debit cash for $100,000. [e1] Credit Cub for the $80,000. [e2] And the bonus goes to Grizzly and Panda, in their profit-and-loss ratio. That's 60% and 40%, so $12,000 and $8,000. Always use that ratio, and not their capital balances.
+Now, say that Cub puts $100,000 into the partnership itself, for a 20% share. [tot] Add Cub's $100,000 to the $300,000 that was there, and total capital is $400,000. [twenty] Cub's 20% of that is $80,000. [put] But Cub paid $100,000, [extra] so that's $20,000 more than Cub gets. Under the bonus method, it's a bonus to the old partners. They built the business, and Cub is paying extra to get in. [entry] Debit cash for $100,000. [e1] Credit Cub for the $80,000. [e2] And the bonus goes to Grizzly and Panda, in their profit-and-loss ratio. That's 60% and 40%, so $12,000 and $8,000. Their capital happens to be {60:40|sixty-forty} here, too, but it's the profit ratio that counts.
 
 ## Paying less than the share (less)
 
@@ -131,7 +130,7 @@ stack max=50 Who gets the gain?
 - @pa gray 20 $20,000 ;; Panda, 40%
 ```
 
-Before anyone joins, look for assets that are worth more than the books say. [fv] Say that the building is worth $270,000, [bk] and it's on the books at $220,000. [gain] That $50,000 gain happened before Cub got there, so Cub shouldn't get any of it. Write the building up first, [gr] and give the gain to Grizzly [pa] and Panda, in their profit-and-loss ratio. Then bring Cub in, using the new balances.
+Before anyone joins, the old partners often agree to update any asset whose value has changed. [fv] Say that the building is worth $270,000, [bk] and it's on the books at $220,000. [gain] That $50,000 gain happened before Cub got there, so Cub shouldn't get any of it. Write the building up first, [gr] and give the gain to Grizzly [pa] and Panda, in their profit-and-loss ratio. Then bring Cub in, using the new balances.
 
 ## When a partner leaves (leave)
 
@@ -187,22 +186,21 @@ table Partner | Capital | Loss | Cash
 note @trap The last step does not use 50:30:20 ;; The cash follows the capital balances.
 ```
 
-Now say that Cub stays, and all three decide to shut the partnership down. That's a liquidation, and it has four steps, always in the same order. [s1] Sell the assets. [s2] Share the gain or loss, in the profit-and-loss ratio. [s3] Pay the creditors. [s4] And last, pay the partners. [a1] Den Partners has $20,000 of cash, [a2] $460,000 of other assets, [a3] and $100,000 of debts. [a4] That leaves $380,000 of capital. [sold] Say that the assets sell for only $260,000. [r1] Here's where the capital accounts start. [l1] The $200,000 loss is split {50:30:20|fifty, thirty, twenty}. Now count the cash. $20,000, plus $260,000, minus $100,000 for the creditors, is $180,000. [c1] And that's what the capital balances add up to, so each partner gets exactly what's left in that partner's account. [trap] The exam's favorite mistake is to split the last $180,000 {50:30:20|fifty, thirty, twenty}, too. But that ratio was only for the loss. The cash follows the capital balances.
+Now say that Cub stays, and all three decide to shut the partnership down. That's a liquidation, and it has four steps, always in the same order. [s1] Sell the assets. [s2] Share the gain or loss, in the profit-and-loss ratio. [s3] Pay the creditors. [s4] And last, pay the partners. [a1] Den Partners has $20,000 of cash, [a2] $460,000 of other assets, [a3] and $100,000 of debts. [a4] That leaves $380,000 of capital. [sold] Say that the assets sell for only $260,000. [r1] Here's where the capital accounts start. [l1] The $200,000 loss is split {50:30:20|fifty, thirty, twenty}. Now count the cash. $20,000, plus $260,000, minus $100,000 for the creditors, is $180,000. [c1] And that's what the capital balances add up to, so each partner gets exactly what's left in that partner's account. [trap] The common mistake is to split the last $180,000 {50:30:20|fifty, thirty, twenty}, too. But that ratio was only for the loss. The cash follows the capital balances.
 
 ## When an account goes below zero (below)
 
 ```screen
 # If the assets sell for only $170,000
 svg h=560
-<path class="gr" data-at="start+0.4" data-fx="fade" d="M160 350V60M720 374V200M1280 460V360" fill="none" style="stroke:var(--track);stroke-width:200" />
+<column x="60" y="60" width="200" height="400" class="gray" /><column x="620" y="200" width="200" height="260" class="gray" /><column x="1180" y="360" width="200" height="100" class="gray" />
+<rect data-at="loss!" data-fx="fade" x="55" y="56" width="210" height="401" fill="#ffffff" /><g data-at="loss!" data-fx="fade"><bar x="60" y="60" width="200" height="286" class="hatch" /><column x="60" y="350" width="200" height="110" class="gray" /></g>
+<rect data-at="loss+0.8" data-hide="1" data-fx="fade" x="615" y="196" width="210" height="261" fill="#ffffff" /><g data-at="loss+0.8" data-hide="1" data-fx="fade"><bar x="620" y="200" width="200" height="170" class="hatch" /><column x="620" y="374" width="200" height="86" class="gray" /></g>
+<rect data-at="neg-1.2" data-hide="1" data-fx="fade" x="1175" y="356" width="210" height="101" fill="#ffffff" /><g data-at="neg-1.2" data-hide="1" data-fx="fade"><bar x="1180" y="360" width="200" height="96" class="hatch" /></g>
+<g data-at="neg!" data-fx="fade"><rect x="1180" y="462" width="200" height="16" fill="var(--tint)" /><path d="M1180 476H1380" fill="none" style="stroke:var(--green);stroke-width:5" /></g>
 <text data-at="start+0.4" x="160" y="42" text-anchor="middle" class="ax">$200,000</text>
 <text data-at="start+0.4" x="720" y="182" text-anchor="middle" class="ax">$130,000</text>
 <text data-at="start+0.4" x="1280" y="342" text-anchor="middle" class="ax">$50,000</text>
-<path class="gr" d="M160 460V350M720 460V374" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200" />
-<path class="gr" data-at="loss" data-fx="undraw" data-d="1.4" data-hide="" pathLength="1000" d="M160 350V60" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="loss+0.8" data-fx="undraw" data-d="1.2" data-hide="" pathLength="1000" d="M720 374V200" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="neg-1.2" data-fx="undraw" data-d="1" data-hide="" pathLength="1000" d="M1280 460V360" fill="none" style="stroke:color-mix(in srgb, var(--quiet) 38%, white);stroke-width:200;stroke-dasharray:1000 1000" />
-<path class="gr" data-at="neg" data-fx="draw" data-d="0.5" data-hide="" pathLength="1000" stroke-dasharray="1000" d="M1280 460V476" fill="none" style="stroke:var(--green);stroke-width:200" />
 <path d="M0 460H1560" fill="none" class="gr" style="stroke:var(--text);stroke-width:4" />
 <text data-at="loss" x="280" y="350" class="ax">Loss ($145,000)</text>
 <text data-at="loss+0.6" x="280" y="400" font-weight="500">Left $55,000</text>

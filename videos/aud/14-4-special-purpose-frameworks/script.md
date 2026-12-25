@@ -74,12 +74,11 @@ But a reader could still be fooled. If the page says "income statement," anyone 
 svg h=660
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="640" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="o1+1.6" data-fx="sweep" x="327.3" y="260.8" width="216.9" height="13.1" fill="var(--marker)" />
+<rect data-at="o1+1.6" data-fx="sweep" x="324.3" y="260.8" width="213.3" height="13.1" fill="var(--marker)" />
 <rect data-at="o1+2" data-fx="sweep" x="35.5" y="304.8" width="177.4" height="13.1" fill="var(--marker)" />
-<rect data-at="o2+2.6" data-fx="sweep" x="35.5" y="376.8" width="306.3" height="13.1" fill="var(--marker)" />
-<rect data-at="o2+7" data-fx="sweep" x="562.3" y="464.8" width="110.5" height="13.1" fill="var(--marker)" />
-<rect data-at="o2+7.4" data-fx="sweep" x="35.5" y="508.8" width="377.9" height="13.1" fill="var(--marker)" />
-<rect data-at="o3+2.6" data-fx="sweep" x="191.6" y="552.8" width="203.0" height="13.1" fill="var(--marker)" />
+<rect data-at="o2+2.6" data-fx="sweep" x="35.5" y="376.8" width="301.6" height="13.1" fill="var(--marker)" />
+<rect data-at="o2+7" data-fx="sweep" x="35.5" y="508.8" width="479.2" height="13.1" fill="var(--marker)" />
+<rect data-at="o3+2.6" data-fx="sweep" x="253.2" y="552.8" width="203.0" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <text x="40" y="184" font-weight="500" style="font-size:32px">Opinion</text>
@@ -88,9 +87,9 @@ svg h=660
 <text x="40" y="316" style="font-size:32px">accounting described in Note 1.</text>
 <text x="40" y="388" font-weight="500" style="font-size:32px">Basis of Accounting</text>
 <text x="40" y="432" style="font-size:32px">We draw attention to Note 1, which</text>
-<text x="40" y="476" style="font-size:32px">describes the basis of accounting... a basis</text>
-<text x="40" y="520" style="font-size:32px">of accounting other than [GAAP]. Our</text>
-<text x="40" y="564" style="font-size:32px">opinion is not modified with respect</text>
+<text x="40" y="476" style="font-size:32px">describes the basis of accounting...</text>
+<text x="40" y="520" style="font-size:32px">a basis of accounting other than [GAAP].</text>
+<text x="40" y="564" style="font-size:32px">Our opinion is not modified with respect</text>
 <text x="40" y="608" style="font-size:32px">to this matter.</text>
 </g>
 [right]

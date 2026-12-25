@@ -1,21 +1,21 @@
 {
   "question": "MCQ-REG-00682",
-  "hash": "0723613abe52",
+  "hash": "6b65d3f337e1",
   "answers": [
     {
-      "id": "MCQ-REG-00682.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00682.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,652. Net earnings from self-employment are $80,000 × 92.35% = $73,880, self-employment tax is $73,880 × 15.3% = $11,304, and Marcus deducts half of it, $5,652, as an adjustment to income.\n\n**$5,228.** This subtracts the $6,000 of health insurance before computing the tax: ($80,000 - $6,000) × 92.35% × 15.3% ÷ 2. The self-employed health insurance deduction is an adjustment to income, and adjustments to income do not reduce net earnings from self-employment, which start from Schedule C net profit.\n\n**$5,652.** This is the answer: $11,304 ÷ 2.\n\n**$6,120.** This applies 15.3% to the full $80,000 and halves it: $80,000 × 15.3% ÷ 2. SE tax is computed on 92.35% of net profit, which stands in for the deduction an employer gets for its half of the payroll taxes.\n\n**$11,304.** This is the whole self-employment tax. Marcus owes all of it, but only half is deductible as an adjustment to income.\n\nThe $184,500 wage base does not limit anything here: $73,880 is well under it, so the full 12.4% Social Security rate applies along with the 2.9% Medicare rate.",
+      "text": "The answer is $5,652. Net earnings from self-employment are $80,000 × 92.35% = $73,880, self-employment tax is $73,880 × 15.3% = $11,304, and Marcus deducts half of it, $5,652, as an adjustment to income.\n\n**$5,228.** This subtracts the $6,000 of health insurance before computing the tax: ($80,000 - $6,000) × 92.35% × 15.3% ÷ 2. The self-employed health insurance deduction is an adjustment to income, and adjustments to income do not reduce net earnings from self-employment, which start from Schedule C net profit.\n\n**$5,652.** This is the answer: $11,304 ÷ 2.\n\n**$6,120.** This applies 15.3% to the full $80,000 and halves it: $80,000 × 15.3% ÷ 2. SE tax is computed on 92.35% of net profit, because an employee pays no payroll tax on the half the employer pays.\n\n**$11,304.** This is the whole self-employment tax. Marcus owes all of it, but only half is deductible as an adjustment to income.\n\nThe $184,500 wage base does not limit anything here: $73,880 is well under it, so the full 12.4% Social Security rate applies along with the 2.9% Medicare rate.",
       "followups": [
         "What if Marcus's net profit were $250,000?",
         "Does the half-SE-tax deduction reduce his QBI?",
         "When does the 0.9% additional Medicare tax apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00682.mcq-concept.v3",
+      "id": "MCQ-REG-00682.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how self-employment tax is figured and what reduces it.\n\nA sole proprietor pays self-employment (SE) tax as the owner's version of both halves of Social Security and Medicare, the employer's and the employee's. The computation:\n\n1. Start with Schedule C net profit.\n2. Multiply by 92.35% to get net earnings from self-employment.\n3. Apply 12.4% Social Security, up to the wage base, and 2.9% Medicare, with no cap.\n4. Deduct half of the SE tax as an adjustment to income on Schedule 1.\n\nThe order matters. Net earnings from self-employment start from Schedule C net profit, so only expenses on Schedule C reduce SE tax. Adjustments to income, such as the self-employed health insurance deduction and the half-SE-tax deduction itself, come later on the return and do not reduce it.\n\n| Step | Amount |\n|---|---:|\n| Schedule C net profit | $80,000 |\n| × 92.35% = net earnings from self-employment | 73,880 |\n| × 15.3% = SE tax (under the $184,500 wage base) | 11,304 |\n| ÷ 2 = deduction for half of SE tax | $5,652 |\n\nThe $6,000 of health insurance lowers Marcus's AGI but plays no part in this computation. See [Self-Employment Tax](/reg/taxation-of-entities/sole-proprietorship#self-employment-tax).",
       "followups": [
@@ -27,9 +27,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00682.mcq-steps.v2",
+      "id": "MCQ-REG-00682.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Starting point.** Self-employment (SE) tax starts from Schedule C net profit, $80,000. The $6,000 of health insurance is an adjustment to income, not a business expense on Schedule C, so it does not reduce this figure.\n2. **Net earnings from self-employment.** An employer deducts its half of payroll taxes, and the 92.35% factor stands in for that deduction: $80,000 × 92.35% = $73,880.\n3. **Wage base.** $73,880 is below $184,500, and Marcus had no wages to use up the base. All of it takes the full 15.3% (12.4% Social Security and 2.9% Medicare).\n4. **SE tax.** $73,880 × 15.3% = $11,304.\n5. **Deductible half.** Only half is an adjustment to income: $11,304 ÷ 2 = **$5,652**.\n\nThe most common slip is to skip the 92.35% step, which gives $6,120. Subtracting the health insurance from net profit first gives $5,228.",
+      "text": "1. **Starting point.** Self-employment (SE) tax starts from Schedule C net profit, $80,000. The $6,000 of health insurance is an adjustment to income, not a business expense on Schedule C, so it does not reduce this figure.\n2. **Net earnings from self-employment.** An employee pays no payroll tax on the half the employer pays, and the 92.35% factor gives Marcus the same treatment: $80,000 × 92.35% = $73,880.\n3. **Wage base.** $73,880 is below $184,500, and Marcus had no wages to use up the base. All of it takes the full 15.3% (12.4% Social Security and 2.9% Medicare).\n4. **SE tax.** $73,880 × 15.3% = $11,304.\n5. **Deductible half.** Only half is an adjustment to income: $11,304 ÷ 2 = **$5,652**.\n\nThe most common slip is to skip the 92.35% step, which gives $6,120. Subtracting the health insurance from net profit first gives $5,228.",
       "followups": [
         "What if Marcus also earned $150,000 of wages?",
         "How does the half-SE-tax deduction affect Marcus's QBI?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00682.mcq-explain-choices": 1,
-    "MCQ-REG-00682.mcq-concept": 3,
-    "MCQ-REG-00682.mcq-steps": 2
+    "MCQ-REG-00682.mcq-explain-choices": 2,
+    "MCQ-REG-00682.mcq-concept": 4,
+    "MCQ-REG-00682.mcq-steps": 3
   }
 }

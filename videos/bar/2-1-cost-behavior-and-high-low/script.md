@@ -56,7 +56,7 @@ Now here's something that trips people up. We've been talking about the total. W
 
 ```screen
 # Twelve bills, and a line through two of them
-chart h=700 x=0..1000 y=0..5000:1000 $ xt="0 0, 300 300 hours, 900 900 hours"
+chart h=700 x=-50..1000 y=0..5000:1000 $ xt="0 0, 300 300 hours, 900 900 hours"
 - @all dot gray 350,2150
 - @all dot gray 450,2250
 - @all dot gray 500,2600
@@ -113,7 +113,7 @@ table January paired with | July | September
 note @act Pick by activity ;; Never by cost
 ```
 
-There's one dot that didn't fit. In September, somebody left a freezer door open. [bb] The bill was $4,300, the biggest of the year. [hh] But the freezers ran for only 700 hours. If a question gives you a table like this, it wants you to grab September, because high sounds like the highest cost. [rate] Do that, and you get $6 an hour, [fc] and a fixed part of only $100. Both of them are wrong. [act] High and low mean activity. Here, that's hours. You pick the months by the hours, and then you take whatever bill comes with them. And that shows you the weak spot, too. The method uses only two dots, so if the strange month is one of the two, the whole line is off. Regression uses all twelve, so it's more accurate.
+There's one dot that didn't fit. In September, somebody left a freezer door open. [bb] The bill was $4,300, the biggest of the year. [hh] But the freezers ran for only 700 hours. If a question gives you a table of months like these, it wants you to grab September, because high sounds like the highest cost. [rate] Do that, and you get $6 an hour, [fc] and a fixed part of only $100. Both of them are wrong. [act] High and low mean activity. Here, that's hours. You pick the months by the hours, and then you take whatever bill comes with them. And that shows you the weak spot, too. The method uses only two dots, so if the strange month is one of the two, the whole line is off. Regression uses all twelve, so it's more accurate.
 
 ## Whose fixed cost is it? (whose)
 

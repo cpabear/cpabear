@@ -35,7 +35,7 @@ table Creditors in all | Must join | Owed, together
 note @stay Then most collection stops ;; Child support and criminal cases go on
 ```
 
-[a] Hugo filed for himself, so it's a voluntary case, [a2] and he had his pick of chapters. He didn't have to prove that he owes more than he owns. [a3] He only had to get credit counseling first. [b] But his creditors could have done it to him. That's an involuntary case. [b2] It works only under Chapters 7 and 11, [b3] and only if he isn't paying his debts as they come due. They can't do it to a farmer, or to a nonprofit corporation. [n] How many of them does it take? [n1] If he has 12 or more creditors, 3 have to join. [n2] If he has fewer, one is enough. [m] Either way, they have to be owed $21,050 together, and only the unsecured part counts. [stay] As soon as anybody files, the calls and the lawsuits have to stop. It's called the automatic stay.
+[a] Hugo filed for himself, so it's a voluntary case, [a2] and he had his pick of chapters. He didn't have to prove that he owes more than he owns. [a3] He only had to get credit counseling first. [b] But his creditors could have done it to him. That's an involuntary case. [b2] It works only under Chapters 7 and 11, [b3] and generally only if he isn't paying his debts as they come due. They can't do it to a farmer, or to a nonprofit corporation. [n] How many of them does it take? [n1] If he has 12 or more creditors, 3 have to join. [n2] If he has fewer, one is enough. [m] Either way, they have to be owed $21,050 together, and only the unsecured part counts. [stay] As soon as anybody files, the calls and the lawsuits have to stop. It's called the automatic stay.
 
 ## Three chapters (chapters)
 
@@ -148,15 +148,15 @@ stack @all max=75000 Hugo owed $75,000
 - @gone green 47000 $47,000 ;; Discharged
 - @left gray 28000 $28,000 ;; Not discharged
 [left 50]
-table tight Wiped out | Amount
+table tight Wiped out | He owed
 - @g1 Credit cards | $30,000
 - @g2 Medical bills | 12,000
 - @g3 Old income tax | 5,000
 [right]
-table tight Still owed | Amount
+table tight Not wiped out | He owed
 - @l1 Student loan | $18,000
 - @l3 Child support | 4,000
-- @l2 Last year's income tax | 6,000
+- @l2 Recent income tax | 6,000
 ```
 
 [all] The pot won't cover $75,000. So what about the rest? At the end, Hugo gets a discharge, and he no longer owes most of his old debts. [gone] [g1] The credit cards [g2] and the medical bills are the easy ones. Whatever's left on those is wiped out. [g3] So is some old tax. [left] But with some debts, whatever's left comes out the other side with him. [l1] Student loans usually do, unless paying them would be an undue hardship. [l3] Child support and alimony always do. [l2] And tax can go either way.
@@ -183,7 +183,7 @@ table What he owes | Such as
 - @s3 Debts he never listed | A loan from a friend
 ```
 
-[file] Go to the day he filed, and count back three years. [t4] If the return was due inside those three years, the tax survives. [t2] Last year's was due last April, so that one survives. [t3] If it was due before that, [t1] and he filed on time, it's gone. That's the $5,000 from five years ago. [s2] But if he never filed the return, or filed a false one, he owes that tax however old it is. [more] And a few other debts survive. [s1] Money he got by fraud, or owes for hurting somebody on purpose. [s4] Fines that he owes to a government. [s3] And a debt that he left off his list.
+[file] Go to the day he filed, and count back three years. [t4] If the return was due inside those three years, the tax survives. [t2] One of Hugo's was due last April, so that one survives. [t3] If it was due before that, [t1] and he filed on time, it's gone. That's the $5,000 from five years ago. [s2] But if he never filed the return, or filed a false one, he owes that tax however old it is. [more] And a few other debts survive. [s1] Money he got by fraud, or owes for hurting somebody on purpose. [s4] Fines that he owes to a government. [s3] And a debt that he left off his list.
 
 ## No discharge at all (denied)
 

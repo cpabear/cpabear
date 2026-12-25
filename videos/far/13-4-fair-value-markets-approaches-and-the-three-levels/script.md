@@ -82,7 +82,7 @@ list x
 - @lock None for a lock-up // that Bear agreed to
 ```
 
-The same idea answers two other questions. Take the land under Bear's warehouse. [wh] As a warehouse, it would sell for $800,000. [homes] But the zoning allows homes, and builders would pay $1.2 million, even after the cost of clearing it. Bear plans to keep the warehouse. It doesn't matter. The fair value is $1.2 million. [hb] That's called the highest and best use. It has to be physically possible, legal, and financially feasible, and it's only for nonfinancial assets, like land. [sh] Now some shares. Bear holds 50,000 of them, and they closed at $40. [sh2] That's $2 million. [block] You can't take a discount because the block is so big that selling it would push the price down. [lock] And you can't take one because Bear signed an agreement not to sell for 180 days. Those facts are about Bear. They aren't about the shares.
+The same idea answers two other questions. Take the land under Bear's warehouse. [wh] As a warehouse, it would sell for $800,000. [homes] But the zoning allows homes, and builders would pay $1.2 million, even after the cost of clearing it. Bear plans to keep the warehouse. It doesn't matter. The fair value is $1.2 million. [hb] That's called the highest and best use. It has to be physically possible, legal, and financially feasible, and it's only for nonfinancial assets, like land. [sh] Now some shares. Bear holds 50,000 of them, and they closed at $40. [sh2] That's $2 million. [block] You can't take a discount just because the block is so big that selling it would push the price down. [lock] And you can't take one just because Bear signed an agreement not to sell for 180 days. Those facts are about Bear. They aren't about the shares.
 
 ## Three ways to get to a number (approaches)
 
@@ -92,7 +92,7 @@ table What it looks at | <The numbers | Fair value
 - @mk **Market** ;; What similar machines sell for | < | $52,000
 - @co **Cost** ;; What it takes to replace it | < $90,000 - $30,000 - $10,000 | @co2 50,000
 - @in **Income** ;; What it will bring in, in today's money | < $12,500 × 3.99271 | @in2 49,909
-text @avg Do not average them. Choose the one that **represents it best**.
+text @avg Do not just average them. Choose the amount that **represents it best**.
 small @chg A new technique is a change in estimate, so do not restate
 ```
 

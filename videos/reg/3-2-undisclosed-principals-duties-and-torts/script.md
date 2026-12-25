@@ -122,7 +122,7 @@ table What happened | Who else is liable?
 text @ic The last one holds ==@ic2 even if the agent is not an employee==
 ```
 
-What if it's no accident? The test is about the same. Was it part of the job? [g] A store guard stops the wrong person, and won't let them go. [g2] Stopping people is what the store hired the guard to do, so the store is liable. [q] But a clerk who hits somebody in a private quarrel isn't doing the store's business, [q2] even at 2:00 on a Tuesday. [s] Lies about the goods are different, because that rule comes from authority. If a sales agent was allowed to talk about the trucks, and lies about one, [s2] the company that's selling them is liable, even if it never knew. [ic] And that's true for an outside agent, too. [ic2] For most other torts, a company isn't liable for an independent contractor, since it doesn't control how the work gets done.
+What if it's no accident? The test is about the same. Was it part of the job? [g] A store guard stops the wrong person, and won't let them go. [g2] Stopping people is what the store hired the guard to do, so the store is liable. [q] But a clerk who hits somebody in a private quarrel isn't doing the store's business, [q2] even in the middle of the workday. [s] Lies about the goods are different, because that rule comes from authority. If a sales agent was allowed to describe the goods, and lies about them, [s2] the company that's selling them is liable, even if it never knew. [ic] And that's true for an outside agent, too. [ic2] For most other torts, a company isn't liable for an independent contractor, since it doesn't control how the work gets done.
 
 ## Two questions (recap)
 

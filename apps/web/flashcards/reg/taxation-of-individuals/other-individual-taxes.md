@@ -11,7 +11,7 @@ Self-employment tax: taxable share of net profit, and the two rates in 15.3%
 
 ???
 
-**92.35%** of net profit, which stands in for the deduction an employer would get for its half of FICA.
+**92.35%** of net profit, because an employee pays no FICA tax on the half the employer pays.
 
 - **Social Security:** 12.4%, up to the indexed wage base.
 - **Medicare:** 2.9%, with no cap.

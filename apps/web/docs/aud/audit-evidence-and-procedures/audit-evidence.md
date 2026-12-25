@@ -20,7 +20,7 @@ Evidence accumulates throughout the engagement, from planning through the subseq
 
 <MultipleChoice id="MCQ-AUD-00445">
 
-Planning the Year 2 audit of Bear Co., the auditor performs risk assessment procedures on payroll, a material expense: inquiries of the payroll manager, observation of the payroll process, and analytical procedures comparing payroll with headcount. None shows anything unusual, and the auditor assesses the risk of material misstatement for payroll as low. The audit senior proposes no other procedures on payroll, because the risk assessment procedures already produced evidence. Which of the following best evaluates the senior's proposal?
+Planning the Year 2 audit of Bear Co., the auditor performs risk assessment procedures on payroll, a significant class of transactions: inquiries of the payroll manager, observation of the payroll process, and analytical procedures comparing payroll with headcount. None shows anything unusual, and the auditor assesses the risk of material misstatement for payroll as low. The audit senior proposes no other procedures on payroll, because the risk assessment procedures already produced evidence. Which of the following best evaluates the senior's proposal?
 
 - Appropriate, since risk assessment procedures produce audit evidence
   > Risk assessment procedures do produce evidence, but they are not enough on their own to support the opinion.
@@ -29,9 +29,9 @@ Planning the Year 2 audit of Bear Co., the auditor performs risk assessment proc
 - Appropriate, if management confirms payroll in its representation letter
   > Written representations complement other evidence but do not replace the further audit procedures the auditor must perform.
 - Appropriate once payroll controls are tested and found effective
-  > Effective controls support the low assessment and reduce substantive testing, but payroll is material, so substantive procedures are still required.
+  > Effective controls support the low assessment and reduce substantive testing, but payroll is a significant class of transactions, so substantive procedures are still required.
 
-Risk assessment procedures help the auditor understand the entity and identify where material misstatements could occur. They produce audit evidence, but not enough on their own to support the opinion. The auditor then performs further audit procedures designed in response to the assessed risks: tests of controls and substantive procedures. A low assessed risk reduces the extent of those procedures but does not remove them, and a material expense such as payroll still needs substantive procedures whatever the assessed risk.
+Risk assessment procedures help the auditor understand the entity and identify where material misstatements could occur. They produce audit evidence, but not enough on their own to support the opinion. The auditor then performs further audit procedures designed in response to the assessed risks: tests of controls and substantive procedures. A low assessed risk reduces the extent of those procedures but does not remove them, and a significant class of transactions such as payroll still needs substantive procedures whatever the assessed risk.
 
 </MultipleChoice>
 

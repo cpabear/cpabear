@@ -342,9 +342,9 @@
       "hash": "8838a5173830",
       "answers": [
         {
-          "id": "aud-attestation-engagements.attestation-review-report.card-detail.v2",
+          "id": "aud-attestation-engagements.attestation-review-report.card-detail.v3",
           "preset": "card-detail",
-          "text": "An examination report tells the reader about the subject: in our opinion, this is right. A review report tells the reader about the practitioner's knowledge: we did not become aware of anything that needs a material change. The second is weaker, and the two wording differences make sure that the reader knows it.\n\n1. **The scope statement** comes before the conclusion. It says that a review is substantially less in scope than an examination, whose purpose is to express an opinion, and that no opinion is expressed here.\n2. **The negative-form conclusion** says what did not come to the practitioner's attention. It never says that the subject matter \"is fairly stated\" or \"complies\".\n\n**What the reports share.** Each has a title with the word \"independent\", identifies the subject matter, criteria, and responsible party, describes each side's responsibilities, says that AICPA attestation standards were followed, states that the practitioner is required to be independent, and has a signature, city and state, and date. So wrong answers about \"the difference\" often name something that both contain, such as the statement on independence.\n\n**Negative form does not mean bad news.** \"We are not aware of any material modifications\" is the clean result of a review. If the practitioner does find a material misstatement that is not corrected, the conclusion is modified to say so.\n\nThe same pair of phrases appears in a review of financial statements, with \"audit\" in place of \"examination\".",
+          "text": "An examination report tells the reader about the subject: in our opinion, this is right. A review report tells the reader about the practitioner's knowledge: we did not become aware of anything that needs a material change. The second is weaker, and the two wording differences make sure that the reader knows it.\n\n1. **The comparison with an examination** comes before the conclusion. It says that a review is substantially less in extent than an examination, whose purpose is reasonable assurance and an opinion, and that no opinion is expressed here.\n2. **The negative-form conclusion** says what did not come to the practitioner's attention. It never says that the subject matter \"is fairly stated\" or \"complies\".\n\n**What the reports share.** Each has a title with the word \"independent\", identifies the subject matter, criteria, and responsible party, describes each side's responsibilities, says that AICPA attestation standards were followed, states that the practitioner is required to be independent, and has a signature, city and state, and date. So wrong answers about \"the difference\" often name something that both contain, such as the statement on independence.\n\n**Negative form does not mean bad news.** \"We are not aware of any material modifications\" is the clean result of a review. If the practitioner does find a material misstatement that is not corrected, the conclusion is modified to say so.\n\nThe same pair of phrases appears in a review of financial statements, with \"audit\" in place of \"examination\".",
           "followups": [
             "Which subject matters can never have a review report?",
             "When must a review report restrict its use?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.attestation-review-report.card-example.v2",
+          "id": "aud-attestation-engagements.attestation-review-report.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. states that its staff gave 12,000 hours of volunteer time in Year 1, measured by a published method. It can afford a review but not an examination.\n\n1. **The work.** The CPA compares hours by office with last year's and asks the program manager about changes. One office doubled, and the manager explains that it opened a new project. The CPA does not call the charities or test time sheets in depth.\n2. **The scope statement.** \"A review is **substantially less in scope than an examination** ... Accordingly, we do not express such an opinion.\"\n3. **The conclusion.** \"Based on our review, **we are not aware of any material modifications that should be made** to the statement of volunteer hours in order for it to be in accordance with the criteria.\"\n\nKoala's publicity office wants to print \"Certified by our CPA\". That is wrong, because nothing was certified.\n\n**Change one fact.** Koala pays for an examination. The CPA now tests time sheets and confirms hours with the charities, and the report ends, \"In our opinion, the statement is presented, in all material respects, in accordance with the criteria.\"",
+          "text": "Koala Co. states that its staff gave 12,000 hours of volunteer time in Year 1, measured by a published method. It can afford a review but not an examination.\n\n1. **The work.** The CPA compares hours by office with last year's and asks the program manager about changes. One office doubled, and the manager explains that it opened a new project. The CPA does not call the charities or test time sheets in depth.\n2. **The comparison with an examination.** \"The procedures performed in a review ... are **substantially less in extent than an examination** ... Accordingly, we do not express such an opinion.\"\n3. **The conclusion.** \"Based on our review, **we are not aware of any material modifications that should be made** to the statement of volunteer hours in order for it to be in accordance with the criteria.\"\n\nKoala's publicity office wants to print \"Certified by our CPA\". That is wrong, because nothing was certified.\n\n**Change one fact.** Koala pays for an examination. The CPA now tests time sheets and confirms hours with the charities, and the report ends, \"In our opinion, the statement is presented, in all material respects, in accordance with the criteria.\"",
           "followups": [
             "What if the CPA learned that 3,000 hours were invented?",
             "What would agreed-upon procedures on the hours look like?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "aud-attestation-engagements.attestation-review-report.card-plain": 1,
-        "aud-attestation-engagements.attestation-review-report.card-example": 2,
+        "aud-attestation-engagements.attestation-review-report.card-example": 3,
         "aud-attestation-engagements.attestation-review-report.card-matters": 2,
-        "aud-attestation-engagements.attestation-review-report.card-detail": 2
+        "aud-attestation-engagements.attestation-review-report.card-detail": 3
       }
     },
     {
@@ -846,9 +846,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-matters.v2",
+          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-matters.v3",
           "preset": "card-matters",
-          "text": "Without the limit, an unproved number could gain assurance by being copied from one document into another.\n\nSuppose that Bear Co. buys Sloth Bear Co., whose reviewed statements overstate revenue by $2,000,000. A review relies on questions and comparisons, and nothing looked odd, so the error passed. If a practitioner could examine the combined statements, the $2,000,000 would appear there under the words \"in our opinion\", without one new test of it.\n\nBear's shareholders are voting on whether to issue shares to pay for the deal. They see combined revenue of $30,000,000, when the true figure is $28,000,000, and a stronger label than Sloth Bear's own statements ever had. They approve a price that is too high.\n\nThe practitioner would have done careful work on the adjustments and still misled them, because the weak spot was in the history. With a review, the shareholders see \"substantially less in scope than an examination\" and a negative-form conclusion. That matches what is known about Sloth Bear. If they want more, they can ask for an audit of its statements before the vote.",
+          "text": "Without the limit, an unproved number could gain assurance by being copied from one document into another.\n\nSuppose that Bear Co. buys Sloth Bear Co., whose reviewed statements overstate revenue by $2,000,000. A review relies on questions and comparisons, and nothing looked odd, so the error passed. If a practitioner could examine the combined statements, the $2,000,000 would appear there under the words \"in our opinion\", without one new test of it.\n\nBear's shareholders are voting on whether to issue shares to pay for the deal. They see combined revenue of $30,000,000, when the true figure is $28,000,000, and a stronger label than Sloth Bear's own statements ever had. They approve a price that is too high.\n\nThe practitioner would have done careful work on the adjustments and still misled them, because the weak spot was in the history. With a review, the shareholders see \"substantially less in extent than an examination\" and a negative-form conclusion. That matches what is known about Sloth Bear. If they want more, they can ask for an audit of its statements before the vote.",
           "followups": [
             "What does the examination opinion on pro forma figures cover?",
             "Why can pro forma information be reviewed but not forecasts?",
@@ -861,7 +861,7 @@
       "versions": {
         "aud-attestation-engagements.pro-forma-assurance-limit.card-plain": 1,
         "aud-attestation-engagements.pro-forma-assurance-limit.card-example": 2,
-        "aud-attestation-engagements.pro-forma-assurance-limit.card-matters": 2,
+        "aud-attestation-engagements.pro-forma-assurance-limit.card-matters": 3,
         "aud-attestation-engagements.pro-forma-assurance-limit.card-detail": 2
       }
     }

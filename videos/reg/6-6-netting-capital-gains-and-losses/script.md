@@ -24,7 +24,7 @@ Here's everything that Finn sold in 2026. It's four stocks. [a] He made $5,000 o
 
 ```screen
 # Long-term means more than a year
-timeline 0..14 pad=110
+timeline 0..14 pad=36
 - @buy 0 March 10, 2025 ;; Finn buys
 - @one 12 March 10, 2026 ;; Exactly one year
 - @st span gray 0..12 Sell by here: short-term
@@ -81,9 +81,9 @@ So Finn has a net loss of $8,000. A capital loss can wipe out any amount of capi
 ```screen
 # Short-term losses get used up first
 table Both groups lose | Short-term | Long-term
-- @a Net loss | $5,000 | $6,000
-- @b Deduct $3,000 | (3,000) | 0
-- (total) @c Carry forward | @c1 $2,000 | @c2 $6,000
+- @a Net loss | ($5,000) | ($6,000)
+- @b Deduct $3,000 | 3,000 | 0
+- (total) @c Carry forward | @c1 ($2,000) | @c2 ($6,000)
 ```
 
 That one was easy, because only one side had a loss left. What if they both do? [a] Say that somebody has a short-term loss of $5,000, and a long-term loss of $6,000. There's nothing to cancel, and the limit is still $3,000 in all, not $3,000 each. [b] It comes out of the short-term loss first. [c] So they carry forward [c1] $2,000 of short-term loss, [c2] and all $6,000 of the long-term. If the short-term loss is less than $3,000, the long-term loss covers the rest.
@@ -130,7 +130,7 @@ stack @gains max=15000 Long-term gains of $15,000
 - @l green 5000 $5,000 ;; Stock: 0%, 15%, or 20%
 ```
 
-There's one more layer. I said that long-term rates are 0%, 15%, or 20% for most things. [r1] But collectibles, like coins and art, are taxed at up to 28%. [r2] When you sell a building, the gain that comes from depreciation is taxed at up to 25%. [r3] And stock gets the regular rates. So if you have a loss to use, which gain would you like it to cancel? The one with the highest rate, of course. And that's how it works. [go] Say that Finn has a net short-term loss of $10,000 one year. [gains] He also has a $6,000 gain on some old coins, and a $9,000 gain on stock that he'd held for years. [c] The loss goes to the coins first, and wipes them out. [st] Then the last $4,000 of it goes to the stock. [l] He's taxed on $5,000, and it's at the lower rates.
+There's one more layer. I said that long-term rates are 0%, 15%, or 20% for most things. [r1] But collectibles, like coins and art, are taxed at up to 28%. [r2] When you sell a building, the gain that comes from depreciation is taxed at up to 25%. [r3] And stock gets the regular rates. So if you have a short-term loss to use, which gain would you like it to cancel? The one with the highest rate, of course. And that's how it works. [go] Say that Finn has a net short-term loss of $10,000 one year. [gains] He also has a $6,000 gain on some old coins, and a $9,000 gain on stock that he'd held for years. [c] The loss goes to the coins first, and wipes them out. [st] Then the last $4,000 of it goes to the stock. [l] He's taxed on $5,000, and it's at the lower rates.
 
 ## All of it on one screen (recap)
 

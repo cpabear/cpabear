@@ -123,7 +123,7 @@ table Out of one bank | Into the other | Year-end cash
 note @bk These are the dates in the books ;; A bank date in January is normal, because checks take time to clear
 ```
 
-To catch it, make a bank transfer schedule. List every transfer between the company's own accounts, a few days before year-end and a few days after. For each one, write down when it left one bank, and when it got to the other. [bk] Use the dates in the books. The bank's own dates will often be in January, and that's just the float. Then ask if both sides are in the same year. [s1] Out on the 30th, in on the 30th. [s1b] That's fine. [s2] Out on January 3, but in on December 31. [s2b] It got there before it left, so it's counted twice. That's kiting. [s3] And if it's out in December, and in in January, [s3b] then on December 31, it isn't anywhere. Cash is too low. That's a cutoff error, and you'd ask Bear to fix it, but it isn't kiting.
+To catch it, make a bank transfer schedule. List every transfer between the company's own accounts, a few days before year-end and a few days after. For each one, write down when it left one bank, and when it got to the other. [bk] Use the dates in the books. The bank's own dates will often be in January, and that's just the float. Then ask if both sides are in the same year. [s1] Out on the 30th, in on the 30th. [s1b] That's fine. [s2] Out on January 3, but in on December 31. [s2b] It got there before it left, so it's counted twice. That's kiting. [s3] And if it goes out in December, but doesn't get there until January, [s3b] then on December 31, it isn't anywhere. Cash is too low. That's a cutoff error, and you'd ask Bear to fix it, but it isn't kiting.
 
 ## Four transfers (try)
 

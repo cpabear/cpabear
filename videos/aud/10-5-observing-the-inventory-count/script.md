@@ -117,7 +117,7 @@ The count's over, and everybody goes home. But a list can change after you leave
 bridge h=420 $
 - @b1 (start) Counted, October 31 | 900000
 - @b2 Received | +400000
-- @b3 Cost of what shipped | -450000
+- @b3 60% of $750,000 sold | -450000
 - @b4 (total) Should be here | 850000
 note @b5 The books say $910,000 ;; @b6 Look into the $60,000 before you accept it
 ```

@@ -35,7 +35,7 @@ cards
 note @boat What the agent found at Koala ;; $300,000 for a boat: not a business expense
 ```
 
-Let's go back to the start. The IRS picks returns in a few ways. Sometimes a computer score says that it looks unusual. Sometimes a W-2 or a 1099 doesn't match. And sometimes it's just random. Then there are three ways to look at it. [c] The smallest one is by mail, about one item. [o] The next is at an IRS office, and you bring your records. [f] And the biggest one is a field audit, where a revenue agent comes to you and goes through the books. That's what Koala got. [boat] And the agent found a $300,000 deduction for a boat. Koala says that it's for meeting customers. The agent says that it's for fishing. At a 21% rate, that deduction is worth $63,000 of tax.
+Let's go back to the start. The IRS picks returns in a few ways. Sometimes a computer score says that one looks unusual. Sometimes a W-2 or a 1099 doesn't match. And sometimes it's just random. Then there are three ways to look at it. [c] The smallest one is by mail, about one item. [o] The next is at an IRS office, and you bring your records. [f] And the biggest one is a field audit, where a revenue agent comes to you and goes through the books. That's what Koala got. [boat] And the agent found a $300,000 deduction for a boat. Koala says that it's for meeting customers. The agent says that it's for fishing. At a 21% rate, that deduction is worth $63,000 of tax.
 
 ## The first letter (thirty)
 
@@ -84,7 +84,7 @@ tree
 text @who Three courts, and ==@only only one jury==
 ```
 
-So this letter is where the road splits. [n] [p] If you petition, you don't pay yet, [tc] and there's one place to go. That's the Tax Court. Its judges do nothing but tax, and there's no jury. [f] If you pay, you claim a refund, and when the IRS says no, you sue. [dc] You can sue in the District Court, the ordinary federal court near you. [cf] Or you can sue in the Court of Federal Claims, in Washington, D.C. [who] So how do you choose? Ask two questions. Can you pay first? If you can't, it's the Tax Court. And do you want a jury? [only] Only the District Court has one, and you can only get there by paying.
+So this letter is where the road splits. [n] [p] If you petition, you don't pay yet, [tc] and there's one place to go. That's the Tax Court. Its judges do nothing but tax, and there's no jury. [f] If you pay, you ask the IRS for a refund, and you sue if it says no, or if six months go by without an answer. After it says no, you have two years to sue. [dc] You can sue in the District Court, the ordinary federal court near you. [cf] Or you can sue in the Court of Federal Claims, in Washington, D.C. [who] So how do you choose? Ask two questions. Can you pay first? If you can't, it's the Tax Court. And do you want a jury? [only] Only the District Court has one, and you can only get there by paying.
 
 ## Which court? (pick)
 

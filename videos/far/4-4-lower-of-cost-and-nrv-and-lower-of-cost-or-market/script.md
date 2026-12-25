@@ -57,8 +57,8 @@ Cub measures its speakers with FIFO. [n0] They cost $40 each. Then a competitor 
 ```screen
 # After a write-down, $30 is the new cost
 chart h=470 x=0..2 y=20..50:10 $ xt="0 Bought, 1 End of Year 1, 2 End of Year 2"
-- @k1 line dark 0,48 1,30 2,37 at=1.62,37 dur=1.6 ;; NRV
-- @k0 line green 0,40 1,40 1,30 2,30 at=1.62,27 dur=1.6 ;; Inventory
+- @k1 line dark 0,48 1,30 2,37 at=1.5,37.4 dur=1.6 ;; NRV
+- @k0 line green 0,40 1,40 1,30 2,30 at=1.5,27 dur=1.6 ;; Inventory
 - @k2 dot dark 2,37 at=1.93,40.5 ;; $37
 list
 - @nope No write-up at the end of Year 2
@@ -105,7 +105,7 @@ svg h=470
 <rect x="495" y="98" width="495" height="366" style="fill:var(--track)" />
 <text x="495.0" y="36" text-anchor="middle">Floor</text><text x="495.0" y="80" text-anchor="middle" font-weight="500">$90</text>
 <text x="990.0" y="36" text-anchor="middle">Ceiling</text><text x="990.0" y="80" text-anchor="middle" font-weight="500">$120</text>
-<path d="M660 98V464" fill="none" style="stroke:var(--text)" stroke-width="3" stroke-dasharray="4 10" /><text x="684.0" y="36" text-anchor="middle">Cost</text><text x="684.0" y="80" text-anchor="middle" font-weight="500">$100</text>
+<path d="M660 98V464" fill="none" style="stroke:var(--text)" stroke-width="3" stroke-dasharray="4 10" /><text x="660.0" y="36" text-anchor="middle">Cost</text><text x="660.0" y="80" text-anchor="middle" font-weight="500">$100</text>
 <text x="0" y="36" text-anchor="start">Replacement</text><text x="0" y="80" text-anchor="start">cost</text>
 <text x="1390" y="80" text-anchor="end">Market</text>
 <text x="1680" y="80" text-anchor="end">Report</text>

@@ -133,7 +133,7 @@ recap
 - @r6 If she sells first | @r6b The waiting loss is gone
 ```
 
-So here's one year, in order. [r1] First, add [r1b] what she puts in, and all of her income, even the tax-exempt kind. [r2] If her share of the debt goes up, [r2b] add only the increase. That's special to a partnership, by the way. In an S corporation, the company's debt never counts. [r3] If her share goes down, [r3b] treat it as cash that she took out. [r4] When the cash comes to more than her basis, [r4b] the extra is a gain. [r5] A loss goes last, [r5b] down to zero, and the rest waits. [r6] And if she sells before she has more basis, [r6b] the waiting loss is gone. One more thing. Basis is only the first hurdle for a loss. After that come the at-risk rules, and the passive loss rules.
+So here's one year, in order. [r1] First, add [r1b] what she puts in, and all of her income, even the tax-exempt kind. [r2] If her share of the debt goes up, [r2b] add only the increase. That's special to a partnership, by the way. In an S corporation, the company's bank loans don't count. [r3] If her share goes down, [r3b] treat it as cash that she took out. [r4] When the cash comes to more than her basis, [r4b] the extra is a gain. [r5] A loss goes last, [r5b] down to zero, and the rest waits. [r6] And if she sells before she has more basis, [r6b] the waiting loss is gone. One more thing. Basis is only the first hurdle for a loss. After that come the at-risk rules, and the passive loss rules.
 
 ## Your turn (question)
 

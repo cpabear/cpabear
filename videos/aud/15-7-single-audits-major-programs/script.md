@@ -34,7 +34,7 @@ note @c4 $1,000,000 or more ;; Federal money spent in the year
 note @c5 Who it covers ;; Governments, colleges, and nonprofits, but not businesses
 ```
 
-First, who needs a single audit at all? Forget Bruin for a second, and take a small nonprofit, Cub Community Kitchen. [c1] It was awarded a federal grant of $2.4 million. [c2] So far, $1.3 million has come in. [c3] And this year, it spent $900,000. [c4] The rule is $1,000,000 or more of federal money, and it only looks at what you spent. So the kitchen doesn't need one this year. Next year, it might. [c5] It's for states, cities, tribes, colleges, and nonprofits, and not for a business that's out to make a profit. And it doesn't matter if the money came through your state first. If you ran the program, it's federal money that you spent.
+First, who needs a single audit at all? Forget Bruin for a second, and take a small nonprofit, Cub Community Kitchen. [c1] It was awarded a federal grant of $2.4 million. [c2] So far, $1.3 million has come in. [c3] And this year, it spent $900,000. [c4] The rule is $1,000,000 or more of federal money, and it only looks at what you spent. So the kitchen doesn't need one this year. Next year, it might. [c5] The rule is for states, cities, tribes, colleges, and nonprofits, and not for a business that's out to make a profit. And it doesn't matter if the money came through your state first. If you ran the program, it's federal money that you spent.
 
 ## What Bruin spent (list)
 
@@ -59,6 +59,7 @@ Back to Bruin. [p1] Here's what it spent on each program this year. Bruin makes 
 ```screen
 # Step 1: which programs are big?
 svg h=620
+<path d="M0 461.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="start+0.20" data-fx="fade"><column x="10" y="76" width="130" height="384" class="gray" /></g>
 <text x="75" y="510" text-anchor="middle">Early<tspan x="75" dy="42">childhood</tspan></text><text x="75" y="600" text-anchor="middle" class="ax">$6.0M</text>
 <g data-at="start+0.35" data-fx="fade"><column x="220" y="204" width="130" height="256" class="gray" /></g>
@@ -117,6 +118,7 @@ We don't have to test every big program every year. In step two, we look for the
 # Step 3: is there trouble in a small one?
 [left 50]
 svg h=600
+<path d="M0 475.5H790" stroke="var(--text)" stroke-width="3" />
 <g data-at="b1" data-fx="fade"><column x="20" y="60" width="180" height="414" class="gray" /></g><text data-at="b1" x="110" y="524" text-anchor="middle">Energy bills</text><text data-at="b1" x="110" y="568" text-anchor="middle" class="ax">$900,000</text>
 <g data-at="b1+0.3" data-fx="fade"><column x="290" y="198" width="180" height="276" class="green" /></g><text data-at="b1+0.3" x="380" y="524" text-anchor="middle">After school</text><text data-at="b1+0.3" x="380" y="568" text-anchor="middle" class="ax">$600,000</text>
 <g data-at="b1+0.6" data-fx="fade"><column x="560" y="382" width="180" height="92" class="gray" /></g><text data-at="b1+0.6" x="650" y="524" text-anchor="middle">Library</text><text data-at="b1+0.6" x="650" y="568" text-anchor="middle" class="ax">$200,000</text>
@@ -160,7 +162,7 @@ list ticks
 - @g3 No material weakness, and no going concern doubt
 - @g4 No serious trouble in any Type A program
 [right]
-note @g5 A low-risk auditee ;; 20% of $20 million is $4 million, and two programs cover it
+note @g5 A low-risk auditee ;; 20% is $4 million here, and two programs cover it
 ```
 
 There's a break for groups that keep out of trouble. It's called being a low-risk auditee, and you have to earn it in each of the last two years. [g1] You had your single audits, and you filed them on time. [g2] Your opinions were clean. [g3] There wasn't a material weakness, or any doubt that you'd stay in business. [g4] And none of your Type A programs had serious trouble. Bruin doesn't get this, because of that qualified opinion at the health centers. [g5] If it did, it'd only have to cover 20%. That's $4 million, and our first two programs would've been enough. Notice what it changes, though. It changes how much we cover. It doesn't move the Type A line at all.

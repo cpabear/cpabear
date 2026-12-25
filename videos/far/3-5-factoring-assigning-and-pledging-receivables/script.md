@@ -84,12 +84,12 @@ journal The sale
 journal The sale, with recourse
 - @rec+0.5 Dr Cash | 92,000
 - @rec+0.5 Dr Due from factor | 5,000
-- @l2 (hl@l2+0.4) Dr Loss on sale of receivables | 5,000
+- @l2 (hl@l2+0.4) Dr Loss on sale of receivables | 4,000
 - @rec+0.5 Cr Accounts receivable | 100,000
-- @l1 (hl@l1+0.4) Cr Recourse liability | 2,000
+- @l1 (hl@l1+0.4) Cr Recourse liability | 1,000
 ```
 
-Selling receivables to a finance company is called factoring, and the finance company is the factor. Here's a deal with a little more in it. [f1] Grizzly factors $100,000 of receivables. [f2] The factor takes a fee of 3%, [f3] and it holds back another 5%, in case customers return some goods. [f4] So Grizzly gets $92,000. [j1] Debit cash. [j2] Now, the $5,000 that was held back isn't gone. The factor will pay it once the accounts are settled, so it's a receivable, due from the factor. [j3] Only the $3,000 fee is a loss. Don't add the two together and call it $8,000. [j4] And the receivables come off the books. That was without recourse, which means that if a customer doesn't pay, it's the factor's problem. [rec] With recourse, it's Grizzly's problem. It has to make up for the customers who don't pay. If the three conditions are met, it's still a sale, but Grizzly has made a promise. Say that its fair value is $2,000. [l1] Record it as a liability, [l2] and the loss goes from $3,000 to $5,000.
+Selling receivables to a finance company is called factoring, and the finance company is the factor. Here's a deal with a little more in it. [f1] Grizzly factors $100,000 of receivables. [f2] The factor takes a fee of 3%, [f3] and it holds back another 5%, in case customers return some goods. [f4] So Grizzly gets $92,000. [j1] Debit cash. [j2] Now, the $5,000 that was held back isn't gone. The factor will pay it once the accounts are settled, so it's a receivable, due from the factor. [j3] Only the $3,000 fee is a loss. Don't add the two together and call it $8,000. [j4] And the receivables come off the books. That was without recourse, which means that if a customer doesn't pay, it's the factor's problem. [rec] With recourse, it's Grizzly's problem. It has to make up for the customers who don't pay. If the three conditions are met, it's still a sale, but Grizzly has made a promise. Say that its fair value is $1,000. [l1] Record it as a liability, [l2] and the loss goes from $3,000 to $4,000.
 
 ## Pledging and assigning (borrow)
 

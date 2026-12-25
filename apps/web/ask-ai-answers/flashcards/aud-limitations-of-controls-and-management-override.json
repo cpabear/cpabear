@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters.v2",
+          "id": "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters.v3",
           "preset": "card-matters",
-          "text": "Someone who believes that good controls cannot fail will stop looking for failures. A board can make that mistake, and so can an auditor.\n\nSuppose Koala Co. has well-designed controls over sales, and the auditor's tests find that they work. The auditor decides that no direct testing of sales is needed. All year, a salesperson and a shipping clerk have been creating sales to a customer that does not exist, so that the salesperson earns commission. Each sale has an order from one of them and a shipping record from the other. The controls saw nothing wrong, since they depended on those two people checking each other.\n\nThe false sales total $240,000. Revenue and receivables are overstated by $240,000, and commissions were paid on nothing. The owners lose the commissions, and a lender counts receivables that no one will pay.\n\nA modest amount of direct testing, such as confirming balances with customers, might have exposed the scheme. That is why effective controls allow the auditor to reduce substantive work on material accounts, but never to drop it. The limits are part of the reason.",
+          "text": "Someone who believes that good controls cannot fail will stop looking for failures. A board can make that mistake, and so can an auditor.\n\nSuppose Koala Co. has well-designed controls over sales, and the auditor's tests find that they work. The auditor decides that no direct testing of sales is needed. All year, a salesperson and a shipping clerk have been creating sales to a customer that does not exist, so that the salesperson earns commission. Each sale has an order from one of them and a shipping record from the other. The controls saw nothing wrong, since they depended on those two people checking each other.\n\nThe false sales total $240,000. Revenue and receivables are overstated by $240,000, and commissions were paid on nothing. The owners lose the commissions, and a lender counts receivables that no one will pay.\n\nA modest amount of direct testing, such as confirming balances with customers, might have exposed the scheme. That is why effective controls allow the auditor to reduce substantive work on significant accounts, but never to drop it. The limits are part of the reason.",
           "followups": [
             "Why is assurance from controls only reasonable?",
             "What does cost versus benefit mean for an entity's risks?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-limitations-of-controls-and-management-override.inherent-limitations.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.inherent-limitations.card-example": 2,
-        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters": 2,
+        "aud-limitations-of-controls-and-management-override.inherent-limitations.card-matters": 3,
         "aud-limitations-of-controls-and-management-override.inherent-limitations.card-detail": 1
       }
     },

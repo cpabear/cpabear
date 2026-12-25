@@ -57,7 +57,7 @@ table
 - @dep Two years at $15,000 | (30,000)
 - @bv (total) Book value | $120,000
 - @left Years left | ÷ 6
-- @ans (total) A year from now on | $20,000
+- @ans (total) Each year left | $20,000
 ```
 
 Start with the trucks. [old] Grizzly bought them for $150,000, with a 10-year life and no salvage value. [dep] It depreciated them for two years, at $15,000 a year. [bv] So on the first day of Year 3, the book value is $120,000. Nobody made a mistake. A useful life is an estimate, and when an estimate changes, you go forward. [plan] The old plan was to spread that over eight more years. [left] But now the trucks will last 8 years in total, and two of them are gone. That leaves six. [ans] $120,000 over 6 years is $20,000 a year. [line] The line gets steeper from here, and nothing behind it moves. Two slips to avoid. Don't start again from the cost. And don't divide by the new total life. Use what's left, over the years that are left.

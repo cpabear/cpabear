@@ -3,6 +3,7 @@ number: 2.7
 title: One auditor, four rulebooks: // AICPA, SEC, GAO, and DOL
 subtitle: Four clients ask the same firm for the same favor
 bear: books
+links: SEC, PCAOB, and Other Independence Rules: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00053
 ---
 

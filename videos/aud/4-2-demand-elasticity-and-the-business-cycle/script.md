@@ -3,6 +3,7 @@ number: 4.2
 title: Demand, elasticity, and the // business cycle for auditors
 subtitle: Would you believe this forecast?
 bear: balloons
+links: Understanding the Entity and Its Environment: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00200
 ---
 

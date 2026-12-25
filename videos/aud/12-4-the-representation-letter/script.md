@@ -4,7 +4,7 @@ title: The representation letter: // what management must // put in writing
 subtitle: The date, the signatures, and the lines that can't be softened
 bear: flag
 question: MCQ-AUD-00963
-links: Written Representations: the chapter, practice questions, and simulations
+links: Written Representations: the chapter, practice questions, and a simulation
 ---
 
 ## Four changes in pencil (hook)
@@ -184,4 +184,4 @@ The line is about internal control. [a1] [a2] [a3] [a4] That's one of the four, 
 
 ## Where to go next (outro)
 
-So when a letter comes back with pencil on it, read every change. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] Remember item 2, the error that Panda didn't agree with? In the next video, we'll add up all the errors, and see if they change the opinion. [date] See you there.
+So when a letter comes back with pencil on it, read every change. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] Remember item 2, the error that Panda didn't agree with? In the next video, we'll add up all the errors, and see if they change the opinion. [date] See you there.

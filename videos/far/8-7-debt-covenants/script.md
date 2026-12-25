@@ -66,7 +66,7 @@ Every year, Bear has to show its bank that it kept its promises. This agreement 
 ## Where did EBIT come from? (ebit)
 
 ```screen
-# Before interest means that you add it back
+# To get EBIT, add interest and tax back
 bridge h=520 $
 - @b1 (start) Net income | 135
 - @b2 Income tax | +45

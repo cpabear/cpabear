@@ -57,10 +57,10 @@ table Halfway through the job | Koala | Cub
 - @m1 First contract | Pays $10,000 | Paints the shop
 - @m2 Cub wants more | Pays $12,000 | Paints the shop
 note @m3 Cub can't collect the extra $2,000 ;; It already had to do the work
-text @ucc For a ==@ucc2 sale of goods==, a change made in good faith needs nothing new
+text @ucc For a ==@ucc2 sale of goods==, a change agreed in good faith needs nothing new
 ```
 
-So when is a pan empty? There are two ways, and both are easy to miss. Here's the first. The shop is finished, and Koala is so happy with it that [koa] it promises Cub a $500 bonus. Can Cub hold it to that? [cub] What did Cub give up for the bonus? Nothing. The work was already done. That's called past consideration, and it isn't consideration at all. [more] The second one happens in the middle of the job. [m1] The deal is $10,000. [m2] Halfway through, Cub says that it won't finish for less than 12. Koala needs the shop open, so it says yes. [m3] But Cub already had to paint the shop. It gave up nothing for the extra $2,000. That's a preexisting duty, and it leaves the pan empty, too. [ucc] One warning. That's the common law, for things like services and land. [ucc2] When goods are sold, you can change the price in good faith, and nobody has to give anything new.
+So when is a pan empty? There are two ways, and both are easy to miss. Here's the first. The shop is finished, and Koala is so happy with it that [koa] it promises Cub a $500 bonus. Can Cub hold it to that? [cub] What did Cub give up for the bonus? Nothing. The work was already done. That's called past consideration, and it isn't consideration at all. [more] The second one happens in the middle of the job. [m1] The deal is $10,000. [m2] Halfway through, Cub says that it won't finish for less than 12. Koala needs the shop open, so it says yes. [m3] But Cub already had to paint the shop. It gave up nothing for the extra $2,000. That's a preexisting duty, and it leaves the pan empty, too. [ucc] One warning. That's the common law, for things like services and land. [ucc2] When goods are sold, the two sides can agree to a new price in good faith, and nobody has to give anything new.
 
 ## Back to the $7,000 (debt)
 

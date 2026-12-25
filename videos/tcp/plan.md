@@ -63,7 +63,7 @@ The REG list left out stock options, the alternative minimum tax, the kiddie tax
 | III. Entity tax planning | 14% | 10-20% | 15% |
 | IV. Property transactions (disposition of assets) | 15% | 10-20% | 15% |
 
-The first video is left out of that split. A video that teaches topics in two areas counts half in each. Every content group and topic in the TCP blueprint has at least one video, checked against the 2026 blueprint in `content/`; the book's TCP introduction says that the AICPA made no changes to TCP for 2027. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
+The first video is left out of that split. A video that teaches topics in two areas counts half in each. Every content group and topic in the TCP blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's TCP introduction says that the AICPA made no changes to TCP for 2027. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
 
 ## Make these five first
 

@@ -64,7 +64,7 @@ So let's send one. Kodiak's controller is named Ash, and Ash is very helpful. [p
 
 ```screen
 # One of these is not the bank
-[left 50]
+[left 51]
 doc From Kodiak's list
 - Bank | Black Bear Bank
 - Contact | Audit desk

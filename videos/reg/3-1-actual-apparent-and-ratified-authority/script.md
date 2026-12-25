@@ -146,7 +146,7 @@ Now let's take both sides of the triangle away. Leo signs for an oven at Koala I
 timeline 0..10 pad=90
 - @s 1 May 1 ;; Leo signs
 - @yes 5 May 5 ;; Bear says yes
-- @out 8.4 May 9 ;; Koala wants out
+- @out 9 May 9 ;; Koala wants out
 - @open span gray 1..5 Either side can walk away
 - @both span green 5..10 Both sides are bound
 table What if | Then
@@ -182,7 +182,7 @@ Here's one from the book. This time, the principal is Panda Industries, the sell
 timeline 0..10 pad=20
 - @j10 4 w=300 June 10 ;; Polar backs out
 - @j12 8 w=300 June 12 ;; Panda says yes
-- @free span gray 0..4 Not bound yet
+- @free span gray 0..4 Not bound
 text @no There is ==@none nothing left to ratify==
 [right]
 answers

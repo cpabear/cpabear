@@ -48,7 +48,7 @@ Four topics leave the book's order, each so that a viewer meets the idea it rest
 | IV. Individuals | 27% | 22-32% | 27% |
 | V. Entities | 27% | 23-33% | 28% |
 
-The first video is left out of that split. Every content group and topic in the REG blueprint has at least one video, checked against the 2026 blueprint in `content/`; the book's REG introduction says the only task that changes for 2027 adds digital assets, which 8.5 teaches. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
+The first video is left out of that split. Every content group and topic in the REG blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's REG introduction says the only task that changes for 2027 adds digital assets, which 8.5 teaches. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
 
 ## Make these five first
 
@@ -276,7 +276,7 @@ Ten, all from sources that were opened, and noted above with their units: Bittne
 These sections have no video of their own. Most are narrow rules, or topics that the REG blueprint does not name:
 
 - **Not named in the blueprint:** the alternative minimum tax and its credit, an individual's net operating loss, forming a corporation (Section 351), corporate distributions and earnings and profits, the corporate penalty taxes, and the chapter on venture capital
-- **Ethics and procedures:** written advice and best practices in detail, math error notices, interest, and moving a license to another state
+- **Ethics and procedures:** what it takes to get a license, the PCAOB, written advice and best practices in detail, math error notices, interest, and moving a license to another state
 - **Business law:** ending an agency, assignment and third-party beneficiaries, parol evidence, auctions, entrusting and voidable title, reaffirmation agreements, and the health care credits
 - **Property:** worthless securities and Section 1244 stock, nonbusiness bad debts, and research costs
 - **Individuals:** who must file, the kiddie tax, vacation homes, gambling, the deductions for tips, overtime, seniors, and car loans, partial-year HSA rules, Roth conversions, and the adoption and energy credits

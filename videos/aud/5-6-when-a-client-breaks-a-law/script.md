@@ -3,6 +3,7 @@ number: 5.6
 title: The client broke a law. // Now what?
 subtitle: Who do you tell, and when?
 bear: reg
+links: Compliance with Laws and Regulations: the chapter, practice questions, and a simulation
 question: MCQ-AUD-00276
 ---
 
@@ -85,7 +86,7 @@ countdown
 stack The fine
 - @a1 green 200000 $200,000 ;; Record it now
 - @a2 gray 300000 $300,000 ;; Say so in the notes
-table What Polar does | Your opinion
+table What happens | Your opinion
 - @o1 Records and discloses it | <Unmodified
 - @o2 Refuses, and it is material | <Qualified or adverse
 - @o3 You can't get the evidence | <Qualified or a disclaimer

@@ -27,7 +27,7 @@ svg h=560
 <road y="75" from="930" to="1480" data-at="b3" />
 <g data-at="b1"><icon name="pencil-ruler" x="90" y="30" size="90" /><text x="90" y="176" text-anchor="middle" font-weight="500">Designed</text><text class="ax" x="90" y="224" text-anchor="middle">State A</text></g>
 <g data-at="b2"><icon name="wrench" x="840" y="30" size="90" /><text x="840" y="176" text-anchor="middle" font-weight="500">Built</text><text class="ax" x="840" y="224" text-anchor="middle">State B</text></g>
-<g data-at="b3"><icon name="bike" x="1580" y="30" size="90" class="green" /><text x="1580" y="176" text-anchor="middle" font-weight="500">Sold</text><text class="ax" x="1580" y="224" text-anchor="middle">State C</text></g>
+<g data-at="b3"><icon name="bicycle" x="1580" y="30" size="90" class="green" /><text x="1580" y="176" text-anchor="middle" font-weight="500">Sold</text><text class="ax" x="1580" y="224" text-anchor="middle">State C</text></g>
 <g data-at="b4"><text x="0" y="370" font-weight="500">All of its bike profit: $2,000,000</text></g>
 <bar x="0" y="410" width="840" class="green" data-at="b5" /><bar x="850" y="410" width="415" class="green" data-at="b5+0.4" /><bar x="1275" y="410" width="405" class="green" data-at="b5+0.8" />
 <g data-at="b5+0.6"><text class="ax" x="0" y="536">State A 50%</text><text class="ax" x="850" y="536">State B 25%</text><text class="ax" x="1275" y="536">State C 25%</text></g>
@@ -84,7 +84,7 @@ svg h=520
 <g data-at="w3b+0.6"><text x="1440" y="328" font-weight="500">State A</text><text class="ax" x="1440" y="374">Head office</text></g>
 ```
 
-Once you know that something is nonbusiness, you need to find its state. Land and buildings are easy. [w1] The rent from the apartments [w1b] goes to State B, because the building's there. [w2] The gain on the empty land [w2b] goes to State C, where the land is. But you can't point to interest on a map, [w3] or [w4] dividends on stock. So those go home, to the state where the company is run from. [w3b] That's called its commercial domicile, and for Panda, it's State A. Remember, this is only for investments that aren't part of the business.
+Once you know that something is nonbusiness, you need to find its state. Land and buildings are easy. [w1] The rent from the apartments [w1b] goes to State B, because the building's there. [w2] The gain on the empty land [w2b] goes to State C, where the land is. But you can't point to [w3] interest on a map, or to [w4] dividends. So those go home, to the state where the company is run from. [w3b] That's called its commercial domicile, and for Panda, it's State A. Remember, this is only for investments that aren't part of the business.
 
 ## Your turn to sort (try)
 

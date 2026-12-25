@@ -89,10 +89,10 @@ table tight The canceled debt | Out?
 - @c Student loan, after death or total disability | @c1 Yes
 - @d Student loan, for most other reasons | @d1 Not after 2025
 - @e A home mortgage | @e1 Only if arranged before 2026
-text @cost It is not free: she gives up past losses, or ==@cut basis== in what she owns
+text @cost The first two are not free: she gives up past losses, or ==@cut basis==
 ```
 
-[a] The first is bankruptcy. If a bankruptcy court wipes out the debt, [a1] none of it is income. [b] The second is when she's insolvent, which means that she owes more than she owns. [b1] Then it's out, but only up to the difference. [c] A student loan is out if it's canceled because the person died, or became totally and permanently disabled. [c1] That one's permanent. [d] [d1] But the wider break, for most other student loans, ended after 2025. [e] And so did the one for the mortgage on your own home, [e1] unless it was all agreed in writing before 2026. Those two dates are new, so expect to see them. [cost] And none of this is completely free. If the debt's out, she has to give something up, like some of her past losses, [cut] or the basis of what she owns.
+[a] The first is bankruptcy. If a bankruptcy court wipes out the debt, [a1] none of it is income. [b] The second is when she's insolvent, which means that she owes more than she owns. [b1] Then it's out, but only up to the difference. [c] A student loan is out if it's canceled because the person died, or became totally and permanently disabled. [c1] That one's permanent. [d] [d1] But the wider break, for most other student loans, ended after 2025. [e] And so did the one for the mortgage on your own home, [e1] unless it was all agreed in writing before 2026. Those two dates are new, so expect to see them. [cost] And the first two aren't completely free. If she's bankrupt, or insolvent, she has to give something up, like some of her past losses, [cut] or the basis of what she owns.
 
 ## Work out Theo's (try)
 

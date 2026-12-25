@@ -66,7 +66,7 @@ eq @d2 **= $200,000**
 note @chk They are the same point ;; 2,000 hammocks × $100 = $200,000
 ```
 
-You won't get to draw it on the exam, but you don't need to. Each hammock brings in $40, and there's $80,000 to pay. How many 40s does that take? [u] [u1] Divide, [u2] and it's 2,000 hammocks. [d] Some questions want sales dollars. [d1] Then divide by the ratio, 40%, [d2] and it's $200,000. [chk] That's the same point, since 2,000 hammocks at $100 is $200,000. So read the last line of the question first. If it says units, use the dollars per unit. If it says sales, use the ratio.
+You won't get to draw it on the exam, but you don't need to. Each hammock brings in $40, and there's $80,000 to pay. How many {40s|forties} does that take? [u] [u1] Divide, [u2] and it's 2,000 hammocks. [d] Some questions want sales dollars. [d1] Then divide by the ratio, 40%, [d2] and it's $200,000. [chk] That's the same point, since 2,000 hammocks at $100 is $200,000. So read the last line of the question first. If it says units, use the dollars per unit. If it says sales, use the ratio.
 
 ## The target goes on top (target)
 
@@ -181,4 +181,4 @@ Start with the margin. $45, minus $27, [a] is $18 a lantern. [b] The fixed costs
 
 ## Where to go next (outro)
 
-So the next time somebody wants to double a profit, find out how far past breakeven they are. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll go inside a workshop that has to put a price on a boat before it knows what the year will cost. [date] See you there.
+So the next time somebody wants to double a profit, find out how far past breakeven they are. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, we'll go inside a workshop that has to put a price on a boat before it knows what the year will cost. [date] See you there.

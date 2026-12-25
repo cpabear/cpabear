@@ -29,12 +29,12 @@ Bear Co. is opening a warehouse, and it leases almost everything in it. That's f
 # Ask the same three questions every time
 list numbers
 - @y How many years? ;; Only what is reasonably certain
-- @p Which payments? ;; Fixed rent, and what Bear expects to owe
+- @p Which payments? ;; Fixed rent, and what Bear expects to owe, but nothing based on use
 - @w When is each one paid? ;; That picks the factor
 text @last Then multiply, and add. Leave out anything **already paid**.
 ```
 
-Here's the plan for all four. [y] First, how many years? Count the ones that Bear is reasonably certain to stay for. [p] Second, which payments? The fixed rent goes in, and so does anything else that Bear expects to owe under the lease. [w] And third, when is each payment made? That tells you which factor to use. [last] Then you multiply, and add. And a liability is what's still owed, so leave out anything that Bear has already paid.
+Here's the plan for all four. [y] First, how many years? Count the ones that Bear is reasonably certain to stay for. [p] Second, which payments? The fixed rent goes in, and so does anything else that Bear expects to owe under the lease, except rent that depends on use or sales. [w] And third, when is each payment made? That tells you which factor to use. [last] Then you multiply, and add. And a liability is what's still owed, so leave out anything that Bear has already paid.
 
 ## Problem 1: the forklifts (forklifts)
 
@@ -92,7 +92,7 @@ table tight
 countdown
 ```
 
-Next, the warehouse itself. [r] The rent is $50,000 at the end of each year, [t] and the lease runs for eight years. [q] But after Year 5, Bear may leave, if it pays a $30,000 penalty. [s] Bear just spent a lot of money building shelves in there, so it's reasonably certain that it'll stay. [f1] You have a factor for five payments, [f2] and one for eight. What's the liability? [stop] Stop the video here, and work it out. [pause 8]
+Next, the warehouse itself. [r] The rent is $50,000 at the end of each year, [t] and the lease runs for eight years. [q] But after Year 5, Bear may leave, if it pays a $30,000 penalty. [s] Bear just spent a lot of money getting the place ready, so it's reasonably certain that it'll stay. [f1] You have a factor for five payments, [f2] and one for eight. What's the liability? [stop] Stop the video here, and work it out. [pause 8]
 
 ## The warehouse, worked (warehousetwo)
 

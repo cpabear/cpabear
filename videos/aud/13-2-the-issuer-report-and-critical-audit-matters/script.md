@@ -14,8 +14,8 @@ question: MCQ-AUD-00889
 svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="cam" data-fx="sweep" x="35.5" y="364.8" width="320.4" height="13.1" fill="var(--marker)" />
-<rect data-at="amt" data-fx="sweep" x="35.5" y="534.8" width="219.9" height="13.1" fill="var(--marker)" />
+<rect data-at="cam" data-fx="sweep" x="35.5" y="364.8" width="314.6" height="13.1" fill="var(--marker)" />
+<rect data-at="amt" data-fx="sweep" x="35.5" y="534.8" width="213.8" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Apple Inc., 2026 Form 10-K</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Report of Independent Registered</text>
 <text x="343" y="154" text-anchor="middle" font-weight="500">Public Accounting Firm</text>
@@ -43,8 +43,8 @@ This is Apple's annual report for fiscal 2026, and we're on page 54. It's the re
 svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="ti" data-fx="sweep" x="83.6" y="104.8" width="518.9" height="13.1" fill="var(--marker)" />
-<rect data-at="ti" data-fx="sweep" x="158.3" y="142.8" width="369.5" height="13.1" fill="var(--marker)" />
+<rect data-at="ti" data-fx="sweep" x="86.9" y="104.8" width="512.1" height="13.1" fill="var(--marker)" />
+<rect data-at="ti" data-fx="sweep" x="161.1" y="142.8" width="363.8" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Apple Inc., 2026 Form 10-K</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Report of Independent Registered</text>
 <text x="343" y="154" text-anchor="middle" font-weight="500">Public Accounting Firm</text>
@@ -92,7 +92,7 @@ list
 svg h=744
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="sec+0.3" data-fx="sweep" x="35.5" y="430.8" width="320.4" height="13.1" fill="var(--marker)" />
+<rect data-at="sec+0.3" data-fx="sweep" x="35.5" y="430.8" width="314.6" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Apple Inc., 2026 Form 10-K</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Report of Independent Registered</text>
 <text x="343" y="154" text-anchor="middle" font-weight="500">Public Accounting Firm</text>
@@ -120,8 +120,8 @@ table | At Apple
 svg h=330
 <g style="font-family:'Source Serif 4',serif;font-size:36px">
 <rect x="0" y="0" width="1680" height="316" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="al" data-fx="sweep" x="847.1" y="71.4" width="635.5" height="14.7" fill="var(--marker)" />
-<rect data-at="sep" data-fx="sweep" x="752.6" y="187.4" width="656.1" height="14.7" fill="var(--marker)" />
+<rect data-at="al" data-fx="sweep" x="842.8" y="71.4" width="627.5" height="14.7" fill="var(--marker)" />
+<rect data-at="sep" data-fx="sweep" x="744.7" y="187.4" width="649.8" height="14.7" fill="var(--marker)" />
 <rect data-at="sep" data-fx="sweep" x="51.5" y="245.4" width="123.6" height="14.7" fill="var(--marker)" />
 <text x="56" y="84" style="font-size:36px">The communication of the critical audit matter does not alter in any way our opinion</text>
 <text x="56" y="142" style="font-size:36px">on the financial statements, taken as a whole, and we are not, by communicating</text>
@@ -144,8 +144,8 @@ So, is it a warning? The report answers that itself, in the lines just above the
 svg h=560
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="556" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="ten+0.3" data-fx="sweep" x="35.5" y="236.8" width="511.4" height="13.1" fill="var(--marker)" />
-<rect data-at="ten+0.3" data-fx="sweep" x="35.5" y="278.8" width="288.7" height="13.1" fill="var(--marker)" />
+<rect data-at="ten+0.3" data-fx="sweep" x="35.5" y="236.8" width="500.5" height="13.1" fill="var(--marker)" />
+<rect data-at="ten+0.3" data-fx="sweep" x="35.5" y="278.8" width="284.5" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Apple Inc., 2026 Form 10-K</text><path class="gr" d="M40 68H646" />
 <rect x="40" y="94" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="112" width="520" height="7" rx="3.5" fill="var(--line)" />
 <text data-at="sig" data-fx="fade" x="40" y="182">/s/ Ernst &amp; Young LLP</text>
@@ -263,7 +263,7 @@ table Polar's matter | Material account? | Especially hard?
 - @a1 Private investment | No |
 - @a2 The firm's independence | No |
 - @a3 Cash | Yes | @a3b No
-- (hl@a4c) @a4 Goodwill | Yes | @a4b Yes
+- (hl@a4b) @a4 Goodwill | Yes | @a4b Yes
 --- @ok
 # Only goodwill gets through both
 answers
@@ -273,7 +273,7 @@ answers
 - @x2 The firm's independence from Polar... ;; Not about any account
 ```
 
-First filter. Is it about a material account? [a1] The private investment is immaterial, so it stops. [a2] The firm's independence isn't about an account at all. [a3] Cash is material, so it goes on. [a3b] But was it hard? Every bank confirmed it, with no trouble. [a4] And then goodwill, for a material reporting unit, [a4b] where the judgment was especially subjective. [a4c] It passes both. [ok] So goodwill is the CAM. [x1] If you picked the investment, the complex model caught your eye. It's just like our patent. [x3] If you picked cash, you stopped after the first filter. [x2] And independence is something that an auditor has to tell the committee. But that's only the way in the door.
+First filter. Is it about a material account? [a1] The private investment is immaterial, so it stops. [a2] The firm's independence isn't about an account at all. [a3] Cash is material, so it goes on. [a3b] But was it hard? Every bank confirmed it, with no trouble. [a4] And then goodwill, for a material reporting unit, [a4b] where the judgment was especially subjective. It passes both. [ok] So goodwill is the CAM. [x1] If you picked the investment, the complex model caught your eye. It's just like our patent. [x3] If you picked cash, you stopped after the first filter. [x2] And independence is something that an auditor has to tell the committee. But that's only the way in the door.
 
 ## Where to go next (outro)
 

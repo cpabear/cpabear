@@ -13,13 +13,13 @@ question: MCQ-BAR-00142
 [left 50]
 image idle 4:3 ;; A bamboo crate workshop with the lights on and half of its benches empty, one worker at the far end
 [right]
-table Panda's overhead, last week | Total
+table Overhead, last week | Total
 - @sp Spent | $2,080
 - @in Put into crates | $1,500
 - (total) @gap Left over | $580
 ```
 
-Panda Industries is still making bamboo crates. [sp] Last week, it spent $2,080 on overhead: glue, power, the rent on the workshop, and the supervisor's pay. [in] But its accounting system only put $1,500 of that into the crates. [gap] So $580 is left over, and somebody has to explain it. Here's the odd part. $400 of that has nothing to do with what anybody spent. You could cut every bill in the building, and it would still be there. [title] In this video, we'll walk from what Panda spent to what it put into the crates, one step at a time, and give each step its name.
+Panda Industries is still making bamboo crates. [sp] Last week, it spent $2,080 on overhead: glue, power, the rent on the workshop, and the supervisor's pay. [in] But its accounting system only put $1,500 of that into the crates. [gap] So $580 is left over, or underapplied, and somebody has to explain it. Here's the odd part. $400 of that has nothing to do with what anybody spent. You could cut every bill in the building, and it would still be there. [title] In this video, we'll walk from what Panda spent to what it put into the crates, one step at a time, and give each step its name.
 
 ## A rate for overhead (rate)
 
@@ -32,7 +32,7 @@ table  | Variable overhead | Fixed overhead
 eq @a Put into crates: | @a1 50 hours × $30 | @a2 **= $1,500**
 ```
 
-In the last video, we did materials and labor. Overhead is different, because you can't see it in a crate. So Panda puts it there with a rate. It goes by labor hours, and each crate should take half an hour. [b] Variable overhead, like glue and power, [b1] should run $10 for each labor hour, [r1] so that's its rate. Fixed overhead, like the rent, [b2] is $1,400 a week, however many hours people work. So how do you turn a lump sum into a rate? [h] You divide it by a plan. Panda planned to make 140 crates, [h2] and that's 70 hours. [r] So $1,400 over 70 [r2] is $20 an hour. That 70 is called the denominator level, and we'll need it again. [a] What really got made? 100 crates. At half an hour each, they're allowed 50 hours. [a1] 50 hours, at $10 plus $20, [a2] is $1,500. That's what went into the crates.
+In the last video, we did materials and labor. Overhead is different, because you can't see it in a crate. So Panda puts it there with a rate. It goes by labor hours, and each crate should take half an hour. [b] Variable overhead, like glue and power, [b1] should run $10 for each labor hour, [r1] so that's its rate. Fixed overhead, like the rent, [b2] is $1,400 a week, however many hours people work. So how do you turn a lump sum into a rate? [h] You divide it by a plan. Panda planned to make 140 crates, [h2] and that's 70 hours. [r] So $1,400 over 70 [r2] is $20 an hour. That 70 is called the denominator level, and we'll need it again. [a] What really got made? 100 crates. At half an hour each, they're allowed 50 hours. [a1] 50 hours, at $10 plus $20, [a2] is $1,500. That's what went into the crates. In job costing, we used the hours that people really worked. With standard costs, you use the hours that the crates were allowed.
 
 ## Three counts of hours (hours)
 
@@ -106,14 +106,14 @@ Now put all of it together, and walk from one end to the other. [a] Panda spent 
 # The same $580, cut three ways
 svg h=590
 <g data-at="w4"><text x="0" y="82" font-weight="500">Four-way</text>
-<path d="M330 40H620M660 40H950M990 40H1280" stroke="var(--quiet)" stroke-width="5" /><path d="M1320 40H1680" stroke="var(--green)" stroke-width="5" />
-<text x="330" y="90">$30 U</text><text x="330" y="134" class="ax">Variable spending</text><text x="660" y="90">$50 U</text><text x="660" y="134" class="ax">Fixed spending</text><text x="990" y="90">$100 U</text><text x="990" y="134" class="ax">Efficiency</text><text x="1320" y="90">$400 U</text><text x="1320" y="134" class="ax">Volume</text></g>
+<path d="M320 40H660M700 40H1010M1050 40H1340" stroke="var(--quiet)" stroke-width="5" /><path d="M1380 40H1680" stroke="var(--green)" stroke-width="5" />
+<text x="320" y="90">$30 U</text><text x="320" y="134" class="ax">Variable spending</text><text x="700" y="90">$50 U</text><text x="700" y="134" class="ax">Fixed spending</text><text x="1050" y="90">$100 U</text><text x="1050" y="134" class="ax">Efficiency</text><text x="1380" y="90">$400 U</text><text x="1380" y="134" class="ax">Volume</text></g>
 <g data-at="w3"><text x="0" y="292" font-weight="500">Three-way</text>
-<path d="M330 250H950M990 250H1280" stroke="var(--quiet)" stroke-width="5" /><path d="M1320 250H1680" stroke="var(--green)" stroke-width="5" />
-<text x="330" y="300">$80 U</text><text x="330" y="344" class="ax">Spending</text><text x="990" y="300">$100 U</text><text x="990" y="344" class="ax">Efficiency</text><text x="1320" y="300">$400 U</text><text x="1320" y="344" class="ax">Volume</text></g>
+<path d="M320 250H1010M1050 250H1340" stroke="var(--quiet)" stroke-width="5" /><path d="M1380 250H1680" stroke="var(--green)" stroke-width="5" />
+<text x="320" y="300">$80 U</text><text x="320" y="344" class="ax">Spending</text><text x="1050" y="300">$100 U</text><text x="1050" y="344" class="ax">Efficiency</text><text x="1380" y="300">$400 U</text><text x="1380" y="344" class="ax">Volume</text></g>
 <g data-at="w2"><text x="0" y="502" font-weight="500">Two-way</text>
-<path d="M330 460H1280" stroke="var(--quiet)" stroke-width="5" /><path d="M1320 460H1680" stroke="var(--green)" stroke-width="5" />
-<text x="330" y="510">$180 U</text><text x="330" y="554" class="ax">Budget, or controllable</text><text x="1320" y="510">$400 U</text><text x="1320" y="554" class="ax">Volume</text></g>
+<path d="M320 460H1340" stroke="var(--quiet)" stroke-width="5" /><path d="M1380 460H1680" stroke="var(--green)" stroke-width="5" />
+<text x="320" y="510">$180 U</text><text x="320" y="554" class="ax">Budget, or controllable</text><text x="1380" y="510">$400 U</text><text x="1380" y="554" class="ax">Volume</text></g>
 ```
 
 A question may ask for two-way, three-way, or four-way analysis. It sounds like three new topics. It's the same $580, cut into more pieces or fewer. [w4] Four-way keeps everything apart. Variable spending, $30. Fixed spending, $50. Efficiency, $100. And volume, $400. [w3] Three-way puts the two spending variances together. [w2] And two-way puts everything except volume into one number, $180. That's the budget variance. It's also called the controllable variance, because it's the part that the people in the workshop can do something about. Look down the right side. The volume variance is the same in all three. So if you find that one first, you can always get to the rest.

@@ -154,11 +154,11 @@ recap
 - @r1 Cash basis | @r1 Receipts and payments only
 - @r2 Modified cash | @r2 Plus changes that GAAP supports
 - @r3 Income tax | @r3 The methods on the return
-- @r4 Titles | @r4 Never the GAAP names
+- @r4 Titles | @r4 Never the plain GAAP names
 - @r5 Notes | @r5 Describe the basis, no dollar effects
 ```
 
-Here's all of it. [r1] The cash basis is receipts and payments. [r2] The modified cash basis adds changes that GAAP would support. [r3] The income tax basis uses the methods on the return. [r4] None of them can use GAAP's titles. [r5] And the notes describe the basis, without putting dollars on the differences.
+Here's all of it. [r1] The cash basis is receipts and payments. [r2] The modified cash basis adds changes that GAAP would support. [r3] The income tax basis uses the methods on the return. [r4] None of them can use GAAP's titles as they are. [r5] And the notes describe the basis, without putting dollars on the differences.
 
 ## Your turn (question)
 

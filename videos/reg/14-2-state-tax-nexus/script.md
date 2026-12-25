@@ -42,7 +42,7 @@ A state can't tax everybody. There has to be a connection between the business a
 
 ```screen
 # One law blocks the income tax, if all of this is true
-list check
+list ticks
 - @s1 All you do there is ask for orders
 - @s2 They are orders for goods, not services
 - @s3 They are approved outside the state
@@ -50,7 +50,7 @@ list check
 text @s5 It blocks ==@s5+0.7 only a net income tax==
 ```
 
-But for income tax, there's a federal law that can get in the way. It's called Public Law {86-272|eighty-six, two seventy-two}. It says that a state can't tax your income if four things are true. [s1] The only thing that you do in the state is ask for orders. [s2] They're orders for goods, for things that you can touch. If you sell consulting, or software, or land, this law won't help you. [s3] The orders are approved outside the state, [s4] and they're filled from outside the state. [s5] And it only blocks a tax on net income. It has nothing to do with sales tax, or with a tax on your total receipts.
+But for income tax, there's a federal law that can get in the way. It's called Public Law {86-272|eighty-six, two seventy-two}. It says that a state can't tax your income if four things are true. [s1] The only thing that you do in the state is ask for orders. [s2] They're orders for goods, for things that you can touch. If you sell consulting, or the right to use a patent, or land, this law won't help you. [s3] The orders are approved outside the state, [s4] and they're filled from outside the state. [s5] And it only blocks a tax on net income. It has nothing to do with sales tax, or with a tax on your total receipts.
 
 ## Four trips across the line (map)
 
@@ -60,18 +60,18 @@ svg h=600
 <path d="M560 0c-22 40 22 80 0 120s22 80 0 120s22 80 0 120s22 80 0 120s22 80 0 110" fill="none" stroke="var(--text)" stroke-width="4" />
 <text x="0" y="36" font-weight="500">State A</text><text x="620" y="36" font-weight="500">State B</text>
 <g><icon name="factory" x="80" y="256" size="96" /><text x="80" y="404" text-anchor="middle" font-weight="500">Kodiak</text></g>
-<road y="130" from="200" to="900" data-at="m1" />
+<road y="130" from="200" to="516" data-at="m1" /><road y="130" from="620" to="900" data-at="m1" />
 <g data-at="m1"><icon name="user-round" x="980" y="94" size="72" /><text x="1050" y="144">Asks for orders</text></g>
 <text data-at="m1b" x="1680" y="144" text-anchor="end" font-weight="500">No income tax</text>
-<road y="265" from="200" to="900" data-at="m2" />
+<road y="265" from="200" to="516" data-at="m2" /><road y="265" from="620" to="900" data-at="m2" />
 <g data-at="m2"><icon name="truck" x="980" y="229" size="72" /><text x="1050" y="279">Shipping company</text></g>
 <text data-at="m2b" x="1680" y="279" text-anchor="end" font-weight="500">No income tax</text>
-<road y="400" from="200" to="900" data-at="m3" class="green" />
+<road y="400" from="200" to="516" data-at="m3" class="green" /><road y="400" from="620" to="900" data-at="m3" class="green" />
 <g data-at="m3"><icon name="wrench" x="980" y="364" size="72" /><text x="1050" y="414">Repairs a canoe</text></g>
-<text data-at="m3b" x="1680" y="414" text-anchor="end" font-weight="500" fill="var(--green-text)">Income tax</text>
-<road y="535" from="200" to="900" data-at="m4" class="green" />
+<text data-at="m3b" x="1680" y="414" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Income tax</text>
+<road y="535" from="200" to="516" data-at="m4" class="green" /><road y="535" from="620" to="900" data-at="m4" class="green" />
 <g data-at="m4"><icon name="warehouse" x="980" y="499" size="72" /><text x="1050" y="549">Stores canoes there</text></g>
-<text data-at="m4b" x="1680" y="549" text-anchor="end" font-weight="500" fill="var(--green-text)">Income tax</text>
+<text data-at="m4b" x="1680" y="549" text-anchor="end" font-weight="500" style="fill:var(--green-text)">Income tax</text>
 ```
 
 Let's try it out. Kodiak makes canoes in State A, and it sells a lot of them in State B. [m1] It sends a salesperson across the line, to ask stores for orders. [m1b] That's protected. [m2] The canoes go out from State A with a shipping company. [m2b] That's still protected. [m3] Now it sends somebody to repair a canoe. That isn't asking for an order. It's a service, [m3b] and State B can tax Kodiak's income. [m4] Or it rents a warehouse in State B, so that it can deliver faster. [m4b] It's the same answer. And be careful, because it isn't only the repairs that get taxed. Once you've lost the protection, the state can tax its share of all of your income.

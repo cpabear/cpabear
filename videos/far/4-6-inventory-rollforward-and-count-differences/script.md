@@ -82,7 +82,7 @@ table | Ledger | Records
 - @k4 (total) Corrected | $202,000 | $202,000
 ```
 
-Now the books. [k0] The ledger is $1,000 higher than the perpetual records, so start there. [k1] In December, Sun Bear sent some broken lamps back to the vendor. [k1b] The warehouse took them out of its records, but nobody told the ledger. The debit memo shows that the lamps are gone, [k1c] so the ledger is the one that's wrong. [k2] The next one is wrong in both. Sun Bear recorded $4,000 of benches when the invoice came in. But they were bought FOB destination, and they were still on the road. They weren't Sun Bear's yet, so take them out. [k3] And $3,000 of cushions showed up on December 30 with no invoice. They got counted, but nobody recorded them. Put them in. [k4] Now both sets of books say $202,000.
+Now the books. [k0] The ledger is $1,000 higher than the perpetual records, so start there. [k1] In December, Sun Bear sent some broken lamps back to the vendor. [k1b] The warehouse took them out of its records, but nobody told the ledger. The debit memo that went back with them shows that the lamps are gone, [k1c] so the ledger is the one that's wrong. [k2] The next one is wrong in both. Sun Bear recorded $4,000 of benches when the invoice came in. But they were bought FOB destination, and they were still on the road. They weren't Sun Bear's yet, so take them out. [k3] And $3,000 of cushions showed up on December 30 with no invoice. They got counted, but nobody recorded them. Put them in. [k4] Now both sets of books say $202,000.
 
 ## What is left is shrinkage (left)
 
@@ -91,11 +91,11 @@ Now the books. [k0] The ledger is $1,000 higher than the perpetual records, so s
 eq @g1 $202,000 on the books | @g2 - $200,000 owned | @g3 **= $2,000**
 stack max=14000 Where the $14,000 came from
 - @h1 gray 10000 $10,000 ;; What the count could not see
-- @h2 gray 2000 $2,000 ;; Errors
+- @h2 gray 2000 $2,000 ;; Errors, net
 - @h3 green 2000 $2,000 ;; Shrinkage
 ```
 
-[g1] The books should say $202,000. [g2] Sun Bear owns $200,000. [g3] Nothing else explains that last $2,000, so that's the shrinkage: goods that were stolen, broken, or lost. Look at what was hiding in the $14,000. [h1] $10,000 of it was just the count, looking at the building and not at who owns what. [h2] Another $2,000 was mistakes in the books. [h3] Only $2,000 was really gone. If Sun Bear had written off the whole $14,000, cost of goods sold would've been $12,000 too high. And nobody would've gone looking for the mistakes.
+[g1] The books should say $202,000. [g2] Sun Bear owns $200,000. [g3] Nothing else explains that last $2,000, so that's the shrinkage: goods that were stolen, broken, or lost. Look at what was hiding in the $14,000. [h1] $10,000 of it was just the count, looking at the building and not at who owns what. [h2] The mistakes in the books net out to another $2,000. [h3] Only $2,000 was really gone. If Sun Bear had written off the whole $14,000, cost of goods sold would've been $12,000 too high. And nobody would've gone looking for the mistakes.
 
 ## Four entries, not one (entries)
 

@@ -86,18 +86,18 @@ A limited partner's share of losses is generally **passive**, because a limited 
 
 <MultipleChoice id="MCQ-REG-00721">
 
-Kodiak Partners LP is not a personal service activity, and none of its four limited partners took part in its business before 2026. In 2026 each of them worked in the business. Which limited partner materially participated in Kodiak's business in 2026, so that the share of its loss is not passive?
+Kodiak Partners LP is not a personal service activity. Riley, one of its limited partners, took no part in its business before 2026. Which of the following, if true, would show that Riley materially participated in the business in 2026, so that Riley's share of Kodiak's loss is not passive?
 
-- One who worked 150 hours, more than any other individual
+- Riley worked 150 hours, more than any other individual.
   > Participating more than 100 hours and at least as much as anyone else is a material participation test, but not one a limited partner can use.
-- [o] One who worked 520 hours in the business during the year
-  > Working more than 500 hours is one of the three tests available to a limited partner, so this partner materially participates.
-- One who worked 400 hours on a regular, continuous, and substantial basis
+- [o] Riley worked 520 hours in the business during the year.
+  > Working more than 500 hours is one of the three tests available to a limited partner, so Riley would materially participate.
+- Riley worked 400 hours on a regular, continuous, and substantial basis.
   > The facts-and-circumstances test is not available to a limited partner. Only the 500-hour, 5-of-10-years, and personal service tests are.
-- One who worked 90 hours, which was substantially all the work done
+- Riley worked 90 hours, which was substantially all the work done.
   > Doing substantially all the participation in an activity is a material participation test, but a limited partner cannot use it.
 
-A limited partner can establish material participation under only three of the seven tests: more than 500 hours in the year, material participation in any 5 of the prior 10 years, or material participation in a personal service activity in any 3 prior years. Kodiak is not a personal service activity, and none of the partners has a prior history, so only the 500-hour test is open. The partner with 520 hours materially participates and may deduct the loss against nonpassive income. The other three are passive investors, however much they worked.
+A limited partner can establish material participation under only three of the seven tests: more than 500 hours in the year, material participation in any 5 of the prior 10 years, or material participation in a personal service activity in any 3 prior years. Kodiak is not a personal service activity, and Riley has no history with the business, so only the 500-hour test is open. With 520 hours, Riley materially participates and may deduct the loss against nonpassive income. The other three facts would meet tests that a limited partner cannot use, so the loss would stay passive.
 
 </MultipleChoice>
 

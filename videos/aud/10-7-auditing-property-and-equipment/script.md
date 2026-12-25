@@ -29,7 +29,7 @@ Here's all of the property and equipment at Sloth Security. [h1] They had $2,400
 ```screen
 # Hang one test on each step
 svg h=580
-<path d="M20 380H1660" stroke="var(--text)" stroke-width="3" />
+<path d="M20 381.5H1660" stroke="var(--text)" stroke-width="3" />
 <g data-at="b1"><column x="85" y="119" width="250" height="261" class="gray" /><text x="210" y="101" text-anchor="middle">$2,400,000</text><text x="210" y="440" text-anchor="middle" font-weight="500">Last year's balance</text></g>
 <text data-at="w1" class="ax" x="210" y="496" text-anchor="middle">Agree it to last<tspan x="210" dy="44">year's audit</tspan></text>
 <g data-at="b2"><column x="505" y="70" width="250" height="49" class="green" /><text x="630" y="52" text-anchor="middle">+$450,000</text><text x="630" y="440" text-anchor="middle" font-weight="500">Bought</text></g>
@@ -97,7 +97,7 @@ table Where to look | What you find
 - @s3 The register | $60,000, still listed
 ```
 
-So everything on the schedule checks out. Now for what isn't on it. Sloth put in new cameras. What happened to the old ones? Nobody recorded a disposal. So look somewhere else. [s1] In miscellaneous income, which is just the odds and ends, there's $1,500 from a scrap dealer. What did they scrap? [s2] So you ask the people who work there, and they say, oh, we tossed those in May. [s3] Then you check the asset register, and there they are, $60,000 of old cameras. You could also start with the register, and try to find each thing on it. That tests existence. But if you start with what's on the wall, you'll never find something that's already gone.
+So everything on the schedule checks out. Now for what isn't on it. Sloth put in new cameras. What happened to the old ones? Nobody recorded a disposal. So look somewhere else. [s1] In miscellaneous income, which is just the odds and ends, there's $1,500 from a scrap dealer. What did they scrap? [s2] So you ask the people who work there, and they say, oh, we tossed those in May. [s3] Then you check the asset register, which lists all of Sloth's equipment, and there they are, $60,000 of old cameras. You could also start with the register, and try to find each thing on it. That tests existence. But if you start with what's on the wall, you'll never find something that's already gone.
 
 ## Hidden in repairs (repairs)
 
@@ -120,7 +120,7 @@ journal The fix
 note @low Before the fix ;; Assets and income were both too low
 ```
 
-The other one isn't in property and equipment at all. It's in repairs expense. So print out the account, and look for anything big, or odd. [r1] [r2] Oil and filters, fine. A door lock, fine. [r3] A new heating and cooling system, for $75,000? [r4] And some paint. [r5] That one isn't a repair. [t1] Ask if it makes the building last longer, or lets it do more, or makes it run better. [t2] If so, it's an asset. A repair just keeps things the way they were. [fix] So you'd ask Sloth to fix it. [f1] It goes into building improvements, [f2] and it comes out of expense. [low] When somebody expenses an asset, the assets are too low, and so is the income. And now that it's an asset, Sloth has to depreciate it, starting on the day that it went into use.
+The other one isn't in property and equipment at all. It's in repairs expense. So print out the account, and look for anything big, or odd. [r1] [r2] Oil and filters, fine. A door lock, fine. [r3] A new heating and cooling system, for $75,000? [r4] And some paint. [r5] The new system isn't a repair. [t1] Ask if it makes the building last longer, or lets it do more, or makes it run better. [t2] If so, it's an asset. A repair just keeps things the way they were. [fix] So you'd ask Sloth to fix it. [f1] It goes into building improvements, [f2] and it comes out of expense. [low] When somebody expenses an asset, the assets are too low, and so is the income. And now that it's an asset, Sloth has to depreciate it, starting on the day that it went into use.
 
 ## Fix the schedule (fixed)
 

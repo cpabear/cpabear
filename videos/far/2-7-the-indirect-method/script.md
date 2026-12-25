@@ -5,6 +5,7 @@ subtitle: From net income to cash from operations
 bear: calculator
 strip: Net income | Noncash expenses | Gains and losses | Operating accounts
 question: MCQ-FAR-01057
+links: Statement of Cash Flows: the chapter, practice questions, and simulations
 ---
 
 ## A company that made money and ran out of cash (hook)
@@ -13,13 +14,13 @@ question: MCQ-FAR-01057
 # W. T. Grant, a chain of stores
 cards
 - @price :trending-up: 1973: investors are happy ;; The stock sells for nearly 20 times earnings
-- @cash :trending-down: 1973: cash is not ;; Operations are using more cash than they bring in
+- @cash :trending-down: Through 1973: cash is not ;; Operations use more cash than they bring in
 - @fail :store: 1975 ;; Bankrupt
 --- @gap
 eq @gap Net income | is not cash
 ```
 
-W. T. Grant was a chain of stores, and in 1973 it looked like a healthy one. [price] Investors were paying nearly 20 times earnings for its stock. [cash] But all the way through that year, its operations were using more cash than they brought in. [fail] In 1975, it went bankrupt. [gap] Net income isn't cash, and there's a statement that shows you the difference. [title] In this video, you'll learn to build the part of it that matters most: cash from operations, by the indirect method.
+W. T. Grant was a chain of stores, and to investors in 1973, it looked like a healthy one. [price] Investors were paying nearly 20 times earnings for its stock. [cash] But over the years up to then, its operations had used more cash than they brought in. [fail] In 1975, it went bankrupt. [gap] Net income isn't cash, and there's a statement that shows you the difference. [title] In this video, you'll learn to build the part of it that matters most: cash from operations, by the indirect method.
 
 ## Why net income and cash differ (why)
 
@@ -81,7 +82,7 @@ stack max=225 Income before depreciation: $225,000
 - @trap green 45 $45,000
 list
 - It was only ==@only subtracted== to reach net income
-- @addb So add it back, and you have the cash again
+- @addb So add it back, and you are at $225,000 again
 ```
 
 Start with depreciation. [entry] Here's the entry. Debit depreciation expense, credit accumulated depreciation. [nocash] Look for cash. It isn't there. The expense brought net income down, but nobody wrote a check. So we put it back. [dep] Add $45,000 for depreciation. [amort] The patent works the same way, so add $5,000 of amortization. [sum] That's $50,000 so far. [trap] Now, one thing the exam likes to test. Depreciation is not a source of cash. A company can't raise money by depreciating faster. [only] We add it back only because it was subtracted in the first place. [addb] Before depreciation, Bear had $225,000 of income. Adding back the $45,000 just gets us there again.
@@ -139,7 +140,7 @@ table Account | Change | Effect on cash
 - (total) @five5 Total | | 4,000
 ```
 
-The last group is the one people mix up, so let's slow down. Bear's receivables went up by $25,000. What does that do to cash? [sales] Suppose Bear sold $100,000 on account and collected $75,000 of it. [stuck] The other $25,000 is still owed. [inni] All $100,000 is in net income. [only] But only $75,000 showed up in the bank. [sub] So we have to [subhl] subtract the $25,000 increase. [rule] That logic gives you two rules. [asset] For a current asset, [assetup] an increase is subtracted, because cash is tied up in it. [assetdown] A decrease is added. [liab] A current liability goes the other way. [liabup] If payables went up, you used something and haven't paid for it, so add the increase. [liabdown] If they went down, you paid off more than you used, so subtract. [short] In short, assets move against cash, and liabilities move with it. [five] Now run through Bear's five accounts. Say the answer before I do. [a1] Receivables are up. [b1] Asset, up, subtract $25,000. [a2] Inventory is down. [b2] Asset, down, add $15,000. [a3] Accounts payable, up. [b3] Liability, up, add $10,000. [a4] Wages payable, down. [b4] Subtract $3,000. [a5] And the deferred tax liability went up. [b5] Bear recorded tax expense it hasn't paid yet, so add $7,000. [five5] The five accounts add up to $4,000.
+The last group is the one people mix up, so let's slow down. Bear's receivables went up by $25,000. What does that do to cash? [sales] Suppose Bear sold $100,000 on account and collected $75,000 of it. [stuck] The other $25,000 is still owed. [inni] All $100,000 is in net income. [only] But only $75,000 showed up in the bank. [sub] So we have to [subhl] subtract the $25,000 increase. [rule] That logic gives you two rules. [asset] For a current asset, [assetup] an increase is subtracted, because cash is tied up in it. [assetdown] A decrease is added. [liab] A current liability goes the other way. [liabup] If payables went up, you used something and haven't paid for it, so add the increase. [liabdown] If they went down, you paid off more than you used, so subtract. [short] In short, assets move against cash, and liabilities move with it. [five] Now run through Bear's five accounts. Say the answer before I do. [a1] Receivables are up. [b1] Asset, up, subtract $25,000. [a2] Inventory is down. [b2] Asset, down, add $15,000. [a3] Accounts payable, up. [b3] Liability, up, add $10,000. [a4] Wages payable, down. [b4] Subtract $3,000. [a5] And the deferred tax liability went up. [b5] It isn't a current liability, but the same rule works: Bear recorded tax expense that it hasn't paid yet, so add $7,000. [five5] The five accounts add up to $4,000.
 
 ## The finished section (finish)
 

@@ -4,6 +4,7 @@ title: Other comprehensive income // and AOCI
 subtitle: The gains that skip net income, and how they come back
 bear: camera
 question: MCQ-FAR-00068
+links: Statement of Comprehensive Income: the chapter, practice questions, and a simulation
 ---
 
 ## The same gain, twice (hook)
@@ -24,11 +25,15 @@ Polar Co. made two investments in Year 1. [stock] It bought some stock for $50,0
 # A gain has two paths into equity
 svg h=500
 <g data-at="most-0.6"><text x="0" y="262" font-weight="500">A gain or</text><text x="0" y="318" font-weight="500">a loss</text></g>
-<g data-at="most"><path d="M250 250C360 250 340 110 480 110M464 96L482 110L464 124" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="510" y="125" font-weight="500">Net income</text><text x="510" y="178" style="fill:var(--quiet)">Most of them</text></g>
-<g data-at="re"><path d="M800 110H1130M1114 96L1132 110L1114 124" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1165" y="125" font-weight="500">Retained earnings</text><text x="1165" y="178" style="fill:var(--quiet)">In equity</text></g>
-<g data-at="oci"><path d="M250 290C360 290 340 410 480 410M464 396L482 410L464 424" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="510" y="425" font-weight="500">OCI</text></g>
+<road curve="250 250 360 250 340 110 476 110" data-at="most" />
+<g data-at="most"><text x="510" y="125" font-weight="500">Net income</text><text x="510" y="178" style="fill:var(--quiet)">Most of them</text></g>
+<road y="110" from="800" to="1130" data-at="re" />
+<g data-at="re"><text x="1165" y="125" font-weight="500">Retained earnings</text><text x="1165" y="178" style="fill:var(--quiet)">In equity</text></g>
+<road curve="250 290 360 290 340 410 476 410" class="green" data-at="oci" />
+<g data-at="oci"><text x="510" y="425" font-weight="500">OCI</text></g>
 <g data-at="why"><text x="510" y="478" style="fill:var(--quiet)">Swings that may reverse</text></g>
-<g data-at="aoci"><path d="M800 410H1130M1114 396L1132 410L1114 424" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="1165" y="425" font-weight="500">AOCI</text><text x="1165" y="478" style="fill:var(--quiet)">In equity</text></g>
+<road y="410" from="800" to="1130" class="green" data-at="aoci" />
+<g data-at="aoci"><text x="1165" y="425" font-weight="500">AOCI</text><text x="1165" y="478" style="fill:var(--quiet)">In equity</text></g>
 </svg>
 eq @ci Net income + OCI | @ci2 = **comprehensive income**
 ```
@@ -53,14 +58,14 @@ So what goes there? It's a short list, and there's a word to help you remember i
 ```screen
 # Net income or OCI? Say it before I do
 table Polar Co. in Year 2 | Goes to
-- @a1 Its stock went up | @b1! Net income
+- @a1 The stock it owns went up | @b1! Net income
 - @a2 Its French subsidiary's statements were // translated into dollars | @b2! **OCI**
 - @a3 It owes a supplier in yen, and the yen rose | @b3! Net income
 - @a4 An available-for-sale bond fell because // the borrower is in trouble | @b4! Net income
 - @a5 It improved its pension plan for past service | @b5! **OCI**
 ```
 
-The exam likes to put these next to items that look just like them. So here are five from Polar's second year. Say where each one goes before I do. [a1] Its stock went up. [b1] Net income. Stock isn't on the list, and neither are trading securities. [a2] It has a subsidiary in France, and translated its statements into dollars. [b2] OCI. That's the F. [a3] It owes a supplier in yen, and the yen went up. [b3] Net income. That's a transaction loss, not translation. [a4] An available-for-sale bond went down, because the borrower is in trouble. [b4] Net income. The U covers changes in price, but a credit loss doesn't get to wait. [a5] And it gave its employees better pensions for years they've already worked. [b5] OCI. That's prior service cost, the P.
+The exam likes to put these next to items that look just like them. So here are five from Polar's second year. Say where each one goes before I do. [a1] The stock it owns went up. [b1] Net income. Stock isn't on the list, and neither are trading securities. [a2] It has a subsidiary in France, and translated its statements into dollars. [b2] OCI. That's the F. [a3] It owes a supplier in yen, and the yen went up. [b3] Net income. That's a transaction loss, not translation. [a4] An available-for-sale bond went down, because the borrower is in trouble. [b4] Net income. The U covers changes in price, but a credit loss doesn't get to wait. [a5] And it gave its employees better pensions for years they've already worked. [b5] OCI. That's prior service cost, the P.
 
 ## Net of its own tax (tax)
 
@@ -83,9 +88,11 @@ Now let's record Polar's bond. [j1] Its value goes up by $8,000, so debit the fa
 ```screen
 # When it is realized, it moves to net income
 svg h=440
-<g data-at="start+0.3"><text x="60" y="95" font-weight="500">Net income</text><path d="M360 80H1080M1064 66L1082 80L1064 94" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="95" font-weight="500">Retained earnings</text><text x="60" y="365" font-weight="500">OCI</text><path d="M360 350H1080M1064 336L1082 350L1064 364" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="365" font-weight="500">AOCI</text></g>
-<g data-at="up"><path d="M1140 312C1100 215 560 280 235 122M243 142L232 120L256 119" fill="none" style="stroke:var(--green);stroke-width:4" /></g>
-<g data-at="rec"><text x="850" y="205" text-anchor="middle" font-weight="500">Reclassification adjustment</text></g>
+<road y="80" from="360" to="1080" data-at="start+0.3" />
+<road y="350" from="360" to="1080" data-at="start+0.3" />
+<g data-at="start+0.3"><text x="60" y="95" font-weight="500">Net income</text><text x="1115" y="95" font-weight="500">Retained earnings</text><text x="60" y="365" font-weight="500">OCI</text><text x="1115" y="365" font-weight="500">AOCI</text></g>
+<road curve="1140 304 1100 215 560 280 235 126" class="green" data-at="up" />
+<g data-at="rec"><text x="900" y="188" text-anchor="middle" font-weight="500">Reclassification adjustment</text></g>
 </svg>
 timeline 0..18
 - @b0 0 Bought ;; $50,000
@@ -166,11 +173,11 @@ recap
 - @r2 Stock, trading, credit losses | @r2b Net income
 - @r3 Tax | @r3b Follows each item into OCI
 - @r4 AOCI | @r4b The running total, in equity
-- @r5 Realized | @r5b Out of OCI, into net income
+- @r5 Realized | @r5b Out of AOCI, into net income
 - @r6 Shown in | @r6b One statement, or two in a row
 ```
 
-Here it is on one screen. [r1] Four kinds of items go to OCI. [r1b] {PUFI|Puffy}, and nothing else. [r2] Gains on stock and trading securities, and credit losses, [r2b] stay in net income. [r3] Tax [r3b] follows each item. [r4] AOCI [r4b] is the running total. [r5] When an item is realized, [r5b] it comes out of OCI and goes into net income. [r6] And you can show it [r6b] in one statement, or two in a row.
+Here it is on one screen. [r1] Four kinds of items go to OCI. [r1b] {PUFI|Puffy}, and nothing else. [r2] Gains on stock and trading securities, and credit losses, [r2b] stay in net income. [r3] Tax [r3b] follows each item. [r4] AOCI [r4b] is the running total. [r5] When an item is realized, [r5b] it comes out of AOCI and goes into net income. [r6] And you can show it [r6b] in one statement, or two in a row.
 
 ## Your turn (question)
 

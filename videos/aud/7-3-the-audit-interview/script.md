@@ -58,8 +58,8 @@ And how you ask matters. [a1] If you ask, are all sales final, [a2] you'll get o
 svg h=624
 <rect x="0" y="0" width="1010" height="612" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <g style="font-family:'Source Serif 4',serif">
-<rect data-at="m1" data-fx="sweep" data-hide="1" x="485.1" y="257.4" width="244.3" height="14.8" fill="var(--marker)" />
-<rect data-at="m2" data-fx="sweep" data-hide="1" x="401.2" y="441.4" width="233.7" height="14.8" fill="var(--marker)" />
+<rect data-at="m1" data-fx="sweep" data-hide="1" x="491.2" y="257.4" width="242.2" height="14.8" fill="var(--marker)" />
+<rect data-at="m2" data-fx="sweep" data-hide="1" x="408.9" y="441.4" width="221.1" height="14.8" fill="var(--marker)" />
 <text x="40" y="70" font-weight="500">Interview, sales manager</text>
 <path class="gr" d="M40 104H970" />
 <g data-at="l1" data-fx="fade"><text x="40" y="178" class="ax">You</text><text x="200" y="178">How was the year?</text></g>
@@ -81,7 +81,7 @@ Let's listen to that conversation. [l1] You say, how was the year? [l2] And the 
 svg h=532
 <rect x="0" y="0" width="1010" height="520" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <g style="font-family:'Source Serif 4',serif">
-<rect data-at="m3" data-fx="sweep" data-hide="1" x="195.0" y="349.4" width="746.8" height="14.8" fill="var(--marker)" />
+<rect data-at="m3" data-fx="sweep" data-hide="1" x="195.5" y="349.4" width="731.9" height="14.8" fill="var(--marker)" />
 <text x="40" y="70" font-weight="500">Interview, sales manager</text>
 <path class="gr" d="M40 104H970" />
 <g data-at="k1" data-fx="fade"><text x="40" y="178" class="ax">Sales</text><text x="200" y="178">Cub and Sloth. They bought a lot.</text></g>

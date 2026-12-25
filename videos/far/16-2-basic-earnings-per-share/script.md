@@ -22,7 +22,7 @@ doc Year 2 annual report ;; Kodiak Corp.
 big @why How can both be right?
 ```
 
-In Year 1, Kodiak Corp. [old] earned $600,000, [olds] or $5.50 for each common share. A year later, its next annual report shows Year 1 again. [new] Net income is still $600,000. [news] But now it comes to $2.75 a share. [why] Nobody made a mistake, and no money left the company. Both numbers are right. So what happened? [title] In this video, you'll build basic earnings per share one half at a time, and you'll meet the event that reaches back and changes a year that's already over.
+In Year 1, Kodiak {Corp.|Corporation} [old] earned $600,000, [olds] or $5.50 for each common share. A year later, its next annual report shows Year 1 again. [new] Net income is still $600,000. [news] But now it comes to $2.75 a share. [why] Nobody made a mistake, and no money left the company. Both numbers are right. So what happened? [title] In this video, you'll build basic earnings per share one half at a time, and you'll meet the event that reaches back and changes a year that's already over.
 
 ## Both halves need work (halves)
 
@@ -66,7 +66,7 @@ chart h=640 x=0..12 y=0..150000:50000 xt="0 January 1, 3 April 1, 9 October 1, 1
 - @s1 area gray 0,0 0,100000 3,100000 3,0 ;; 100,000
 - @s2 area dark 3,0 3,140000 9,140000 9,0 ;; 140,000
 - @s3 area green 9,0 9,120000 12,120000 12,0 ;; 120,000
-- @line hline dark 125000 at=0.15,133000 ;; The average?
+- @line hline dark 125000 at=0.15,137000 ;; The average?
 --- @weigh
 # Count each change from its own date
 table Change | Shares | Months | Weighted

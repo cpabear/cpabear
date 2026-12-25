@@ -22,7 +22,7 @@ svg h=520
 text @same She pays either way, if Koala can't
 ```
 
-Koala Inc. needs $20,000 for a new climbing wall. It's an S corporation, and Ruby owns all of it. There are two ways to do this. [a1] The bank can lend the money [a2] to Koala. [a3] But it wants Ruby to sign a guarantee, so if Koala can't pay, she will. [b1] Or the bank can lend the money [b2] to Ruby, [b3] and she lends it to Koala. [same] It's the same bank, the same $20,000, and if things go badly, Ruby pays either way. But next year, Koala is going to lose money. One of these loans will let Ruby deduct more of that loss, and the other one won't help her at all. Which one? [title] In this video, you'll see why, and what happens when Koala pays her back.
+Koala Inc. needs $20,000 for a new climbing wall. It's an S corporation, and by now, Ruby owns all of it. There are two ways to do this. [a1] The bank can lend the money [a2] to Koala. [a3] But it wants Ruby to sign a guarantee, so if Koala can't pay, she will. [b1] Or the bank can lend the money [b2] to Ruby, [b3] and she lends it to Koala. [same] It's the same bank, the same $20,000, and if things go badly, Ruby pays either way. But next year, Koala is going to lose money. One of these loans will let Ruby deduct more of that loss, and the other one won't help her at all. Which one? [title] In this video, you'll see why, and what happens when Koala pays her back.
 
 ## Who does it owe? (owe)
 

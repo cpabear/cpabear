@@ -64,7 +64,7 @@ list numbers
 - @a1 Other income has a $12,000 gain on stock
 - @a2 Other deductions have an $8,000 gift
 - @a3 Depreciation has $25,000 of bonus
-- @a4 Schedule M-1 is $2,000 too high
+- @a4 Schedule M-1 is $2,000 above Schedule K
 - @a5 Schedule L is $130,000 out of balance
 countdown
 ```
@@ -84,7 +84,7 @@ strip 2 @c
 strip done 2 @c3 Moved
 ```
 
-[g] The first message is the $12,000 gain. Trace it, and you'll find a sale of stock that Koala held for years as an investment. That's a long-term capital gain. [g1] It goes on a line of its own on Schedule K, because each owner has a rate for it, and other gains and losses to put with it. [g2] So page 1 goes down by $12,000. [g3] [c] The second is the $8,000 gift. An S corporation never takes a charitable deduction. Its owners do. [c1] So the gift goes to Schedule K, [c2] and page 1 goes up by $8,000, because you're taking away a deduction. [c3]
+[g] The first message is the $12,000 gain. Trace it, and you'll find a sale of stock that Koala held for years as an investment. That's a long-term capital gain. [g1] It goes on a line of its own on Schedule K, because each owner has a rate for it, and other gains and losses to put with it. [g2] So page 1 goes down by $12,000. [g3] [c] The second is the $8,000 gift. An S corporation never takes a charitable deduction. Its owners do. [c1] So the gift goes to Schedule K, [c2] and page 1 goes up by $8,000, [c3] because you're taking away a deduction.
 
 ## The one that was right (bonus)
 

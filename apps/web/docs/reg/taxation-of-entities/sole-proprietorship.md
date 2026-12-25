@@ -377,7 +377,7 @@ Marcus operates Salmon Entertainment as a sole proprietorship. His 2026 Schedule
 - [o] \$5,652
   > Net earnings are \$80,000 × 92.35% = \$73,880, SE tax is \$73,880 × 15.3% = \$11,304, and half of that is \$5,652.
 - \$6,120
-  > This applies 15.3% to the full \$80,000 and halves it. SE tax is computed on 92.35% of net profit, which stands in for the employer's deduction for its half of FICA.
+  > This applies 15.3% to the full \$80,000 and halves it. SE tax is computed on 92.35% of net profit, because an employee pays no FICA tax on the half the employer pays.
 - \$11,304
   > This is the whole SE tax. Only half of it is deductible as an adjustment to income.
 

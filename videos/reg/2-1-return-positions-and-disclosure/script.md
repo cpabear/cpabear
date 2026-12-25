@@ -11,17 +11,17 @@ links: Federal Tax Procedures: the chapter, its practice questions, and a simula
 ```screen
 # Can this go on her tax return?
 [left 48]
-image bakery-kitchen 4:3 ;; A baker, a bear in an apron, and an accountant with a folder stand in a half-finished bakery kitchen, looking at a new oven
+image bakery-wall 4:3 ;; A baker, a bear in an apron, and an accountant with a folder stand outside a small bakery, looking at its half-rebuilt brick front wall
 [right]
 table
-- @a Ava's new kitchen | $60,000
+- @a Ava's new front wall | $60,000
 - @b To deduct this year | All of it
 - @c Is the law clear? | No
 - @d Her chance to win | About 1 in 4
-text @e What about 1 in 2, or 1 in 20?
+text @e What about 1 in 2, or 1 in 10?
 ```
 
-Ava owns a bakery, and [a] she's just spent $60,000 to rebuild the kitchen. [b] She'd like to deduct all of it this year. Ben, her CPA, has read everything he can find, [c] and the law isn't clear on a kitchen like hers. [d] He thinks that if the IRS ever fought them on it, they'd win about one time in four. So can she put it on her return? [e] Would your answer change if it were one in two? What about one in twenty? [title] In this video, you'll see how sure you have to be about a position on a tax return, and when you also have to tell the IRS about it.
+Ava owns a bakery, and [a] she's just spent $60,000 to rebuild the front wall of the building. [b] She'd like to deduct all of it this year, as a repair. Ben, her CPA, has read everything he can find, [c] and the law isn't clear on a wall like hers. [d] He thinks that if the IRS ever fought them on it, they'd win about one time in four. So can she put it on her return? [e] Would your answer change if it were one in two? What about one in ten? [title] In this video, you'll see how sure you have to be about a position on a tax return, and when you also have to tell the IRS about it.
 
 ## Four rungs (ladder)
 
@@ -53,7 +53,7 @@ svg h=560
 note @pen What is at stake ;; @pen2 20% of the tax that a big mistake leaves off the return
 ```
 
-What is Ava afraid of? If the IRS disallows the deduction, she'll owe the tax either way. [pen] What she wants to avoid is the penalty on top of it. When the tax on a return is much too low, [pen2] the penalty is 20% of what's missing. We'll work that one out in video 2.4. For now, look at two lines on the ladder. [up] If a position has substantial authority, she can take it and say nothing. Even if she loses, that item stays out of the penalty. [mid] Below that line, silence isn't safe. But if she has at least a reasonable basis, she can still take the position, as long as she tells the IRS what she's doing. [low] And below the second line, telling the IRS won't save her. So Ava can deduct the kitchen. She just can't be quiet about it.
+What is Ava afraid of? If the IRS disallows the deduction, she'll owe the tax either way. [pen] What she wants to avoid is the penalty on top of it. When the tax on a return is much too low, [pen2] the penalty is 20% of what's missing. We'll work that one out in video 2.4. For now, look at two lines on the ladder. [up] If a position has substantial authority, she can take it and say nothing. Even if she loses, that item stays out of the penalty. [mid] Below that line, silence isn't safe. But if she has at least a reasonable basis, she can still take the position, as long as she tells the IRS what she's doing. [low] And below the second line, telling the IRS won't save her. So Ava can deduct the wall. She just can't be quiet about it.
 
 ## How you tell them (form)
 
@@ -62,7 +62,7 @@ What is Ava afraid of? If the IRS disallows the deduction, she'll owe the tax ei
 [left 48]
 doc Disclosure Statement ;; Form 8275
 - @who Ava's Bakery | This year
-- @item Item | New kitchen
+- @item Item | New front wall
 - @amt Amount deducted | $60,000
 - (hl@why2) @why Reason | In plain words
 [right]
@@ -83,7 +83,7 @@ cards
 text @must A **reportable transaction** ==@must2 always goes on Form 8886==, even a strong one
 ```
 
-Now, the exam loves to stretch this too far. There are three things that a disclosure can't save. [x1] The first one, you already know. It's a position without even a reasonable basis. [x2] The second is an item with no records. If Ava can't show what she paid for the oven, filling in a form won't fix that. [x3] And the third is a tax shelter. For a shelter, disclosure doesn't help at all, and we'll come back to that in a minute. There's also one time when disclosure isn't a choice. [must] Some deals, like the ones the IRS has listed as tax avoidance schemes, are called reportable transactions. If you're in one, [must2] you have to say so, on Form 8886, no matter how strong your position is. If you don't, that's a penalty of its own.
+Now, the exam loves to stretch this too far. There are three things that a disclosure can't save. [x1] The first one, you already know. It's a position without even a reasonable basis. [x2] The second is an item with no records. If Ava can't show what she paid for the wall, filling in a form won't fix that. [x3] And the third is a tax shelter. For a shelter, disclosure doesn't help at all, and we'll come back to that in a minute. There's also one time when disclosure isn't a choice. [must] Some deals, like the ones the IRS has listed as tax avoidance schemes, are called reportable transactions. If you're in one, [must2] you have to say so, on Form 8886, no matter how strong your position is. If you don't, that's a penalty of its own.
 
 ## What counts as authority (weigh)
 
@@ -98,7 +98,7 @@ svg h=460
 text @obj You ask how the law looks, and ==@obj2 not how sure you feel==
 ```
 
-So how did Ben get to one in four? [obj] He didn't ask himself [obj2] how he felt about it. Substantial authority is an objective test, like a scale. [for] The authorities for the position go on one side. Ben found one court case. [ag] The ones against it go on the other, and he found two revenue rulings. Then you ask if the weight on your side is substantial, compared with theirs. But only some sources get onto the scale. The Code does, and so do regulations, cases, and rulings. [no] A journal article doesn't. [no2] Neither does a treatise, [no3] or Ben's own opinion. They can explain the law, but they aren't the law. In video 2.6, we'll put all of those sources in order.
+So how did Ben get to one in four? [obj] He didn't ask himself [obj2] how he felt about it. Substantial authority is an objective test, like a scale. [for] The authorities for the position go on one side. Ben found one court case, but its facts aren't very close to hers. [ag] The ones against it go on the other, and he found two revenue rulings. Then you ask if the weight on your side is substantial, compared with theirs. But only some sources get onto the scale. The Code does, and so do regulations, cases, and rulings. [no] A journal article doesn't. [no2] Neither does a treatise, [no3] or Ben's own opinion. They can explain the law, but they aren't the law. In video 2.6, we'll put all of those sources in order.
 
 ## Two people on one ladder (preparer)
 
@@ -118,7 +118,7 @@ Ava isn't the only one at risk here. Ben prepares the return for her, and there'
 # Four positions: which ones are safe from the penalty?
 [left 58]
 table The chance to win | Form 8275? | Safe?
-- @a 45% | No | @a2! Yes
+- @a 50% | No | @a2! Yes
 - @b 25% | No | @b2! No
 - @c 25% | Yes | @c2! Yes
 - @d 10% | Yes | @d2! No
@@ -126,7 +126,7 @@ table The chance to win | Form 8275? | Safe?
 countdown
 ```
 
-Your turn. Here are four positions, and none of them is a tax shelter. [a] One has a 45% chance, with no disclosure. [b] One has 25%, with no disclosure. [c] The same 25%, but on Form 8275. [d] And one has 10%, on Form 8275. If each of them loses, which ones stay out of the penalty? [stop] Stop the video here, and work it out. [pause 8] [a2] 45% is over the line for substantial authority, so it's safe, and nobody had to say a word. [b2] 25% isn't safe without disclosure. [c2] With disclosure, it is. That's Ava. [d2] And 10% isn't a reasonable basis, so the form doesn't help.
+Your turn. Here are four positions, and none of them is a tax shelter. [a] One has a 50% chance, with no disclosure. [b] One has 25%, with no disclosure. [c] The same 25%, but on Form 8275. [d] And one has 10%, on Form 8275. If each of them loses, which ones stay out of the penalty? [stop] Stop the video here, and work it out. [pause 8] [a2] One in two is over the line for substantial authority, so it's safe, and nobody had to say a word. [b2] 25% isn't safe without disclosure. [c2] With disclosure, it is. That's Ava. [d2] And one in ten isn't a reasonable basis, so the form doesn't help.
 
 ## All of it on one screen (recap)
 

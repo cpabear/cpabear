@@ -118,14 +118,14 @@ svg h=660
 <text data-at="g1" data-fx="fade" x="421" y="60" text-anchor="middle" font-weight="500">Report on Internal Control Over Financial</text>
 <text data-at="g1" data-fx="fade" x="421" y="102" text-anchor="middle" font-weight="500">Reporting and on Compliance and Other Matters...</text>
 <path class="gr" d="M40 172H802" />
-<rect data-at="g4+0.3" data-fx="sweep" x="35.5" y="262.8" width="642.1" height="13.1" fill="var(--marker)" />
+<rect data-at="g4+0.3" data-fx="sweep" x="35.5" y="262.8" width="631.7" height="13.1" fill="var(--marker)" />
 <text data-at="g4" data-fx="fade" x="40" y="232">... we considered Bear City's internal control...</text>
 <text data-at="g4" data-fx="fade" x="40" y="274">Accordingly, we do not express an opinion on the</text>
 <text data-at="g4" data-fx="fade" x="40" y="316">effectiveness of Bear City's internal control.</text>
-<rect data-at="g2+0.3" data-fx="sweep" x="396.8" y="430.8" width="330.7" height="13.1" fill="var(--marker)" />
+<rect data-at="g2+0.3" data-fx="sweep" x="390.4" y="430.8" width="326.6" height="13.1" fill="var(--marker)" />
 <text data-at="g2" data-fx="fade" x="40" y="400">We identified a deficiency in internal control...</text>
 <text data-at="g2" data-fx="fade" x="40" y="442">that we consider to be a significant deficiency.</text>
-<rect data-at="g5+0.3" data-fx="sweep" x="382.6" y="514.8" width="382" height="13.1" fill="var(--marker)" /><rect data-at="g5+0.3" data-fx="sweep" x="35.5" y="556.8" width="243.5" height="13.1" fill="var(--marker)" />
+<rect data-at="g5+0.3" data-fx="sweep" x="376.3" y="514.8" width="375.8" height="13.1" fill="var(--marker)" /><rect data-at="g5+0.3" data-fx="sweep" x="35.5" y="556.8" width="243.5" height="13.1" fill="var(--marker)" />
 <text data-at="g5" data-fx="fade" x="40" y="526">The results of our tests disclosed no instances of</text>
 <text data-at="g5" data-fx="fade" x="40" y="568">noncompliance or other matters that are required</text>
 <text data-at="g5" data-fx="fade" x="40" y="610">to be reported...</text>

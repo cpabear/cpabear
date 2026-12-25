@@ -8,7 +8,7 @@ A series of 98 videos for the AUD section, about 14.9 hours in total. The averag
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
-The questions have short stems: a median of 47 words and at most 66, counting any table. 89 of the 91 are 60 words or fewer. The other two are 13.3 (66 words), where no shorter question asks which opinion to give for a case like the ones in the video, and 9.4 (62 words, most of them numbers in a table), where no shorter question has the viewer select the sample.
+The questions have short stems: a median of 47 words and at most 66, counting any table. 90 of the 91 are 60 words or fewer. The other is 13.3 (66 words), where no shorter question asks which opinion to give for a case like the ones in the video.
 
 ## Units
 
@@ -50,7 +50,7 @@ Six topics leave the book's order, each so that a viewer meets the idea it rests
 | III. Performing further procedures and obtaining evidence | 36% | 30-40% | 35% |
 | IV. Forming conclusions and reporting | 16% | 10-20% | 15% |
 
-Videos 0.1 and 1.3 (assertions, which every area uses) are left out of that split. Every content group and topic in the AUD blueprint has at least one video, checked against the 2026 blueprint in `content/`. The book's AUD introduction says that for 2027 four tasks in Area III are reworded and that QC 1000, SAS 149, and SSARS 27 become eligible. 3.7, 8.7, and 15.1 teach them as the chapters do.
+Videos 0.1 and 1.3 (assertions, which every area uses) are left out of that split. Every content group and topic in the AUD blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`. The book's AUD introduction says that for 2027 four tasks in Area III are reworded and that QC 1000, SAS 149, and SSARS 27 become eligible. 3.7, 8.7, and 15.1 teach them as the chapters do.
 
 ## Make these five first
 
@@ -202,7 +202,7 @@ Real cases:
 | 9.1 | Sampling: four ways a sample can mislead you | Lesson | 9 | Two by two grid of what the sample says and what is true, for controls and for balances | [AUD-00611](https://cpabear.com/ref/MCQ-AUD-00611) | TBS-AUD-00077 | [Audit Sampling Concepts](https://cpabear.com/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks) |
 | 9.2 | Attribute sampling 1: how many items to test | Worked problem | 9 | Sample size table read by row and column, then a bar that grows and shrinks with each factor | [AUD-00626](https://cpabear.com/ref/MCQ-AUD-00626) |  | [Sampling for Tests of Controls](https://cpabear.com/aud/audit-sampling/sampling-for-tests-of-controls#determining-the-sample-size) |
 | 9.3 | Attribute sampling 2: did the control pass? | Worked problem | 9 | Deviation rate and its allowance stacked in a bar against the tolerable rate, for one deviation and then two | [AUD-00620](https://cpabear.com/ref/MCQ-AUD-00620) | TBS-AUD-00024 | [Sampling for Tests of Controls](https://cpabear.com/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results) |
-| 9.4 | Monetary unit sampling: every dollar gets a number | Worked problem | 11 | Long bar of invoices with a marker at every interval, then the errors found and projected | [AUD-00642](https://cpabear.com/ref/MCQ-AUD-00642) | TBS-AUD-00025 | [Sampling for Substantive Tests](https://cpabear.com/aud/audit-sampling/sampling-for-substantive-tests#probability-proportional-to-size-pps-sampling) |
+| 9.4 | Monetary unit sampling: every dollar gets a number | Worked problem | 11 | Long bar of invoices with a marker at every interval, then the errors found and projected | [AUD-00645](https://cpabear.com/ref/MCQ-AUD-00645) | TBS-AUD-00025 | [Sampling for Substantive Tests](https://cpabear.com/aud/audit-sampling/sampling-for-substantive-tests#probability-proportional-to-size-pps-sampling) |
 | 9.5 | Ratio, difference, and mean: project the error three ways | Worked problem | 9 | One sample projected three ways in a table, with a chart of the strata | [AUD-00647](https://cpabear.com/ref/MCQ-AUD-00647) | TBS-AUD-00038 | [Sampling for Substantive Tests](https://cpabear.com/aud/audit-sampling/sampling-for-substantive-tests#mean-per-unit-estimation) |
 
 ### 10. Cash, investments, revenue, and inventory
@@ -271,7 +271,7 @@ Real case for 13.2: Not a scandal, but the real report to mark up: the auditor's
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
-| 15.1 | Preparation and compilation: no assurance, two reports or none | Worked problem | 8 | Two pages side by side, the legend on one and the report on the other, marked up | [AUD-01152](https://cpabear.com/ref/MCQ-AUD-01152) | TBS-AUD-00045 | [Accounting and Review Services](https://cpabear.com/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70) |
+| 15.1 | Preparation and compilation: no assurance, a report or none | Worked problem | 8 | Two pages side by side, the legend on one and the report on the other, marked up | [AUD-01152](https://cpabear.com/ref/MCQ-AUD-01152) | TBS-AUD-00045 | [Accounting and Review Services](https://cpabear.com/aud/attestation-and-review-engagements/accounting-and-review-services#preparation-engagements-ar-c-70) |
 | 15.2 | The review report: not aware of any changes | Worked problem | 9 | Review report marked up beside the audit report, with the words that differ | [AUD-01161](https://cpabear.com/ref/MCQ-AUD-01161) | TBS-AUD-00044 | [Accounting and Review Services](https://cpabear.com/aud/attestation-and-review-engagements/accounting-and-review-services#review-engagements-ar-c-90), [Sample Accountant's Reports](https://cpabear.com/aud/attestation-and-review-engagements/sample-accountant-reports#review-report) |
 | 15.3 | Attestation: examine it or review it | Lesson | 8 | Three building blocks, subject matter, criteria, and assertion, that become a report | [AUD-01136](https://cpabear.com/ref/MCQ-AUD-01136) | TBS-AUD-00049 | [Attestation Engagements](https://cpabear.com/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions), [Sample Accountant's Reports](https://cpabear.com/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report) |
 | 15.4 | Agreed-upon procedures: findings, no conclusion | Worked problem | 8 | Report with bad findings struck out and rewritten as facts | [AUD-01857](https://cpabear.com/ref/MCQ-AUD-01857) | TBS-AUD-00060 | [Attestation Engagements](https://cpabear.com/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements), [Sample Accountant's Reports](https://cpabear.com/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report) |

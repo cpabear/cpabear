@@ -165,6 +165,7 @@ journal Each month
 - @each Dr Cash | 75
 - @earned Cr Service revenue | 45
 - @paydown Cr Contract asset | 30
+[full]
 small @cogs On day one, the phone's cost also moves to cost of goods sold
 --- @run
 # The contract asset runs down to zero

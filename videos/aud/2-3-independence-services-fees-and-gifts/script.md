@@ -127,7 +127,7 @@ table Ben said | Maya's answer
 - @r1 Keep our books | @r1b Yes, if Panda makes the decisions
 - @r2 Sign our checks | @r2b No
 - @r3 Value our new brand | @r3b No: material, with a lot of judgment
-- @r4 The bill will have to wait | @r4b Not past the report
+- @r4 The bill will have to wait | @r4b Deal with it before the report
 - @r5 A bicycle for Eli | @r5b No, but dinner is fine
 - @r6 We're going to sue you | @r6b Then we can't be your auditor
 ```

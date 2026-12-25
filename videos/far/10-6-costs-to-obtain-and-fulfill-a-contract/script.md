@@ -81,7 +81,7 @@ chart h=600 x=0..6 y=0..120000:40000 $ xt="0 Signed, 1 Year 1, 2 Year 2, 3 Year 
 - @e2 area gray 0,0 0,96000 6,0
 - @e0 line dark 0,96000 6,0 dur=2.4 at=0.12,104000 ;; $96,000
 - @e1 dot green 1,80000 at=1.12,88000 ;; $80,000 left after Year 1
-- @e2 dot dark 6,0 at=4.6,40000 ;; $16,000 less each year
+- @e2 dot dark 6,0 at=4.35,50000 ;; $16,000 less each year
 ```
 
 So Bear has two assets, $96,000 in all. Now they have to turn into expense, in step with the service. The question is, over how long? [y0] The contract runs [y3] for three years. But Bear expects the customer to renew [y6] for three more, [ren] and it doesn't pay a commission on renewals. So that one commission is really buying six years of business. That's how long the asset lasts. Stopping at three years is the mistake that the exam wants you to make. [m1] $36,000 over six years is $6,000 a year. [m2] The records will still be there after the renewal, too, so the setup is $10,000 a year. [m3] Together, that's $16,000. [book] Here's what it looks like for the commission. [j1] On day one, debit contract acquisition costs, [j2] and credit cash. [j3] Then every year, debit commission expense, [j4] and credit the asset. [e0] Between them, the two assets start at $96,000. [e1] After one year, they're down to $80,000, which is the number from the beginning. [e2] Then it's $16,000 less each year, until there's nothing left.
@@ -97,7 +97,7 @@ buckets
   - @s2a **It has to be an asset** ;; It lasts five years, not one
 ```
 
-There's a shortcut, too. If the asset would last one year or less, you're allowed to expense the cost of winning the contract right away. It's a practical expedient, and it saves a lot of work for small, short contracts. [s1] So a $900 commission on a 12-month contract, with no renewal expected, [s1a] can go straight to expense. But be careful with what you measure. [s2] Take the same contract, where the customer should renew four times, with no commission on the renewals. The contract is still 12 months, but the asset would last for five years, [s2a] so you can't use the shortcut. It's the life of the asset that counts, not the length of the contract.
+There's a shortcut, too. If the asset would last one year or less, you're allowed to expense the cost of winning the contract right away. It's a practical expedient, and it saves a lot of work for small, short contracts. [s1] So a {$900|nine hundred dollar} commission on a 12-month contract, with no renewal expected, [s1a] can go straight to expense. But be careful with what you measure. [s2] Take the same contract, where the customer should renew four times, with no commission on the renewals. The contract is still 12 months, but the asset would last for five years, [s2a] so you can't use the shortcut. It's the life of the asset that counts, not the length of the contract.
 
 ## When the asset is too big (impair)
 
@@ -128,7 +128,7 @@ recap
 - @r1 You paid it only because you won | @r1b Asset
 - @r2 You would have paid it anyway | @r2b Expense
 - @r3 Getting ready for the work | @r3b Asset, if it passes three tests
-- @r4 How long it lasts | @r4b The contract, plus renewals
+- @r4 How long it lasts | @r4b The contract, plus renewals it covers
 - @r5 More than you can recover | @r5b Impairment, for good
 ```
 
@@ -156,7 +156,7 @@ answers
 - @ok $18,000
 ```
 
-[a1] Panda would have paid for the lawyers and the travel even if it had lost, so those are expenses. [a2] The $24,000 commission was paid only because it won, so it's an asset. [a3] The contract is for two years, but Panda expects two more, and it pays nothing on the renewal. [a3b] So the asset lasts four years, at $6,000 a year. [ok] After one year, $18,000 is left. Now the wrong answers. [w1] $0 expenses the commission right away, but you can do that only when the asset would last a year or less. [w2] $6,000 is the expense for the year, and the question asked for the asset. [w3] And $12,000 spreads the commission over the first two years, and forgets about the renewal.
+[a1] Panda would have paid for the lawyers and the travel even if it had lost, so those are expenses. [a2] The {$24,000|twenty-four thousand dollar} commission was paid only because it won, so it's an asset. [a3] The contract is for two years, but Panda expects two more, and it pays nothing on the renewal. [a3b] So the asset lasts four years, at $6,000 a year. [ok] After one year, $18,000 is left. Now the wrong answers. [w1] $0 expenses the commission right away, but you can do that only when the asset would last a year or less. [w2] $6,000 is the expense for the year, and the question asked for the asset. [w3] And $12,000 spreads the commission over the first two years, and forgets about the renewal.
 
 ## Where to go next (outro)
 

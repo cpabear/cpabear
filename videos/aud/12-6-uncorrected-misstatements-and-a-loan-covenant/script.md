@@ -174,7 +174,7 @@ svg h=380
 strip done 3 @fell 1.17
 ```
 
-So here's part 2. [b1] The draft says $4,100,000 of current assets. [c1] Take off the $72,000 of inventory that isn't there, [d1] and you have $4,028,000. [b2] The draft says $3,200,000 of current liabilities. [c2] Add the $231,000 that's missing, for the roof, the warranty, and the note. [d2] That's $3,431,000. [b3] Now divide, [d3] and round to two decimals. It's 1.17. Did you leave out the note, because it had a zero next to it? Then you'd have 1.23. [line] And here's what that means. The draft was a little above the limit. [fell] The corrected ratio is below it, and not by a little.
+So here's part 2. [b1] The draft says $4,100,000 of current assets. [c1] Take off the $72,000 of overpricing in the inventory, [d1] and you have $4,028,000. [b2] The draft says $3,200,000 of current liabilities. [c2] Add the $231,000 that's missing, for the roof, the warranty, and the note. [d2] That's $3,431,000. [b3] Now divide, [d3] and round to two decimals. It's 1.17. Did you leave out the note, because it had a zero next to it? Then you'd have 1.23. [line] And here's what that means. The draft was a little above the limit. [fell] The corrected ratio is below it, and not by a little.
 
 ## The conclusion (conclude)
 

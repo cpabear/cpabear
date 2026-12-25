@@ -42,9 +42,10 @@ Somebody tried this about a hundred years ago. [a] In 1901, a man named Earl sig
 [left 42]
 svg h=470 w=560
 <g transform="translate(-100 -130)">
-<g data-at="t"><path d="M288 560 C300 500 298 440 304 370 L336 370 C342 440 340 500 352 560" fill="none" style="stroke:var(--text);stroke-width:4" /><path d="M190 370 a62 62 0 0 1 -6 -118 a78 78 0 0 1 96 -78 a74 74 0 0 1 104 14 a66 66 0 0 1 72 92 a60 60 0 0 1 -28 90 q-60 26 -118 4 q-64 22 -120 -4 z" style="fill:var(--tint);stroke:var(--text);stroke-width:4" /><path d="M120 562 H640" fill="none" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="f" data-fx="fade"><circle cx="238" cy="262" r="17" style="fill:var(--green)" /><circle cx="316" cy="226" r="17" style="fill:var(--green)" /><circle cx="386" cy="288" r="17" style="fill:var(--green)" /><circle cx="296" cy="322" r="17" style="fill:var(--green)" /></g>
-<g data-at="k" data-fx="fade"><path d="M452 330 C520 350 556 420 564 510" fill="none" style="stroke:var(--quiet);stroke-width:4;stroke-dasharray:4 12;stroke-linecap:round" /><circle cx="566" cy="542" r="17" style="fill:var(--green)" /></g>
+<g data-at="t"><path d="M288 562 C300 500 298 440 304 360 L336 360 C342 440 340 500 352 562 Z M190 370 a62 62 0 0 1 -6 -118 a78 78 0 0 1 96 -78 a74 74 0 0 1 104 14 a66 66 0 0 1 72 92 a60 60 0 0 1 -28 90 q-60 26 -118 4 q-64 22 -120 -4 z" style="fill:var(--building)" /><path d="M120 562 H560" fill="none" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="f" data-fx="fade"><icon name="apple" x="228" y="246" size="48" class="green" /><icon name="apple" x="316" y="200" size="48" class="green" /><icon name="apple" x="392" y="262" size="48" class="green" /><icon name="apple" x="304" y="296" size="48" class="green" /></g>
+<g transform="translate(430 0) rotate(90)"><road y="0" from="396" to="486" data-at="k" /></g>
+<icon name="apple" x="430" y="508" size="48" class="green" data-at="k" />
 </g>
 [right]
 table
@@ -64,10 +65,11 @@ table What Ines does with her Polar stock | Whose income?
 - @a Keeps it, and has the dividends sent to Kit | @a1 Ines's
 - @b Gives Kit the stock, and later dividends come in | @b1 Kit's
 - @c Gives Kit the stock, after a dividend is already hers | @c1 That one is Ines's
+text @kid While Kit is young, the kiddie tax can use her parents' rate
 text @d On the exam: who owned the property ==@d+2 when the income was earned?==
 ```
 
-Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. [c] One trap is the timing. For every dividend, there's a day that decides who gets paid. If Ines still owned the stock on that day, the fruit was hers before the tree changed hands. [c1] So it's still taxed to Ines, even if the check goes to Kit. [d] So when you see something given away, ask who owned the property when the income was earned.
+Is there anything that Ines could do? There is, but it costs her more. Property can be a tree, too. Say that she owns some stock in Polar, and it pays a dividend every year. [a] If she keeps the stock, and tells Polar to send the dividends to Kit, that's the same thing again. [a1] They're taxed to Ines. [b] But if she gives Kit the stock, then she's given away the tree. [b1] The dividends after that belong to Kit, and they're taxed to Kit. And Ines can't get the stock back. It may not save much tax yet, either. [kid] While Kit's young, investment income above a small amount is taxed at her parents' rate. That's called the kiddie tax. [c] One trap is the timing. For every dividend, there's a day that decides who gets paid. If Ines still owned the stock on that day, the fruit was hers before the tree changed hands. [c1] So it's still taxed to Ines, even if the check goes to Kit. [d] So when you see something given away, ask who owned the property when the income was earned.
 
 ## Nine states with their own rule (state)
 

@@ -99,8 +99,8 @@ Now it's July. Honey's file closed back in March, and the PCAOB's inspectors are
 
 ```screen
 # Then the file has to last for years
-timeline 0..8.2
-- @k0 0.1 w=330 March 10, Year 2 ;; Both released
+timeline 0..7.6 pad=170
+- @k0 0 w=330 March 10, Year 2 ;; Both released
 - @k5 5 w=360 March 10, Year 7 ;; Grizzly's ends
 - @k7 7 w=360 March 10, Year 9 ;; Honey's ends
 - @five span gray 0..5 Private: 5 years

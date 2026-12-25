@@ -61,6 +61,8 @@ A **permanent difference** is an item that is counted for book purposes but neve
 
 Under §162(m), a **covered employee** is the chief executive officer, the chief financial officer, the three other highest-paid officers, or anyone who was a covered employee in any year after 2016 (see [C Corporation](./c-corporation.md#compensation)).
 
+Life insurance proceeds on an **employee** are excluded in full only if the employee was told about the policy and consented in writing before it was issued (§101(j)). Without that notice and consent, the corporation excludes only the premiums it paid, and the rest of the proceeds is generally taxable.
+
 The **dividends-received deduction** is also a permanent difference. Because it is a special deduction taken after the line where Schedule M-1 ends, it does not appear in the M-1 reconciliation.
 
 > **Example:** Bear Co. reports \$500,000 of book income after taxes. Its books include \$10,000 of municipal bond interest and \$20,000 of federal income tax expense. On Schedule M-1, Bear Co. subtracts the \$10,000 of tax-exempt interest and adds back the \$20,000 of federal income tax, a net increase of \$10,000, for taxable income of \$510,000 (before any other adjustments).

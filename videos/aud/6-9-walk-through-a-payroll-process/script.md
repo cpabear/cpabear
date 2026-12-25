@@ -52,7 +52,7 @@ Here it is, in our practice exam view. The link is below the video. [exh] There 
 # Read control 1 in both exhibits, then control 2
 flow
 - @d Could it work, if done perfectly? | No > @d2 Not designed effectively
-- @s Did we see it, or only ask? | Only ask > @s2 No conclusion yet
+- @s Did we see it ourselves? | Only asked > @s2 No conclusion yet
 - @w Is that what really happens? | No > @w2 Designed, but not implemented
 - @ok (end) Designed effectively and implemented
 ```
@@ -166,11 +166,11 @@ Control 5 looks great. Every month, an HR analyst compares the names on the payr
 strip 6
 # Codes: the total can't see it
 svg h=430
-<g data-at="tot" data-fx="fade"><text x="0" y="40" font-weight="500">What the books say</text><text x="1680" y="40" class="ax" text-anchor="end">Not to scale: we only know the total</text></g>
+<g data-at="tot" data-fx="fade"><text x="0" y="40" font-weight="500">What the books say: $1,912,000</text><text x="1680" y="40" class="ax" text-anchor="end">Not to scale: we only know the total</text></g>
 <g data-at="tot" data-fx="sweep"><bar x="0" y="64" width="1180" class="gray" lines="80" /><bar x="1190" y="64" width="490" class="dark" lines="33" /></g>
 <g data-at="tot" data-fx="fade"><text x="0" y="184" class="ax">Production, and into inventory</text></g>
 <g data-at="tot" data-fx="fade"><text x="1190" y="184" class="ax">Selling and administrative</text></g>
-<g data-at="mv" data-fx="fade"><text x="0" y="270" font-weight="500">What they should say</text></g>
+<g data-at="mv" data-fx="fade"><text x="0" y="270" font-weight="500">What they should say: still $1,912,000</text></g>
 <g data-at="mv" data-fx="sweep"><bar x="0" y="294" width="1050" class="gray" lines="71" /><bar x="1060" y="294" width="120" class="green" lines="8" /><bar x="1190" y="294" width="490" class="dark" lines="33" /></g>
 <g data-at="mv" data-fx="fade"><text x="1060" y="414">The upholsterer who moved to sales</text></g>
 [left 50]

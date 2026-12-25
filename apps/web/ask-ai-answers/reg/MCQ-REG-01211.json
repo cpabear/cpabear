@@ -3,9 +3,9 @@
   "hash": "9cc5d78d4023",
   "answers": [
     {
-      "id": "MCQ-REG-01211.mcq-explain-choices.v4",
+      "id": "MCQ-REG-01211.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,456. For a general partner, Schedule SE starts from box 14, code A, not box 1, because guaranteed payments for services are self-employment income too.\n\n**$12,717.** This is the draft's deduction, figured from box 1 alone. $180,000 × 92.35% = $166,230, which is below the $184,500 wage base, so the full 15.3% applies: $166,230 × 15.3% = $25,433, and half is $12,717. It misses the $120,000 of guaranteed payments that box 14, code A includes.\n\n**$15,456.** This is the answer. Net earnings are $300,000 × 92.35% = $277,050. The 12.4% Social Security part is capped at $184,500 × 12.4% = $22,878, and the 2.9% Medicare part applies to all of it: $277,050 × 2.9% = $8,034. Self-employment tax is $30,912, and half is $15,456.\n\n**$15,789.** This applies the rates to the full $300,000 instead of 92.35% of it. The Social Security part is the same, because it is capped either way, but the Medicare part becomes $8,700 and the tax $31,578, half of which is $15,789. The 92.35% factor stands in for the deduction an employer gets for its half of payroll tax, and it is never skipped.\n\n**$30,912.** This is the whole self-employment tax, not the deductible part. Only half of self-employment tax is an adjustment to income on Schedule 1, line 15.\n\nTwo amounts on the facts play no part. The $50,000 of distributions reduces Vic's basis and is not income. The 0.9% additional Medicare tax on earnings over $200,000 is figured separately on Form 8959 and is not part of the deduction.",
+      "text": "The answer is $15,456. For a general partner, Schedule SE starts from box 14, code A, not box 1, because guaranteed payments for services are self-employment income too.\n\n**$12,717.** This is the draft's deduction, figured from box 1 alone. $180,000 × 92.35% = $166,230, which is below the $184,500 wage base, so the full 15.3% applies: $166,230 × 15.3% = $25,433, and half is $12,717. It misses the $120,000 of guaranteed payments that box 14, code A includes.\n\n**$15,456.** This is the answer. Net earnings are $300,000 × 92.35% = $277,050. The 12.4% Social Security part is capped at $184,500 × 12.4% = $22,878, and the 2.9% Medicare part applies to all of it: $277,050 × 2.9% = $8,034. Self-employment tax is $30,912, and half is $15,456.\n\n**$15,789.** This applies the rates to the full $300,000 instead of 92.35% of it. The Social Security part is the same, because it is capped either way, but the Medicare part becomes $8,700 and the tax $31,578, half of which is $15,789. The 92.35% factor leaves out the employer's half, as an employee's wages do, and it is never skipped.\n\n**$30,912.** This is the whole self-employment tax, not the deductible part. Only half of self-employment tax is an adjustment to income on Schedule 1, line 15.\n\nTwo amounts on the facts play no part. The $50,000 of distributions reduces Vic's basis and is not income. The 0.9% additional Medicare tax on earnings over $200,000 is figured separately on Form 8959 and is not part of the deduction.",
       "followups": [
         "Why does only the Medicare part grow past the wage base?",
         "How would W-2 wages change the Social Security part?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01211.mcq-explain-choices": 4,
+    "MCQ-REG-01211.mcq-explain-choices": 5,
     "MCQ-REG-01211.mcq-concept": 4,
     "MCQ-REG-01211.mcq-steps": 3
   }

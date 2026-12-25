@@ -29,7 +29,7 @@ stack @two max=100000 If it is a distribution
 note @pay The difference is payroll taxes: 15.3% of wages ;; 12.4% for Social Security, and 2.9% for Medicare
 ```
 
-First, let's see what she isn't saving. Say that Koala has $100,000 left before it pays Ruby. [one] If that's a salary, Koala deducts it, and has nothing left. [a1] She reports $100,000 of wages. [two] If it's a distribution, Koala can't deduct it. So $100,000 of business income passes through to her. [b1] She reports that, whether she takes the cash or not. For income tax, it's the same $100,000. [pay] The difference is payroll taxes. That's Social Security and Medicare, and together they're 15.3%. They're only on wages. Business income from an S corporation isn't wages, and it isn't self-employment income, so it doesn't pay them. That's a big reason why people choose an S corporation. If Ruby just owned the gym herself, she'd pay self-employment tax on the profit.
+First, let's see what she isn't saving. Say that Koala has $100,000 left before it pays Ruby, and leave the payroll taxes out of it for a minute. [one] If that's a salary, Koala deducts it, and has nothing left. [a1] She reports $100,000 of wages. [two] If it's a distribution, Koala can't deduct it. So $100,000 of business income passes through to her. [b1] She reports that, whether she takes the cash or not. For income tax, it's the same $100,000. [pay] The difference is payroll taxes. That's Social Security and Medicare, and together they're 15.3%. They're only on wages. Business income from an S corporation isn't wages, and it isn't self-employment income, so it doesn't pay them. That's a big reason why people choose an S corporation. If Ruby just owned the gym herself, she'd pay self-employment tax on the profit.
 
 ## A fair salary first (fair)
 
@@ -45,7 +45,7 @@ svg h=530
 <g data-at="f3b" data-fx="fade"><bar x="560" y="370" width="1120" class="gray" /><text x="560" y="486" font-weight="500">$100,000 <tspan font-weight="400" fill="var(--quiet)">distribution</tspan></text></g>
 ```
 
-So here's the line. If you work for your own S corporation, it has to pay you reasonable compensation for that work, before you take distributions. [f1] Ruby could take all of it as salary, [f1b] and pay the most. [f2] But let's say that a fair salary for running a gym like this one is $70,000. [f2b] Then she takes $70,000 as wages. [f2c] The other $30,000 is what she earns as the owner, so it can be a distribution. The payroll taxes are $10,710, and nobody has a problem with that. [f3] What she can't do is work all year, and take no salary. [f3b] That's what the IRS watches for.
+So here's the line. If you work for your own S corporation, it has to pay you reasonable compensation for that work, before you take distributions. [f1] Ruby could take all of it as salary, [f1b] and pay the most. [f2] But let's say that a fair salary for running a gym like this one is $70,000. [f2b] Then she takes $70,000 as wages. [f2c] The other $30,000 is what she earns as the owner, so it can be a distribution. It may get the QBI deduction, too, but we'll leave that out of this one. The payroll taxes are $10,710, and nobody has a problem with that. [f3] What she can't do is work all year, and take no salary. [f3b] That's what the IRS watches for.
 
 ## When the IRS changes it (irs)
 
@@ -58,7 +58,7 @@ table Koala's year | As Ruby filed it | After the IRS
 - (hl@i4b+0.5) @i4 Payroll taxes | 0 | @i4b 10,710
 ```
 
-Suppose that she tries it anyway, and the IRS wins. It takes $70,000 of those distributions, and calls it what it was, which is wages. Then a few things change. [i1] Her wages go from zero [i1b] to $70,000. [i2] Koala gets to deduct them, so the business income on her K-1 drops [i2b] to $30,000. [i3] And the distributions drop, too, [i3b] because $70,000 of them weren't distributions. If you add up her income, it's still $100,000. [i4] But now there are payroll taxes to pay, [i4b] on the $70,000. On the exam, don't forget that second row. People move the money to wages, and forget that Koala deducts it.
+Suppose that she tries it anyway, and the IRS wins. It takes $70,000 of those distributions, and calls it what it was, which is wages. Then a few things change. [i1] Her wages go from zero [i1b] to $70,000. [i2] Koala gets to deduct them, so the business income on her K-1 drops [i2b] to $30,000. [i3] And the distributions drop, too, [i3b] because $70,000 of them weren't distributions. If you add up her income, it's still $100,000, before any payroll taxes. [i4] But now they have to be paid, [i4b] on the $70,000. On the exam, don't forget that second row. People move the money to wages, and forget that Koala deducts it.
 
 ## Her health insurance (health)
 
@@ -71,7 +71,7 @@ table Koala pays $12,000 for health insurance | An employee | Ruby
 - @h4 Meals and lodging at work | @h4a Can be tax free | @h4b Taxed
 ```
 
-Now, the benefits. Koala pays $12,000 for each person's health insurance. For an employee who doesn't own any stock, that's tax free. But if you own more than 2% of an S corporation, you're treated like a partner. [h1] So the $12,000 isn't added to the employee's wages, [h1a] but it is added to Ruby's. [h1b] [h2] Then she can deduct it on her own return, as self-employed health insurance, [h2a] [h2b] as long as she isn't eligible for a plan from another employer. In and out, so for income tax it's a wash. The mistake is to do only half of it. [h3] Other benefits work like that, too, but without the deduction. An employee can get group-term life insurance tax free, [h3a] or meals and lodging at work. [h4] [h4a] For Ruby, [h3b] they're taxed. [h4b]
+Now, the benefits. Koala pays $12,000 for each person's health insurance. For an employee who doesn't own any stock, that's tax free. But if you own more than 2% of an S corporation, you're treated like a partner. [h1] So the $12,000 isn't added to the employee's wages, [h1a] but it is added to Ruby's. [h1b] [h2] Then she can deduct it on her own return, as self-employed health insurance, [h2a] [h2b] as long as she isn't eligible for a plan from another employer. In and out, so for income tax it's a wash. The mistake is to do only half of it. [h3] Other benefits work like that, too, but without the deduction. An employee can get group-term life insurance tax free, [h3a] or meals and lodging at work. [h4] [h4a] For Ruby, [h3b] [h4b] they're both taxed.
 
 ## Who counts as an owner? (try)
 

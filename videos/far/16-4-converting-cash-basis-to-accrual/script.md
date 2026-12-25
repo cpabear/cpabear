@@ -23,10 +23,10 @@ Sloth Security puts in alarms and watches over them. Its bookkeeping is simple. 
 
 ```screen
 # Some cash is for last year's work
-stack @c0 max=305 Cash collected in Year 2: $40,000 was for Year 1
+stack @c0 max=305 Cash collected in Year 2: $250,000 ;; $40,000 was for Year 1
 - @c1 gray 40 $40,000
 - @c2 green 210 $210,000
-stack @rv max=305 Revenue earned in Year 2: $55,000 is still owed
+stack @rv max=305 Revenue earned in Year 2: $265,000 ;; $55,000 is still owed
 - (hatch) @e0 40
 - @e1 green 210 $210,000
 - @e2 green 55 $55,000
@@ -101,7 +101,7 @@ tacct @pr Prepaid rent
 - @r3 left (total) Ending | 2,000
 ```
 
-Now the expenses. For wages, the account in the middle is wages payable. [p1] Sloth owed $9,000 when the year began. [p2] It paid $84,000. [p3] And it owed $14,000 at the end. [p4] So the expense was $89,000. That's $5,000 more than it paid, because it fell further behind. [pr] For rent, it's the other way around. Sloth pays that early, so the account is an asset, prepaid rent. [r1] It began with $6,000. [r2] It paid $24,000 more. [r3] And at the end, only $2,000 was left. [r4] So it used up $28,000. Part of this year's rent was paid for last year.
+Now the expenses. For wages, the account in the middle is wages payable. [p1] Sloth owed $9,000 when the year began. [p2] It paid $84,000. [p3] And it owed $14,000 at the end. [p4] So the expense was $89,000. That's $5,000 more than it paid, because it fell further behind. [pr] For rent, it's the other way around. Sloth pays that early, so the account is an asset, prepaid rent. [r1] It began with $6,000. [r2] It paid $24,000 more. [r3] And at the end, only $2,000 was left. [r4] So it used up $28,000. Part of this year's rent had been paid the year before.
 
 ## Cost of goods sold takes two steps (cogs)
 

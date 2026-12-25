@@ -125,13 +125,13 @@ The next day, she calls back. [w1] When they added up the inventory on September
 svg h=656
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="636" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="r1+0.4" data-fx="sweep" x="35.5" y="110.8" width="576.2" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+2.8" data-fx="sweep" x="273.9" y="392.8" width="335.1" height="13.1" fill="var(--marker)" />
+<rect data-at="r1+0.4" data-fx="sweep" x="35.5" y="110.8" width="567.2" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+2.8" data-fx="sweep" x="266.8" y="392.8" width="329.5" height="13.1" fill="var(--marker)" />
 <rect data-at="r3+3.4" data-fx="sweep" x="35.5" y="436.8" width="209.4" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+6.5" data-fx="sweep" x="494.0" y="480.8" width="60.1" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+6.9" data-fx="sweep" x="35.5" y="524.8" width="302.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+1.8" data-fx="sweep" x="460.8" y="234.8" width="158.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+2.2" data-fx="sweep" x="35.5" y="278.8" width="451.6" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+6.5" data-fx="sweep" x="486.2" y="480.8" width="58.1" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+6.9" data-fx="sweep" x="35.5" y="524.8" width="297.5" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+1.8" data-fx="sweep" x="452.3" y="234.8" width="154.2" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+2.2" data-fx="sweep" x="35.5" y="278.8" width="446.1" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="40" y="122" font-weight="500" style="font-size:32px">Independent Auditor's Review Report</text>
 <rect x="40" y="162" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="180" width="520" height="7" rx="3.5" fill="var(--line)" />

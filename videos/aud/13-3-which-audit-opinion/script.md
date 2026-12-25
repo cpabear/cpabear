@@ -86,7 +86,7 @@ svg h=536
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="780" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="far+0.3" data-fx="sweep" x="39.5" y="184.8" width="83.1" height="13.1" fill="var(--marker)" />
-<rect data-at="rev+0.8" data-fx="sweep" x="39.5" y="232.8" width="188.3" height="13.1" fill="var(--marker)" />
+<rect data-at="rev+0.8" data-fx="sweep" x="39.5" y="232.8" width="183.4" height="13.1" fill="var(--marker)" />
 <rect data-at="far+0.5" data-fx="sweep" x="39.5" y="280.8" width="159.7" height="13.1" fill="var(--marker)" />
 <rect data-at="far+0.7" data-fx="sweep" x="39.5" y="328.8" width="153.0" height="13.1" fill="var(--marker)" />
 <rect data-at="far+0.9" data-fx="sweep" x="39.5" y="376.8" width="143.4" height="13.1" fill="var(--marker)" />
@@ -94,7 +94,7 @@ svg h=536
 <rect data-at="far+1.1" data-fx="sweep" x="39.5" y="472.8" width="109.0" height="13.1" fill="var(--marker)" />
 <rect data-at="rev+0.5" data-fx="sweep" x="419.5" y="184.8" width="86.0" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.3" data-fx="sweep" x="419.5" y="232.8" width="192.5" height="13.1" fill="var(--marker)" />
-<rect data-at="far+1.5" data-fx="sweep" x="419.5" y="280.8" width="108.1" height="13.1" fill="var(--marker)" />
+<rect data-at="far+1.5" data-fx="sweep" x="419.5" y="280.8" width="103.3" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.7" data-fx="sweep" x="419.5" y="328.8" width="177.2" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.9" data-fx="sweep" x="419.5" y="376.8" width="181.8" height="13.1" fill="var(--marker)" />
 <text x="44" y="64" font-weight="500">Kodiak Corp.</text><path class="gr" d="M44 92H736" />
@@ -184,7 +184,7 @@ svg h=536
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="780" height="530" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="far+0.3" data-fx="sweep" x="39.5" y="184.8" width="83.1" height="13.1" fill="var(--marker)" />
-<rect data-at="n1+0.5" data-fx="sweep" x="39.5" y="232.8" width="188.3" height="13.1" fill="var(--marker)" />
+<rect data-at="n1+0.5" data-fx="sweep" x="39.5" y="232.8" width="183.4" height="13.1" fill="var(--marker)" />
 <rect data-at="n2+0.5" data-fx="sweep" x="39.5" y="280.8" width="159.7" height="13.1" fill="var(--marker)" />
 <rect data-at="far+0.5" data-fx="sweep" x="39.5" y="328.8" width="153.0" height="13.1" fill="var(--marker)" />
 <rect data-at="far+0.7" data-fx="sweep" x="39.5" y="376.8" width="143.4" height="13.1" fill="var(--marker)" />
@@ -192,7 +192,7 @@ svg h=536
 <rect data-at="far+1.1" data-fx="sweep" x="39.5" y="472.8" width="109.0" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.3" data-fx="sweep" x="419.5" y="184.8" width="86.0" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.5" data-fx="sweep" x="419.5" y="232.8" width="192.5" height="13.1" fill="var(--marker)" />
-<rect data-at="far+1.7" data-fx="sweep" x="419.5" y="280.8" width="108.1" height="13.1" fill="var(--marker)" />
+<rect data-at="far+1.7" data-fx="sweep" x="419.5" y="280.8" width="103.3" height="13.1" fill="var(--marker)" />
 <rect data-at="far+1.9" data-fx="sweep" x="419.5" y="328.8" width="177.2" height="13.1" fill="var(--marker)" />
 <rect data-at="far+2.1" data-fx="sweep" x="419.5" y="376.8" width="181.8" height="13.1" fill="var(--marker)" />
 <text x="44" y="64" font-weight="500">Kodiak Corp.</text><path class="gr" d="M44 92H736" />
@@ -244,7 +244,7 @@ note @why Where the reason goes ;; Nonissuer: the basis section. Issuer: a parag
 svg h=560
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="500" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="d1+0.3" data-fx="sweep" x="35.5" y="216.8" width="422.0" height="13.1" fill="var(--marker)" />
+<rect data-at="d1+0.3" data-fx="sweep" x="35.5" y="216.8" width="410" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <text x="40" y="184" font-weight="500">Disclaimer of Opinion</text>

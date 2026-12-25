@@ -20,7 +20,7 @@ table
 - @c A movie deal | $200,000
 ```
 
-On a Monday morning in October, somebody from Panda Industries drives out to look at its new lodge, and nobody's there. There's no crew, and there are no trucks. The walls are up, and there's no roof. Grizzly Builders has quit. [a] It's going to take $260,000 to finish. [b] Panda will miss the holidays, and lose $30,000 of bookings. [c] And it had a deal with a movie studio, for $200,000, and that's gone, too. How much of this does Grizzly have to pay? [title] In this video, you'll work out the damages one step at a time, and see which losses don't count.
+On a Monday morning in October, somebody from Panda Industries drives out to look at its new lodge, and nobody's there. There's no crew, and there are no trucks. The walls are up, and there's no roof. Grizzly Builders has quit. [a] It's going to take $260,000 to finish. [b] Panda will miss the holidays, and lose $30,000 of profit on its bookings. [c] And it had a deal with a movie studio, for $200,000, and that's gone, too. How much of this does Grizzly have to pay? [title] In this video, you'll work out the damages one step at a time, and see which losses don't count.
 
 ## Where Panda would have been (goal)
 
@@ -46,7 +46,7 @@ table What Panda lost | What Grizzly knew | Counts?
 note @w When do you ask? ;; @w2 On the day that they signed, not the day that Grizzly quit
 ```
 
-What about the things that Panda lost because the lodge was late? Those are consequential damages. You can get them, but only if they were reasonably foreseeable when the contract was made. Let's try both. [b1] Panda lost $30,000 of bookings. [b2] The contract said that the lodge had to be open for the holidays. So does that count? [pause 1] [b3] Yes. Any builder could see that coming. [c1] What about the $200,000 from the movie? [c2] Panda never said a word about it. [c3] So no. It's a real loss, and it's a big one, but Grizzly had no reason to know. [w] And look at when you ask. It's the day that they signed, [w2] because that's when Grizzly decided what kind of risk to take. If Panda had told it about the movie, it might have asked for more money.
+What about the things that Panda lost because the lodge was late? Those are consequential damages. You can get them, but only if they were reasonably foreseeable when the contract was made. Let's try both. [b1] Panda lost $30,000 on its holiday bookings. [b2] The contract said that the lodge had to be open for the holidays. So does that count? [pause 1] [b3] Yes. Any builder could see that coming. [c1] What about the $200,000 from the movie? [c2] Panda never said a word about it. [c3] So no. It's a real loss, and it's a big one, but Grizzly had no reason to know. [w] And look at when you ask. It's the day that they signed, [w2] because that's when Grizzly decided what kind of risk to take. If Panda had told it about the movie, it might have asked for more money.
 
 ## Don't make it worse (mitigate)
 
@@ -75,18 +75,18 @@ table
 - Cub's price to paint the shop | $8,000
 - Cub quits before it starts |
 - Anybody else would charge | $11,000
-- Lost sales that Cub knew about | $2,000
+- Lost profit that Cub knew about | $2,000
 [right]
 countdown
 --- @a0
 # It owes $5,000
 bridge h=440 $
 - @a1 (start) Extra cost | 3,000
-- @a2 Lost sales | +2,000
+- @a2 Lost profit | +2,000
 - @a3 (total) Damages | 5,000
 ```
 
-Try a small one. Cub Painting agrees to paint an ice cream shop for Koala, for $8,000, and it quits before it starts. Anybody else would charge $11,000. Cub knew that the shop would be closed until the painting was done, and Koala loses $2,000 of sales while it finds a new painter as fast as it can. What does Cub owe? [stop] Stop the video, and work it out. [pause 8] [a0] The extra cost is 11 less 8, [a1] so that's $3,000. [a2] The lost sales were foreseeable, because Cub knew about them, and Koala did what it could to keep them down. Add $2,000, [a3] and it's $5,000.
+Try a small one. Cub Painting agrees to paint an ice cream shop for Koala, for $8,000, and it quits before it starts. Anybody else would charge $11,000. Cub knew that the shop would be closed until the painting was done, and Koala loses $2,000 of profit while it finds a new painter as fast as it can. What does Cub owe? [stop] Stop the video, and work it out. [pause 8] [a0] The extra cost is 11 less 8, [a1] so that's $3,000. [a2] The lost profit was foreseeable, because Cub knew that the shop would be closed, and Koala did what it could to keep it down. Add $2,000, [a3] and it's $5,000.
 
 ## What else could a court do? (other)
 
@@ -106,10 +106,10 @@ Sometimes the contract itself says what a breach will cost. [l1] Say that Grizzl
 ```screen
 # A clear no is a breach today
 timeline 0..10 pad=90
-- @d1 1 w=300 August 1 ;; They sign
-- @d2 4.5 w=420 November 10 ;; "We won't be there"
-- @d3 9 w=300 December 15 ;; The band is due
-- @d4 span green 4.5..9 Polar can sue now
+- @d1 0.4 w=300 August 1 ;; They sign
+- @d2 7.1 w=340 November 10 ;; "We won't be there"
+- @d3 9.4 w=300 December 15 ;; The band is due
+- @d4 span green 7.1..9.4 Polar can sue now
 note @n It has to be a clear no ;; @n2 "We might be late" is not enough
 ```
 

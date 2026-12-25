@@ -30,7 +30,7 @@ Kodiak makes lamps, and Panda has a chain of furniture shops. [a1] Kodiak offers
 # Article 2 is only for goods
 table What Panda buys | Which law?
 - @g1 200 lamps | @g1a Article 2
-- @g2 A new shop, or some stock | @g2a! Not Article 2
+- @g2 A new shop, or shares of stock | @g2a! Not Article 2
 - @g3 A crew to rewire its shops | @g3a! Common law
 - @g4 Lamps, and an hour to hang them | @g4a! Article 2
 note @m A merchant deals in that kind of goods ;; @m2 Kodiak and Panda both do, for lamps
@@ -111,11 +111,11 @@ All of that is between merchants. What if one of them isn't? [h1] Panda offers t
 ```screen
 # Panda didn't sign, but it didn't object
 timeline 0..10 pad=90
-- @p1 1 w=400 June 10 ;; 100 lamps, by phone
-- @p2 4 w=360 June 13 ;; Panda gets a letter
-- @p3 7.4 w=340 June 23 ;; The 10 days are up
-- @p4 span gray 4..7.4 Time to object
-- @p5 span green 7.4..10 Panda is bound
+- @p1 0 w=300 June 10 ;; Phone order
+- @p2 1.8 w=260 June 13 ;; Letter arrives
+- @p3 7.8 w=340 June 23 ;; The 10 days are up
+- @p4 span gray 1.8..7.8 Time to object
+- @p5 span green 7.8..10 Panda is bound
 --- @swap
 # SWAP: goods for $500 or more, and no signature
 table
@@ -138,7 +138,7 @@ table | Common law | Goods
 text @c4 New terms get in by themselves only ==@c5 between two merchants==
 ```
 
-So the first question is always the same. Is it goods? [c1] Then a yes that adds something is still a contract. [c2] A merchant's signed promise to hold an offer open is good for up to 3 months, and nobody has to pay for it. [c3] And you can change the deal later in good faith, without giving anything new. [c4] And before you let a new term in, [c5] count the merchants. You need two.
+So the first question is always the same. Is it goods? [c1] Then a yes that adds something is still a contract. [c2] A merchant's signed promise to hold an offer open is good for up to 3 months, and nobody has to pay for it. [c3] And the two sides can change the deal later, in good faith, without anybody giving anything new. [c4] And before you let a new term in, [c5] count the merchants. You need two.
 
 ## Your turn (question)
 

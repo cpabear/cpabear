@@ -59,7 +59,7 @@ timeline 2019..2026 pad=100
 - @hold span green 2019..2026 Cub's holding period
 ```
 
-[deed] Follow the deed, because it sets two numbers. [out] The first one is Hazel's. She used to own land, and now she owns a piece of a partnership. Her basis in that piece starts at $50,000, the same as her basis in the land. [outn] That's called her outside basis. [in] The second one is Cub's. The partnership owns the land now, and it takes over Hazel's basis, so that's $50,000, too. [inn] That's the inside basis. [why] Notice that nobody wrote down $120,000. If they had, the gain would be gone for good. This way, it's still there. [s1] If Hazel sells her interest for what it's worth, she has a gain of $70,000. [s2] And if Cub sells the land, the $70,000 is in there, too. One more thing comes with the deed. [buy] Hazel bought the land in 2019, [give] and it goes to Cub in 2024. [hold] But Cub gets her holding period along with her basis, so its time starts in 2019.
+[deed] Follow the deed, because it sets two numbers. [out] The first one is Hazel's. She used to own land, and now she owns a piece of a partnership. Her basis in that piece starts at $50,000, the same as her basis in the land. [outn] That's called her outside basis. [in] The second one is Cub's. The partnership owns the land now, and it takes over Hazel's basis, so that's $50,000, too. [inn] That's the inside basis. [why] Notice that nobody wrote down $120,000. If they had, the gain would be gone for good. This way, it's still there. [s1] If Hazel sells her interest for what it's worth, she has a gain of $70,000. [s2] And if Cub sells the land, the $70,000 is in there, too, and the tax on it is still Hazel's. One more thing comes with the deed. [buy] Hazel bought the land in 2019, [give] and it goes to Cub in 2024. [hold] But Cub gets her holding period along with her basis, so its time starts in 2019.
 
 ## Now the land has a mortgage (debt)
 
@@ -130,20 +130,20 @@ table | After the contribution
 - @ld Cub's basis in the land | $50,000
 ```
 
-So is a contribution ever taxed? It can be. Say that Hazel had borrowed [big] $110,000 against that land. Half of it stays hers, and the other half, $55,000, moves to Felix. That's $55,000 of cash, as far as the tax law is concerned. [u] The first $50,000 of it uses up her basis. And basis can't go below zero. [g] So the last $5,000 is a gain, and she pays tax on it now. [z] Her outside basis is zero, [gn] with a gain of $5,000. [ld] Cub still takes the land at $50,000. So don't compare the whole mortgage with her basis. Compare only the part that she really got rid of.
+So is a contribution ever taxed? It can be. Say that Hazel had borrowed [big] $110,000 against that land, and they still share Cub's debt evenly. Half of it stays hers, and the other half, $55,000, moves to Felix. That's $55,000 of cash, as far as the tax law is concerned. [u] The first $50,000 of it uses up her basis. And basis can't go below zero. [g] So the last $5,000 is a gain, and she pays tax on it now. [z] Her outside basis is zero, [gn] with a gain of $5,000. [ld] Cub still takes the land at $50,000. So don't compare the whole mortgage with her basis. Compare only the part that she really got rid of.
 
 ## Work is not property (services)
 
 ```screen
-# Milo brings no land and no cash
+# A capital interest for work is income
 table | Puts in | Gets | Income today
 - @ha Hazel | Land | 45% | None
 - @fe Felix | Cash | 45% | None
 - @mi Milo | His work | @mg 10%, worth $16,000 | ==@tax $16,000==
-note @pr If he gets only a share of future profits ;; It generally isn't taxed when he gets it
+note @pr If it's only a profits interest ;; A share of future profits generally isn't taxed when he gets it
 ```
 
-Here's another way to owe tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now say that they bring in Milo, too. He doesn't have land or cash. He's putting in his work, and for that, [mg] he gets 10% of everything in Cub, worth $16,000, and it's fully vested. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, it generally isn't taxed when he gets it.
+Here's another way to owe tax on the first day. Go back to the smaller mortgage. [ha] Hazel puts in land, [fe] and Felix puts in cash. [mi] Now say that they bring in Milo, too. He doesn't have land or cash. He's putting in his work, and for that, [mg] he gets 10% of everything in Cub, worth $16,000, and it's fully vested. That's called a capital interest. The rule we've been using is for property, and work isn't property. He's being paid. [tax] So he has $16,000 of ordinary income, just as if Cub had written him a check. [pr] Read the facts, though. If all he gets is a share of future profits, that's a profits interest, and it generally isn't taxed when he gets it.
 
 ## The whole thing on one screen (recap)
 
@@ -155,10 +155,10 @@ recap
 - @r3 Her outside basis starts with | @r3b Cash, plus basis in the property
 - @r4 Her debt that it takes over | @r4b Subtract all of it
 - @r5 Everything that it owes now | @r5b Add her share
-- @r6 An interest for work | @r6b Ordinary income
+- @r6 A capital interest for work | @r6b Ordinary income
 ```
 
-Here's all of it. [r1] Put in cash or property for an interest, [r1b] and there's generally no gain or loss. [r2] The partnership takes [r2b] the partner's basis in the property, and her holding period. [r3] Her own outside basis starts with [r3b] her cash, and her basis in the property. Never the value. [r4] If the partnership takes over her debt, [r4b] subtract all of it. [r5] Then look at everything that the partnership owes, once she's in, [r5b] and add her share. [r6] And an interest in exchange for work [r6b] is ordinary income.
+Here's all of it. [r1] Put in cash or property for an interest, [r1b] and there's generally no gain or loss. [r2] The partnership takes [r2b] the partner's basis in the property, and her holding period. [r3] Her own outside basis starts with [r3b] her cash, and her basis in the property. Never the value. [r4] If the partnership takes over her debt, [r4b] subtract all of it. [r5] Then look at everything that the partnership owes, once she's in, [r5b] and add her share. [r6] And a capital interest in exchange for work [r6b] is ordinary income.
 
 ## Your turn (question)
 

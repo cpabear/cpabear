@@ -119,7 +119,7 @@ table Schedule SE | Rate | Tax
 small @min No tax if the earnings are under $400
 ```
 
-When Willa had a job, she paid half of the Social Security and Medicare tax, and her boss paid the other half. Now she's the worker and the boss, so she pays both. But a boss gets to deduct that half. So, to be fair, [k] she takes 92.35% of the profit, [o] and the rest isn't taxed. If you skip that step, there's a wrong answer waiting for you. [s1] Social Security is 12.4%, but only up to a limit, and for 2026, it's $184,500. She's far below that. [s2] Medicare is 2.9%, and it never stops. [s3] Together, that's 15.3%, and it comes to $11,304. There's your number from the start. [min] And if those earnings were under $400, she wouldn't owe any of it.
+When Willa had a job, she paid half of the Social Security and Medicare tax, and her boss paid the other half. Now she's the worker and the boss, so she pays both. But a worker doesn't pay this tax on the boss's half. So, to be fair, [k] she takes 92.35% of the profit, [o] and the rest isn't taxed. If you skip that step, there's a wrong answer waiting for you. [s1] Social Security is 12.4%, but only up to a limit, and for 2026, it's $184,500. She's far below that. [s2] Medicare is 2.9%, and it never stops. [s3] Together, that's 15.3%, and it comes to $11,304. There's your number from the start. [min] And if those earnings were under $400, she wouldn't owe any of it.
 
 ## Half of it comes off (half)
 

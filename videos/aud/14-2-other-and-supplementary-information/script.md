@@ -27,7 +27,7 @@ This is the annual report of Grizzly Industries. [a] On page 3, the CEO writes t
 stack max=60 The annual report, page by page
 - @p1 gray 30 30 pages ;; Letter, highlights, discussion
 - @p2 green 18 18 pages ;; Statements and notes
-- @p3 gray 12 12 pages ;; Sales and costs by division
+- @p3 gray 12 12 pages ;; Split by division
 text @who But a reader sees ==@who+0.8 one book==, with our name in it.
 ```
 
@@ -53,7 +53,7 @@ svg h=440
 <g style="font-family:'Source Serif 4',serif;font-size:32px"><rect x="0" y="0" width="1680" height="424" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <path d="M840 0V424" stroke="var(--line)" stroke-width="3" />
 <rect data-at="r1+0.4" data-fx="sweep" x="51.5" y="117.4" width="327.9" height="14.7" fill="var(--marker)" />
-<rect data-at="r2+0.4" data-fx="sweep" x="51.5" y="227.4" width="333.8" height="14.7" fill="var(--marker)" />
+<rect data-at="r2+0.4" data-fx="sweep" x="51.5" y="227.4" width="327" height="14.7" fill="var(--marker)" />
 <rect data-at="r1+1" data-fx="sweep" x="891.5" y="167.4" width="95.5" height="14.7" fill="var(--marker)" />
 <rect data-at="r1+1.2" data-fx="sweep" x="1379.2" y="167.4" width="95.3" height="14.7" fill="var(--marker)" />
 <rect data-at="r1+1.4" data-fx="sweep" x="1533.2" y="167.4" width="95.3" height="14.7" fill="var(--marker)" />

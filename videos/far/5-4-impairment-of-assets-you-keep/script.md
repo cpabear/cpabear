@@ -112,10 +112,10 @@ table | Before | After
 - @d1 Book value | $800,000 | @d2 $500,000
 - @d1 Years left | 4 | @d2 4
 - @d1 (total) A year | $200,000 | @d2 $125,000
-small @d1 Straight-line, no salvage value
+small @d1 Straight-line, no salvage value. The chart is in thousands.
 [right]
 chart h=380 x=0..4 y=0..600:200 $ xt="0 Year 3, 2 Year 5, 4 Year 7"
-- @line line dark 0,500 1,375 2,250 3,125 4,0 at=0.1,90 ;; Book value, in thousands
+- @line line dark 0,500 1,375 2,250 3,125 4,0 at=0.45,110 ;; Book value
 - @up dot green 1,550 at=1.15,530 ;; Fair value, a year later
 [full]
 text @never The coaster recovers? **Do nothing.** The loss is never reversed.

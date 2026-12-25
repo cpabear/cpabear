@@ -16,12 +16,12 @@ doc Bear Co. ;; What customers owe that Bear won't collect
 text @q "Let's put more, just to be safe."
 ```
 
-Bear Co. sells kayaks to shops, and some of those shops won't pay. [best] Bear's best estimate of what it won't collect is $40,000. But its controller says, [q] let's put more, just to be safe, [safe] and records $60,000. It sounds careful. It even sounds honest. So why does it make Bear's statements worse? [title] In this video, you'll learn what makes financial information useful, and you'll see why padding a number makes it less so.
+Bear Co. sells kayaks to shops, and some of those shops won't pay. [best] Bear's best estimate of what it won't collect is $40,000. But its controller says, [q] let's put more, just to be safe, [safe] and wants to record $60,000. It sounds careful. It even sounds honest. So why would it make Bear's statements worse? [title] In this video, you'll learn what makes financial information useful, and you'll see why padding a number makes it less so.
 
 ## The ideas behind the rules (what)
 
 ```screen
-# The framework comes before the rules
+# The framework guides the rules
 table left | The Codification | The conceptual framework
 - @r1 What it holds | The rules | The ideas behind the rules
 - @r2 Who uses it | Companies | The FASB, to write the rules
