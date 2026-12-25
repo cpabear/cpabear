@@ -62,7 +62,7 @@ svg h=700
 <road y="590" from="182" to="1498" around="840" data-at="r2" />
 <g data-at="r2+0.4" data-fx="left"><icon name="truck" x="840" y="542" size="98" /></g>
 <g data-at="r2+0.4"><text x="840" y="686" text-anchor="middle" style="font-size:36px;fill:var(--quiet)">$20,000 of poles</text></g>
-<arrow x="908" y="466" width="620" height="64" class="green" data-at="m2!" size="34" text="Title passes here" date="January 3" />
+<arrow x="908" y="466" width="620" height="64" class="green" data-at="m2!" size="34" text="Title passes here" date="January 3" tip="plain" />
 <path d="M1525 498V630" pathLength="1000" data-at="m2!+1.0" data-fx="draw" data-d="0.5" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
 <g data-at="y2" data-hide=""><text x="1680" y="410" text-anchor="end" font-weight="500">The supplier's: leave it out</text></g>
 ```
@@ -88,7 +88,7 @@ svg h=236
 <g data-at="short+0.4"><text x="840" y="222" text-anchor="middle" style="font-size:36px;fill:var(--quiet)">December 31</text></g>
 <arrow x="152" y="2" width="420" height="64" class="green" data-at="sp!" size="34" text="FOB shipping point" />
 <path d="M155 2V166" pathLength="1000" data-at="sp!" data-fx="draw" data-d="0.6" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
-<arrow x="1108" y="2" width="420" height="64" class="green" data-at="de!" size="34" text="FOB destination" />
+<arrow x="1108" y="2" width="420" height="64" class="green" data-at="de!" size="34" text="FOB destination" tip="plain" />
 <path d="M1525 34V166" pathLength="1000" data-at="de!+1.0" data-fx="draw" data-d="0.5" style="stroke-dasharray:1000;stroke:var(--green);stroke-width:6;fill:none" />
 table Terms | Whose is it on the road?
 - @sp FOB shipping point | **The buyer's**

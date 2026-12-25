@@ -15,9 +15,9 @@ image duplex-sink 4:3 ;; A brown bear lying under a kitchen sink with a wrench, 
 table June in 2026 | Amount
 - @h Her hours of work | 700
 - @l The duplex lost | $18,000
-- @a Counts, on $90,000 | $18,000
-- @b Counts, on $130,000 | $10,000
-- @c Counts, on $160,000 | $0
+- @a With $90,000 of income | $18,000
+- @b With $130,000 of income | $10,000
+- @c With $160,000 of income | $0
 ```
 
 June teaches at a college, and she owns a duplex that she rents out. In 2026, [h] she spent 700 hours on it. She fixed the sinks, showed the apartments, and even painted the porch. And the duplex [l] still lost $18,000. So how much of that can come off her salary? It depends on something that has nothing to do with the duplex. [a] If her income is $90,000, all of it. [b] At $130,000, $10,000. [c] And at $160,000, nothing at all. The tax law calls her loss passive, after 700 hours of work. [title] In this video, you'll see what passive means, why a rental is almost always passive, and how a special allowance lets some of the loss through. Then you'll see what happens to the rest.

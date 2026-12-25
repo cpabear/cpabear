@@ -18,7 +18,7 @@ table In 2026 | Dara
 - (total) @c Comes off her salary | $0
 ```
 
-Dara is a nurse, [a] and she makes $150,000. She's also a partner in a small brewery. It had a terrible first year, and her K-1 for 2026 says that [b] her share of the loss is $90,000. She thinks that she'll pay tax on only $60,000. [c] But not one dollar of that loss will come off her salary. It isn't gone, either. It's stopped, in three different places. [title] In this video, you'll see the four hurdles that every loss like this has to get over. We'll follow Dara's $90,000 over each one, and see what gets left behind.
+Dara is a nurse, [a] and she makes $150,000. She's also a partner in a small brewery. It had a terrible first year, and her K-1 for 2026 says that [b] her share of the loss is $90,000. She thinks that she'll pay tax on only $60,000. [c] But not one dollar of that loss will come off her salary. It isn't gone, either. Most of it gets stopped, in three different places. [title] In this video, you'll see the four hurdles that every loss like this has to get over. We'll follow Dara's $90,000 over each one, and see what gets left behind.
 
 ## Hurdle one: basis (basis)
 

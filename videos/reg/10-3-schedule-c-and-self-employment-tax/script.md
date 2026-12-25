@@ -51,7 +51,7 @@ columns h=400 lines=2 max=100
 - @m4 gray Tickets // and golf | 0%
 ```
 
-Start with what she spent. An expense has to be ordinary and necessary for the business. [a] The advertising and the supplies are easy. [a1] They count in full. [w] So do wages, [w1] as long as they're reasonable. [l] She took clients to lunch, and that's a business meal, [l1] so she gets half. [t] She gave a client concert tickets. That's entertainment, [t1] and she gets nothing. [p] And at one wedding, she got a parking ticket. She was working at the time, [p1] but you can't deduct a fine that you pay to a government. [meals] The exam likes to mix up the meals, so look at them side by side. [m1] A meal with a client, or on a business trip, is 50%. [m2] A holiday party for all of the employees is 100%. [m3] Lunches that you give your employees at the office, for your own convenience, are zero, starting in 2026. [m4] And entertainment is always zero.
+Start with what she spent. An expense has to be ordinary and necessary for the business. [a] The advertising and the supplies are easy. [a1] They count in full. [w] So do wages, [w1] as long as they're reasonable. [l] She took clients to lunch, and that's a business meal, [l1] so she gets half. [t] She gave a client concert tickets. That's entertainment, [t1] and she gets nothing. [p] And at one wedding, she got a parking ticket. She was working at the time, [p1] but you can't deduct a fine that you pay to a government. [meals] The exam likes to mix up the meals. [m1] A meal with a client, or on a business trip, is 50%. [m2] A holiday party for all of the employees is 100%. [m3] Lunches that you give your employees at the office, for your own convenience, are zero, starting in 2026. [m4] And entertainment is always zero.
 
 ## Her own bills (own)
 
@@ -68,7 +68,7 @@ Now for the ones that fool people. Willa paid these from the business account, t
 ## The room at home (home)
 
 ```screen
-# Only 300 square feet can count
+# Two ways to deduct a home office
 [left 34]
 svg h=470
 <g data-at="house" data-fx="fade"><rect x="0" y="0" width="500" height="330" fill="var(--building)" /></g>
@@ -103,7 +103,7 @@ doc Schedule SE ;; Willa, 2026
 - @go+0.6 Tax rate | 15.3%
 ```
 
-So fill it in. [g] Clients paid her $112,000 this year. That's all income, even if nobody sends her a form. [e1] Take off the advertising and the supplies. [e3] The wages. [e4] Half of the lunches. [e5] And $1,500 for the office. What isn't here matters just as much. There are no tickets, no fine, and nothing that was really Willa's own bill. [np] That leaves a net profit of $80,000. [go] And that number goes straight to Schedule SE.
+So fill it in. [g] Clients paid her $112,000 this year. That's all income, even if nobody sends her a form. [e1] Take off the advertising and the supplies. [e3] The wages. [e4] Half of the lunches. [e5] And $1,500 for the office. There are no tickets here, no fine, and none of Willa's own bills. [np] That leaves a net profit of $80,000. [go] And that number goes straight to Schedule SE.
 
 ## Schedule SE (se)
 
@@ -133,7 +133,7 @@ table Willa's Form 1040 | Amount
 text @no Neither one lowers the self-employment tax
 ```
 
-Back to her Form 1040. [a] The $80,000 is income there. [b] And now she can deduct half of the self-employment tax, $5,652. It's an adjustment to income, on Schedule 1. She doesn't have to itemize. [c] Her health insurance goes in the same place. [d] If that's all she has, her adjusted gross income is $68,348. [no] But notice which way things go. These two make her income tax lower. They don't go back and change Schedule C, so the self-employment tax stays the same.
+Back to her Form 1040. [a] The $80,000 is income there. [b] And now she can deduct half of the self-employment tax, $5,652. It's an adjustment to income, on Schedule 1. She doesn't have to itemize. [c] Her health insurance goes in the same place. [d] If that's all she has, her adjusted gross income is $68,348. [no] Both of those lower her income tax. Neither one lowers the self-employment tax.
 
 ## What if she kept her job? (job)
 
@@ -161,21 +161,21 @@ table On a joint return | Income tax | SE tax
 - (total) @t Total | $62,000 | @tb $70,000
 ```
 
-One last thing. What if there's more than one business? [p1] [p1b] Say that along with the photography, [p2] Willa runs a print shop, and it loses $10,000. [p2b] She adds up all of her own businesses, so that loss lowers her self-employment tax. [h1] Her husband has a food truck, and it loses $8,000. They file a joint return, so for income tax, [t] all three go together. But self-employment tax goes person by person. [h1b] His loss is his own. [tb] So Willa is taxed on $70,000, times 92.35%. She can't use his loss, and he can't use hers.
+What if there's more than one business? [p1] [p1b] Say that along with the photography, [p2] Willa runs a print shop, and it loses $10,000. [p2b] She adds up all of her own businesses, so that loss lowers her self-employment tax. [h1] Her husband has a food truck, and it loses $8,000. They file a joint return, so for income tax, [t] all three go together. But self-employment tax goes person by person. [h1b] His loss is his own. [tb] So Willa's tax starts from $70,000.
 
 ## From records to tax (recap)
 
 ```screen
 # From her records to the tax
 recap
-- @r1 Keep only business expenses | @r1b Meals: half
+- @r1 Keep only business expenses | @r1b Client meals: half
 - @r2 Send her own bills elsewhere | @r2b Health insurance: Schedule 1
 - @r3 Take 92.35% of the net profit | @r3b Her businesses together
 - @r4 Let wages use the limit first | @r4b Only for the 12.4%
 - @r5 Deduct half of the tax | @r5b Schedule 1
 ```
 
-Here's the whole trip. [r1] On Schedule C, keep only what belongs to the business, [r1b] with half of the meals. [r2] Send the owner's own bills [r2b] where they belong. [r3] Take 92.35% of the net profit, [r3b] for all of that person's businesses together. [r4] If there are wages, they use up the limit first, [r4b] but only for the 12.4% part. [r5] And then deduct half of the tax, [r5b] on Schedule 1.
+Here's the whole trip. [r1] On Schedule C, keep only what belongs to the business, [r1b] with half of the client meals. [r2] Send the owner's own bills [r2b] where they belong. [r3] Take 92.35% of the net profit, [r3b] for all of that person's businesses together. [r4] If there are wages, they use up the limit first, [r4b] but only for the 12.4% part. [r5] And then deduct half of the tax, [r5b] on Schedule 1.
 
 ## Your turn (question)
 

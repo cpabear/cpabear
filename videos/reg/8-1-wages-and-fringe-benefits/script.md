@@ -31,7 +31,7 @@ flow
 - (end) @q4 Taxable ==above the limit==
 ```
 
-Here's how the tax law sees a paycheck. [q1] Anything that you get for your work is income, whether it comes as cash, or as something else. So assume that it's taxable, and then look for a way out. [q2] Is there a rule that excludes this benefit? [n2] If there isn't, all of it's taxable. [q3] If there is, does it have a limit? [n3] If it doesn't, you're done, and none of it's taxable. [q4] And if it does, whatever's above the limit is income. [n1] That's the whole method. The rest is knowing which benefit goes where.
+Here's how the tax law sees a paycheck. [q1] Did you get it for your work? [n1] If you didn't, it isn't pay. But if you did, it's income, whether it comes as cash, or as something else. So assume that it's taxable, and then look for a way out. [q2] Is there a rule that excludes this benefit? [n2] If there isn't, all of it's taxable. [q3] If there is, does it have a limit? [n3] If it doesn't, you're done, and none of it's taxable. [q4] And if it does, whatever's above the limit is income. That's the whole method. The rest is knowing which benefit goes where.
 
 ## Paid in something else (bonus)
 
@@ -79,7 +79,7 @@ table @l1
 eq @box Box 1 so far: | @tot $82,300 + $500 | @sum **= $82,800**
 ```
 
-Then there are the ones with a limit. [care] Koala pays $8,000 for her son's day care. [ex] The rule excludes $7,500, [tx] so the last $500 goes in box 1. That limit went up in 2026. It used to be $5,000, so don't let the old number catch you. Two more work the same way. [l1] Koala can pay up to $5,250 toward her tuition, or her student loans. [l2] And it can pay for a train pass, or for parking, up to a limit for each month. When a question needs one of these, it should tell you the amount. [box] For Maya, it's just the $500 of child care, [tot] [sum] so box 1 is at $82,800.
+Then there are the ones with a limit. [care] Koala pays $8,000 for her son's day care. [ex] The rule excludes $7,500, [tx] so the last $500 goes in box 1. That limit went up in 2026. It used to be $5,000, so don't let the old number catch you. Two more work the same way. [l1] Koala can pay up to $5,250 toward her tuition, or her student loans. [l2] And it can pay for a train pass, or for parking, up to a limit for each month. That last one goes up with inflation, so a question should give it to you. The other two, you should know. [box] For Maya, it's just the $500 of child care, [tot] [sum] so box 1 is at $82,800.
 
 ## A discount (disc)
 
@@ -157,7 +157,7 @@ list plain
 - @n3 $400 off the mixer
 ```
 
-So here's all of it, in one place. [a] Her salary. [b] The stock, at its value on the day that she got it. [c] The money for her bike. [d] The child care above the limit. [e] The part of the discount that went below cost. [f] And the life insurance. [g] That's $83,080, and nobody made a mistake. [no] Look at what isn't in there. [n1] [n2] [n3] Koala paid a lot more than that for Maya, and most of it never reaches her return.
+So here's all of it, in one place. [a] Her salary. [b] The stock, at its value on the day that she got it. [c] The money for her bike. [d] The child care above the limit. [e] The part of the discount that went below cost. [f] And the life insurance. [g] That's $83,080, and nobody made a mistake. [no] Look at what isn't in there. [n1] [n2] [n3] That's almost $20,000 more that Koala gave Maya, and none of it's taxed.
 
 ## The whole method (recap)
 
@@ -175,7 +175,7 @@ Here it is on one screen. [r1] If she's paid in property, [r1b] use its value on
 
 ## Your turn (question)
 
-Now you try one from the book. Lina is a sales director, and part of her bonus comes in bitcoin. She sells it the next year. Decide what counts as pay in 2026, and at what value. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Lina is a sales director, and her bonus comes in bitcoin. She sells it the next year. Decide what counts as pay in 2026, and at what value. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

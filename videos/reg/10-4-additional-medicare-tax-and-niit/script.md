@@ -33,12 +33,12 @@ svg h=640
 <g data-at="wo"><text x="312" y="108">$50,000 over</text><text x="312" y="154" class="ax">For the 0.9% tax</text></g>
 <g data-at="m" data-fx="fade"><column x="760" y="180" width="280" height="360" class="gray" /></g>
 <g data-at="m"><text x="760" y="600">All of their income: $340,000</text></g>
-<g data-at="agi"><text x="1072" y="540" class="ax">Adjusted gross income</text></g>
+<g data-at="agi"><text x="1072" y="540" class="ax">Modified adjusted gross income</text></g>
 <g data-at="mo" data-fx="fade"><column x="760" y="46" width="280" height="126" class="green" /></g>
 <g data-at="mo"><text x="1072" y="82">$90,000 over</text><text x="1072" y="128" class="ax">For the 3.8% tax</text></g>
 ```
 
-Here's the picture to keep in your head. [w] The first bar is their wages, $300,000 together. [l] And here's a line. For a married couple who file together, it's at $250,000. Below the line, nothing happens. [wo] But their wages go $50,000 over it, and that's where the 0.9% tax comes from. [m] The second bar is all of their income, wages and investments. [agi] For most people, that's just adjusted gross income, and theirs is $340,000. [mo] That bar goes $90,000 over the very same line, and that opens the door for the 3.8% tax. So it's two taxes, with one line. But they measure two different things.
+[w] Picture two bars. The first one is their wages, $300,000 together. [l] And here's a line. For a married couple who file together, it's at $250,000. Below the line, nothing happens. [wo] But their wages go $50,000 over it, and that's where the 0.9% tax comes from. [m] The second bar is all of their income, wages and investments. [agi] The law calls it modified adjusted gross income. For most people, that's the same as adjusted gross income, and theirs is $340,000. [mo] That bar goes $90,000 over the very same line, and that opens the door for the 3.8% tax. So there's one line, but two different bars.
 
 ## Where the line is (status)
 
@@ -52,13 +52,13 @@ table | 0.9% on earnings | 3.8% on investments
 small @n Set by the law, and never adjusted for inflation
 ```
 
-You do have to know these lines, because they don't move. [n] Congress wrote the numbers into the law, and inflation doesn't change them. [j] A joint return gets $250,000, [s] and filing separately gets half of that, $125,000. [o] If you're single, or you're the head of a household, it's $200,000. So far, both taxes agree. [q] And then there's one that doesn't match, and the exam loves it. A qualifying surviving spouse is somebody whose husband or wife died in the last two years, and who has a child at home. For the 0.9% tax, [q2] they use $200,000. For the 3.8% tax, [q3] they use $250,000. Remember that one. You'll see it again before we're done.
+You do have to know these lines. [n] They're written into the law, and inflation doesn't change them. [j] A joint return gets $250,000, [s] and filing separately gets half of that, $125,000. [o] If you're single, or you're the head of a household, it's $200,000. So far, both taxes agree. [q] But the last one doesn't match, and the exam loves it. A qualifying surviving spouse is somebody whose husband or wife died in one of the two years before this one, who hasn't remarried, and who keeps up a home for a dependent child. For the 0.9% tax, [q2] they use $200,000. For the 3.8% tax, [q3] they use $250,000.
 
 ## Why no paycheck caught it (wages)
 
 ```screen
 # Each employer sees only its own paycheck
-table 2026 | Wages | Taken out at 0.9%
+table 2026 | Wages | 0.9% tax
 - @c Clara's employer | $170,000 | @c2 $0
 - @j Jonas's employer | 130,000 | @j2 0
 - (total) @t On their return | $300,000 | @t2 ==@t2+0.6 $450==
@@ -69,7 +69,7 @@ cards
 - @o2 It does not pay a share ;; The 0.9% is all yours
 - @o3 Form 8959 settles it ;; You pay more, or get credit
 eq @ex $230,000 of wages: $30,000 × 0.9% | **= $270 taken out**
-text @ex2 On a joint return with no other pay, it all comes back
+text @ex2 On a joint return with no other pay, the tax is $0
 ```
 
 Start with the 0.9%. It's called the additional Medicare tax, and it's on wages and self-employment income. So why did nobody take it out? [c] Because Clara's employer sees $170,000. An employer has to start taking the 0.9% out when it pays you more than $200,000, and she's below that, [c2] so it took out nothing. [j] Jonas's employer sees $130,000, [j2] and it did the same. But the return [t] adds them up. $50,000 over the line, times 0.9%, [t2] is $450. [rule] Three things about this rule show up on the exam. [o1] An employer doesn't look at your marriage. If it pays you $230,000, [ex] it takes out $270. [ex2] And if that's the only paycheck on a joint return, you don't owe the tax at all. [o2] The employer doesn't match this one. [o3] And you settle up on Form 8959, so if too much was taken out, it counts as a payment.
@@ -97,7 +97,7 @@ buckets
   - @y2 Rent and royalties
   - @y3 Capital gains
   - @y4 A business you do not work in
-- @r No, but it raises the total ;; It pushes you over the line
+- @r No ;; But it raises the total
   - @r1 Wages
   - @r2 Your own business
   - @r3 Money from an IRA
@@ -105,7 +105,7 @@ buckets
   - @n1 Municipal bond interest
 ```
 
-Now the 3.8%. This one's the net investment income tax. So first, what's investment income? [y] It's what your money makes for you. [y1] Interest and dividends, [y2] rent and royalties, [y3] and gains on what you sell. [y4] It's also your share of a business that you own but don't work in. [r] The middle group is where people slip. [r1] Wages aren't investment income, [r2] and neither is a business that you do work in. [r3] Money that you take out of an IRA isn't, either. But all of it still goes into your total income, so it can push you over the line. [n] And one thing does neither. [n1] It's interest on municipal bonds. It's tax-exempt, so it stays out of both numbers.
+Now the 3.8%. This one's the net investment income tax. So first, what's investment income? [y] It's what your money makes for you. [y1] Interest and dividends, [y2] rent and royalties, [y3] and gains on what you sell. [y4] It's also income from a business where you don't materially participate. You own it, but you don't really work in it. [r] The middle group is where people slip. [r1] Wages aren't investment income, [r2] and neither is a business that you do work in. [r3] Money that you take out of an IRA isn't, either. But all of it still goes into your total income, so it can push you over the line. [n] And one thing does neither. [n1] Interest on municipal bonds is tax-exempt, so it stays out of both numbers.
 
 ## Take the smaller one (lesser)
 
@@ -118,7 +118,7 @@ eq @c $40,000 × 3.8% | **= $1,520**
 eq @d $1,520 + $450 | **= $1,970**
 ```
 
-So Clara and Jonas have two numbers. [a] Their investment income is $40,000. [b] And their total income is $90,000 over the line. The tax goes on the smaller one. Think about why. It should never tax more than what the investments made, and it should never reach below the line. [c] Here, the smaller one is $40,000. At 3.8%, that's $1,520. [d] Add the $450 from their wages, and there's the $1,970 from April.
+So Clara and Jonas have two numbers. [a] Their investment income is $40,000. [b] And their total income is $90,000 over the line. The tax goes on the smaller one. It should never tax more than what the investments made, and it should never reach below the line. [c] Here, the smaller one is $40,000. At 3.8%, that's $1,520. [d] Add the $450 on their wages, and there's the $1,970 from April.
 
 ## What if he works less? (try)
 
@@ -145,7 +145,7 @@ table | Tax
 - (total) @z2 Both taxes | $380
 ```
 
-Now you try one. The next year, Jonas goes part time. [a] Clara still makes $170,000. [b] He makes $50,000, [c] and the investments still bring in $40,000. [d] That's $260,000 in all. What do they owe for each tax? [stop] Stop the video here, and work it out. [pause 8] [go] Take the wages first. [w] $220,000 is under the line, so the 0.9% tax is zero. Does that mean they're done? No, because the other bar is still over. [x] They have $40,000 of investment income, [y] but they're only $10,000 over the line. This time, that's the smaller one. [z] So the 3.8% tax is $380, [z2] and that's all they owe.
+Now you try one. The next year, Jonas goes part time. [a] Clara still makes $170,000. [b] He makes $50,000, [c] and the investments still bring in $40,000. [d] That's $260,000 in all. What do they owe for each tax? [stop] Stop the video here, and work it out. [pause 8] [go] Take the wages first. [w] $220,000 is under the line, so the 0.9% tax is zero. But they're not done, because the other bar is still over. [x] They have $40,000 of investment income, [y] but they're only $10,000 over the line. This time, that's the smaller one. [z] So the 3.8% tax is $380, [z2] and that's all they owe.
 
 ## When they sell their home (home)
 
@@ -160,7 +160,7 @@ table With their full salaries | Before | After the sale
 - (total) @x Tax at 3.8% | $1,520 | @x2 $6,080
 ```
 
-One more. Go back to the first year, with both full salaries, and say that they also sell their home, for a gain of $620,000. [e] A couple can leave out $500,000 of the gain on their main home. That part isn't income, so it's not in either number. [t] The other $120,000 is taxed, and it goes into both. [i] [i2] So their investment income is $160,000 now, [o] and they're [o2] $210,000 over the line. [x] Take the smaller one, $160,000, [x2] and the tax is $6,080. What about a vacation home? There's nothing to leave out, so all of the gain counts.
+Go back to the first year, with both full salaries, and say that they also sell their home, for a gain of $620,000. [e] A couple can leave out up to $500,000 of the gain on their main home. That part isn't income, so it's not in either number. [t] The other $120,000 is taxed, and it goes into both. [i] [i2] So their investment income is $160,000 now, [o] and they're [o2] $210,000 over the line. [x] Take the smaller one, $160,000, [x2] and the tax is $6,080. What about a vacation home? There's nothing to leave out, so all of the gain counts.
 
 ## Two taxes, side by side (recap)
 
@@ -184,7 +184,7 @@ Here's one from the book. Tess has wages, and she has interest and dividends. Lo
 
 ```screen
 # Tess has two different lines
-[left 56]
+[left 62]
 table Tess | 0.9% | 3.8%
 - @w Wages, or total income | $240,000 | @m $270,000
 - @l Her line | 200,000 | @l2 250,000
@@ -199,7 +199,7 @@ answers
 - @x3 $360; $1,140 ;; $200,000 for both
 ```
 
-Tess is a qualifying surviving spouse, so she has two lines. [w] Her wages are $240,000, [l] and for the 0.9% tax, her line is $200,000. [o] That's $40,000 over, [t] so she owes $360. [m] Her total income is $270,000, [l2] and now her line is $250,000. [o2] That's $20,000 over. [i] [i2] She has $30,000 of investment income, but $20,000 is smaller, [t2] so she owes $760. [ok] It's $360 and $760. [x1] If you got zero for the first one, you used $250,000 for both. [x3] If you got $1,140 for the second one, you used $200,000 for both. [x2] And if you got zero and $1,140, you had the right two lines, but you swapped them.
+Tess is a qualifying surviving spouse, so she has two lines. [w] Her wages are $240,000, [l] and for the 0.9% tax, her line is $200,000. [o] That's $40,000 over, [t] so she owes $360. [m] Her total income is $270,000, [l2] and now her line is $250,000. [o2] That's $20,000 over. [i] [i2] She has $30,000 of investment income, but $20,000 is smaller, [t2] so she owes $760. [ok] It's $360 and $760. [x1] If you got zero and $760, you used $250,000 for both. [x3] If you got $360 and $1,140, you used $200,000 for both. [x2] And zero and $1,140 has the right two lines, but it swaps them.
 
 ## Where to go next (outro)
 

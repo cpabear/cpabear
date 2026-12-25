@@ -81,7 +81,7 @@ bridge h=470 min=0 max=30000 $
 text @t A safe harbor stops the penalty. It does not lower the tax.
 ```
 
-Divide it by four. [a] That's $6,000 in April, [b] $6,000 in June, [c] September, [d] and January. [s] Now she's paid in $24,000, and she's safe. But her tax is still $30,000. [r] So she sends the last $6,000 with her return in April, and there's no penalty on it at all. [t] People mix this up, so be careful. A safe harbor doesn't make the tax any smaller. It just means that nobody can punish her for paying the rest of it later.
+Divide it by four. [a] That's $6,000 in April, [b] $6,000 in June, [c] September, [d] and January. [s] Now she's paid in $24,000, and she's safe. But her tax is still $30,000. [r] So she sends the last $6,000 with her return in April. [t] People mix this up, so be careful. A safe harbor doesn't make the tax any smaller. It just means that there's no penalty for paying the rest of it with her return.
 
 ## Change last year, change the target (try)
 
@@ -112,12 +112,12 @@ Let's change one thing. [a] [b] Both taxes stay the same. [c] But last year, Els
 chart h=430 left=170 x=0..13 y=0..24000:6000 $ xt="3.5 April, 5.5 June, 8.5 September, 12.5 January"
 - @need area gray 3.5,0 3.5,6000 5.5,6000 5.5,12000 8.5,12000 8.5,18000 12.5,18000 12.5,0
 - @need+0.3 line gray at=0.3,20500 0,0 3.5,0 3.5,6000 5.5,6000 5.5,12000 8.5,12000 8.5,18000 12.5,18000 12.5,24000 13,24000 ;; What she had to pay by then
-- @paid line green 0,0 12.5,0 12.5,24000 13,24000
+- @paid line green at=6,2600 0,0 12.5,0 12.5,24000 13,24000 ;; What she paid
 text @rate Each gap has its own penalty
 small @int Like interest: the federal short-term rate plus 3 points, and not deductible
 ```
 
-Now back to that letter. Suppose Elsie forgets about all of this until January, and then she sends the whole $24,000 at once. Is she safe? [need] Here's what she had to have in by each date. It goes up in steps. [paid] And here's what she did. Nothing, nothing, nothing, and then all of it. In the end, she hit the target. [rate] But the penalty looks at each date on its own, and she was behind on the first three. So she pays for each of those gaps, for as long as it was open. [int] It works like interest. The rate is the federal short-term rate, plus 3 points, and she can't deduct it.
+Now back to that letter. Elsie paid nothing until April. But what if she'd remembered in January, and sent the whole $24,000 at once? Would she be safe? [need] Here's what she had to have in by each date. It goes up in steps. [paid] And here's what she paid. Nothing, nothing, nothing, and then all of it. In the end, she'd hit the target. [rate] But the penalty looks at each date on its own, and she'd be behind on the first three. So she'd pay for each of those gaps, for as long as it was open. [int] It works like interest. The rate is the federal short-term rate, plus 3 points, and she can't deduct it.
 
 ## The one thing that goes back in time (withheld)
 

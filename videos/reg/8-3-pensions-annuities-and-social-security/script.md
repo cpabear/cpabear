@@ -80,7 +80,7 @@ bridge h=440 $
 text @f The city bonds count here. ==@f+1 The Roth does not.==
 ```
 
-Now Social Security, and this one has nothing to do with what went in. It depends on how much other income she has. So first, you work out a number called provisional income. [a] Start with everything that's taxed. The pension and the 401(k) are $34,000. [b] The annuity adds $3,000. [c] Then add her tax-exempt interest. Alma owns some city bonds, and they paid her $1,000. It isn't taxed, but it counts here, and the exam loves to hide it in the facts. [d] And add half of her benefits, which is $9,000. [e] That's $47,000. [f] The Roth isn't in there at all.
+Now Social Security, and this one has nothing to do with what went in. It depends on how much other income she has. So first, you work out a number called provisional income. [a] Start with everything that's taxed. The pension and the 401(k) are $34,000. [b] The annuity adds $3,000. [c] Then add her tax-exempt interest. Alma also owns some city bonds, and they paid her $1,000, on top of the $66,000. It isn't taxed, but it counts here, and the exam loves to hide it in the facts. [d] And add half of her benefits, which is $9,000. [e] That's $47,000. [f] The Roth isn't in there at all.
 
 ## Two lines (lines)
 
@@ -111,7 +111,7 @@ stack @w5 max=18000 Alma's Social Security: $18,000
 - @w5 gray 2700 $2,700 ;; Not taxed
 ```
 
-Then compare it with two lines. [sg] For somebody who's single, [l1] the first line is at $25,000. [base] Under that, none of her benefits are taxed. [l2] The second is at $34,000. [mid] In between, up to half of them can be. [top] And past that, up to 85%. [mar] For a married couple who file jointly, the lines are higher. [you] Now, Alma's at $47,000, so she's $13,000 over the second line. [work] So [w1] take 85% of that $13,000, and it's $11,050. [w2] Then add $4,500 for the part in the middle. That's half of the $9,000 between the lines. [w3] That gives you $15,550. [w4] But no more than 85% of her benefits can ever be taxed, and that's $15,300. [w5] So $15,300 is taxed.
+Then compare it with two lines. [sg] For somebody who's single, [l1] the first line is at $25,000. [base] Under that, none of her benefits are taxed. [l2] The second is at $34,000. [mid] In between, up to half of them can be. [top] And past that, up to 85%. [mar] For a married couple who file jointly, the lines are higher. [you] Now, Alma's at $47,000, so she's $13,000 over the second line. [work] So [w1] take 85% of that $13,000, and it's $11,050. [w2] Then add $4,500 for the part in the middle. That's half of the $9,000 between the lines. If half of her benefits were less than that, you'd use it instead. [w3] That gives you $15,550. [w4] But no more than 85% of her benefits can ever be taxed, and that's $15,300. [w5] So $15,300 is taxed.
 
 ## Work it out for Bruno (try)
 
@@ -210,4 +210,4 @@ Start with the whole deal. [a] $500 a month, for 17 and a half years, is $105,00
 
 ## Where to go next (outro)
 
-So tax the money once, and give Social Security a test of its own. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a pension, an annuity, two IRAs, and a married couple's Social Security. [next] In the next video, somebody gets hurt, sues, and wins. We'll go through the check, one part at a time, and see what's income. [date] See you there.
+So tax the money once, and give Social Security a test of its own. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation with a pension, an annuity, a few IRAs, and a married couple's Social Security. [next] In the next video, somebody gets hurt, sues, and wins. We'll go through the check, one part at a time, and see what's income. [date] See you there.
