@@ -146,11 +146,11 @@ recap
 - @r1 Wrong in the ledger | @r1b Make an entry
 - @r2 Wrong in the subledger | @r2b Fix the subledger
 - @r3 Missing from both | @r3b Make an entry, and add it to both
-- @r4 Two reports, run on different dates | @r4b Run them again
+- @r4 Two reports, for different dates | @r4b Run them for the same date
 - @r5 No explanation yet | @r5b Keep looking, and never plug it
 ```
 
-Here it is on one screen. When two records don't match, ask whose mistake it is. [r1] If the ledger is wrong, [r1b] make an entry. [r2] If only the subledger is wrong, [r2b] fix it there. [r3] If something is missing from both, [r3b] it needs an entry, and it goes into both. [r4] If the two reports were run on different dates, [r4b] just run them again. [r5] And if you can't explain it yet, [r5b] keep looking. Don't make up an entry to close the gap.
+Here it is on one screen. When two records don't match, ask whose mistake it is. [r1] If the ledger is wrong, [r1b] make an entry. [r2] If only the subledger is wrong, [r2b] fix it there. [r3] If something is missing from both, [r3b] it needs an entry, and it goes into both. [r4] If the two reports are for different dates, [r4b] just run them again for the same one. [r5] And if you can't explain it yet, [r5b] keep looking. Don't make up an entry to close the gap.
 
 ## Your turn (question)
 

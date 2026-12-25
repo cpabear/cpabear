@@ -75,10 +75,16 @@ stack max=85000 Kodiak's liability for the lawsuit: $85,000
 journal December 31, Year 1
 - @j1 Dr Loss from litigation | 25,000
 - @j2 Cr Estimated liability | 25,000
-small @trap The date of the injury decides, not the date of the lawsuit
+--- @trap
+# The injury decides, not the lawsuit
+timeline 0..4 pad=60
+- @trap span gray 0..2 Year 1
+- @trap+2 1.2 December ;; A customer is hurt
+- @trap+5 2.8 January ;; The customer sues
+text @still Still a **Year 1** loss
 ```
 
-Here's a classic one: a lawsuit. A customer got hurt in October, and sued. [acc] At year-end, Kodiak accrued $60,000, its best estimate. Then in February, it settles for $85,000. [more] That's $25,000 more. The injury happened in Year 1, so the cause existed at year-end, and the settlement is just a better measure of it. So Kodiak adjusts Year 1. [j1] Debit the loss for the $25,000, [j2] and credit the liability. Now the balance sheet shows $85,000. So read what the question wants: the adjustment, or the balance. [trap] And watch the dates. If the injury was in December, and the customer doesn't sue until January, it still belongs in Year 1. What matters is when the injury happened.
+Here's a classic one: a lawsuit. A customer got hurt in October, and sued. [acc] At year-end, Kodiak accrued $60,000, its best estimate. Then in February, it settles for $85,000. [more] That's $25,000 more. The injury happened in Year 1, so the cause existed at year-end, and the settlement is just a better measure of it. So Kodiak adjusts Year 1. [j1] Debit the loss for the $25,000, [j2] and credit the liability. Now the balance sheet shows $85,000. So read what the question wants: the adjustment, or the balance. [trap] And watch the dates. If the injury was in December, and the customer doesn't sue until January, [still] it still belongs in Year 1. What matters is when the injury happened.
 
 ## What a disclosure says (disclose)
 

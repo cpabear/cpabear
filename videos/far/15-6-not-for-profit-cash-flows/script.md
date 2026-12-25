@@ -56,7 +56,7 @@ buckets
 text @x Paying the builder is still **investing**
 ```
 
-But why would a gift ever be financing? Think about what that section is for. It shows who puts up money for the long term. [b1] In a business, that's [b2] lenders [b3] and stockholders. [n1] A not-for-profit has [n2] lenders, but it doesn't have any stockholders. [n3] The people who pay for its buildings, and build up its endowment, are donors. So those gifts go where stock would go for a business. The rest of the gifts just help pay for the year, so they're operating. [x] And when the college pays the builder, that's an investing outflow, no matter whose money it was.
+But why would a gift ever be financing? Think about who's in that section. [b1] In a business, it's [b2] lenders [b3] and stockholders, the people who put up the money to build it. [n1] A not-for-profit has [n2] lenders, but it doesn't have any stockholders. [n3] The people who pay for its buildings, and build up its endowment, are donors. So those gifts go where stock would go for a business. Any other gift counts as money to run the college, so it's operating. [x] And when the college pays the builder, that's an investing outflow, no matter whose money it was.
 
 ## Start like a business (start)
 
@@ -105,9 +105,9 @@ Here's the whole statement. [s1] Operating is $490,000, and that's where the sec
 ```screen
 # A gift of stock depends on when it is sold
 table When the college sells it | Cash from the sale
-- @g1 Almost right away | @g3 Like a gift of cash
+- @g1 Nearly immediately | @g3 Like a gift of cash
 - @g2 Later, after keeping it as an investment | @g2b **Investing**
-note @g4 Almost right away counts only if ;; the college put no limits of its own on the sale.
+note @g4 One catch ;; The college put no limits of its own on the sale.
 --- @i0
 # Income on the endowment has a rule, too
 table $30,000 of dividends | Section
@@ -115,7 +115,7 @@ table $30,000 of dividends | Section
 - @i2 The donor wants them added to the endowment | @i2b Financing
 ```
 
-There's one more case the exam likes. Somebody gives the college stock, and the college sells it. [g1] If it sells the stock almost right away, it's as if the donor had given cash. [g3] So ask the same two questions. It's operating, unless the donor restricted it for something like a building or an endowment, and then it's financing. [g4] That works only if the college didn't put any limits of its own on the sale. [g2] But if it keeps the stock as an investment, and sells it later, [g2b] the cash is an investing inflow, like any other sale of investments. [i0] And one more. The endowment's investments pay $30,000 of dividends this year. [i1] If the college can spend them, they're operating, [i1b] the same as in a business. [i2] But some donors want the income added to the endowment, so that it keeps growing. That's a donor's restriction for a long-term purpose, [i2b] so those dividends are financing.
+There's one more case the exam likes. Somebody gives the college stock, and the college sells it. [g1] If it sells the stock nearly immediately, it's as if the donor had given cash. [g3] So ask the same two questions. It's operating, unless the donor restricted it for something like a building or an endowment, and then it's financing. [g4] That works only if the college didn't put any limits of its own on the sale. [g2] But if it keeps the stock as an investment, and sells it later, [g2b] the cash is an investing inflow, like any other sale of investments. [i0] And one more. Say that the endowment's investments pay $30,000 of dividends. [i1] If the college can spend them, they're operating, [i1b] the same as in a business. [i2] But some donors want the income added to the endowment, so that it keeps growing. That's a donor's restriction for a long-term purpose, [i2b] so those dividends are financing.
 
 ## On one screen (recap)
 

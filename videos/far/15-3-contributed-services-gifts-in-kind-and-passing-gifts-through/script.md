@@ -15,7 +15,7 @@ table Who gave their time | Hours | In the books
 big @q Why does the smaller gift count?
 ```
 
-Last year, [v] volunteers gave Polar Food Bank 10,000 hours of their time, sorting canned food. [e] An electrician gave it ten, wiring a new freezer room. One of those gifts is in the books, and the other one isn't there at all. [nine] It's the ten hours that count, at $900. [zero] For the 10,000 hours, there's no entry. [q] Why does the smaller gift count? [title] In this video, you'll learn when donated time goes in the books, how to value things like food and free space, and what happens when a gift was meant for somebody else.
+Last year, [v] volunteers gave Polar Food Bank 10,000 hours of their time, sorting canned food. [e] An electrician gave it ten, wiring a new freezer room, a job that normally costs $900. One of those gifts is in the books, and the other one isn't there at all. [nine] It's the ten hours that count, at $900. [zero] For the 10,000 hours, there's no entry. [q] Why does the smaller gift count? [title] In this video, you'll learn when donated time goes in the books, how to value things like food and free space, and what happens when a gift was meant for somebody else.
 
 ## When time counts (services)
 

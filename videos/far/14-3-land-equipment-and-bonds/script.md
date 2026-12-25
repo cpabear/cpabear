@@ -82,21 +82,23 @@ Now a year goes by. The machine has four years left, and no salvage value. [x1] 
 chart h=560 x=0..4 y=0..60000:20000 $ xt="0 Sale, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4"
 - @g0 area green 0,60000 4,0 0,40000 at=0.22,42000 ;; Gain still waiting
 - @cub line gray 0,60000 4,0 at=1.55,47000 ;; Cub's books
-- @grp line green 0,40000 4,0 at=0.35,17000 ;; The group
+- @grp line green 0,40000 4,0 at=0.35,13000 ;; The group
+- @one dot green 1,30000 at=0.82,24500 ;; $30,000
 eq Still waiting: $20,000, | @still then $15,000 after Year 1, | @g1 **and $0 after Year 4**
 ```
 
-Look at it over the machine's whole life. [cub] Cub's books start at $60,000, and go down by $15,000 a year. [grp] The group starts at $40,000, and goes down by $10,000. [g0] At the start, the gap between them is $20,000, the whole gain. [still] After a year, it's $15,000. [g1] And after four years, both lines are at zero, and the gap is gone. That's how a gain on equipment gets earned: not when somebody outside buys it, but a little at a time, as the group uses it. So if a question asks what the group carries the machine at, follow the lower line. After one year, it's $30,000.
+Look at it over the machine's whole life. [cub] Cub's books start at $60,000, and go down by $15,000 a year. [grp] The group starts at $40,000, and goes down by $10,000. [g0] At the start, the gap between them is $20,000, the whole gain. [still] After a year, it's $15,000. [g1] And after four years, both lines are at zero, and the gap is gone. That's how a gain on equipment gets earned: not when somebody outside buys it, but a little at a time, as the group uses it. So if a question asks what the group carries the machine at, follow the lower line. After one year, [one] it's $30,000.
 
 ## Bonds: a debt to yourself (bonds)
 
 ```screen
 # When Cub buys Grizzly's bonds, the group has retired them
-stack max=96000 What the group owed on the bonds: $96,000
+eq @o $100,000 face - $4,000 discount **= $96,000**
+stack max=96000 What the group owed on the bonds
 - @p gray 91000 $91,000 ;; What Cub paid investors for them
 - @g green 5000
 eq @e $96,000 - $91,000 | @e+1 **= $5,000 gain**
-text @rule Paid **less** than the carrying amount: a gain. Paid **more**: a loss.
+text @rule At a price above $96,000, it would be a **loss**
 --- @entry
 # Neither company recorded this gain
 journal On the worksheet
@@ -107,7 +109,7 @@ journal On the worksheet
 small @part Only some of the bonds? Use only that part of the carrying amount.
 ```
 
-Bonds look different, but it's the same idea. Grizzly has bonds outstanding, with a face amount of $100,000 and a discount of $4,000. So it carries them at $96,000. Then Cub buys all of them from outside investors. [p] It pays $91,000. Grizzly still has a debt, and Cub has an investment. But as one company, the group now owes that money to itself. As far as outsiders are concerned, the debt is gone. [g] The group got rid of a $96,000 debt for $91,000, [e] so it has a $5,000 gain. It's called a constructive gain. It counts for the group, even though neither company recorded it. [rule] If Cub had paid more than $96,000, it would be a loss. [entry] The entry takes out both sides. [j1] Grizzly's bonds, at face, [j2] with their discount. [j3] Cub's investment. [j4] And the difference is the gain. This one's backward from the others. With land and equipment, you take out a gain that somebody recorded. With bonds, you put in one that nobody recorded. [part] And watch how much was bought. If Cub had bought only 40% of the bonds, you'd compare its price with 40% of the $96,000.
+Bonds look different, but it's the same idea. Grizzly has bonds outstanding, [o] with a face amount of $100,000 and a discount of $4,000. So it carries them at $96,000. Then Cub buys all of them from outside investors. [p] It pays $91,000. Grizzly still has a debt, and Cub has an investment. But as one company, the group now owes that money to itself. As far as outsiders are concerned, the debt is gone. [g] The group got rid of a $96,000 debt for $91,000, [e] so it has a $5,000 gain. It's called a constructive gain. It counts for the group, even though neither company recorded it. [rule] If Cub had paid more than $96,000, it would be a loss. [entry] The entry takes out both sides. [j1] Grizzly's bonds, at face, [j2] with their discount. [j3] Cub's investment. [j4] And the difference is the gain. This one's backward from the others. With land and equipment, you take out a gain that somebody recorded. With bonds, you put in one that nobody recorded. [part] And watch how much was bought. If Cub had bought only 40% of the bonds, you'd compare its price with 40% of the $96,000.
 
 ## The whole thing on one screen (recap)
 

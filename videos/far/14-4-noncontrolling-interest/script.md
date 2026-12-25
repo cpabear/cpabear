@@ -46,7 +46,7 @@ bridge h=500 $
 eq @e $75,000 × 20% **= $15,000,** | @m or $3,000 less than $18,000
 ```
 
-There are two adjustments. [b1] Start with the $90,000. The first one comes from the day that Grizzly bought Cub. Cub's equipment was worth $100,000 more than its books said. That's the step-up. It has a 10-year life, [b2] so the group has $10,000 of depreciation a year that Cub's own books leave out. Take it out of Cub's income. The second one is profit that Cub made by selling to Grizzly. Remember, that's an upstream sale. This year, Cub sold Grizzly some goods, and at the end of the year, some of them are still in Grizzly's warehouse. There's [b3] $5,000 of Cub's profit in them. The group hasn't earned that yet, so take it out, too. [b4] That leaves $75,000. [e] And 20% of that is $15,000. [m] So there's the missing $3,000. It's 20% of the $15,000 that we took out.
+There are two adjustments. [b1] Start with the $90,000. The first one comes from the day that Grizzly bought Cub. Cub's equipment was worth $100,000 more than its books said. That's the step-up. It has a 10-year life, [b2] so the group has $10,000 of depreciation a year that Cub's own books leave out. Take it out of Cub's income. The second one [b3] is profit that Cub made by selling to Grizzly. Remember, that's an upstream sale. This year, Cub sold Grizzly some goods, and at the end of the year, some of them are still in Grizzly's warehouse. There's $5,000 of Cub's profit in them. The group hasn't earned that yet, so take it out, too. [b4] That leaves $75,000. [e] And 20% of that is $15,000. [m] So there's the missing $3,000. It's 20% of the $15,000 that we took out.
 
 ## What changes their share (which)
 

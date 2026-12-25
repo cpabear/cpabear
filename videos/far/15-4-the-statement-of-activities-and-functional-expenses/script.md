@@ -110,15 +110,15 @@ list numbers
 - @t3 **Content:** it says what to do, not only why to give
 --- @what
 # If the audience had been past donors
-stack max=500 Passes all three: split it
+stack max=510 Passes all three: split it
 - @s1 green 390 $390,000 ;; Program, 78%
 - @s1 gray 70 $70,000
-- @s1 dark 40
-stack max=500 Fails one: all of it is fundraising
+- @s1 dark 40 $40,000
+stack max=510 Fails one: all of it is fundraising
 - @s2 green 355 $355,000 ;; Program, 71%
 - @s2 gray 70 $70,000
 - @s2 dark 75 $75,000
-small @s3 Gray is management and general. The darker gray is fundraising.
+small @s3 Gray is management and general. Black is fundraising.
 ```
 
 [t1] The first test is purpose. The mailing has to ask people to do something that helps the mission, and testing your blood pressure does. [t2] The second is audience. Who got the letter, and why them? It passes if they were chosen because they need the message. If they were chosen because they're likely to give, it fails. [t3] And the third is content. The letter has to call for that action, not just ask for money. This letter went to adults over 60, because they're the ones who need the advice. So it passes. [what] But say that the fund had mailed the very same letter to its past donors. Now the audience test fails, and it only takes one. [s1] Before, program was $390,000. [s2] Now the $35,000 moves over to fundraising. Program drops to $355,000, or {71 cents|seventy-one cents} of every dollar, [s3] and fundraising goes from $40,000 to $75,000. The health advice didn't change. The mailing list did.

@@ -64,13 +64,13 @@ eq @e2 $121,000 ÷ 1.1 ÷ 1.1 | @e2b **= $100,000** today, at 10%
 note @cl The class was right ;; It is for a butterfly house, and it is due later: with donor restrictions.
 ```
 
-First, the pledge. A donor has promised $140,000 for a butterfly house, payable in two years. The bookkeeper recorded all $140,000. [e1] But the center doesn't expect to collect $19,000 of it. [e1b] So it's really waiting for $121,000. [e2] And two years is a long wait. At 10%, divide by 1.1 for each year, [e2b] and that's worth $100,000 today. [s1] So the receivable should be $100,000, net of [s2] a $21,000 discount [s3] and a $19,000 allowance. Keep that order: first the money you won't collect, then the discount. [cl] The bookkeeper did get the class right. So net assets with donor restrictions go down by $40,000.
+First, the pledge. A donor has promised $140,000 for a butterfly house, payable in two years. The bookkeeper recorded all $140,000. [e1] But the center doesn't expect to collect $19,000 of it. [e1b] So it's really waiting for $121,000. [e2] And two years is a long wait. The center discounts its pledges at 10%, so divide by 1.1 for each year, [e2b] and that's worth $100,000 today. [s1] So the receivable should be $100,000, net of [s2] a $21,000 discount [s3] and a $19,000 allowance. Keep that order: first the money you won't collect, then the discount. [cl] The bookkeeper did get the class right. So net assets with donor restrictions go down by $40,000.
 
 ## The investments and the land (assets)
 
 ```screen
 # Two assets are too low
-table Document | In the books | Should be | Net assets // without
+table Document | In the books | Should be | Without donor // restrictions
 - @b1 Broker statement: investments | $400,000 | @b2 $430,000 | @b3 **+ $30,000**
 - @l1 Deed: donated land | $0 | @l2 $80,000 | @l3 **+ $80,000**
 note @fv Both use fair value ;; The gain goes in the statement of activities, because there is no OCI.
@@ -163,12 +163,14 @@ table tight Liabilities and net assets |
 - @l1 Payables and note | $280,000
 - @l2 Dues in advance | 20,000
 - @l3 Refundable advance | 40,000
+- @l4 (total) Total liabilities | $340,000
 - @n1 Without donor restrictions | 925,000
 - @n2 With donor restrictions | 295,000
+- @nt (total) Total net assets | $1,220,000
 - @n3 (total) Total | $1,560,000
 ```
 
-And here's the statement. [a1] Cash is $200,000, because [a4] the other $150,000 belongs to the endowment, on a line of its own. [a2] The pledge is net, [a3] the investments are at fair value, [a5] and property includes the donated land. [a6] That's $1,560,000 of assets. [l1] On the other side, there's what the center already owed, [l2] plus the dues [l3] and the refundable advance. [n1] Then net assets, $925,000 without donor restrictions, including the board's $75,000, [n2] and $295,000 with. [n3] The two sides match. This time, that means something.
+And here's the statement. [a1] Cash is $200,000, because [a4] the other $150,000 belongs to the endowment, on a line of its own. [a2] The pledge is net, [a3] the investments are at fair value, [a5] and property includes the donated land. [a6] That's $1,560,000 of assets. [l1] On the other side, there's what the center already owed, [l2] plus the dues [l3] and the refundable advance. [l4] That's $340,000. [n1] Then net assets, $925,000 without donor restrictions, including the board's $75,000, [n2] and $295,000 with. [nt] The statement has to show their total, too, and it's the same $1,220,000 we just added up. [n3] So the two sides match, and this time, the amounts behind them are right.
 
 ## What to look for (recap)
 

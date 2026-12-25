@@ -84,7 +84,7 @@ flow
 - @f3 (end) Record it over the time they must work
 ```
 
-There's a question that comes before all of this. [f1] Is it a one-time benefit? ASC 420 is only for those. But say Polar has always paid two weeks for each year of service when it closes a plant, and its people know it. [prac] That's an established practice, so it's not one-time. [f1n] A different standard takes over, ASC 712. Polar accrues it as soon as it's probable and it can be estimated, even if nobody has been told. So if a question says "for many years" or "under its severance plan", stop looking for the day they were told. [f2] If it is one-time, ask whether they have to stay past the minimum retention period. [f2n] If not, it all goes on the day they're told. [f3] If so, spread it over the time they have to work.
+There's a question that comes before all of this. [f1] Is it a one-time benefit? ASC 420 is only for those. But say Polar has always given two weeks' pay for each year of service when it closes a plant, and its people know it. [prac] That's an established practice, so it's not one-time. [f1n] A different standard takes over, ASC 712. Polar accrues it as soon as it's probable and it can be estimated, even if nobody has been told. So if a question says "for many years" or "under its severance plan", stop looking for the day they were told. [f2] If it is one-time, ask whether they have to stay past the minimum retention period. [f2n] If not, it all goes on the day they're told. [f3] If so, spread it over the time they have to work.
 
 ## Contracts and moving costs (others)
 
@@ -94,7 +94,7 @@ timeline 0..8 pad=120
 - 0 Oct 1 ;; Plan // approved
 - @cancel 2 Dec 1 ;; Supply contract // canceled
 - @cease 6 Mar 31 ;; Plant // closes
-- @move 7.4 April ;; Machines // moved
+- @move 7.4 May ;; Machines // moved
 - @useful span gray 0..6 Maintenance is still useful
 - @waste span green 6..8 No use now
 list
@@ -104,7 +104,7 @@ list
 small @lease A lease adds no exit liability: test its right-of-use asset for impairment instead
 ```
 
-Now the contracts. [cancel] On December 1, Polar cancels its supply contract, and the penalty is $25,000. [pen] The liability goes on that day, even if the check goes out in January. [useful] The maintenance contract is trickier. Polar can't get out of it, and it has to keep paying for a while after the plant closes. But until March 31, the plant is running, and Polar is getting something for its money. So it's an ordinary expense until then. [cease] On March 31, the plant closes. That's called the cease-use date. [waste] From here on, the payments buy nothing, so that's when the liability goes on. [fv] It's the fair value of the payments that are left, less anything Polar expects to get back. [lease] A lease doesn't work this way. Its liability is already on the balance sheet, so Polar tests the right-of-use asset for impairment instead. [move] And moving the machines? [go] Polar owes for that when the machines are moved, in April, and not before.
+Now the contracts. [cancel] On December 1, Polar cancels its supply contract, and the penalty is $25,000. [pen] The liability goes on that day, even if the check goes out in January. [useful] The maintenance contract is trickier. Polar can't get out of it, and it has to keep paying for a while after the plant closes. But until March 31, the plant is running, and Polar is getting something for its money. So it's an ordinary expense until then. [cease] On March 31, the plant closes. That's called the cease-use date. [waste] From here on, the payments buy nothing, so that's when the liability goes on. [fv] It's the fair value of the payments that are left, less anything Polar expects to get back. [lease] A lease doesn't work this way. Its liability is already on the balance sheet, so Polar tests the right-of-use asset for impairment instead. [move] And moving the machines? [go] Polar owes for that when the machines are moved, in May, and not before.
 
 ## What is on the books at year-end (recap)
 

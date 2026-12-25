@@ -106,12 +106,12 @@ What if the city had borrowed some of that money? Say that it's a long-term loan
 
 ```screen
 # Bear City sends out $1,000,000 of tax bills
-timeline 0..20
-- @c1 span green 0..11 Collected in Year 1: $900,000
-- @c2 span green 11..15.5 $60,000
-- @c3 span gray 15.5..20 Later: $30,000
-- @c1 11 December 31
-- @c2 15.5 60 days later
+timeline 0..18 pad=0
+- @c1 span green 0..12 Collected in Year 1: $900,000
+- @c2 span green 12..14 $60,000
+- @c3 span gray 14..18 Later: $30,000
+- @c1 12 December // 31
+- @c2 14 60 days // later
 text @bad The other $10,000 will never be collected
 text @av **Available** for property taxes: within 60 days after year-end
 --- @cmp
@@ -173,7 +173,7 @@ answers
 - @x3 Current financial resources; accrual ;; Mixes the pairs
 ```
 
-[f1] The motor pool charges the other departments for the cars they use, so the county reports it in an internal service fund. [f2] That's a proprietary fund. It covers its costs with what it charges, like a business. [f3] So it's economic resources, [ok] and accrual. The motor pool reports its cars as assets, and depreciates them. Now the wrong answers. [x1] Current financial resources and modified accrual is the tempting one, because the customers are the police and the parks department. But who the customers are doesn't change the kind of fund it is. [x2] [x3] And the last two mix the pairs, so you could cross them out before you even thought about cars.
+[f1] The motor pool charges the other departments for the cars they use, so the county reports it in an internal service fund. [f2] That's a proprietary fund. It covers its costs with what it charges, like a business. [f3] So it's economic resources, [ok] and accrual. The motor pool reports its cars as assets, and depreciates them. Now the wrong answers. [x1] Current financial resources and modified accrual is the tempting one, because the customers are the police and the parks department. But selling to governmental departments doesn't make it a governmental fund. [x2] [x3] And the last two mix the pairs, so you could cross them out before you even thought about cars.
 
 ## Where to go next (outro)
 

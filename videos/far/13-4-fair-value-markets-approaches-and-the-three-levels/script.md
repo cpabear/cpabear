@@ -51,16 +51,15 @@ table In the North | Per barrel
 small @cm The commission does not come off
 --- @none
 # No principal market? Then find the best one
-svg h=430
-<g data-at="north"><text x="0" y="115" font-weight="600">North</text><rect x="200" y="60" width="1204" height="84" rx="10" style="fill:var(--track)" /><text x="200" y="44">$110 a barrel</text></g>
-<g data-at="north+1.6" data-fx="fade"><rect x="1294" y="58" width="6" height="88" style="fill:var(--bg,#fff)" /><text x="1426" y="115">Transport $10</text></g>
-<g data-at="north+3.2" data-fx="fade"><rect x="1019" y="58" width="6" height="88" style="fill:var(--bg,#fff)" /><text x="1162.5" y="115" text-anchor="middle">Commission $25</text></g>
-<g data-at="northkeep"><rect data-at="northkeep" data-fx="fade" x="200" y="60" width="819" height="84" rx="10" style="fill:var(--line)" /><text x="222" y="115" font-weight="600">Bear keeps $75</text></g>
-<g data-at="south"><text x="0" y="285" font-weight="600">South</text><rect x="200" y="230" width="1094" height="84" rx="10" style="fill:var(--track)" /><text x="200" y="214">$100 a barrel</text></g>
-<g data-at="south+1.6" data-fx="fade"><rect x="1129" y="228" width="6" height="88" style="fill:var(--bg,#fff)" /><text x="1316" y="285">Transport $15</text></g>
-<g data-at="south+3.2" data-fx="fade"><rect x="1074" y="228" width="6" height="88" style="fill:var(--bg,#fff)" /><text x="1107.5" y="214" text-anchor="middle">Commission $5</text></g>
-<g data-at="southkeep"><rect data-at="southkeep" data-fx="fade" x="200" y="230" width="874" height="84" rx="10" style="fill:var(--tint)" /><text x="222" y="285" font-weight="600">Bear keeps $80</text></g>
-<g data-at="fv" data-fx="fade"><path d="M200 334V354H1129V334" fill="none" style="stroke:var(--text);stroke-width:4" /><text x="664.5" y="404" text-anchor="middle" font-weight="600">Fair value $85: the price, less transport</text></g>
+stack max=110 North: $110 a barrel
+- @northkeep gray 75 $75 ;; Bear keeps
+- @north+3.2 gray 25 $25 ;; Commission
+- @north+1.6 gray 10 $10 ;; Transport
+stack max=110 South: $100 a barrel
+- @southkeep green 80 $80 ;; Bear keeps
+- @south+3.2 gray 5 $5
+- @south+1.6 gray 15 $15 ;; Transport
+eq @fv Fair value: $100 - $15 of transport **= $85,** | not $80
 ```
 
 But a barrel of honey can sell in more than one place. So which market do you use? Look for the principal market first. [vn] That's the one with the most volume and activity. In the North, 90,000 barrels are sold in a year. [vs] In the South, it's 30,000. So the North is the principal market, and that's the end of the search. You use its price, even if Bear could do better somewhere else. [q] The price there is $110. [tr] It costs $10 to move a barrel there, and you take that off. Where the honey sits is part of what it is. [fv1] So the fair value is $100. [cm] There's a sales commission, too, but don't take that off. It belongs to the sale, not to the honey. [none] Now say that neither market is the main one. Then you need the most advantageous market. That's where Bear would keep the most, after all of its costs. [north] In the North, it's $110, less $10 of transport, less a $25 commission. [northkeep] Bear keeps $75. [south] In the South, it's only $100, less $15, less a $5 commission. [southkeep] Bear keeps $80. So the South wins, even with a lower price. But watch the last step. The commission helped you choose the market, and now its job is done. [fv] The fair value is $100, less the $15 of transport. That's $85, not $80.

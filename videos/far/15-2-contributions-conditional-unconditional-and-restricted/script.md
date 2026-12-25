@@ -24,8 +24,8 @@ In December, the Koala Children's Museum opens three letters. [a] Panda Industri
 ```screen
 # First, is it a gift at all?
 cards
-- @sale :ticket: A family buys tickets ;; It gets about equal value // back: an **exchange**
-- @gift :mail: A donor sends money ;; No equal value back: // a **contribution**
+- @sale :ticket: A family buys tickets ;; It gets about equal value // back: an exchange
+- @gift :mail: A donor sends money ;; No equal value back: // a contribution
 --- @cond
 # One question for when, and one for where
 buckets
@@ -65,7 +65,7 @@ A condition takes two things, and it needs both. [bar] There has to be a barrier
 # A pledge is revenue before the cash arrives
 timeline 0..100 pad=200
 - @dec 0 December 1 ;; Panda promises
-- @ye 40 December 31 ;; Year-end
+- @ye 33 December 31 ;; Year-end
 - @mar 100 March 1 ;; Panda pays
 - @why span green 0..100 Implied time restriction
 journal December 1, Year 1
@@ -91,7 +91,7 @@ Take Panda's letter first. [dec] It has no condition, so it's revenue the day Pa
 # Cash that comes too early is a liability
 timeline 0..100 pad=200
 - @p1 0 December 1 ;; Kodiak promises
-- @p2 38 February 1 ;; $40,000 arrives
+- @p2 39 February 1 ;; $40,000 arrives
 - @p3 100 May 10 ;; The match is met
 journal February 1, Year 2
 - @a1 Dr Cash | 40,000
@@ -185,4 +185,4 @@ answers
 
 ## Where to go next (outro)
 
-So ask two questions: is there a condition, and is there a restriction? [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the gifts aren't money. They're time, canned food, and a free warehouse, and one of them isn't meant for the charity at all. [date] See you there.
+So ask two questions: is there a condition, and is there a restriction? [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, the gifts are time, canned food, and a free warehouse, and then a check that isn't meant for the charity at all. [date] See you there.

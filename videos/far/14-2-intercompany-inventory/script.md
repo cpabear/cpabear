@@ -39,7 +39,7 @@ svg h=360
 <path data-at="out" data-fx="draw" d="M1000 180H1434" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--green);stroke-width:6;fill:none" /><path data-at="out+0.7" data-fx="fade" d="M1412 160L1440 180L1412 200" fill="none" style="stroke:var(--green);stroke-width:6" />
 <text data-at="out" x="1270" y="153" text-anchor="middle">75% sold</text>
 <text data-at="out" x="1270" y="235" text-anchor="middle">for $120,000</text>
-<text data-at="left" x="910" y="275" text-anchor="middle">25% still here</text>
+<text data-at="left" x="865" y="275" text-anchor="middle">25% still here</text>
 table What the group did | Sales | Cost: 75% × $60,000 | Gross profit
 - To customers | @s $120,000 | @c ($45,000) | @p **$75,000**
 ```
@@ -53,12 +53,12 @@ By the end of the year, some of the goods are gone. [out] Cub has sold 75% of th
 table | Grizzly | Cub | Step 1 | Step 2 | Group
 - Sales | @r $100,000 | @r2 $120,000 | @e1 ($100,000) | | @g $120,000
 - Cost of goods sold | @r (60,000) | @r2 (75,000) | @e1b 100,000 | @e2 (10,000) | @g (45,000)
-- (total) Gross profit | @r $40,000 | @r2 $45,000 | @e1c $0 | @e2b ($10,000) | @g $75,000
+- (total)(hl@sum) Gross profit | @r $40,000 | @r2 $45,000 | @e1c $0 | @e2b ($10,000) | @g $75,000
 text @s1 Step 1: take out the **whole sale**
 text @s2 Step 2: take out the profit **still on the shelf**
 ```
 
-Here's what the two companies recorded. [r] Grizzly has sales of $100,000, and a cost of $60,000. [r2] Cub has sales of $120,000. Its cost is 75% of what it paid Grizzly, so $75,000. Add them together, and you'd get $85,000 of profit. That's $10,000 too much. [s1] Step 1: take out the sale between them. All of it. [e1] Sales go down by $100,000, [e1b] and so does cost of goods sold. [e1c] Profit doesn't change yet. [s2] Step 2: take out the profit on the goods that are still in the circle. [e2] That's $10,000, and I'll show you where it comes from in a second. It goes into cost of goods sold, [e2b] so the profit goes down. [g] Now add across. Sales of $120,000, a cost of $45,000, and a profit of $75,000. That's what we said.
+Here's what the two companies recorded. [r] Grizzly has sales of $100,000, and a cost of $60,000. [r2] Cub has sales of $120,000. Its cost is 75% of what it paid Grizzly, so $75,000. [sum] Add them together, and you'd get $85,000 of profit. That's $10,000 too much. [s1] Step 1: take out the sale between them. All of it. [e1] Sales go down by $100,000, [e1b] and so does cost of goods sold. [e1c] Profit doesn't change yet. [s2] Step 2: take out the profit on the goods that are still in the circle. [e2] That's $10,000, and I'll show you where it comes from in a second. It goes into cost of goods sold, [e2b] so the profit goes down. [g] Now add across. Sales of $120,000, a cost of $45,000, and a profit of $75,000. That's what we said.
 
 ## The profit on the shelf (shelf)
 

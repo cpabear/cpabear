@@ -63,7 +63,7 @@ A bond is a loan that's cut into pieces, usually $1,000 each, so that many inves
 svg h=520
 <g data-at="par" data-fx="fade">
 <path d="M250 308L204 386H296Z" fill="var(--quiet)" />
-<g transform="translate(250 300) rotate(0)"><rect x="-200" y="-102" width="120" height="96" rx="8" fill="#e4e7ec" /><rect x="80" y="-102" width="120" height="96" rx="8" fill="var(--tint)" /><path d="M-200 0H200" stroke="var(--text)" stroke-width="10" stroke-linecap="round" /></g>
+<g transform="translate(250 300) rotate(0)"><rect x="-200" y="-102" width="120" height="96" rx="8" fill="var(--track)" /><rect x="80" y="-102" width="120" height="96" rx="8" fill="var(--tint)" /><path d="M-200 0H200" stroke="var(--text)" stroke-width="10" stroke-linecap="round" /></g>
 <text x="110" y="259" text-anchor="middle" font-weight="600">8%</text>
 <text class="ax" x="110" y="172" text-anchor="middle">Coupon</text>
 <text x="390" y="259" text-anchor="middle" font-weight="600">8%</text>
@@ -72,7 +72,7 @@ svg h=520
 <g data-at="par2"><text x="250" y="450" text-anchor="middle" font-weight="600" style="font-size:1.2em">Par</text><text x="250" y="506" text-anchor="middle">Price = face</text></g>
 <g data-at="disc" data-fx="fade">
 <path d="M840 308L794 386H886Z" fill="var(--quiet)" />
-<g transform="translate(840 300) rotate(11)"><rect x="-195" y="-94" width="110" height="88" rx="8" fill="#e4e7ec" /><rect x="68" y="-122" width="145" height="116" rx="8" fill="var(--tint)" /><path d="M-200 0H200" stroke="var(--text)" stroke-width="10" stroke-linecap="round" /></g>
+<g transform="translate(840 300) rotate(11)"><rect x="-195" y="-94" width="110" height="88" rx="8" fill="var(--track)" /><rect x="68" y="-122" width="145" height="116" rx="8" fill="var(--tint)" /><path d="M-200 0H200" stroke="var(--text)" stroke-width="10" stroke-linecap="round" /></g>
 <text x="712" y="237" text-anchor="middle" font-weight="600">8%</text>
 <text class="ax" x="721" y="155" text-anchor="middle">Coupon</text>
 <text x="990" y="277" text-anchor="middle" font-weight="600">10%</text>
@@ -81,7 +81,7 @@ svg h=520
 <g data-at="disc2"><text x="840" y="450" text-anchor="middle" font-weight="600" style="font-size:1.2em">Discount</text><text x="840" y="506" text-anchor="middle">Price below face</text></g>
 <g data-at="prem" data-fx="fade">
 <path d="M1430 308L1384 386H1476Z" fill="var(--quiet)" />
-<g transform="translate(1430 300) rotate(-11)"><rect x="-205" y="-110" width="130" height="104" rx="8" fill="#e4e7ec" /><rect x="92" y="-82" width="95" height="76" rx="8" fill="var(--tint)" /><path d="M-200 0H200" stroke="var(--text)" stroke-width="10" stroke-linecap="round" /></g>
+<g transform="translate(1430 300) rotate(-11)"><rect x="-205" y="-110" width="130" height="104" rx="8" fill="var(--track)" /><rect x="92" y="-82" width="95" height="76" rx="8" fill="var(--tint)" /><path d="M-200 0H200" stroke="var(--text)" stroke-width="10" stroke-linecap="round" /></g>
 <text x="1282" y="283" text-anchor="middle" font-weight="600">8%</text>
 <text class="ax" x="1272" y="193" text-anchor="middle">Coupon</text>
 <text x="1559" y="243" text-anchor="middle" font-weight="600">6%</text>
