@@ -62,7 +62,7 @@ node videos/render.mjs 2-7-the-indirect-method
 - **Never leave the screen mostly blank while the voice talks.** What is coming is shown faded from the start and wakes up as the voice reaches it. Highlights, marks, and answers the viewer should work out first stay hidden until then.
 - **Something changes every 10 seconds or so,** at the word it belongs to.
 - **Black, gray, and one green.** Green marks the one thing the screen is about: a part of a bar, a line, a highlighted word, the right answer. Everything else is neutral, told apart by its label and its place. Most screens need green once, and some not at all.
-- **Stop for one of the book's own questions,** word for word. Then work it out, and say in a few words what each wrong answer missed.
+- **Stop for one of the book's own questions,** word for word. Pick one with a short stem, 60 words or fewer, since a lot of text is hard to read in a video. 75 is the most, and only when no shorter question tests the point. It may come from the chapter or from its practice set. Then work it out, and say in a few words what each wrong answer missed.
 - **The rules must match the chapter,** and so do its names for things. Work out every number yourself, and check it adds up. When a chapter changes, check its video.
 - **Point out what the exam likes to do** with the topic: the trap, the fact that does not matter, the word that changes the answer.
 
@@ -112,6 +112,7 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 | `hook` | The question, then `[title]`, where the title card takes over for the last sentence of the scene |
 | `question` | No `screen` block: the question comes from the chapter. Say what it is about in a sentence or two, without reading it aloud, then `[stop]` with "Stop the video here, and work it out." and `[pause 8]` |
 | `answer` | The working on the left, and `answers` on the right |
+| `question2`, `answer2`, ... | More questions, in a video of worked problems. The list names them in order: `"question": ["MCQ-FAR-00548", "MCQ-FAR-00551"]`. An answer may take several boards, with `answers` on the last |
 | `outro` | No `screen` block. `[links]` where the site is named, `[next]` where the next video is, `[date]` at the last words |
 
 ### The screen
@@ -150,6 +151,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
+| `countdown` | "Stop the video", with the dial that counts down, for a problem told in a few facts of our own. The narration needs `[stop]` and `[pause 8]`, as in `question` |
 | `image name 4:3 ;; What it shows` | A picture. Until `name.webp` (or `.png`, `.jpg`, `.svg`) is in the video's folder, a dashed frame keeps its place and says what goes there. `4:3` is the shape and `w=900` the width. In `buckets`, `  - image name 2:1 ;; ...` puts one over a column's heading |
 | `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |
 | `strip 2`, `strip done 2 @cue $1,800` | Moves along the numbered steps at the top (a black line draws over the dots to the next one), and writes the result of one under its name |

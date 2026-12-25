@@ -4,6 +4,7 @@ title: Asset retirement obligations
 subtitle: A cost that is five years away, on the books today
 bear: watering-can
 strip: Day one | Every year | The last day
+question: MCQ-FAR-00373
 ---
 
 ## A dock that has to come out (hook)
@@ -141,27 +142,26 @@ Here it is from start to finish. [r1] First, look for a legal duty. [r1b] If the
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak Corp. opens a facility that it'll have to dismantle in 10 years, and they give you the present value factor. They want Year 1's total, so remember that there are two expenses. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Panda Industries has four duties to clean up or take something down, and three of them are AROs. Find the one that isn't. Ask where each duty comes from. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak reports $66,699
+# The leak is not an ARO
 [left 50]
-table fit Year 1 | Amount
-- @pv (quiet) ARO on day one ;; $800,000 × 0.463193 | $370,554
-- @acc Accretion ;; $370,554 × 8% | $29,644
-- @dep Depreciation ;; $370,554 ÷ 10 | 37,055
-- @ok (double) (hl@ok) Total expense | $66,699
+table The duty | ARO | Remediation
+- @a1 Comes from | Normal use | @a2 Something // going wrong
+- @b1 Its cost | Added to // the asset | @b2 An expense
+- @c1 Expensed | Over the // asset's life | @c2 When it is probable // and estimable
 [right]
 answers
-- @x1 $29,644 ;; Accretion alone
-- @x2 $37,055 ;; Depreciation alone
-- @ok $66,699
-- @x4 $80,000 ;; Skips the present value
+- @x1 Capping a landfill... ;; Its permit requires it
+- @ok Cleaning up solvent that leaked...
+- @x2 Dismantling a nuclear plant... ;; The law requires it
+- @x3 Removing an offshore platform... ;; The lease requires it
 ```
 
-Start with the present value. [pv] $800,000 times the factor is $370,554. That's the liability, and it's also what gets added to the asset. Now the two expenses. [acc] Accretion is 8% of the liability, $29,644. [dep] Depreciation is the asset retirement cost over 10 years, $37,055. [ok] Together, $66,699. The $4,000,000 is there to distract you. It has its own depreciation, and they didn't ask for that. Now the wrong answers. [x1] $29,644 is the accretion by itself. [x2] $37,055 is the depreciation by itself. [x4] And $80,000 just divides $800,000 by 10, and never discounts it.
+All four are legal duties, so that won't help you. Look at where each one comes from. [a1] An ARO comes from using an asset the way it's meant to be used. [a2] Remediation is for when something goes wrong. [ok] And a tank that leaks solvent is something going wrong. That's the one. [b1] For an ARO, Panda adds the cost to the asset, [c1] and it turns into expense over the asset's life. [b2] The cost of cleaning up a leak never goes on an asset. [c2] It's an expense as soon as it's probable, and Panda can estimate it. Now the others. [x1] A landfill fills up, and its permit says that it has to be capped. [x2] A nuclear plant reaches the end of its license, and the law says to take it down. [x3] And a lease ends, so the platform has to go. A contract can create the duty, too. Nothing went wrong in any of those three, so they're all AROs.
 
 ## Where to go next (outro)
 

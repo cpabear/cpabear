@@ -3,6 +3,7 @@ number: 7.2
 title: Exit costs and // one-time termination benefits
 subtitle: Closing a plant, one cost at a time
 bear: biplane
+question: MCQ-FAR-00313
 ---
 
 ## The day the board votes (hook)
@@ -123,27 +124,27 @@ So let's go back to that plan, and fill in December 31. Try it yourself first. W
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. is closing a plant, too. There are termination benefits, a contract, and a move, and you need the liability at December 31. Write down the date when each one is incurred, and then add up. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. This time, there's nothing to compute. A company has four costs or payments around year-end, and only one of them is a liability. For each one, ask what's already happened. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear owes $240,000
-[left 48]
-table fit Cost | December 31
-- @w Workers ;; @wx $600,000 × 2/6 | @wx $200,000
-- @c Contract ;; Canceled December 20 | 40,000
-- @m Moving ;; Not until May | 0
-- @ok (double) (hl@ok) Liability | $240,000
+# Only the cash creates a debt by year-end
+[left 46]
+table fit What creates the debt | When
+- @a1 Telling the workers, or // canceling a contract | Not yet
+- @a2 Overhauling the trucks | Year 2
+- @a3 The manager's work | Year 2
+- @ok (hl@ok) Taking the customers' cash | December
 [right]
 answers
-- @x1 $200,000 ;; Leaves out the contract
-- @ok $240,000
-- @x3 $290,000 ;; Adds the move, which is still to come
-- @x4 $640,000 ;; Records every worker's pay on day one
+- @x1 A plan, approved by the board... ;; Only an intention
+- @x2 Overhaul costs... ;; Polar can still avoid them
+- @x3 A manager's Year 2 salary... ;; Not earned yet
+- @ok Cash received in December...
 ```
 
-Start with the workers. [w] They have to stay from November 1 to April 30. That's six months, well past the 60 days, so spread it. Two months are done by year-end. [wx] Two sixths of $600,000 is $200,000. [c] Bear canceled the contract on December 20, so the $40,000 penalty is owed now, even though it's paid in January. [m] The move isn't until May, so it's zero. [ok] The total is $240,000. Now look at the wrong ones. [x1] $200,000 forgets the contract. [x3] $290,000 adds the move. [x4] And $640,000 records all of the workers' money on the day they were told. That's only right if they don't have to stay.
+Ask the same thing about all four. What's happened by December 31? The first one is the plant that opened this video. [x1] The board approved a plan, [a1] but nobody's told the workers, and nobody's canceled a contract. So it's only an intention, and Polar owes nothing. [x2] Polar expects to overhaul its trucks, [a2] but that work is in Year 2. It could sell the trucks instead, and never pay for it. [x3] The manager has signed a contract, [a3] but the salary is for work in Year 2, and none of it's been done. [ok] That leaves the cash. Customers paid in December, and they don't have their scooters yet. Polar has to deliver them, or give the money back. So it has a liability on December 31, and it's called unearned revenue.
 
 ## Where to go next (outro)
 

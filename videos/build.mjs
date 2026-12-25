@@ -579,12 +579,14 @@ const BLOCKS = {
     const h = Number(o.h ?? 600);
     return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${drawn.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
   },
+  /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
+  countdown: () => countdown(),
   answers: (args, items, t) => {
     const q = question();
     const long = q.choices.some((c) => c.plain.length > 34);
     const plain = (s) => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
     const found = items.map((item) => ({ ...item, parts: item.rest.split(/\s*;;\s*/) }));
-    for (const f of found) if (f.parts[0] !== "" && !q.choices.some((c) => c.plain === f.parts[0] || (f.parts[0].endsWith("...") && c.plain.startsWith(f.parts[0].slice(0, -3))))) fail(`${scene.id}: "${f.parts[0]}" is not a choice of ${meta.question ?? entry.question}`);
+    for (const f of found) if (f.parts[0] !== "" && !q.choices.some((c) => c.plain === f.parts[0] || (f.parts[0].endsWith("...") && c.plain.startsWith(f.parts[0].slice(0, -3))))) fail(`${scene.id}: "${f.parts[0]}" is not a choice of ${q.id}`);
     return `<div class="answers">${q.choices.map((c, n) => {
       const f = found.find((x) => c.plain === x.parts[0] || (x.parts[0].endsWith("...") && c.plain.startsWith(x.parts[0].slice(0, -3))));
       if (!f) return fail(`${scene.id}: no answer line for the choice "${c.plain}"`), "";
@@ -598,15 +600,24 @@ const pngSize = (path) => { const b = readFileSync(path); return [b.readUInt32BE
 
 // ------------------------------------------------------ questions and bears
 const docs = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? docs(join(dir, e.name)) : /\.mdx?$/.test(e.name) ? [join(dir, e.name)] : []));
-let asked;
-/** The practice question, word for word from its chapter. */
+const askedIDs = [meta.question ?? entry.question ?? []].flat().flatMap((ids) => ids.split(/,\s*/)); // more than one in a video of worked problems
+const isQuestion = (id) => /^question\d*$/.test(id);
+const asked = {};
+/** A scene's practice question, word for word from its chapter or practice set: the first for `question` and `answer`, the second for `question2` and `answer2`. */
 function question() {
-  if (asked) return asked;
-  const id = meta.question ?? entry.question;
-  const file = docs(join(REPO, "docs")).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
-  if (!file) throw new Error(`no question ${id} in docs/`);
+  const n = Number(/\d*$/.exec(scene.id)[0] || 1), id = askedIDs[n - 1];
+  if (asked[n]) return asked[n];
+  if (!id) throw new Error(`${scene.id}: the list names ${askedIDs.length} question(s)`);
+  const file = ["docs", "practice"].flatMap((dir) => docs(join(REPO, dir))).find((path) => readFileSync(path, "utf8").includes(`id="${id}"`));
+  if (!file) throw new Error(`no question ${id} in docs/ or practice/`);
   const body = new RegExp(`<MultipleChoice id="${id}">([\\s\\S]*?)</MultipleChoice>`).exec(readFileSync(file, "utf8"))[1];
-  const text = (s) => escape(s.trim()).replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "");
+  const text = (s) => escape(s.trim()).replace(/\\([$%*_|])/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(?<!\w)\*(\S.*?)\*(?!\w)/g, "$1").replace(/&lt;br ?\/?&gt;/g, "<br />").replace(/`/g, "")
+    .replace(/\b(Years?|Level|Part|Section|Form|Step|January|February|March|April|May|June|July|August|September|October|November|December) (?=\d)/g, "$1\u00a0").replace(/(\d) (?=(million|billion)\b)/g, "$1\u00a0"); // so "Year" and "1" stay on one line
+  // What the question asks, its last sentence, goes in a paragraph of its own, so the viewer finds it at a glance.
+  const asks = (s) => {
+    const at = [...s.matchAll(/([\w.]*)[.)] (?=([A-Z]\w*))/g)].filter((m) => !/^(Co|Inc|Corp|Ltd|U\.S|No|vs)$/.test(m[1]) || /^(What|Which|How)$/.test(m[2])).at(-1);
+    return at && s.endsWith("?") ? [s.slice(0, at.index + at[0].length - 1), s.slice(at.index + at[0].length)] : [s];
+  };
   const first = body.search(/^- /m);
   const stem = body.slice(0, first).trim().split(/\n\s*\n/).map((part) => {
     if (part.startsWith("|")) {
@@ -617,11 +628,10 @@ function question() {
     }
     if (part.startsWith("```")) return fail(`question ${id} has a code fence, which this script cannot show`), "";
     if (part.startsWith("- ") || part.startsWith("* ")) return `<ul>${part.split(/\n[-*] /).map((l) => `<li>${text(l.replace(/^[-*] /, ""))}</li>`).join("")}</ul>`;
-    return `<p>${text(part.replace(/\n/g, " "))}</p>`;
+    return asks(part.replace(/\n/g, " ")).map((p) => `<p>${text(p)}</p>`).join("");
   }).join("");
   const choices = [...body.slice(first).matchAll(/^- (\[o\] )?(.+)$/gm)].map((m) => ({ right: Boolean(m[1]), html: text(m[2]), plain: m[2].replace(/\\([$%*_|])/g, "$1").replace(/\*\*/g, "").replace(/\s+/g, " ").trim() }));
-  asked = { id, stem, choices };
-  return asked;
+  return (asked[n] = { id, stem, choices });
 }
 const images = ["auth", "home/marquee", "practice", "home/sections", "home", "flashcards", "about", "blueprint", "ask-ai"];
 function bear(id) {
@@ -700,11 +710,18 @@ const board = (lines, start, end, last) => {
   if (final && !leads.includes(before) && !["cap", "small"].includes(final)) parts.splice(-1, 0, ["wave", `<svg class="wave" viewBox="0 0 78.67 8"${fx(begin, "fade")}><path aria-hidden="true" d="M1 4q3.83-6.5 7.667 0${"t7.667 0".repeat(9)}" /></svg>`]);
   const html = parts.map(([, part]) => part).join("");
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
-  const asks = scenes.findIndex((s) => s.id === "question");
+  const asks = scenes.findIndex((s) => isQuestion(s.id));
   const striped = strips && stripHTML.length && scene.id !== "hook" && (asks < 0 || scenes.indexOf(scene) < asks);
   boardCount++;
   return `<div class="board${head ? "" : " headless"}${striped ? " striped" : ""}" id="b${boardCount}" data-start-at="${start.toFixed(2)}" data-end-at="${end.toFixed(2)}"${last && scene.keep ? "" : ` data-out="${(end - 0.28).toFixed(3)}"`}>${head ? `<div class="head"${fx(ht ?? begin)}>${inline(title)}</div>` : ""}<div class="body">${html}</div></div>`;
 };
+
+/** The dial that counts down while the viewer works: from [stop], through [pause 8]. */
+function countdown() {
+  const c = CUES.scenes[scene.id], stopAt = seconds("stop"), pause = c.pause ?? stopAt, count = Math.round(c.pauseLength ?? 8);
+  const digits = Array.from({ length: count }, (_, i) => `<div class="n" data-fx="set" data-t="${(i ? pause + i : stopAt + 0.4).toFixed(3)}" data-out="${(pause + i + 0.99).toFixed(3)}" data-outd="0.01">${count - i}</div>`).join("");
+  return `<div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" stroke="#ebedf0" /><circle cx="125" cy="125" r="112" stroke="#00ab4f" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause, "undraw", count)} /></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video</b><span>Work it out</span></p></div>`;
+}
 
 const sectionsHTML = [];
 rmSync(join(out, "kit"), { recursive: true, force: true });
@@ -717,18 +734,15 @@ for (const own of scenes) {
   scene = own;
   const c = CUES.scenes[scene.id];
   let html = "";
-  if (scene.id === "question") {
+  if (isQuestion(scene.id)) {
     const q = question();
     const long = q.choices.some((x) => x.plain.length > 34);
-    const stopAt = seconds("stop"), pause = c.pause;
     boardStart = c.start;
-    if (pause === undefined) fail("question: the narration needs [pause 8] after [stop]");
-    const count = Math.round(c.pauseLength ?? 8);
-    const digits = Array.from({ length: count }, (_, i) => `<div class="n" data-fx="set" data-t="${(i ? pause + i : stopAt + 0.4).toFixed(3)}" data-out="${(pause + i + 0.99).toFixed(3)}" data-outd="0.01">${count - i}</div>`).join("");
+    if (c.pause === undefined) fail(`${scene.id}: the narration needs [pause 8] after [stop]`);
     boardCount++;
-    html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}" data-out="${(c.end - 0.28).toFixed(3)}"><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>Practice question</b><span>${q.id}</span></div>
+    html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}" data-out="${(c.end - 0.28).toFixed(3)}"><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>${askedIDs.length > 1 ? `Question ${Number(scene.id.slice(8) || 1)} of ${askedIDs.length}` : "Practice question"}</b><span>${q.id}</span></div>
       <div class="qgrid" style="grid-template-columns:${long ? "1fr 1fr" : "1040px 1fr"}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x) => `<div><i></i><span>${x.html}</span></div>`).join("")}</div>
-      <div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" stroke="#ebedf0" /><circle cx="125" cy="125" r="112" stroke="#00ab4f" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause ?? stopAt, "undraw", count)} /></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video</b><span>Work it out</span></p></div></div></div></div>`;
+      ${countdown()}</div></div></div>`;
   } else {
     const boards = [];
     let lines = [];
@@ -936,10 +950,10 @@ for (const b of boards) {
 }
 // A long stretch in which nothing changes loses the viewer.
 const times = [...final.matchAll(/data-t="([\d.]+)"/g)].map((m) => Number(m[1])).filter((t) => t >= 0).sort((a, b) => a - b);
-const pauseAt = CUES.scenes.question?.pause ?? -1;
+const pausesAt = scenes.map((s) => CUES.scenes[s.id]).filter((s) => s.pauseLength > 4).map((s) => s.pause);
 times.push(total);
 const slow = [];
-for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > 13 && !(pauseAt >= times[i - 1] - 1 && pauseAt <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
+for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > 13 && !pausesAt.some((at) => at >= times[i - 1] - 1 && at <= times[i])) slow.push(`${times[i - 1].toFixed(0)}-${times[i].toFixed(0)} s`);
 if (slow.length) console.log(`note: nothing changes on screen for over 13 s at ${slow.join(", ")}`);
 if (sheet) {
   const per = 9;

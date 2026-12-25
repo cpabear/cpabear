@@ -4,6 +4,7 @@ title: Permanent and // temporary differences
 subtitle: Why the books and the tax return disagree
 bear: reg
 links: Accounting for Income Taxes, with practice questions and simulations
+question: MCQ-FAR-00571
 ---
 
 ## Two expenses that look the same (hook)
@@ -120,28 +121,20 @@ So you only need two questions. Does it ever reverse? [r1] If not, it's permanen
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak has two items this year, and both of them are about life insurance. You need the income tax expense for the year, and there's a payment in there to think about. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Four things happen at Panda Industries this year. You're looking for the one that creates an asset, so think about what happens later. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak's tax expense is $117,180
-[left 56]
-table
-- @w1 Book income | $600,000
-- @w2 Insurance proceeds | (50,000)
-- @w3 Insurance premiums | 8,000
-- @w4 (total) Taxable income | $558,000
-- @ok (double) Tax expense, at 21% | $117,180
-[right]
+# Panda's asset is the rent
 answers
-- @ok $117,180
-- @x1 $17,180 ;; What it still owes
-- @x2 $115,500 ;; Leaves out the premiums
-- @x3 $126,000 ;; Adjusts for nothing
+- @x1 Depreciation that is larger... ;; Smaller deductions later, so it is a liability
+- @x2 Interest earned on municipal bonds... ;; Permanent, so it is neither
+- @x3 Gross profit on an installment sale... ;; Taxed later, so it is a liability
+- @ok Rent collected in advance... ;; Taxed now, and not again when it is earned
 ```
 
-Start from the books. [w1] $600,000. [w2] The $50,000 of proceeds is never taxed, so take it out. [w3] The $8,000 of premiums is never deductible, so add it back. [w4] That's $558,000. There are no temporary differences, so there's no deferred tax. [ok] The expense is 21% of that, $117,180. Now the wrong answers. [x1] $17,180 subtracts the $100,000 that Kodiak already paid. That's what it still owes, and not the expense. [x2] $115,500 forgets to add back the premiums. [x3] And $126,000 is 21% of book income, as if nothing were different at all.
+Ask the same question about each one. What will it do to taxable income later? [x1] Bigger depreciation on the tax return means there's less left to deduct. Taxable income goes up later, so that's a liability. [x2] Municipal bond interest never gets taxed. It's permanent, so it creates neither one. [x3] The profit on an installment sale is in the books now, and it's taxed as the cash comes in. That's still ahead, so it's a liability. [ok] And the rent? Panda has already paid the tax on it. When it earns that rent, the books will show income that isn't taxed again. Taxable income will be lower than book income, and that's an asset.
 
 ## Where to go next (outro)
 

@@ -4,6 +4,7 @@ title: Measuring the lease liability // and the right-of-use asset
 subtitle: Which payments count, and what they are worth today
 bear: calculator
 links: Lease Accounting: the chapter, practice questions, and simulations
+question: MCQ-FAR-00562
 ---
 
 ## Where did $15,753 go? (hook)
@@ -185,27 +186,27 @@ Here's the whole thing. [r1] Find the lease term. [r2] Pick the payments that co
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly leases some equipment and pays its rent every January 1. There's a broker, and there's some cash back. You need the right-of-use asset, and you'll have two factors to choose from. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly leases a store, and the landlord gives it some money to fix it up. The question wants two numbers: the right-of-use asset, and the improvements. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly's right-of-use asset is $249,010
-[left 52]
-table
-- @w1 All six payments ;; $50,000 × 5.100197 | @w1b $255,010
-- @w2 Broker's commission | 4,000
-- @w3 Cash incentive | (10,000)
-- @ok (total) Right-of-use asset | $249,010
+# Grizzly records $520,000 and $240,000
+[left 56]
+bridge h=400 $
+- @w1 (start) Lease liability | 600000
+- @w2 Landlord's allowance | -80000
+- @w3 (total) Right-of-use asset | 520000
+text @w4 The improvements are a separate asset: **$240,000**
 [right]
 answers
-- @ok $249,010
-- @x1 $205,010 ;; The liability
-- @x2 $232,327 ;; Wrong factor
-- @x3 $259,010 ;; Forgets the cash back
+- @ok $520,000; $240,000
+- @x1 $600,000; $160,000 ;; Takes it off the wrong asset
+- @x2 $600,000; $240,000 ;; Leaves it out
+- @x3 $680,000; $240,000 ;; Adds it
 ```
 
-The payments come at the start of each year, so use the annuity due factor. [w1] $50,000, times 5.100197, is [w1b] $255,010. That one number already holds the first payment and the liability together. [w2] Add the $4,000 commission. [w3] Take away the $10,000 incentive. [ok] And the asset is $249,010. Now the wrong answers. [x1] $205,010 is the lease liability, which leaves out the payment that Grizzly made on the first day. It's a good answer to a different question. [x2] $232,327 uses the ordinary annuity factor, as if the rent came at the end of the year. [x3] And $259,010 adds the commission, but forgets the incentive.
+Start the asset from the liability. [w1] That's $600,000, and Grizzly hasn't paid anything yet, so there's nothing to add. [w2] The $80,000 is cash back from the landlord. It doesn't matter that it's meant for improvements. It's an incentive, so subtract it. [w3] The right-of-use asset is $520,000. [w4] Now the improvements. Grizzly made them, and Grizzly owns them, so they're an asset of their own, at what they cost: $240,000. [ok] There's your pair. Now the wrong answers. [x1] $600,000 and $160,000 takes the allowance off the improvements. [x2] $600,000 and $240,000 never uses it at all. [x3] And $680,000 adds it, as if Grizzly had paid the landlord.
 
 ## Where to go next (outro)
 

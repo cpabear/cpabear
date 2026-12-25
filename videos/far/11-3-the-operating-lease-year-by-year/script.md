@@ -4,6 +4,7 @@ title: The operating lease, // year by year
 subtitle: One flat expense, and what moves underneath it
 bear: bicycle
 links: Lease Accounting: the chapter, practice questions, and simulations
+question: MCQ-FAR-00566
 ---
 
 ## Where is the interest? (hook)
@@ -170,28 +171,28 @@ So work each year in this order. [r1] First, the flat cost: everything fixed, di
 
 ## Your turn (question)
 
-Now you try one from the book. Bear leases a warehouse, and the rent gets cheaper every year. They give you the opening balance, so you don't need any present values. You want the right-of-use asset at the end of Year 1. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Kodiak leases an office, and it gets some cash for signing. You need the lease cost for Year 1, and two of the numbers in there won't help you. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear's right-of-use asset is $69,498
+# Kodiak's lease cost is $34,000
 [left 56]
 table
-- @w1 Lease cost: $100,000 ÷ 4 | $25,000
-- @w2 Interest: $89,149 × 6% | (5,349)
-- @w3 (total) Amortization | $19,651
-- @w4 $89,149 - $19,651 | $69,498
-eq @li $54,498 liability | @pp + $15,000 prepaid | @pp **= $69,498**
+- @w1 Four payments of $36,000 | $144,000
+- @w2 Cash for signing | (8,000)
+- @w3 (total) Fixed cost of the lease | $136,000
+- @ok (double) Lease cost, over 4 years | $34,000
+note @w4 The rate and the present value? ;; They measure the liability. // The flat cost doesn't need them.
 [right]
 answers
-- @ok $69,498
-- @x1 $39,498 ;; Subtracts the prepaid rent
-- @x2 $54,498 ;; The liability
-- @x3 $64,149 ;; No interest taken out
+- @x1 $28,000 ;; All the cash in Year 1
+- @ok $34,000
+- @x2 $36,000 ;; Just the rent
+- @x3 $38,000 ;; Adds the cash
 ```
 
-[w1] The rent adds up to $100,000, so the lease cost is $25,000 a year. [w2] Interest is 6% of $89,149, or $5,349. [w3] That leaves $19,651 for the asset. [w4] Subtract it, and you're at $69,498. [ok] That's the answer. Now check it with the shortcut. Bear paid $40,000 and expensed $25,000, so it has $15,000 of prepaid rent. [li] With the interest added and the payment taken off, the liability is $54,498, [pp] and adding $15,000 gets you to the same place. Now the wrong answers. [x1] $39,498 subtracts the $15,000, as if the cost were ahead. [x2] $54,498 is just the liability. [x3] And $64,149 takes the whole $25,000 off the asset, and forgets that the interest is part of it.
+You want the flat number, so find the whole fixed cost first. [w1] Four payments of $36,000 come to $144,000. [w2] Kodiak got $8,000 back for signing, so subtract it. [w3] The lease really costs $136,000. [ok] Over four years, that's $34,000 a year. [w4] And the 5%, and the present value? You'd need those for the liability, but not for the flat cost. Now the wrong answers. [x1] $28,000 takes the whole $8,000 off the first year's rent. It gets spread out, like everything else. [x2] $36,000 is just the rent, and it forgets the cash. [x3] And $38,000 adds the cash, as if Kodiak had paid it.
 
 ## Where to go next (outro)
 

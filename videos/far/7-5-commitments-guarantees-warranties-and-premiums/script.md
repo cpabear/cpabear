@@ -4,6 +4,7 @@ title: Commitments, guarantees, // warranties, and premiums
 subtitle: Four promises, and which ones are liabilities
 bear: star
 strip: Commitment | Guarantee | Warranty | Premium
+question: MCQ-FAR-01206
 ---
 
 ## Four promises (hook)
@@ -147,28 +148,27 @@ Let's put the four side by side. [r1] A commitment [r1b] isn't on the balance sh
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. sells scooters with a two-year warranty. There's a balance left over from last year, new sales, and some claims that were paid. Draw the T-account, and find the ending balance. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Kodiak Corp. has four promises to buy raw materials, and only one of them belongs on this year's income statement. For each one, ask whether Kodiak can get out of it, and what the materials are worth now. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly's liability is $31,000
+# Stuck, and paying more than market
 [left 52]
-tacct Warranty liability
-- @beg right Beginning | 40,000
-- @acc right Accrued | 36,000
-- @paid left Claims | 45,000
-- @ok right (total) Ending | 31,000
-small @calc 6,000 × 5% × $120 = $36,000
+table fit Contract | Stuck with it? | Price is... | Loss?
+- @a First | @a1 No | Above market | @a2 No
+- @b Second | Yes | @b1 Below market | @b2 No
+- @c Third | Yes | @c1 At market | @c2 No
+- @d (hl@ok) Fourth | @d1 Yes | @d2 Above market | @ok Yes
 [right]
 answers
-- @ok $31,000
-- @x2 $36,000 ;; Only the new sales
-- @x3 $40,000 ;; Expenses claims when paid
-- @x4 $76,000 ;; Forgets the claims paid
+- @x1 A purchase order that Kodiak may cancel... ;; It can walk away
+- @x2 A noncancelable contract priced below... ;; A good deal, not a loss
+- @x3 A noncancelable contract priced at... ;; The price has not fallen yet
+- @ok A noncancelable contract priced above...
 ```
 
-Fill in the T-account. [beg] It starts at $40,000. [acc] Then Year 2's sales: [calc] 6,000 scooters, times 5%, times $120, is $36,000. [paid] Take out the $45,000 of claims that were paid. They were on scooters from both years, and that doesn't matter. [ok] The ending balance is $31,000. The $900 price is only there to distract you. Now the wrong answers. [x2] $36,000 is Year 2's accrual, without the balance from last year or the claims. [x3] $40,000 leaves the liability alone, and expenses the claims as they're paid. [x4] And $76,000 adds the new sales, but never takes the claims out.
+A commitment puts a loss on the books when two things are true. Kodiak is stuck with it, and the price is higher than the market. [a] Take the first one. The price is above the market, [a1] but Kodiak can cancel. [x1] [a2] It'll just walk away, so there's no loss. [b] It's stuck with the second one, [b1] but the price is below the market. [x2] [b2] That's a good deal, and you don't record a gain on it. [c] The third [c1] is right at the market today. [x3] Kodiak thinks that prices will fall next year, but they haven't yet. [c2] So there's no loss this year. [d] And the fourth one? [d1] Kodiak can't cancel, [d2] and the price is above the market. No customer has agreed to a price that would cover it, either. [ok] So Kodiak records the loss now, just like Polar did with its copper.
 
 ## Where to go next (outro)
 

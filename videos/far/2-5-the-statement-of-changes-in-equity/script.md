@@ -3,6 +3,7 @@ number: 2.5
 title: The statement of changes in equity
 subtitle: One grid, filled in a row at a time
 bear: knitting
+question: MCQ-FAR-01065
 ---
 
 ## More than it earned (hook)
@@ -214,31 +215,27 @@ Here it is on one screen. [r1] Net income and OCI raise equity, [r1b] in two dif
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Kodiak Corp. starts the year with $1,200,000 of equity, and six things happen. What's the total at the end? Before you add, ask whether each one changes the total at all. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book, and there's nothing to add up. Bear Co. does four things in Year 2, and only one of them brings total equity down. Picture a row on the grid for each one, and look at the total. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak: $1,420,000
-[left 52]
-table tight
-- @a0 January 1 | $1,200,000
-- @a1 Net income | 250,000
-- @a2 Other comprehensive loss | (15,000)
-- @a3 Common stock issued | 90,000
-- @a4 Cash dividends declared | (70,000)
-- @a5 Stock dividend | 0
-- @a6 Treasury stock purchased | (35,000)
-- @ok (double) December 31 | $1,420,000
-[right]
+# Four rows, and one with a total
+table tight Bear Co., Year 2 | Common and APIC | Retained | Total
+- @g1 40% stock dividend | @g1b Up | @g1b Down | @g1c 0
+- @g2 Three-for-one split | @g2b 0 | @g2b 0 | @g2b 0
+- @g3 Pays a Year 1 dividend | @g3b 0 | @g3b 0 | @g3b 0
+- @g4 Declares a dividend of land | @g4b 0 | @g4b Down | @g4c **Down**
+--- @ans
+# Bear: the property dividend
 answers
-- @w1 $1,360,000 ;; Subtracts the stock dividend
-- @ok $1,420,000
-- @w2 $1,435,000 ;; Leaves out the OCI loss
-- @w3 $1,440,000 ;; Subtracts only the dividends paid
+- @w1 Declaring a 40% stock dividend ;; Only moves amounts within equity
+- @w2 Splitting the common stock three for one ;; More shares, and no dollars
+- @w3 Paying a cash dividend declared in Year 1 ;; Equity went down in Year 1
+- @ok Declaring a property dividend of land ;; Bear now owes the land
 ```
 
-Let's fill in the total column. [a0] Start with $1,200,000. [a1] Net income adds $250,000. [a2] The other comprehensive loss takes away $15,000. [a3] The stock issued adds $90,000. [a4] The dividends take away all $70,000 that was declared. [a5] The stock dividend adds up to zero. [a6] And the treasury stock takes away $35,000. [ok] That's $1,420,000. Now the wrong answers. [w1] $1,360,000 subtracts the stock dividend, but that money never left equity. [w2] $1,435,000 forgets the loss in OCI. [w3] And $1,440,000 subtracts only the $50,000 that was paid. The $20,000 that Kodiak still owes is a liability, so it's already out of equity.
+Let's fill in a row for each one. [g1] The stock dividend is 40% this time, but it works the same way. [g1b] It moves an amount out of retained earnings and into the stock accounts, [g1c] so the total is zero. [g2] The split changes the number of shares, [g2b] and nothing else. [g3] The cash dividend was declared in Year 1, so that's when it came out of equity. [g3b] Paying it in Year 2 only settles a liability. [g4] That leaves the land. Bear will give it to its stockholders instead of cash, and that's called a property dividend. [g4b] It still comes out of retained earnings on the day it's declared, [g4c] so the total goes down. [ans] Here are the choices. [w1] The stock dividend is a trap if you only look at retained earnings. That goes down, but total equity doesn't. [w2] The split changes the shares and the par, not the dollars. [w3] Paying the cash dividend is the right idea in the wrong year. [ok] And declaring the property dividend is the answer. Cash or land, the date that counts is the declaration.
 
 ## Where to go next (outro)
 

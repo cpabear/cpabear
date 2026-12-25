@@ -474,110 +474,116 @@ Up, and it's a liability.
 Down, and it's an asset.
 
 108
-00:05:34,693 --> 00:05:36,690
+00:05:34,693 --> 00:05:36,851
 Now you try one from the book.
 
 109
-00:05:36,930 --> 00:05:42,050
-Kodiak has two items this year, and
-both of them are about life insurance.
+00:05:36,851 --> 00:05:40,011
+Four things happen at Panda
+Industries this year.
 
 110
-00:05:42,210 --> 00:05:44,610
-You need the income tax
-expense for the year,
+00:05:40,011 --> 00:05:43,225
+You're looking for the one
+that creates an asset,
 
 111
-00:05:44,610 --> 00:05:47,410
-and there's a payment in
-there to think about.
+00:05:43,225 --> 00:05:45,491
+so think about what happens later.
 
 112
-00:05:47,570 --> 00:05:49,936
+00:05:45,491 --> 00:05:47,856
 Stop the video here, and work it out.
 
 113
-00:05:58,636 --> 00:06:00,229
-Start from the books.
+00:05:56,556 --> 00:05:59,310
+Ask the same question about each one.
 
 114
-00:06:00,229 --> 00:06:02,629
-$600,000.
+00:05:59,470 --> 00:06:02,190
+What will it do to taxable income later?
 
 115
-00:06:02,789 --> 00:06:07,589
-The $50,000 of proceeds is
-never taxed, so take it out.
+00:06:02,430 --> 00:06:07,310
+Bigger depreciation on the tax return
+means there's less left to deduct.
 
 116
-00:06:07,749 --> 00:06:12,949
-The $8,000 of premiums is never
-deductible, so add it back.
+00:06:07,310 --> 00:06:11,470
+Taxable income goes up later,
+so that's a liability.
 
 117
-00:06:12,949 --> 00:06:16,309
-That's $558,000.
+00:06:11,630 --> 00:06:14,590
+Municipal bond interest never gets taxed.
 
 118
-00:06:16,309 --> 00:06:20,629
-There are no temporary differences,
-so there's no deferred tax.
+00:06:14,590 --> 00:06:17,550
+It's permanent, so it creates neither one.
 
 119
-00:06:20,629 --> 00:06:27,629
-The expense is 21% of that, $117,180.
+00:06:17,710 --> 00:06:20,949
+The profit on an installment
+sale is in the books now,
 
 120
-00:06:27,749 --> 00:06:29,589
-Now the wrong answers.
+00:06:20,949 --> 00:06:23,470
+and it's taxed as the cash comes in.
 
 121
-00:06:29,589 --> 00:06:36,629
-$17,180 subtracts the $100,000
-that Kodiak already paid.
+00:06:23,470 --> 00:06:26,590
+That's still ahead, so it's a liability.
 
 122
-00:06:36,629 --> 00:06:40,309
-That's what it still owes,
-and not the expense.
+00:06:26,590 --> 00:06:27,790
+And the rent?
 
 123
-00:06:40,309 --> 00:06:45,749
-$115,500 forgets to add back the premiums.
+00:06:27,790 --> 00:06:30,350
+Panda has already paid the tax on it.
 
 124
-00:06:45,749 --> 00:06:52,761
-And $126,000 is 21% of book income,
-as if nothing were different at all.
+00:06:30,350 --> 00:06:31,710
+When it earns that rent,
 
 125
-00:06:53,461 --> 00:06:57,461
+00:06:31,710 --> 00:06:34,830
+the books will show income
+that isn't taxed again.
+
+126
+00:06:34,830 --> 00:06:39,041
+Taxable income will be lower than
+book income, and that's an asset.
+
+127
+00:06:39,741 --> 00:06:43,741
 So the fine was permanent, and
 the warranty was temporary.
 
-126
-00:06:57,461 --> 00:06:59,221
+128
+00:06:43,741 --> 00:06:45,501
 That's all it takes to sort them.
 
-127
-00:06:59,381 --> 00:07:02,359
+129
+00:06:45,661 --> 00:06:48,640
 The full chapter is free on cpabear.com,
 
-128
-00:07:02,359 --> 00:07:05,781
+130
+00:06:48,640 --> 00:06:52,061
 along with practice
 questions and simulations.
 
-129
-00:07:05,781 --> 00:07:09,801
+131
+00:06:52,061 --> 00:06:56,082
 In the next video, we'll put
 numbers on the temporary ones,
 
-130
-00:07:09,801 --> 00:07:13,701
+132
+00:06:56,082 --> 00:06:59,981
 and watch a deferred tax
 liability grow, and then shrink.
 
-131
-00:07:13,701 --> 00:07:14,725
+133
+00:06:59,981 --> 00:07:01,005
 See you there.

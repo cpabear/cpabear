@@ -3,6 +3,7 @@ number: 2.6
 title: Cash flows 1: operating, // investing, or financing?
 subtitle: Three buckets, and the items that land in the wrong one
 bear: piggy
+question: MCQ-FAR-01001
 ---
 
 ## Three theaters (hook)
@@ -157,31 +158,29 @@ Here it is on one screen. [r1] Interest, paid or received, and taxes: [r1b] oper
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Polar Co. has seven cash transactions, and you want net cash used in investing activities. Put each one in a bucket first, and then add up only the bucket you need. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Before you can sort Bear Co.'s cash flows, you need to know how much of a change the statement has to explain. So go down the balance sheet, and decide what counts. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar: $105,000 used in investing
-[left 54]
-table tight
-- @a1 Equipment bought | ($150,000)
-- @a2 Land sold | 55,000
-- @a3 Loan to a supplier | (30,000)
-- @a4 Principal collected on a note | 20,000
-- @ok (double) Investing | ($105,000)
-- @a5 (quiet) Interest on the note | Operating
-- @a6 (quiet) Treasury bill, 60 days | Not a cash flow
-- @a7 (quiet) Dividends paid | Financing
+# Bear: $20,000 to explain
+[left 56]
+stack max=180 January 1
+- @c1 gray 120 $120,000 ;; Cash, equivalents
+- @r1 green 40 $40,000 ;; Restricted
+stack max=180 December 31
+- @c2 gray 150 $150,000 ;; Cash, equivalents
+- @r2 green 30 $30,000 ;; Restricted
+eq @d $180,000 - $160,000 | @ok **= $20,000**
 [right]
 answers
-- @w1 $102,000 ;; Counts the interest collected
-- @ok $105,000
-- @w2 $120,000 ;; Uses the land's carrying amount
-- @w3 $130,000 ;; Counts the Treasury bill
+- @ok $20,000
+- @w1 $30,000 ;; Leaves out restricted cash
+- @w2 $45,000 ;; Counts the stock
+- @w3 $85,000 ;; Net income
 ```
 
-Let's sort them. [a1] The equipment is investing, $150,000 out. [a2] The land is investing too, and it's the $55,000 of cash that counts, not the $40,000 it was carried at. [a3] The loan to the supplier is $30,000 out. [a4] The principal on the note is $20,000 in. [a5] The interest on that note is operating. [a6] The Treasury bill is due in 60 days, so it's a cash equivalent, and it isn't a cash flow. [a7] The dividends are financing. [ok] Out goes $180,000, in comes $75,000, and that's $105,000 used. Now the wrong answers. [w1] $102,000 lets the $3,000 of interest into investing. [w2] $120,000 uses the land's carrying amount. [w3] And $130,000 treats the Treasury bill as an investment.
+Three things count: cash, cash equivalents, and restricted cash. [c1] On January 1, Bear has $120,000 of the first two, [r1] and $40,000 that's restricted under a loan agreement. That's $160,000. [c2] On December 31, it has $150,000, [r2] and $30,000 that's restricted. That's $180,000. [d] So take one from the other, [ok] and the statement has $20,000 to explain. Now the wrong answers. [w1] $30,000 leaves out the restricted cash. That went down by $10,000, and it belongs in the total. [w2] $45,000 counts Bear's investments in stock. Those went up by $25,000, but stock isn't a cash equivalent. If Bear bought more of it, that's an investing outflow, so it helps to explain the change. It isn't part of it. [w3] And $85,000 is net income. That tells you what Bear earned, not how much its cash went up.
 
 ## Where to go next (outro)
 

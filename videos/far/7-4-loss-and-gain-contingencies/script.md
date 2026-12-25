@@ -3,6 +3,7 @@ number: 7.4
 title: Loss and // gain contingencies
 subtitle: Accrue it, disclose it, or leave it out
 bear: scale
+question: MCQ-FAR-01201
 ---
 
 ## Somebody sues (hook)
@@ -155,27 +156,27 @@ Let's see if you can do it. Cub has five letters from its lawyer. Say what you'd
 
 ## Your turn (question)
 
-Now you try one from the book. Bear Co. has two lawsuits. You'll get what the plaintiff wants, what the lawyer thinks, and a range for each one. Decide where each suit goes first, and only then pick a number. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Bear Co. has four lawsuits, and the question tells you what its lawyer thinks of each one. Put every suit through the two tests, and find the one that passes both. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear accrues $300,000
+# Bear accrues $80,000 on the first suit
 [left 52]
-table fit Suit | Liability
-- @lik First: probable ;; @est $300,000 to $900,000, no best | @acc $300,000
-- @lik2 Second: reasonably possible ;; @lik2 $100,000 to $250,000 | @zero 0
-- @ok (double) (hl@ok) Accrue | $300,000
-small @dis Disclose: up to $600,000 more on the first suit, and the second suit's range
+table fit Suit | Probable? | Estimate? | Accrue
+- @a First | @a1 Yes | @a2 Yes | @ok **$80,000**
+- @b Second | @b1 No | Yes | 0
+- @c Third | Yes | @c1 No | 0
+- @d Fourth | @d1 No | | 0
 [right]
 answers
-- @ok $300,000
-- @x2 $400,000 ;; Accrues the second suit too
-- @x3 $600,000 ;; Takes the middle of the range
-- @x4 $900,000 ;; Takes the top of the range
+- @ok A loss is probable, with a range...
+- @x1 A loss is reasonably possible... ;; Disclose it, with the $120,000
+- @x2 A loss is probable, but no amount... ;; Disclose it, with no estimate
+- @x3 A loss is remote... ;; Usually nothing
 ```
 
-Take the first suit. [lik] It's probable, and there's a range, [est] with no best number in it. [acc] So accrue the low end, $300,000. [lik2] The second suit is only reasonably possible, [zero] so nothing gets recorded for it. [ok] The liability is $300,000. [dis] In the notes, Bear says the first suit could cost up to $600,000 more, and gives the range for the second. Now the wrong answers. [x2] $400,000 adds the low end of the second suit. [x3] $600,000 is the middle of the first range. [x4] $900,000 is the top of it. And the $1,500,000 the plaintiff wants isn't even a choice, because it's not an estimate.
+Take them one at a time. [a] For the first suit, [a1] a loss is probable. [a2] There's a range, and a range counts as an estimate. So it passes both tests. [ok] There's no best number in it, so Bear accrues the low end, $80,000, and discloses up to $120,000 more. [b] The second suit has a good estimate, [b1] but the loss is only reasonably possible. It fails the first test. [x1] So Bear discloses it, and records nothing. [c] In the third, the loss is probable, [c1] but nobody can put a number on it, so it fails the second test. [x2] Bear discloses that one, too, and says there's no estimate. [d] And the fourth is remote. [x3] The $2,000,000 is only what the plaintiff wants, so don't let the size of it worry you. Usually, Bear doesn't even disclose it.
 
 ## Where to go next (outro)
 

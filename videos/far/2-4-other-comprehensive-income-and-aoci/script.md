@@ -3,6 +3,7 @@ number: 2.4
 title: Other comprehensive income // and AOCI
 subtitle: The gains that skip net income, and how they come back
 bear: camera
+question: MCQ-FAR-00068
 ---
 
 ## The same gain, twice (hook)
@@ -173,27 +174,29 @@ Here it is on one screen. [r1] Four kinds of items go to OCI. [r1b] {PUFI|Puffy}
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Grizzly Inc. sells one available-for-sale security during the year, and buys another. What's its OCI for Year 2? Go one security at a time. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book, and it's a short one. Polar Co. has four items that sound a lot alike, and only one of them belongs in OCI. Run each one past the list. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: OCI of $10,000
-[left 56]
-table Grizzly's Year 2 OCI |
-- @a1 New security ;; $50,000 to $70,000 | $20,000
-- @a2 Old security, up before the sale ;; $90,000 to $93,000 | 3,000
-- @a3 Reclassified on the sale ;; $80,000 to $93,000 | (13,000)
-- @ok (double) OCI | $10,000
-[right]
+# Where a change in value goes
+stack max=4 Stock
+- @st gray 4 Net income
+stack max=4 Trading securities
+- @tr gray 4 Net income
+stack max=4 Available-for-sale debt securities
+- @cr gray 1 Net income ;; Credit loss
+- @non green 3 OCI ;; Everything else
+--- @ans
+# Polar: the noncredit decline goes to OCI
 answers
-- @w1 $7,000 ;; Leaves out the $3,000 rise
-- @ok $10,000
-- @w2 $20,000 ;; Ignores the one that was sold
-- @w3 $23,000 ;; Forgets to reclassify
+- @w1 An unrealized gain on equity... ;; Stock is not on the list
+- @w2 A foreign currency transaction loss... ;; A transaction, not a translation
+- @ok A noncredit decline... ;; The U in PUFI
+- @w3 An unrealized gain on debt... ;; Trading is not on the list
 ```
 
-Start with the easy one. [a1] The new security went from $50,000 to $70,000, so that's a $20,000 gain in OCI. [a2] The old one started the year at $90,000, and rose to $93,000 before it was sold. That's $3,000 more. [a3] Then the sale. Grizzly paid $80,000 for it, so the whole gain is $13,000, and all of it leaves OCI. [ok] $20,000 plus $3,000, less $13,000, is $10,000. Now the wrong answers. [w1] $7,000 takes out the $13,000, but never puts in the last $3,000. [w2] $20,000 looks only at the new security. [w3] And $23,000 forgets the reclassification, so the old gain is counted twice.
+Three of the four are about investments, so sort those first. [st] When stock changes in value, all of it goes to net income. [tr] The same goes for trading securities. Available-for-sale debt is different, because the change can have two parts. [cr] If some of the drop is a credit loss, that part goes to net income. [non] Everything else goes to OCI. [ans] The question says a noncredit decline, [ok] so that's the answer. It's a loss, and OCI takes losses as well as gains. Now the wrong answers. [w1] The first one is stock. It doesn't matter how easy it is to find the price. [w2] The second one is the one to be careful with. Translation is on the list, and that's for turning a subsidiary's statements into dollars. But this is a bill that Polar owes in euros. That's a transaction, so it's in net income. [w3] And the last one is a debt security, but it's trading, so its gains don't wait.
 
 ## Where to go next (outro)
 

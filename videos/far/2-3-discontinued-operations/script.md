@@ -4,6 +4,7 @@ title: Discontinued operations
 subtitle: One company, and a statement in two parts
 bear: coffee
 strip: Does it qualify? | Year's results | Write-down | Net of tax
+question: MCQ-FAR-01028
 ---
 
 ## A drop that is not what it looks like (hook)
@@ -177,30 +178,29 @@ Here it is on one screen. [r1] To qualify, [r1b] it has to be a component, and s
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Bear Co. is selling its restaurant division. You have an operating loss, a carrying amount, a fair value, and the costs to sell. What's the loss from discontinued operations, net of tax? There's one number in there that you don't need. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Grizzly Inc. is selling its printing division, and there's nothing to compute. You have four costs, and only one of them has to go with the division. Watch the dates, and watch the word "must". [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear Co.: a loss of $270,000
-[left 52]
-table Bear's restaurants |
-- @a1 Fair value less costs to sell | $1,300,000
-- @a2 Carrying amount | 1,500,000
-- @a3 (total) Impairment loss | $200,000
-- @a4 Operating loss | 160,000
-- @a5 (total) Before tax | $360,000
-- @a6 Tax benefit at 25% | (90,000)
-- @ok (double) Net of tax | $270,000
-[right]
+# What goes with the printing division
+timeline 0..12
+- 0 January 1, Year 2
+- @held 7 August 1 ;; Held for sale
+- 12 December 31, Year 2
+- @dep span gray 0..7 Depreciation
+- @int span green row=2 0..12 Interest on the loan that the sale pays off
+text @head Head office costs stay behind, with the rest of Grizzly
+--- @ans
+# Only the loan's interest has to go with it
 answers
-- @w1 $120,000 ;; Leaves out the write-down
-- @w2 $232,500 ;; Forgets the costs to sell
-- @ok $270,000
-- @w3 $360,000 ;; Stops before tax
+- @x1 Head office costs... ;; The sale does not make them go away
+- @ok Interest on a loan... ;; The loan ends when the division is sold
+- @x2 Depreciation... ;; It stopped on August 1
+- @x3 Interest on corporate bonds... ;; Allowed, but not required
 ```
 
-Start with the write-down. [a1] Fair value is $1,350,000. Take off $50,000 of costs to sell, and that's $1,300,000. [a2] The division is carried at $1,500,000, [a3] so the impairment loss is $200,000. [a4] Add the operating loss of $160,000. [a5] That's $360,000 before tax. [a6] The tax benefit is 25% of that, $90,000. [ok] And the loss, net of tax, is $270,000. Now the wrong answers. [w1] $120,000 is only the operating loss, after tax. It forgets the write-down. [w2] $232,500 writes the division down to fair value, and forgets the costs to sell. [w3] $360,000 is the right loss, but before tax. And the $900,000 of continuing income? You didn't need it.
+Let's put the costs on a timeline. [held] The division was held for sale on August 1. [dep] So its depreciation runs from January through July, and there it stops. [int] Interest doesn't stop. If a loan has to be paid back when the division is sold, its interest goes with the division, for the whole year. [head] And head office costs will still be there after the sale, so they stay with the rest of Grizzly. [ans] Now go down the list. [x1] Head office costs are out, even though Grizzly used to charge them to the division. [ok] The interest on the loan to be repaid is the answer. [x2] The depreciation is there to test the date. Grizzly has seven months of it, but the choice asks for August to December, and there's none after August 1. [x3] And the bonds have nothing to do with the division. Grizzly is allowed to give it a share of that interest, but it doesn't have to, and the question says "must".
 
 ## Where to go next (outro)
 

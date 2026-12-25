@@ -490,122 +490,112 @@ check that the gap is the
 accrued or prepaid rent.
 
 111
-00:07:00,028 --> 00:07:02,348
+00:07:00,028 --> 00:07:02,180
 Now you try one from the book.
 
 112
-00:07:02,348 --> 00:07:06,828
-Bear leases a warehouse, and the
-rent gets cheaper every year.
+00:07:02,180 --> 00:07:06,420
+Kodiak leases an office, and
+it gets some cash for signing.
 
 113
-00:07:06,828 --> 00:07:11,388
-They give you the opening balance, so
-you don't need any present values.
+00:07:06,420 --> 00:07:08,779
+You need the lease cost for Year 1,
 
 114
-00:07:11,388 --> 00:07:14,988
-You want the right-of-use
-asset at the end of Year 1.
+00:07:08,779 --> 00:07:11,980
+and two of the numbers
+in there won't help you.
 
 115
-00:07:14,988 --> 00:07:17,465
+00:07:11,980 --> 00:07:14,323
 Stop the video here, and work it out.
 
 116
-00:07:26,165 --> 00:07:33,349
-The rent adds up to $100,000, so
-the lease cost is $25,000 a year.
+00:07:23,023 --> 00:07:27,783
+You want the flat number, so
+find the whole fixed cost first.
 
 117
-00:07:33,509 --> 00:07:42,269
-Interest is 6% of $89,149, or $5,349.
+00:07:27,783 --> 00:07:33,543
+Four payments of $36,000 come to $144,000.
 
 118
-00:07:42,269 --> 00:07:46,829
-That leaves $19,651 for the asset.
+00:07:33,543 --> 00:07:37,943
+Kodiak got $8,000 back for
+signing, so subtract it.
 
 119
-00:07:46,829 --> 00:07:51,669
-Subtract it, and you're at $69,498.
+00:07:37,943 --> 00:07:42,223
+The lease really costs $136,000.
 
 120
-00:07:51,669 --> 00:07:53,029
-That's the answer.
+00:07:42,223 --> 00:07:46,063
+Over four years, that's $34,000 a year.
 
 121
-00:07:53,029 --> 00:07:54,869
-Now check it with the shortcut.
+00:07:46,063 --> 00:07:48,943
+And the 5%, and the present value?
 
 122
-00:07:55,029 --> 00:08:03,349
-Bear paid $40,000 and expensed $25,000,
-so it has $15,000 of prepaid rent.
+00:07:48,943 --> 00:07:53,583
+You'd need those for the liability,
+but not for the flat cost.
 
 123
-00:08:03,349 --> 00:08:08,224
-With the interest added
-and the payment taken off,
-
-124
-00:08:08,224 --> 00:08:14,469
-the liability is $54,498, and adding
-$15,000 gets you to the same place.
-
-125
-00:08:15,109 --> 00:08:16,949
+00:07:53,583 --> 00:07:55,423
 Now the wrong answers.
 
+124
+00:07:55,423 --> 00:08:00,623
+$28,000 takes the whole $8,000
+off the first year's rent.
+
+125
+00:08:00,623 --> 00:08:03,343
+It gets spread out, like everything else.
+
 126
-00:08:16,949 --> 00:08:24,149
-$39,498 subtracts the $15,000,
-as if the cost were ahead.
+00:08:03,343 --> 00:08:08,183
+$36,000 is just the rent,
+and it forgets the cash.
 
 127
-00:08:24,149 --> 00:08:29,189
-$54,498 is just the liability.
+00:08:08,183 --> 00:08:12,842
+And $38,000 adds the cash,
+as if Kodiak had paid it.
 
 128
-00:08:29,189 --> 00:08:33,822
-And $64,149 takes the whole
-$25,000 off the asset,
-
-129
-00:08:33,822 --> 00:08:38,218
-and forgets that the
-interest is part of it.
-
-130
-00:08:38,918 --> 00:08:41,238
+00:08:13,542 --> 00:08:15,862
 So the interest was there all along.
 
-131
-00:08:41,238 --> 00:08:44,198
+129
+00:08:15,862 --> 00:08:18,822
 It's just hidden inside a flat number.
 
-132
-00:08:44,198 --> 00:08:47,026
+130
+00:08:18,822 --> 00:08:21,649
 The full chapter is free on cpabear.com,
 
-133
-00:08:47,026 --> 00:08:50,438
+131
+00:08:21,649 --> 00:08:25,062
 along with practice
 questions and simulations.
 
-134
-00:08:50,438 --> 00:08:53,669
+132
+00:08:25,062 --> 00:08:28,292
 In the next video, we'll
 take an identical truck,
 
-135
-00:08:53,669 --> 00:08:55,558
+133
+00:08:28,292 --> 00:08:30,182
 and make it a finance lease.
 
-136
-00:08:55,558 --> 00:09:00,358
+134
+00:08:30,182 --> 00:08:34,982
 The interest comes out into the open,
 and the expense stops being flat.
 
-137
-00:09:00,358 --> 00:09:01,408
+135
+00:08:34,982 --> 00:08:36,031
 See you there.

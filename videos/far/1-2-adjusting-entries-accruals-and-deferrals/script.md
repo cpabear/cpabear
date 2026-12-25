@@ -3,6 +3,7 @@ number: 1.2
 title: Adjusting entries: // accruals and deferrals
 subtitle: What to do when the cash and the work fall in different years
 bear: hourglass
+question: MCQ-FAR-00900
 links: Adjusting Journal Entries: the chapter, practice questions, and a simulation
 ---
 
@@ -177,29 +178,31 @@ Here are all four on one screen. When the cash came first, [r1] an expense goes 
 
 ## Your turn (question)
 
-Now you try one from the book. Kodiak Partners has made no adjusting entries at all, and it needs four of them. Sort out which came first in each one, the cash or the work. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly Inc. pays for a year of rent in advance, and it needs one adjusting entry. Before you adjust anything, check which account it debited. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Kodiak: $143,500
-[left 54]
-table
-- @s0 Unadjusted income | $150,000
-- @s1 Interest earned | 2,000
-- @s2 Wages owed | (7,000)
-- @s3 Insurance used ;; $18,000 × 3/12 | (4,500)
-- @s4 Service earned ;; $12,000 × 1/4 | 3,000
-- @s5 (double) Pretax income | $143,500
-[right]
+# Nine months are used, and three are left
+timeline 0..12
+- 0 April 1, Year 1
+- 9 December 31, Year 1
+- @used span gray 0..9 $27,000 used
+- @left span green 9..12 $9,000 left
+table | Rent expense | Prepaid rent
+- @s1 April 1 | $36,000 | $0
+- @adj Adjustment | (9,000) | @adj2 9,000
+- @fin (total) December 31 | $27,000 | $9,000
+--- @ans
+# Grizzly moves $9,000 to prepaid rent
 answers
-- @ok $143,500
-- @w1 $145,000 ;; The accruals only
-- @w2 $148,500 ;; The deferrals only
-- @w3 $150,500 ;; Leaves out the wages
+- @ok Debit prepaid rent $9,000... ;; The three months that are left
+- @w1 Debit prepaid rent $27,000... ;; Moves the part that was used
+- @w2 Debit rent expense $9,000... ;; Runs the wrong way
+- @w3 Debit rent expense $27,000... ;; For a payment debited to prepaid rent
 ```
 
-[s0] Start with $150,000. Two of these are accruals. [s1] The interest was earned in Year 1, so add $2,000. [s2] The wages were earned by the employees in Year 1, so subtract $7,000. The other two are deferrals. [s3] Three months of the insurance have been used, and that's $4,500 of expense. [s4] And one of the client's four months has been earned, which is $3,000 of revenue. [s5] That comes to [ok] $143,500. Now look at the wrong answers. [w1] $145,000 has the accruals, but skips the deferrals. [w2] $148,500 has the deferrals, but skips the accruals, maybe because no cash has moved. [w3] And $150,500 forgets the wages. Every one of them is a missed entry.
+First, find out where the $36,000 went. [s1] Grizzly debited all of it to rent expense, so there's no asset at all yet. Now, how much has it used? [used] April through December is nine months, and at $3,000 a month, that's $27,000. [left] The other three months, $9,000, are still ahead. So the expense is too high by $9,000. [adj] Take that out of rent expense, [adj2] and put it in prepaid rent. [fin] Now both accounts are right. [ans] So here's the entry. [ok] Debit prepaid rent, and credit rent expense, for $9,000. Now the wrong answers. [w1] The first one moves $27,000 to the balance sheet, but that's the part that's gone. [w2] The next one has the right amount, but it runs backwards. It makes the expense even higher. [w3] And the last one would be right if Grizzly had debited prepaid rent on April 1. It didn't. The price of a renewal has nothing to do with Year 1.
 
 ## Where to go next (outro)
 

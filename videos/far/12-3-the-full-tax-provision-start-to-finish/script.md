@@ -4,6 +4,7 @@ title: The full tax provision, // start to finish
 subtitle: One worksheet, and one entry
 bear: knitting
 links: Accounting for Income Taxes, with practice questions and simulations
+question: MCQ-FAR-01294
 ---
 
 ## Three answers to one question (hook)
@@ -146,29 +147,30 @@ So here's the whole path. [s1] Current tax [s1b] is taxable income, times the ra
 
 ## Your turn (question)
 
-Now you try one from the book. Polar has three differences, and you need its total income tax expense. One of the other numbers in there doesn't belong. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Panda has been sending in its estimated payments, and you need to know whether it gets anything back. Think about which column that depends on. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Polar's total tax expense is $182,700
-[left 60]
-table tight Polar, Year 1 | This year | Later
-- @w1 Book income | $900,000 |
-- @w2 Bond interest | (30,000) | @w2 never
-- @w3 Depreciation | (70,000) | 70,000
-- @w4 Rent in advance | 25,000 | (25,000)
-- @w5 (total) Taxable income | $825,000 | $45,000
-- @w6 Tax, at 21% | $173,250 | $9,450
+# Panda gets back $16,200
+[left 56]
+table tight Panda, Year 1 | This year | Later
+- @w1 Book income | $400,000 | 
+- @w2 Bond interest | (20,000) | @w2 never
+- @w3 Depreciation | (100,000) | @w3 100,000
+- @w4 (total) Taxable income | $280,000 | $100,000
+- @w5 Tax, at 21% | $58,800 | @w8 $21,000
+- @w6 Already paid | (75,000) |
+- @ok (double) Overpaid | $16,200 |
 [right]
 answers
-- @ok $182,700
-- @x1 $163,800 ;; Signs reversed
-- @x2 $168,000 ;; No liability
-- @x3 $173,250 ;; Current only
+- @x1 $0 ;; Uses the total expense
+- @x2 $12,000 ;; Taxes the interest
+- @ok $16,200
+- @x3 $58,800 ;; The current tax
 ```
 
-Use the same two columns. [w1] Start with $900,000. [w2] The bond interest is never taxed, so it's gone from both. [w3] The extra depreciation comes off this year, and goes in the later column. [w4] The rent is taxed now, so add it this year, and take it off later. [w5] That's $825,000 this year, and $45,000 later. [w6] The tax is $173,250, plus $9,450. [ok] Together, that's $182,700. Now the wrong ones. [x1] $163,800 has the deferred taxes backward. [x2] $168,000 remembers the asset for the rent, but forgets the liability for the depreciation. [x3] And $173,250 stops at the tax return. The number that didn't belong was the dividends. They don't affect tax expense at all.
+A refund depends only on this year's tax return, so work down the first column. [w1] Start with $400,000. [w2] Take out the bond interest. [w3] Take out the extra depreciation. [w4] That's $280,000 of taxable income, [w5] and $58,800 of tax. [w6] But Panda has already paid $75,000. [ok] So it overpaid by $16,200, and that's a receivable. Now the wrong ones. [x1] $0 compares the payments with the total expense. [w8] That includes $21,000 of deferred tax, which Panda doesn't owe yet. [x2] $12,000 forgets to take out the bond interest. [x3] And $58,800 is the tax for the year, before the payments.
 
 ## Where to go next (outro)
 

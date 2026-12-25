@@ -153,4 +153,4 @@ The question starts from the operating lease, so do that one first. [w1] Its exp
 
 ## Where to go next (outro)
 
-That's the last of the lease videos. Same truck, same cash, and two ways to tell the story. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you account for one lease of each kind. [next] In the next video, we'll start on income taxes, and find out why the income in the books and the income on the tax return are almost never the same number. [date] See you there.
+Same truck, same cash, and two ways to tell the story. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you account for one lease of each kind. [next] That's all the lease rules you need. In the next video, we'll put them to work on four short problems. [date] See you there.

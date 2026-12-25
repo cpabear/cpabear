@@ -3,6 +3,7 @@ number: 2.1
 title: The classified balance sheet: current or noncurrent?
 subtitle: Where the line falls, and what moves across it
 bear: scale
+question: MCQ-FAR-00314
 ---
 
 ## Three items that look wrong (hook)
@@ -182,30 +183,31 @@ Here's the whole thing on one screen. [r1] The line is one year from the balance
 
 ## Your turn (question)
 
-Now you try one. This question is from the book. Grizzly Inc. has six liabilities, and you want the total that's current. Check the date on each one. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one. This question is from the book. Polar Co. sells three-year subscriptions, and customers pay for all three years up front. Take out what Polar has already earned, and then find the line. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly: $250,000
-[left 52]
-table
-- @s1 Accounts payable | $90,000
-- @s2 Accrued interest payable | 12,000
-- @s3 Gift cards | 18,000
-- @s4 Cash dividends declared | 30,000
-- @s5 Note, one installment of five | 100,000
-- @s6 (quiet) Bonds due in Year 8 | Noncurrent
-- @s7 (double) Current liabilities | $250,000
+# Polar: $240,000 on each side of the line
+[left 58]
+eq @s1 2,000 × $360 | @s2 = $720,000
+stack max=720 Three years of issues
+- @y1 gray 240 $240,000 ;; Year 1
+- @y2 green 240 $240,000 ;; Year 2
+- @y3 gray 240 $240,000 ;; Year 3
+table December 31, Year 1 |
+- @t1 Earned in Year 1 | $240,000
+- @t2 Current liability | 240,000
+- @t3 Noncurrent liability | 240,000
 [right]
 answers
-- @w1 $150,000 ;; Leaves out the installment
-- @w2 $232,000 ;; Leaves out the gift cards
-- @ok $250,000
-- @w3 $650,000 ;; Counts all five installments
+- @w1 $0; $0 ;; Treats it all as earned
+- @w2 $0; $480,000 ;; All noncurrent
+- @ok $240,000; $240,000
+- @w3 $480,000; $0 ;; All current
 ```
 
-Let's work it. [s1] Accounts payable, $90,000. Current. [s2] Accrued interest, $12,000. Current. [s3] The gift cards are unearned revenue, and customers are expected to use them in Year 3. Add $18,000. [s4] The dividend was declared on December 20, so Grizzly already owes it. Add $30,000. [s5] The note is $500,000 in five equal installments, and only the first is due in Year 3. Add $100,000. [s6] The bonds aren't due until Year 8, so leave them out. [s7] That's [ok] $250,000. Now the wrong answers. [w1] $150,000 leaves the whole note out, even the installment due in June. [w2] $232,000 forgets the gift cards. [w3] And $650,000 makes the whole note current, when four of its installments come due after Year 3.
+Start with the cash. [s1] 2,000 subscriptions at $360 each [s2] is $720,000, and that pays for three years of issues. So each year is worth $240,000. [y1] Polar delivered Year 1's issues, [t1] so that part is revenue now, and it's gone from the balance sheet. The other two years are unearned revenue. Polar still owes them, so where does the line fall? The operating cycle is shorter than a year, so it's December 31, Year 2. [y2] Year 2's issues are inside the line, [t2] so $240,000 is current. [y3] Year 3's are outside it, [t3] so $240,000 is noncurrent. [ok] That's $240,000 and $240,000. Now the wrong answers. [w1] Zero and zero counts all the cash as revenue on day one. [w2] The next one makes everything noncurrent, because the subscriptions run for three years. But a year of those issues is coming right up. [w3] And the last one makes everything current, even the issues that are two years away.
 
 ## Where to go next (outro)
 

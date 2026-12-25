@@ -518,38 +518,29 @@ true for all five years added up,
 but not for Year 1.
 
 116
-00:06:48,621 --> 00:06:50,941
-That's the last of the lease videos.
-
-117
-00:06:50,941 --> 00:06:55,101
+00:06:48,621 --> 00:06:52,985
 Same truck, same cash, and
 two ways to tell the story.
 
-118
-00:06:55,101 --> 00:06:59,807
+117
+00:06:52,985 --> 00:06:57,756
 The full chapter is free on cpabear.com,
 along with practice questions,
 
-119
-00:06:59,807 --> 00:07:04,141
+118
+00:06:57,756 --> 00:07:02,105
 and a simulation where you account
 for one lease of each kind.
 
+119
+00:07:02,105 --> 00:07:04,345
+That's all the lease rules you need.
+
 120
-00:07:04,141 --> 00:07:07,113
-In the next video, we'll
-start on income taxes,
+00:07:04,345 --> 00:07:08,345
+In the next video, we'll put them
+to work on four short problems.
 
 121
-00:07:07,113 --> 00:07:11,697
-and find out why the income in the
-books and the income on the tax return
-
-122
-00:07:11,697 --> 00:07:14,221
-are almost never the same number.
-
-123
-00:07:14,221 --> 00:07:15,278
+00:07:08,345 --> 00:07:09,429
 See you there.

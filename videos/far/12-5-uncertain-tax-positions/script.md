@@ -153,4 +153,4 @@ Add from the top. [w1] $50,000 has a 45% chance. That's close, but it isn't over
 
 ## Where to go next (outro)
 
-That's the last of the income tax videos. Two steps, one table, and you stop at the first number over 50%. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that takes you through a valuation allowance and an uncertain position. [next] In the next video, we'll look at what happens when a company changes its accounting, and when it has to go back and change the past. [date] See you there.
+Two steps, one table, and you stop at the first number over 50%. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation that takes you through a valuation allowance and an uncertain position. [next] That's all the income tax rules you need. In the next video, we'll put them to work on four short problems. [date] See you there.

@@ -4,6 +4,7 @@ title: Payables reconciliation // and cutoff
 subtitle: What do we really owe on December 31?
 bear: aud
 strip: One vendor | The ledger | What nobody recorded
+question: MCQ-FAR-00965
 ---
 
 ## Two answers to one question (hook)
@@ -148,27 +149,26 @@ So for each difference, ask three things in order. [r1] Is it just waiting, on t
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. accrues goods that it's received, but hasn't been invoiced for, and it ran the list one day early. Two things happened on December 31. Decide what each one does to the list. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Grizzly Inc. mailed a check in one year, and recorded it in the next. You'll see three dates. Decide which one matters, and then ask what's wrong with Grizzly's books on December 31. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly accrues $12,600
+# Both are $12,000 too high
 [left 52]
-table fit Goods received, not invoiced | Amount
-- @l1 List, December 30 | $13,700
-- @l2 Invoiced December 31 | (3,200)
-- @l3 Received December 31 | 2,100
-- @ok (double) (hl@ok) Accrue | $12,600
+table fit In December | Cash | Payables
+- @a What happened | @a1 $(12,000) | $(12,000)
+- @b What Grizzly recorded | @b1 $0 | $0
+- @ok (total) (hl@ok) Too high by | $12,000 | $12,000
 [right]
 answers
-- @x1 $10,500 ;; Leaves out the new goods
-- @ok $12,600
-- @x3 $13,700 ;; Uses the list as it is
-- @x4 $15,800 ;; Counts $3,200 twice
+- @x1 Overstated; no effect ;; Misses the payable
+- @x2 No effect; overstated ;; Uses the bank's cash
+- @ok Overstated; overstated
+- @x3 Understated; understated ;; Recorded in December, but never mailed
 ```
 
-[l1] Start with the list, $13,700. [l2] On December 31, the invoice for $3,200 of those goods was entered. They're in accounts payable now, so take them off the list. [l3] The same day, $2,100 of goods came in with no invoice. They're not in accounts payable, and they're not on the list, so add them. [ok] That's $12,600. Now the wrong answers. [x1] $10,500 takes off the invoice, but forgets the goods that came in. [x3] $13,700 uses the list as it was, a day too early. [x4] And $15,800 adds the new goods, but leaves the $3,200 in, so it's counted in two places.
+A check pays the vendor when it leaves the building, and this one left on December 30. So that's the date that matters. [a] In December, Grizzly paid $12,000. [a1] Cash went down, and what it owed went down, too. [b] But the books don't show that until January. [b1] On December 31, nothing's been recorded. [ok] So cash and payables are both $12,000 too high. Now the wrong answers. [x1] The first one sees that the cash is gone, but forgets that the bill is paid. [x2] The second one looks at the bank, where the money was still sitting at year-end. But cash on the balance sheet comes from the books. The check is only outstanding. [x3] And the last one has it backward. That's what happens when a check is recorded in December, but stays in the office until January.
 
 ## Where to go next (outro)
 

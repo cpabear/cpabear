@@ -4,6 +4,7 @@ title: Deferred tax // liabilities and assets
 subtitle: Tax that moves from one year to another
 bear: watering-can
 links: Accounting for Income Taxes, with practice questions and simulations
+question: MCQ-FAR-00591
 ---
 
 ## A debt with no bill (hook)
@@ -145,27 +146,27 @@ Here are the steps. [s1] Find what's left at year-end, [s1b] in the books and fo
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly buys equipment, and you need its deferred tax liability after two years. Look closely at which depreciation is bigger in the second year. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. There's nothing to calculate this time. Bear has four items in its books, and you need the one that creates a deferred tax liability. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly's deferred tax liability is $12,600
-[left 56]
-table End of Year 2 | Books | Tax
-- @w1 Cost | $400,000 | $400,000
-- @w2 Depreciation | (100,000) | @w2t (160,000)
-- @w3 (total) Basis | $300,000 | $240,000
-eq @ok $60,000 × 21% **= $12,600**
-[right]
+# Bear's liability comes from the gain
 answers
-- @ok $12,600
-- @x1 $2,100 ;; The change in Year 2
-- @x2 $14,700 ;; Year 1's balance
-- @x3 $16,800 ;; Adds Year 2's gap
+- @ok An unrealized gain on equity securities... ;; In the books now, and taxed later
+- @x1 An accrued lawsuit loss... ;; Deducted later, so it is an asset
+- @x2 Premiums on life insurance... ;; Never deducted, so it is neither
+- @x3 Vacation pay accrued at year-end... ;; Deducted later, so it is an asset
+--- @w0
+# The books hold more than the tax return
+table Say that Bear's shares | Books | Tax return
+- @w1 Cost | $50,000 | $50,000
+- @w2 Went up, but not sold | 10,000 | not yet
+- @w3 (total) Basis | $60,000 | $50,000
+eq @w4 $10,000 × 21% | @w4 **= $2,100 deferred tax liability**
 ```
 
-Go straight to the end of Year 2. [w1] The equipment cost $400,000. [w2] The books take $50,000 a year, so that's $100,000. [w2t] The tax return has taken $120,000, and then $40,000. That's $160,000. [w3] So there's $300,000 left in the books, and $240,000 left for tax. [ok] The gap is $60,000, and 21% of it is $12,600. Now the wrong ones. [x1] $2,100 is how much the liability changed in Year 2. The question wants the balance. [x2] $14,700 was the balance a year earlier. [x3] And $16,800 adds the second year's $10,000, instead of subtracting it. And the fair value in the question? You never needed it.
+A liability means more tax later, so look for income that hasn't been taxed yet. [ok] That's the gain. The books count it as soon as the shares go up, but the tax return waits until Bear sells them. [x1] The lawsuit loss goes the other way. It's in the books now, and the deduction comes when Bear pays the settlement, so that's an asset. [x2] The premiums are never deducted. That's permanent, so there's no deferred tax at all. [x3] And vacation pay is like the lawsuit: an expense now, and a deduction later. [w0] You can check the gain the way you checked the machine. [w1] Say that the shares cost $50,000, [w2] and they've gone up by $10,000. [w3] The books hold them at $60,000, and the tax return still has $50,000. There's more left in the books, so it's a liability. [w4] At 21%, that's $2,100.
 
 ## Where to go next (outro)
 

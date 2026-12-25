@@ -4,6 +4,7 @@ title: Valuation allowance, rate changes, // and loss carryforwards
 subtitle: Three ways to shrink a deferred tax asset
 bear: balloons
 links: Accounting for Income Taxes, with practice questions and simulations
+question: MCQ-FAR-01298
 ---
 
 ## A loss that is worth something (hook)
@@ -150,27 +151,20 @@ So there are three ways for a deferred tax asset to shrink. [c1] The company use
 
 ## Your turn (question)
 
-Now you try one from the book. This one has a rate change, and it's a liability this time. Before you start, sort out which rate goes with which year. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. It goes back to the second question, whether the asset will ever be used. Kodiak has four pieces of evidence. Three of them help, and one doesn't. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear's deferred tax expense is $10,500
-[left 56]
-table Deferred tax liability | 
-- @w1 End: $90,000 × 25% | $22,500
-- @w2 Start: $60,000 × 20% | (12,000)
-- @ok (double) Deferred tax expense | $10,500
-note @w3 Where it comes from ;; $7,500 new, and $3,000 // from the higher rate
-[right]
+# Kodiak's bad sign is its recent losses
 answers
-- @ok $10,500
-- @x1 $6,000 ;; Uses the old rate
-- @x2 $7,500 ;; Leaves the old balance alone
-- @x3 $22,500 ;; The balance
+- @x1 Taxable temporary differences reversing... ;; They bring in taxable income
+- @x2 A tax-planning strategy... ;; It keeps the benefit from expiring
+- @x3 Taxable income in prior carryback years... ;; It can use up the deductions
+- @ok Cumulative pretax losses in recent years ;; They already happened
 ```
 
-Start with the balance at the end of the year. [w1] The whole $90,000 reverses in Year 3 or later, when the rate is 25%. So the liability is $22,500. [w2] At the start of the year, it was $12,000. [ok] The change is $10,500, and that's the deferred tax expense. [w3] $7,500 of it is the new difference, and $3,000 is the old one, measured again at the higher rate. Now the wrong ones. [x1] $6,000 keeps the old rate, 20%, but that's only for this year's return. [x2] $7,500 uses the new rate for the new difference, and leaves the old balance alone. [x3] And $22,500 is the balance, not the expense. The $400,000 of taxable income is only there for current tax.
+To use the asset, Kodiak needs taxable income. So for each one, ask whether it helps to find some. [x1] When taxable differences reverse, they bring in taxable income, and the deductions can go against it. That helps. [x2] A plan to use the benefit before it expires helps, too. [x3] So does taxable income in earlier years, wherever a carryback is allowed. [ok] But losses in recent years point the other way. And they're hard to argue with. A forecast says that Kodiak might make money. The losses are something that it's already done. That's why this kind of evidence carries so much weight.
 
 ## Where to go next (outro)
 

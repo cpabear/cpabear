@@ -4,6 +4,7 @@ title: Accrued liabilities: // wages, vacation, bonuses, self-insurance
 subtitle: What a company owes before any bill arrives
 bear: tcp
 strip: Wages | Bonus | Vacation | Medical claims
+question: MCQ-FAR-00327
 ---
 
 ## No bills in the mail (hook)
@@ -179,28 +180,28 @@ And there's Panda's year-end list. [r1] For wages, count the working days before
 
 ## Your turn (question)
 
-Now you try one from the book. Grizzly Inc. is in its first year, and it gives its people vacation days and sick days. You'll see how many were earned, how many were taken, and what a day costs. Read the part about the sick days with care. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co. pays its president a bonus, and you have to find it. Read what the plan takes off first, and then write the formula. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Grizzly owes $45,000
-[left 48]
-table Days | Vacation | Sick
-- @e Earned | 480 | @s1 240
-- @t Taken | (300) | @s1 (150)
-- @l (total) Left over | 180 | @s1 90
-- @v Vests? | Yes | @s2 No
-- @ok (double) Liability ;; At $250 a day | ==@ok $45,000== | @s3 $0
+# Polar accrues $33,000
+[left 56]
+eq @f1 B = 10% × 75% × ($473,000 - B)
+eq @f2 1.075 B = $35,475 | @f3 so **B = $33,000**
+table fit Check it | Amount
+- @c1 After the bonus | $440,000
+- @c3 After taxes, at 25% | 330,000
+- @c4 The president's 10% | 33,000
 [right]
 answers
-- @ok $45,000
-- @x1 $67,500 ;; Accrues the sick days too
-- @x2 $75,000 ;; Counts the days that were taken
-- @x3 $120,000 ;; Counts every day earned
+- @x1 $32,250 ;; Taxes the full $473,000
+- @ok $33,000
+- @x2 $43,000 ;; Takes off only the bonus
+- @x3 $47,300 ;; Takes off neither one
 ```
 
-Start with vacation. [e] 40 employees earned 12 days each, so that's 480. [t] They took 300. [l] 180 are left, [v] and they vest, so Grizzly has to accrue them. [ok] At $250 a day, that's $45,000. [s1] There are sick days left too, 90 of them. [s2] But they only accumulate. They don't vest, [s3] and Grizzly's policy is to leave them out, which it's allowed to do. Now the wrong answers. [x1] $67,500 adds the 90 sick days. [x2] $75,000 prices the 300 days that people took. Those are paid already. [x3] And $120,000 is every vacation day earned, without taking off the ones that were used.
+This plan takes off both the bonus and the taxes, so it's the third wording you saw. [f1] The tax rate is 25%, so 75% of what's left after the bonus is left after tax. The president gets 10% of that. [f2] 10% of 75% is 7.5%. Put the Bs together, and 1.075 times B is $35,475. [f3] [ok] So the bonus is $33,000. Now check it. [c1] Take off the bonus, and $440,000 is left. [c3] After taxes at 25%, it's $330,000. [c4] 10% of that is $33,000, so it works. Now the wrong answers. [x1] $32,250 takes taxes on the full $473,000, as if the bonus weren't deductible. [x2] $43,000 takes off the bonus, but forgets the taxes. [x3] And $47,300 is 10% of income before both of them.
 
 ## Where to go next (outro)
 
