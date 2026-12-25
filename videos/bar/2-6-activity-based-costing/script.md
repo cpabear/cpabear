@@ -45,7 +45,7 @@ svg h=500
 <g data-at="r2" data-fx="fade"><text x="480" y="142" class="ax">450 bikes</text></g>
 <g data-at="r3" data-fx="fade"><text x="480" y="190" font-weight="500">About $4 a bike</text></g>
 <g data-at="q1" data-fx="fade"><text x="0" y="314" font-weight="500">Racing bike</text><text x="0" y="362" class="ax">One run</text><icon name="wrench" x="400" y="280" size="80" /></g>
-<g data-at="q2" data-fx="fade"><rect x="480" y="282" width="45" height="76" fill="var(--tint)" /><rect x="480" y="282" width="45" height="5" fill="var(--green)" /></g>
+<g data-at="q2" data-fx="fade"><bar x="480" y="282" width="45" lines="3" class="green" /></g>
 <g data-at="q2" data-fx="fade"><text x="480" y="412" class="ax">16 or 17 bikes</text></g>
 <g data-at="q3" data-fx="fade"><text x="480" y="460" font-weight="500">About $120 a bike</text></g>
 ```

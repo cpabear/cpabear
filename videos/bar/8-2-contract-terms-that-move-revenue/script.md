@@ -28,7 +28,7 @@ Polar Inc. sells ice cream freezers to Koala, a chain of grocery stores. [u] In 
 doc Supply agreement ;; Polar and Koala, Year 1
 - @p Price of a freezer | $1,000
 - (hl@over) @over If Koala buys more than 1,000 | $900
-- @every For all of them, or new ones? | All
+- @every That price is for all of them
 [right]
 table Quarter | Freezers | Revenue
 - @q1 First | 200 | $200,000
@@ -83,16 +83,25 @@ The second clause is about acceptance. [ship] On December 20, Polar ships the la
 ## The bonus (bonus)
 
 ```screen
+# A bonus goes in only if it will probably stay
+[left 64]
+doc Cold room agreement ;; Polar and Koala
+- Cold room | January, Year 2
+- Service | Years 2 and 3
+- (hl@bon+0.6) @bon Bonus for power saved | Up to $80,000
+[full]
+text @rule Is a significant reversal ==@rule+2 unlikely==?
+--- @signs
 # Four signs that a bonus is not safe yet
 table What to look for | In this bonus
 - @k1 Things you can't control | Weather, and the price of power
 - @k2 A long wait | Two years
 - @k3 Little experience | The first one like it
 - @k4 A wide range | $0 to $80,000
-text @zero In the price on day one: **$0**
+text @zero In the price on day one: ==@zero+0.4 $0==
 ```
 
-The third clause is a bonus. Koala bought the cold room together with two years of service. It'll also pay Polar up to $80,000 more, depending on how much money it saves on power. Polar would love to put that in the price. But first there's the constraint. An uncertain amount goes in only if it's probable that you won't have to reverse a significant part of it later. So look for the things that make a reversal more likely. [k1] The first is anything that you can't control, like the weather, or a market price. [k2] The second is a long wait to find out. [k3] The third is little experience with contracts like this one. [k4] And the fourth is a wide range of possible amounts. Polar has all four, [zero] so it starts with nothing.
+The third clause is a bonus. Koala bought the cold room together with two years of service. [bon] It'll also pay Polar up to $80,000 more, depending on how much money it saves on power. Polar would love to put that in the price. But first there's the constraint. [rule] An uncertain amount goes in only if it's probable that you won't have to reverse a significant part of it later. [signs] So look for the things that make a reversal more likely. [k1] The first is anything that you can't control, like the weather, or a market price. [k2] The second is a long wait to find out. [k3] The third is little experience with contracts like this one. [k4] And the fourth is a wide range of possible amounts. Polar has all four, [zero] so it starts with nothing.
 
 ## When the bonus goes in (later)
 

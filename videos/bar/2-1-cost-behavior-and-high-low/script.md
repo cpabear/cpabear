@@ -56,7 +56,7 @@ Now here's something that trips people up. We've been talking about the total. W
 
 ```screen
 # Twelve bills, and a line through two of them
-chart h=700 x=0..1000 y=0..5000:1000 $ xt="0 0, 300 300 hours, 900 900 hours"
+chart h=700 x=-50..1000 y=0..5000:1000 $ xt="0 0, 300 300 hours, 900 900 hours"
 - @all dot gray 350,2150
 - @all dot gray 450,2250
 - @all dot gray 500,2600

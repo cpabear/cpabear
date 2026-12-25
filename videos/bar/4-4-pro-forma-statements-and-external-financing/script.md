@@ -168,7 +168,7 @@ eq @m2 Without the signs, the average miss is | **$25,000**
 eq @m3 With the signs, it's -$15,000, | **so they run too high**
 ```
 
-And then somebody has to ask if any of this makes sense. [a] Sun Bear says 25%. [a2] If the industry's growing at 5%, there had better be a reason, like a big new customer. [b] Are the costs going up about as fast as prices are? [b2] There's an index for that. [c] And run the ratios on the new statements, just like you would on the old ones. Say Sun Bear borrows the whole $210,000. [c2] Its debt to equity goes from 1.29 to 1.53. If the bank's limit is 1.5, then the loan that fixes the plan breaks the promise. So maybe it sells some stock instead. [m] It also helps to look at how good the old forecasts were. [m1] Here are three of them. [m2] Take away the signs, and average the misses. That's $25,000. It's called the mean absolute deviation, or MAD, and it tells you how far off they usually are. [m3] Now leave the signs in, and it's minus $15,000. That's called bias. So they don't just miss. They lean one way. Somebody's an optimist.
+And then somebody has to ask if any of this makes sense. [a] Sun Bear says 25%. [a2] If the industry's growing at 5%, there had better be a reason, like a big new customer. [b] Are the costs going up about as fast as prices are? [b2] There's an index for that. [c] And run the ratios on the new statements, just like you would on the old ones. Say Sun Bear borrows the whole $210,000. [c2] Its debt to equity goes from 1.29 to 1.53. If the bank's limit is 1.5, then the loan that fixes the plan breaks the promise. So maybe it sells some stock instead. [m] It also helps to look at how good the old forecasts were. [m1] Here are three of them. [m2] Take away the signs, and average the misses. That's $25,000. It's called the mean absolute deviation, or {MAD|mad}, and it tells you how far off they usually are. [m3] Now leave the signs in, and it's minus $15,000. That's called bias. So they don't just miss. They lean one way. Somebody's an optimist.
 
 ## Inventory for Kodiak (question)
 
@@ -195,4 +195,4 @@ answers
 
 ## Where to go next (outro)
 
-So when a plan says that sales will grow, ask who's going to pay for it. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll test the plan's profit. We'll see how a company can sell every unit it promised and still miss breakeven, and when it pays to replace people with a machine. [date] See you there.
+So when a plan says that sales will grow, ask who's going to pay for it. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll test the plan's profit. We'll see how a company can sell every bike it planned to and make nothing at all, and when it pays to replace people with a machine. [date] See you there.

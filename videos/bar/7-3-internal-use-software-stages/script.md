@@ -24,6 +24,19 @@ text @q One is an expense, and one is an asset. **Which is which?**
 
 Panda Industries wants a system to plan its deliveries, and it can't find one that it likes. So it's going to build one. Here are two invoices from the programmer that it hired. [a] In March, she spent 100 hours comparing ways to build it. $12,000. [b] In June, she spent 100 hours building it. It's the same person, for the same $12,000. [q] But one of these goes straight to expense, and the other one becomes an asset. [title] In this video, we'll take the whole stack of invoices, and drop each one where it belongs.
 
+## Who is it for? (who)
+
+```screen
+# Panda is building it for itself
+[left 50]
+image dispatch 4:3 ;; A dispatcher at a large screen of delivery routes, a programmer beside them typing on a laptop, delivery vans in the yard outside the window
+[right]
+note @own Internal-use software ;; @plan No plan to sell it
+note @when When was it? ;; @what What was it for?
+```
+
+One thing before we start. Panda is building this for its own drivers. [own] That's called internal-use software, and it means that the company will use it to run its own business. [plan] It has no plan to sell it to anybody. If it did, a different set of rules would apply, and that's the next video. So for software like Panda's, you'll ask two questions about every cost. [when] When was it, [what] and what was it for? Let's start with when.
+
 ## Three stages (stages)
 
 ```screen
@@ -52,12 +65,12 @@ timeline 0..12 pad=70 w=300
 - @t4 12 January 1 ;; Drivers use it
 - @cap span green 5..9 Capitalize
 [left 50]
-note @c1 To start ;; The planning is done, and management commits the money to a project that will probably be finished
+note @c1 To start ;; @commit Planning is done, and the money is committed
 [right]
-note @c2 To stop ;; It is ready for use, not when somebody uses it
+note @c2 To stop ;; It is ready to use
 ```
 
-So when does Panda move from the first stage to the second? [t1] The programmer finished her study on March 31. That's not enough. [t2] On June 1, the board approved the money. [c1] You need both. The planning has to be finished, and somebody with the power to do it has to commit the money. And they have to believe that the project will probably be finished, and used the way that they planned. [cap] So Panda starts to capitalize on June 1. If the programmer had sent an invoice in April or May, it would've been an expense. [t3] By October 1, all of the real testing was done, so the software was ready. [c2] That's where it stops. [t4] The drivers didn't start to use it until January 1, but that date doesn't matter. Watch for this on the exam. You'll often get both dates, and the one that counts is when it's ready.
+So when does Panda move from the first stage to the second? [t1] The programmer finished her study on March 31. That's not enough. [t2] On June 1, the board approved the money. [c1] You need both. The planning has to be finished, [commit] and somebody with the power to do it has to commit the money. And they have to believe that the project will probably be finished, and used the way that they planned. [cap] So Panda starts to capitalize on June 1. If the programmer had sent an invoice in April or May, it would've been an expense. [t3] By October 1, all of the real testing was done, so the software was ready. [c2] That's where it stops. [t4] The drivers didn't start to use it until January 1, but that date doesn't matter. Watch for this on the exam. You'll often get both dates, and the one that counts is when it's ready.
 
 ## Drop each invoice in its tray (trays)
 
@@ -88,12 +101,12 @@ All right, here's the stack. [p1] The March invoice, $12,000, for comparing opti
 
 ```screen
 # Some costs never become software
-table Paid while it was being built | Asset?
-- @k1 A share of head office costs | @k1b No
-- @k2 A new way to schedule the drivers | @k2b No
-- @k3 Moving the old records over | @k3b No
-- @k4 Training that started early | @k4b No
-- (hl@k5b) @k5 A program that moves the records | @k5b $10,000
+table Paid while it was being built | Expense | Software
+- @k1 A share of head office costs | @k1b $20,000 |
+- @k2 A new way to schedule the drivers | @k2b 10,000 |
+- @k3 Moving the old records over | @k3b 6,000 |
+- @k4 Training that started early | @k4b 4,000 |
+- (hl@k5b) @k5 A program that moves the records | | @k5b $10,000
 --- @three
 # Only three kinds of cost go in
 cards
@@ -102,7 +115,23 @@ cards
 - @w3 :percent: Interest ;; While the software is being built
 ```
 
-But there's a second question, and this is the one that catches people. What's the money for? Here are some more bills. Panda paid all of these in the middle stage. [k1] Head office charged the project for a share of its costs. [k1b] No. That's overhead, and it would be there anyway. [k2] A consultant came up with a new way to schedule the drivers. [k2b] That changes how the company works, not the software. [k3] Somebody typed in the old customer records. [k3b] That's data, and it's an expense, too. [k4] And some of the training started early. [k4b] Still no. Training is never software, no matter when it happens. [k5] There's one exception. Panda wrote a small program that moves the old records by itself. [k5b] That one is software, so its $10,000 goes in. [three] So the stage only opens the door. Then three kinds of cost can go through it. [w1] What you pay outsiders to make the software. [w2] What you pay your own people, with their benefits, for the hours that they really spend on it. [w3] And the interest while you're building it.
+Now for the second question, and this is the one that catches people. What was it for? Here are some more bills. Panda paid all of these in the middle stage. [k1] Head office charged the project for a share of its costs. [k1b] No. That's overhead, and it would be there anyway. [k2] A consultant came up with a new way to schedule the drivers. [k2b] That changes how the company works, not the software. [k3] Somebody typed in the old customer records. [k3b] That's data, and it's an expense, too. [k4] And some of the training started early. [k4b] Still no. Training is never software, no matter when it happens. [k5] There's one exception. Panda wrote a small program that moves the old records by itself. [k5b] That one is software, so its $10,000 goes in. [three] So the timing only opens the door. Then three kinds of cost can go through it. [w1] What you pay outsiders to make the software. [w2] What you pay your own people, with their benefits, for the hours that they really spend on it. [w3] And the interest while you're building it.
+
+## Into the books (entry)
+
+```screen
+# One project, in two places
+journal The whole project
+- @j1 Dr Software (internal use) | 260,000
+- @j2 Dr Software development expense | 75,000
+- @j3 Cr Cash and payables | 335,000
+[left 50]
+note @a1 Software ;; $250,000 + $10,000
+[right]
+note @a2 Expense ;; $35,000 + $40,000
+```
+
+So here's the whole project in one entry. [j1] Software gets $260,000. [a1] That's the middle tray, plus the little program that moves the records. [j2] Everything else is $75,000 of expense. [a2] That's $35,000 from the first and last trays, and $40,000 of bills that came in the middle but were for the wrong thing. [j3] And the credit is for what Panda paid, or still owes. Think about what you'd get if you only looked at the dates. You'd put $300,000 on the books, and $40,000 of it would be training, overhead, and typing.
 
 ## When does it start to wear out? (try)
 
@@ -118,17 +147,17 @@ table tight Panda's system
 countdown
 --- @done
 # Three months, even if nobody used it
-timeline 0..63 pad=60 w=320
+timeline 0..60 pad=60 w=320
 - @l1 0 October 1 ;; Ready
 - @l2 3 ^ January 1 ;; In use
-- @l3 63 Five years later
+- @l3 60 Five years later
 - @l1+0.4 span green 0..3
 - @l3 span gray 3..60 $52,000 a year
 eq @m1 $260,000 ÷ 5 | @m2 = $52,000 a year
 eq @m3 $52,000 × 3/12 | @m4 **= $13,000**
 ```
 
-So the software costs $260,000, with that little program in it. Now you amortize it. For software that a company uses itself, that's normally a straight line. Try it. [f1] The cost is $260,000, [f2] and it should last five years. [f3] It was ready on October 1, [f4] and the drivers started to use it on January 1. What's the expense for Year 1? [stop] Stop the video here, and work it out. [pause 8] [done] If you said zero, you waited for the drivers. [l1] The clock starts when the software is ready. [l2] It doesn't matter that nobody used it until January. [l3] [m1] $260,000 over five years [m2] is $52,000 a year. [m3] And Year 1 gets three months of that, [m4] so it's $13,000. If a system comes in parts, each part starts when that part is ready. But if one can't work without another, it waits until both of them are.
+Now you amortize that $260,000. For software that a company uses itself, that's normally a straight line. Try it. [f1] The cost is $260,000, [f2] and it should last five years. [f3] It was ready on October 1, [f4] and the drivers started to use it on January 1. What's the expense for Year 1? [stop] Stop the video here, and work it out. [pause 8] [done] If you said zero, you waited for the drivers. [l1] The clock starts when the software is ready. [l2] It doesn't matter that nobody used it until January. [l3] [m1] $260,000 over five years [m2] is $52,000 a year. [m3] And Year 1 gets three months of that, [m4] so it's $13,000. If a system comes in parts, each part starts when that part is ready. But if one can't work without another, it waits until both of them are.
 
 ## Before you answer (recap)
 
