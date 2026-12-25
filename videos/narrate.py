@@ -50,7 +50,7 @@ CAPTION_LENGTH = 74  # characters in one caption, over two lines
 SPOKEN = {
     "cpabear.com": "CPA bear dot com", "Co.'s": "Company's", "Co.": "Company", "Inc.'s": "Ink's", "Inc.": "Ink", "U.S.": "U S", "vs.": "versus",
     "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "FAR": "far", "CECL": "Cecil", "OPEB": "oh-peb", "APIC": "A pick",
-    "PP&E": "P P and E", "MD&A": "M D and A", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K",
+    "PP&E": "P P and E", "MD&A": "M D and A", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K", "M-1": "M one", "M-3": "M three", "5a": "five A", "5c": "five C",
 }
 # Short forms it reads well by itself, as a word (FIFO) or a letter at a time (AOCI).
 KNOWN = set(
