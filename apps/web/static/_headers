@@ -12,8 +12,9 @@
 # so a phone or Cloudflare may keep it for good; the catalog names the current
 # ones, so it is checked each time. The apps do not need the CORS header, but
 # the app does when it runs in a browser for development.
+# (Cloudflare skips a rule with more than one *, hence :version.)
 /app-content/*
   X-Robots-Tag: noindex
   Access-Control-Allow-Origin: *
-/app-content/*/files/*
+/app-content/:version/files/*
   Cache-Control: public, max-age=31536000, immutable

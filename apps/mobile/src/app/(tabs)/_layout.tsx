@@ -24,7 +24,8 @@ export default function TabsLayout(): React.JSX.Element {
         tabBarActiveTintColor: theme.link,
         tabBarInactiveTintColor: theme.quiet,
         tabBarStyle: {
-          height: 56 + insets.bottom,
+          height: 60 + insets.bottom,
+          paddingBottom: 5 + insets.bottom,
           backgroundColor: theme.page,
           borderTopColor: theme.hairline,
           elevation: 0,

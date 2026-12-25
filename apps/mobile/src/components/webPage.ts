@@ -13,6 +13,8 @@ export type WebPageProps = {
   onLink: (address: string) => void;
   onLoaded: () => void;
   onFailed: () => void;
+  /** The phone ended the page's process, which leaves the view empty. */
+  onGone: () => void;
 };
 
 export function pageUrl(path: string, dark: boolean): string {
@@ -24,15 +26,30 @@ export function pageUrl(path: string, dark: boolean): string {
 export const setMode = (dark: boolean): string =>
   `document.documentElement.setAttribute("data-theme", "${dark ? "dark" : "light"}"); true;`;
 
+/** What the page tells the app. */
+export type PageMessage = { ready?: true; link?: string };
+
 /** Runs in the page before its own scripts: sets the size of the text, which
- *  the site reads from this variable, and hands the app every link that leads
- *  to another page. */
+ *  the site reads from this variable, says when the chapter is on the screen,
+ *  which can be long before the page has loaded all of its scripts and fonts,
+ *  and hands the app every link that leads to another page. */
 export const setUp = (scale: number): string => `(function () {
+  function tell(message) {
+    window.ReactNativeWebView.postMessage(JSON.stringify(message));
+  }
   function size() {
     document.documentElement.style.setProperty("--cpab-text-scale", "${scale}");
   }
   if (document.documentElement) size();
   else document.addEventListener("DOMContentLoaded", size);
+  // The first frame with the title, and the heading that the address names.
+  (function look() {
+    var heading = location.hash.slice(1);
+    var parsed = document.readyState !== "loading";
+    if (document.querySelector("article h1") && (parsed || !heading || document.getElementById(heading))) {
+      tell({ ready: true });
+    } else requestAnimationFrame(look);
+  })();
   document.addEventListener("click", function (event) {
     var link = event.target.closest && event.target.closest("a[href]");
     if (!link) return;
@@ -40,6 +57,6 @@ export const setUp = (scale: number): string => `(function () {
     if (url.origin === location.origin && url.pathname === location.pathname && url.hash) return;
     event.preventDefault();
     event.stopPropagation();
-    window.ReactNativeWebView.postMessage(JSON.stringify({ link: url.href }));
+    tell({ link: url.href });
   }, true);
 })(); true;`;

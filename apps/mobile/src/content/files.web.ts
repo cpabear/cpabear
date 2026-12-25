@@ -7,8 +7,14 @@ const flat = (name: string) => name.replace(/\//g, "-");
 export const readDownload = async (name: string): Promise<string | null> =>
   downloads.get(flat(name)) ?? null;
 
-export const writeDownload = async (name: string, text: string): Promise<void> =>
-  void downloads.set(flat(name), text);
+export async function download<T>(url: string, name: string, read: (text: string) => T): Promise<T> {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${response.status} for ${name}`);
+  const text = await response.text();
+  const data = read(text);
+  downloads.set(flat(name), text);
+  return data;
+}
 
 export const listDownloads = (start: string): string[] =>
   [...downloads.keys()].filter((name) => name.startsWith(flat(start)));

@@ -10,14 +10,24 @@ const settings = new File(Paths.document, "settings.json");
 
 const fileOf = (name: string) => new File(downloads, name.replace(/\//g, "-"));
 
+/** The text of a download, or null when the phone has none. */
 export async function readDownload(name: string): Promise<string | null> {
   const file = fileOf(name);
   return file.exists ? file.text() : null;
 }
 
-export async function writeDownload(name: string, text: string): Promise<void> {
+/** Downloads a file and reads it. It takes its name, and the place of the one
+ *  before it, only once it is whole and `read` has not thrown, so a connection
+ *  that drops, or a Wi-Fi network's sign-in page, never stands in for it. The
+ *  phone gives up when nothing arrives for a while, however long the whole
+ *  file takes. */
+export async function download<T>(url: string, name: string, read: (text: string) => T): Promise<T> {
   if (!downloads.exists) downloads.create({ intermediates: true, idempotent: true });
-  await fileOf(name).write(text);
+  const part = fileOf(`${name}.part`);
+  await File.downloadFileAsync(url, part, { idempotent: true });
+  const data = read(await part.text());
+  await part.move(fileOf(name), { overwrite: true });
+  return data;
 }
 
 /** The downloads whose names start with this. */

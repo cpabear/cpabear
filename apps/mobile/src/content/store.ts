@@ -7,7 +7,7 @@ import {
   type AppCatalog,
   type AppQuestions,
 } from "@cpabear/core/app-content";
-import { deleteDownload, listDownloads, readDownload, writeDownload } from "./files";
+import { deleteDownload, download, listDownloads, readDownload } from "./files";
 
 // The book's cards and questions, downloaded from the site and kept on the
 // phone (packages/core/src/app-content.ts says how they are laid out there).
@@ -23,27 +23,17 @@ export const SITE = (process.env.EXPO_PUBLIC_SITE_URL || "https://cpabear.com").
 const CONTENT = `${SITE}/${APP_CONTENT_DIR}`;
 /** How long before the app asks for a new catalog again. */
 const FRESH = 60 * 60 * 1000;
-const TIMEOUT = 30_000;
 
-async function download(name: string): Promise<string> {
-  const stop = new AbortController();
-  const timer = setTimeout(() => stop.abort(), TIMEOUT);
+/** What a download on the phone holds, or null when there is none, or none
+ *  that can be read, which goes so that it is downloaded again. */
+async function readSaved<T>(name: string, read: (text: string) => T): Promise<T | null> {
+  const text = await readDownload(name).catch(() => null);
+  if (text === null) return null;
   try {
-    const response = await fetch(`${CONTENT}/${name}`, { signal: stop.signal });
-    if (!response.ok) throw new Error(`${response.status} for ${name}`);
-    return await response.text();
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
-/** Keeps a download, if there is room. Without it, the app works until it
- *  closes and downloads the file again next time. */
-async function keep(name: string, text: string): Promise<void> {
-  try {
-    await writeDownload(name, text);
-  } catch (error) {
-    console.warn(`Could not save ${name}`, error);
+    return read(text);
+  } catch {
+    deleteDownload(name);
+    return null;
   }
 }
 
@@ -60,32 +50,25 @@ function set(next: CatalogState): void {
   listeners.forEach((listener) => listener());
 }
 
-function readCatalog(text: string | null): AppCatalog | null {
-  try {
-    const catalog = JSON.parse(text ?? "null") as AppCatalog | null;
-    return Array.isArray(catalog?.sections) ? catalog : null;
-  } catch {
-    return null;
-  }
+function parseCatalog(text: string): AppCatalog {
+  const catalog = JSON.parse(text) as AppCatalog | null;
+  if (!Array.isArray(catalog?.sections)) throw new Error("This is not a catalog");
+  return catalog;
 }
 
 /** Asks the site for its catalog, at most one time at once. */
 export function refreshCatalog(): Promise<void> {
   checking ??= (async () => {
     if (!state.catalog) {
-      const saved = readCatalog(await readDownload(APP_CATALOG_FILE).catch(() => null));
+      const saved = await readSaved(APP_CATALOG_FILE, parseCatalog);
       if (saved) set({ catalog: saved, failed: false });
     }
     try {
-      const text = await download(APP_CATALOG_FILE);
-      const catalog = readCatalog(text);
-      if (!catalog) throw new Error("The catalog cannot be read");
+      const catalog = await download(`${CONTENT}/${APP_CATALOG_FILE}`, APP_CATALOG_FILE, parseCatalog);
       checked = Date.now();
-      if (JSON.stringify(state.catalog) !== JSON.stringify(catalog)) {
-        set({ catalog, failed: false });
-        await keep(APP_CATALOG_FILE, text);
-      }
-    } catch {
+      if (JSON.stringify(state.catalog) !== JSON.stringify(catalog)) set({ catalog, failed: false });
+    } catch (error) {
+      console.warn("Could not download the catalog", error);
       if (!state.catalog) set({ catalog: null, failed: true });
     }
   })().finally(() => {
@@ -120,39 +103,41 @@ type Kind = keyof Kinds;
  *  again. */
 const loaded = new Map<string, Promise<unknown>>();
 
+const parse = (text: string): unknown => JSON.parse(text);
+
 async function readSection(kind: Kind, section: string): Promise<unknown> {
   const nameOf = () => state.catalog?.sections.find(({ id }) => id === section)?.files[kind];
   const name = nameOf();
   if (!name) throw new Error(`The catalog has no ${kind} for ${section}`);
-  const saved = await readDownload(name);
-  if (saved) return JSON.parse(saved);
+  const saved = await readSaved(name, parse);
+  if (saved) return saved;
 
   // "files/far-cards.3f2a9c1b04.json" and its older versions.
   const versions = name.slice(0, name.indexOf(".") + 1);
   const fetchNewest = async (file: string): Promise<unknown> => {
-    const text = await download(file);
-    const data: unknown = JSON.parse(text);
     const older = listDownloads(versions);
-    await keep(file, text);
+    const data = await download(`${CONTENT}/${file}`, file, parse);
     older.forEach(deleteDownload);
     return data;
   };
   try {
     return await fetchNewest(name);
   } catch (error) {
+    console.warn(`Could not download ${name}`, error);
     // The site may have a newer version than the catalog here names.
     await refreshCatalog();
     const newer = nameOf();
     if (newer && newer !== name) return fetchNewest(newer);
     for (const older of listDownloads(versions)) {
-      const text = await readDownload(older);
-      if (text) return JSON.parse(text);
+      const data = await readSaved(older, parse);
+      if (data) return data;
     }
     throw error;
   }
 }
 
-function loadSection<K extends Kind>(kind: K, section: string): Promise<Kinds[K]> {
+/** The cards or the questions of one section. */
+export function loadSection<K extends Kind>(kind: K, section: string): Promise<Kinds[K]> {
   const key = state.catalog?.sections.find(({ id }) => id === section)?.files[kind] ?? section;
   let data = loaded.get(key);
   if (!data) {
