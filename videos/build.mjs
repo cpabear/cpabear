@@ -204,6 +204,9 @@ const image = (args, t, width) => {
 // A bar of a column chart: a line where it ends, over a fill that fades toward where it starts.
 const EDGE = { size: 5, green: "#4cc983", gray: "#8a919b", dark: "#5c636e" };
 const BODY = { green: "#d3ffd9", gray: "#d5d9de", dark: "#c3c8ce" };
+/** A period on a timeline is a column on its side: the line is where it begins, and the fill fades to PALE, never to nothing, so its end shows. */
+const PALE = { green: "#ecffef", gray: "#eff1f3", dark: "#e4e7eb" };
+const band = (color) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) left / ${EDGE.size}px 100% no-repeat, linear-gradient(to right, ${BODY[color]}, ${PALE[color]})`;
 const column = (color, down = false) => `linear-gradient(${EDGE[color]}, ${EDGE[color]}) ${down ? "bottom" : "top"} / 100% ${EDGE.size}px no-repeat, linear-gradient(to ${down ? "top" : "bottom"}, ${BODY[color]}, #ffffff)`;
 
 const BLOCKS = {
@@ -490,7 +493,9 @@ const BLOCKS = {
         const m = new RegExp(`^(?:(${COLORS})\\s+)?(-?[\\d.]+)\\.\\.(-?[\\d.]+)\\s*(.*)$`).exec(body);
         if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
         const row = Number(oo.row ?? 1);
-        html += `<div class="span c-${m[1] ?? "gray"}" style="left:${px(at(+m[2]))};width:${px(at(+m[3]) - at(+m[2]))};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        const from = at(+m[2]) - EDGE.size / 2, w = at(+m[3]) - at(+m[2]) - 4;
+        const inset = Math.min(26, Math.max((w - wideOf(m[4])) / 2, 0)); // a narrow band centers its label
+        html += `<div class="span" style="background:${band(m[1] ?? "gray")};left:${px(from)};width:${px(w)};padding-left:${px(inset)};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
         return;
       }
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);

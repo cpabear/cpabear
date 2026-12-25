@@ -1,0 +1,857 @@
+1
+00:00:00,600 --> 00:00:05,320
+Gillmoor has two big jobs,
+and each one takes years.
+
+2
+00:00:05,320 --> 00:00:09,000
+At Carraway, it's rebuilding
+a water treatment plant.
+
+3
+00:00:09,000 --> 00:00:12,840
+At Dunholme, it's cleaning
+up fuel under an airport.
+
+4
+00:00:12,840 --> 00:00:15,320
+A year ago, both looked good.
+
+5
+00:00:15,320 --> 00:00:17,320
+Then the news came in.
+
+6
+00:00:17,320 --> 00:00:22,067
+The plant passed an early test,
+so now a bonus looks likely.
+
+7
+00:00:22,067 --> 00:00:26,658
+At the airport, the fuel goes
+twice as deep as anybody thought,
+
+8
+00:00:26,658 --> 00:00:29,480
+and that job is going to lose money.
+
+9
+00:00:29,480 --> 00:00:32,520
+So what does Gillmoor report for Year 2?
+
+10
+00:00:32,520 --> 00:00:36,600
+And what happens to the profit that
+it already reported in Year 1?
+
+11
+00:00:36,600 --> 00:00:40,946
+We'll work it all out in this
+simulation, one contract at a time.
+
+12
+00:00:41,646 --> 00:00:44,835
+Here's the simulation, in
+our practice exam view.
+
+13
+00:00:44,835 --> 00:00:46,755
+It's linked below the video.
+
+14
+00:00:46,755 --> 00:00:51,432
+There are four exhibits: the contract
+terms, the costs and billings,
+
+15
+00:00:51,432 --> 00:00:56,115
+a memo from the project director,
+and the accounting policies.
+
+16
+00:00:56,115 --> 00:00:58,435
+This is the one you'll use the most.
+
+17
+00:00:58,435 --> 00:01:00,595
+Look at the line above the table.
+
+18
+00:01:00,595 --> 00:01:04,915
+It says cumulative amounts
+since each contract began.
+
+19
+00:01:04,915 --> 00:01:08,595
+So the Year 2 columns
+aren't for Year 2 alone.
+
+20
+00:01:08,595 --> 00:01:10,915
+They're totals to date.
+
+21
+00:01:10,915 --> 00:01:13,875
+And here are the answer cells for part 1.
+
+22
+00:01:13,875 --> 00:01:16,712
+Scroll down, and there
+are three more parts.
+
+23
+00:01:17,412 --> 00:01:19,615
+Read all four parts first.
+
+24
+00:01:19,615 --> 00:01:22,975
+Part 1 wants revenue and gross profit.
+
+25
+00:01:22,975 --> 00:01:25,055
+Part 2 is an entry.
+
+26
+00:01:25,055 --> 00:01:28,255
+Part 3 is three lines
+of the balance sheet.
+
+27
+00:01:28,255 --> 00:01:33,295
+And part 4 lists three new facts,
+and asks what each one does.
+
+28
+00:01:33,295 --> 00:01:35,055
+That's the part to notice.
+
+29
+00:01:35,055 --> 00:01:39,635
+You can't get part 1 right until
+you know what those facts change,
+
+30
+00:01:39,635 --> 00:01:42,415
+so part 4 is really where you start.
+
+31
+00:01:42,415 --> 00:01:45,215
+Then decide what you
+need from each exhibit.
+
+32
+00:01:45,215 --> 00:01:47,535
+The price comes from the contracts.
+
+33
+00:01:47,535 --> 00:01:51,055
+Costs, billings, and cash
+come from the report.
+
+34
+00:01:51,055 --> 00:01:53,295
+The memo tells you what changed.
+
+35
+00:01:53,295 --> 00:01:56,659
+And the policies tell you how
+Gillmoor measures progress,
+
+36
+00:01:56,659 --> 00:01:58,415
+which is by its costs.
+
+37
+00:01:58,415 --> 00:02:01,974
+That matters, because the
+memo offers you another way.
+
+38
+00:02:02,674 --> 00:02:03,681
+It's your turn.
+
+39
+00:02:03,681 --> 00:02:06,481
+Open the simulation from the link below.
+
+40
+00:02:06,481 --> 00:02:08,481
+Give yourself about 20 minutes,
+
+41
+00:02:08,481 --> 00:02:12,881
+and finish all four parts before
+you look at the correct answers.
+
+42
+00:02:12,881 --> 00:02:15,993
+Stop the video here, and
+come back when you're done.
+
+43
+00:02:24,693 --> 00:02:25,933
+Welcome back.
+
+44
+00:02:25,933 --> 00:02:29,213
+Before anything else, set the price.
+
+45
+00:02:29,213 --> 00:02:31,733
+Carraway pays $8,000,000,
+
+46
+00:02:31,733 --> 00:02:37,453
+plus a $600,000 bonus if the plant
+passes its tests the first time.
+
+47
+00:02:37,453 --> 00:02:39,533
+When does the bonus count?
+
+48
+00:02:39,533 --> 00:02:41,881
+When Gillmoor will probably earn it,
+
+49
+00:02:41,881 --> 00:02:45,133
+and probably won't have to
+take that revenue back.
+
+50
+00:02:45,133 --> 00:02:50,973
+At the end of Year 1, it couldn't say
+that, so the price was $8,000,000.
+
+51
+00:02:50,973 --> 00:02:55,093
+In Year 2, the first half
+of the plant passed easily.
+
+52
+00:02:55,093 --> 00:03:00,813
+Now it's probable, so
+the price is $8,600,000.
+
+53
+00:03:00,813 --> 00:03:02,813
+Dunholme has a bonus, too.
+
+54
+00:03:02,813 --> 00:03:06,613
+But the work has to be
+finished by June 30 of Year 3,
+
+55
+00:03:06,613 --> 00:03:09,133
+and it won't be done before November.
+
+56
+00:03:09,133 --> 00:03:14,201
+So the price was $5,000,000
+in Year 1, and it still is.
+
+57
+00:03:14,901 --> 00:03:16,977
+Next, progress.
+
+58
+00:03:16,977 --> 00:03:19,417
+Gillmoor measures it by cost.
+
+59
+00:03:19,417 --> 00:03:23,817
+Take the cost to date, and divide
+by the total that you now expect.
+
+60
+00:03:23,817 --> 00:03:26,794
+The report gives you
+the cost still to come,
+
+61
+00:03:26,794 --> 00:03:29,057
+so add the two to get that total.
+
+62
+00:03:29,057 --> 00:03:37,217
+For Carraway in Year 1, that's
+$1,950,000 out of $6,500,000.
+
+63
+00:03:37,217 --> 00:03:38,657
+30%.
+
+64
+00:03:38,657 --> 00:03:44,257
+In Year 2, it's $4,900,000
+out of $7,000,000.
+
+65
+00:03:44,257 --> 00:03:45,777
+70%.
+
+66
+00:03:45,777 --> 00:03:48,177
+Dunholme was 20% done.
+
+67
+00:03:48,177 --> 00:03:51,256
+Then the fuel turned out to be deeper,
+
+68
+00:03:51,256 --> 00:03:54,177
+and the total went up to $5,200,000.
+
+69
+00:03:54,177 --> 00:03:56,657
+So now it's 60% done.
+
+70
+00:03:56,657 --> 00:04:02,097
+But the memo says that the district's
+engineer put Carraway at 75%.
+
+71
+00:04:02,097 --> 00:04:03,393
+Do you use that?
+
+72
+00:04:04,493 --> 00:04:05,223
+No.
+
+73
+00:04:05,223 --> 00:04:08,223
+Gillmoor measures progress by cost.
+
+74
+00:04:08,223 --> 00:04:12,423
+The engineer measured something
+else, the work that's finished.
+
+75
+00:04:12,423 --> 00:04:17,301
+This contract is one performance
+obligation, so it gets one method,
+
+76
+00:04:17,301 --> 00:04:19,207
+from start to finish.
+
+77
+00:04:19,907 --> 00:04:22,067
+Now revenue is quick.
+
+78
+00:04:22,067 --> 00:04:23,667
+Year 1 first.
+
+79
+00:04:23,667 --> 00:04:28,427
+Carraway was 30% done, on
+a price of $8,000,000.
+
+80
+00:04:28,427 --> 00:04:31,587
+That's $2,400,000.
+
+81
+00:04:31,587 --> 00:04:33,507
+Don't use the new price here.
+
+82
+00:04:33,507 --> 00:04:36,387
+In Year 1, there was no bonus in it.
+
+83
+00:04:36,387 --> 00:04:40,387
+Dunholme was 20% done, on $5,000,000.
+
+84
+00:04:40,387 --> 00:04:42,547
+That's $1,000,000.
+
+85
+00:04:42,547 --> 00:04:46,027
+For Year 2, find the total to date first.
+
+86
+00:04:46,027 --> 00:04:49,027
+Take today's price, and today's progress.
+
+87
+00:04:49,027 --> 00:04:56,387
+For Carraway, 70% of
+$8,600,000 is $6,020,000.
+
+88
+00:04:56,387 --> 00:05:01,987
+For Dunholme, 60% of
+$5,000,000 is $3,000,000.
+
+89
+00:05:01,987 --> 00:05:05,427
+Then take away what Year
+1 already recorded.
+
+90
+00:05:05,427 --> 00:05:12,075
+That leaves $3,620,000 for Carraway,
+and $2,000,000 for Dunholme.
+
+91
+00:05:12,775 --> 00:05:16,181
+The last row is gross profit for Year 2.
+
+92
+00:05:16,181 --> 00:05:20,821
+Carraway's revenue was $3,620,000.
+
+93
+00:05:21,061 --> 00:05:22,421
+Now the costs.
+
+94
+00:05:22,421 --> 00:05:25,701
+Remember, the report shows totals to date.
+
+95
+00:05:25,701 --> 00:05:32,981
+So take away Year 1's costs, and
+Year 2 alone cost $2,950,000.
+
+96
+00:05:32,981 --> 00:05:36,581
+Gross profit is $670,000.
+
+97
+00:05:36,821 --> 00:05:38,661
+Dunholme is different.
+
+98
+00:05:38,661 --> 00:05:44,501
+The price is $5,000,000,
+and it'll cost $5,200,000,
+
+99
+00:05:44,501 --> 00:05:48,661
+so the whole job will lose $200,000.
+
+100
+00:05:48,661 --> 00:05:52,592
+Once you expect a loss, you
+record all of it right away,
+
+101
+00:05:52,592 --> 00:05:55,621
+even though the job is only 60% done.
+
+102
+00:05:55,621 --> 00:05:57,621
+So here's how to think about it.
+
+103
+00:05:57,621 --> 00:06:03,141
+At the end of Year 2, the contract
+has to show a loss of $200,000.
+
+104
+00:06:03,141 --> 00:06:07,941
+But at the end of Year 1, it
+showed a profit of $100,000.
+
+105
+00:06:07,941 --> 00:06:13,221
+That's 20% of the $500,000 that
+Gillmoor expected back then.
+
+106
+00:06:13,221 --> 00:06:16,261
+So how far does Year 2 have to go?
+
+107
+00:06:16,261 --> 00:06:21,821
+From $100,000 above zero,
+to $200,000 below it.
+
+108
+00:06:21,821 --> 00:06:24,981
+That's a loss of $300,000.
+
+109
+00:06:24,981 --> 00:06:30,073
+If you put $200,000, you forgot
+to take back Year 1's profit.
+
+110
+00:06:30,773 --> 00:06:34,736
+Part 2 asks for the entry
+for the expected loss.
+
+111
+00:06:34,736 --> 00:06:38,336
+It's tempting to write $200,000.
+
+112
+00:06:38,336 --> 00:06:40,416
+But look at the instructions.
+
+113
+00:06:40,416 --> 00:06:44,176
+The year's costs and revenue
+have already been recorded.
+
+114
+00:06:44,176 --> 00:06:46,976
+So part of the loss is already there.
+
+115
+00:06:46,976 --> 00:06:48,176
+How much?
+
+116
+00:06:48,176 --> 00:06:56,496
+To date, Dunholme's costs are $3,120,000,
+and its revenue is $3,000,000.
+
+117
+00:06:56,496 --> 00:07:01,296
+That's $120,000 of loss,
+already in the accounts.
+
+118
+00:07:01,296 --> 00:07:04,816
+You only need the rest, $80,000.
+
+119
+00:07:04,816 --> 00:07:06,576
+There's another way to see it.
+
+120
+00:07:06,576 --> 00:07:12,496
+The job is 60% done, so 60% of
+the loss came in with the work.
+
+121
+00:07:12,496 --> 00:07:17,216
+The entry adds the other 40%, for
+work that hasn't been done yet.
+
+122
+00:07:17,216 --> 00:07:20,096
+The policies tell you
+which accounts to use.
+
+123
+00:07:20,096 --> 00:07:25,015
+Debit contract costs, and credit
+the liability for contract losses.
+
+124
+00:07:25,715 --> 00:07:29,943
+Part 3 is the balance sheet,
+for both contracts together.
+
+125
+00:07:29,943 --> 00:07:31,943
+Accounts receivable first.
+
+126
+00:07:31,943 --> 00:07:34,903
+That's what you've billed,
+less what you've collected.
+
+127
+00:07:35,063 --> 00:07:44,183
+$400,000 from Carraway, and $250,000
+from Dunholme, so report $650,000.
+
+128
+00:07:44,183 --> 00:07:46,023
+Now leave cash out of it.
+
+129
+00:07:46,023 --> 00:07:49,863
+For the other two lines, compare
+the revenue with the billing.
+
+130
+00:07:49,863 --> 00:07:52,023
+Revenue is the work you've done.
+
+131
+00:07:52,023 --> 00:07:54,103
+And here's what you've billed for it.
+
+132
+00:07:54,103 --> 00:07:58,983
+At Dunholme, the work is ahead
+of the billing, by $400,000.
+
+133
+00:07:58,983 --> 00:08:01,143
+That's a contract asset.
+
+134
+00:08:01,143 --> 00:08:03,303
+Carraway is the other way around.
+
+135
+00:08:03,303 --> 00:08:06,583
+The district was billed for
+more than Gillmoor has done,
+
+136
+00:08:06,583 --> 00:08:10,783
+so it owes the district $280,000 of work.
+
+137
+00:08:10,783 --> 00:08:12,983
+That's a contract liability.
+
+138
+00:08:12,983 --> 00:08:15,303
+And don't subtract one from the other.
+
+139
+00:08:15,303 --> 00:08:19,423
+You net inside one contract,
+never between two of them.
+
+140
+00:08:19,423 --> 00:08:21,931
+So the balance sheet shows both.
+
+141
+00:08:22,631 --> 00:08:25,797
+Part 4 is what you've
+been using all along.
+
+142
+00:08:25,797 --> 00:08:28,837
+The bonus became probable in Year 2.
+
+143
+00:08:28,837 --> 00:08:30,597
+Was Year 1 wrong?
+
+144
+00:08:30,597 --> 00:08:31,317
+No.
+
+145
+00:08:31,317 --> 00:08:34,957
+It was right, for what
+anybody knew at the time.
+
+146
+00:08:34,957 --> 00:08:40,597
+So Year 1 stays as it is, and Year
+2 takes the whole effect to date.
+
+147
+00:08:40,597 --> 00:08:42,157
+Here's what that means.
+
+148
+00:08:42,157 --> 00:08:45,637
+By now, 70% of the bonus is in revenue.
+
+149
+00:08:45,637 --> 00:08:50,237
+That's $420,000, all of it in Year 2.
+
+150
+00:08:50,237 --> 00:08:54,997
+And $180,000 of that is for
+work done back in Year 1.
+
+151
+00:08:54,997 --> 00:08:56,304
+That's the catch-up.
+
+152
+00:08:56,304 --> 00:08:58,704
+The rest is for this year's work.
+
+153
+00:08:58,704 --> 00:09:01,024
+The deeper fuel works the same way.
+
+154
+00:09:01,024 --> 00:09:03,717
+It's a new estimate, not an error.
+
+155
+00:09:03,717 --> 00:09:06,989
+Leave Year 1 alone, and
+Year 2 takes all of it,
+
+156
+00:09:06,989 --> 00:09:09,264
+even giving back Year 1's profit.
+
+157
+00:09:09,264 --> 00:09:12,537
+And the engineer's 75%
+doesn't change anything,
+
+158
+00:09:12,537 --> 00:09:15,590
+because Gillmoor doesn't
+measure progress that way.
+
+159
+00:09:16,290 --> 00:09:19,401
+Now prove it, starting with profit.
+
+160
+00:09:19,561 --> 00:09:27,161
+Carraway made $450,000 in Year
+1, and $670,000 in Year 2.
+
+161
+00:09:27,161 --> 00:09:31,721
+Together, that's $1,120,000.
+
+162
+00:09:31,721 --> 00:09:33,481
+Is it what it should be?
+
+163
+00:09:33,481 --> 00:09:39,881
+The whole contract will make
+$1,600,000, and it's 70% done.
+
+164
+00:09:39,881 --> 00:09:46,841
+70% of $1,600,000 is $1,120,000.
+
+165
+00:09:46,841 --> 00:09:48,041
+It ties.
+
+166
+00:09:48,041 --> 00:09:52,017
+For Dunholme, a $100,000 profit and a
+
+167
+00:09:52,017 --> 00:09:56,521
+$300,000 loss make a loss of $200,000.
+
+168
+00:09:56,521 --> 00:09:59,481
+That's the whole loss,
+just as it should be.
+
+169
+00:10:00,041 --> 00:10:01,641
+Now the balance sheet.
+
+170
+00:10:01,641 --> 00:10:05,961
+The two contracts have
+earned $9,020,000 to date,
+
+171
+00:10:05,961 --> 00:10:09,881
+and collected $8,250,000.
+
+172
+00:10:09,881 --> 00:10:13,561
+The difference is $770,000.
+
+173
+00:10:13,561 --> 00:10:16,201
+Your three lines have to explain it.
+
+174
+00:10:16,201 --> 00:10:18,681
+Add the receivable and the contract asset,
+
+175
+00:10:18,681 --> 00:10:21,561
+and take away the contract liability.
+
+176
+00:10:21,561 --> 00:10:24,121
+$770,000.
+
+177
+00:10:24,121 --> 00:10:27,470
+If you'd left one of them out,
+or put it on the wrong side,
+
+178
+00:10:27,470 --> 00:10:28,931
+this wouldn't work.
+
+179
+00:10:29,631 --> 00:10:30,815
+Here are the habits.
+
+180
+00:10:30,815 --> 00:10:33,375
+Read every part first.
+
+181
+00:10:33,375 --> 00:10:37,615
+This time, the last part told you
+what to look for in the first one.
+
+182
+00:10:37,775 --> 00:10:40,489
+Set the price, then measure the progress,
+
+183
+00:10:40,489 --> 00:10:43,295
+and use the latest estimate of each.
+
+184
+00:10:43,295 --> 00:10:48,335
+Start from the total to date, then take
+away what's already been recorded.
+
+185
+00:10:48,335 --> 00:10:52,015
+That's how you got the revenue,
+the loss, and the entry.
+
+186
+00:10:52,015 --> 00:10:54,095
+Keep the contracts apart.
+
+187
+00:10:54,095 --> 00:10:57,330
+And prove the total, from
+the cash if you can.
+
+188
+00:10:58,030 --> 00:10:59,590
+That's the end of revenue.
+
+189
+00:10:59,590 --> 00:11:05,368
+This simulation is free on cpabear.com,
+along with five more on revenue,
+
+190
+00:11:05,368 --> 00:11:07,310
+and the full chapter.
+
+191
+00:11:07,310 --> 00:11:10,096
+In the next video, we'll start on leases,
+
+192
+00:11:10,096 --> 00:11:13,214
+with the first question
+you have to answer: is
+
+193
+00:11:13,214 --> 00:11:15,550
+it a lease at all, and which kind?
+
+194
+00:11:15,550 --> 00:11:16,607
+See you there.
