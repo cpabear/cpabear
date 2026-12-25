@@ -112,7 +112,7 @@ table End of Year 1 | Truck 7, operating | Truck 8, finance
 note @z3 Never put the two kinds in the same line ;; Show them separately, or say in the notes where each one is
 ```
 
-What about the balance sheet? [liab] At the end of Year 1, it's $69,302. How much of that is current? [y1] It's tempting to say $20,000, because that's next year's payment. [y2] But $4,158 of that payment is interest for Year 2, and Year 2 hasn't happened yet. [y3] The current portion is $15,842. [cur] That's how much the liability will drop in the next year. [non] The rest, $53,460, is noncurrent. Operating leases are split the same way. [apart] Now compare the two trucks. [z1] The liabilities match, every year. [z2] The assets don't, because truck 8's amortization was bigger in Year 1. [z3] And Panda can't put the two kinds together in one line. It shows them separately, or it says in the notes where each one is.
+What about the balance sheet? [liab] At the end of Year 1, the lease liability is $69,302. How much of that is current? [y1] It's tempting to say $20,000, because that's next year's payment. [y2] But $4,158 of that payment is interest for Year 2, and Year 2 hasn't happened yet. [y3] The current portion is $15,842. [cur] That's how much the liability will drop in the next year. [non] The rest, $53,460, is noncurrent. Operating leases are split the same way. [apart] Now compare the two trucks. [z1] The liabilities match, every year. [z2] The assets don't, because truck 8's amortization was bigger in Year 1. [z3] And Panda can't put the two kinds together in one line. It shows them separately, or it says in the notes where each one is.
 
 ## Side by side (recap)
 
@@ -153,4 +153,4 @@ The question starts from the operating lease, so do that one first. [w1] Its exp
 
 ## Where to go next (outro)
 
-Same truck, same cash, and two ways to tell the story. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you account for one lease of each kind. [next] That's all the lease rules you need. In the next video, we'll put them to work on four short problems. [date] See you there.
+Same truck, same cash, and two ways to tell the story. [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you account for one lease of each kind. [next] That's the heart of lease accounting. In the next video, we'll put them to work on four short problems. [date] See you there.

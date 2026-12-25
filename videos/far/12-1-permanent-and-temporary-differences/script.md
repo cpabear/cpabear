@@ -69,7 +69,7 @@ Now let's use them. [b0] Grizzly's pretax income in the books is $200,000, and t
 ## The effective rate (rate)
 
 ```screen
-# Permanent differences move the tax rate
+# Permanent differences move the effective rate
 table With only the two permanent differences |
 - @p1 Book income | $200,000
 - @p2 Municipal interest and the fine | (10,000)
@@ -78,7 +78,7 @@ table With only the two permanent differences |
 eq @e1 $39,900 ÷ $200,000 | @e2 **= about 20%** | @eff (the effective tax rate)
 ```
 
-Take the permanent ones first. Suppose that those two were all Grizzly had. [p1] It has $200,000 of book income, [p2] but the net $10,000 is never going to be taxed. [p3] So the tax is on $190,000. [p4] At 21%, that's $39,900. [e1] Now compare that with the income that people see in the income statement. [e2] It's about 20%, and not 21%. [eff] That's called the effective tax rate, and permanent differences move it. If a question asks why a company's rate isn't the rate in the law, look for something permanent.
+Take the permanent ones first. Suppose that those two were all Grizzly had. [p1] It has $200,000 of book income, [p2] but the net $10,000 is never going to be taxed. [p3] So the tax is on $190,000. [p4] At 21%, that's $39,900. [e1] Now compare that with the income that people see in the income statement. [e2] It's about 20%, and not 21%. [eff] That's called the effective tax rate, and permanent differences move it. If a question asks why a company's rate isn't the rate in the law, look for something permanent first.
 
 ## The temporary ones look ahead (temporary)
 

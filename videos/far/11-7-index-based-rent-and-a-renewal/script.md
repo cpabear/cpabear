@@ -15,8 +15,8 @@ image freezers 4:3 ;; Workers bolting a giant blast freezer to the floor of a co
 [right]
 # Halden plans to stay, and the debt nearly doubles
 table Lease liability | End of Year 2
-- @old Before the new plan | $850,018
-- @new After it | $1,621,863
+- @old Before the new plan | About $850,000
+- @new After it | Over $1,600,000
 text @why Not one word of the lease has changed
 ```
 

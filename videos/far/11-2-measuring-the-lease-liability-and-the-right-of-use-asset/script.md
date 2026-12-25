@@ -107,7 +107,7 @@ Sometimes one payment buys two things. [both] Suppose Kodiak charged $25,000 a y
 ## Which rate (rate)
 
 ```screen
-# Use the lease's own rate only if Panda can tell it
+# Use the lease's own rate only if Panda knows it
 flow
 - @q Can Panda readily determine the rate // that Kodiak built into the lease? | @yes Yes > Use it: the rate // implicit in the lease
 - @no (end) Use what Panda would pay to borrow ;; Its incremental borrowing rate
@@ -149,7 +149,7 @@ bridge h=400 $
 - @b2 First payment | +20000
 - @b3 Broker's commission | +3000
 - @b4 Cash back from Kodiak | -5000
-- @b5 (total) Right-of-use asset | 87302
+- @b5 (total) Right-of-use // asset | 87302
 --- @ent
 # The cash is what changed hands that day
 journal January 1, Year 1

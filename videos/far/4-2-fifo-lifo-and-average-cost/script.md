@@ -82,9 +82,8 @@ svg h=332
 <g>
 <text class="ax" x="0" y="179">March</text>
 <rect x="170" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="170" y="114" width="176" height="104" rx="8" fill="white" data-at="s2" data-fx="fade" data-hide="" />
-<rect x="171.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s2" data-fx="fade" data-hide="" />
 <text x="258" y="179" text-anchor="middle">$15</text>
+<rect x="170" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s2" data-fx="fade" data-hide="" />
 <rect x="356" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
 <rect x="356" y="114" width="176" height="104" rx="8" style="fill:var(--tint)" data-at="stay" data-fx="fade" data-hide="" />
 <text x="444" y="179" text-anchor="middle">$15</text>
@@ -92,17 +91,14 @@ svg h=332
 <g>
 <text class="ax" x="0" y="293">January</text>
 <rect x="170" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="170" y="228" width="176" height="104" rx="8" fill="white" data-at="s1" data-fx="fade" data-hide="" />
-<rect x="171.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s1" data-fx="fade" data-hide="" />
 <text x="258" y="293" text-anchor="middle">$10</text>
+<rect x="170" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s1" data-fx="fade" data-hide="" />
 <rect x="356" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="356" y="228" width="176" height="104" rx="8" fill="white" data-at="s1" data-fx="fade" data-hide="" />
-<rect x="357.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s1" data-fx="fade" data-hide="" />
 <text x="444" y="293" text-anchor="middle">$10</text>
+<rect x="356" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s1" data-fx="fade" data-hide="" />
 <rect x="542" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="542" y="228" width="176" height="104" rx="8" fill="white" data-at="s1" data-fx="fade" data-hide="" />
-<rect x="543.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s1" data-fx="fade" data-hide="" />
 <text x="630" y="293" text-anchor="middle">$10</text>
+<rect x="542" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s1" data-fx="fade" data-hide="" />
 </g>
 small ==@stay Green== is what is left.
 [right]
@@ -124,20 +120,17 @@ svg h=332
 <g>
 <text class="ax" x="0" y="65">October</text>
 <rect x="170" y="0" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="170" y="0" width="176" height="104" rx="8" fill="white" data-at="s1" data-fx="fade" data-hide="" />
-<rect x="171.5" y="1.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s1" data-fx="fade" data-hide="" />
 <text x="258" y="65" text-anchor="middle">$18</text>
+<rect x="170" y="0" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s1" data-fx="fade" data-hide="" />
 </g>
 <g>
 <text class="ax" x="0" y="179">March</text>
 <rect x="170" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="170" y="114" width="176" height="104" rx="8" fill="white" data-at="s2" data-fx="fade" data-hide="" />
-<rect x="171.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s2" data-fx="fade" data-hide="" />
 <text x="258" y="179" text-anchor="middle">$15</text>
+<rect x="170" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s2" data-fx="fade" data-hide="" />
 <rect x="356" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="356" y="114" width="176" height="104" rx="8" fill="white" data-at="s2" data-fx="fade" data-hide="" />
-<rect x="357.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s2" data-fx="fade" data-hide="" />
 <text x="444" y="179" text-anchor="middle">$15</text>
+<rect x="356" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s2" data-fx="fade" data-hide="" />
 </g>
 <g>
 <text class="ax" x="0" y="293">January</text>
@@ -148,9 +141,8 @@ svg h=332
 <rect x="356" y="228" width="176" height="104" rx="8" style="fill:var(--tint)" data-at="stay" data-fx="fade" data-hide="" />
 <text x="444" y="293" text-anchor="middle">$10</text>
 <rect x="542" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="542" y="228" width="176" height="104" rx="8" fill="white" data-at="s3" data-fx="fade" data-hide="" />
-<rect x="543.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s3" data-fx="fade" data-hide="" />
 <text x="630" y="293" text-anchor="middle">$10</text>
+<rect x="542" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s3" data-fx="fade" data-hide="" />
 </g>
 small ==@stay Green== is what is left.
 [right]
@@ -278,13 +270,11 @@ svg h=332
 <g>
 <text class="ax" x="0" y="179">March</text>
 <rect x="170" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="170" y="114" width="176" height="104" rx="8" fill="white" data-at="s1" data-fx="fade" data-hide="" />
-<rect x="171.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s1" data-fx="fade" data-hide="" />
 <text x="258" y="179" text-anchor="middle">$15</text>
+<rect x="170" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s1" data-fx="fade" data-hide="" />
 <rect x="356" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="356" y="114" width="176" height="104" rx="8" fill="white" data-at="s1" data-fx="fade" data-hide="" />
-<rect x="357.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s1" data-fx="fade" data-hide="" />
 <text x="444" y="179" text-anchor="middle">$15</text>
+<rect x="356" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s1" data-fx="fade" data-hide="" />
 </g>
 <g>
 <text class="ax" x="0" y="293">January</text>
@@ -292,13 +282,11 @@ svg h=332
 <rect x="170" y="228" width="176" height="104" rx="8" style="fill:var(--tint)" data-at="stay" data-fx="fade" data-hide="" />
 <text x="258" y="293" text-anchor="middle">$10</text>
 <rect x="356" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="356" y="228" width="176" height="104" rx="8" fill="white" data-at="s2" data-fx="fade" data-hide="" />
-<rect x="357.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s2" data-fx="fade" data-hide="" />
 <text x="444" y="293" text-anchor="middle">$10</text>
+<rect x="356" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s2" data-fx="fade" data-hide="" />
 <rect x="542" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="542" y="228" width="176" height="104" rx="8" fill="white" data-at="s2" data-fx="fade" data-hide="" />
-<rect x="543.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="s2" data-fx="fade" data-hide="" />
 <text x="630" y="293" text-anchor="middle">$10</text>
+<rect x="542" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="s2" data-fx="fade" data-hide="" />
 </g>
 small ==@stay Green== is what is left.
 [right]
@@ -321,13 +309,11 @@ svg h=332
 <g>
 <text class="ax" x="0" y="179">March</text>
 <rect x="170" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="170" y="114" width="176" height="104" rx="8" fill="white" data-at="why" data-fx="fade" data-hide="" />
-<rect x="171.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why" data-fx="fade" data-hide="" />
 <text x="258" y="179" text-anchor="middle">$15</text>
+<rect x="170" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why" data-fx="fade" data-hide="" />
 <rect x="356" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="356" y="114" width="176" height="104" rx="8" fill="white" data-at="why" data-fx="fade" data-hide="" />
-<rect x="357.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why" data-fx="fade" data-hide="" />
 <text x="444" y="179" text-anchor="middle">$15</text>
+<rect x="356" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why" data-fx="fade" data-hide="" />
 </g>
 <g>
 <text class="ax" x="0" y="293">January</text>
@@ -335,32 +321,27 @@ svg h=332
 <rect x="170" y="228" width="176" height="104" rx="8" style="fill:var(--tint)" data-at="why" data-fx="fade" data-hide="" />
 <text x="258" y="293" text-anchor="middle">$10</text>
 <rect x="356" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="356" y="228" width="176" height="104" rx="8" fill="white" data-at="why" data-fx="fade" data-hide="" />
-<rect x="357.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why" data-fx="fade" data-hide="" />
 <text x="444" y="293" text-anchor="middle">$10</text>
+<rect x="356" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why" data-fx="fade" data-hide="" />
 <rect x="542" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="542" y="228" width="176" height="104" rx="8" fill="white" data-at="why" data-fx="fade" data-hide="" />
-<rect x="543.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why" data-fx="fade" data-hide="" />
 <text x="630" y="293" text-anchor="middle">$10</text>
+<rect x="542" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why" data-fx="fade" data-hide="" />
 </g>
 [right]
 cap @why2 Periodic: $5,800 of cost
 svg h=332
 <g data-at="why2" data-fx="fade">
 <rect x="0" y="0" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="0" y="0" width="176" height="104" rx="8" fill="white" data-at="why2" data-fx="fade" data-hide="" />
-<rect x="1.5" y="1.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why2" data-fx="fade" data-hide="" />
 <text x="88" y="65" text-anchor="middle">$18</text>
+<rect x="0" y="0" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why2" data-fx="fade" data-hide="" />
 </g>
 <g data-at="why2" data-fx="fade">
 <rect x="0" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="0" y="114" width="176" height="104" rx="8" fill="white" data-at="why2" data-fx="fade" data-hide="" />
-<rect x="1.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why2" data-fx="fade" data-hide="" />
 <text x="88" y="179" text-anchor="middle">$15</text>
+<rect x="0" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why2" data-fx="fade" data-hide="" />
 <rect x="186" y="114" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="186" y="114" width="176" height="104" rx="8" fill="white" data-at="why2" data-fx="fade" data-hide="" />
-<rect x="187.5" y="115.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why2" data-fx="fade" data-hide="" />
 <text x="274" y="179" text-anchor="middle">$15</text>
+<rect x="186" y="114" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why2" data-fx="fade" data-hide="" />
 </g>
 <g data-at="why2" data-fx="fade">
 <rect x="0" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
@@ -370,9 +351,8 @@ svg h=332
 <rect x="186" y="228" width="176" height="104" rx="8" style="fill:var(--tint)" data-at="why2" data-fx="fade" data-hide="" />
 <text x="274" y="293" text-anchor="middle">$10</text>
 <rect x="372" y="228" width="176" height="104" rx="8" style="fill:var(--track)" />
-<rect x="372" y="228" width="176" height="104" rx="8" fill="white" data-at="why2" data-fx="fade" data-hide="" />
-<rect x="373.5" y="229.5" width="173.0" height="101" rx="7" fill="none" style="stroke:var(--line)" stroke-width="3" stroke-dasharray="12 9" data-at="why2" data-fx="fade" data-hide="" />
 <text x="460" y="293" text-anchor="middle">$10</text>
+<rect x="372" y="228" width="176" height="104" rx="8" style="fill:#ffffff;fill-opacity:0.5" data-at="why2" data-fx="fade" data-hide="" />
 </g>
 [full]
 text @cant A perpetual system cannot charge October costs to a June sale

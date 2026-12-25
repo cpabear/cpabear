@@ -28,7 +28,7 @@ Panda Industries had its deferred taxes all worked out. Then things started to h
 
 ```screen
 strip 1
-# What does the new law do to Year 1's expense?
+# What does the new law do to tax expense?
 [left 62]
 table tight
 - @f Deductions still to come | $200,000
@@ -58,7 +58,7 @@ table The asset grows
 strip done 1 @r1 $8,000 less
 --- @miss
 # For a liability, turn it around
-table A higher rate makes | It gets | Tax expense
+table When the rate goes up | It gets | Tax expense
 - @m1 A deferred tax asset | Bigger | Goes down
 - @m2 A deferred tax liability | Bigger | Goes up
 text @m3 A bill that is **only proposed** changes nothing
@@ -89,7 +89,7 @@ Problem 2. [l] In Year 2, Panda loses $300,000. [i] In Year 3, it's back, with $
 strip 2
 # A loss can cover only 80% of the income
 stack max=300000 Year 3's income: $200,000
-- @i1 green 160000 $160,000 ;; Covered by the loss
+- @i1 gray 160000 $160,000 ;; Covered by the loss
 - @i2 gray 40000 $40,000 ;; Still taxed
 stack max=300000 The loss: $300,000
 - @l1 gray 160000 $160,000 ;; Used

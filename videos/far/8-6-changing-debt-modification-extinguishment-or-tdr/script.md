@@ -139,13 +139,13 @@ One more way to end a debt: buy it back. This one is short. Say that Polar has $
 ```screen
 # Two questions, four results
 recap
-- @r1 In trouble, with new terms | @r1b Debt - total payments
-- @r2 In trouble, and gives up assets | @r2b Debt - fair value
-- @r3 Not in trouble, under 10% | @r3b No gain
-- @r4 Not in trouble, 10% or more | @r4b Old debt - fair value of the new
+- @r1 A TDR, with new terms | @r1b Debt - total payments
+- @r2 A TDR, paid with assets or stock | @r2b Debt - fair value
+- @r3 Not a TDR, under 10% | @r3b No gain
+- @r4 Not a TDR, 10% or more | @r4b Old debt - fair value of the new
 ```
 
-Here it is on one screen. [r1] If Polar is in trouble, and the terms change, [r1b] compare the debt with the total payments, not discounted. If the payments are less, there's a gain. [r2] If it gives up land or stock, [r2b] use the fair value. [r3] If it isn't in trouble, compare present values at the original rate. Under 10%, it's a modification, [r3b] with no gain. [r4] At 10% or more, it's an extinguishment, [r4b] and the gain is the old debt minus the fair value of the new one.
+Here it is on one screen. [r1] In a troubled debt restructuring with new terms, [r1b] compare the debt with the total payments, not discounted. If the payments are less, there's a gain. [r2] If Polar gives up land or stock instead, [r2b] use the fair value. [r3] If either part is missing, the trouble or the concession, compare present values at the original rate. Under 10%, it's a modification, [r3b] with no gain. [r4] At 10% or more, it's an extinguishment, [r4b] and the gain is the old debt minus the fair value of the new one.
 
 ## Your turn (question)
 

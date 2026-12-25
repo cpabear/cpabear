@@ -36,10 +36,10 @@ doc Customer subledger
 - @s1+0.6 Sloth Security | 25,000
 - @s2 (total) All customers | $117,000
 [full]
-text @both Every sale and every payment should reach **both**.
+text @both Every credit sale and every payment should reach **both**.
 ```
 
-First, why are there two records? [gl] The general ledger keeps one number for all of accounts receivable. It's called the control account. [s1] The subledger keeps the detail, one balance for each customer, so Polar knows who to call. [s2] Add up the customers, and you should get the number in the ledger. [both] Every sale and every payment is supposed to reach both. When the totals don't match, something reached only one of them, or reached one of them wrong.
+First, why are there two records? [gl] The general ledger keeps one number for all of accounts receivable. It's called the control account. [s1] The subledger keeps the detail, one balance for each customer, so Polar knows who to call. [s2] Add up the customers, and you should get the number in the ledger. [both] Every credit sale and every payment is supposed to reach both. When the totals don't match, something reached only one of them, or reached one of them wrong.
 
 ## Build it from the source (sources)
 
@@ -130,7 +130,7 @@ So both records say $115,000, and the rollforward does, too. Are we done? Not ye
 ## Reductions with no cash (noncash)
 
 ```screen
-# Receivables can go down with no cash at all
+# Receivables can go down with no cash from customers
 cards
 - @n1 :signature: A note is signed ;; It moves to notes receivable
 - @n2 :handshake: Accounts are factored ;; They come out at face
@@ -155,17 +155,17 @@ Here it is on one screen. When two records don't match, ask whose mistake it is.
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co.'s ledger is higher than its subledger this time. You have four possible mistakes. For each one, ask which record it changes, which way, and by how much. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co.'s ledger is higher than its subledger again, this time by $1,700. You have four possible mistakes. For each one, ask which record it changes, which way, and by how much. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
 # Which mistake puts the ledger $1,700 higher?
 table The mistake | Ledger | Subledger | The ledger is
-- @a1 Credit memo, in the ledger only | (1,700) | Right | @a2 1,700 lower
-- @b1 Invoice twice in the subledger | Right | +850 | @b2 850 lower
-- @c1 Payment, in the ledger only | (850) | Right | @c2 850 lower
-- @d1 Credit memo posted as a debit | @d2 +1,700 | @d2 Right | @d3 **1,700 higher**
+- @a1 Credit memo, in the ledger only | (1,700) | 0 | @a2 1,700 lower
+- @b1 Invoice twice in the subledger | +850 | +1,700 | @b2 850 lower
+- @c1 Payment, in the ledger only | (850) | 0 | @c2 850 lower
+- @d1 Credit memo posted as a debit | @d2 +850 | @d2 (850) | @d3 **1,700 higher**
 --- @ans
 # Polar: the credit memo posted as a debit
 answers

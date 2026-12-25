@@ -4,6 +4,7 @@ title: Governments 2: choosing the right fund
 subtitle: Three questions that find it
 bear: flag
 strip: Whose money is it? | Do customers pay? | What is it for?
+links: Governmental Accounting: the chapter, practice questions, and simulations
 ---
 
 ## One tax bill, one check (hook)
@@ -149,7 +150,7 @@ flow
 - @yes (end) Debt service fund
 ```
 
-If neither of those fits, [govt] it's a governmental fund, and question three is what the money may be spent on. [cap] Building or buying capital assets, like the courthouse? Capital projects fund. [debt] Principal and interest on general long-term debt? Debt service fund. [other] A specific revenue that's restricted or committed to some other purpose, like the gas tax for roads? Special revenue fund. [gen] And if nothing calls for a separate fund, it's the general fund. That's the default, and every government has exactly one. [two] Watch out for the courthouse, though, because there are two answers. [build] The bond money that builds it goes in a capital projects fund. [repay] The money set aside to pay the bondholders goes in a debt service fund. So read whether the question is about building it, or paying for the bonds. [asset] And neither fund reports the building itself. That's only in the government-wide statements. [assess] Now one twist. Some projects help a single neighborhood, like a new sidewalk, so the owners there repay the bonds, through special assessments on their property. [bld] Building the sidewalk still goes in a capital projects fund. For the bonds, [ob] ask whether the county is obligated in some manner. Does it have to step in if the owners don't pay? [no] If it's not obligated at all, it's only passing money along to the bondholders, so it's a custodial fund. [yes] If it is, it's a debt service fund.
+If neither of those fits, [govt] it's a governmental fund, and question three is what the money may be spent on. [cap] Money set aside to build or buy capital assets, like the courthouse? Capital projects fund. [debt] Principal and interest on general long-term debt? Debt service fund. [other] A specific revenue that's restricted or committed to some other purpose, like the gas tax for roads? Special revenue fund. [gen] And if nothing calls for a separate fund, it's the general fund. That's the default, and every government has exactly one. [two] Watch out for the courthouse, though, because there are two answers. [build] The bond money that builds it goes in a capital projects fund. [repay] The money set aside to pay the bondholders goes in a debt service fund. So read whether the question is about building it, or paying for the bonds. [asset] And neither fund reports the building itself. That's only in the government-wide statements. [assess] Now one twist. Some projects help a single neighborhood, like a new sidewalk, so the owners there repay the bonds, through special assessments on their property. [bld] Building the sidewalk still goes in a capital projects fund. For the bonds, [ob] ask whether the county is obligated in some manner. Does it have to step in if the owners don't pay? [no] If it's not obligated at all, it's only passing money along to the bondholders, so it's a custodial fund. [yes] If it is, it's a debt service fund.
 
 ## The gift, and the trap (gift)
 

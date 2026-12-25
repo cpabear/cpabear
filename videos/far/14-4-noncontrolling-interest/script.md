@@ -26,7 +26,7 @@ eq @d Cub's reported net income: $90,000 × 20% | @d2 **= $18,000**
 # All of Cub's income comes in, then it is split
 stack max=200000 Who earned it: $200,000
 - @s1 gray 125000 $125,000 ;; Grizzly
-- @s2 green 75000 $75,000 ;; Cub
+- @s2 gray 75000 $75,000 ;; Cub
 stack max=200000 Who owns it: $200,000
 - @o1 gray 185000 $185,000 ;; Grizzly's stockholders
 - @o2 green 15000 $15,000 ;; The others
@@ -76,7 +76,7 @@ table Change in Cub's income | Year 1 | Year 2
 text @s The gain comes back over the **4 years** that Grizzly uses the machine
 ```
 
-An upstream sale can be equipment, too. Say that Cub sells Grizzly a machine, at a gain of $20,000, and it has four years left. [g] In Year 1, take the $20,000 gain out of Cub's income. [x] But part of it's earned right away. The group takes out $5,000 of extra depreciation, and that goes back into Cub's income. [t] So in Year 1, the change is $15,000 down. [y2] Now go to Year 2. The gain was last year. All that's left is this year's extra depreciation, [y3] so you add $5,000. [s] And you do it each year, until the whole gain has come back. People remember the first year, and forget to add in the others.
+An upstream sale can be equipment, too. Say that on January 1, Cub sells Grizzly a machine, at a gain of $20,000, and it has four years left. [g] In Year 1, take the $20,000 gain out of Cub's income. [x] But part of it's earned right away. The group takes out $5,000 of extra depreciation, and that goes back into Cub's income. [t] So in Year 1, the change is $15,000 down. [y2] Now go to Year 2. The gain was last year. All that's left is this year's extra depreciation, [y3] so you add $5,000. [s] And you do it each year, until the whole gain has come back. People remember the first year, and forget to add in the others.
 
 ## The balance in equity (balance)
 

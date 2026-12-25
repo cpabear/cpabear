@@ -41,15 +41,15 @@ Start with [ca] the current assets. [r1] The current ratio divides all of them b
 
 ```screen
 # Paying a bill can raise the ratio
-table | Before | Pay $120,000 | After
-- @p1 Current assets | $1,200,000 | @p1b (120,000) | $1,080,000
-- @p2 Current liabilities | 600,000 | @p2b (120,000) | 480,000
-- (double) @p3 Current ratio | 2.00 | | ==@p4 2.25==
+table | Before | Pay $60,000 | After
+- @p1 Current assets | $1,200,000 | @p1b (60,000) | $1,140,000
+- @p2 Current liabilities | 600,000 | @p2b (60,000) | 540,000
+- (double) @p3 Current ratio | 2.00 | | ==@p4 2.11==
 - @p5 Working capital | $600,000 | | $600,000
 text @p6 Below 1.0, the same payment makes the ratio fall.
 ```
 
-Here's a question that the exam likes. Suppose that on December 31, Panda pays $120,000 to its suppliers. What happens to the current ratio? [p1] Current assets go down, [p1b] because cash went out. [p2] Current liabilities go down [p2b] by the same amount. So it feels like nothing should change. [p5] And working capital doesn't. That's current assets minus current liabilities, and it's still $600,000. [p3] But the ratio isn't a difference. It's $1,080,000 over $480,000, [p4] and that's 2.25. It went up. When a ratio starts above one, taking the same amount off both sides raises it. [p6] When it starts below one, the ratio falls. So a company can make this ratio look better just by paying a bill at year-end. That's why you want more than one ratio.
+Here's a question that the exam likes. Suppose that on December 31, Panda uses its last $60,000 of cash to pay its suppliers. What happens to the current ratio? [p1] Current assets go down, [p1b] because cash went out. [p2] Current liabilities go down [p2b] by the same amount. So it feels like nothing should change. [p5] And working capital doesn't. That's current assets minus current liabilities, and it's still $600,000. [p3] But the ratio isn't a difference. It's $1,140,000 over $540,000, [p4] and that's about 2.11. It went up. When a ratio starts above one, taking the same amount off both sides raises it. [p6] When it starts below one, the ratio falls. So a company can make this ratio look better just by paying a bill at year-end. That's why you want more than one ratio.
 
 ## From a balance to a number of days (collect)
 
@@ -131,7 +131,7 @@ recap
 - @r6 Cash conversion cycle | @r6 Inventory + DSO - DPO
 ```
 
-Here's everything in one place. [r1] The current ratio counts all of the current assets. [r2] The quick ratio leaves out inventory and prepaids. [r3] {DSO|D S O} is average receivables over sales a day. [r4] Days in inventory is average inventory over cost a day. [r5] {DPO|D P O} is ending payables over cost a day. [r6] And the cash conversion cycle adds the first two of those, and subtracts the third.
+Here's everything in one place. [r1] The current ratio counts all of the current assets. [r2] The quick ratio leaves out inventory and prepaids. [r3] {DSO|D S O} is average receivables over sales a day. [r4] Days in inventory is average inventory over cost a day. [r5] {DPO|D P O} is ending payables over cost a day. [r6] And the cash conversion cycle adds days in inventory and {DSO|D S O}, and subtracts {DPO|D P O}.
 
 ## Your turn (question)
 

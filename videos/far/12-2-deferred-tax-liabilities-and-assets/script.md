@@ -100,7 +100,7 @@ So when does Kodiak pay? [l1] It put off $4,200 in Year 1, [l2] and $2,100 more 
 
 ```screen
 # When the deduction comes later, it is an asset
-[left 54]
+[left 55]
 tacct Allowance for credit losses
 - @a1 right Year 1 | 40,000
 - @a2 right Year 2 | 30,000
@@ -109,7 +109,7 @@ tacct Allowance for credit losses
 [right]
 table Deferred tax asset |
 - @v0 Year 1: $40,000 × 21% | @v1 $8,400
-- @v2 Year 2: $50,000 × 21% | $10,500
+- @v2 Year 2: $50,000 × 21% | 10,500
 - @v3 (total) Benefit in Year 2 | $2,100
 ```
 

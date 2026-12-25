@@ -105,7 +105,7 @@ svg h=470
 <rect x="495" y="98" width="495" height="366" style="fill:var(--track)" />
 <text x="495.0" y="36" text-anchor="middle">Floor</text><text x="495.0" y="80" text-anchor="middle" font-weight="500">$90</text>
 <text x="990.0" y="36" text-anchor="middle">Ceiling</text><text x="990.0" y="80" text-anchor="middle" font-weight="500">$120</text>
-<path d="M660 98V464" fill="none" style="stroke:var(--text)" stroke-width="3" stroke-dasharray="4 10" /><text x="684.0" y="36" text-anchor="middle">Cost</text><text x="684.0" y="80" text-anchor="middle" font-weight="500">$100</text>
+<path d="M660 98V464" fill="none" style="stroke:var(--text)" stroke-width="3" stroke-dasharray="4 10" /><text x="660.0" y="36" text-anchor="middle">Cost</text><text x="660.0" y="80" text-anchor="middle" font-weight="500">$100</text>
 <text x="0" y="36" text-anchor="start">Replacement</text><text x="0" y="80" text-anchor="start">cost</text>
 <text x="1390" y="80" text-anchor="end">Market</text>
 <text x="1680" y="80" text-anchor="end">Report</text>

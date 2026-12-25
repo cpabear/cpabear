@@ -137,7 +137,7 @@ The second format is multiple-step, and it's the one the exam asks about most. I
 ## Where the gain goes (place)
 
 ```screen
-# Property and equipment are operating
+# Gains and losses on equipment are operating
 buckets
 - @up In operating income ;; Whenever the statement shows it
   - @u1 Gain or loss on selling property, // plant, and equipment

@@ -22,7 +22,7 @@ buckets
 - @other $50,000 ;; If Bear can prove one more thing
 ```
 
-Bear Co. sells robots to factories. [p1] On its own, the robot is $50,000. [p2] The software that runs it is $30,000, [p3] and training for the workers is $20,000. That's $100,000. [deal] But one customer gets all three for $80,000. The robot ships today, so Bear needs a number today. How much of that $80,000 is for the robot? [usual] The usual answer is $40,000. [other] But if Bear can prove one more thing, it's $50,000, and that's $10,000 more revenue on the day it ships. [title] In this video, you'll learn what Bear has to prove, what to do when something has no price of its own, and what happens when the price changes later.
+Bear Co. sells robots to factories. [p1] On its own, the robot is $50,000. [p2] The software that plans its work is $30,000, [p3] and training for the workers is $20,000. That's $100,000. [deal] But one customer gets all three for $80,000. The robot ships today, so Bear needs a number today. How much of that $80,000 is for the robot? [usual] The usual answer is $40,000. [other] But if Bear can prove one more thing, it's $50,000, and that's $10,000 more revenue on the day it ships. [title] In this video, you'll learn what Bear has to prove, what to do when something has no price of its own, and what happens when the price changes later.
 
 ## Where the prices come from (prices)
 
@@ -32,10 +32,10 @@ table | What Bear knows | How it gets a price
 - @a1 Robot | It sells the robot alone, for $50,000 | **Observable price** ;; @best The best evidence
 - @a2 Software | Similar software sells for $30,000 | **Adjusted market assessment**
 - @a3 Training | It costs $16,000, plus a $4,000 margin | **Expected cost plus margin**
-note @listp A list price is not evidence ;; What matters is what customers really pay.
+note @listp A list price is not proof ;; What matters is what customers really pay.
 ```
 
-Step four splits the price in proportion to standalone selling prices, so the first job is to find them. Bear has a different kind of evidence for each one. [a1] It sells the robot by itself all the time, for $50,000. [best] That's an observable price, and it's the best evidence you can have. [a2] It never sells the software alone, so it looks at the market. Customers pay about $30,000 for similar software. That's the adjusted market assessment. [a3] Nobody else offers this training, so Bear starts with what it costs, $16,000, and adds its normal margin, $4,000. That's $20,000, by expected cost plus margin. [listp] Watch out for a list price on the exam. A number in a catalog doesn't tell you what customers really pay. There's a third way to make an estimate, and we'll get to it in a minute.
+Step four splits the price in proportion to standalone selling prices, so the first job is to find them. Bear has a different kind of evidence for each one. [a1] It sells the robot by itself all the time, for $50,000. [best] That's an observable price, and it's the best evidence you can have. [a2] It never sells the software alone, so it looks at the market. Customers pay about $30,000 for similar software. That's the adjusted market assessment. [a3] Nobody else offers this training, so Bear starts with what it costs, $16,000, and adds its normal margin, $4,000. That's $20,000, by expected cost plus margin. [listp] Watch out for a list price on the exam. The number in a catalog may be what customers really pay, but don't assume that it is. There's a third way to make an estimate, and we'll get to it in a minute.
 
 ## The usual split (split)
 
@@ -92,7 +92,7 @@ list tight
 - @c2 You can observe the prices of the others
 ```
 
-Now for that third estimate. This time, say that Bear sells both the robot and the training on their own, but the software's price is all over the place. [wide] One customer paid $5,000 for it, and another paid $60,000. There's no good way to say what it sells for. So work backward. [r1] Take the $80,000 price, and subtract the $50,000 robot, [r2] and the $20,000 training. [r3] What's left, $10,000, goes to the software. That's the residual approach. It's quick, and that makes it tempting. [only] But you can't use it just because it's easy. [c1] It's allowed only when the price is highly variable or uncertain, [c2] and you need observable prices for everything else. On the exam, look for words like "widely varying amounts."
+Now for that third estimate. This time, say that Bear sells both the robot and the training on their own, but the software's price is all over the place. [wide] One customer paid $5,000 for it, and another paid $60,000. There's no good way to say what it sells for. So work backward. [r1] Take the $80,000 price, and subtract $50,000 for the robot, [r2] and $20,000 for the training. [r3] What's left, $10,000, goes to the software. That's the residual approach. It's quick, and that makes it tempting. [only] But you can't use it just because it's easy. [c1] It's allowed only when the price is highly variable or uncertain, [c2] and you need observable prices for everything else. On the exam, look for words like "widely varying amounts."
 
 ## Can one promise take it all? (variable)
 

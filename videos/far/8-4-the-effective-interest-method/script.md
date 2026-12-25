@@ -3,6 +3,7 @@ number: 8.4
 title: Bonds 2: the effective interest method
 subtitle: Interest expense, line by line
 bear: chart
+links: Long-Term Liabilities and Bonds Payable: the chapter, practice questions, and simulations
 ---
 
 ## The bond that costs more than its coupon (hook)
@@ -179,4 +180,4 @@ You can't jump straight to Year 2. You have to get through Year 1 first. [y1] St
 
 ## Where to go next (outro)
 
-That's the effective interest method. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation with a whole schedule to fill in. [next] In the next video, bonds get a little messier: sold between interest dates, sold with warrants, and converted into stock. [date] See you there.
+That's the effective interest method. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation where you redo a straight-line schedule by this method. [next] In the next video, bonds get a little messier: sold between interest dates, sold with warrants, and converted into stock. [date] See you there.

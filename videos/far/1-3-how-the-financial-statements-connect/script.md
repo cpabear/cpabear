@@ -18,11 +18,12 @@ doc Sloth Security ;; Income statement, Year 2
 [right]
 doc Sloth Security ;; Statement of changes in equity
 - @re Retained earnings, January 1 | $28,000
+- @re Net income | :coffee:
 - @re Dividends declared | (6,000)
 - @re (total) Retained earnings, December 31 | $40,000
 ```
 
-Sloth Security has just printed its financial statements. [is] Then somebody spilled coffee on the income statement, and you can't read a single number on it. Could you still find net income, [re] using only this other page? You can, and it takes one line of arithmetic. [title] In this video, you'll see how the five statements connect, so that you can find a missing number, or catch a wrong one.
+Sloth Security has just printed its financial statements. [is] Then somebody spilled coffee on the income statement, and you can't read a single number on it. Could you still find net income, [re] using what's left of this other page? You can, and it takes one line of arithmetic. [title] In this video, you'll see how the five statements connect, so that you can find a missing number, or catch a wrong one.
 
 ## Five statements, five questions (five)
 

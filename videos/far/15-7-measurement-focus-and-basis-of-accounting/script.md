@@ -3,6 +3,7 @@ number: 15.7
 title: Governments 1: measurement focus // and basis of accounting
 subtitle: What a statement measures, and when
 bear: hourglass
+links: Governmental Accounting: the chapter, practice questions, and simulations
 ---
 
 ## One truck, two costs (hook)
@@ -25,14 +26,14 @@ On January 1, Bear City paid $200,000 for a new fire truck. It should last ten y
 # Each set answers its own question
 buckets
 - @a1 What can we spend soon?
-  - @a2 Cash, now or in time
+  - @a2 Cash, now or soon
   - @a3 Bills that have to be paid with it
 - @b1 What do we own, and owe?
   - @b2 Everything, trucks and bonds included
   - @b3 And what this year's services cost
 ```
 
-Think about who reads these. The city council has to plan next month's spending. [a1] So it asks, What can we spend soon? For that, you'd count [a2] the cash, and whatever will turn into cash in time, [a3] and the bills that have to be paid with it. You wouldn't count the fire truck. You can't pay a police officer with a fire truck. [b1] But a taxpayer might ask, What does this city own, and what does it owe? For that, you'd count [b2] everything, trucks and bonds included. [b3] And you'd want to know what this year's services really cost. That's how a business thinks. No single statement can answer both questions, so the city prepares two sets.
+Think about who reads these. The city council has to plan next month's spending. [a1] So it asks, What can we spend soon? For that, you'd count [a2] the cash, and whatever will turn into cash soon enough, [a3] and the bills that have to be paid with it. You wouldn't count the fire truck. You can't pay a police officer with a fire truck. [b1] But a taxpayer might ask, What does this city own, and what does it owe? For that, you'd count [b2] everything, trucks and bonds included. [b3] And you'd want to know what this year's services really cost. That's how a business thinks. No single statement can answer both questions, so the city prepares two sets.
 
 ## The two terms (terms)
 
@@ -100,7 +101,7 @@ table A $150,000 long-term loan | General Fund | Government-wide
 - @p1 Principal is paid | @p2 Expenditure | @p3 Less liability
 ```
 
-What if the city had borrowed some of that money? Say that it's a long-term loan for $150,000. [l1] When the cash comes in, [l2] the General Fund has more to spend, so it reports an other financing source. That isn't revenue, but it isn't a liability in the fund, either. Nobody has to pay it back soon. [l3] In the government-wide statements, it's a liability from the first day. [i1] Then the interest builds up. [i2] The fund generally records interest when it's due, [i3] and the government-wide statements accrue it as time goes by. [p1] And when the city pays back some principal, [p2] that's an expenditure in the fund, because spendable money went out. [p3] Government-wide, it only makes the liability smaller.
+What if the city had borrowed some of that money? Say that it's a long-term loan for $150,000. [l1] When the cash comes in, [l2] the General Fund has more to spend, so it reports an other financing source. That isn't revenue, but it isn't a liability in the fund, either, because it isn't due yet. [l3] In the government-wide statements, it's a liability from the first day. [i1] Then the interest builds up. [i2] The fund generally records interest when it's due, [i3] and the government-wide statements accrue it as time goes by. [p1] And when the city pays back some principal, [p2] that's an expenditure in the fund, because spendable money went out. [p3] Government-wide, it only makes the liability smaller.
 
 ## When a tax becomes revenue (tax)
 

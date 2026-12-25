@@ -47,8 +47,8 @@ small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, o
 --- @close
 # Column C is yours to fill in
 shot part-1.png w=1440
-- @colb (until@colc) box 872,70,346,592
-- @colc box 1212,70,510,592
+- @colb (until@colc) box 872,70,346,592 ;; none
+- @colc box 1212,70,510,592 ;; none
 text @minus Enter a **minus sign** if it lowers cash, and a **zero** if it does not belong.
 ```
 

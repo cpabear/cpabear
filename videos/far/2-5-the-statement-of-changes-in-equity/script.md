@@ -4,6 +4,7 @@ title: The statement of changes in equity
 subtitle: One grid, filled in a row at a time
 bear: knitting
 question: MCQ-FAR-01065
+links: Statement of Changes in Stockholders' Equity: the chapter, practice questions, and a simulation
 ---
 
 ## More than it earned (hook)
@@ -235,7 +236,7 @@ answers
 - @ok Declaring a property dividend of land ;; Bear now owes the land
 ```
 
-Let's fill in a row for each one. [g1] The stock dividend is 40% this time, but it works the same way. [g1b] It moves an amount out of retained earnings and into the stock accounts, [g1c] so the total is zero. [g2] The split changes the number of shares, [g2b] and nothing else. [g3] The cash dividend was declared in Year 1, so that's when it came out of equity. [g3b] Paying it in Year 2 only settles a liability. [g4] That leaves the land. Bear will give it to its stockholders instead of cash, and that's called a property dividend. [g4b] It still comes out of retained earnings on the day it's declared, [g4c] so the total goes down. [ans] Here are the choices. [w1] The stock dividend is a trap if you only look at retained earnings. That goes down, but total equity doesn't. [w2] The split changes the shares and the par, not the dollars. [w3] Paying the cash dividend is the right idea in the wrong year. [ok] And declaring the property dividend is the answer. Cash or land, the date that counts is the declaration.
+Let's fill in a row for each one. [g1] The stock dividend is 40% this time. One that large is recorded at par, not at fair value, but it still just moves an amount [g1b] out of retained earnings and into common stock, [g1c] so the total is zero. [g2] The split changes the number of shares, [g2b] and nothing else. [g3] The cash dividend was declared in Year 1, so that's when it came out of equity. [g3b] Paying it in Year 2 only settles a liability. [g4] That leaves the land. Bear will give it to its stockholders instead of cash, and that's called a property dividend. [g4b] It still comes out of retained earnings on the day it's declared, [g4c] so the total goes down. [ans] Here are the choices. [w1] The stock dividend is a trap if you only look at retained earnings. That goes down, but total equity doesn't. [w2] The split changes the shares and the par, not the dollars. [w3] Paying the cash dividend is the right idea in the wrong year. [ok] And declaring the property dividend is the answer. Cash or land, the date that counts is the declaration.
 
 ## Where to go next (outro)
 

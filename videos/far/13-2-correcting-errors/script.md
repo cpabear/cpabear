@@ -162,10 +162,10 @@ recap
 - @r2 Inventory, accruals, prepaids | @r2b Reverse in the next year
 - @r3 Asset charged to expense | @r3b Cost, less depreciation so far
 - @r4 The adjustment | @r4b Opening retained earnings, net of tax
-- @r5 This year's income | @r5b Never touched
+- @r5 This year's income | @r5b Never takes an old year's mistake
 ```
 
-Here it is on one screen. [r1] Missing depreciation [r1b] stays wrong until you correct it. [r2] Inventory errors, missed accruals, and prepaids [r2b] reverse in the next year. [r3] For an asset that went to expense, [r3b] put back the cost, less the depreciation so far. [r4] The adjustment [r4b] goes to opening retained earnings, net of tax. [r5] And this year's income [r5b] is never touched.
+Here it is on one screen. [r1] Missing depreciation [r1b] stays wrong until you correct it. [r2] Inventory errors, missed accruals, and prepaids [r2b] reverse in the next year. [r3] For an asset that went to expense, [r3b] put back the cost, less the depreciation so far. [r4] The adjustment [r4b] goes to opening retained earnings, net of tax. [r5] And this year's income [r5b] never takes an old year's mistake.
 
 ## Your turn (question)
 
