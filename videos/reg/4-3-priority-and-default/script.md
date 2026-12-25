@@ -66,7 +66,7 @@ timeline 0..30 pad=90
 - @m4 span green 0..20 20 days for equipment
 table What Sloth sold | It beats the bank if
 - @e Equipment | It is perfected within 20 days
-- @i Inventory | It is perfected before delivery, and it tells the bank
+- @i Inventory | It is perfected when they arrive, and it tells the bank
 ```
 
 There's one way to cut in line. Say that Panda needs a new saw, and Sloth Tools sells it one on credit. [m1] It arrives on June 3, and Sloth keeps a claim on it for the price. That's a purchase money security interest. The bank's agreement covers all of the equipment that Panda ever gets, and the bank filed back in February. So the bank should win, right? Not here. [m4] For equipment, Sloth has 20 days after delivery to get perfected. [m2] It files on June 18, [e] so it goes ahead of the bank. That's fair, because without Sloth's credit, there'd be no saw. [m3] If it waits past June 23, it loses that. [i] And if Panda were going to resell the saws, they'd be inventory, and it's harder. Sloth would have to be perfected by the time they arrive, and it'd have to tell the bank.
@@ -82,7 +82,7 @@ svg h=626
 <g data-at="r1+0.4" data-fx="left"><icon name="sofa" x="840" y="92" size="140" /></g>
 <g data-at="k1"><text x="1680" y="32" text-anchor="end">Ben keeps it</text></g>
 <g data-at="r2"><text x="0" y="372" font-weight="500">Bought from Ben</text></g>
-<g data-at="r2" data-fx="fade"><icon name="house" x="70" y="432" size="140" /><icon name="building" x="1610" y="432" size="140" /><text x="70" y="612" text-anchor="middle">Ben</text><text x="1610" y="612" text-anchor="middle">Ava</text></g>
+<g data-at="r2" data-fx="fade"><icon name="house" x="70" y="432" size="140" /><icon name="house-heart" x="1610" y="432" size="140" /><text x="70" y="612" text-anchor="middle">Ben</text><text x="1610" y="612" text-anchor="middle">Ava</text></g>
 <road y="502" from="170" to="1510" around="840" data-at="r2" />
 <g data-at="r2+0.4" data-fx="left"><icon name="sofa" x="840" y="432" size="140" /></g>
 <g data-at="k2"><text x="1680" y="372" text-anchor="end">Ava keeps it, if nothing was filed</text></g>

@@ -22,7 +22,7 @@ table The penalty |
 - @s If you see it | $1,680
 ```
 
-Orrin Vance filed on time, and paid what the return said. [a] It said $93,000. [b] The IRS looked at it, and the correct tax was $104,000. Does he owe a penalty? It comes down to [c] one short line in the exhibit. It says that he [c2] claimed the QBI deduction. [m] If you read past it, your answer is zero. [s] If you see it, your answer is $1,680. A lot of simulations are like that. The math is easy, and the reading is where the points are. [title] Let's work the whole simulation, with three clients, and seven amounts to fill in.
+Orrin Vance filed on time. [a] His return showed $93,000 of tax. [b] The IRS looked at it, and the correct tax was $104,000. Does he owe a penalty? It comes down to [c] one short line in the exhibit. It says that he [c2] claimed the QBI deduction. [m] If you read past it, your answer is zero. [s] If you see it, your answer is $1,680. A lot of simulations are like that. The math is easy, and the reading is where the points are. [title] Let's work the whole simulation, with three clients, and seven amounts to fill in.
 
 ## What is on the screen (view)
 
@@ -56,7 +56,7 @@ table Client | What went wrong | Which penalties
 text @agi Nobody's penalty uses ==@agi2 adjusted gross income==
 ```
 
-Before you calculate anything, sort the clients. [h] Brennan Holt had no extension. He filed late, and he paid late, [h2] so he can have both of the penalties from video 2.3. [f] Nadia Ferro had an extension, and she filed inside it, so filing is fine. [f2] Paying might not be. [v] And Orrin Vance did everything on time, but the tax was wrong. [v2] That's the accuracy penalty, from video 2.4. [agi] The exhibit also gives you adjusted gross income for two of them. [agi2] None of these penalties uses it. It's there to see if you know that.
+Before you calculate anything, sort the clients. [h] Brennan Holt had no extension. He filed late, and he paid late, [h2] so he can have both of the penalties from video 2.3. [f] Nadia Ferro had an extension, and she filed inside it, so filing is fine. [f2] Paying might not be. [v] And Orrin Vance filed on time, but the tax was wrong. [v2] That's the accuracy penalty, from video 2.4. [agi] The exhibit also gives you adjusted gross income for two of them. [agi2] None of these penalties uses it. It's there to see if you know that.
 
 ## Your turn first (try)
 
@@ -152,7 +152,7 @@ table tight Ferro |
 - (total) @c 0.5% × 5 × $10,000 | ==@fin $250==
 ```
 
-Paying is a different story. An extension to file doesn't move the date to pay. There's one way out, and it's the 90% rule. [n] 90% of $80,000 is $72,000. [p] She had $52,000 withheld, and paid $18,000 more, so $70,000. That's 87.5%. She's $2,000 short, so the rule doesn't help. [u] The unpaid part is $10,000. [m] From April 15 to September 2 is four months and 18 days, so five months. [c] Half a percent, times five, times $10,000 [fin] is $250. See how small that is? Holt owed three times as much, but his total is $6,300. Most of the difference is that he didn't file.
+Paying is a different story. An extension to file doesn't move the date to pay. There's one way out, and it's the 90% rule. [n] 90% of $80,000 is $72,000. [p] She had $52,000 withheld, and paid $18,000 more, so $70,000. That's 87.5%. She's $2,000 short, so the rule doesn't help. [u] The unpaid part is $10,000. [m] From April 15 to September 2 is four months and 18 days, so five months. [c] Half a percent, times five, times $10,000 [fin] is $250. See how small that is? Holt owed three times as much, but his total is $6,300. Most of the difference is that he also filed late.
 
 ## What counts against Vance (under)
 

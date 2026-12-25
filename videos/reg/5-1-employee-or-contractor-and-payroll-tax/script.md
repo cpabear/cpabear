@@ -61,7 +61,7 @@ svg h=604
 <g data-at="ext"><text x="0" y="360" font-weight="500">Additional Medicare</text></g><g data-at="exr"><text class="ax" x="0" y="404">0.9% from the employee only</text></g>
 <g data-at="ext" data-fx="sweep"><bar x="1440" y="324" width="240" height="52" class="green" /></g><g data-at="ext+0.4"><text x="1680" y="420" text-anchor="end">Over $200,000</text></g>
 <g data-at="fut"><text x="0" y="522" font-weight="500">FUTA</text></g><g data-at="fur"><text class="ax" x="0" y="566">0.6% from the employer only</text></g>
-<g data-at="fut" data-fx="sweep"><bar x="640" y="486" width="24" height="52" class="green" /></g><g data-at="fut+0.4"><text x="640" y="582">The first $7,000</text></g>
+<g data-at="fut" data-fx="sweep"><bar x="640" y="486" width="28" height="52" class="green" /></g><g data-at="fut+0.4"><text x="640" y="582">The first $7,000</text></g>
 --- @year
 # That is where the $4,632 comes from
 table Grizzly's cost for the year | Employee | Contractor
@@ -170,7 +170,7 @@ Here's one from the book. Polar Co. brings in a designer to redo its online stor
 ## The answer (answer)
 
 ```screen
-# Only one fact is about control
+# Only one fact points to an employee
 [left 46]
 table The fact | It is about
 - @a1 Hours and training | How she works

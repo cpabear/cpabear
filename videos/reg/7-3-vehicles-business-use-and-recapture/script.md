@@ -32,7 +32,7 @@ doc Rosa's mileage log ;; 2025
 - (total) @d Total miles | 10,000
 [right]
 eq @e 8,000 ÷ 10,000 | @e2 **= 80%**
-note @no Commuting is personal ;; With it, you would get 95%
+note @no! Commuting is personal ;; With it, you would get 95%
 ```
 
 Start with that 80%, because everything else hangs on it. It has to come from written evidence, like a mileage log. [a] Rosa drove 8,000 miles to deliver flowers and to see her suppliers. That's business. [p] She drove 500 miles on errands of her own. That's personal. [b] And then there are 1,500 miles between her home and her shop. She was on her way to work. So is that business? [pause 1] [no] No. That's commuting, and commuting is personal. [d] So out of 10,000 miles, [e] 8,000 were for business, [e2] and that's 80%. If you count the drive to work, you get 95%, and every number after that is wrong.
@@ -58,7 +58,7 @@ A car or an {SUV|S U V} is called listed property. It's something that people al
 stack max=40000 The business part of the car: $40,000
 - @c green 16000 $16,000 ;; First year
 - @l (hatch) 24000 $24,000 ;; Later years, each with its own cap
-eq @e $20,000 cap | @e1 × 80% | @e2 **= $16,000**
+eq @e A made-up cap: $20,000 | @e1 × 80% | @e2 **= $16,000**
 --- @suv
 # The SUV is too heavy for the cap
 table | The car | The SUV
@@ -68,7 +68,7 @@ table | The car | The SUV
 note @s Over 6,000 pounds, the cap is gone ;; @s2 But Section 179 still has a limit for an SUV
 ```
 
-With 100% bonus depreciation, Rosa should be able to deduct all $40,000, for either one. So what's wrong with the car? A passenger automobile has a cap on its depreciation, every single year. The amounts change, so a question will give them to you. [e] Let's say that it's $20,000 for the first year. But that cap is for a car that's used 100% for business. Rosa is at 80%, [e1] so she gets 80% of the cap. [e2] [c] That's $16,000. [l] The other $24,000 isn't lost. It goes to later years, and each one has its own cap. [suv] Now the {SUV|S U V}. [w] Its weight rating is 7,000 pounds. [s] Over 6,000 pounds, it isn't a passenger automobile, [y] so there's no cap. [f] Rosa takes the bonus on the whole business part, $40,000. [s2] Just be careful if somebody uses Section 179 instead. That one has a separate limit for heavy {SUVs|S U Vs}. Bonus depreciation doesn't.
+With 100% bonus depreciation, Rosa should be able to deduct all $40,000, for either one. So what's wrong with the car? A passenger automobile has a cap on its depreciation, every single year. The real amounts change every year, so a question will give them to you. [e] We'll use one that we made up, a round $20,000 for the first year. But that cap is for a car that's used 100% for business. Rosa is at 80%, [e1] so she gets 80% of the cap. [e2] [c] That's $16,000. [l] The other $24,000 isn't lost. It goes to later years, and each one has its own cap. [suv] Now the {SUV|S U V}. [w] Its weight rating is 7,000 pounds. [s] Over 6,000 pounds, it isn't a passenger automobile, [y] so there's no cap. [f] Rosa takes the bonus on the whole business part, $40,000. [s2] Just be careful if somebody uses Section 179 instead. That one has a separate limit for heavy {SUVs|S U Vs}. Bonus depreciation doesn't.
 
 ## Three years of driving (use)
 
@@ -136,7 +136,7 @@ table tight A heavy SUV, bought in 2026 | $40,000
 [right]
 countdown
 --- @done
-# Exactly 50% is under the line
+# Exactly 50% is not enough
 table Theo's SUV | Amount
 - @t1 Deducted for 2026 | $24,000
 - @t2 ADS: 10% of $24,000 | (2,400)

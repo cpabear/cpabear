@@ -54,14 +54,14 @@ stack @bar max=400000 If Grizzly says nothing
 ```screen
 # Each rule works on what is left
 stack max=400000 Grizzly elects out of bonus depreciation
-- @s green 100000 $100,000 ;; Section 179
+- @s gray 100000 $100,000 ;; Section 179
 - @m gray 60000 $60,000 ;; MACRS
 - @l (hatch) 240000 $240,000 ;; Later years
 eq @e 20% × ==@left $300,000== | @e2 = $60,000
 eq @t $100,000 + $60,000 | @t2 **= $160,000 in 2026**
 ```
 
-Why would anybody turn that down? Maybe Grizzly expects a much better year in 2027, and it would like to save some deductions for that. So it elects out of bonus depreciation, [s] and it elects Section 179 for just $100,000. Section 179 always goes first, so take that off the top. [m] Then MACRS gets its turn. And here's where people slip. The rate doesn't go on $400,000 anymore. [e] It goes on what's left, [left] $300,000. 20% of that [e2] is $60,000. [l] The rest waits. [t] Together, [t2] it's $160,000. That was the second answer.
+Why would anybody turn that down? Maybe the farm won't make $400,000 this year, and Grizzly would rather keep some of the deduction for later. So it elects out of bonus depreciation, [s] and it elects Section 179 for just $100,000. Section 179 always goes first, so take that off the top. [m] Then MACRS gets its turn. And here's where people slip. The rate doesn't go on $400,000 anymore. [e] It goes on what's left, [left] $300,000. 20% of that [e2] is $60,000. [l] The rest waits. [t] Together, [t2] it's $160,000. That was the second answer.
 
 ## The day you signed (date)
 
@@ -87,7 +87,7 @@ Now let's change one fact. [new] The 100% rate is for property that you acquired
 # With a 20% bonus, all three get a turn
 stack max=400000 The harvester, under the old contract
 - @s gray 100000 $100,000 ;; Section 179
-- @b green 60000 $60,000 ;; Bonus
+- @b gray 60000 $60,000 ;; Bonus
 - @m gray 48000 $48,000 ;; MACRS
 - @l (hatch) 192000 $192,000 ;; Later years
 eq @b2 Bonus: 20% × ==@b3 $300,000== | @b = $60,000
@@ -150,7 +150,7 @@ bridge h=420 min=1400000 max=2560000 $
 small @b1 The bars start at $1.4 million
 ```
 
-The other limit is a dollar amount, and you can try that one. Suppose Grizzly has a big year. [f1] It places $4,290,000 of equipment in service. [f2] The most that Section 179 allows for 2026 is $2,560,000. [f3] And that limit comes down, a dollar for a dollar, once you buy more than $4,090,000. Those amounts change every year, so a question will give them to you. [f4] The business makes $2 million. [stop] Stop the video here, and work it out. [pause 8] [done] [b1] Start with the limit. [b2] Grizzly went $200,000 over the line, so take $200,000 off. [b3] That leaves $2,360,000. [b4] But the business made only $2 million. So $360,000 carries forward, [b5] and Grizzly deducts $2 million. What about the rest of the equipment? Bonus takes that, because bonus comes second, and it has no limits.
+The other limit is a dollar amount, and you can try that one. Suppose Grizzly has a big year. [f1] It places $4,290,000 of equipment in service. [f2] The most that Section 179 allows for 2026 is $2,560,000. [f3] And that limit comes down, a dollar for a dollar, once you buy more than $4,090,000. Those amounts change every year, so a question will give them to you. [f4] The business makes $2 million. [stop] Stop the video here, and work it out. [pause 8] [done] [b1] Start with the limit. [b2] Grizzly went $200,000 over the line, so take $200,000 off. [b3] That leaves $2,360,000. [b4] But the business made only $2 million. So $360,000 carries forward, [b5] and Grizzly deducts $2 million. What about the cost that it didn't elect? Bonus takes that, because bonus comes second, and it has no limits.
 
 ## The order, on one screen (recap)
 
@@ -191,4 +191,4 @@ Three of the four answers are true, if you just turn them around. [a1] Start wit
 
 ## Where to go next (outro)
 
-So before you reach for a rate, ask what's left to put it on. [links] The full chapter is free on cpabear.com, along with practice questions on all three rules. [next] In the next video, somebody buys a car, and drives it to work and to the grocery store. That changes everything you've just seen. [date] See you there.
+So before you reach for a rate, ask what's left to put it on. [links] The full chapter is free on cpabear.com, along with practice questions on all three rules. [next] In the next video, a florist buys an {SUV|S U V}, and she drives it for her shop and for herself. That changes everything you've just seen. [date] See you there.

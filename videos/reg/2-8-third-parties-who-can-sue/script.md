@@ -88,7 +88,7 @@ timeline 0..10 pad=80
 text @n Hearing about it later ==@n2 does not put Koala in the circle==
 ```
 
-Here's a small change that the exam likes. [a] Panda names the bank on March 1. [w] Ivy does the work, [d] and she's done on March 20. [k] Then, in April, Panda mentions that it's also giving a copy to Koala. Now she's heard of Koala. Does that change anything? [n] In a Restatement state, it doesn't. The question is what she knew when she took on the work, because that's when she could decide how careful to be, and what to charge. [n2] So read the dates, and stop at the day that the work was done.
+Here's a small change that the exam likes. [a] Panda names the bank on March 1. [w] Ivy does the work, [d] and she's done on March 20. [k] Then, in April, Panda mentions that it's also giving a copy to Koala. Now she's heard of Koala. Does that change anything? [n] In a Restatement state, it doesn't. The question is what she knew when she took on the work, because that's when she could decide how careful to be, and what to charge. [n2] So read the dates, and don't count what she heard after the work was done.
 
 ## The door that was left open (fraud)
 
@@ -155,4 +155,4 @@ answers
 
 ## Where to go next (outro)
 
-So find the state, find what the CPA knew, and then check how bad the mistake was. [links] All of it is in the free chapter on cpabear.com, with practice questions, and a simulation on clients, banks, and investors. [next] In the next video, somebody asks a CPA to open the client's file. We'll see who gets to look inside, and who doesn't. [date] See you there.
+So find the state, find what the CPA knew, and then check how bad the mistake was. [links] All of it is in the free chapter on cpabear.com, with practice questions, and a simulation where a client, a bank, and a supplier all sue. [next] In the next video, somebody asks a CPA to open the client's file. We'll see who gets to look inside, and who doesn't. [date] See you there.

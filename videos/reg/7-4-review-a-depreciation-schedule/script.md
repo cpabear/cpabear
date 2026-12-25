@@ -146,13 +146,13 @@ table | Cost left × rate | Draft | Corrected
 note @same The two 25% rates are not the same one ;; @same2 7-year in quarter 1, and 5-year in quarter 2
 ```
 
-Now open the rate table. [r0] The draft used 14.29% for 7-year property, whatever the month. [r1] Under mid-quarter, something from January through March gets 25%. [r2] [r3] It goes down every quarter, [r4] and for the last one, it's only 3.57%. [three] [m] The mowers came in March. $20,000 is left after Section 179, at 25%, [m2] and that's $5,000. [p] The pickup came in June. It's 5-year property in the second quarter, and that rate [p2] gives you $9,000. [same] Those are both 25%, [same2] but they come from different columns and different rows, so don't copy one to the other. [l] The loader came in October. $80,000 at 3.57% [l2] is $2,856. The draft had $80,000, because the staff accountant missed the election.
+Now open the rate table. [r0] The draft used 14.29% for 7-year property, whatever the month. [r1] Under mid-quarter, something from January through March gets 25%. [r2] [r3] It goes down every quarter, [r4] and for the last one, it's only 3.57%. [three] [m] The mowers came in March. $20,000 is left after Section 179, at 25%, [m2] and that's $5,000. [p] The pickup came in June, and at 8,200 pounds, it's too heavy for the cap on cars. It's 5-year property in the second quarter, and that rate [p2] gives you $9,000. [same] Those are both 25%, [same2] but they come from different columns and different rows, so don't copy one to the other. [l] The loader came in October. $80,000 at 3.57% [l2] is $2,856. The draft had $80,000, because the staff accountant missed the election.
 
 ## The paving goes the other way (paving)
 
 ```screen
 strip 3
-# One mistake was too low
+# This one was far too low
 [left 54]
 columns h=400 $
 - @d gray Draft: 5% | 4500
@@ -173,14 +173,14 @@ strip done 3 @done Six lines
 # An old asset keeps its old convention
 timeline 0..36 pad=60
 - @a 3.5 April 2024 ;; In service
-- @h span gray 0..24 Half-year convention, from 2024
+- @h span gray 6..24 Half-year convention, from 2024
 - @y3 span green 24..30 Half of 2026
 - @s 31.5 August 2026 ;; Sold
 eq @e A full third year: $52,000 × 17.49% | @e2 = $9,095
 eq @e3 The year she sold it: half | @e4! **= $4,547**
 ```
 
-The last asset is the oldest. [a] The excavator went into service in April 2024. You just changed the convention to mid-quarter, so do you change it here, too? No. That was only for this year's additions. [h] The excavator started on the half-year convention, and it stays there until the end. [y3] 2026 is its third year, so [e] the rate is 17.49%. [e2] That's $9,095, and it's what the draft has. But Teresa sold it [s] in August. With the half-year convention, you get half a year in the year that you sell, too, whatever the month. [e3] So take half, [e4] [done] and it's $4,547.
+The last asset is the oldest. [a] The excavator went into service in April 2024. You just changed the convention to mid-quarter, so do you change it here, too? No. That was only for this year's additions. [h] The excavator started on the half-year convention, and it stays there until the end. [y3] 2026 is its third year, so [e] the rate is 17.49%. [e2] That's $9,095, and it's what the draft has. But Teresa sold it [s] in August. With the half-year convention, you get half a year in the year that you sell, too, whatever the month. [e3] So take half, before you round, [e4] [done] and it's $4,547.
 
 ## The corrected schedule (total)
 
@@ -201,7 +201,7 @@ strip done 4
 bridge h=400 $
 - @n1 (start) Draft | 184453
 - @n2 Lines too high | -120692
-- @n3 Lines too low | +87642
+- @n3 gray Lines too low | +87642
 - @n4 (total) green Corrected | 151403
 ```
 

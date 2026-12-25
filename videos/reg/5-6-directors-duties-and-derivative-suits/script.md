@@ -100,7 +100,7 @@ timeline 0..10 pad=20
 - @s2 5.5 May 1 ;; She makes a written demand
 - @s3 8.5 July 30 ;; She can sue
 - @s4 span green 5.5..8.5 90 days
-note @s5 She can sue sooner in two cases ;; The board says no, or waiting would do harm to Koala that cannot be undone
+note @s5 She can sue sooner in two cases ;; The board says no, or waiting would cause irreparable harm
 ```
 
 Rita can't just walk into court, though. There are three steps. [s1] First, she had to own shares when the wrong happened. Koala bought the warehouse in March, [s0] and she bought her stock in January, so that's fine. If she'd bought it in April, she couldn't bring this suit. [s2] Second, there's the written demand. Say that she makes it on May 1. [s4] And third, she has to give the board 90 days to think about it. [s3] That takes her to July 30. [s5] She doesn't have to wait if the board turns her down before that, or if waiting would do harm to Koala that can't be undone. Here, the board said no, so she can go right away.
@@ -118,7 +118,7 @@ doc Sun Bear Bakery Inc. ;; Bank statement, June
 [right]
 cap @why A court can look past the corporation if
 list
-- @v1 The owner treats it as himself ;; Mixed money, and no meetings or records
+- @v1 The owner treats it like his wallet ;; Mixed money, and no meetings or records
 - @v2 It started with far too little money
 - @v3 It was used for fraud
 text @v4 One owner, or big losses, **isn't enough**

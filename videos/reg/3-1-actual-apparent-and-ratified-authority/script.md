@@ -10,7 +10,7 @@ links: Agency: the chapter, its practice questions, and a simulation
 
 ```screen
 [left 46]
-image oven-showroom 4:3 ;; Leo, a young bear in a tie, signing a paper on the counter of a showroom full of bakery ovens, while a smiling salesperson points to the biggest one
+image oven-showroom 4:3 ;; Leo, a young bear in a tie, signing a paper in a showroom full of bakery ovens, beside a smiling salesperson
 [right]
 # Does Bear Co. have to pay?
 table

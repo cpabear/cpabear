@@ -126,27 +126,27 @@ And the fourth time, it's an LLP. You'll mostly see these at law firms and accou
 # The same $120,000, four times
 svg h=540
 <g data-at="c1"><text x="200" y="32" text-anchor="middle" font-weight="500">General partnership</text><bar x="50" y="62" width="300" height="52" class="dark" /></g>
-<path data-at="c1+0.5" d="M115 132V318M101 304L115 318L129 304" fill="none" stroke="var(--text)" stroke-width="4" />
+<path data-at="c1+0.5" d="M108 142L115 150L122 142M108 166L115 174L122 166M108 190L115 198L122 190M108 214L115 222L122 214M108 238L115 246L122 238M108 262L115 270L122 262M108 286L115 294L122 286M108 310L115 318L122 310" fill="none" stroke="var(--text)" stroke-width="3" />
 <g data-at="c1"><icon name="user" x="115" y="336" size="88" /><text x="115" y="470" text-anchor="middle">Nina</text></g>
-<path data-at="c1+0.5" d="M285 132V318M271 304L285 318L299 304" fill="none" stroke="var(--text)" stroke-width="4" />
+<path data-at="c1+0.5" d="M278 142L285 150L292 142M278 166L285 174L292 166M278 190L285 198L292 190M278 214L285 222L292 214M278 238L285 246L292 238M278 262L285 270L292 262M278 286L285 294L292 286M278 310L285 318L292 310" fill="none" stroke="var(--text)" stroke-width="3" />
 <g data-at="c1"><icon name="user" x="285" y="336" size="88" /><text x="285" y="470" text-anchor="middle">Omar</text></g>
 <g data-at="c1+0.8"><text class="ax" x="200" y="526" text-anchor="middle">Both owe it all</text></g>
 <g data-at="c2"><text x="627" y="32" text-anchor="middle" font-weight="500">LP</text><bar x="477" y="62" width="300" height="52" class="dark" /></g>
-<path data-at="c2+0.5" d="M542 132V318M528 304L542 318L556 304" fill="none" stroke="var(--text)" stroke-width="4" />
+<path data-at="c2+0.5" d="M535 142L542 150L549 142M535 166L542 174L549 166M535 190L542 198L549 190M535 214L542 222L549 214M535 238L542 246L549 238M535 262L542 270L549 262M535 286L542 294L549 286M535 310L542 318L549 310" fill="none" stroke="var(--text)" stroke-width="3" />
 <g data-at="c2"><icon name="user" x="542" y="336" size="88" /><text x="542" y="470" text-anchor="middle">Nina</text></g>
-<g data-at="c2+0.5"><path d="M712 132V176" fill="none" stroke="var(--quiet)" stroke-width="4" /><icon name="brick-wall" x="712" y="190" size="96" class="green" /></g>
+<g data-at="c2+0.5"><path d="M705 142L712 150L719 142M705 166L712 174L719 166" fill="none" stroke="var(--quiet)" stroke-width="3" /><icon name="brick-wall" x="712" y="190" size="96" class="green" /></g>
 <g data-at="c2"><icon name="user" x="712" y="336" size="88" class="gray" /><text x="712" y="470" text-anchor="middle">Omar</text></g>
 <g data-at="c2+0.8"><text class="ax" x="627" y="526" text-anchor="middle">Only Nina owes it</text></g>
 <g data-at="c3"><text x="1053" y="32" text-anchor="middle" font-weight="500">LLP</text><bar x="903" y="62" width="300" height="52" class="dark" /></g>
-<g data-at="c3+0.5"><path d="M968 132V176" fill="none" stroke="var(--quiet)" stroke-width="4" /><icon name="brick-wall" x="968" y="190" size="96" class="green" /></g>
+<g data-at="c3+0.5"><path d="M961 142L968 150L975 142M961 166L968 174L975 166" fill="none" stroke="var(--quiet)" stroke-width="3" /><icon name="brick-wall" x="968" y="190" size="96" class="green" /></g>
 <g data-at="c3"><icon name="user" x="968" y="336" size="88" class="gray" /><text x="968" y="470" text-anchor="middle">Nina</text></g>
-<g data-at="c3+0.5"><path d="M1138 132V176" fill="none" stroke="var(--quiet)" stroke-width="4" /><icon name="brick-wall" x="1138" y="190" size="96" class="green" /></g>
+<g data-at="c3+0.5"><path d="M1131 142L1138 150L1145 142M1131 166L1138 174L1145 166" fill="none" stroke="var(--quiet)" stroke-width="3" /><icon name="brick-wall" x="1138" y="190" size="96" class="green" /></g>
 <g data-at="c3"><icon name="user" x="1138" y="336" size="88" class="gray" /><text x="1138" y="470" text-anchor="middle">Omar</text></g>
 <g data-at="c3+0.8"><text class="ax" x="1053" y="526" text-anchor="middle">Unless it was their fault</text></g>
 <g data-at="c4"><text x="1480" y="32" text-anchor="middle" font-weight="500">LLC, corporation</text><bar x="1330" y="62" width="300" height="52" class="dark" /></g>
-<g data-at="c4+0.5"><path d="M1395 132V176" fill="none" stroke="var(--quiet)" stroke-width="4" /><icon name="brick-wall" x="1395" y="190" size="96" class="green" /></g>
+<g data-at="c4+0.5"><path d="M1388 142L1395 150L1402 142M1388 166L1395 174L1402 166" fill="none" stroke="var(--quiet)" stroke-width="3" /><icon name="brick-wall" x="1395" y="190" size="96" class="green" /></g>
 <g data-at="c4"><icon name="user" x="1395" y="336" size="88" class="gray" /><text x="1395" y="470" text-anchor="middle">Nina</text></g>
-<g data-at="c4+0.5"><path d="M1565 132V176" fill="none" stroke="var(--quiet)" stroke-width="4" /><icon name="brick-wall" x="1565" y="190" size="96" class="green" /></g>
+<g data-at="c4+0.5"><path d="M1558 142L1565 150L1572 142M1558 166L1565 174L1572 166" fill="none" stroke="var(--quiet)" stroke-width="3" /><icon name="brick-wall" x="1565" y="190" size="96" class="green" /></g>
 <g data-at="c4"><icon name="user" x="1565" y="336" size="88" class="gray" /><text x="1565" y="470" text-anchor="middle">Omar</text></g>
 <g data-at="c4+0.8"><text class="ax" x="1480" y="526" text-anchor="middle">Neither one owes it</text></g>
 ```
@@ -155,7 +155,7 @@ So let's look at all of them together. It's always the same $120,000. [c1] In a 
 
 ## Your turn (question)
 
-Here's one from the book. It's a limited partnership, under that older law, and Lee's a limited partner. Lee does four different things, and one of them could cost him his protection. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. It's a limited partnership, under that older law, and Lee's a limited partner. Lee does four different things, and one of them could cost Lee that protection. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

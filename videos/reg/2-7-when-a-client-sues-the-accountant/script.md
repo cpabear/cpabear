@@ -66,7 +66,7 @@ svg h=560
 <g data-at="d"><path d="M1430 146V360" fill="none" stroke="var(--green)" stroke-width="10" /><text x="1430" y="424" text-anchor="middle" font-weight="500">Loss</text><text x="1430" y="474" text-anchor="middle" class="ax">$9,000</text></g>
 ```
 
-The second way is a careless mistake, and the law calls it negligence. Let's change the story. This time, Rosa files on time. [top] But she misses an election that Cub had to make with that return, and it costs Cub $9,000 more in tax. The letter never said a word about elections. Cub can still sue, but it needs four things, like the legs of a table. [a] A duty. Rosa has to work with the skill and care of a reasonably competent tax preparer. [b] A breach. A competent one would have caught this, and she didn't. [c] A cause. Her mistake is what led to the extra tax. [d] And a real loss, $9,000. Notice that this time, the tax is a loss, because a careful CPA would have saved it.
+The second way is a careless mistake, and the law calls it negligence. Let's change the story. This time, Rosa files on time. [top] But she misses an election that Cub clearly should have made, and it costs Cub $9,000 more in tax. The letter never said a word about elections. Cub can still sue, but it needs four things, like the legs of a table. [a] A duty. Rosa has to work with the skill and care of a reasonably competent tax preparer. [b] A breach. A competent one would have caught this, and she didn't. [c] A cause. Her mistake is what led to the extra tax. [d] And a real loss, $9,000. Notice that this time, the tax is a loss, because a careful CPA would have saved it.
 
 ## Take one leg away (missing)
 
@@ -81,7 +81,7 @@ svg h=460
 note @r How careful is careful? ;; Reasonably competent, ==@r2 not perfect==
 ```
 
-Now change one fact. Say that Rosa finds the mistake, files an amended return, and Cub gets every dollar back. [fix] There's no loss anymore, so there's no claim. She was careless, and it doesn't matter. It works the same way with any leg. If the extra tax came from something else, there's no cause. And if any competent preparer could have read the law the way she did, there's no breach. [r] Remember that the standard is a reasonably competent preparer. [r2] It isn't a perfect one, so a wrong answer alone doesn't prove anything.
+Now change one fact. Say that Rosa finds the mistake while it can still be fixed. She files an amended return, and Cub gets every dollar back. [fix] There's no loss anymore, so there's no claim. She was careless, and it doesn't matter. It works the same way with any leg. If the extra tax came from something else, there's no cause. And if any competent preparer could have read the law the way she did, there's no breach. [r] Remember that the standard is a reasonably competent preparer. [r2] It isn't a perfect one, so a wrong answer alone doesn't prove anything.
 
 ## The same words, three ways (mind)
 

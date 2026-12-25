@@ -1,0 +1,744 @@
+1
+00:00:00,600 --> 00:00:03,567
+Jevington Upholstery has 230 employees,
+
+2
+00:00:03,567 --> 00:00:08,349
+and its controller wrote down
+six controls over their pay.
+
+3
+00:00:08,349 --> 00:00:11,389
+There's one for new
+hires, one for pay rates,
+
+4
+00:00:11,389 --> 00:00:13,389
+and one for people who leave.
+
+5
+00:00:13,389 --> 00:00:17,589
+There's one for hours, one that
+checks the names against HR's list,
+
+6
+00:00:17,589 --> 00:00:19,629
+and one for department codes.
+
+7
+00:00:19,629 --> 00:00:21,869
+On paper, it's a nice set.
+
+8
+00:00:22,029 --> 00:00:26,109
+Then the auditors spent three
+days there, and went to look.
+
+9
+00:00:26,109 --> 00:00:28,749
+Only two of the six held up.
+
+10
+00:00:28,749 --> 00:00:33,469
+And somebody had been paid for
+almost three weeks after they left.
+
+11
+00:00:34,109 --> 00:00:39,063
+In this simulation, you'll decide
+what's wrong with each control,
+
+12
+00:00:39,063 --> 00:00:43,065
+and then find an extra
+$115 in one person's pay.
+
+13
+00:00:43,765 --> 00:00:46,312
+Here it is, in our practice exam view.
+
+14
+00:00:46,312 --> 00:00:48,552
+The link is below the video.
+
+15
+00:00:48,552 --> 00:00:50,472
+There are three exhibits.
+
+16
+00:00:50,472 --> 00:00:55,112
+The first is the narrative, where the
+controller says how payroll works.
+
+17
+00:00:55,112 --> 00:00:59,352
+The second is the walkthrough notes,
+which is what the auditors saw.
+
+18
+00:00:59,352 --> 00:01:03,192
+And the third is one
+employee's pay for one week.
+
+19
+00:01:03,192 --> 00:01:08,072
+Part 1 gives you the six controls,
+and wants two answers for each one.
+
+20
+00:01:08,072 --> 00:01:11,832
+What's your conclusion, and
+what risk is still open?
+
+21
+00:01:11,992 --> 00:01:15,714
+Part 2 is farther down,
+and it wants two amounts.
+
+22
+00:01:16,414 --> 00:01:20,654
+Don't read the first exhibit all
+the way down, and then the second.
+
+23
+00:01:20,654 --> 00:01:23,294
+Open them both, and go across.
+
+24
+00:01:23,294 --> 00:01:28,174
+Read control 1 in the narrative,
+and then control 1 in the notes.
+
+25
+00:01:28,174 --> 00:01:31,614
+Then ask three questions, in this order.
+
+26
+00:01:31,774 --> 00:01:34,974
+Could it work, if somebody
+did it perfectly?
+
+27
+00:01:35,134 --> 00:01:37,854
+If not, the design is the problem.
+
+28
+00:01:38,014 --> 00:01:41,854
+Did the auditors see it, or
+did they only ask about it?
+
+29
+00:01:41,854 --> 00:01:44,894
+If they only asked, you can't say yet.
+
+30
+00:01:44,894 --> 00:01:48,734
+And did what they saw match
+what the narrative says?
+
+31
+00:01:48,734 --> 00:01:52,414
+If not, it's a good
+design that isn't in use.
+
+32
+00:01:52,414 --> 00:01:55,534
+And if it gets through
+all three, it passes,
+
+33
+00:01:55,534 --> 00:01:57,734
+and there's no risk left open.
+
+34
+00:01:57,734 --> 00:02:00,864
+So the answer in column C is None.
+
+35
+00:02:01,564 --> 00:02:03,244
+Now try it yourself.
+
+36
+00:02:03,244 --> 00:02:05,724
+Open the simulation from the link below.
+
+37
+00:02:05,724 --> 00:02:07,684
+Give it about 18 minutes,
+
+38
+00:02:07,684 --> 00:02:11,564
+and finish both parts before
+you look at the answers.
+
+39
+00:02:11,564 --> 00:02:14,616
+Stop the video here, and
+come back when you're done.
+
+40
+00:02:23,316 --> 00:02:25,907
+Control 1 is new hires.
+
+41
+00:02:25,907 --> 00:02:30,171
+The narrative says that the HR
+director signs a form first,
+
+42
+00:02:30,171 --> 00:02:33,507
+and that nobody outside
+HR can add anybody.
+
+43
+00:02:33,507 --> 00:02:34,867
+That could work.
+
+44
+00:02:34,867 --> 00:02:36,547
+So what did we see?
+
+45
+00:02:36,707 --> 00:02:38,787
+We picked a real employee.
+
+46
+00:02:38,787 --> 00:02:41,547
+The form was signed on September 22,
+
+47
+00:02:41,547 --> 00:02:46,387
+and the employee was added on the
+24th, so the form came first.
+
+48
+00:02:46,387 --> 00:02:49,507
+Then we asked a payroll clerk
+to try to add somebody.
+
+49
+00:02:49,507 --> 00:02:51,267
+The system said no.
+
+50
+00:02:51,427 --> 00:02:54,787
+We looked at a form, and
+we saw the system refuse.
+
+51
+00:02:54,787 --> 00:03:00,032
+So it's designed effectively, and
+implemented, and the risk is None.
+
+52
+00:03:00,732 --> 00:03:02,855
+Control 2 is pay rates.
+
+53
+00:03:02,855 --> 00:03:08,455
+HR changes them, from a signed form,
+and payroll can only read them.
+
+54
+00:03:08,455 --> 00:03:09,815
+It's a good design.
+
+55
+00:03:10,055 --> 00:03:14,695
+So we asked a payroll clerk to open
+somebody's pay rate, and change it.
+
+56
+00:03:14,695 --> 00:03:16,215
+And it saved.
+
+57
+00:03:16,215 --> 00:03:20,055
+It's been like that since June,
+when somebody updated the software.
+
+58
+00:03:20,535 --> 00:03:24,935
+So the control is in the narrative,
+and it isn't in the system.
+
+59
+00:03:24,935 --> 00:03:28,455
+That's designed effectively,
+but not implemented.
+
+60
+00:03:28,455 --> 00:03:29,975
+What could happen?
+
+61
+00:03:29,975 --> 00:03:33,975
+Somebody could get paid at a
+rate that HR never approved.
+
+62
+00:03:33,975 --> 00:03:35,735
+Be careful with this one.
+
+63
+00:03:35,735 --> 00:03:39,655
+It's tempting to pick the risk
+about people who don't work there.
+
+64
+00:03:39,655 --> 00:03:42,695
+But a payroll clerk still
+can't add a person.
+
+65
+00:03:42,695 --> 00:03:45,442
+They can only change what a real one gets.
+
+66
+00:03:46,142 --> 00:03:49,163
+Control 3 is people who leave.
+
+67
+00:03:49,163 --> 00:03:52,843
+HR takes them off the payroll on
+the last day of each quarter.
+
+68
+00:03:53,003 --> 00:03:53,803
+Did it?
+
+69
+00:03:53,803 --> 00:03:54,603
+Yes.
+
+70
+00:03:54,603 --> 00:03:58,603
+On September 30, HR removed
+everybody who'd left.
+
+71
+00:03:58,763 --> 00:04:02,683
+One of them was a manager on
+salary, who left on September 10.
+
+72
+00:04:02,923 --> 00:04:07,577
+Nobody fills out a time record for a
+salary, so the pay just kept going,
+
+73
+00:04:07,577 --> 00:04:09,643
+for almost three more weeks.
+
+74
+00:04:09,643 --> 00:04:11,723
+Did HR do something wrong?
+
+75
+00:04:11,723 --> 00:04:12,363
+No.
+
+76
+00:04:12,363 --> 00:04:14,923
+It did exactly what the narrative says.
+
+77
+00:04:14,923 --> 00:04:18,603
+So this one's in use, and
+it still doesn't work.
+
+78
+00:04:18,763 --> 00:04:21,277
+Somebody who quit in early July could've
+
+79
+00:04:21,277 --> 00:04:23,643
+been paid for almost three months.
+
+80
+00:04:23,643 --> 00:04:25,723
+It's not designed effectively.
+
+81
+00:04:25,723 --> 00:04:29,323
+And the risk is pay to somebody
+who doesn't work there.
+
+82
+00:04:29,323 --> 00:04:32,551
+That's occurrence, because
+the work never happened.
+
+83
+00:04:33,251 --> 00:04:35,603
+Control 4 is hours.
+
+84
+00:04:35,603 --> 00:04:37,827
+Supervisors approve them every Monday,
+
+85
+00:04:37,827 --> 00:04:41,203
+and the system won't pay the
+ones that aren't approved.
+
+86
+00:04:41,203 --> 00:04:43,363
+We watched a supervisor do it.
+
+87
+00:04:43,523 --> 00:04:48,483
+Then we asked for a payroll run with
+one record that nobody had approved.
+
+88
+00:04:48,483 --> 00:04:51,603
+The others went through,
+and it left that one out.
+
+89
+00:04:51,763 --> 00:04:54,563
+So we've seen both halves of this control.
+
+90
+00:04:54,563 --> 00:04:57,683
+The person does their part,
+and so does the system.
+
+91
+00:04:57,843 --> 00:05:03,123
+That's designed effectively, and
+implemented, and None again.
+
+92
+00:05:03,123 --> 00:05:04,805
+That's two out of four.
+
+93
+00:05:05,505 --> 00:05:07,726
+Control 5 looks great.
+
+94
+00:05:07,886 --> 00:05:12,619
+Every month, an HR analyst compares
+the names on the payroll with HR's
+
+95
+00:05:12,619 --> 00:05:14,366
+own list of employees.
+
+96
+00:05:14,366 --> 00:05:16,514
+That would catch a made-up person,
+
+97
+00:05:16,514 --> 00:05:19,726
+and it would catch the
+manager from control 3, too.
+
+98
+00:05:19,726 --> 00:05:21,486
+So do they do it?
+
+99
+00:05:21,486 --> 00:05:24,446
+The analyst says yes, every month.
+
+100
+00:05:24,446 --> 00:05:25,726
+Can we see one?
+
+101
+00:05:25,726 --> 00:05:27,646
+No, nothing is kept.
+
+102
+00:05:27,646 --> 00:05:29,086
+Did we watch one?
+
+103
+00:05:29,086 --> 00:05:29,806
+No.
+
+104
+00:05:29,966 --> 00:05:31,566
+So what do we know?
+
+105
+00:05:31,566 --> 00:05:33,806
+That somebody told us so.
+
+106
+00:05:33,806 --> 00:05:35,566
+It could be perfect.
+
+107
+00:05:35,566 --> 00:05:37,486
+It could've stopped in March.
+
+108
+00:05:37,486 --> 00:05:42,926
+So the answer is, no conclusion yet,
+because the only evidence is inquiry.
+
+109
+00:05:42,926 --> 00:05:46,446
+And the risk that it's meant
+to stop is still open.
+
+110
+00:05:46,446 --> 00:05:47,966
+What would you do next?
+
+111
+00:05:47,966 --> 00:05:52,150
+Go back and watch the next one, or
+ask the analyst to keep a copy.
+
+112
+00:05:52,850 --> 00:05:54,486
+And control 6.
+
+113
+00:05:54,646 --> 00:05:56,966
+Everybody has a department code.
+
+114
+00:05:56,966 --> 00:06:00,566
+If you make furniture, your
+pay goes into inventory.
+
+115
+00:06:00,566 --> 00:06:03,166
+If you sell it, it's an expense.
+
+116
+00:06:03,166 --> 00:06:06,157
+Once a quarter, the cost
+accountant compares total
+
+117
+00:06:06,157 --> 00:06:08,406
+payroll with the total in the budget.
+
+118
+00:06:08,406 --> 00:06:15,926
+It came to $1,912,000, and
+the budget was $1,900,000.
+
+119
+00:06:15,926 --> 00:06:18,766
+That's close, so everybody's happy.
+
+120
+00:06:18,766 --> 00:06:22,178
+But one upholsterer moved
+to the sales floor in July,
+
+121
+00:06:22,178 --> 00:06:24,406
+and still had the production code.
+
+122
+00:06:24,406 --> 00:06:27,126
+Fix that code, and watch the total.
+
+123
+00:06:27,126 --> 00:06:28,646
+It doesn't move.
+
+124
+00:06:28,646 --> 00:06:31,446
+The pay just goes from
+one side to the other.
+
+125
+00:06:31,446 --> 00:06:34,542
+So this comparison could
+never find a wrong code,
+
+126
+00:06:34,542 --> 00:06:37,073
+no matter how carefully somebody did it.
+
+127
+00:06:37,073 --> 00:06:42,126
+It's not designed effectively, and
+the risk is pay in the wrong account.
+
+128
+00:06:42,126 --> 00:06:43,872
+That's classification.
+
+129
+00:06:44,572 --> 00:06:47,067
+Part 2 is about Leopold Farran,
+
+130
+00:06:47,067 --> 00:06:50,855
+an upholsterer who worked
+44 hours that week.
+
+131
+00:06:50,855 --> 00:06:52,615
+What should the pay have been?
+
+132
+00:06:52,775 --> 00:06:55,175
+Begin with the rate that HR signed.
+
+133
+00:06:55,175 --> 00:06:59,335
+It's $24 an hour, and
+there's no newer form.
+
+134
+00:06:59,335 --> 00:07:03,895
+40 hours at $24 is $960.
+
+135
+00:07:03,895 --> 00:07:07,975
+The other 4 are overtime, at
+one and a half times the rate.
+
+136
+00:07:07,975 --> 00:07:13,015
+That's $36 an hour, so it's $144.
+
+137
+00:07:13,015 --> 00:07:18,455
+Gross pay is $1,104, and
+that's your first answer.
+
+138
+00:07:18,455 --> 00:07:19,895
+Now the register.
+
+139
+00:07:19,895 --> 00:07:26,695
+It has $1,060 for the regular
+hours, and $159 for overtime.
+
+140
+00:07:26,695 --> 00:07:30,175
+That's $1,219.
+
+141
+00:07:30,175 --> 00:07:35,615
+So the register is $115 too
+high, and that's your second.
+
+142
+00:07:35,615 --> 00:07:37,775
+And what rate did they use?
+
+143
+00:07:37,775 --> 00:07:44,135
+Divide $1,060 by 40
+hours, and it's $26.50.
+
+144
+00:07:44,135 --> 00:07:46,775
+Nobody in HR ever signed that.
+
+145
+00:07:46,775 --> 00:07:49,935
+Do you remember which control
+was supposed to stop it?
+
+146
+00:07:49,935 --> 00:07:51,575
+It's control 2.
+
+147
+00:07:51,575 --> 00:07:55,377
+The register is what it looks
+like when that one isn't working.
+
+148
+00:07:56,077 --> 00:07:57,190
+Here's the whole grid.
+
+149
+00:07:57,190 --> 00:07:59,670
+New hires passes.
+
+150
+00:07:59,670 --> 00:08:03,270
+Pay rates is a good design
+that isn't in the system.
+
+151
+00:08:03,270 --> 00:08:07,270
+The one for leavers is in
+use, and it's too slow.
+
+152
+00:08:07,430 --> 00:08:08,950
+Hours passes.
+
+153
+00:08:08,950 --> 00:08:12,070
+On HR's list, we've only asked.
+
+154
+00:08:12,070 --> 00:08:15,030
+And the check on the codes
+looks at the wrong thing.
+
+155
+00:08:15,430 --> 00:08:17,718
+That's four different ways to end up,
+
+156
+00:08:17,718 --> 00:08:21,110
+and you can get them all from
+the same three questions.
+
+157
+00:08:21,110 --> 00:08:22,230
+Could it work?
+
+158
+00:08:22,230 --> 00:08:23,590
+Did we see it?
+
+159
+00:08:23,590 --> 00:08:25,116
+And does it match?
+
+160
+00:08:25,816 --> 00:08:28,720
+So HR did everything that it was told,
+
+161
+00:08:28,720 --> 00:08:33,656
+and somebody still got paid for
+almost three weeks of nothing.
+
+162
+00:08:33,656 --> 00:08:36,593
+This simulation is free on cpabear.com,
+
+163
+00:08:36,593 --> 00:08:39,936
+along with more like it
+and the full chapter.
+
+164
+00:08:39,936 --> 00:08:43,936
+In the next video, the work
+isn't even done at the client.
+
+165
+00:08:43,936 --> 00:08:45,816
+Another company does it.
+
+166
+00:08:45,816 --> 00:08:50,056
+So how do you check the controls of
+a company that isn't your client?
+
+167
+00:08:50,056 --> 00:08:51,130
+See you there.

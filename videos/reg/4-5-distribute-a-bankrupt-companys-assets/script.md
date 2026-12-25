@@ -151,7 +151,7 @@ table | Owed | Priority | General
 - @t1 Tom Fisk | 6,000 | @t2! 0 | @t3! 6,000
 ```
 
-Now Part 2. Take every claim, and split it in two: the part with priority, and the rest, which is a general claim. Start with the three people who worked there. [win] Pay has priority if it was earned in the 180 days before the filing, [w0] so back to March 18. [w9] Look at when each of them earned it. [maria] Maria started in July, [rob] and Rob in June, so they're both inside. [tom] But Tom earned his in January, and he's too early. [cap] There's a limit, too, $17,150 for each person. [split] So split them. [m1] Maria's $9,400 is under the limit, [m2] so all of it has priority. [b1] Rob is owed $21,150. [b2] He gets priority for $17,150, [b3] and the other $4,000 is a general claim. [t1] And for Tom, [t2] none of it has priority. [t3] He's still owed it, though. All $6,000 is a general claim.
+Now Part 2. Take every claim, and split it in two: the part with priority, and the rest, which is a general claim. Start with the three people who worked there. [win] Pay has priority if it was earned in the 180 days before the filing, [w0] so back to March 18. [w9] Look at when each of them earned it. [maria] Maria's pay starts in July, [rob] and Rob's in June, so they're both inside. [tom] But Tom earned his in January, and he's too early. [cap] There's a limit, too, $17,150 for each person. [split] So split them. [m1] Maria's $9,400 is under the limit, [m2] so all of it has priority. [b1] Rob is owed $21,150. [b2] He gets priority for $17,150, [b3] and the other $4,000 is a general claim. [t1] And for Tom, [t2] none of it has priority. [t3] He's still owed it, though. All $6,000 is a general claim.
 
 ## The people who paid a deposit (deposits)
 
@@ -195,7 +195,7 @@ stack @all max=200000 General claims: $200,000
 - @g2 gray 19200 $19,200 ;; The rest
 - @g3 gray 140800 $140,800 ;; Suppliers and others
 eq @e1 $126,850 - $76,850 | @e2 **= $50,000**
-eq @e3 $50,000 / $200,000 | @e4 **= ==@e4+0.5 25%==**
+eq @e3 $50,000 ÷ $200,000 | @e4 **= ==@e4+0.5 25%==**
 ```
 
 [prio] Now the end of the line, the general claims. This is where the bank comes back. It lent $150,000, and the equipment brought in $110,000. [g1] The $40,000 that's missing has nothing behind it, so it's a general claim, like any other. [g2] Then add the rest of the four that we split. Rob's $4,000, Tom's $6,000, Hannah's $1,200, and Coral Bay's $8,000. That's $19,200. [g3] And the report gives you $140,800 for all the others. [all] Together, it's $200,000. [e1] And there's [e2] $50,000 to pay it with. [e3] So everybody here gets [e4] 25 cents on the dollar.

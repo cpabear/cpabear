@@ -11,11 +11,11 @@ question: MCQ-FAR-01274
 
 ```screen
 # Which of these bikes has Grizzly sold?
-svg h=640
-<building x="0" y="10" width="700" height="450" /><g data-at="h1"><icon name="bicycle" x="106" y="260" size="100" /><icon name="bicycle" x="228" y="260" size="100" /><icon name="bicycle" x="350" y="260" size="100" /><icon name="bicycle" x="472" y="260" size="100" /><icon name="bicycle" x="594" y="260" size="100" /><icon name="bicycle" x="106" y="342" size="100" /><icon name="bicycle" x="228" y="342" size="100" /><icon name="bicycle" x="350" y="342" size="100" /><icon name="bicycle" x="472" y="342" size="100" /><icon name="bicycle" x="594" y="342" size="100" /></g><text x="350" y="522" text-anchor="middle" font-weight="500">A shop across town</text>
-<building x="980" y="10" width="700" height="450" /><g data-at="h2"><icon name="bicycle" x="1086" y="96" size="100" /><icon name="bicycle" x="1208" y="96" size="100" /><icon name="bicycle" x="1330" y="96" size="100" /><icon name="bicycle" x="1452" y="96" size="100" /><icon name="bicycle" x="1574" y="96" size="100" /><icon name="bicycle" x="1086" y="178" size="100" /><icon name="bicycle" x="1208" y="178" size="100" /><icon name="bicycle" x="1330" y="178" size="100" /><icon name="bicycle" x="1452" y="178" size="100" /><icon name="bicycle" x="1574" y="178" size="100" /><icon name="bicycle" x="1086" y="260" size="100" /><icon name="bicycle" x="1208" y="260" size="100" /><icon name="bicycle" x="1330" y="260" size="100" /><icon name="bicycle" x="1452" y="260" size="100" /><icon name="bicycle" x="1574" y="260" size="100" /><icon name="bicycle" x="1086" y="342" size="100" /><icon name="bicycle" x="1208" y="342" size="100" /><icon name="bicycle" x="1330" y="342" size="100" /><icon name="bicycle" x="1452" y="342" size="100" /><icon name="bicycle" x="1574" y="342" size="100" /></g><text x="1330" y="522" text-anchor="middle" font-weight="500">Grizzly's own warehouse</text>
-<g data-at="h3" data-hide="1"><text x="350" y="618" text-anchor="middle" style="font-size:54px" font-weight="500">Not sold</text></g>
-<g data-at="h4" data-hide="1"><rect x="1240" y="566" width="180" height="72" style="fill:var(--tint)" /><text x="1330" y="618" text-anchor="middle" style="font-size:54px" font-weight="500">Sold</text></g>
+svg h=648
+<building x="0" y="10" width="700" height="450" /><g data-at="h1"><icon name="bicycle" x="106" y="260" size="100" /><icon name="bicycle" x="228" y="260" size="100" /><icon name="bicycle" x="350" y="260" size="100" /><icon name="bicycle" x="472" y="260" size="100" /><icon name="bicycle" x="594" y="260" size="100" /><icon name="bicycle" x="106" y="342" size="100" /><icon name="bicycle" x="228" y="342" size="100" /><icon name="bicycle" x="350" y="342" size="100" /><icon name="bicycle" x="472" y="342" size="100" /><icon name="bicycle" x="594" y="342" size="100" /></g><text x="350" y="542" text-anchor="middle" font-weight="500">A shop across town</text>
+<building x="980" y="10" width="700" height="450" /><g data-at="h2"><icon name="bicycle" x="1086" y="96" size="100" /><icon name="bicycle" x="1208" y="96" size="100" /><icon name="bicycle" x="1330" y="96" size="100" /><icon name="bicycle" x="1452" y="96" size="100" /><icon name="bicycle" x="1574" y="96" size="100" /><icon name="bicycle" x="1086" y="178" size="100" /><icon name="bicycle" x="1208" y="178" size="100" /><icon name="bicycle" x="1330" y="178" size="100" /><icon name="bicycle" x="1452" y="178" size="100" /><icon name="bicycle" x="1574" y="178" size="100" /><icon name="bicycle" x="1086" y="260" size="100" /><icon name="bicycle" x="1208" y="260" size="100" /><icon name="bicycle" x="1330" y="260" size="100" /><icon name="bicycle" x="1452" y="260" size="100" /><icon name="bicycle" x="1574" y="260" size="100" /><icon name="bicycle" x="1086" y="342" size="100" /><icon name="bicycle" x="1208" y="342" size="100" /><icon name="bicycle" x="1330" y="342" size="100" /><icon name="bicycle" x="1452" y="342" size="100" /><icon name="bicycle" x="1574" y="342" size="100" /></g><text x="1330" y="542" text-anchor="middle" font-weight="500">Grizzly's own warehouse</text>
+<g data-at="h3" data-hide="1"><text x="350" y="626" text-anchor="middle" style="font-size:54px" font-weight="500">Not sold</text></g>
+<g data-at="h4" data-hide="1"><rect x="1240" y="574" width="180" height="72" style="fill:var(--tint)" /><text x="1330" y="626" text-anchor="middle" style="font-size:54px" font-weight="500">Sold</text></g>
 ```
 
 It's December 31, and Grizzly Inc. is counting its bikes. [h1] There are 10 in a shop across town, waiting for buyers. [h2] There are 20 more in Grizzly's own warehouse. So which ones has it sold? [h3] The 10 across town are not sold. They're still Grizzly's. [h4] The 20 in its own warehouse are sold, and they aren't Grizzly's anymore. That sounds backward, until you stop asking where the bikes are, and start asking who controls them. [title] In this video, we'll use that one question for four kinds of deals: selling for someone else, consignment, bill-and-hold, and a sale with a promise to buy back.
@@ -24,11 +24,11 @@ It's December 31, and Grizzly Inc. is counting its bikes. [h1] There are 10 in a
 
 ```screen
 # Did Grizzly ever control the bike?
-svg h=410
-<building x="0" y="88" width="330" height="212" green="g3" /><g data-at="g1"><icon name="bicycle" x="165" y="150" size="140" /></g><text x="165" y="356" text-anchor="middle" font-weight="500">Kodiak, the maker</text>
-<building x="390" y="88" width="330" height="212" /><text x="555" y="356" text-anchor="middle" font-weight="500">Grizzly</text>
-<building x="960" y="88" width="330" height="212" /><text x="1125" y="356" text-anchor="middle" font-weight="500">Kodiak, the maker</text>
-<building x="1350" y="88" width="330" height="212" green="p3" /><g data-at="p1"><icon name="bicycle" x="1515" y="150" size="140" /></g><text x="1515" y="356" text-anchor="middle" font-weight="500">Grizzly</text>
+svg h=424
+<building x="0" y="88" width="330" height="212" green="g3" /><g data-at="g1"><icon name="bicycle" x="165" y="150" size="140" /></g><text x="165" y="370" text-anchor="middle" font-weight="500">Kodiak, the maker</text>
+<building x="390" y="88" width="330" height="212" /><text x="555" y="370" text-anchor="middle" font-weight="500">Grizzly</text>
+<building x="960" y="88" width="330" height="212" /><text x="1125" y="370" text-anchor="middle" font-weight="500">Kodiak, the maker</text>
+<building x="1350" y="88" width="330" height="212" green="p3" /><g data-at="p1"><icon name="bicycle" x="1515" y="150" size="140" /></g><text x="1515" y="370" text-anchor="middle" font-weight="500">Grizzly</text>
 <text x="0" y="36" font-weight="500">Listed on Grizzly's website</text><text x="960" y="36" font-weight="500">Bought by Grizzly first</text>
 buckets
 - @g3 Grizzly is the agent ;; It finds a buyer for someone else
@@ -49,9 +49,9 @@ Grizzly's website sells two kinds of bikes, and both cost the customer $1,000. [
 
 ```screen
 # Consignment: in the shop, but still Grizzly's
-svg h=330
-<building x="0" y="0" width="640" height="262" green="k2" /><text x="320" y="316" text-anchor="middle" font-weight="500">Grizzly</text>
-<building x="1040" y="0" width="640" height="262" /><g data-at="k1"><icon name="bicycle" x="1132" y="74" size="86" /><icon name="bicycle" x="1246" y="74" size="86" /><icon name="bicycle" x="1360" y="74" size="86" /><icon name="bicycle" x="1474" y="74" size="86" /><icon name="bicycle" x="1588" y="74" size="86" /><icon name="bicycle" x="1132" y="150" size="86" /><icon name="bicycle" x="1246" y="150" size="86" /><icon name="bicycle" x="1360" y="150" size="86" /><icon name="bicycle" x="1474" y="150" size="86" /><icon name="bicycle" x="1588" y="150" size="86" /></g><text x="1360" y="316" text-anchor="middle" font-weight="500">The shop</text>
+svg h=344
+<building x="0" y="0" width="640" height="262" green="k2" /><text x="320" y="330" text-anchor="middle" font-weight="500">Grizzly</text>
+<building x="1040" y="0" width="640" height="262" /><g data-at="k1"><icon name="bicycle" x="1132" y="74" size="86" /><icon name="bicycle" x="1246" y="74" size="86" /><icon name="bicycle" x="1360" y="74" size="86" /><icon name="bicycle" x="1474" y="74" size="86" /><icon name="bicycle" x="1588" y="74" size="86" /><icon name="bicycle" x="1132" y="150" size="86" /><icon name="bicycle" x="1246" y="150" size="86" /><icon name="bicycle" x="1360" y="150" size="86" /><icon name="bicycle" x="1474" y="150" size="86" /><icon name="bicycle" x="1588" y="150" size="86" /></g><text x="1360" y="330" text-anchor="middle" font-weight="500">The shop</text>
 <road y="166" from="690" to="990" data-at="k2" class="green" /><g data-at="k2" data-hide="1"><text x="840" y="128" text-anchor="middle" font-weight="500">Control</text></g>
 table By the end of January | Bikes | At $1,000 each
 - @k3 Sold by the shop | 6 | @k3b $6,000 of revenue
@@ -65,9 +65,9 @@ Now back to the shop across town. [k1] Grizzly sent it 10 bikes. The shop doesn'
 
 ```screen
 # Bill-and-hold: in the warehouse, but not Grizzly's
-svg h=306
-<building x="0" y="0" width="640" height="240" /><g data-at="b1"><icon name="bicycle" x="50" y="106" size="47" /><icon name="bicycle" x="110" y="106" size="47" /><icon name="bicycle" x="170" y="106" size="47" /><icon name="bicycle" x="230" y="106" size="47" /><icon name="bicycle" x="290" y="106" size="47" /><icon name="bicycle" x="350" y="106" size="47" /><icon name="bicycle" x="410" y="106" size="47" /><icon name="bicycle" x="470" y="106" size="47" /><icon name="bicycle" x="530" y="106" size="47" /><icon name="bicycle" x="590" y="106" size="47" /><icon name="bicycle" x="50" y="162" size="47" /><icon name="bicycle" x="110" y="162" size="47" /><icon name="bicycle" x="170" y="162" size="47" /><icon name="bicycle" x="230" y="162" size="47" /><icon name="bicycle" x="290" y="162" size="47" /><icon name="bicycle" x="350" y="162" size="47" /><icon name="bicycle" x="410" y="162" size="47" /><icon name="bicycle" x="470" y="162" size="47" /><icon name="bicycle" x="530" y="162" size="47" /><icon name="bicycle" x="590" y="162" size="47" /></g><text x="320" y="292" text-anchor="middle" font-weight="500">Grizzly</text>
-<building x="1040" y="0" width="640" height="240" green="b2" /><text x="1360" y="292" text-anchor="middle" font-weight="500">The rental company</text>
+svg h=316
+<building x="0" y="0" width="640" height="240" /><g data-at="b1"><icon name="bicycle" x="50" y="106" size="47" /><icon name="bicycle" x="110" y="106" size="47" /><icon name="bicycle" x="170" y="106" size="47" /><icon name="bicycle" x="230" y="106" size="47" /><icon name="bicycle" x="290" y="106" size="47" /><icon name="bicycle" x="350" y="106" size="47" /><icon name="bicycle" x="410" y="106" size="47" /><icon name="bicycle" x="470" y="106" size="47" /><icon name="bicycle" x="530" y="106" size="47" /><icon name="bicycle" x="590" y="106" size="47" /><icon name="bicycle" x="50" y="162" size="47" /><icon name="bicycle" x="110" y="162" size="47" /><icon name="bicycle" x="170" y="162" size="47" /><icon name="bicycle" x="230" y="162" size="47" /><icon name="bicycle" x="290" y="162" size="47" /><icon name="bicycle" x="350" y="162" size="47" /><icon name="bicycle" x="410" y="162" size="47" /><icon name="bicycle" x="470" y="162" size="47" /><icon name="bicycle" x="530" y="162" size="47" /><icon name="bicycle" x="590" y="162" size="47" /></g><text x="320" y="304" text-anchor="middle" font-weight="500">Grizzly</text>
+<building x="1040" y="0" width="640" height="240" green="b2" /><text x="1360" y="304" text-anchor="middle" font-weight="500">The rental company</text>
 <road y="154" from="990" to="690" data-at="b2" class="green" /><g data-at="b2" data-hide="1"><text x="840" y="116" text-anchor="middle" font-weight="500">Control</text></g>
 list numbers tight
 - @t1 There is a **real reason**: its new building is not finished

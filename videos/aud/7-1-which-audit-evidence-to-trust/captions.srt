@@ -1,0 +1,654 @@
+1
+00:00:00,600 --> 00:00:06,488
+Bear Co. says that one of its
+customers, Panda Industries,
+
+2
+00:00:06,488 --> 00:00:08,225
+owes it $240,000.
+
+3
+00:00:08,225 --> 00:00:12,665
+You're the auditor, and by Friday,
+you've got six pieces of evidence.
+
+4
+00:00:12,665 --> 00:00:14,345
+The controller told you.
+
+5
+00:00:14,345 --> 00:00:19,145
+There's a spreadsheet, a ledger, a
+scan of a letter, the letter itself,
+
+6
+00:00:19,145 --> 00:00:21,385
+and a reply from Panda.
+
+7
+00:00:21,385 --> 00:00:25,665
+Every one of them says $240,000.
+
+8
+00:00:25,665 --> 00:00:27,305
+So you're done, right?
+
+9
+00:00:27,305 --> 00:00:28,825
+Six out of six.
+
+10
+00:00:28,825 --> 00:00:31,385
+Well, not so fast.
+
+11
+00:00:31,385 --> 00:00:35,025
+Five of those six came to
+you through the same person.
+
+12
+00:00:35,025 --> 00:00:36,985
+Only one of them didn't.
+
+13
+00:00:36,985 --> 00:00:39,449
+In this video, we'll put all six in order,
+
+14
+00:00:39,449 --> 00:00:43,804
+from the one that you'd trust least
+to the one that you'd trust most.
+
+15
+00:00:44,504 --> 00:00:48,926
+The standards ask for sufficient
+appropriate audit evidence.
+
+16
+00:00:49,086 --> 00:00:52,686
+That sounds like one thing,
+but it's two questions.
+
+17
+00:00:52,846 --> 00:00:55,646
+Sufficient means, do you have enough?
+
+18
+00:00:55,646 --> 00:00:58,526
+Appropriate means, is it any good?
+
+19
+00:00:58,766 --> 00:01:01,566
+And good evidence has to be two things.
+
+20
+00:01:01,566 --> 00:01:02,793
+It has to be relevant,
+
+21
+00:01:02,793 --> 00:01:05,966
+so it has to answer the
+question that you're asking.
+
+22
+00:01:06,126 --> 00:01:10,686
+And it has to be reliable, so you
+have to be able to believe it.
+
+23
+00:01:11,006 --> 00:01:13,760
+Let's start there, because
+that's where your six
+
+24
+00:01:13,760 --> 00:01:16,184
+pieces of evidence are so different.
+
+25
+00:01:16,884 --> 00:01:19,570
+Before I do it, try it in your head.
+
+26
+00:01:19,730 --> 00:01:21,730
+Which one goes at the bottom?
+
+27
+00:01:21,730 --> 00:01:24,003
+And which one goes at the top?
+
+28
+00:01:25,603 --> 00:01:28,347
+The standards don't
+rank these six for you.
+
+29
+00:01:28,347 --> 00:01:33,307
+They give you five comparisons, and
+we'll use one for each step up.
+
+30
+00:01:33,307 --> 00:01:36,107
+At the bottom is what
+the controller told you.
+
+31
+00:01:36,107 --> 00:01:37,467
+It's only talk.
+
+32
+00:01:37,467 --> 00:01:41,147
+If it turns out to be wrong,
+you've got nothing to go back to.
+
+33
+00:01:41,627 --> 00:01:44,747
+One step up is the
+controller's own spreadsheet.
+
+34
+00:01:44,747 --> 00:01:49,707
+It's the same person, but now it's
+in writing, and that beats talk.
+
+35
+00:01:49,707 --> 00:01:53,707
+Still, anybody can type a
+number into a spreadsheet.
+
+36
+00:01:53,707 --> 00:01:56,987
+So the next step is
+Bear's customer ledger.
+
+37
+00:01:56,987 --> 00:01:58,411
+It comes from a system,
+
+38
+00:01:58,411 --> 00:02:02,587
+and you've tested the controls
+over that system, and they work.
+
+39
+00:02:02,587 --> 00:02:04,747
+Now we leave the company.
+
+40
+00:02:04,747 --> 00:02:09,787
+This is a scan of a letter that Panda
+signed, and it says what Panda owes.
+
+41
+00:02:09,787 --> 00:02:12,587
+Somebody outside of Bear
+is telling you that.
+
+42
+00:02:12,587 --> 00:02:16,094
+But it's only a scan,
+and the signed original
+
+43
+00:02:16,094 --> 00:02:18,427
+is better than any copy of it.
+
+44
+00:02:18,427 --> 00:02:21,067
+And at the top is Panda's reply.
+
+45
+00:02:21,067 --> 00:02:24,267
+You wrote to Panda, and
+Panda wrote back to you.
+
+46
+00:02:24,267 --> 00:02:27,147
+Nobody at Bear ever touched it.
+
+47
+00:02:27,147 --> 00:02:29,227
+So here's how to use this.
+
+48
+00:02:29,227 --> 00:02:32,290
+When you have to pick between
+two pieces of evidence,
+
+49
+00:02:32,290 --> 00:02:35,639
+ask what one of them has
+that the other one doesn't.
+
+50
+00:02:36,339 --> 00:02:38,430
+But these are rules of thumb.
+
+51
+00:02:38,430 --> 00:02:42,030
+They have exceptions, and
+a good paper can drop.
+
+52
+00:02:42,270 --> 00:02:45,950
+Say you find out that the controls
+over the ledger don't work.
+
+53
+00:02:45,950 --> 00:02:48,012
+Then anybody could have changed it,
+
+54
+00:02:48,012 --> 00:02:51,070
+and now it's no better
+than that spreadsheet.
+
+55
+00:02:51,070 --> 00:02:54,166
+Or say that Panda's reply
+went to Bear's controller,
+
+56
+00:02:54,166 --> 00:02:56,750
+and the controller handed it to you.
+
+57
+00:02:56,750 --> 00:03:00,013
+It's still from outside, but
+you didn't get it directly,
+
+58
+00:03:00,013 --> 00:03:03,070
+and you can't be sure
+that nobody touched it.
+
+59
+00:03:03,070 --> 00:03:06,670
+Or say that Bear's CEO owns Panda.
+
+60
+00:03:06,670 --> 00:03:10,301
+Then the company that's answering
+isn't independent of the company that
+
+61
+00:03:10,301 --> 00:03:11,790
+you're asking about.
+
+62
+00:03:11,790 --> 00:03:15,230
+Notice that the number on
+the paper never changed.
+
+63
+00:03:15,230 --> 00:03:19,150
+What changed is who's behind
+it, or how it got to you.
+
+64
+00:03:19,310 --> 00:03:22,830
+You're not expected to be an
+expert in spotting forgeries.
+
+65
+00:03:22,830 --> 00:03:27,175
+But if something makes you doubt a
+document, you have to look into it.
+
+66
+00:03:27,875 --> 00:03:30,139
+So Panda's reply is at the top.
+
+67
+00:03:30,139 --> 00:03:33,139
+Does that mean you're
+finished with this balance?
+
+68
+00:03:33,139 --> 00:03:35,059
+Let's ask it some questions.
+
+69
+00:03:35,059 --> 00:03:36,579
+Is the debt real?
+
+70
+00:03:36,739 --> 00:03:37,459
+Yes.
+
+71
+00:03:37,459 --> 00:03:42,179
+Panda says so, and that's strong
+evidence that the receivable exists.
+
+72
+00:03:42,179 --> 00:03:43,779
+Can Panda pay it?
+
+73
+00:03:43,779 --> 00:03:45,299
+It doesn't say.
+
+74
+00:03:45,299 --> 00:03:49,363
+You can owe somebody $240,000,
+admit it in writing,
+
+75
+00:03:49,363 --> 00:03:52,419
+and not have a dollar in the bank.
+
+76
+00:03:52,579 --> 00:03:56,179
+And did Bear forget to
+record some other customer?
+
+77
+00:03:56,179 --> 00:03:58,659
+You can't tell from a letter to this one.
+
+78
+00:03:58,659 --> 00:04:01,059
+This is where relevance comes in.
+
+79
+00:04:01,219 --> 00:04:03,918
+The most reliable paper
+in the world is no use
+
+80
+00:04:03,918 --> 00:04:06,579
+for a question that it doesn't answer.
+
+81
+00:04:06,579 --> 00:04:09,220
+And strong evidence about
+one assertion never
+
+82
+00:04:09,220 --> 00:04:11,859
+makes up for having none about another.
+
+83
+00:04:12,019 --> 00:04:16,234
+So for valuation, you'd look at the
+cash that came in after year-end,
+
+84
+00:04:16,234 --> 00:04:19,163
+and at Bear's allowance for credit losses.
+
+85
+00:04:19,863 --> 00:04:22,272
+That leaves the other word, sufficient.
+
+86
+00:04:22,272 --> 00:04:23,983
+How much is enough?
+
+87
+00:04:23,983 --> 00:04:26,823
+When the risk is higher, you need more.
+
+88
+00:04:26,823 --> 00:04:30,130
+When the evidence is
+weaker, you need more, too.
+
+89
+00:04:30,130 --> 00:04:32,063
+But more of what?
+
+90
+00:04:32,063 --> 00:04:35,399
+Say the controller prints
+you ten more pages.
+
+91
+00:04:35,399 --> 00:04:40,783
+That doesn't get you anywhere, because
+a pile of weak paper is still weak.
+
+92
+00:04:40,783 --> 00:04:42,850
+So look for something better.
+
+93
+00:04:42,850 --> 00:04:45,071
+And what about money?
+
+94
+00:04:45,071 --> 00:04:46,743
+You're allowed to think about it.
+
+95
+00:04:46,743 --> 00:04:51,863
+If two tests are about equally good,
+go ahead and do the cheaper one.
+
+96
+00:04:51,863 --> 00:04:55,703
+But if there's only one
+test that works, you do it.
+
+97
+00:04:55,703 --> 00:04:59,071
+The fact that it's expensive
+isn't a reason to skip it.
+
+98
+00:04:59,771 --> 00:05:00,559
+Your turn.
+
+99
+00:05:00,559 --> 00:05:02,479
+Here are three pairs.
+
+100
+00:05:02,639 --> 00:05:05,258
+A bank statement that the client gave you,
+
+101
+00:05:05,258 --> 00:05:08,479
+or the same statement
+straight from the bank.
+
+102
+00:05:08,479 --> 00:05:10,527
+A bill that the client wrote,
+
+103
+00:05:10,527 --> 00:05:14,079
+or a bill that a supplier
+sent to the client.
+
+104
+00:05:14,079 --> 00:05:17,439
+A manager tells you that the
+goods are in the warehouse,
+
+105
+00:05:17,439 --> 00:05:19,039
+or you go and look.
+
+106
+00:05:19,039 --> 00:05:22,159
+For each pair, pick one, and say why.
+
+107
+00:05:22,159 --> 00:05:24,444
+Stop the video here, and work it out.
+
+108
+00:05:32,044 --> 00:05:36,397
+It's the second one every time,
+but the reasons are different.
+
+109
+00:05:36,557 --> 00:05:39,917
+With the bank statement, both
+of them come from the bank.
+
+110
+00:05:39,917 --> 00:05:43,037
+But only one of them came to you directly.
+
+111
+00:05:43,037 --> 00:05:47,277
+With the bills, the supplier's
+comes from outside the company.
+
+112
+00:05:47,277 --> 00:05:50,637
+And with the goods, you saw
+them with your own eyes.
+
+113
+00:05:50,637 --> 00:05:53,351
+You didn't have to take
+anybody's word for it.
+
+114
+00:05:54,051 --> 00:05:55,159
+Let's put that together.
+
+115
+00:05:55,159 --> 00:06:00,189
+First ask if it answers your question
+at all, because if it doesn't,
+
+116
+00:06:00,189 --> 00:06:02,119
+nothing else matters.
+
+117
+00:06:02,279 --> 00:06:04,359
+Then ask who made it.
+
+118
+00:06:04,359 --> 00:06:08,391
+Outside is better than inside,
+and if it's from inside,
+
+119
+00:06:08,391 --> 00:06:10,039
+good controls help.
+
+120
+00:06:10,039 --> 00:06:14,759
+Ask how it got to you, because
+direct is better than secondhand.
+
+121
+00:06:14,759 --> 00:06:17,199
+And ask what form it's in.
+
+122
+00:06:17,199 --> 00:06:21,122
+Written beats spoken, and
+an original beats a copy.
+
+123
+00:06:21,822 --> 00:06:23,719
+Here's one from the chapter.
+
+124
+00:06:23,719 --> 00:06:26,439
+This time, the client owes the money.
+
+125
+00:06:26,439 --> 00:06:31,479
+It's Kodiak Partners, and it
+borrowed $800,000 from a bank.
+
+126
+00:06:31,639 --> 00:06:36,439
+You want the best evidence of what
+it still owes, and on what terms.
+
+127
+00:06:36,599 --> 00:06:39,319
+For each choice, ask what's missing.
+
+128
+00:06:39,319 --> 00:06:41,674
+Stop the video here, and work it out.
+
+129
+00:06:50,374 --> 00:06:52,087
+It's the bank's reply.
+
+130
+00:06:52,087 --> 00:06:56,727
+It's from outside the company, it comes
+straight to you, it's in writing,
+
+131
+00:06:56,727 --> 00:06:58,567
+and it's an original.
+
+132
+00:06:58,567 --> 00:07:01,127
+It has everything that we looked for.
+
+133
+00:07:01,127 --> 00:07:04,047
+The signed note is the one
+that might have fooled you.
+
+134
+00:07:04,047 --> 00:07:08,407
+It's a good paper, but it's a
+copy from Kodiak's own files.
+
+135
+00:07:08,407 --> 00:07:11,678
+And it tells you what Kodiak
+agreed to on day one,
+
+136
+00:07:11,678 --> 00:07:15,927
+not what it's paid since then, or
+whether the terms have changed.
+
+137
+00:07:15,927 --> 00:07:19,674
+The amortization schedule was
+made by Kodiak's own staff,
+
+138
+00:07:19,674 --> 00:07:22,727
+so it's only as good as
+what they put into it.
+
+139
+00:07:22,727 --> 00:07:25,874
+And the controller's
+explanation is only talk.
+
+140
+00:07:26,574 --> 00:07:30,884
+So next time everything agrees,
+ask where it all came from.
+
+141
+00:07:30,884 --> 00:07:33,573
+The full chapter is free on cpabear.com,
+
+142
+00:07:33,573 --> 00:07:36,804
+along with practice
+questions on all of this.
+
+143
+00:07:36,804 --> 00:07:41,197
+In the next video, we'll take a
+sales journal and a pile of shipping
+
+144
+00:07:41,197 --> 00:07:46,084
+papers, and you'll see that where a
+test starts decides what it can find.
+
+145
+00:07:46,084 --> 00:07:47,169
+See you there.

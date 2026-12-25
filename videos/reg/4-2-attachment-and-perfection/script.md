@@ -2,7 +2,7 @@
 number: 4.2
 title: Attachment // and perfection
 subtitle: Two papers, and the one that the bank forgot
-bear: camera
+bear: checklist
 ---
 
 ## The bank gets back a fifth (hook)
@@ -35,10 +35,10 @@ doc Financing statement ;; Filed with the state
 - @b Debtor | Koala Inc.
 - @b+0.4 Secured party | The bank
 - @b+0.8 Collateral | Printing press
-text @b4 Good against ==@b4+0.4 everybody else==
+text @b4 Good against ==@b4+0.4 other creditors==
 ```
 
-There are two papers in this story. [a] The first is the security agreement. It's between Koala and the bank. [a2] The press is called the collateral, and the bank's claim on it is called a security interest. [a3] Koala signs. [a4] And that takes care of Koala. [b] The second is the financing statement, or {UCC-1|U C C one}. It's a short form that gets filed with the state, so that anybody can look it up. [b4] It takes care of everybody else. Each one has its own word on the exam. With the first, the interest attaches. With the second, it's perfected. The bank did the first one, and it never got to the second.
+There are two papers in this story. [a] The first is the security agreement. It's between Koala and the bank. [a2] The press is called the collateral, and the bank's claim on it is called a security interest. [a3] Koala signs. [a4] And that takes care of Koala. [b] The second is the financing statement, or {UCC-1|U C C one}. It's a short form that gets filed with the state, so that anybody can look it up. [b4] It takes care of Koala's other creditors. Each one has its own word on the exam. With the first, the interest attaches. With the second, it's perfected. The bank did the first one, and it never got to the second.
 
 ## Three things, in any order (attach)
 
@@ -84,7 +84,7 @@ A press just sits there. But what if the collateral is something that Koala sell
 ## From Koala to the world (perfect)
 
 ```screen
-# Perfection starts on the day the bank files
+# Nothing is perfected until it attaches
 timeline 0..30 pad=60
 - @t1 3 March 3 ;; Loan
 - @t2 10 March 10 ;; Koala signs
@@ -174,7 +174,7 @@ recap
 - @r5 With no filing | @r5b A PMSI in consumer goods, not cars
 ```
 
-So here's the whole thing. [r1] First it attaches, [r1b] with value, rights, and an agreement. [r2] That makes it good against [r2b] the debtor. [r3] Then it's perfected, [r3b] by filing, by possession, or by control. [r4] That makes it good against [r4b] everybody else. [r5] And one kind takes care of itself: [r5b] a purchase money interest in consumer goods, as long as it isn't a car.
+So here's the whole thing. [r1] First it attaches, [r1b] with value, rights, and an agreement. [r2] That makes it good against [r2b] the debtor. [r3] Then it's perfected, [r3b] by filing, by possession, or by control. [r4] That makes it good against [r4b] other creditors, and the trustee in a bankruptcy. [r5] And one kind takes care of itself: [r5b] a purchase money interest in consumer goods, as long as it isn't a car.
 
 ## One from the book (question)
 

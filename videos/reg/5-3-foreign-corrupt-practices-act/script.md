@@ -83,7 +83,7 @@ list
 text @g4 Could the official ==@no say no==?
 ```
 
-Now, not every payment is a bribe. [g1] The first exception is called a facilitating payment. Kodiak's engineer needs a permit. The clerk has to issue it, and $40 just gets it stamped on time. That's allowed. It speeds up something routine. [g2] Second, it's a defense if the payment was lawful under the written laws of that country. Written. "Everybody does it" isn't enough. [g3] And third, Kodiak can pay reasonable costs to show its product. It can fly the officials in, and put them up in a hotel, to see the buses. A week at the beach is something else. [g4] So here's a test for the first one. [no] Could the official have said no? If it's a decision, like who wins a contract, or how much duty you owe, then you're paying for the answer. And that's a bribe, however small it is.
+Now, not every payment is a bribe. [g1] There's one exception, called a facilitating payment. Kodiak's engineer needs a permit. The clerk has to issue it, and $40 just gets it stamped on time. That's allowed. It speeds up something routine. And there are two defenses. [g2] One is that the payment was lawful under the written laws of that country. Written. "Everybody does it" isn't enough. [g3] The other is that it was a reasonable cost of showing the product. Kodiak can fly the officials in, and put them up in a hotel, to see the buses. A week at the beach is something else. [g4] So here's a test for the exception. [no] Could the official have said no? If it's a decision, like who wins a contract, or how much duty you owe, then you're paying for the answer. And that's a bribe, however small it is.
 
 ## What the books say (books)
 
@@ -144,7 +144,7 @@ flow
 note @r4 Then look at the books ;; An issuer has to record every payment as what it was
 ```
 
-So take the two parts one at a time. For bribery, ask what the payment was for. [r1] Was it for an official, to win or keep business, or to get special treatment? [r1b] If not, it isn't a bribe under this law. [r2] Did it only speed up something that the official had to do anyway? [r2b] Then it's allowed. [r3] Otherwise, it's a bribe, at any size. [r4] And then, if the company is an issuer, look at the books. They have to say what really happened, even when the payment was fine.
+So take the two parts one at a time. For bribery, ask what the payment was for. [r1] Was it for an official, to win or keep business, or to get special treatment? [r1b] If not, it isn't a bribe under this law. [r2] Did it only speed up something that the official had to do anyway? [r2b] Then it's allowed. [r3] Otherwise, unless one of those two defenses fits, it's a bribe, at any size. [r4] And then, if the company is an issuer, look at the books. They have to say what really happened, even when the payment was fine.
 
 ## Your turn (question)
 

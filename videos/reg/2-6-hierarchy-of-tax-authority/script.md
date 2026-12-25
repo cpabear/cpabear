@@ -20,7 +20,7 @@ note @k Koala Inc. ;; Has the same floor, and the same facts
 note @c Can Koala deduct it, too? ;; The letter isn't theirs
 ```
 
-Panda Industries put a new floor in its warehouse. [q] It wanted to deduct the whole cost right away, and it wasn't sure, so it wrote to the IRS and asked. [a] The IRS wrote back and said yes. [s] It's in writing, and it's signed. [k] Now, across the street, Koala has the same kind of warehouse, and it just put in the same floor. Koala's CPA finds a copy of the letter online. [c] So can Koala rely on it, and deduct its floor, too? No, it can't. [title] In this video, you'll see why, and you'll see which source wins when two sources of tax law disagree.
+Panda Industries put a new floor in its warehouse. [q] It wanted to deduct the whole cost right away, and it wasn't sure, so it wrote to the IRS and asked. [a] The IRS wrote back and said yes. [s] It's in writing, and it's signed. [k] Now, another company, Koala, has the same kind of warehouse, and it just put in the same floor. Koala's CPA finds a copy of the letter online. [c] So can Koala rely on it, and deduct its floor, too? No, it can't. [title] In this video, you'll see why, and you'll see which source wins when two sources of tax law disagree.
 
 ## The staircase (stairs)
 
@@ -75,10 +75,10 @@ svg h=600
 <g data-at="d"><text x="400" y="246" text-anchor="middle" font-weight="500">Appeals court for Denver</text><text x="400" y="296" text-anchor="middle">Spread the cost</text></g>
 <g data-at="m"><text x="1280" y="246" text-anchor="middle" font-weight="500">Appeals court for Miami</text><text x="1280" y="296" text-anchor="middle">Deduct it now</text></g>
 <g data-at="k"><text x="400" y="476" text-anchor="middle" font-weight="500">Tax Court, for Koala</text><text x="400" y="526" text-anchor="middle" style="fill:var(--green-text)">Spread the cost</text></g>
-<g data-at="p"><text x="1280" y="476" text-anchor="middle" font-weight="500">Tax Court, for Panda</text><text x="1280" y="526" text-anchor="middle" style="fill:var(--green-text)">Deduct it now</text></g>
+<g data-at="p"><text x="1280" y="476" text-anchor="middle" font-weight="500">Tax Court, for Kodiak</text><text x="1280" y="526" text-anchor="middle" style="fill:var(--green-text)">Deduct it now</text></g>
 ```
 
-If the client and the IRS can't agree, a court decides, and courts have a ladder of their own. [s] A Supreme Court decision binds every other court. Under it are the courts of appeals, one for each part of the country. Each one binds the trial courts in its own area, and only there. So let's say that Koala is in Denver, and Panda is in Miami. [d] The appeals court for Denver has said to spread the cost of a floor over many years. [m] The one for Miami has said that you can deduct it now. Then both cases go to the Tax Court, which hears cases from the whole country. What does it do? It follows the court that would hear the appeal. [k] So Koala loses, [p] and Panda wins, on the same question, in the same court.
+If the client and the IRS can't agree, a court decides, and courts have a ladder of their own. [s] A Supreme Court decision binds every other court. Under it are the courts of appeals, one for each part of the country. Each one binds the trial courts in its own area, and only there. So let's say that Koala is in Denver, and that Kodiak, with the same new floor, is in Miami. [d] The appeals court for Denver has said to spread the cost of a floor over many years. [m] The one for Miami has said that you can deduct it now. Then both cases go to the Tax Court, which hears cases from the whole country. What does it do? It follows the court that would hear the appeal. [k] So Koala loses, [p] and Kodiak wins, on the same question, in the same court.
 
 ## Three kinds of Tax Court opinions (opinions)
 

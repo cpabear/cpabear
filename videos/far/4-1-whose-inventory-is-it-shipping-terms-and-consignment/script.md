@@ -103,9 +103,9 @@ Panda has trucks on the road, too, taking tents to its customers. [b1] [b2] So t
 
 ```screen
 # On consignment, the goods move and title stays
-svg h=372
-<building x="0" y="0" width="960" height="310" data-at="ware" /><g data-at="ware"><text x="480" y="362" text-anchor="middle" font-weight="500">Panda's warehouse</text></g>
-<building x="1180" y="0" width="500" height="310" data-at="shop" /><g data-at="shop"><text x="1430" y="362" text-anchor="middle" font-weight="500">The outdoor shop</text></g>
+svg h=386
+<building x="0" y="0" width="960" height="310" data-at="ware" /><g data-at="ware"><text x="480" y="376" text-anchor="middle" font-weight="500">Panda's warehouse</text></g>
+<building x="1180" y="0" width="500" height="310" data-at="shop" /><g data-at="shop"><text x="1430" y="376" text-anchor="middle" font-weight="500">The outdoor shop</text></g>
 <g data-at="ware"><rect x="40" y="138" width="560" height="132" rx="8" style="fill:#ffffff" /><rect x="40" y="138" width="560" height="132" rx="8" style="fill:var(--tint)" data-at="ours" data-fx="fade" data-hide="1" /><text x="320" y="196" text-anchor="middle" font-weight="500">$275,000</text><text x="320" y="242" text-anchor="middle">Panda's own</text><rect x="620" y="138" width="300" height="132" rx="8" style="fill:#ffffff" /><text x="770" y="196" text-anchor="middle" font-weight="500">$25,000</text><text x="770" y="242" text-anchor="middle">Kodiak's</text><path aria-hidden="true" d="M684 181H856" pathLength="1000" stroke-dasharray="1000" style="fill:none;stroke:var(--text);stroke-width:4" data-at="theirs" data-fx="draw" data-hide="1" /></g>
 <g data-at="shop"><rect x="1240" y="138" width="380" height="132" rx="8" style="fill:#ffffff" /><rect x="1240" y="138" width="380" height="132" rx="8" style="fill:var(--tint)" data-at="ours" data-fx="fade" data-hide="1" /><text x="1430" y="196" text-anchor="middle" font-weight="500">$18,000</text><text x="1430" y="242" text-anchor="middle">Panda's</text></g>
 buckets

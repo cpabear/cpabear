@@ -1,0 +1,642 @@
+1
+00:00:00,600 --> 00:00:05,155
+You're looking for fake employees at
+Koala Inc. So you get the payroll
+
+2
+00:00:05,155 --> 00:00:07,640
+file, and you run two simple tests.
+
+3
+00:00:07,640 --> 00:00:11,120
+Was everybody who got a
+paycheck on the staff that day?
+
+4
+00:00:11,120 --> 00:00:13,960
+And did anybody get more than one?
+
+5
+00:00:13,960 --> 00:00:18,280
+It takes about a second, and
+the computer flags four checks.
+
+6
+00:00:18,280 --> 00:00:21,000
+Somebody was paid before they were hired.
+
+7
+00:00:21,000 --> 00:00:22,840
+Somebody was paid twice.
+
+8
+00:00:22,840 --> 00:00:25,160
+One check went to nobody at all.
+
+9
+00:00:25,160 --> 00:00:28,760
+And one went to a person who
+isn't on the staff list.
+
+10
+00:00:28,760 --> 00:00:31,400
+In a payroll of seven checks!
+
+11
+00:00:31,560 --> 00:00:33,720
+Do you go straight to the controller?
+
+12
+00:00:33,720 --> 00:00:35,000
+Please don't.
+
+13
+00:00:35,000 --> 00:00:39,160
+Three of these four are the file's
+fault, and you'd look pretty silly.
+
+14
+00:00:39,320 --> 00:00:43,175
+In this video, we'll ask for the
+data the right way, clean it up,
+
+15
+00:00:43,175 --> 00:00:45,269
+and find the one that's real.
+
+16
+00:00:45,969 --> 00:00:47,729
+Let's start at the beginning.
+
+17
+00:00:47,729 --> 00:00:52,102
+If you tell a client to send you
+the payroll, you'll get something,
+
+18
+00:00:52,102 --> 00:00:54,369
+but it might not be what you need.
+
+19
+00:00:54,369 --> 00:00:56,049
+So be exact.
+
+20
+00:00:56,049 --> 00:00:58,689
+Which system, and which tables?
+
+21
+00:00:58,689 --> 00:01:03,329
+Which fields, and is each one
+a number, a date, or text?
+
+22
+00:01:03,329 --> 00:01:04,409
+What period?
+
+23
+00:01:04,409 --> 00:01:05,809
+What kind of file?
+
+24
+00:01:05,809 --> 00:01:08,929
+And ask for one more thing, the totals.
+
+25
+00:01:08,929 --> 00:01:11,736
+How many checks are there,
+and how many dollars,
+
+26
+00:01:11,736 --> 00:01:14,049
+according to Koala's own system?
+
+27
+00:01:14,049 --> 00:01:17,929
+You need that because the file can't
+tell you what's missing from it.
+
+28
+00:01:17,929 --> 00:01:22,249
+And ask for a data dictionary, which
+tells you what each field means.
+
+29
+00:01:22,249 --> 00:01:23,826
+You'll be glad you did.
+
+30
+00:01:24,526 --> 00:01:26,248
+Why two tables?
+
+31
+00:01:26,248 --> 00:01:30,488
+Because a database tries to
+keep each fact in one place.
+
+32
+00:01:30,488 --> 00:01:33,968
+The paychecks table has
+one row for each check.
+
+33
+00:01:33,968 --> 00:01:37,768
+The employees table has
+one row for each person.
+
+34
+00:01:37,768 --> 00:01:42,408
+A row is called a record, and
+a column is called a field.
+
+35
+00:01:42,408 --> 00:01:44,728
+Now look at check 703.
+
+36
+00:01:44,728 --> 00:01:46,688
+It doesn't say whose it is.
+
+37
+00:01:46,688 --> 00:01:49,128
+It only says 213.
+
+38
+00:01:49,128 --> 00:01:53,928
+So you go to the other table,
+and find 213, and that's Kit,
+
+39
+00:01:53,928 --> 00:01:56,168
+who was hired on October 1.
+
+40
+00:01:56,168 --> 00:02:00,168
+In the employees table, that
+number is the primary key.
+
+41
+00:02:00,168 --> 00:02:03,715
+Every person has one,
+and no two are the same.
+
+42
+00:02:03,715 --> 00:02:07,167
+In the paychecks table, the
+same number is a foreign key,
+
+43
+00:02:07,167 --> 00:02:09,528
+because it points to a different table.
+
+44
+00:02:09,528 --> 00:02:12,835
+When you match them up like
+that, it's called a join.
+
+45
+00:02:12,835 --> 00:02:15,448
+And our first test is just one join.
+
+46
+00:02:15,448 --> 00:02:18,289
+Take every paycheck, and
+look for the person.
+
+47
+00:02:18,989 --> 00:02:19,985
+But not yet.
+
+48
+00:02:19,985 --> 00:02:23,185
+Before you run anything, count.
+
+49
+00:02:23,345 --> 00:02:29,105
+The file that you got has 8 rows,
+and they add up to $23,000.
+
+50
+00:02:29,105 --> 00:02:34,865
+Koala's system says that there
+were 7 checks, for $20,400.
+
+51
+00:02:34,865 --> 00:02:40,145
+So you've got one row too
+many, and $2,600 too much.
+
+52
+00:02:40,145 --> 00:02:43,025
+Is there a row for $2,600?
+
+53
+00:02:43,025 --> 00:02:47,185
+There are two of them, and
+they're both check 704.
+
+54
+00:02:47,185 --> 00:02:49,665
+The system only knows about one.
+
+55
+00:02:49,665 --> 00:02:51,985
+So nobody was paid twice.
+
+56
+00:02:51,985 --> 00:02:54,905
+Somebody copied a row
+when they made the file.
+
+57
+00:02:54,905 --> 00:02:58,499
+That's one flag gone, and
+all you did was count.
+
+58
+00:02:59,199 --> 00:03:00,879
+Now you can clean it.
+
+59
+00:03:00,879 --> 00:03:03,999
+The second row for 704 goes.
+
+60
+00:03:03,999 --> 00:03:07,439
+Next, look at the date on 703.
+
+61
+00:03:07,439 --> 00:03:12,999
+Every other check says 12/05,
+and this one says 05/12.
+
+62
+00:03:12,999 --> 00:03:17,199
+It was paid out of the office in
+Sydney, and they write the day first.
+
+63
+00:03:17,199 --> 00:03:19,079
+So it isn't May 12.
+
+64
+00:03:19,079 --> 00:03:22,959
+It's December 5, and Kit
+was hired in October.
+
+65
+00:03:22,959 --> 00:03:24,879
+That's the second flag gone.
+
+66
+00:03:24,879 --> 00:03:28,426
+And check 706 has no employee number.
+
+67
+00:03:28,426 --> 00:03:29,959
+What would you do with it?
+
+68
+00:03:29,959 --> 00:03:32,479
+The easy thing is to delete the row.
+
+69
+00:03:32,479 --> 00:03:36,007
+But then you'd have 6 checks and $17,700,
+
+70
+00:03:36,007 --> 00:03:40,959
+and there'd be a real paycheck
+that nobody ever looked at.
+
+71
+00:03:40,959 --> 00:03:42,586
+And don't guess, either.
+
+72
+00:03:42,586 --> 00:03:43,519
+Look it up.
+
+73
+00:03:43,519 --> 00:03:47,519
+Koala's system says
+that it's employee 216.
+
+74
+00:03:47,519 --> 00:03:51,119
+For each of these, write down
+what you changed, and why.
+
+75
+00:03:51,119 --> 00:03:53,439
+And when you're done, count again.
+
+76
+00:03:53,439 --> 00:03:56,799
+7 checks, and $20,400.
+
+77
+00:03:56,799 --> 00:03:58,506
+It agrees with the system.
+
+78
+00:03:58,506 --> 00:04:01,579
+If it doesn't, then your
+cleaning broke something.
+
+79
+00:04:02,279 --> 00:04:04,439
+So now run the tests again.
+
+80
+00:04:04,439 --> 00:04:07,079
+703 was a date.
+
+81
+00:04:07,079 --> 00:04:09,959
+704 was a copied row.
+
+82
+00:04:09,959 --> 00:04:12,279
+706 was a blank.
+
+83
+00:04:12,279 --> 00:04:15,239
+And 707 is still there.
+
+84
+00:04:15,239 --> 00:04:20,839
+It's a check for $3,500, and
+it went to employee 219.
+
+85
+00:04:20,839 --> 00:04:23,719
+There's no employee 219.
+
+86
+00:04:23,719 --> 00:04:26,119
+So is it a fake employee?
+
+87
+00:04:26,119 --> 00:04:27,719
+You don't know that yet.
+
+88
+00:04:27,719 --> 00:04:31,519
+Maybe somebody started on Monday,
+and they haven't been set up.
+
+89
+00:04:31,519 --> 00:04:34,473
+Now you go and ask, and you
+look at who approved it,
+
+90
+00:04:34,473 --> 00:04:36,879
+and which bank account the money went to.
+
+91
+00:04:36,879 --> 00:04:38,599
+But look at what you've got.
+
+92
+00:04:38,599 --> 00:04:42,127
+One good question, and not four bad ones.
+
+93
+00:04:42,827 --> 00:04:43,454
+One more.
+
+94
+00:04:43,454 --> 00:04:48,494
+Say that Koala sends you a new
+file, and the totals come with it.
+
+95
+00:04:48,494 --> 00:04:50,334
+The number of checks agrees.
+
+96
+00:04:50,334 --> 00:04:51,694
+The dollars agree.
+
+97
+00:04:51,854 --> 00:04:55,454
+And then somebody has added up
+all of the employee numbers,
+
+98
+00:04:55,454 --> 00:04:58,254
+which sounds like a strange thing to do.
+
+99
+00:04:58,494 --> 00:05:04,814
+The file says 1,507, and
+the system says 1,500.
+
+100
+00:05:04,814 --> 00:05:06,414
+What happened?
+
+101
+00:05:06,414 --> 00:05:08,680
+Stop the video here, and work it out.
+
+102
+00:05:16,280 --> 00:05:18,980
+One of the employee numbers has changed.
+
+103
+00:05:18,980 --> 00:05:23,660
+You go through them one by
+one, and it's check 702.
+
+104
+00:05:23,660 --> 00:05:25,260
+The amount is right.
+
+105
+00:05:25,260 --> 00:05:29,488
+But in the system, it
+goes to employee 212,
+
+106
+00:05:29,488 --> 00:05:32,740
+and in your file, it goes to 219.
+
+107
+00:05:32,740 --> 00:05:36,460
+The count can't see that, and the
+dollars can't see it, either.
+
+108
+00:05:36,460 --> 00:05:39,980
+That's why people add up numbers
+that you'd never add up.
+
+109
+00:05:39,980 --> 00:05:42,634
+It's a hash total, the same check that a
+
+110
+00:05:42,634 --> 00:05:44,980
+client runs on a batch of invoices.
+
+111
+00:05:44,980 --> 00:05:47,180
+The answer doesn't mean anything.
+
+112
+00:05:47,180 --> 00:05:49,899
+It just has to be the same on both sides.
+
+113
+00:05:50,599 --> 00:05:51,879
+So here's the order.
+
+114
+00:05:51,879 --> 00:05:56,439
+Ask for exactly what you
+need, and for the totals.
+
+115
+00:05:56,439 --> 00:05:59,079
+Count, and compare with the system.
+
+116
+00:05:59,079 --> 00:06:01,799
+Clean it up, and write down what you did.
+
+117
+00:06:01,799 --> 00:06:03,079
+Count again.
+
+118
+00:06:03,079 --> 00:06:05,959
+And only then do you run the test.
+
+119
+00:06:06,199 --> 00:06:09,639
+You might hear people
+call the first part ETL.
+
+120
+00:06:09,639 --> 00:06:12,919
+That's extract, transform, and load.
+
+121
+00:06:12,919 --> 00:06:15,594
+It just means that you
+get the data, clean it,
+
+122
+00:06:15,594 --> 00:06:17,701
+and put it into your software.
+
+123
+00:06:18,401 --> 00:06:20,218
+Here's one from the book.
+
+124
+00:06:20,218 --> 00:06:24,934
+You're going to match Grizzly's purchase
+invoices with its orders and its
+
+125
+00:06:24,934 --> 00:06:27,818
+receiving reports, all
+of them, by computer.
+
+126
+00:06:27,818 --> 00:06:29,418
+The files have come in.
+
+127
+00:06:29,418 --> 00:06:32,738
+What do you have to do
+before you run the match?
+
+128
+00:06:32,858 --> 00:06:35,098
+Notice the word before.
+
+129
+00:06:35,098 --> 00:06:37,309
+Stop the video here, and work it out.
+
+130
+00:06:46,009 --> 00:06:49,366
+You agree each file to the
+system that it came from,
+
+131
+00:06:49,366 --> 00:06:52,306
+both the totals and the number of records.
+
+132
+00:06:52,306 --> 00:06:56,586
+If invoices are missing from the
+file, the match will never tell you.
+
+133
+00:06:56,586 --> 00:06:58,946
+It can only match what it has.
+
+134
+00:06:58,946 --> 00:07:02,706
+Picking a sample of matched
+invoices might be a good idea,
+
+135
+00:07:02,706 --> 00:07:05,826
+but you can't do it until there's a match.
+
+136
+00:07:05,826 --> 00:07:08,165
+The purchasing manager's opinion doesn't
+
+137
+00:07:08,165 --> 00:07:10,306
+tell you anything about the files.
+
+138
+00:07:10,306 --> 00:07:14,573
+And a letter from management that
+says the files are complete is only
+
+139
+00:07:14,573 --> 00:07:17,778
+their word, when you
+could count for yourself.
+
+140
+00:07:18,478 --> 00:07:23,438
+So before you believe a red flag,
+check the data that it came from.
+
+141
+00:07:23,438 --> 00:07:26,127
+The full chapter is free on cpabear.com,
+
+142
+00:07:26,127 --> 00:07:29,358
+along with practice
+questions on all of this.
+
+143
+00:07:29,358 --> 00:07:31,835
+In the next video, the data's clean,
+
+144
+00:07:31,835 --> 00:07:35,558
+and we've got a chart with
+four dots that don't belong.
+
+145
+00:07:35,558 --> 00:07:37,918
+We'll work out what
+each one of them means.
+
+146
+00:07:37,918 --> 00:07:38,950
+See you there.

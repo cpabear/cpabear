@@ -2,7 +2,7 @@
 number: 3.8
 title: Goods change the rules: // firm offers and // the battle of the forms
 subtitle: Two forms that don't match, and a contract anyway
-bear: high-five
+bear: dancing
 links: Sales Article of the UCC: the chapter, its practice questions, and a simulation
 ---
 
