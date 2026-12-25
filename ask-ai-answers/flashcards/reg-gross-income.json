@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.filing-requirement-self-employed.card-matters.v1",
+          "id": "reg-gross-income.filing-requirement-self-employed.card-matters.v2",
           "preset": "card-matters",
           "text": "On $700 of earnings, the self-employment tax is only about $100, so it is tempting to skip the return. That can prove costly. When no return is filed, the time limit for the IRS to assess the tax never starts to run, so the year stays open, with penalties and interest growing on it.\n\nThe worker loses something as well. Self-employment earnings count toward future Social Security benefits only if they are reported. People with online shops or weekend jobs are often told they \"didn't make enough to file,\" and it is the wrong test that tells them so.",
           "followups": [
             "What is the general filing threshold?",
-            "When must a married person file with almost no income?",
+            "When does a dependent have to file?",
             "Can a refundable credit make filing worthwhile?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.filing-requirement-self-employed.card-plain": 1,
         "reg-gross-income.filing-requirement-self-employed.card-example": 1,
-        "reg-gross-income.filing-requirement-self-employed.card-matters": 1
+        "reg-gross-income.filing-requirement-self-employed.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.qualified-dividend-holding-period.card-matters.v1",
+          "id": "reg-gross-income.qualified-dividend-holding-period.card-matters.v2",
           "preset": "card-matters",
           "text": "A stock's price tends to drop by about the dividend when it is paid. Without a holding period, someone could buy just before, collect the dividend at a low rate, sell right after at a loss, and come out ahead on tax alone. The rule closes that off.\n\nOrdinary investors can trip on it without trying. The Form 1099-DIV they receive may show a dividend as qualified even if they sold too soon, so frequent traders need to check their own dates. Reporting $10,000 of short-held dividends at 15% rather than 32% understates tax by $1,700.",
           "followups": [
-            "What rates apply to qualified dividends?",
+            "Does holding the stock for exactly 60 days count?",
             "Are credit union dividends ever qualified?",
             "Do dividends add to provisional income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.qualified-dividend-holding-period.card-plain": 1,
         "reg-gross-income.qualified-dividend-holding-period.card-example": 1,
-        "reg-gross-income.qualified-dividend-holding-period.card-matters": 1
+        "reg-gross-income.qualified-dividend-holding-period.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.advance-rent-and-deposits.card-matters.v1",
+          "id": "reg-gross-income.advance-rent-and-deposits.card-matters.v2",
           "preset": "card-matters",
           "text": "A landlord who signs ten leases in December and collects a last month's rent of $2,000 on each has $20,000 of income this year, with none of the costs of those future months to set against it. One who defers it, as the books might, has understated income and will owe tax and interest.\n\nCounting deposits is the reverse mistake: it pays tax on money that belongs to the tenants. The lease has to be read, because the label is not enough. A \"deposit\" that will serve as the final month's rent is really advance rent, taxed when it is received.",
           "followups": [
             "Is a net rental loss deductible?",
             "What other payments count as rent?",
-            "What if the tenant breaks the lease?"
+            "Which expenses reduce rental income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.advance-rent-and-deposits.card-plain": 1,
         "reg-gross-income.advance-rent-and-deposits.card-steps": 1,
-        "reg-gross-income.advance-rent-and-deposits.card-matters": 1
+        "reg-gross-income.advance-rent-and-deposits.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.provisional-income.card-matters.v1",
+          "id": "reg-gross-income.provisional-income.card-matters.v2",
           "preset": "card-matters",
           "text": "Retirees often move savings into municipal bonds to have income that is free of tax. For someone near the base amounts, it is not entirely free: each extra dollar of that interest can make 50 or even 85 cents of benefits taxable. A seller of the bonds may not mention it.\n\nPreparers miss it for the opposite reason. The interest does not add to taxable income, so it is easy to leave out of the worksheet. The return then shows too little in taxable benefits, and the client gets a bill for tax they never knew they owed.",
           "followups": [
             "What are the base amounts for joint filers?",
-            "Can more than 85% of benefits be taxed?",
+            "How much is taxable between the two base amounts?",
             "Is municipal bond interest reported on the return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.provisional-income.card-plain": 1,
         "reg-gross-income.provisional-income.card-example": 1,
-        "reg-gross-income.provisional-income.card-matters": 1
+        "reg-gross-income.provisional-income.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.early-distribution-both-plans.card-matters.v1",
+          "id": "reg-gross-income.early-distribution-both-plans.card-matters.v2",
           "preset": "card-matters",
           "text": "People tap retirement money early when life goes wrong, and that is when an avoidable 10% hurts most. A person who is disabled and withdraws $40,000 may see the extra tax computed automatically and pay $4,000 they do not owe, because nobody claimed the exception on the return.\n\nThe opposite belief costs money too. A plan may *allow* a hardship withdrawal, for a leaking roof, say, and the worker takes that to mean there is no penalty. Permission from the plan is not an exception in the tax law, so the 10% still applies unless one of the listed reasons fits.",
           "followups": [
-            "Which part of a distribution does the 10% apply to?",
+            "Does a 60-day rollover escape the 10% tax?",
             "Is there an exception for leaving a job at 55?",
             "Does the exception also remove the income tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.early-distribution-both-plans.card-plain": 1,
         "reg-gross-income.early-distribution-both-plans.card-example": 1,
-        "reg-gross-income.early-distribution-both-plans.card-matters": 1
+        "reg-gross-income.early-distribution-both-plans.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.early-distribution-exceptions.card-matters.v1",
+          "id": "reg-gross-income.early-distribution-exceptions.card-matters.v2",
           "preset": "card-matters",
           "text": "The choice of account can cost 10% of the money for no benefit at all. A buyer who takes $10,000 from a 401(k) for a first home pays $1,000 extra, where a traditional IRA would have cost nothing beyond the income tax. A parent who pays tuition from a 401(k) makes the same mistake.\n\nDivorce is another. A former spouse who takes the money directly from the plan under the court's order avoids the 10%. If they roll it into their own IRA and withdraw it later, they lose that protection. Nearly all of these errors happen before the preparer hears about them.",
           "followups": [
             "What counts as qualified higher education expenses?",
-            "Is the $10,000 home limit yearly or lifetime?",
+            "Which exceptions work for both kinds of account?",
             "What is a qualified domestic relations order?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.early-distribution-exceptions.card-plain": 1,
         "reg-gross-income.early-distribution-exceptions.card-example": 1,
-        "reg-gross-income.early-distribution-exceptions.card-matters": 1
+        "reg-gross-income.early-distribution-exceptions.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gross-income.employer-gift-cards.card-matters.v1",
+          "id": "reg-gross-income.employer-gift-cards.card-matters.v2",
           "preset": "card-matters",
           "text": "The amounts look too small to matter, and that is how they get missed. An employer that hands a $25 card to each of 200 employees has paid $5,000 of wages. If it leaves them out of payroll, it has understated every Form W-2 and owes its own 7.65% share of Social Security and Medicare taxes, $382.50, plus what it should have withheld.\n\nFor the employees, the cost is a few dollars each. The irony is that a ham of the same value would have cost no one anything. An employer that wants its thank-you to arrive whole can choose property over a card.",
           "followups": [
             "Which employee awards can be excluded?",
-            "Does calling a payment a gift change anything?",
+            "Are occasional theater tickets from an employer taxable?",
             "Is free coffee in the break room taxable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-gross-income.employer-gift-cards.card-plain": 1,
         "reg-gross-income.employer-gift-cards.card-example": 1,
-        "reg-gross-income.employer-gift-cards.card-matters": 1
+        "reg-gross-income.employer-gift-cards.card-matters": 2
       }
     },
     {

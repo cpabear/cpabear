@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.agi-first.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.agi-first.card-matters.v2",
           "preset": "card-matters",
           "text": "A reviewer who works out of order signs off on numbers that a later fix has already made wrong, and nothing on the page shows it. The client then gets a notice for tax that everyone believed had been checked.\n\nThe knock-on effects can be larger than the original error. For a couple above $505,000 in 2026, each extra $1,000 of income takes away $300 of the deduction for state and local taxes, until it reaches its $10,000 floor. An income correction of $50,000 can cost them $15,000 of deductions as well. Reviewed first, that deduction would have looked fine.",
           "followups": [
-            "How does the SALT cap phase down?",
+            "Which deductions do not depend on AGI?",
             "Can a correction lower AGI but raise taxable income?",
             "What should be done after each fix?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.agi-first.card-plain": 1,
         "reg-how-to-review-form-1040.agi-first.card-example": 1,
-        "reg-how-to-review-form-1040.agi-first.card-matters": 1
+        "reg-how-to-review-form-1040.agi-first.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters.v2",
           "preset": "card-matters",
           "text": "Form 1099-R usually shows the whole $12,000 as taxable and says nothing about the charity. If the preparer doesn't ask, the client pays tax on money they gave away: $880 on $4,000 in the 22% bracket.\n\nThe exclusion usually beats a deduction. A retiree who takes the standard deduction would get little or nothing from deducting the gift, but excluding it always lowers AGI, and a lower AGI can also mean less tax on Social Security benefits. The mistake that can't be repaired is a check made out to the owner first, because then the $4,000 is taxable.",
           "followups": [
             "How does AGI affect tax on Social Security?",
-            "What if the check went to the owner first?",
+            "Is there a yearly limit on these transfers?",
             "Would an itemizer do better with a deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.qualified-charitable-distribution.card-plain": 1,
         "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps": 1,
-        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters": 1
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who plans on a tax-free $10,000 gets a bill instead: $1,980 on $9,000 in the 22% bracket, plus a 10% additional tax if they are under 59½ with no exception. The money may already be spent.\n\nThe opposite mistake costs just as much over time. Form 1099-R often shows the whole $10,000 as taxable, since the custodian doesn't know the owner's basis. A preparer who copies it taxes $1,000 twice, and will do the same with the remaining $9,000 unless someone carries the basis forward from year to year.",
           "followups": [
             "Where does basis in an IRA come from?",
             "How do rollovers into an IRA affect the ratio?",
-            "Which accounts go into the ratio?"
+            "Does a Roth IRA use the same pro rata rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.ira-basis-pro-rata.card-plain": 1,
         "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps": 1,
-        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters": 1
+        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.roth-conversion.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.roth-conversion.card-matters.v2",
           "preset": "card-matters",
           "text": "The decision can't be reversed, so the tax has to be worked out beforehand. Converting $100,000 in the 24% bracket adds at least $24,000 of tax, and part of it may fall in a higher bracket. If the account then drops to $70,000, the tax is still based on $100,000.\n\nHigh earners are often surprised by the basis rule. They add $7,000 of after-tax money to a traditional IRA and convert it, expecting almost no tax. If they also have a $63,000 rollover IRA, only a tenth of the conversion is tax free, and $6,300 of it is taxable.",
           "followups": [
             "How does the pro rata ratio work?",
             "Could conversions once be reversed?",
-            "Does the 10% additional tax ever apply to conversions?"
+            "When are later Roth withdrawals tax free?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.roth-conversion.card-plain": 1,
         "reg-how-to-review-form-1040.roth-conversion.card-example": 1,
-        "reg-how-to-review-form-1040.roth-conversion.card-matters": 1
+        "reg-how-to-review-form-1040.roth-conversion.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters.v2",
           "preset": "card-matters",
           "text": "Using box 5 in place of box 1 taxes savings that aren't due to be taxed for decades. On an $8,000 deferral in the 22% bracket, the client overpays $1,760, and the IRS may not point it out.\n\nSubtracting a Roth deferral is the reverse. Wages come out $8,000 too low, and since the IRS has the same W-2, it will find the gap and bill the $1,760 with interest. The client may have chosen the Roth because they wanted to pay tax now, so the \"saving\" on the draft was never real.",
           "followups": [
-            "Which box feeds line 1a?",
+            "Is employer-paid health coverage in box 12 taxable?",
             "Is group-term life insurance already in box 1?",
             "Who checks deferrals when someone changes jobs?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-plain": 1,
         "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-example": 1,
-        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters": 1
+        "reg-how-to-review-form-1040.w-2-box-1-deferrals.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters.v2",
           "preset": "card-matters",
           "text": "Adding the boxes together reports $9,000 of dividends where there were $5,000. At a 15% rate, the extra $4,000 costs the client $600, and the IRS has no reason to complain about it. Leaving out the split has a cost too: if all $5,000 is taxed at a 24% ordinary rate, the client pays $360 too much on the qualified part.\n\nThe $600 causes trouble later. If nobody lowers the basis, the gain on a future sale is $600 too small, and the client answers for a mistake made years before.",
           "followups": [
             "Who tracks the basis of the shares?",
             "Which line shows qualified dividends?",
-            "What if the $600 were more than the basis?"
+            "Where do capital gain distributions in box 2a go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.form-1099-div-boxes.card-plain": 1,
         "reg-how-to-review-form-1040.form-1099-div-boxes.card-example": 1,
-        "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters": 1
+        "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters.v1",
+          "id": "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters.v2",
           "preset": "card-matters",
           "text": "The choice moves about 14 cents of every dollar. Put a writer's $12,000 of royalties on Schedule E, and $1,696 of self-employment tax goes missing ($12,000 × 92.35% × 15.3%), to be billed later with interest. The writer also loses Social Security credit for a year of real work.\n\nPut an heir's oil royalties on Schedule C, and the heir pays that same tax for nothing, every year the well produces. A reviewer can't catch either error by matching forms to the return, because the amounts agree. Someone has to ask the client where the money came from.",
           "followups": [
             "What makes rental income business income?",
-            "Does it matter which box shows the royalty?",
+            "Which schedule takes royalties on an inventor's own patent?",
             "Is a copyright I bought treated as an investment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-plain": 1,
         "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-example": 1,
-        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters": 1
+        "reg-how-to-review-form-1040.royalties-schedule-c-or-e.card-matters": 2
       }
     }
   ]

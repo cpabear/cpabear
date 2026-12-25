@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters.v1",
+          "id": "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Most of these tests are settled on the day the shares are issued, and nothing done at the time of sale can fix them. An early investor with a $3,000,000 gain pays nothing if the stock qualifies and up to $600,000 at a 20% rate if it does not.\n\nSo the evidence has to be gathered early: the company's balance sheet on the issue date, proof that the shares came from the company, and the type of entity it was that day. Founders who began as an S corporation learn at the exit that their first shares can never qualify, even if the company converted years ago.",
+          "text": "Most of these tests are settled on the day the shares are issued, and nothing done at the time of sale can fix them. An early investor with a $3,000,000 gain after five years pays nothing if the stock qualifies and $600,000 at 20% if it does not.\n\nSo the evidence has to be gathered early: the company's balance sheet on the issue date, proof that the shares came from the company, and the type of entity it was that day. Founders who began as an S corporation learn at the exit that their first shares can never qualify, even if the company converted years ago.",
           "followups": [
             "How long must the stock be held?",
             "How much gain can be excluded?",
             "What if a partnership holds the stock?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-plain": 2,
         "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-example": 1,
-        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters": 1
+        "reg-venture-capital-and-emerging-growth-structures.qsbs-requirements.card-matters": 2
       }
     },
     {

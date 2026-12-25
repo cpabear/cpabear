@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-business-structures.entities-without-filing.card-matters.v1",
+          "id": "reg-business-structures.entities-without-filing.card-matters.v2",
           "preset": "card-matters",
           "text": "Many people intend to form an LLC and never get around to it. In the meantime they sign a lease, hire staff, and borrow, all with their homes and savings behind every promise. Filing later does not undo the liability for what was signed earlier.\n\nCreditors read the situation the other way. A supplier dealing with a corporation or an LLC knows that only the business stands behind the bill, and may ask for an owner's guarantee. With a sole proprietor or a general partner, the owner is already on the hook.",
           "followups": [
-            "When does a corporation begin to exist?",
+            "Which documents form an LLC and a corporation?",
             "Who is liable on contracts signed before incorporation?",
             "Can a court ignore a corporation's shield?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-business-structures.entities-without-filing.card-plain": 1,
         "reg-business-structures.entities-without-filing.card-example": 1,
-        "reg-business-structures.entities-without-filing.card-matters": 1
+        "reg-business-structures.entities-without-filing.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-business-structures.incoming-partner-liability.card-matters.v1",
+          "id": "reg-business-structures.incoming-partner-liability.card-matters.v2",
           "preset": "card-matters",
-          "text": "Few people would buy into an existing firm if doing so made them answer for every old loan and lawsuit. This rule caps that risk at the price of entry.\n\nBut the price of entry is truly at risk. A partnership deep in debt may be looking for a new partner precisely because it needs cash to pay old creditors, and the newcomer's $25,000 can be gone in a month. Reading the balance sheet first is the only protection. After joining, the exposure has no ceiling, so what the partners plan to borrow next matters even more.",
+          "text": "Few people would buy into an existing firm if doing so made them answer for every old loan and lawsuit. This rule caps that risk at the price of entry.\n\nBut the price of entry is truly at risk. A partnership deep in debt may be looking for a new partner because it needs cash to pay old creditors, and a newcomer who puts in $25,000 can lose it all. Reading the balance sheet first is the only protection. After joining, the exposure has no ceiling, so what the partners plan to borrow next matters even more.",
           "followups": [
             "Is a partner who leaves still liable for old debts?",
             "What could a new partner check before joining?",
             "How do limited partners avoid this exposure?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-business-structures.incoming-partner-liability.card-plain": 1,
         "reg-business-structures.incoming-partner-liability.card-example": 1,
-        "reg-business-structures.incoming-partner-liability.card-matters": 1
+        "reg-business-structures.incoming-partner-liability.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-business-structures.winding-up-priority.card-matters.v1",
+          "id": "reg-business-structures.winding-up-priority.card-matters.v2",
           "preset": "card-matters",
-          "text": "How the money went in decides whether it comes back. If Dana's $20,000 is a loan, it is owed in full, however badly the business did. If the same $20,000 is a contribution, it goes into the capital account, where losses eat it first.\n\nA partner who keeps the business alive with cash and no paperwork may face an argument about which it was at the worst possible time. A signed note settles it. The order also protects outside creditors, because partners cannot pull out their capital while the suppliers are still waiting.",
+          "text": "How the money went in decides whether it comes back. Suppose a partner puts in $20,000. If it is a loan, it is owed in full, however badly the business did. If it is a contribution, it goes into the capital account, where losses eat it first.\n\nA partner who keeps the business alive with cash and no paperwork may face an argument about which it was at the worst time. A signed note settles it. The order also protects outside creditors, because partners cannot pull out their capital while suppliers are waiting.",
           "followups": [
             "What if a partner's capital account ends in deficit?",
             "What does winding up involve besides paying creditors?",
             "Is the order the same for a corporation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-business-structures.winding-up-priority.card-plain": 1,
         "reg-business-structures.winding-up-priority.card-example": 1,
-        "reg-business-structures.winding-up-priority.card-matters": 1
+        "reg-business-structures.winding-up-priority.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-business-structures.limited-partner-control-rule.card-matters.v1",
+          "id": "reg-business-structures.limited-partner-control-rule.card-matters.v2",
           "preset": "card-matters",
           "text": "Investors tend to get involved exactly when things go wrong. The business is slipping, the general partner seems lost, and the limited partner starts calling suppliers and approving payments. Under RULPA, that is the moment when a $40,000 investment can turn into liability for a debt many times larger.\n\nThe list of safe activities is what makes the position workable. A limited partner can advise, vote on fundamental matters, and even guarantee one of the debts without becoming liable for the rest. Knowing where the line is, and which version of the law the state has adopted, lets an investor protect the money without betting the house.",
           "followups": [
             "Which votes can limited partners safely cast?",
-            "Is liability owed to every creditor or only some?",
+            "How much does a limited partner normally risk?",
             "Would an LLC avoid this problem?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-business-structures.limited-partner-control-rule.card-plain": 1,
         "reg-business-structures.limited-partner-control-rule.card-example": 1,
-        "reg-business-structures.limited-partner-control-rule.card-matters": 1
+        "reg-business-structures.limited-partner-control-rule.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-business-structures.llc-management.card-matters.v1",
+          "id": "reg-business-structures.llc-management.card-matters.v2",
           "preset": "card-matters",
-          "text": "An investor who wants only a share of the profit may not realize that, without a choice in the agreement, an LLC is usually member-managed. Any other member can then commit the company, and the investor may owe it duties they never thought about, such as not competing with it.\n\nPeople dealing with the LLC need to know as well. A supplier who takes an order from a member of a manager-managed LLC may find that nobody has to pay. Asking who manages before shipping costs nothing. Assuming can cost the whole invoice.",
+          "text": "An investor who wants only a share of the profit may not realize that, without a choice in the agreement, an LLC is usually member-managed. Any other member can then commit the company, and the investor may owe it duties, such as not competing with it.\n\nPeople dealing with the LLC need to know too. A supplier who takes an order from a member of a manager-managed LLC may find that only the member, and not the company, has to pay. Asking who manages costs nothing. Assuming can cost the whole invoice.",
           "followups": [
             "Where do the owners record this choice?",
             "How is this different from a general partnership?",
             "How do corporations divide these roles?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-business-structures.llc-management.card-plain": 1,
         "reg-business-structures.llc-management.card-example": 1,
-        "reg-business-structures.llc-management.card-matters": 1
+        "reg-business-structures.llc-management.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-business-structures.articles-vs-bylaws.card-matters.v1",
+          "id": "reg-business-structures.articles-vs-bylaws.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who thinks the corporation began with a board meeting, or with a lawyer's draft in a drawer, may sign contracts too early. Before the filing there is no corporation to be bound, so the person who signed is personally liable.\n\nThe split protects shareholders afterward. The number of shares is in the articles, where the board cannot raise it alone, so directors cannot quietly dilute the owners by printing more stock. An investor who wants a right to last should ask for it in the articles rather than in rules that are easier to rewrite.",
+          "text": "Someone who thinks the corporation began with a board meeting or a lawyer's draft may sign contracts too early. Before the filing there is no corporation to be bound, so the person who signed is personally liable.\n\nThe split protects shareholders afterward. The articles set the most shares the corporation may issue, and the board cannot raise that number alone, which limits how far new stock can dilute the owners. An investor who wants a right to last should ask for it in the articles rather than in rules that are easier to rewrite.",
           "followups": [
             "What is a promoter's liability?",
             "What is a preemptive right?",
             "What happens if the corporation stops filing reports?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-business-structures.articles-vs-bylaws.card-plain": 1,
         "reg-business-structures.articles-vs-bylaws.card-example": 1,
-        "reg-business-structures.articles-vs-bylaws.card-matters": 1
+        "reg-business-structures.articles-vs-bylaws.card-matters": 2
       }
     },
     {

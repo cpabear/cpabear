@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-matters.v1",
+          "id": "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who helps a relative get a loan often believes that they are a backup, to be called only if all else fails. If the form says \"surety\" or \"guarantor of payment,\" they are first in line with the borrower and may have to find $30,000 within days, even though the borrower has money.\n\nFor the lender, the wording decides what the promise is worth. A guaranty of collection may bring nothing until a lawsuit has run its course, and the costs of that lawsuit come first. A single phrase separates quick payment from a long wait.",
+          "text": "Someone who helps a relative get a loan often believes that they are a backup, to be called only if all else fails. If the form says \"surety\" or \"guarantor of payment,\" they are first in line with the borrower and may owe the whole balance within days, even though the borrower has money.\n\nFor the lender, the wording decides what the promise is worth. A guaranty of collection may bring nothing until a lawsuit has run its course, and the costs of that lawsuit come first. A single phrase separates quick payment from a long wait.",
           "followups": [
             "What rights does a surety have after paying?",
             "Which defenses can a surety raise?",
-            "What does primarily liable mean?"
+            "Must a surety's promise be in writing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-plain": 1,
         "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-example": 1,
-        "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-matters": 1
+        "reg-debtor-creditor-relationships.surety-vs-guarantor-of-collection.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.attachment-requirements.card-matters.v1",
+          "id": "reg-debtor-creditor-relationships.attachment-requirements.card-matters.v2",
           "preset": "card-matters",
           "text": "A lender with a missing step has only a promise to pay. It cannot repossess the truck, because the debtor never effectively pledged it, and it shares with the general creditors if the debtor fails. A $25,000 loan that everyone believed was secured turns out not to be.\n\nThe weak spot is usually the paper. A handshake that \"the truck is your security\" does nothing if the debtor keeps the truck. For the debtor, the same rule is protection: nobody can seize property on the strength of a claim that it was once mentioned as collateral.",
           "followups": [
-            "What must the security agreement describe?",
+            "When does a debtor have rights in the collateral?",
             "How is a financing statement different from this agreement?",
             "What does an after-acquired property clause do?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.attachment-requirements.card-plain": 1,
         "reg-debtor-creditor-relationships.attachment-requirements.card-example": 1,
-        "reg-debtor-creditor-relationships.attachment-requirements.card-matters": 1
+        "reg-debtor-creditor-relationships.attachment-requirements.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-matters.v1",
+          "id": "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-matters.v2",
           "preset": "card-matters",
-          "text": "The shortcut keeps household credit cheap, but it has a hole. If Ava sells the refrigerator to a neighbor who knows nothing of the lien and wants it for personal use, the neighbor takes it free, unless the store filed. For a $1,200 item, a store may accept that. For a $15,000 piano, a filing is worth the fee.\n\nThe larger losses come from stretching the shortcut. A seller of office machines that thinks it is protected automatically has no claim against the buyer's trustee, and may recover almost nothing on goods that it could have taken back.",
+          "text": "The shortcut keeps household credit cheap, but it has a hole. Suppose a store sells a refrigerator on credit, and the buyer resells it to a neighbor who knows nothing of the lien and wants it for personal use. The neighbor takes it free, unless the store filed. For a $1,200 item, a store may accept that. For a $15,000 piano, a filing is worth the fee.\n\nThe larger losses come from stretching the shortcut. A seller of office machines that wrongly thinks it is protected loses to the buyer's bankruptcy trustee, and may recover almost nothing.",
           "followups": [
             "What is a consumer-to-consumer sale?",
             "How does a PMSI in equipment get priority?",
             "What decides whether goods are consumer goods?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-plain": 1,
         "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-example": 1,
-        "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-matters": 1
+        "reg-debtor-creditor-relationships.pmsi-automatic-perfection.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-matters.v1",
+          "id": "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-matters.v2",
           "preset": "card-matters",
           "text": "The timing can save a home. A petition filed on Monday stops a sale set for Tuesday, and one filed on Wednesday is too late. The stay needs no judge's order, which is why it works so quickly.\n\nA creditor that keeps calling, or lets a repossession go ahead because \"it was already scheduled,\" breaks federal law and can be made to pay for the harm. And a debtor who hopes that bankruptcy will pause child support is mistaken. Missing those payments will still bring enforcement, stay or no stay.",
           "followups": [
-            "Which collection steps does the stay halt?",
+            "How can a secured creditor get past the stay?",
             "Does child support survive the discharge?",
             "Does the stay protect a surety who signed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-plain": 1,
         "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-example": 1,
-        "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-matters": 1
+        "reg-debtor-creditor-relationships.automatic-stay-exceptions.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.means-test.card-matters.v1",
+          "id": "reg-debtor-creditor-relationships.means-test.card-matters.v2",
           "preset": "card-matters",
           "text": "The result can be worth tens of thousands of dollars. In Chapter 7, a debtor's future wages are out of reach, and most debts are gone in months. In Chapter 13, the same debtor may pay from every paycheck for up to five years.\n\nFor creditors, the test is what stops a high earner from running up cards and walking away. For someone considering bankruptcy, it means that the plan should not be built on Chapter 7 until income has been compared with the state median. Finding out after filing wastes fees and time.",
           "followups": [
             "What did the 2005 bankruptcy law change?",
             "What is exempt property?",
-            "How long does a Chapter 13 plan last?"
+            "Who can use Chapter 13?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.means-test.card-plain": 1,
         "reg-debtor-creditor-relationships.means-test.card-example": 1,
-        "reg-debtor-creditor-relationships.means-test.card-matters": 1
+        "reg-debtor-creditor-relationships.means-test.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-matters.v1",
+          "id": "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-matters.v2",
           "preset": "card-matters",
           "text": "Timing can be worth the entire tax bill. Someone who files for bankruptcy in March, when a large tax turns three years old in April, may carry that debt for years when a month's patience could have ended it.\n\nNot filing is the more expensive mistake. People who cannot pay sometimes skip the return, thinking that it keeps them out of sight. In bankruptcy it does the opposite: the tax they did not report is the one that never becomes old enough to discharge. Filing honestly, even without the money, keeps the chance of a later discharge open.",
           "followups": [
             "Which taxes are paid as priority claims?",
-            "Is there a time limit when no return is filed?",
+            "Can a four-year-old tax reported on time be discharged?",
             "Can the IRS collect during the automatic stay?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-plain": 1,
         "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-example": 1,
-        "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-matters": 1
+        "reg-debtor-creditor-relationships.taxes-that-survive-discharge.card-matters": 2
       }
     },
     {

@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.common-law-vs-ucc.card-matters.v1",
+          "id": "reg-contracts.common-law-vs-ucc.card-matters.v2",
           "preset": "card-matters",
           "text": "Open the wrong rulebook and every later answer can be wrong. A roofer whose customer has agreed to a higher price may assume that it is binding, as it would be for a sale of shingles, then finish the job and be paid the old price. A buyer of goods who thinks that a small difference in a reply prevents a contract may find that it has bought a truckload.\n\nThe money goes to whichever side knew which law applied. That is why the first question about any deal is what was sold, before anyone looks at what was said.",
           "followups": [
             "How does acceptance differ under the UCC?",
             "What standard of performance applies to goods?",
-            "Which law governs an employment contract?"
+            "Why can't the roofer collect the higher price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.common-law-vs-ucc.card-plain": 1,
         "reg-contracts.common-law-vs-ucc.card-example": 1,
-        "reg-contracts.common-law-vs-ucc.card-matters": 1
+        "reg-contracts.common-law-vs-ucc.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.mailbox-rule.card-matters.v1",
+          "id": "reg-contracts.mailbox-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "Both sides may honestly believe opposite things for a day or two. Grizzly thinks it withdrew in time and takes on another client. Koala thinks it has a deal and lets another consultant go. The rule says whose belief wins, and the loser pays for the plans it made.\n\nThe person making the offer carries this risk but can also remove it, by writing that an acceptance counts only when received. One who wants to cancel should phone rather than mail, because the only thing that matters is getting there before the other side says yes.",
+          "text": "Both sides may honestly believe opposite things for a day or two. The person who made the offer thinks it was withdrawn in time and takes on another client. The person who mailed the acceptance thinks there is a deal and turns other work away. The rule says whose belief wins, and the loser pays.\n\nThe person making the offer carries this risk but can also remove it, by writing that an acceptance counts only when received. One who wants to cancel should phone rather than mail, to get there before the other side says yes.",
           "followups": [
             "Why does the rule favor the person accepting?",
             "What ends an offer besides revocation?",
-            "Does the rule cover counteroffers?"
+            "What counts as an authorized means of acceptance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.mailbox-rule.card-plain": 1,
         "reg-contracts.mailbox-rule.card-example": 1,
-        "reg-contracts.mailbox-rule.card-matters": 1
+        "reg-contracts.mailbox-rule.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.minors-and-necessaries.card-matters.v1",
+          "id": "reg-contracts.minors-and-necessaries.card-matters.v2",
           "preset": "card-matters",
           "text": "A business that sells to a minor on credit carries a risk it cannot fix with careful drafting. The customer can enjoy the deal if it goes well and cancel it if it does not, while the business is held to its word. That is why a car dealer asks for a parent's signature.\n\nFor the young person, the necessaries rule prevents a harsher outcome. If a landlord could collect nothing, few would rent to a 17-year-old who had nowhere else to go. If it could collect the whole lease, the protection would be meaningless.",
           "followups": [
             "What if a parent also signs the contract?",
             "Who else may avoid contracts for lack of capacity?",
-            "Is a minor's contract void or voidable?"
+            "What would a minor owe after three months in an apartment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.minors-and-necessaries.card-plain": 1,
         "reg-contracts.minors-and-necessaries.card-example": 1,
-        "reg-contracts.minors-and-necessaries.card-matters": 1
+        "reg-contracts.minors-and-necessaries.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.duress-undue-influence.card-matters.v1",
+          "id": "reg-contracts.duress-undue-influence.card-matters.v2",
           "preset": "card-matters",
           "text": "The people who need these rules often cannot protect themselves: a frightened tenant, or a parent who trusts the child who manages the bank account. Without a way to cancel, a signature obtained that way would transfer the house for good.\n\nThe label also decides how much comes back. With an innocent misstatement, the parties return what they exchanged, and that is all. If the speaker knew the statement was false, it is fraud, and the victim may claim damages too. And because most of these contracts stand until someone acts, staying silent leaves the bad deal in place.",
           "followups": [
-            "How does fraud differ from innocent misrepresentation?",
+            "Who counts as being in a position of trust?",
             "What does voidable mean in practice?",
-            "When is a contract void for duress?"
+            "What must a victim of fraud prove?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.duress-undue-influence.card-plain": 1,
         "reg-contracts.duress-undue-influence.card-example": 1,
-        "reg-contracts.duress-undue-influence.card-matters": 1
+        "reg-contracts.duress-undue-influence.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.mutual-vs-unilateral-mistake.card-matters.v1",
+          "id": "reg-contracts.mutual-vs-unilateral-mistake.card-matters.v2",
           "preset": "card-matters",
           "text": "A missing zero or a skipped line can turn a profitable job into a large loss, and the contractor usually pays for it. Customers need to rely on the bids they accept, since they turn other bidders away. So checking the arithmetic before sending is the only sure protection.\n\nA customer who thinks it has caught a bargain should be careful too. If a price is absurdly low beside the others, accepting it quickly does not lock it in. The contractor may walk away, and by then the other bidders may have taken other work.",
           "followups": [
-            "Which mistakes make a contract voidable?",
+            "What counts as a basic fact of the deal?",
             "Can a bidder withdraw before acceptance?",
             "How does fraud differ from mistake?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.mutual-vs-unilateral-mistake.card-plain": 1,
         "reg-contracts.mutual-vs-unilateral-mistake.card-example": 1,
-        "reg-contracts.mutual-vs-unilateral-mistake.card-matters": 1
+        "reg-contracts.mutual-vs-unilateral-mistake.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.part-performance-land.card-matters.v1",
+          "id": "reg-contracts.part-performance-land.card-matters.v2",
           "preset": "card-matters",
           "text": "Without the exception, the Statute of Frauds would become a tool for the dishonest. A seller could watch a buyer spend months repairing a house, then point to the missing paper and keep both the house and the repairs.\n\nBut a buyer should not count on it. The exception asks for much more than a payment, and a person who has paid a large deposit and done nothing else may lose the property to a higher bidder and get back only the deposit. One signed page would have given complete protection from the first day.",
           "followups": [
             "What must the signed writing say?",
-            "Why is money alone not enough?",
+            "What counts as a substantial improvement?",
             "What is specific performance?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.part-performance-land.card-plain": 1,
         "reg-contracts.part-performance-land.card-example": 1,
-        "reg-contracts.part-performance-land.card-matters": 1
+        "reg-contracts.part-performance-land.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.substantial-performance.card-matters.v1",
+          "id": "reg-contracts.substantial-performance.card-matters.v2",
           "preset": "card-matters",
           "text": "Without the rule, a $2,000 flaw could cost the builder $50,000, and the owner would get a building for free. With it, the flaw costs what it costs to repair.\n\nAn owner who does not know this may refuse to pay anything, believing that a scratched door breaks the contract. Then the owner becomes the one in breach. The right move is to hold back the repair cost and pay the rest. A builder who knowingly swaps in cheaper materials cannot count on this protection, because it is meant for honest work.",
           "followups": [
-            "What does a material breach allow the owner to do?",
+            "What if the defects cost $30,000 to fix?",
             "What does good faith mean here?",
             "How are other contract damages measured?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.substantial-performance.card-plain": 1,
         "reg-contracts.substantial-performance.card-steps": 2,
-        "reg-contracts.substantial-performance.card-matters": 1
+        "reg-contracts.substantial-performance.card-matters": 2
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.compensatory-vs-consequential.card-matters.v1",
+          "id": "reg-contracts.compensatory-vs-consequential.card-matters.v2",
           "preset": "card-matters",
           "text": "The ripple losses are often far larger than the contract. A late $4,000 oven can cost a bakery its opening week. If the bakery kept quiet about the date, it bears that loss itself, however clearly the installer was at fault.\n\nSo it pays to say, in writing and before signing, what depends on the promise. The other side can then charge more, buy insurance, or decline the job. A supplier who hears such a warning should take it seriously, because from that moment, it may be answering for much more than its fee.",
           "followups": [
-            "When must the loss have been foreseeable?",
+            "Does the duty to mitigate apply to these losses too?",
             "How do liquidated damages avoid this argument?",
             "Is lost profit always consequential?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.compensatory-vs-consequential.card-plain": 1,
         "reg-contracts.compensatory-vs-consequential.card-example": 1,
-        "reg-contracts.compensatory-vs-consequential.card-matters": 1
+        "reg-contracts.compensatory-vs-consequential.card-matters": 2
       }
     },
     {
@@ -1863,22 +1863,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.mitigation-damages.card-matters.v1",
+          "id": "reg-contracts.mitigation-damages.card-matters.v2",
           "preset": "card-matters",
           "text": "An owner who is angry at the painter may hire the most expensive replacement and send over the bill, expecting to be repaid in full. In this case, that costs the owner $5,000.\n\nThe duty also reduces waste. A broken contract should not become a reason for spending more than needed, or for letting a leak run while the lawyers argue. The practical step is to get a few bids after a breach and keep them. They show that the replacement was reasonable, and they answer the painter's first objection.",
           "followups": [
-            "When could punitive damages be added?",
+            "What if $38,000 had been the lowest bid?",
             "Does the duty to mitigate apply to employees?",
             "How does foreseeability limit damages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-contracts.mitigation-damages.card-plain": 1,
         "reg-contracts.mitigation-damages.card-steps": 1,
-        "reg-contracts.mitigation-damages.card-matters": 1
+        "reg-contracts.mitigation-damages.card-matters": 2
       }
     }
   ]

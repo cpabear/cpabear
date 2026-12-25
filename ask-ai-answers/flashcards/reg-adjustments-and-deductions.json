@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-matters.v2",
           "preset": "card-matters",
           "text": "A deduction of all $2,500 overstates alimony by 12 × $800 = $9,600 a year. In a 24% bracket, that is $2,304 of tax for Boris to pay back for each year, with interest.\n\nThe former spouse can be hurt as well. Told that the whole payment is alimony, that parent may report $9,600 a year too much and pay tax on money meant for the child. Reading the decree for a payment that steps down catches both errors, and nobody will see it from the amount of the check.",
           "followups": [
             "What makes a payment qualify as alimony?",
             "Can the decree label a payment as not alimony?",
-            "Is child support ever income to anyone?"
+            "Would a 2020 decree change the alimony part?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.child-support-in-alimony.card-plain": 1,
         "reg-adjustments-and-deductions.child-support-in-alimony.card-steps": 1,
-        "reg-adjustments-and-deductions.child-support-in-alimony.card-matters": 1
+        "reg-adjustments-and-deductions.child-support-in-alimony.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.ira-active-participant.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.ira-active-participant.card-matters.v2",
           "preset": "card-matters",
           "text": "Two people get this wrong. One has a 401(k) at work and a good salary, deducts $7,000 for an IRA anyway, and in a 24% bracket owes $1,680 back with interest. The other earns even more, has no plan at work, and skips the deduction because \"high earners can't take it.\"\n\nThe spouse is the detail that gets lost. A freelancer with no plan can still face the income test because of a husband's or wife's coverage at work, so the preparer has to ask about both.",
           "followups": [
             "Why keep a record of nondeductible contributions?",
             "What retirement plans can a freelancer use?",
-            "Is there an income limit when neither has a plan?"
+            "How much can each spouse put in an IRA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.ira-active-participant.card-plain": 1,
         "reg-adjustments-and-deductions.ira-active-participant.card-example": 1,
-        "reg-adjustments-and-deductions.ira-active-participant.card-matters": 1
+        "reg-adjustments-and-deductions.ira-active-participant.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.ira-excess-contribution.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.ira-excess-contribution.card-matters.v2",
           "preset": "card-matters",
           "text": "This is a small leak that nobody hears. A saver who puts $1,500 too much into an IRA and does not notice for five years owes $90 a year, or $450, for money that earned no deduction either.\n\nIt happens to careful people. One contributes at two banks, not knowing that the limit is for the person and not the account. Another makes a Roth contribution in January and then has income too high to be allowed one. Checking the total before the return is due, while it can still be fixed for nothing, is what saves the money.",
           "followups": [
-            "Can high income make a Roth contribution an excess?",
-            "Are the withdrawn earnings taxed?",
+            "How much may a person contribute in a year?",
+            "Can a spouse with no wages contribute?",
             "How do traditional and Roth contributions share the limit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.ira-excess-contribution.card-plain": 1,
         "reg-adjustments-and-deductions.ira-excess-contribution.card-example": 1,
-        "reg-adjustments-and-deductions.ira-excess-contribution.card-matters": 1
+        "reg-adjustments-and-deductions.ira-excess-contribution.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.self-employed-adjustments.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.self-employed-adjustments.card-matters.v2",
           "preset": "card-matters",
           "text": "Forgetting half of the self-employment tax is an easy way to overpay. On $8,000 of that tax, the missing $4,000 deduction costs $880 in a 22% bracket, every year.\n\nThe insurance tends to be put in the wrong place. Listed as a medical expense on Schedule A, it runs into the 7.5% floor and may save nothing. Subtracted as a business expense, it lowers self-employment tax too, which the law does not allow. As an adjustment, a $9,600 premium comes off income in full, whether or not the owner itemizes.",
           "followups": [
             "Does the deduction cover a spouse and dependents?",
-            "What retirement contributions can a self-employed person deduct?",
+            "How much can an owner put into a SEP?",
             "Why must half the tax come off before the SEP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.self-employed-adjustments.card-plain": 1,
         "reg-adjustments-and-deductions.self-employed-adjustments.card-example": 1,
-        "reg-adjustments-and-deductions.self-employed-adjustments.card-matters": 1
+        "reg-adjustments-and-deductions.self-employed-adjustments.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.sep-self-employed-owner.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.sep-self-employed-owner.card-matters.v2",
           "preset": "card-matters",
-          "text": "An owner who applies 25% to $100,000 of profit puts in $25,000, when the most allowed is $18,587. The extra $6,413 is not deductible, so in a 24% bracket $1,539 of the expected tax saving disappears, and the plan now holds money that should not be in it.\n\nThe error is natural, because the SEP limit is nearly always quoted as 25%. A second one is quieter: using 20% but forgetting to take off half of the self-employment tax first. On the same profit, that gives $20,000, still $1,413 too much.",
+          "text": "An owner who applies 25% to $100,000 of profit puts in $25,000. Half of the self-employment tax is $7,065, so the most allowed is 20% × ($100,000 - $7,065) = $18,587. The extra $6,413 is not deductible, so in a 24% bracket $1,539 of the expected tax saving disappears.\n\nThe error is natural, because the SEP limit is nearly always quoted as 25%. A second one is quieter: using 20% but forgetting to take off half of the self-employment tax first. That gives $20,000, still $1,413 too much.",
           "followups": [
             "Can a self-employed person use a solo 401(k) instead?",
             "What other adjustments can the owner take?",
             "Does the contribution reduce self-employment tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.sep-self-employed-owner.card-plain": 1,
         "reg-adjustments-and-deductions.sep-self-employed-owner.card-example": 1,
-        "reg-adjustments-and-deductions.sep-self-employed-owner.card-matters": 1
+        "reg-adjustments-and-deductions.sep-self-employed-owner.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.additional-standard-deduction.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.additional-standard-deduction.card-matters.v2",
           "preset": "card-matters",
-          "text": "Older people on fixed incomes are the ones who lose when a box is missed. With the 2026 amount of $1,650 for each condition of a married person, three boxes are worth $4,950 of deduction. In a 12% bracket that is $594, enough to notice in a retired couple's budget.\n\nAge is seldom missed, since the birth date is on the return. Blindness has to be marked, and no one asks. The extra amounts also change the choice to itemize: a couple with $34,000 of itemized deductions would do better with $32,200 + $4,950 = $37,150.",
+          "text": "Older people on fixed incomes are the ones who lose when a box is missed. With the 2026 amount of $1,650 for each condition of a married person, three boxes are worth $4,950 of deduction. In a 12% bracket that is $594.\n\nAge is seldom missed, since tax software works it out from the birth date. Blindness has to be marked by hand, and it is easy to skip. The extra amounts also change the choice to itemize: a couple with $34,000 of itemized deductions would do better with $32,200 + $4,950 = $37,150.",
           "followups": [
             "Who cannot use the standard deduction at all?",
             "What is the most a couple can add?",
             "Do dependents get the additional amount?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.additional-standard-deduction.card-plain": 1,
         "reg-adjustments-and-deductions.additional-standard-deduction.card-example": 1,
-        "reg-adjustments-and-deductions.additional-standard-deduction.card-matters": 1
+        "reg-adjustments-and-deductions.additional-standard-deduction.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-matters.v2",
           "preset": "card-matters",
           "text": "A homeowner who deducts the whole $12,000 claims $5,000 too much, and one who assumes that \"home improvements are not deductible\" gives up $7,000. Both answers are common.\n\nThe number that settles it is the increase in value, and it is hard to prove years later. An appraisal at the time of the work gives the owner something to show. Upkeep is worth remembering as well: even if the elevator had added its full cost to the home, the yearly service bill would still be a medical expense.",
           "followups": [
-            "Which improvements usually add no value?",
+            "How does the 7.5% floor apply to the $7,000?",
             "Do travel costs for treatment count?",
             "What lodging costs count when I travel for care?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.medical-home-improvement.card-plain": 1,
         "reg-adjustments-and-deductions.medical-home-improvement.card-steps": 1,
-        "reg-adjustments-and-deductions.medical-home-improvement.card-matters": 1
+        "reg-adjustments-and-deductions.medical-home-improvement.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.deductible-taxes.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.deductible-taxes.card-matters.v2",
           "preset": "card-matters",
           "text": "The sales tax choice matters most in states with no income tax. Residents who think \"SALT\" means income tax leave the line empty, although they paid sales tax all year, and a car or a boat can make it a large number.\n\nThe costly error in the other direction is payroll tax. On $80,000 of wages, an employee pays $6,120 of Social Security and Medicare tax, and it sits on the Form W-2 beside the state tax. Deducting it by mistake cuts tax by $1,346 in a 22% bracket, all of which has to go back.",
           "followups": [
             "Can foreign income taxes be deducted?",
-            "Are estate taxes ever deductible here?",
+            "How much state and local tax can I deduct in total?",
             "Which year do I deduct a tax in?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.deductible-taxes.card-plain": 1,
         "reg-adjustments-and-deductions.deductible-taxes.card-example": 1,
-        "reg-adjustments-and-deductions.deductible-taxes.card-matters": 1
+        "reg-adjustments-and-deductions.deductible-taxes.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.charity-public-limits.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.charity-public-limits.card-matters.v2",
           "preset": "card-matters",
           "text": "Timing can be worth more than generosity. Someone who gives stock with a $5,000 basis and a $50,000 value after eleven months deducts $5,000. The same gift a few months later, once it has been held for more than a year, deducts $50,000. The charity receives the same shares either way.\n\nBusiness owners meet the other half of the rule. A shop that gives away goods priced at $14,000 that cost $10,000 has made a $10,000 gift for tax. Using the price tag overstates it by $4,000, and that part will be taken back.",
           "followups": [
-            "How long does an unused gift carry forward?",
+            "What if the donated property has lost value?",
             "When is an appraisal required?",
             "Does the 60% limit apply to all gifts together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.charity-public-limits.card-plain": 1,
         "reg-adjustments-and-deductions.charity-public-limits.card-example": 1,
-        "reg-adjustments-and-deductions.charity-public-limits.card-matters": 1
+        "reg-adjustments-and-deductions.charity-public-limits.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-matters.v2",
           "preset": "card-matters",
           "text": "Professionals get caught by this rule more than anyone. A designer, lawyer, or accountant who donates $1,000 of work and deducts it has claimed a deduction the law never gives, and the tax comes back with interest. An invoice marked \"donated\" does not help.\n\nThe dinner is easier to get right, because the charity has to help. When a payment of this kind is more than $75, it must tell the donor in writing how much is deductible. Someone who deducts from the credit card bill, and not from that letter, claims $80 too much here.",
           "followups": [
             "When does a gift need written acknowledgment?",
             "Can I deduct supplies bought for a charity?",
-            "What must the charity tell me in writing?"
+            "How are a volunteer's driving costs deducted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.benefits-received-and-services.card-plain": 1,
         "reg-adjustments-and-deductions.benefits-received-and-services.card-steps": 1,
-        "reg-adjustments-and-deductions.benefits-received-and-services.card-matters": 1
+        "reg-adjustments-and-deductions.benefits-received-and-services.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.mortgage-points.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.mortgage-points.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two mistakes fall in different years. In the year of a refinance, a homeowner who remembers deducting points on the purchase deducts all $3,600 again, when only $240 is allowed. That is $3,360 too much, and it is corrected with interest.\n\nThen comes the forgetting. $240 a year is easy to drop after a change of preparer, and hardly anyone thinks of the points when the house is sold. With $2,400 left at the sale, a homeowner in a 22% bracket gives up $528. A note kept with the loan papers is enough to save it.",
+          "text": "The two mistakes fall in different years. A homeowner pays $3,600 of points to refinance over 15 years and deducts it all. Only $3,600 ÷ 15 = $240 a year is allowed, so $3,360 is taken back, with interest.\n\nThen comes the forgetting. $240 a year is easy to drop after a change of preparer, and hardly anyone thinks of the points when the house is sold. With $2,400 left at the sale, a homeowner in a 22% bracket gives up $528. A note kept with the loan papers is enough to save it.",
           "followups": [
-            "How much refinancing interest paid up front counts in year one?",
-            "What if the home is sold before the loan ends?",
+            "What if the refinanced loan starts in the middle of the year?",
+            "What if the loan is for a second home?",
             "Why are points treated as interest?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.mortgage-points.card-plain": 1,
         "reg-adjustments-and-deductions.mortgage-points.card-example": 1,
-        "reg-adjustments-and-deductions.mortgage-points.card-matters": 1
+        "reg-adjustments-and-deductions.mortgage-points.card-matters": 2
       }
     },
     {
@@ -1722,22 +1722,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-matters.v2",
           "preset": "card-matters",
           "text": "The homeowner carries the loss alone. Someone in a 22% bracket who expects a $15,000 fire loss to cut their tax by $3,300 will find that it cuts nothing, at the moment they are paying a contractor. That makes the insurance limit the number to check before a fire, not after.\n\nThe same fire in a shop or a rental building has a different result, because business losses need no declared disaster. For property used both ways, or for an owner who runs a business from the building, sorting which part burned decides what can be deducted.",
           "followups": [
             "Do the 10% and $100 floors apply to a business?",
             "Are theft losses treated the same way?",
-            "What changed for state-declared disasters in 2026?"
+            "How is the loss computed when a disaster is declared?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-plain": 1,
         "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-example": 1,
-        "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-matters": 1
+        "reg-adjustments-and-deductions.casualty-loss-without-disaster.card-matters": 2
       }
     },
     {
@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-matters.v2",
           "preset": "card-matters",
           "text": "A gambler can come out exactly even and still owe tax. Someone who wins $50,000 and loses $50,000 has nothing left, yet $5,000 is taxable. If they take the standard deduction, all $50,000 is.\n\nThe full winnings also raise AGI, which lifts the floor on medical expenses and can push the taxpayer into phase-outs of other benefits. Losses have to be proved with a record of the year's play. A gambler who kept none may be taxed on every win and allowed no loss at all.",
           "followups": [
-            "Can I report only my net result for the year?",
+            "What is deducted on $10,000 of winnings and $15,000 of losses?",
             "Where do gambling losses go on the return?",
             "Does the 90% limit cover a professional's expenses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.gambling-loss-limit.card-plain": 1,
         "reg-adjustments-and-deductions.gambling-loss-limit.card-steps": 1,
-        "reg-adjustments-and-deductions.gambling-loss-limit.card-matters": 1
+        "reg-adjustments-and-deductions.gambling-loss-limit.card-matters": 2
       }
     },
     {
@@ -2004,22 +2004,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters.v2",
           "preset": "card-matters",
-          "text": "For the owner of an accounting firm with $400,000 of QBI, crossing the range means losing an $80,000 deduction. In a 37% bracket, that is $29,600 a year.\n\nThe label on the business decides it, so the label has to be right. An engineering firm called \"consultants\" on its letterhead may be denied a deduction it is entitled to, or skip it. A consulting firm that calls itself engineers may claim one it cannot have and owe the tax later. What the firm does for its clients is what counts, not its name.",
+          "text": "For the owner of an accounting firm with $400,000 of QBI, crossing the range means losing an $80,000 deduction. In a 37% bracket, that is $29,600 a year.\n\nThe kind of work decides it, whatever the business calls itself. An engineering firm called \"consultants\" on its letterhead may be denied a deduction it is entitled to, or skip it. A consulting firm that calls itself engineers may claim one it cannot have and owe the tax later. What the firm does for its clients is what counts, not its name.",
           "followups": [
             "Does the owner's skill make any business an SSTB?",
             "Where does the phase-in range begin and end?",
             "Do SSTB rules apply to REIT dividends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain": 2,
         "reg-adjustments-and-deductions.qbi-sstb-above-range.card-example": 1,
-        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters": 1
+        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters": 2
       }
     },
     {
@@ -2051,22 +2051,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "A profitable owner with no employees and no property has a limit of zero. Above the phase-in range, that means no deduction at all, however large the profit. An owner in that position is often surprised, because the same business gave a full 20% in a year when income was lower.\n\nThe property formula rescues others. A storage business with no payroll and $2,000,000 of buildings has a limit of 2.5% × $2,000,000 = $50,000. A preparer who stops at \"50% of wages\" writes zero, and in a 37% bracket the client overpays by as much as $18,500.",
+          "text": "A profitable owner with no employees and no property has a limit of zero. Above the phase-in range, that leaves at most the small minimum deduction, $400 in 2026, however large the profit. That often surprises an owner whose business gave a full 20% when income was lower.\n\nThe property formula rescues others. A storage business with no payroll and $2,000,000 of buildings has a limit of 2.5% × $2,000,000 = $50,000. A preparer who stops at \"50% of wages\" writes zero, and in a 37% bracket the client overpays by as much as $18,500.",
           "followups": [
             "Does this limit apply below the threshold?",
             "Does the limit apply to each business separately?",
             "Is the limit used for a law firm?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.qbi-wage-property-limit.card-plain": 1,
         "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps": 1,
-        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters": 1
+        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters": 2
       }
     },
     {
@@ -2239,22 +2239,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters.v2",
           "preset": "card-matters",
           "text": "A retiree's income can jump in a single year, for instance with a large IRA withdrawal. In this range, each extra $1,000 also takes away $60 of the deduction, so the withdrawal costs more tax than the bracket alone suggests. At 22%, the full $6,000 is worth $1,320.\n\nMany also heard that Social Security is no longer taxed. It still can be: this deduction leaves AGI and the taxation of benefits alone. Someone who stops their withholding on that belief faces a bill in April. And a married person who files separately gets none of the $6,000.",
           "followups": [
-            "Which years does the deduction cover?",
-            "Do I have to itemize to claim it?",
+            "At what income does a single filer's deduction reach zero?",
+            "Is this on top of the additional standard deduction?",
             "What must be on the return to claim it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.senior-deduction-phase-out.card-plain": 1,
         "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps": 1,
-        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters": 1
+        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters": 2
       }
     },
     {
@@ -2286,22 +2286,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters.v1",
+          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters.v2",
           "preset": "card-matters",
           "text": "A worker who has heard \"no tax on overtime\" may expect the whole $3,600 to be free of tax. In a 12% bracket, the deduction saves $144, not $432, and Social Security and Medicare still take $275 from the overtime. Someone who works extra shifts on that belief brings home less than planned.\n\nOn the return, the error is costly to undo. A deduction of $3,600 is three times what the law allows, and the difference is taxed later with interest. The record that settles it is the regular rate, since the overtime total alone does not show the premium.",
           "followups": [
             "Which workers get no overtime deduction?",
             "Does overtime under state law qualify?",
-            "When do these rules end?"
+            "What is the most a joint return can deduct?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-adjustments-and-deductions.qualified-overtime-premium.card-plain": 1,
         "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps": 1,
-        "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters": 1
+        "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters": 2
       }
     }
   ]

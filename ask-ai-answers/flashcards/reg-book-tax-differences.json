@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.spot-the-permanent-difference.card-matters.v1",
+          "id": "reg-book-tax-differences.spot-the-permanent-difference.card-matters.v2",
           "preset": "card-matters",
           "text": "The label tells the company whether it has a future deduction worth recording. For $50,000 of accrued warranties at a 21% rate, the answer is yes, a $10,500 deferred tax asset. For a $50,000 fine, the answer is no.\n\nMix them up and the balance sheet shows a tax benefit that will never arrive, which misleads a lender who counts it as an asset. In the other direction, a write-off or an interest carryforward that nobody is tracking may never be claimed, and the company pays tax it did not owe.",
           "followups": [
             "How does a company track an interest carryforward?",
-            "What reverses the bad debt difference?",
+            "How is the bad debt addback computed?",
             "What does a permanent difference do to the effective rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.spot-the-permanent-difference.card-plain": 1,
         "reg-book-tax-differences.spot-the-permanent-difference.card-example": 1,
-        "reg-book-tax-differences.spot-the-permanent-difference.card-matters": 1
+        "reg-book-tax-differences.spot-the-permanent-difference.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-matters.v1",
+          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-matters.v2",
           "preset": "card-matters",
           "text": "Companies often post both costs to one account called \"meals and entertainment,\" and a preparer who takes 50% of the balance gives the client a deduction the law does not. With $18,000 of meals and $6,000 of entertainment, that overstates deductions by $3,000. On a company that entertains a lot, the same shortcut can cost real money once an examiner finds it.\n\nIt also changes behavior. At 21%, $1,000 spent on a client dinner costs $895 after tax, and $1,000 on concert tickets costs the full $1,000. Splitting the account during the year is far cheaper than sorting receipts later.",
           "followups": [
-            "What is the usual percentage for entertainment?",
-            "Are on-site employee meals still 50% deductible?",
+            "How would these meals look on Schedule M-3?",
+            "Which other book expenses are never deductible?",
             "Why do these differences never create deferred tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.meals-and-entertainment-addback.card-plain": 1,
         "reg-book-tax-differences.meals-and-entertainment-addback.card-steps": 1,
-        "reg-book-tax-differences.meals-and-entertainment-addback.card-matters": 1
+        "reg-book-tax-differences.meals-and-entertainment-addback.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters.v1",
+          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters.v2",
           "preset": "card-matters",
           "text": "Schedule M-1 has to tie to a specific line of Form 1120. If someone slips the dividends-received deduction into it, the reconciliation no longer matches the return, and the mismatch is just the kind of thing that draws a question. Worse, if the preparer then takes the deduction again in its proper place, a corporation with $100,000 of eligible dividends could deduct $50,000 twice and underpay by $10,500.\n\nThe other risk is forgetting it. Since Schedule M-1 never mentions the deduction, someone who stops there leaves the corporation paying full tax on income that was already taxed inside the payer.",
           "followups": [
             "Why does the deduction exist in the first place?",
             "Where does the NOL deduction go?",
-            "Is it still permanent if it is not on Schedule M-1?"
+            "How does this deduction change the effective tax rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.dividends-deduction-and-m-1.card-plain": 1,
         "reg-book-tax-differences.dividends-deduction-and-m-1.card-example": 1,
-        "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters": 1
+        "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.warranty-adjustment.card-matters.v1",
+          "id": "reg-book-tax-differences.warranty-adjustment.card-matters.v2",
           "preset": "card-matters",
           "text": "Estimates are easy to stretch. If accruals were deductible, a company could shave its tax bill every December by raising its guess about future repairs. Waiting for payment ties the deduction to money that actually left.\n\nFor a growing company, this has a cost: accruals keep running ahead of payments, so it pays tax each year on income its books do not show. A preparer who deducts the accrual understates tax, and here the error is $18,000 of income, or $3,780 at 21%. One who loses track of old accruals makes the client miss the deduction when the repairs are finally paid.",
           "followups": [
             "How do bad debts compare with this rule?",
-            "When would this difference fully reverse?",
+            "What if payments were larger than the year's accrual?",
             "Does the warranty difference affect the effective tax rate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.warranty-adjustment.card-plain": 1,
         "reg-book-tax-differences.warranty-adjustment.card-steps": 1,
-        "reg-book-tax-differences.warranty-adjustment.card-matters": 1
+        "reg-book-tax-differences.warranty-adjustment.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.capital-loss-on-m-1.card-matters.v1",
+          "id": "reg-book-tax-differences.capital-loss-on-m-1.card-matters.v2",
           "preset": "card-matters",
           "text": "A corporation that deducts a $20,000 net capital loss against its operating profit underpays its tax by $4,200 at 21%. The IRS sees it easily, because the loss is reported on its own schedule, and the corporation pays the tax back with interest.\n\nThe loss also has a clock on it. Three years back can mean a refund in hand now, but only if someone checks the old returns for gains. Five years forward is a deadline: a corporation holding stock with a gain may want to sell it before the loss expires, or the deduction is gone for good.",
           "followups": [
-            "What happens if the loss expires unused?",
+            "What does Schedule M-1 show when the loss is used?",
             "What deferred tax does this loss create?",
             "How does this differ from an NOL carryforward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.capital-loss-on-m-1.card-plain": 1,
         "reg-book-tax-differences.capital-loss-on-m-1.card-example": 1,
-        "reg-book-tax-differences.capital-loss-on-m-1.card-matters": 1
+        "reg-book-tax-differences.capital-loss-on-m-1.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.installment-sale-difference.card-matters.v1",
+          "id": "reg-book-tax-differences.installment-sale-difference.card-matters.v2",
           "preset": "card-matters",
-          "text": "Tax due before the cash arrives can sink a sale. If Polar owed tax on a $400,000 gain after collecting only $50,000, at 21% the $84,000 bill would be more than it had received. Spreading the gain lets the buyer's payments cover the tax.\n\nThe danger comes later. In Year 3 nothing about the old sale shows on the income statement, so a preparer working from the books can miss the gain in that year's payment. The corporation then underreports income and hears from the IRS. The deferred tax liability on the balance sheet is the reminder that tax is still owed.",
+          "text": "Tax due before the cash arrives can sink a sale. If a corporation owed tax on a $400,000 gain after collecting only $50,000, at 21% the $84,000 bill would be more than it had received. Spreading the gain lets the buyer's payments cover the tax.\n\nThe danger comes later. In Year 3 nothing about the old sale shows on the income statement, so a preparer working from the books can miss the gain in that year's payment. The corporation then underreports income and hears from the IRS. The deferred tax liability on the balance sheet is the reminder that tax is owed.",
           "followups": [
-            "When has the difference fully reversed?",
+            "What if the buyer pays off the note early?",
             "What does Schedule M-1 show in later years?",
             "How does the deferred tax liability shrink over time?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.installment-sale-difference.card-plain": 1,
         "reg-book-tax-differences.installment-sale-difference.card-example": 1,
-        "reg-book-tax-differences.installment-sale-difference.card-matters": 1
+        "reg-book-tax-differences.installment-sale-difference.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.advance-rent.card-matters.v1",
+          "id": "reg-book-tax-differences.advance-rent.card-matters.v2",
           "preset": "card-matters",
-          "text": "A landlord who asks for a year's rent in December pulls a year of tax forward with it. On $240,000 at 21%, that is $50,400 due for Year 1 on income the books will not show until Year 2. Collecting the same check in January would move the tax a full year.\n\nAccrual-method landlords are the ones caught out. They are used to reporting income as they earn it, so the payment sits in \"unearned rent\" and is left off the return. The IRS adds it back, with interest from the earlier year.",
+          "text": "A landlord who asks for a year's rent in December pulls a year of tax forward with it. For a corporation, $24,000 at 21% is $5,040 of tax this year on income the books will not show until next year. Collecting the same check in January would move the tax a full year.\n\nAccrual-method landlords are the ones caught out. They are used to reporting income as they earn it, so the payment sits in \"unearned rent\" and is left off the return. The IRS adds it back, with interest.",
           "followups": [
             "How are advance payments for services different?",
-            "Which trial balance account should prompt this check?",
+            "What does next year's Schedule M-1 show for this rent?",
             "Why does advance rent get no deferral?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.advance-rent.card-plain": 1,
         "reg-book-tax-differences.advance-rent.card-example": 1,
-        "reg-book-tax-differences.advance-rent.card-matters": 1
+        "reg-book-tax-differences.advance-rent.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-matters.v1",
+          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-matters.v2",
           "preset": "card-matters",
-          "text": "Taxing price changes would make a company sell stock to pay tax on gains it has not collected, and give the money back if prices fell. Waiting for the sale avoids that.\n\nThe trap is Year 2. The income statement shows a $5,000 *loss*, so a preparer working from the books may report a loss, or nothing, when the corporation has a $10,000 taxable gain. The broker reports the sale to the IRS, so the mismatch surfaces, and the corporation owes tax and interest. Keeping a record of each stock's original cost, beside its book value, is what prevents it.",
+          "text": "Taxing price changes would make a company sell stock to pay tax on gains it has not collected, and give the money back if prices fell. Waiting for the sale avoids that.\n\nThe trap is Year 2. The income statement shows a $5,000 *loss*, so a preparer working from the books may report a loss, or nothing, when the corporation has a $10,000 taxable gain. An examiner who checks the sale against the purchase record finds the gap, and the corporation owes tax and interest. Keeping each stock's original cost beside its book value prevents it.",
           "followups": [
             "Where is the original cost usually tracked?",
             "How would an unrealized loss be adjusted?",
             "Do available-for-sale debt securities work the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.unrealized-gain-reversal.card-plain": 1,
         "reg-book-tax-differences.unrealized-gain-reversal.card-steps": 1,
-        "reg-book-tax-differences.unrealized-gain-reversal.card-matters": 1
+        "reg-book-tax-differences.unrealized-gain-reversal.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.equity-method-adjustment.card-matters.v1",
+          "id": "reg-book-tax-differences.equity-method-adjustment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Left unadjusted, Grizzly would pay tax on $100,000 it never received. At 21% that is $21,000 of tax against $20,000 of cash, more than the investment paid out. The subtraction keeps tax tied to money Grizzly can actually use.\n\nMissing the other half is just as easy, because the dividend shows up only in the investment account, not in revenue. An IRS match against Polar's dividend reporting catches it, and Grizzly owes tax and interest. The undistributed share keeps building a deferred tax liability, which tells investors that a sale of the stock will bring a tax bill.",
+          "text": "Left unadjusted, Grizzly would pay tax on $100,000 of earnings when it received only $20,000 of cash. At 21% the tax is $21,000, more than the investment paid out. The subtraction keeps tax tied to money Grizzly can actually use.\n\nMissing the other half is just as easy, because the dividend shows up only in the investment account, not in revenue. An examiner who reads that account finds it, and Grizzly owes tax and interest. The undistributed share keeps building a deferred tax liability, which tells investors that a sale of the stock will bring a tax bill.",
           "followups": [
             "What happens to the difference when the stock is sold?",
             "Why do dividends reduce the investment on the books?",
-            "Is this difference temporary or permanent?"
+            "What if Polar had paid no dividends?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.equity-method-adjustment.card-plain": 1,
         "reg-book-tax-differences.equity-method-adjustment.card-steps": 1,
-        "reg-book-tax-differences.equity-method-adjustment.card-matters": 1
+        "reg-book-tax-differences.equity-method-adjustment.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.m-1-starting-point.card-matters.v1",
+          "id": "reg-book-tax-differences.m-1-starting-point.card-matters.v2",
           "preset": "card-matters",
           "text": "The tax expense is often the largest single adjustment, so this mistake is rarely small. A corporation with $1,000,000 of pretax income and $210,000 of tax expense that adds the tax back by habit reports $1,210,000 and overpays by $44,100. The IRS is unlikely to point out that it was paid too much.\n\nThe reverse, starting from net income and forgetting the addback, understates income by the same $210,000. That one does get noticed, with interest and possibly a penalty, and the preparer has to explain how the biggest line was missed.",
           "followups": [
             "How can I tell which figure a trial balance gives?",
             "Why is federal income tax never deductible?",
-            "How much would each error change the tax?"
+            "Is state income tax added back too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.m-1-starting-point.card-plain": 1,
         "reg-book-tax-differences.m-1-starting-point.card-example": 1,
-        "reg-book-tax-differences.m-1-starting-point.card-matters": 1
+        "reg-book-tax-differences.m-1-starting-point.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.interest-expense-review.card-matters.v1",
+          "id": "reg-book-tax-differences.interest-expense-review.card-matters.v2",
           "preset": "card-matters",
           "text": "Treat both parts alike and one of two things goes wrong. If everything is called permanent, the company forgets that it holds a carryforward. On $500,000 of disallowed interest, that throws away $105,000 of future tax savings at 21%. If everything is called temporary, it carries forward interest on its bond loan and later deducts what the law forbids.\n\nHeavily indebted companies feel it most. They can owe tax in a year when, after paying the bank, they made little or nothing, and a lender who models cash flow without the limit will overestimate what is left for loan payments.",
           "followups": [
-            "Does the carryforward ever expire?",
+            "What does Schedule M-1 show when the carryforward is used?",
             "How do I find which loan bought the bonds?",
             "Which of the two parts creates deferred tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.interest-expense-review.card-plain": 1,
         "reg-book-tax-differences.interest-expense-review.card-example": 1,
-        "reg-book-tax-differences.interest-expense-review.card-matters": 1
+        "reg-book-tax-differences.interest-expense-review.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-book-tax-differences.state-income-tax.card-matters.v1",
+          "id": "reg-book-tax-differences.state-income-tax.card-matters.v2",
           "preset": "card-matters",
           "text": "Many ledgers have one account called \"income tax expense.\" Adding back the whole balance is an easy habit, and it makes the corporation pay federal tax on money it already sent to the state. With $200,000 of state tax, the overpayment is $42,000 at 21%, and no one will volunteer to refund it.\n\nThe deduction matters in decisions too. A state rate of 8% really costs a profitable corporation about 6.32%, because the federal return absorbs the rest: 8% × 79% = 6.32%. A company comparing two states should use the after-federal figure.",
           "followups": [
             "How do I split a combined tax account?",
             "What other expenses are the same on both sides?",
-            "Why is federal income tax a permanent difference?"
+            "What if a question starts with income before tax?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-book-tax-differences.state-income-tax.card-plain": 1,
         "reg-book-tax-differences.state-income-tax.card-example": 1,
-        "reg-book-tax-differences.state-income-tax.card-matters": 1
+        "reg-book-tax-differences.state-income-tax.card-matters": 2
       }
     }
   ]

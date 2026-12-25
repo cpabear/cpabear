@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-limited-partnership.rental-allowance-limited-partner.card-matters.v1",
+          "id": "reg-limited-partnership.rental-allowance-limited-partner.card-matters.v2",
           "preset": "card-matters",
           "text": "Two people can put the same money into the same building and get different tax results because of one word in the agreement. With a $20,000 loss in a 22% bracket, a qualifying owner saves $4,400 this year. A limited partner saves nothing until there is passive income or a sale.\n\nInvestors are sometimes sold rental partnerships with talk of deductions against their salary. For a limited partner, that promise is false at any income level. A preparer who applies the allowance out of habit, because the K-1 says \"rental,\" has given the client a refund to return.",
           "followups": [
-            "What can the suspended loss offset later?",
-            "When would the suspended loss be released?",
+            "What is portfolio income, and can it absorb this loss?",
+            "When does the allowance phase out for other owners?",
             "Is rental income passive for a limited partner?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-limited-partnership.rental-allowance-limited-partner.card-plain": 1,
         "reg-limited-partnership.rental-allowance-limited-partner.card-example": 1,
-        "reg-limited-partnership.rental-allowance-limited-partner.card-matters": 1
+        "reg-limited-partnership.rental-allowance-limited-partner.card-matters": 2
       }
     },
     {

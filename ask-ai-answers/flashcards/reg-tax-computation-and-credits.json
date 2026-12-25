@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-tax-computation-and-credits.credit-order-computation.card-matters.v1",
+          "id": "reg-tax-computation-and-credits.credit-order-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "The order helps the taxpayer. If the $800 of refundable credits were used first, they would cut the tax to $700, the nonrefundable credits would finish it off, and there would be no refund at all. Using the credits that can't be paid out first saves the ones that can.\n\nIt also shows where money is slipping away. This family wastes $500 of credit because its tax is too low. If part of it came from an expense whose timing they control, such as a tuition payment, making it in a year with more tax would turn the waste into savings.",
           "followups": [
-            "Which nonrefundable credits are lost if unused?",
+            "Which credits are partly refundable?",
             "Which nonrefundable credits have a carryforward?",
             "Are advance premium credits handled the same way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-computation-and-credits.credit-order-computation.card-plain": 1,
         "reg-tax-computation-and-credits.credit-order-computation.card-steps": 1,
-        "reg-tax-computation-and-credits.credit-order-computation.card-matters": 1
+        "reg-tax-computation-and-credits.credit-order-computation.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-matters.v1",
+          "id": "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-matters.v2",
           "preset": "card-matters",
           "text": "For parents above the line, extra income costs more than the bracket says. Every $1,000 takes $50 of credit, so the true rate is 5 points higher than the one in the table. With one child and a $2,200 credit, it is all gone once MAGI passes $243,000.\n\nThe $200,000 line is written into the statute and does not rise with inflation, so raises push more families over it each year. A parent whose paycheck still assumes the full credit has too little withheld, and finds out in April. A year-end bonus is a common cause.",
           "followups": [
             "What counts in MAGI for this credit?",
             "Does the $500 credit phase out too?",
-            "Why do some thresholds never change?"
+            "How much of the child tax credit is refundable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-plain": 1,
         "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-steps": 1,
-        "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-matters": 1
+        "reg-tax-computation-and-credits.child-tax-credit-phase-out.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-tax-computation-and-credits.credit-for-other-dependents.card-matters.v1",
+          "id": "reg-tax-computation-and-credits.credit-for-other-dependents.card-matters.v2",
           "preset": "card-matters",
           "text": "A birthday can raise a family's tax by $1,700. In the year a child turns 17, a $2,200 credit becomes $500, and nothing about the family's income or costs has changed. Parents who never updated their withholding find the shortfall when they file.\n\nPeople also miss the $500 itself. Someone who supports an elderly parent may never think of a \"child\" credit and leave it unclaimed every year. The opposite mistake, claiming the larger credit for a 17-year-old, brings a notice asking for the $1,700 back with interest.",
           "followups": [
             "When does the child tax credit phase out?",
             "Is a college student eligible for the $500 credit?",
-            "Can the $500 credit ever be refunded?"
+            "Which relatives can qualify for the $500 credit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-computation-and-credits.credit-for-other-dependents.card-plain": 1,
         "reg-tax-computation-and-credits.credit-for-other-dependents.card-example": 1,
-        "reg-tax-computation-and-credits.credit-for-other-dependents.card-matters": 1
+        "reg-tax-computation-and-credits.credit-for-other-dependents.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-matters.v1",
+          "id": "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-matters.v2",
           "preset": "card-matters",
           "text": "Working parents of young children may spend thousands of dollars before they earn the first one. At a 35% rate, $3,000 of day care returns $1,050, which can decide whether a second job is worth taking.\n\nTwo groups tend to get it wrong. Some claim everything they paid a sitter, evenings and weekends included, and have to repay part of the credit when asked for records. Others never claim at all, because they think it is only for children. Someone who pays for care of a disabled spouse in order to keep a job qualifies, and may be missing it every year.",
           "followups": [
-            "Is this credit refundable?",
+            "What are the dollar limits on expenses?",
             "Must both spouses work to claim it?",
             "What does the credit rate depend on?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-plain": 1,
         "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-example": 1,
-        "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-matters": 1
+        "reg-tax-computation-and-credits.care-credit-qualifying-individual.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-tax-computation-and-credits.student-spouse-deemed-income.card-matters.v1",
+          "id": "reg-tax-computation-and-credits.student-spouse-deemed-income.card-matters.v2",
           "preset": "card-matters",
           "text": "For a family living on one income while the other parent retrains, this rule is the whole credit. Without it, the student's $0 of earnings would limit the expenses to $0. With it, two children in day care can bring $1,750 at a 35% rate.\n\nEnrollment details decide the result. A spouse who studies full time for only four months does not count as a student, and one who drops to part time gets nothing for those months. Preparers who see no W-2 for one spouse often skip the credit without asking what that spouse did all year, and the client loses it.",
           "followups": [
             "Do the deemed amounts rise with inflation?",
-            "What if the spouse is disabled rather than a student?",
+            "Which care expenses would qualify for this family?",
             "How do the three expense limits fit together?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-tax-computation-and-credits.student-spouse-deemed-income.card-plain": 1,
         "reg-tax-computation-and-credits.student-spouse-deemed-income.card-steps": 1,
-        "reg-tax-computation-and-credits.student-spouse-deemed-income.card-matters": 1
+        "reg-tax-computation-and-credits.student-spouse-deemed-income.card-matters": 2
       }
     },
     {

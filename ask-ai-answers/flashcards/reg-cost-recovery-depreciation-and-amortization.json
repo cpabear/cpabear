@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.macrs-methods.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.macrs-methods.card-matters.v2",
           "preset": "card-matters",
-          "text": "The total deducted is the same under every method. What changes is when, and a deduction today is worth more to a business than the same one ten years on. A company that puts new computers on straight-line leaves cash with the government early in the asset's life, just when it is paying for the purchase.\n\nThe qualified improvement trap runs the other way. On $300,000 of interior work with no bonus, 150% declining balance gives $15,000 in the first year, while the correct straight-line amount is $10,000. Every later year is then wrong as well, and the owner has a schedule that must be rebuilt.",
+          "text": "The total deducted is the same under every method. What changes is when, and a deduction today is worth more to a business than the same one ten years on. A company that puts new computers on straight-line leaves cash with the government early in the asset's life, just when it is paying for the purchase.\n\nThe qualified improvement trap runs the other way. On $300,000 of interior work with no bonus, 150% declining balance gives $300,000 × 10% × ½ = $15,000 for the first half year. The correct straight-line amount is $300,000 ÷ 15 × ½ = $10,000. Every later year is then wrong.",
           "followups": [
             "What counts as qualified improvement property?",
             "Can a taxpayer choose straight-line for equipment?",
             "Which convention goes with each method?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.macrs-methods.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.macrs-methods.card-example": 1,
-        "reg-cost-recovery-depreciation-and-amortization.macrs-methods.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.macrs-methods.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Tax software gets this right, but people check it, override it, or build schedules in a spreadsheet, and mixing the two routes is easy there. Using $12,800 in place of $16,000 gives up $3,200 of deductions for the year, which is $672 of tax at 21%.\n\nThe error does not correct itself, since each later year starts from a wrong number. It also spoils the figure for a sale: gain is measured from cost less the depreciation the asset was entitled to. An owner who took too little can end up taxed on a gain that is larger than the deductions they actually got.",
+          "text": "Tax software gets this right, but people also build schedules in spreadsheets, and mixing the two routes is easy there. Putting the 32% table rate on the $40,000 left gives $12,800. That gives up $3,200 of deductions for the year, or $672 of tax at 21%.\n\nThe error does not correct itself, since each later year starts from a wrong number. It also spoils the figure for a sale: gain is measured from cost less the depreciation the asset was entitled to. An owner who took too little can end up taxed on a gain that is larger than the deductions they actually got.",
           "followups": [
-            "Which basis does the table rate apply to?",
+            "Why do the two routes give the same answer?",
             "What happens to depreciation in the year of sale?",
             "When does the switch to straight-line begin?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-steps": 1,
-        "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.table-rate-basis.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.table-rate-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "Multiplying a table rate by the shrinking basis looks careful, and it quietly loses deductions every year. The table rates add up to 100% of the starting amount only if the starting amount never moves. Run a $50,000 machine through six years the wrong way, and about $16,000 of its cost is never deducted at all.\n\nThe opposite error is forgetting to take out Section 179 or bonus depreciation first. Then the same dollars are deducted twice, once at the start and again over the schedule, until the total passes what the machine cost. The IRS disallows the excess.",
+          "text": "Multiplying a table rate by the shrinking basis looks careful, and it quietly loses deductions every year. The table rates add up to 100% of the starting amount only if the starting amount never moves. On a $50,000 machine, 32% in Year 2 gives $16,000. On the $40,000 left after Year 1, it gives only $12,800.\n\nThe opposite error is forgetting to take out Section 179 or bonus depreciation first. Then the same dollars are deducted twice, once at the start and again over the schedule, until the total passes what the machine cost. The IRS disallows the excess.",
           "followups": [
             "In what order do the first-year deductions apply?",
             "How do I spot this error on a schedule?",
             "Why do table rates fall and then level off?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.table-rate-basis.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.table-rate-basis.card-example": 1,
-        "reg-cost-recovery-depreciation-and-amortization.table-rate-basis.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.table-rate-basis.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required.card-matters.v2",
           "preset": "card-matters",
-          "text": "Nothing on an invoice says \"use ADS.\" The clue lies elsewhere: a shipping address abroad, a bond agreement, a mileage log, an election filed years ago. A preparer who works from the invoices alone will put the asset on the fast schedule.\n\nThe amounts can be large. A company that takes 100% bonus depreciation on $50,000 of furniture for a foreign office deducts $50,000 in a year when only $2,500 is allowed. It will owe tax on the other $47,500, with interest. A real property business that forgets what it gave up for its interest deduction repeats the error on every building it owns.",
+          "text": "Nothing on an invoice says \"use ADS.\" The clue lies elsewhere: a shipping address abroad, a bond agreement, a mileage log, an election filed years ago. A preparer who works from the invoices alone will use the fast schedule.\n\nSuppose a company takes 100% bonus depreciation on $50,000 of furniture for a foreign office. ADS spreads furniture over 10 years, with half a year first: $50,000 ÷ 10 × ½ = $2,500. The company owes tax on the other $47,500, with interest. A real property business that forgets what it gave up for its interest deduction repeats the error on every building it owns.",
           "followups": [
             "What makes property listed property?",
             "Which convention does ADS use for equipment?",
             "What else is ADS used to compute?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.ads-required.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.ads-required.card-example": 1,
-        "reg-cost-recovery-depreciation-and-amortization.ads-required.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.ads-required.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.half-year-convention.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.half-year-convention.card-matters.v2",
           "preset": "card-matters",
-          "text": "A small business owner who buys $28,000 of furniture in January naturally expects a full year of depreciation. The rule allows $4,000, not $8,000, so a schedule that starts at the full rate overstates the first deduction by half its amount.\n\nThe other end is easy to forget. In the year an asset is sold, only half a year is allowed, even if it was used until December 30. Taking a full year there overstates depreciation, understates basis, and so overstates the gain on the sale. Both the deduction and the gain on the return are then wrong, from one missed line in the schedule.",
+          "text": "A small business owner who buys $28,000 of furniture in January naturally expects a full year of depreciation, which for 7-year property is $28,000 × 2/7 = $8,000. The rule allows half of that, $4,000, so a schedule that starts at the full rate doubles the first deduction.\n\nThe other end is easy to forget. In the year an asset is sold, only half a year is allowed, even if it was used until December 30. Taking a full year there overstates depreciation, understates basis, and so overstates the gain on the sale.",
           "followups": [
             "Which convention do buildings use?",
             "Does bonus depreciation depend on the convention?",
             "What does placed in service mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.half-year-convention.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.half-year-convention.card-example": 1,
-        "reg-cost-recovery-depreciation-and-amortization.half-year-convention.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.half-year-convention.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-matters.v2",
           "preset": "card-matters",
-          "text": "A year-end purchase can shrink a deduction the owner already counted on. Suppose $60,000 of 5-year equipment goes into service in June and $45,000 in December, with no bonus depreciation. The half-year convention would give $105,000 × 20% = $21,000. Under mid-quarter, it is $15,000 for June and $2,250 for December, or $17,250 in all.\n\nThe test has to be run every year, on all of the year's additions together. A preparer who looks at assets one at a time never sees it, and the schedule goes on using the wrong rates until the last of those assets is fully depreciated.",
+          "text": "A year-end purchase can shrink a deduction the owner already counted on. Suppose $60,000 of 5-year equipment goes into service in June and $45,000 in December, with no bonus depreciation. The half-year convention would give $105,000 × 20% = $21,000. Under mid-quarter, June gets $60,000 × 25% = $15,000 and December $45,000 × 5% = $2,250, or $17,250 in all.\n\nThe test has to be run every year, on all of the year's additions together. A preparer who looks at assets one at a time never sees it, and the schedule goes on using the wrong rates.",
           "followups": [
             "How does Section 179 affect the 40% test?",
-            "What rate applies to fourth-quarter 5-year property?",
+            "What if the December purchase had been $30,000?",
             "Does the convention stay with the asset in later years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-example": 1,
-        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.qualified-production-property.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.qualified-production-property.card-matters.v2",
           "preset": "card-matters",
           "text": "On a $4,000,000 production floor, the choice is between deducting it all in the first year and about $102,564 a year for 39 years. A manufacturer that does not know it must elect the allowance ends up on the slow schedule by default.\n\nThe benefit has a price that lasts. If the use changes within 10 years, a large amount of income arrives with no cash behind it. On a sale, the deduction comes back as ordinary income, where a normal building's straight-line depreciation is taxed more gently. An owner who may sell or switch uses soon should count that cost before electing.",
           "followups": [
             "How are the offices in the plant depreciated?",
             "How is gain on a regular building taxed?",
-            "Does refining count as production here?"
+            "When must construction begin and end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.qualified-production-property.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.qualified-production-property.card-example": 1,
-        "reg-cost-recovery-depreciation-and-amortization.qualified-production-property.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.qualified-production-property.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-matters.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-matters.v2",
           "preset": "card-matters",
           "text": "The covenant is where buyers go wrong. A $36,000 three-year covenant looks like a $12,000-a-year deduction. The rule allows $2,400. A buyer who uses three years overstates deductions by $9,600 a year and will pay it back with interest.\n\nNor can the buyer write off the rest when the three years are up. As long as they keep other intangibles from the same purchase, such as the goodwill, the loss is not deductible and moves into the basis of those. Buyers who learn this only after signing have usually agreed to a price that assumed faster deductions.",
           "followups": [
             "How is the price allocated to goodwill?",
-            "When does amortization start?",
-            "Are patents I develop myself treated differently?"
+            "What is the first-year deduction if bought in July?",
+            "Can off-the-shelf software be deducted at once?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-example": 2,
-        "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-matters": 1
+        "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-matters": 2
       }
     },
     {

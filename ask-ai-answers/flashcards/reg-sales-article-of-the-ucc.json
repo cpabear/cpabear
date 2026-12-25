@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.merchant-firm-offer.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.merchant-firm-offer.card-matters.v2",
           "preset": "card-matters",
           "text": "A builder pricing a job needs to know that the supplier's quote will still be there when the job is won. If suppliers could withdraw at will, the builder would bid on one price and pay another, and the difference would come out of the builder's profit.\n\nThe risk moves to the merchant. A salesperson who signs \"good for 90 days\" has given away the chance to raise the price if costs jump next week. Sellers who want to stay flexible should quote without promising to hold, and buyers should look for those words before relying on a quote.",
           "followups": [
-            "What if no time period is stated?",
+            "When does the revocation of an offer take effect?",
             "How do common law option contracts work?",
             "Can a buyer make a firm offer too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.merchant-firm-offer.card-plain": 1,
         "reg-sales-article-of-the-ucc.merchant-firm-offer.card-example": 1,
-        "reg-sales-article-of-the-ucc.merchant-firm-offer.card-matters": 1
+        "reg-sales-article-of-the-ucc.merchant-firm-offer.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-matters.v2",
           "preset": "card-matters",
           "text": "A typing mistake can cost real money. Here the seller loses the protection of a contract on 200 units, or $2,000 of sales at the agreed price. If the market has fallen, the buyer has every reason to take only 400 and buy the rest more cheaply elsewhere.\n\nIt can hurt a buyer just as much in a rising market, when the seller will honor only the written number. The habit worth having is to read the quantity before anything else when a confirmation arrives, and to correct it at once in writing. A missing price can be proved later, but a low number cannot be raised.",
           "followups": [
-            "Which terms may be missing from the writing?",
+            "Whose signature does the writing need?",
             "How does the UCC set a price that was never agreed?",
             "Does an unsigned order form count as a writing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-plain": 1,
         "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-example": 1,
-        "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-matters": 1
+        "reg-sales-article-of-the-ucc.quantity-in-the-writing.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.entrusting.card-matters.v1",
+          "id": "reg-sales-article-of-the-ucc.entrusting.card-matters.v2",
           "preset": "card-matters",
           "text": "Shopping would be nerve-racking if anyone could turn up later and claim what you bought. This rule lets people buy from a dealer's stock without investigating the history of every item.\n\nThe cost falls on owners. Leaving jewelry, a guitar, or a painting with a shop that also sells them means trusting its honesty, its record keeping, and its solvency. If the shop sells the item and goes under, the owner has a claim that may never be paid and no right to the thing itself. Choosing a repair-only shop, or one with good insurance, is worth a thought when the item cannot be replaced.",
           "followups": [
             "Does it matter why the goods were left with the merchant?",
-            "Can the owner recover from the customer?",
+            "Who counts as a buyer in the ordinary course?",
             "Does the rule cover a gift from the dealer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.entrusting.card-plain": 2,
         "reg-sales-article-of-the-ucc.entrusting.card-example": 1,
-        "reg-sales-article-of-the-ucc.entrusting.card-matters": 1
+        "reg-sales-article-of-the-ucc.entrusting.card-matters": 2
       }
     },
     {

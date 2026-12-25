@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters.v1",
+          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters.v2",
           "preset": "card-matters",
-          "text": "The software complained about the self-employment schedule, but the bigger hole is in income. At a 24% rate, the missing $60,000 is $14,400 of income tax, and about $8,478 of self-employment tax goes with it. A preparer who changes one number to quiet the message leaves the larger part unpaid.\n\nThe IRS has the K-1, with each box reported separately, so the partner should expect a bill with interest, and perhaps a penalty for a large understatement. Comparing box 14 with what the return reports is a quick check that catches it before filing.",
+          "text": "Tax software may flag only Schedule SE, which falls short of the K-1, but the bigger hole is in income. At a 24% rate, the missing $60,000 is $14,400 of income tax, and about $8,478 of self-employment tax goes with it. A preparer who corrects only Schedule SE leaves the larger part unpaid.\n\nThe IRS has the K-1, with each box reported separately, so the partner should expect a bill with interest, and perhaps a penalty for a large understatement. Comparing the K-1's self-employment earnings (box 14) with the return catches it before filing.",
           "followups": [
-            "Why did the software flag only Schedule SE?",
+            "Why would software flag only Schedule SE?",
             "What other K-1 items are often missed?",
             "Which later deductions change when AGI rises?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.guaranteed-payments-left-out.card-plain": 1,
         "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps": 1,
-        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters": 1
+        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-reviewing-form-1040.agi-change-ripple.card-matters.v1",
+          "id": "reg-reviewing-form-1040.agi-change-ripple.card-matters.v2",
           "preset": "card-matters",
-          "text": "Telling a client that \"we found $20,000 more income, so that's $4,800 at 24%\" gives them the wrong number. With $10,000 of medical bills, the higher floor alone takes away another $1,500 of deductions and adds $360 of tax.\n\nA reviewer who fixes income but leaves the old deductions in place files a return that contradicts itself, and the client pays the difference later with interest. The change can go further: once these deductions shrink, the standard deduction may be the larger one, so that comparison has to be made again as well.",
+          "text": "Telling a client that \"we found $20,000 more income, so that's $4,800 at 24%\" gives them the wrong number. With $30,000 of medical bills, the higher floor alone takes away another $1,500 of deductions and adds $360 of tax.\n\nA reviewer who fixes income but leaves the old deductions in place files a return that contradicts itself, and the client pays the difference later with interest. The change can go further: once these deductions shrink, the standard deduction may be the larger one, so that comparison has to be made again as well.",
           "followups": [
             "Why should AGI be reviewed first?",
             "How does the SALT cap react to higher AGI?",
             "Does the 0.5% floor apply to non-itemizers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-form-1040.agi-change-ripple.card-plain": 1,
         "reg-reviewing-form-1040.agi-change-ripple.card-example": 1,
-        "reg-reviewing-form-1040.agi-change-ripple.card-matters": 1
+        "reg-reviewing-form-1040.agi-change-ripple.card-matters": 2
       }
     },
     {

@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-matters.v1",
+          "id": "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-matters.v2",
           "preset": "card-matters",
-          "text": "A failed tie-out usually means a deduction was taken twice or not at all. If $45,000 of factory depreciation is in cost of goods sold and the full $120,000 is also on the depreciation line, the company has deducted $45,000 twice. At 21%, that is $9,450 of tax it will have to pay back.\n\nThe check has a limit, too. It shows that a number traveled correctly, not that it was right to begin with. A schedule that depreciates land will tie perfectly from start to finish. So this is the last step of the review, after each asset has been checked against its source.",
+          "text": "A failed tie-out usually means a deduction was taken twice or not at all. If all $120,000 on Form 4562 is on the depreciation line and $45,000 is also in cost of goods sold, the company has deducted $45,000 twice. At 21%, that is $9,450 of tax it will have to pay back.\n\nThe check has a limit, too. It shows that a number traveled correctly, not that it was right to begin with. A schedule that depreciates land will tie perfectly from start to finish. So this is the last step of the review, after each asset has been checked against its source.",
           "followups": [
             "Which errors will a tie-out never catch?",
             "Do software validation checks perform this test?",
             "What should be reviewed before the totals?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-plain": 1,
         "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-example": 1,
-        "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-matters": 1
+        "reg-how-to-review-a-depreciation-schedule.form-4562-tie-out.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters.v1",
+          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters.v2",
           "preset": "card-matters",
-          "text": "With 100% bonus depreciation, the lot is deducted in full and the shut door goes unnoticed. It matters when bonus is reduced or turned down. Suppose a company elects out for its 15-year property, planning to expense a $300,000 parking lot under Section 179. That plan fails, and the first-year deduction under the half-year convention is 5%, or $15,000.\n\nIt also matters to a reviewer. Software will often accept a Section 179 amount typed next to a paving project. If it goes through, the owner has claimed a deduction from the wrong provision, and it can be disallowed even though bonus would have allowed it.",
+          "text": "With 100% bonus depreciation, the lot is deducted in full, and losing Section 179 costs nothing. It matters when bonus is reduced or turned down. Suppose a company elects out for its 15-year property, planning to expense a $300,000 parking lot under Section 179. That plan fails, and the first-year deduction under the half-year convention is 5%, or $15,000.\n\nIt also matters to a reviewer. Software will often accept a Section 179 amount typed next to a paving project. If it goes through, the owner has claimed a deduction from the wrong provision, and it can be disallowed even though bonus would have allowed it.",
           "followups": [
             "Can the election out of bonus be revoked?",
             "How do I tell land from a land improvement?",
             "What does Section 179 cover on a building?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-plain": 1,
         "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example": 1,
-        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters": 1
+        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters": 2
       }
     },
     {

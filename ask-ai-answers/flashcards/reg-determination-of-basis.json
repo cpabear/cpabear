@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-matters.v1",
+          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides when the owner gets the deduction. Expense a $50,000 roof and this year's income is understated by $50,000. When the IRS moves the cost into basis, the owner owes the tax now, plus interest, and gets the deduction back slowly.\n\nCapitalizing too much hurts as well. An owner who adds a $4,000 paint job to the building's basis waits decades for a deduction that was available at once. The line is worth checking on every large invoice, since one contractor's bill can hold both kinds of work, and the bill's wording is often the only record of what was done.",
+          "text": "The label decides when the owner gets the deduction. Expense a $50,000 roof and this year's income is understated by almost $50,000. When the IRS moves the cost into basis, the owner owes the tax now, plus interest, and gets the deduction back slowly.\n\nCapitalizing too much hurts as well. An owner who adds a $4,000 paint job to the building's basis waits decades for a deduction that was available at once. The line is worth checking on large invoices, since one contractor's bill can hold both kinds of work, and the bill's wording is often the only record of what was done.",
           "followups": [
             "What is the de minimis safe harbor?",
             "How are materials and supplies treated?",
             "Does capitalizing a cost lower gain when I sell?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-determination-of-basis.capitalize-or-expense-calls.card-plain": 2,
         "reg-determination-of-basis.capitalize-or-expense-calls.card-example": 1,
-        "reg-determination-of-basis.capitalize-or-expense-calls.card-matters": 1
+        "reg-determination-of-basis.capitalize-or-expense-calls.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-determination-of-basis.transfer-between-spouses.card-matters.v1",
+          "id": "reg-determination-of-basis.transfer-between-spouses.card-matters.v2",
           "preset": "card-matters",
           "text": "The rule bites hardest in a divorce, where it applies too. Suppose one former spouse takes $100,000 of cash and the other takes stock worth $100,000 with a $20,000 basis. The split looks even, but the one with the stock will be taxed on an $80,000 gain when they sell it. At 15%, that is $12,000 the settlement never mentioned.\n\nBuilt-in losses move the same way. A spouse who takes loss property and uses its value at the transfer as basis gives up a deduction that is theirs. Either way, the basis has to come across with the property, on paper, while both people are still speaking.",
           "followups": [
             "How does the ordinary gift rule treat built-in losses?",
-            "Is gain recognized on property transferred in a divorce?",
+            "Does the spouse's holding period carry over too?",
             "What basis applies when one spouse dies?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-determination-of-basis.transfer-between-spouses.card-plain": 1,
         "reg-determination-of-basis.transfer-between-spouses.card-steps": 1,
-        "reg-determination-of-basis.transfer-between-spouses.card-matters": 1
+        "reg-determination-of-basis.transfer-between-spouses.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-determination-of-basis.income-in-respect-of-a-decedent.card-matters.v1",
+          "id": "reg-determination-of-basis.income-in-respect-of-a-decedent.card-matters.v2",
           "preset": "card-matters",
           "text": "Two inheritances of the same size can be worth quite different amounts. A $100,000 stock portfolio can be sold right after death with little or no income tax. A $100,000 traditional IRA is taxed as it comes out: at 24%, that takes $24,000.\n\nHeirs who assume that everything inherited is tax-free may withdraw the balance, spend it, and meet the bill the next spring. Families dividing an estate \"equally\" can shortchange whoever gets the IRA. And an heir who does report the income may miss the relief that goes with it: if the item also bore estate tax, the tax attributable to it can be deducted.",
           "followups": [
             "Why is the heir's basis often zero?",
-            "Does a capital gain stay a capital gain?",
+            "Is an inherited installment note treated the same way?",
             "Which inherited assets do get market value basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-determination-of-basis.income-in-respect-of-a-decedent.card-plain": 1,
         "reg-determination-of-basis.income-in-respect-of-a-decedent.card-example": 1,
-        "reg-determination-of-basis.income-in-respect-of-a-decedent.card-matters": 1
+        "reg-determination-of-basis.income-in-respect-of-a-decedent.card-matters": 2
       }
     },
     {

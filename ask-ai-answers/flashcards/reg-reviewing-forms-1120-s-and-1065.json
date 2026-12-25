@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters.v1",
+          "id": "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters.v2",
           "preset": "card-matters",
           "text": "A partner who dislikes the partnership's choice has to speak up before its return is filed. Afterward, recomputing depreciation on their own return simply makes it disagree with the K-1, which invites an IRS notice and a correction.\n\nPartners often want different things. One in a high bracket wants the write-off now, while one with no income wants it later. The election is made once, so somebody loses out, and a good CPA raises it at the planning meeting. For the foreign tax, no such meeting is needed, but a partner who never makes the choice may leave a credit unused.",
           "followups": [
-            "Can a partner use a different depreciation method?",
-            "Does opting out of bonus bind every partner?",
+            "How are foreign taxes shown on the K-1?",
+            "Which limits apply on each partner's own return?",
             "Which limits does the partnership apply itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-plain": 1,
         "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-example": 1,
-        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters": 1
+        "reg-reviewing-forms-1120-s-and-1065.owner-level-election.card-matters": 2
       }
     },
     {

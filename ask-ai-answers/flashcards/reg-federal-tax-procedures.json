@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-federal-tax-procedures.math-error-notice.card-matters.v1",
+          "id": "reg-federal-tax-procedures.math-error-notice.card-matters.v2",
           "preset": "card-matters",
           "text": "Many people see a corrected figure on government paper and assume that the computer must be right. Some pay tax they do not owe. Others set the letter aside, and lose the chance to argue before paying.\n\nBecause this shortcut skips the usual warning letter, the 60 days are the taxpayer's main protection. A recent law recognizes the problem: notices sent after November 25, 2026, must explain the error in plain language and state the deadline for asking the IRS to undo it.",
           "followups": [
-            "What happens after the IRS abates the assessment?",
+            "What are the normal deficiency procedures?",
             "Which deductions can now trigger these notices?",
             "How do refund claims work after paying?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-federal-tax-procedures.math-error-notice.card-plain": 1,
         "reg-federal-tax-procedures.math-error-notice.card-example": 1,
-        "reg-federal-tax-procedures.math-error-notice.card-matters": 1
+        "reg-federal-tax-procedures.math-error-notice.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-matters.v1",
+          "id": "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-matters.v2",
           "preset": "card-matters",
           "text": "The expensive mistake is to treat the second letter like the first: calling the examiner, sending more documents, asking for another meeting, all while the 90 days run out. A friendly conversation does not stop the clock, and the IRS has no power to extend it.\n\nOn day 91 the taxpayer has lost the one court that needs no payment first. Someone disputing $25,000 must now pay $25,000 before any judge will listen.",
           "followups": [
             "Which courts are left after day 90?",
-            "What if the notice is addressed abroad?",
+            "Can a taxpayer skip the Appeals conference?",
             "What is the IRS allowed to do after 90 days?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-plain": 1,
         "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-example": 1,
-        "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-matters": 1
+        "reg-federal-tax-procedures.thirty-day-vs-ninety-day-letter.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-federal-tax-procedures.choosing-trial-court.card-matters.v1",
+          "id": "reg-federal-tax-procedures.choosing-trial-court.card-matters.v2",
           "preset": "card-matters",
-          "text": "The same facts can win in one court and lose in another, and the choice is made at the start. A taxpayer who files in the Tax Court out of habit may discover that their circuit's earlier decisions, which the Tax Court follows, go against them, while the Federal Circuit's would have helped.\n\nCash matters as well. Holding on to the money in the Tax Court feels cheaper, but interest keeps building on any tax that turns out to be owed. Paying first stops it.",
+          "text": "The same facts can win in one court and lose in another, and the choice is made at the start. A taxpayer who files in the Tax Court out of habit may discover that their circuit's earlier decisions, which the Tax Court follows, go against them. The Court of Federal Claims follows the Federal Circuit, whose decisions might have helped.\n\nCash matters as well. Holding on to the money in the Tax Court feels cheaper, but interest keeps building on any tax that turns out to be owed. Paying first stops it.",
           "followups": [
-            "Whose law does the Tax Court follow?",
+            "Where do appeals from the district courts go?",
             "When does interest on an underpayment start?",
             "How does the small tax case procedure work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-federal-tax-procedures.choosing-trial-court.card-plain": 1,
         "reg-federal-tax-procedures.choosing-trial-court.card-example": 1,
-        "reg-federal-tax-procedures.choosing-trial-court.card-matters": 1
+        "reg-federal-tax-procedures.choosing-trial-court.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-federal-tax-procedures.refund-claim-period.card-matters.v1",
+          "id": "reg-federal-tax-procedures.refund-claim-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "After the deadline, the government keeps money that it agrees it was not owed. A family that discovers a missed $4,000 credit four years after filing usually gets nothing, and no good reason for the delay will help.\n\nThe longer period for bad debts and worthless stock exists because it is hard to say in which year a share truly became worthless. An investor may learn only later that they claimed the loss in the wrong year. Seven years gives them a fair chance to go back to the right one.",
+          "text": "After the deadline, the government keeps money that it agrees it was not owed. A family that discovers a missed $4,000 credit four years after filing usually gets nothing, and a good reason for the delay rarely helps.\n\nThe longer period for bad debts and worthless stock exists because it is hard to say in which year a share truly became worthless. An investor may learn only later that they claimed the loss in the wrong year. Seven years gives them a fair chance to go back to the right one.",
           "followups": [
             "How does this compare with the IRS's assessment period?",
             "Does the IRS pay interest on late refunds?",
             "Which courts hear refund suits?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-federal-tax-procedures.refund-claim-period.card-plain": 1,
         "reg-federal-tax-procedures.refund-claim-period.card-example": 1,
-        "reg-federal-tax-procedures.refund-claim-period.card-matters": 1
+        "reg-federal-tax-procedures.refund-claim-period.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-federal-tax-procedures.corporate-understatement-threshold.card-matters.v1",
+          "id": "reg-federal-tax-procedures.corporate-understatement-threshold.card-matters.v2",
           "preset": "card-matters",
           "text": "Using the individual's rule for a corporation gives the wrong answer in both directions. For a corporation with $60,000 of correct tax and an $8,000 understatement, the individual's line would be $6,000. The corporation might accept a penalty of 20% × $8,000 = $1,600 that it does not owe on this ground.\n\nFor a very large company, forgetting the $10 million cap hides a real exposure. A $12 million understatement can bring a $2.4 million penalty, and shareholders bear it, because the company thought it was safe under 10%.",
           "followups": [
-            "What is the individual threshold with a QBI deduction?",
+            "How can a corporation shrink an understatement?",
             "What other grounds bring the 20% penalty?",
             "Can a corporation claim reasonable cause?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-federal-tax-procedures.corporate-understatement-threshold.card-plain": 1,
         "reg-federal-tax-procedures.corporate-understatement-threshold.card-example": 1,
-        "reg-federal-tax-procedures.corporate-understatement-threshold.card-matters": 1
+        "reg-federal-tax-procedures.corporate-understatement-threshold.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-federal-tax-procedures.interest-on-underpayment.card-matters.v1",
+          "id": "reg-federal-tax-procedures.interest-on-underpayment.card-matters.v2",
           "preset": "card-matters",
           "text": "Disputes can last for years, and interest runs the whole time. At an assumed 7%, owing $50,000 costs about $3,500 in the first year alone, and it compounds daily. A taxpayer who fights for four years and loses may find that the interest hurts more than the penalty did.\n\nUnlike a penalty, it cannot be argued away with a good story. The only sure way to stop it is to pay the tax. People who rely on an extension as if it were a loan without interest learn this from the bill.",
           "followups": [
             "Which court lets me argue before paying?",
             "Is any penalty owed when I file on extension?",
-            "When can the IRS forgive interest?"
+            "How is the interest rate set?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-federal-tax-procedures.interest-on-underpayment.card-plain": 1,
         "reg-federal-tax-procedures.interest-on-underpayment.card-example": 1,
-        "reg-federal-tax-procedures.interest-on-underpayment.card-matters": 1
+        "reg-federal-tax-procedures.interest-on-underpayment.card-matters": 2
       }
     },
     {

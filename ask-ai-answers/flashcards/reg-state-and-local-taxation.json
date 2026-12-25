@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-state-and-local-taxation.gain-on-factory-sale.card-matters.v1",
+          "id": "reg-state-and-local-taxation.gain-on-factory-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "The natural mistake is to give the whole gain to the state where the property stands. On a $400,000 gain with a 20% apportionment percentage, that state would tax $320,000 too much, and every other state would be short.\n\nThe other states can still assess their shares, while the time to claim a refund from the first state may have run out. The company then pays twice on part of the gain. A sale of this size happens once in many years, so there is seldom an earlier return to copy, and the question has to be asked while the deal is being planned.",
           "followups": [
             "How do states share an apportioned gain?",
             "What evidence shows how a property was used?",
-            "Which test makes a factory gain business income?"
+            "How does the transactional test differ from the functional test?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-state-and-local-taxation.gain-on-factory-sale.card-plain": 1,
         "reg-state-and-local-taxation.gain-on-factory-sale.card-example": 1,
-        "reg-state-and-local-taxation.gain-on-factory-sale.card-matters": 1
+        "reg-state-and-local-taxation.gain-on-factory-sale.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-state-and-local-taxation.throwback-rule.card-matters.v1",
+          "id": "reg-state-and-local-taxation.throwback-rule.card-matters.v2",
           "preset": "card-matters",
           "text": "A company may be pleased to learn that Public Law 86-272 keeps it out of another state's tax. In a throwback state, the pleasure is short: the same sales come home and are taxed there, sometimes at a higher rate.\n\nIt changes business decisions. Where a warehouse stands decides which state can claim the thrown-back sales, so shipping from a state without the rule can leave them untaxed anywhere. And opening an office in the customer's state is not all cost, since the company becomes taxable there and those sales stop coming back.",
           "followups": [
-            "How does Public Law 86-272 lead to throwback?",
+            "Does throwback change the sales factor's denominator?",
             "Do sales of services get thrown back?",
-            "Does nexus in the customer's state end throwback?"
+            "Why do states use a throwback rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-state-and-local-taxation.throwback-rule.card-plain": 1,
         "reg-state-and-local-taxation.throwback-rule.card-example": 1,
-        "reg-state-and-local-taxation.throwback-rule.card-matters": 1
+        "reg-state-and-local-taxation.throwback-rule.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-state-and-local-taxation.sourcing-services.card-matters.v1",
+          "id": "reg-state-and-local-taxation.sourcing-services.card-matters.v2",
           "preset": "card-matters",
           "text": "States do not all use the same rule, and service firms are caught in between. Take the $500,000 here. If State A uses cost of performance and State B uses market-based sourcing, each counts the whole amount, and the firm is taxed on it twice. If they are the other way around, neither counts it.\n\nThe all-or-nothing rule is touchy, too. Moving a few people from one office to another can tip the largest share of the cost, and with it all of the receipts, into a different state. An engineering firm or an ad agency should know that before it moves a team.",
           "followups": [
             "Which rule do most states use now?",
             "How is the sale of goods assigned instead?",
-            "How does this resemble a single sales factor?"
+            "How would receipts split if customers were in both states?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-state-and-local-taxation.sourcing-services.card-plain": 1,
         "reg-state-and-local-taxation.sourcing-services.card-example": 1,
-        "reg-state-and-local-taxation.sourcing-services.card-matters": 1
+        "reg-state-and-local-taxation.sourcing-services.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-state-and-local-taxation.single-sales-factor-effect.card-matters.v1",
+          "id": "reg-state-and-local-taxation.single-sales-factor-effect.card-matters.v2",
           "preset": "card-matters",
           "text": "The formula is an economic policy as much as a tax rule. Under equal weights, a company that adds a plant and 500 jobs to a state raises its own tax there. A single sales factor removes that penalty, and states adopt it to win the plant from a neighbor.\n\nSomebody makes up the difference. Out-of-state sellers owe more, and so do local businesses if the state raises its rate to cover the loss. A company choosing between two sites should run both formulas before it signs, because its tax may depend more on its customers than on the building.",
           "followups": [
-            "Why did states move away from equal weighting?",
+            "How is a double-weighted sales formula computed?",
             "How are sales of services assigned?",
             "Does this formula change nonbusiness income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-state-and-local-taxation.single-sales-factor-effect.card-plain": 1,
         "reg-state-and-local-taxation.single-sales-factor-effect.card-example": 1,
-        "reg-state-and-local-taxation.single-sales-factor-effect.card-matters": 1
+        "reg-state-and-local-taxation.single-sales-factor-effect.card-matters": 2
       }
     },
     {

@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-agency.equal-dignities-rule.card-matters.v1",
+          "id": "reg-agency.equal-dignities-rule.card-matters.v2",
           "preset": "card-matters",
           "text": "A buyer can do everything right, get a signed contract for a house, book the movers, and still lose the house, because the seller's agent had only spoken permission. The flaw is invisible in the contract itself. That is why a careful buyer or title company asks to see the agent's written authority before closing.\n\nIt protects owners as well. A relative who claims \"you told me to sell it\" cannot take away someone's home on the strength of a remembered conversation.",
           "followups": [
             "Does the rule apply to a lease of land?",
             "Which agency agreements can be oral?",
-            "Who loses when the authority was only oral?"
+            "Can the owner approve the sale afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.equal-dignities-rule.card-plain": 1,
         "reg-agency.equal-dignities-rule.card-example": 1,
-        "reg-agency.equal-dignities-rule.card-matters": 1
+        "reg-agency.equal-dignities-rule.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-agency.express-vs-implied-authority.card-matters.v1",
+          "id": "reg-agency.express-vs-implied-authority.card-matters.v2",
           "preset": "card-matters",
-          "text": "A principal who wants a limit has to state it. If Koala's manager normally may hire staff, and Koala wants a say in every hire, silence works against Koala: it will owe the wages of the person hired without its approval.\n\nFor outsiders, implied authority is what makes everyday business possible. A repair shop does not ask to see a board resolution before it replaces a store's window. Without implied authority, it would have to, or risk doing the work and being told that the manager was never allowed to order it.",
+          "text": "A principal who wants a limit has to state it. Suppose store managers normally hire their own staff, but a company wants a say. Silence works against the company: it will owe the wages of anyone its manager hires without approval.\n\nFor outsiders, implied authority is what makes everyday business possible. A repair shop does not ask to see a board resolution before it replaces a store's window. Without implied authority, it would have to, or risk doing the work and being told that the manager was never allowed to order it.",
           "followups": [
             "How should a principal write down limits?",
             "Do secret limits bind third parties?",
             "What if the agent goes beyond both kinds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.express-vs-implied-authority.card-plain": 1,
         "reg-agency.express-vs-implied-authority.card-example": 1,
-        "reg-agency.express-vs-implied-authority.card-matters": 1
+        "reg-agency.express-vs-implied-authority.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-agency.agents-fiduciary-duties.card-matters.v1",
+          "id": "reg-agency.agents-fiduciary-duties.card-matters.v2",
           "preset": "card-matters",
-          "text": "A principal usually cannot see the harm. Ava receives the hoped-for $20,000 and never learns that a better price was on offer. Because the damage is so easy to hide, the law forbids the conflict itself and does not wait for the principal to prove a bad result.\n\nAgents who mean well get caught as well. One who parks a client's money in a personal account \"for a few days,\" or buys the property a client had asked about, may intend no harm and still have to give back the profit or make good the loss.",
+          "text": "A principal usually cannot see the harm. A seller receives the price it hoped for and never learns that its agent hid a better offer and kept the difference. So the law forbids the conflict itself and does not wait for proof of a bad result.\n\nAgents who mean well get caught as well. One who parks a client's money in a personal account \"for a few days,\" or buys the property a client had asked about, may intend no harm and still have to give back the profit or make good the loss.",
           "followups": [
             "What counts as a secret profit?",
             "Can a principal agree to a conflict?",
             "Which duty covers mixing funds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.agents-fiduciary-duties.card-plain": 1,
         "reg-agency.agents-fiduciary-duties.card-example": 1,
-        "reg-agency.agents-fiduciary-duties.card-matters": 1
+        "reg-agency.agents-fiduciary-duties.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-agency.contract-liability-by-disclosure.card-matters.v1",
+          "id": "reg-agency.contract-liability-by-disclosure.card-matters.v2",
           "preset": "card-matters",
-          "text": "A few words beside a signature can put an agent's own savings behind someone else's contract. An agent who signs only their name, meaning to act for a company, owes the $20,000 if the company does not pay. The right to be repaid by the principal is worth little if the principal is broke, and that is exactly when the third party comes looking for the agent.\n\nFor the third party, the rule supplies a second pocket whenever it was kept in the dark. It never chose to trust the hidden principal, so it should not be stuck with it alone.",
+          "text": "A few words beside a signature can put an agent's own savings behind someone else's contract. An agent who signs a $20,000 contract with only their own name, meaning to act for a company, owes it if the company does not pay. The right to be repaid by the principal is worth little if the principal is broke, which is exactly when the third party comes looking.\n\nFor the third party, the rule supplies a second pocket whenever it was kept in the dark. It never chose to trust the hidden principal, so it should not be stuck with it alone.",
           "followups": [
             "Which kinds of authority bind a disclosed principal?",
             "Why would a principal stay hidden?",
             "What must the principal repay the agent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.contract-liability-by-disclosure.card-plain": 1,
         "reg-agency.contract-liability-by-disclosure.card-example": 1,
-        "reg-agency.contract-liability-by-disclosure.card-matters": 1
+        "reg-agency.contract-liability-by-disclosure.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-agency.notice-of-termination.card-matters.v1",
+          "id": "reg-agency.notice-of-termination.card-matters.v2",
           "preset": "card-matters",
-          "text": "A dismissed employee with a grudge and a list of suppliers can run up bills in the company's name, and the company will have to pay them. The $6,000 may be recoverable from the former agent in theory, but by then the goods and the person are often gone.\n\nA few letters on the day of the dismissal would have stopped it. The supplier, who had no way to know what had happened inside the company, is protected, because the company was the only one that could have spoken up.",
+          "text": "A dismissed employee with a grudge and a list of suppliers can run up bills in the company's name, and the company will have to pay them. In theory it can recover the money from the former agent, but by then the goods and the person are often gone.\n\nA few letters on the day of the dismissal would have stopped it. The supplier, who had no way to know what had happened inside the company, is protected, because the company was the only one that could have spoken up.",
           "followups": [
             "What creates apparent authority in the first place?",
             "Which kinds of termination need no notice?",
             "Does revoking authority breach the agent's contract?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-agency.notice-of-termination.card-plain": 1,
         "reg-agency.notice-of-termination.card-example": 1,
-        "reg-agency.notice-of-termination.card-matters": 1
+        "reg-agency.notice-of-termination.card-matters": 2
       }
     }
   ]

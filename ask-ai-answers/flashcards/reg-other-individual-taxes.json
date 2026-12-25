@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-other-individual-taxes.wages-use-wage-base.card-matters.v1",
+          "id": "reg-other-individual-taxes.wages-use-wage-base.card-matters.v2",
           "preset": "card-matters",
-          "text": "A person with a good job and a side business can easily overpay. Here the mistake costs $2,480, and nothing on the return looks odd, since the self-employment figures are right by themselves. The preparer has to notice the W-2 and bring it onto Schedule SE.\n\nThe rule also changes what side work is worth. For someone already above the wage base, extra business income carries 2.9% rather than 15.3%, so they keep far more of it than a full-time freelancer would. An adviser who quotes 15.3% to everyone will misstate the cost of taking on the work.",
+          "text": "A person with a good job and a side business can easily overpay. Here, taxing all $50,000 at 12.4% costs $20,000 × 12.4% = $2,480 extra, and nothing on the return looks odd. The preparer has to notice the W-2 and bring it onto Schedule SE.\n\nThe rule also changes what side work is worth. For someone already above the wage base, extra business income carries 2.9% rather than 15.3%, so they keep far more of it than a full-time freelancer would. An adviser who quotes 15.3% to everyone will misstate the cost of taking on the work.",
           "followups": [
             "How often does the wage base change?",
             "Does Medicare tax ever stop?",
             "How is the 92.35% factor used with wages?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-other-individual-taxes.wages-use-wage-base.card-plain": 1,
         "reg-other-individual-taxes.wages-use-wage-base.card-steps": 1,
-        "reg-other-individual-taxes.wages-use-wage-base.card-matters": 1
+        "reg-other-individual-taxes.wages-use-wage-base.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-other-individual-taxes.half-se-tax-deduction.card-matters.v1",
+          "id": "reg-other-individual-taxes.half-se-tax-deduction.card-matters.v2",
           "preset": "card-matters",
-          "text": "A high-earning consultant who adds the 0.9% tax to the total before halving claims too much. With $30,020 of combined tax in place of $29,570, the deduction is overstated by $225. That is small, but it repeats every year and is easy for the IRS to spot, since the two taxes are on separate forms.\n\nThe larger risk is missing the deduction. On $14,785 at a 32% rate, that costs $4,731 a year. It lowers AGI, and with it anything measured against AGI, so leaving it off can shrink other tax breaks too.",
+          "text": "A high-earning consultant who adds the 0.9% tax to the total before halving claims too much. Say the 15.3% tax comes to $29,570 and the 0.9% tax to $450. Halving the $30,020 total overstates the deduction by $225. That is small, but it repeats every year.\n\nThe larger risk is missing the deduction. Half of $29,570 is $14,785, which at a 32% rate saves $4,731 a year. It lowers AGI, and with it anything measured against AGI, so leaving it off can shrink other tax breaks too.",
           "followups": [
             "Which other adjustments lower AGI for the self-employed?",
-            "Does the deduction shrink self-employment earnings?",
+            "Where on the return is this deduction taken?",
             "Can an employee deduct payroll taxes?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-other-individual-taxes.half-se-tax-deduction.card-plain": 1,
         "reg-other-individual-taxes.half-se-tax-deduction.card-example": 1,
-        "reg-other-individual-taxes.half-se-tax-deduction.card-matters": 1
+        "reg-other-individual-taxes.half-se-tax-deduction.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-other-individual-taxes.niit-home-sale.card-matters.v1",
+          "id": "reg-other-individual-taxes.niit-home-sale.card-matters.v2",
           "preset": "card-matters",
           "text": "Homeowners hear about a \"3.8% sales tax on houses\" and hold off selling because of it. Most owe nothing. On a gain of $250,000 or less for a qualifying single owner, the charge is zero, not the $9,500 they feared.\n\nThose with larger gains, and owners of second homes, face the real thing. They need proof of what they spent on improvements, because each $10,000 added to the home's basis removes $10,000 of taxable gain and up to $380 of this tax, on top of the regular capital gains tax. Without the receipts, the seller pays on money that was never profit.",
           "followups": [
-            "How much gain can a couple exclude?",
+            "Is gain on a rental house net investment income?",
             "Does the taxable gain count in MAGI?",
             "What else counts as net investment income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-other-individual-taxes.niit-home-sale.card-plain": 1,
         "reg-other-individual-taxes.niit-home-sale.card-example": 1,
-        "reg-other-individual-taxes.niit-home-sale.card-matters": 1
+        "reg-other-individual-taxes.niit-home-sale.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-matters.v1",
+          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-matters.v2",
           "preset": "card-matters",
           "text": "A common family plan is to give appreciated stock to a college student, who sells it and pays little or no tax. The plan fails if the student is covered. On a $20,000 long-term gain, with a base amount of $1,350, $17,300 is taxed at the parents' rate. At 15%, that is $2,595 the family didn't expect.\n\nThe birthday and the pay stubs decide it. Waiting until the year the student turns 24, or graduates, or earns more than half of their support would change the result, but the facts at year-end are what count.",
           "followups": [
             "How does the tax work in layers?",
-            "What happens once earnings pass half of support?",
+            "At what rate are a covered child's wages taxed?",
             "Is the child's income added to the parents' return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-other-individual-taxes.kiddie-tax-ages.card-plain": 1,
         "reg-other-individual-taxes.kiddie-tax-ages.card-example": 1,
-        "reg-other-individual-taxes.kiddie-tax-ages.card-matters": 1
+        "reg-other-individual-taxes.kiddie-tax-ages.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-matters.v1",
+          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who prepares a teenager's return with the ordinary tables gets the wrong answer and never knows it. Here, with parents in the 32% bracket, the return would show $635 instead of $1,735, and the family would later owe the $1,100 difference with interest.\n\nThe layers also tell a family what is worth doing. Moving enough investments to a child to produce about $2,700 a year does save tax. Beyond that, the income is taxed as though it had never moved, while the money legally belongs to the child, who can spend it as they like at the age of majority.",
+          "text": "Someone who prepares a teenager's return with the ordinary tables gets the wrong answer. Here, the return would show $6,350 × 10% = $635. With parents in the 32% bracket, the right tax is $1,350 × 10% + $5,000 × 32% = $1,735, and the family would later owe the $1,100 difference with interest.\n\nThe layers also tell a family what is worth doing. Moving enough investments to a child to produce about $2,700 a year does save tax. Beyond that, the income is taxed as though it had never moved, while the money legally belongs to the child.",
           "followups": [
             "What counts as unearned income?",
             "When does a child stop being covered?",
             "What is a dependent child's standard deduction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "reg-other-individual-taxes.kiddie-tax-computation.card-plain": 1,
         "reg-other-individual-taxes.kiddie-tax-computation.card-steps": 1,
-        "reg-other-individual-taxes.kiddie-tax-computation.card-matters": 1
+        "reg-other-individual-taxes.kiddie-tax-computation.card-matters": 2
       }
     },
     {
