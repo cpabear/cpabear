@@ -81,14 +81,14 @@ When internal auditors provide **direct assistance**, the external auditor direc
 
 - The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
 
-- The entity must agree in writing that the internal auditors may follow the external auditor's instructions without interference, and the internal auditors must agree in writing to keep the audit matters confidential and to report any threat to their objectivity.
+- Before the work starts, the auditor obtains a **written acknowledgment** from management or those charged with governance that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor.
 - Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that the internal audit function has reported or will report to management or those charged with governance, or that relate to the external auditor's decisions about using the internal audit function.
 
 PCAOB standards also permit direct assistance. Under AS 2605, the auditor assesses the competence and objectivity of the internal auditors and supervises, reviews, evaluates, and tests their work.
 
 <MultipleChoice id="MCQ-AUD-00585">
 
-Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained the required written agreements. Which task may Honeycomb assign to them?
+Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained Bear's required written acknowledgment. Which task may Honeycomb assign to them?
 
 - [o] Vouching a sample of routine disbursements, selected by Honeycomb, to invoices
   > Vouching routine items that Honeycomb selected involves little judgment and no higher-risk area, so it is the kind of work direct assistance is for, under Honeycomb's direction, supervision, and review.
@@ -417,18 +417,18 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00597">
 
-Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which written agreement must Honeycomb obtain from Polar?
+Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which written acknowledgment must Honeycomb obtain from Polar?
 
-- Its agreement to review the internal auditors' work before Honeycomb sees it
-  > The external auditor directs, supervises, and reviews work done under direct assistance. Polar's agreement must be that the internal auditors may follow Honeycomb's instructions without interference, not that Polar will review their work first.
-- [o] Its agreement that they may follow Honeycomb's instructions without interference
-  > AU-C 610 requires written agreement from the entity that the internal auditors may follow the external auditor's instructions and that the entity will not interfere with their work for the auditor.
-- Its agreement to share responsibility for the procedures the internal auditors perform
-  > Honeycomb keeps sole responsibility for the opinion, including the work done under direct assistance. No agreement transfers part of it to Polar.
-- Its agreement that the internal auditors will keep the audit matters confidential
-  > Confidentiality is part of the agreement the internal auditors themselves sign, along with reporting threats to their objectivity. Polar's agreement concerns noninterference.
+- That Polar will review the internal auditors' work before Honeycomb sees it
+  > The external auditor directs, supervises, and reviews work done under direct assistance. A review by Polar first would be the kind of intervention that the acknowledgment rules out.
+- [o] That they may follow Honeycomb's instructions without Polar's intervention
+  > AU-C 610 requires a written acknowledgment from management or those charged with governance that the internal auditors may follow the external auditor's instructions and that the entity will not intervene in that work.
+- That Polar shares responsibility for the procedures the internal auditors perform
+  > Honeycomb keeps sole responsibility for the opinion, including the work done under direct assistance. Nothing Polar signs transfers part of it.
+- That Polar has found the internal auditors to be objective and competent
+  > Evaluating the internal auditors' objectivity and competence is the external auditor's job, and Honeycomb has already done it. It cannot rest on the client's word.
 
-Before using internal auditors to provide direct assistance, AU-C 610 requires two written agreements. The entity agrees that the internal auditors may follow the external auditor's instructions without interference from the entity. The internal auditors agree to keep the audit matters confidential and to report any threat to their objectivity. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
+Before using internal auditors to provide direct assistance, AU-C 610 requires the external auditor to obtain a written acknowledgment from management or those charged with governance. It says that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
 
 </MultipleChoice>
 

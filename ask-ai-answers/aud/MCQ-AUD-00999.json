@@ -1,9 +1,9 @@
 {
   "question": "MCQ-AUD-00999",
-  "hash": "73f7d7e56e9f",
+  "hash": "99f8545bbb3a",
   "answers": [
     {
-      "id": "MCQ-AUD-00999.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00999.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is fairly stated, except for the effects of the inventory matter. When the opinion on the statements is qualified and the qualified matter affects the supplementary information, the \"in relation to\" opinion is qualified for the same matter.\n\n**Unmodified, because the schedule agrees with the consolidated totals.** The schedule's totals carry the same $500,000 overstatement as the consolidated statements. Agreeing with misstated totals does not make the schedule fairly stated.\n\n**No opinion, because the statements received a modified opinion.** Only an adverse opinion or a disclaimer on the statements rules out an \"in relation to\" opinion. A qualified opinion does not.\n\n**Fairly stated, except for the effects of the inventory matter.** This is the answer. The \"in relation to\" opinion uses the same materiality as the audit, $300,000, and the $500,000 overstatement exceeds it. The overstatement appears in Cub Supply's column, so the qualified matter affects the schedule, and the auditor states that, except for the effects of the inventory matter, the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.\n\n**Adverse, because the schedule includes a material misstatement.** The misstatement is the same matter that qualified the opinion on the statements, and it is material but not pervasive. The \"in relation to\" opinion carries the qualification through rather than turning adverse.",
       "followups": [
@@ -15,7 +15,7 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00999.mcq-concept.v1",
+      "id": "MCQ-AUD-00999.mcq-concept.v2",
       "preset": "mcq-concept",
       "text": "This question combines two rules: which modified opinions on the statements still allow an \"in relation to\" opinion, and how a qualification carries through to it.\n\nUnder AU-C 725, the opinion on supplementary information uses the audit of the statements as its base, including the same materiality:\n\n| Opinion on the financial statements | Opinion on the supplementary information |\n|---|---|\n| Qualified, and the qualified matter affects the information | Qualified for the same matter (\"except for\") |\n| Qualified, and the matter does not affect the information | Not qualified for it |\n| Adverse or a disclaimer | None may be given |\n\nApplied to Grizzly Industries:\n\n1. **Is an opinion on the schedule possible?** Yes. The opinion on the consolidated statements is qualified, not adverse or a disclaimer.\n2. **Is the misstatement material?** Yes. The $500,000 overstatement exceeds the $300,000 materiality.\n3. **Does the qualified matter affect the schedule?** Yes. The overstatement sits in Cub Supply's column.\n\nSo the auditor reports that, except for the effects of the inventory matter, the consolidating schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole. See [Reporting](/aud/completing-the-audit-and-reporting/supplementary-information#reporting).",
       "followups": [
@@ -24,12 +24,12 @@
         "Why does the schedule use the consolidated materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00999.mcq-explain-choices": 3,
-    "MCQ-AUD-00999.mcq-concept": 1,
+    "MCQ-AUD-00999.mcq-explain-choices": 4,
+    "MCQ-AUD-00999.mcq-concept": 2,
     "MCQ-AUD-00999.mcq-remember": 1
   }
 }

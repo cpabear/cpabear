@@ -1400,7 +1400,7 @@ export const simulations: TbsQuestion[] = [
           "**Approach.** Internal audit follows a written methodology with documented programs, and the director reviews all working papers. An external quality assessment in Year 1 found that the function generally conforms with the IIA's standards.",
           "**Staff.** Omar Reyes, CPA, has been in internal audit for five years and Lin Patel for two. Dana Whitcomb, CIA, joined internal audit in July, Year 2; for the four years before that she was Thornlea's accounts receivable supervisor.",
           "**Year 2 work.** Tests of the three-way match over purchases, January through October (60 items, no exceptions), by Omar Reyes. A review of the credit memo process in accounts receivable, led by Dana Whitcomb and reported to the audit committee in October, Year 2. A review of the warehouses' compliance with food safety regulations.",
-          "Thornlea and its internal auditors have not yet been asked for any written agreement about assisting the engagement team.",
+          "Thornlea has not yet been asked for any written acknowledgment about its internal auditors' assisting the engagement team.",
         ),
       ),
       exhibit(
@@ -1498,13 +1498,13 @@ export const simulations: TbsQuestion[] = [
           cell("P-4 Vouching fuel expense"),
           pick(
             [
-              "Appropriate, once Thornlea and the internal auditors give the written agreements that direct assistance requires",
-              "Appropriate without any written agreements, because the work will be supervised",
+              "Appropriate, once Thornlea gives the written acknowledgment that direct assistance requires",
+              "Appropriate without any written acknowledgment, because the work will be supervised",
               "Not appropriate, because direct assistance is not permitted in an audit of a nonissuer",
               "Not appropriate, because internal auditors may provide direct assistance only with tests of controls",
             ],
-            "Appropriate, once Thornlea and the internal auditors give the written agreements that direct assistance requires",
-            "Vouching a sample the team selects is a low-judgment procedure, the two auditors face no stated threat to objectivity, and internal audit has not reported on fuel expense. Before using direct assistance, the auditor obtains Thornlea's written agreement that the internal auditors may follow its instructions without interference, and the internal auditors' written agreement to keep the matters confidential and report threats to their objectivity. None has been obtained yet.",
+            "Appropriate, once Thornlea gives the written acknowledgment that direct assistance requires",
+            "Vouching a sample the team selects is a low-judgment procedure, the two auditors face no stated threat to objectivity, and internal audit has not reported on fuel expense. Before using direct assistance, the auditor obtains a written acknowledgment from Thornlea's management or those charged with governance that the internal auditors may follow the auditor's instructions and that Thornlea will not intervene in that work. It has not been obtained yet.",
           ),
         ],
         [

@@ -1494,7 +1494,7 @@ const inventorySample: TbsQuestion = {
         "**Assurance factors.** Columns give the risk that other substantive procedures fail to detect a material misstatement in the same assertion.",
       ),
       p(
-        "**Evaluation.** Project the misstatements found in the sample by applying the ratio of those misstatements to the total recorded amount of the items sampled to the recorded amount of the sampled population. Add misstatements in items tested in full as found. A misstatement may be excluded from the projection as an anomaly only when additional procedures give a high degree of certainty that it is not representative of the population; an anomaly is added as found.",
+        "**Evaluation.** Project the misstatements found in the sample by applying the ratio of those misstatements to the total recorded amount of the items sampled to the recorded amount of the sampled population. Add misstatements in items tested in full as found.",
       ),
     ),
     exhibit(
@@ -1568,30 +1568,30 @@ const inventorySample: TbsQuestion = {
     grid("evaluation", [400, 420], [
       [head("Question"), head("Answer")],
       [
-        cell("Projected misstatement for the sampled population, excluding any anomaly ($)"),
-        num(
-          157500,
-          "Misstatements in the sample other than line 2950: $700 + $600 + $480 + $440 + $300 = $2,520. $2,520 ÷ $72,000 = 3.5%, and 3.5% × $4,500,000 = $157,500.",
-        ),
-      ],
-      [
         cell("How should the team treat the $4,200 overstatement on line 2950?"),
         pick(
           [
-            "Exclude it from the projection and add the $4,200 to the projected misstatement as found",
             "Include it in the projection with the other misstatements in the sample",
+            "Leave it out of the projection, because its cause is known, and add the $4,200 as found",
             "Leave it out of the evaluation altogether, because a system outage caused it",
-            "Treat it as an anomaly only after management confirms in writing that the outage affected no other line",
+            "Leave it out of the projection if management confirms in writing that the outage affected no other line",
           ],
-          "Exclude it from the projection and add the $4,200 to the projected misstatement as found",
-          "Examining all 212 lines entered during the outage gives a high degree of certainty that the double keying is not representative, so it is an anomaly. It is still an actual misstatement, added as found. Projecting it would add $4,200 ÷ $72,000 × $4,500,000 = $262,500, and management's written word alone would not justify treating it as an anomaly.",
+          "Include it in the projection with the other misstatements in the sample",
+          "Under AU-C 530, the auditor investigates the nature and cause of each misstatement and projects the results of the sample to the population. There is no exception for an error that looks isolated. Checking the 212 lines entered during the outage says nothing about double keying at other times, and management's written word would not change the rule. International standards allow a proven anomaly to be left out of the projection; U.S. standards do not.",
         ),
       ],
       [
-        cell("Total projected misstatement of inventory, including items tested in full and any anomaly ($)"),
+        cell("Projected misstatement for the sampled population ($)"),
         num(
-          168200,
-          "$157,500 projected from the sample + $4,200 anomaly + $6,500 found in the items tested in full, which are added as found rather than projected = $168,200.",
+          420000,
+          "Misstatements in the sample: $700 + $600 + $480 + $440 + $300 + $4,200 = $6,720. $6,720 ÷ $72,000 × $4,500,000 = $420,000. Leaving out line 2950 would give only $157,500.",
+        ),
+      ],
+      [
+        cell("Total projected misstatement of inventory, including items tested in full ($)"),
+        num(
+          426500,
+          "$420,000 projected from the sample + $6,500 found in the items tested in full, which is added as found rather than projected = $426,500.",
         ),
       ],
       [
@@ -1599,12 +1599,12 @@ const inventorySample: TbsQuestion = {
         pick(
           [
             "The sample supports the recorded amount, because the misstatements actually found total only $13,220",
-            "The sample supports the recorded amount, because the misstatement rate in the sample is only 3.5%",
+            "The sample supports the recorded amount, because 63 of the 69 lines tested had no misstatement",
             "The sample does not support the recorded amount; ask Thistlewood to investigate and correct the pricing, or perform further procedures, and then reevaluate",
-            "Inventory must be reduced by exactly $168,200, with no further work",
+            "Inventory must be reduced by exactly $426,500, with no further work",
           ],
           "The sample does not support the recorded amount; ask Thistlewood to investigate and correct the pricing, or perform further procedures, and then reevaluate",
-          "Total projected misstatement of $168,200 exceeds tolerable misstatement of $150,000. The $13,220 found ($2,520 + $4,200 + $6,500) ignores the untested part of the population, and a projection is an estimate, not an exact correction. Management examines and corrects the population, or the team extends its testing, and the team evaluates again.",
+          "Total projected misstatement of $426,500 exceeds tolerable misstatement of $150,000. The $13,220 found ($6,720 + $6,500) ignores the untested part of the population, and a projection is an estimate, not an exact correction. Management examines and corrects the population, or the team extends its testing, and the team evaluates again.",
         ),
       ],
       [
