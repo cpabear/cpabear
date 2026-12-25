@@ -3,45 +3,45 @@
   "hash": "07846c4e815a",
   "answers": [
     {
-      "id": "TBS-REG-00077.tbs-concept.v1",
+      "id": "TBS-REG-00077.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Reviewing a draft return means tracing each amount to its source box, deciding what that box means, and then carrying every correction through to the totals.\n\n- **Wages.** Line 1a takes box 1 of Form W-2, which is already net of 401(k) deferrals and already includes option income.\n- **Interest and dividends.** A penalty for early withdrawal is an adjustment, not a reduction of interest. A nondividend distribution reduces basis and is not income.\n- **Sales.** A broker's basis may be incomplete. Shares from a nonqualified option also carry the income taxed at exercise.\n- **Deductions.** Some depend on AGI, so they wait until income is right.\n\nTideswell's draft mixes sound lines with unsound ones. See [Information Returns That Do Not Match](/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match).",
+      "text": "Reviewing a draft return means tracing each amount to the form and box it came from, asking what that box measures, and fixing the income lines before anything that depends on them. The boxes on one form often overlap. A preparer who takes the wrong one, or uses two that cover the same money, gets a figure that looks reasonable and is wrong.\n\n- **Form W-2.** Box 1 is pay subject to income tax. It already leaves out traditional 401(k) deferrals and already includes income from exercising a stock option. Boxes 3 and 5 are for payroll taxes, which reach the deferrals too. Most codes in box 12 only explain the other boxes.\n- **Form 1099-INT.** All of box 1 is interest income. A penalty for cashing in a certificate of deposit early is a separate adjustment to income, allowed even to someone who does not itemize.\n- **Form 1099-DIV.** Qualified dividends are part of ordinary dividends, not an addition. A nondividend distribution returns part of the investment, so it lowers basis and is not income until the basis runs out.\n- **Form 1099-B.** For option shares, the broker reports only the price paid. The true basis also includes the amount taxed as pay at exercise.\n- **Deductions based on AGI.** The floors for charitable gifts and medical expenses are percentages of adjusted gross income (AGI), so they cannot be settled until income is right.\n\nA mismatch is a reason to look, not proof of an error. For Tideswell, compare every line with its box, and when they differ, work out how the preparer reached the amount. See [Where Items Go on the 2026 Form 1040](/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040).",
       "followups": [
-        "What do the box 12 codes on Form W-2 mean?",
-        "How does a missing basis on Form 1099-B get fixed?",
-        "When does the state tax deduction limit phase down?"
+        "What should I do when a Form 1099 is wrong?",
+        "How is a wrong broker basis corrected on the return?",
+        "When does a diagnostic message need no correction?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00077.tbs-steps.v1",
+      "id": "TBS-REG-00077.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Wages (first table, B2, C2).** Line 1a takes box 1, $84,300. The draft's $91,500 is box 5, which includes the $7,200 of 401(k) deferrals.\n2. **Tax-exempt interest (B3, C3).** Box 8 is $640 and the draft shows $640, so there is no error.\n3. **Taxable interest (B4, C4).** Box 1 is $1,780. The draft subtracted the $310 early withdrawal penalty, which belongs on Schedule 1.\n4. **Ordinary dividends (B5, C5).** Box 1a is $2,750. The draft added the $360 in box 3, which is a return of capital.\n5. **Capital gain (B6, C6).** The option shares were worth 400 × $33 = $13,200 at exercise, and that is their basis. The broker's $8,000 leaves out the $5,200 already taxed as pay. The gain is $14,600 - $13,200 = $1,400, and the $480 of capital gain distributions makes $1,880.\n6. **Adjustments and AGI (second table, B2, B3).** The penalty is the only adjustment, $310. Total income is $84,300 + $1,780 + $2,750 + $1,880 = $90,710, so AGI is $90,400.\n7. **Itemized deductions (B4).** State and local taxes are $4,900 + $1,200 + $5,800 = $11,900, well under the $40,400 limit. Mortgage interest is $9,420. Gifts lose 0.5% of AGI: $2,300 - $452 = $1,848. The total is $23,168. The medical bills are below 7.5% of AGI.\n8. **Taxable income (B5).** Itemizing beats the $16,100 standard deduction, so subtract the itemized total from AGI: $90,400 - $23,168 = $67,232.",
+      "text": "1. **Wages (first table, B2 and C2).** Line 1a takes box 1 of Form W-2: **$84,300**. The draft's $91,500 is box 5, and the difference is the $7,200 of 401(k) deferrals shown with code D: **It uses a box that includes 401(k) deferrals**. The $5,200 with code V is already in box 1, so do not add it.\n2. **Tax-exempt interest (B3 and C3).** Box 8 of Form 1099-INT is **$640**. The draft shows that amount on the right line and leaves it out of total income: **No error: the draft amount is right**.\n3. **Taxable interest (B4 and C4).** Box 1 is **$1,780**. The draft's $1,470 is $1,780 - $310, so it netted the bank's penalty against the interest: **It subtracts an amount that belongs on Schedule 1**.\n4. **Ordinary dividends (B5 and C5).** Box 1a is **$2,750**. The draft's $3,110 is $2,750 + $360, which adds the nondividend distributions from box 3: **It includes a return of capital**. The $360 reduces the fund's basis from $6,000 to $5,640 instead.\n5. **Capital gain (B6 and C6).** The client notes say that the option shares were worth $33 each at exercise. Their basis is 400 × $33 = $13,200, which is the $8,000 paid plus the $5,200 taxed as wages. The gain is $14,600 - $13,200 = $1,400. Add the capital gain distributions in box 2a: $1,400 + $480 = **$1,880**. The draft's $7,080 does include the $480, so the error is the basis: **It uses a basis that leaves out pay already taxed**.\n6. **Adjustments (second table, B2).** The early withdrawal penalty in box 2 is the only one: **$310**.\n7. **Adjusted gross income (B3).** Total income is $84,300 + $1,780 + $2,750 + $1,880 = $90,710. Subtract the adjustment: $90,710 - $310 = **$90,400**.\n8. **Itemized deductions (B4).** State and local taxes are $4,900 withheld + $1,200 paid with the 2025 return + $5,800 on the home = $11,900. All of it counts, because the limit is $40,400, not the $10,000 the draft used. Mortgage interest is $9,420. Gifts lose 0.5% of AGI: $2,300 - (0.5% × $90,400) = $2,300 - $452 = $1,848. Medical bills of $1,900 are below 7.5% × $90,400 = $6,780, so none count. The total is $11,900 + $9,420 + $1,848 = **$23,168**.\n9. **Taxable income (B5).** Itemizing beats the $16,100 standard deduction: $90,400 - $23,168 = **$67,232**.",
       "followups": [
-        "How is the option sale shown on Form 8949?",
         "Is the gain on the option shares short-term?",
-        "What happens when nondividend distributions exceed basis?"
+        "What if the 401(k) deferrals had been Roth contributions?",
+        "What if the early withdrawal penalty had exceeded the interest?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00077.tbs-exhibits.v1",
+      "id": "TBS-REG-00077.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Draft Return.** This holds the amounts to test. Compare each line in the first table with its source, and use the Schedule A detail to see how the draft reached its itemized deductions. Do not rely on its totals, because they carry any errors with them.\n\n**Source Documents.** For each line, find the box that belongs there. If the draft amount differs, try to rebuild it from the other boxes, which shows what went wrong. Boxes 1 and 5 of Form W-2 differ for a reason that box 12 explains. Code DD is information only. The broker's basis needs a check against the client's notes.\n\n**Client Notes.** The first bullet has the facts for the basis of the shares sold. The others supply the taxes, interest, and gifts for the second table. The tax guide then says which limits apply, and two of them depend on AGI, so settle AGI first. The 2023 grant date and the size of the mortgage change nothing.",
+      "text": "**Draft Return.** This is what you are testing, so take nothing in it as settled.\n\n- **The income lines.** Compare each one with its source. Qualified dividends on line 3a have no row in the task, but they help you check line 3b.\n- **The totals.** Lines 9, 11a, and 15 carry forward whatever is wrong above them. Compute your own.\n- **Schedule A.** Look at each of the three amounts, and ask whether the preparer applied this year's limits.\n\n**Source Documents.** The task says that these are correct. When a draft amount differs from the box you expected, try adding or subtracting the other boxes on the same form until you reach it. That tells you which problem to select.\n\n- **Form W-2.** Boxes 1 and 5 differ, and the codes in box 12 tell you why. Decide which box is for income tax. Box 17 is needed for Schedule A. Code DD is information only.\n- **Form 1099-INT.** It has three amounts, and each one belongs in a different place.\n- **Form 1099-DIV.** Decide which boxes are income, which is part of another box, and which is not income at all.\n- **Form 1099-B.** Do not accept the basis until you have read how the shares were acquired.\n\n**Client Notes.** This fills the gaps the forms leave.\n\n- **The option.** Use the number of shares, the price paid, and the value on the day of exercise. The year of the grant changes no answer.\n- **The fund.** Compare its cost with the distributions received so far.\n- **Taxes, interest, gifts, and medical bills.** These are the raw amounts for Schedule A. The purpose and size of the mortgage only confirm that the interest is deductible.\n- **The tax guide.** Match each limit with one of those amounts. Two of the limits need your corrected AGI, so apply them after it.",
       "followups": [
-        "Why can Medicare wages be higher than box 1?",
-        "What does code V in box 12 report?",
-        "Which deductions depend on AGI?"
+        "What does code C in box 12 report?",
+        "How do reinvested dividends change a fund's basis?",
+        "Where do exempt-interest dividends go on Form 1040?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00077.tbs-concept": 1,
-    "TBS-REG-00077.tbs-steps": 1,
-    "TBS-REG-00077.tbs-exhibits": 1
+    "TBS-REG-00077.tbs-concept": 2,
+    "TBS-REG-00077.tbs-steps": 2,
+    "TBS-REG-00077.tbs-exhibits": 2
   }
 }

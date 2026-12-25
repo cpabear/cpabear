@@ -3,45 +3,45 @@
   "hash": "f3544774d92a",
   "answers": [
     {
-      "id": "TBS-REG-00006.tbs-concept.v2",
+      "id": "TBS-REG-00006.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "How far an accountant's negligence liability reaches depends on who the claimant is, what the accountant knew, and which test the state follows.\n\n- **Ultramares.** Only parties in privity or near privity, such as a known party relying for a known purpose.\n- **Restatement.** Also members of a limited group the accountant knew would rely, even if unnamed.\n- **Foreseeable users.** Anyone whose reliance was reasonably foreseeable.\n\nEvery third party also needs reliance and causation. Fraud reaches any third party who reasonably relied and was harmed.\n\nThe client may recover the loss that a breach of contract or negligence caused. Under comparative negligence, its recovery for negligence is reduced by its own share of fault.\n\nSort the claimants by what the firm knew about each. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
+      "text": "An accountant who makes a careless mistake is not liable to everyone it hurts. The client has a contract and can sue for what it lost. Outsiders have none, so courts limit which of them may recover for negligence, or one error could bring claims without end. States draw the line in three places.\n\n- **Ultramares.** The narrowest approach. The accountant must have known the particular party and the purpose for which it would rely on the work.\n- **Restatement (Second) of Torts.** It adds members of a limited group that the accountant knew would receive the work, even if nobody told the accountant their names.\n- **Foreseeable users.** The broadest approach. It reaches anyone whose reliance the accountant could reasonably have expected.\n\nWhatever the approach, the third party must have relied on the work, and the error must have caused its loss. For fraud, meaning a knowing misstatement, the three limits fall away. Any third party who reasonably relied and was harmed may recover.\n\nThe client's own claims raise another question: how much?\n\n- **Breach of contract.** Damages are the loss that the broken promise caused, not what the client would have paid anyway.\n- **Negligence.** The client must show duty, breach, causation, and damages. Under comparative negligence, its recovery is cut by its own share of the fault.\n\nFor each party that sued, ask two things: did it rely on the return, and what did the firm know about it when it did the work? For Ridgeline, separate the costs that the firm caused from the costs it would have had in any case. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
       "followups": [
-        "What is near privity?",
-        "What must a client prove to show negligence?",
-        "How does contributory negligence differ from comparative negligence?"
+        "What must a client prove to show fraud?",
+        "Which approach do most states follow?",
+        "Can a contract limit a CPA's liability for fraud?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00006.tbs-steps.v2",
+      "id": "TBS-REG-00006.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Calder (B2).** The Engagement Letter names Calder and its loan purpose, so it is in near privity. It can recover in a state following any of the three approaches.\n2. **Westfall (B3).** The firm knew leasing companies would get the return, but not which one. Ultramares requires a party the firm knew, while the Restatement covers a known group even if its members are unnamed. Westfall can recover only in a state following the Restatement or the foreseeable users approach.\n3. **Harlan (B4).** The firm never knew suppliers would see the return, so Harlan is neither a known party nor in a known group. A trade creditor's reliance is still foreseeable, so it can recover only in a state following the foreseeable users approach.\n4. **Pinecrest (B5).** It never saw the return, so it did not rely on it or lose money because of it. It can recover in no state.\n5. **Harlan, if the partner knew (B6).** Knowingly reporting overstated receipts is fraud, and the three approaches limit only negligence. It can recover in a state following any of the three approaches.\n6. **Late filing (second table, B2).** The delay caused the penalties in the IRS Notice: $5,760 + $640 = $6,400. The tax and the fee were owed anyway.\n7. **Missed election (second table, B3).** The firm's negligence cost $48,000 of extra tax. Ridgeline was 30% at fault, so it recovers $48,000 × 70% = $33,600.",
+      "text": "1. **Calder Savings Bank (first table, B2).** The engagement letter names Calder and says why it would get the return: to support a loan application. A known party relying for a known purpose meets even the narrowest test, so it meets the other two: **In a state following any of the three approaches**.\n2. **Westfall Equipment Leasing (B3).** The letter says that the return would go to the leasing companies Ridgeline was negotiating with, but none had been chosen, and the firm did not learn Westfall's name until the suit. Ultramares requires a party the accountant knew, so it bars the claim. The Restatement accepts a member of a known, limited group: **Only in a state following the Restatement or the foreseeable users approach**.\n3. **Harlan Tire Supply (B4).** The memo says that the firm never knew the return would go to suppliers. Harlan was therefore neither a known party nor part of a known group. It is still easy to foresee that a trade creditor might ask for a customer's return: **Only in a state following the foreseeable users approach**.\n4. **Pinecrest Insurance (B5).** It lost money, but it never saw the return. Without reliance, the error did not cause its loss: **In no state, whichever approach it follows**.\n5. **Harlan, if the partner had known (B6).** Preparing a return with receipts known to be overstated is fraud, not negligence, so the limits in step 3 no longer matter. Harlan reasonably relied and was harmed: **In a state following any of the three approaches**.\n6. **Late return and payment (second table, B2).** The firm promised to file and pay by April 15, 2026, and had the money to do it. The IRS notice shows what the delay cost: $5,760 + $640 = **$6,400**. Leave out the $64,000 of tax, which Ridgeline owed anyway, and the $11,000 fee, which it would have paid for work done on time.\n7. **Missed election (B3).** The loss is the $48,000 of extra tax. This is different from the tax in step 6, because Ridgeline would not have owed it if the firm had done its work properly. The court put 30% of the fault on Ridgeline, whose controller ignored the firm's questions, and the state follows comparative negligence. Ridgeline recovers the other 70%: $48,000 × 70% = **$33,600**.",
       "followups": [
-        "Why doesn't Ridgeline's own fault reduce the late-filing damages?",
-        "Would contributory negligence change the election claim?",
-        "What defenses could the firm raise against Harlan?"
+        "What if the engagement letter had named Westfall?",
+        "What if the partner had been reckless instead of dishonest?",
+        "Could Ridgeline recover punitive damages from the firm?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00006.tbs-exhibits.v1",
+      "id": "TBS-REG-00006.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Letter (Excerpt).** This is for the third-party rows. Note whom Ridgeline said would receive the 2025 return, why, and whether each recipient was named. It also shows the fee and the filing deadline the firm promised, which matter for the late-filing claim.\n\n**Memo from General Counsel.** For each claimant, check whether it saw and relied on the return, what the firm knew about it, and whether the firm's error caused its loss. For Ridgeline's claims, find what each delay or omission cost and any fault assigned to Ridgeline. The state's negligence rule is at the end.\n\n**IRS Notice (Summary).** This is for the late-filing claim. Decide which amounts the firm's delay caused and which Ridgeline would have paid anyway.",
+      "text": "**Engagement Letter (Excerpt).** This shows what the firm knew and promised before it did the work.\n\n- **The second paragraph.** It is the key to the third-party claims. For each recipient it mentions, note whether there is a name or only a description, and whether the letter gives a purpose. Also note who is not mentioned at all.\n- **The first paragraph.** It is for Ridgeline's contract claim. Find exactly what the firm agreed to do and by when. Then ask whether the fee is a loss caused by the breach.\n\n**Memo from General Counsel.** This has the facts of every claim.\n\n- **The opening paragraph.** It tells you what kind of fault was behind the error. Only the last row of the first table changes that fact.\n- **Claims 1 to 4.** For each, answer three questions. Did the party see the return and rely on it? What did the firm know about it? Did the loss come from the error? The size of each loss changes no answer.\n- **Claim 5.** Two matters are mixed together here, so split them. One is a promise kept late, and the other is work done carelessly. For each, ask what Ridgeline would have paid if the firm had performed properly.\n- **The last lines.** The court's finding about the controller and the state's rule on shared fault go together. Decide which of Ridgeline's two claims they affect.\n\n**IRS Notice (Summary).** This is for the contract claim only. It lists the tax and two penalties. Test each amount by asking whether it would exist if the return and payment had gone in on time.",
       "followups": [
-        "Which third parties can sue under the Restatement approach?",
-        "What damages does a breach of contract allow?",
-        "Does fraud change who can sue an accountant?"
+        "Why does a written engagement letter matter in a lawsuit?",
+        "What defenses can a CPA raise against a client?",
+        "What is constructive fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00006.tbs-concept": 2,
-    "TBS-REG-00006.tbs-steps": 2,
-    "TBS-REG-00006.tbs-exhibits": 1
+    "TBS-REG-00006.tbs-concept": 3,
+    "TBS-REG-00006.tbs-steps": 3,
+    "TBS-REG-00006.tbs-exhibits": 2
   }
 }

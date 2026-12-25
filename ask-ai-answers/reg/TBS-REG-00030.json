@@ -3,45 +3,45 @@
   "hash": "82d2626682a7",
   "answers": [
     {
-      "id": "TBS-REG-00030.tbs-concept.v2",
+      "id": "TBS-REG-00030.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Filing status turns on marital status on December 31 and on who lived in the home. Dependency has its own tests.\n\n- **Married.** A spouse's death still leaves you married for that year. Qualifying surviving spouse status covers the two following years, if you have a dependent child.\n- **Head of household.** You must be unmarried, or treated as unmarried (only if your spouse was gone for the last six months), pay over half the home's cost, and have a qualifying person. A dependent parent may live elsewhere. An unrelated dependent does not count.\n- **Qualifying child.** Relationship, age (under 19, or under 24 if a student), residency, and support tests apply.\n- **Qualifying relative.** The person is a listed relative or lives with you all year. Their gross income must be under the limit, and you must give over half their support.\n\nApply these client by client. See [The Five Filing Statuses](/reg/taxation-of-individuals/filing-status#the-five-filing-statuses).",
+      "text": "Filing status depends on two things: whether the taxpayer is married on December 31, and who depends on the taxpayer's home. Dependency has tests of its own, so settle it separately. A person can be a dependent without giving the taxpayer a better status.\n\n- **Married filing jointly.** Both spouses must agree to it. A widow or widower who has not remarried by year-end may still file jointly for the year of the death.\n- **Qualifying surviving spouse.** This keeps the joint rates for the two years after the year of death. It takes a dependent child who lives in the home all year, more than half of the home's cost, and no remarriage.\n- **Head of household.** The taxpayer must be unmarried, pay more than half the cost of the home, and have a related qualifying person living there more than half the year. A dependent parent may live elsewhere. A custodial parent who releases a child's dependency claim keeps this status. Someone still married counts as unmarried only if, among other things, the spouse was out of the home for all of the last six months of the year.\n- **Qualifying child.** The tests are relationship, age (under 19, or under 24 for a full-time student), a shared home for more than half the year, and not providing more than half of his or her own support. Time away at school counts as time at home, and income does not matter.\n- **Qualifying relative.** The person is a listed relative, or lives in the household all year. Taxable gross income must be under the yearly limit, and the taxpayer must provide more than half of the support.\n\nFor each client here, the dates, the ages, and the kind of income decide. See [The Five Filing Statuses](/reg/taxation-of-individuals/filing-status#the-five-filing-statuses).",
       "followups": [
-        "What counts as the cost of keeping up a home?",
-        "What are the qualifying child tests?",
-        "What if two people could claim the same child?"
+        "Which costs count as keeping up a home?",
+        "How does a multiple support agreement work?",
+        "Who wins when two people could claim the same child?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00030.tbs-steps.v2",
+      "id": "TBS-REG-00030.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Abel (B2).** His wife died in 2025 and he has not remarried. Ivy lived with him all year and he paid the home's costs, so he is a qualifying surviving spouse.\n2. **Bettina (B3).** She was divorced by December 31, Leo lived with her, and she paid the home's costs, so she is head of household. Releasing the dependency claim does not change that.\n3. **Cyrus (B4).** Joanna lived there until August 3, so she was not out of the home for all of the last six months of the year, and he is not treated as unmarried. She will not file jointly, so use married filing separately.\n4. **Delia (B5).** Agnes is a dependent parent and Delia pays over half the cost of Agnes's home, so Delia is head of household even though Agnes lives elsewhere.\n5. **Emmett (B6).** Sloane is his dependent only because she lives in his household, not because they are related. A dependent like that never makes the taxpayer head of household, so he files as single.\n6. **Glen (B7).** Farrah died during 2026, he has not remarried, and the executor agrees, so he files married filing jointly.\n7. **Owen (B2, second table).** He is a student under 24 who did not support himself, so he is a qualifying child. His wages do not matter.\n8. **Agnes (B3, second table).** Nontaxable Social Security does not count, so her gross income is $4,800, under $5,300. With Delia's support, she is a qualifying relative.\n9. **Rhys (B4, second table).** At 25 he is too old to be a child, and $9,000 is too much income for a relative. He is not a dependent.\n10. **Sloane (B5, second table).** She lived there all year, had no income, and was supported, so she is a qualifying relative.",
+      "text": "1. **Abel (first table, B2).** Rosa died in March 2025, one of the two years before 2026, and he has not remarried. Ivy, his dependent child, lived with him all year in a home he paid for. That makes him a **Qualifying surviving spouse**, which beats head of household because it keeps the joint brackets and standard deduction.\n2. **Bettina (B3).** The divorce was final on December 29, so she is unmarried on December 31. Leo lived with her in a home she paid for: **Head of household**. Form 8332 gave Kurt the dependency claim, but a custodial parent keeps this status.\n3. **Cyrus (B4).** He has no divorce decree, and Joanna will not sign a joint return. He is not considered unmarried either, because she lived in the home from July 1 to August 3, inside the last six months of the year. That leaves **Married filing separately**.\n4. **Delia (B5).** Agnes is her dependent (step 8), and Delia pays more than half the cost of the assisted living facility, which is Agnes's home. A dependent parent need not live with the taxpayer, so Delia is **Head of household**.\n5. **Emmett (B6).** Sloane is his dependent (step 10) but is not related to him. A person who qualifies only by living in the household never makes the taxpayer head of household, so he files as **Single**.\n6. **Glen (B7).** Farrah died in October 2026, he has not remarried, and the executor agrees: **Married filing jointly**. Surviving spouse status could not start until 2027, and it would need a dependent child.\n7. **Owen (second table, B2).** He is Abel's son, under 24, a full-time student, and does not support himself. The dormitory is a temporary absence. His $12,000 of wages does not matter, because this category has no income limit: **Qualifying child**.\n8. **Agnes (B3).** Her Social Security is not taxable, so it is left out. Her gross income is the $4,800 of interest, under $5,300. A parent is a listed relative, and Delia provides more than half of her support: **Qualifying relative**.\n9. **Rhys (B4).** Test both categories. At 25 he is too old to be a qualifying child, student or not. A nephew is a listed relative, but his $9,000 of wages is above $5,300. He is **Not a dependent**, even though Delia supports him.\n10. **Sloane (B5).** She is not a listed relative, so she must live in the household all year, and she did. She had no income, and Emmett provided all of her support: **Qualifying relative**.",
       "followups": [
         "What if Joanna had moved out in June?",
-        "What status could Abel use after 2027?",
-        "Why are Agnes's Social Security benefits left out?"
+        "Which status could Abel use for 2028?",
+        "What if Glen had remarried in December 2026?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00030.tbs-exhibits.v1",
+      "id": "TBS-REG-00030.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Summaries.** Both tables come from these notes. For each status, check marital status at December 31, who lived in the home and when, and who paid for it. Compare move-out and death dates with the year's second half and prior years. For Bettina, decide what Form 8332 changes. For each person in the second table, check relationship, age, student status, residence, gross income, and support.",
+      "text": "**Client Summaries.** Both tables come from these six notes. Read each note once for the client's status and again for any person the second table asks about.\n\n- **Abel.** Set the year Rosa died beside 2026, and check who lived in the home. For Owen, look at his age, his studies, and his support, then decide whether time in a dormitory or his summer wages count against him.\n- **Bettina.** Compare the date of the divorce with the last day of the year. Then decide what Form 8332 hands over to Kurt and what it does not.\n- **Cyrus.** Set the date Joanna moved out beside the start of the last six months of the year. Her refusal to sign removes one of the choices.\n- **Delia.** Two people need testing. For Agnes, decide which of her income counts and whether it matters that she lives elsewhere. For Rhys, check his age against the limit for a student, then his wages against the $5,300 in the task.\n- **Emmett.** Ask how Sloane qualifies as a dependent, if she does: by relationship, or by living in the household. Then ask whether that kind of dependent affects filing status.\n- **Glen.** Note the year Farrah died, whether Glen has remarried, and what the executor has agreed to.\n\nThe costs of the home matter only for the statuses that require paying more than half of them. Agnes's age and Kurt's two weekends a month change no answer.",
       "followups": [
-        "What counts as gross income for a qualifying relative?",
-        "What does Form 8332 do?",
-        "Does time away at college break residency?"
+        "Does a scholarship count as support a student provides?",
+        "How is lodging valued when measuring support?",
+        "Can a baby born in November be a qualifying child?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00030.tbs-concept": 2,
-    "TBS-REG-00030.tbs-steps": 2,
-    "TBS-REG-00030.tbs-exhibits": 1
+    "TBS-REG-00030.tbs-concept": 3,
+    "TBS-REG-00030.tbs-steps": 3,
+    "TBS-REG-00030.tbs-exhibits": 2
   }
 }

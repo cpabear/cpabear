@@ -3,45 +3,45 @@
   "hash": "f3ac86b40edc",
   "answers": [
     {
-      "id": "TBS-REG-00007.tbs-concept.v2",
+      "id": "TBS-REG-00007.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A CPA's ability to withhold or share client information depends on narrow privileges and on duties that protect the information.\n\n- **Section 7525.** It protects tax advice from a CPA only in noncriminal tax matters. It does not cover return preparation.\n- **State privilege.** A state's accountant-client privilege generally does not apply in a federal tax matter.\n- **Attorney's engagement.** Work done to help an attorney advise a client may fall under the attorney-client privilege, even in criminal matters.\n- **Fifth Amendment.** It is personal and does not stop an accountant from producing a client's documents.\n- **Disclosure and security.** Using return information for another purpose generally needs written consent. A breach of unencrypted information about 500 or more clients must be reported to the Federal Trade Commission.\n\nCheck each passage of the memo against the matching rule. See [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications).",
+      "text": "A CPA must keep client information private, but that duty rarely lets the CPA refuse the government. To withhold something from the IRS, a privilege has to cover it, and federal law has no general privilege for accountants. The ones that exist are narrow.\n\n- **Section 7525.** It protects tax advice from a CPA as if an attorney had given it, but only in noncriminal tax matters. It does not cover preparing a return, because that information is meant to be reported.\n- **Attorney-client privilege.** It can extend to a CPA whom an attorney engages to help the attorney give legal advice. It applies in criminal matters as well as civil ones.\n- **State privileges.** Many states protect what clients tell accountants, but those laws generally do not apply in federal tax matters.\n- **Fifth Amendment.** It protects a person from being forced to testify against himself or herself. It belongs to that person and does not travel with documents.\n\nTwo other duties apply when no one is demanding anything.\n\n- **Consent.** A preparer needs written consent to disclose return information for a purpose such as a loan application. Disclosing it without consent can bring a civil penalty and, if done knowingly or recklessly, a criminal charge.\n- **Security.** After a breach of unencrypted information about 500 or more clients, the firm must tell the Federal Trade Commission within 30 days of discovering it.\n\nFor each passage of the memo, ask who wants the information, whether the matter is civil or criminal, and whether the item is advice, return preparation, or the client's own records. See [Privileged Communications](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privileged-communications).",
       "followups": [
-        "What is a Kovel arrangement?",
-        "Who counts as a federally authorized tax practitioner?",
-        "What is the difference between §6713 and §7216?"
+        "When may a preparer disclose return information without consent?",
+        "Does §7525 cover advice that promotes a tax shelter?",
+        "Must a CPA return records when fees are unpaid?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00007.tbs-steps.v2",
+      "id": "TBS-REG-00007.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"Section 7525 protects our March 14...\"** This is CPA tax advice in a civil examination, so §7525 applies. Keep the original text.\n2. **\"The same privilege protects our workpapers...\"** Section 7525 does not reach return preparation. Choose the version saying the workpapers are not privileged.\n3. **\"Because §7525 also applies in criminal...\"** Criminal Investigation's summons is a criminal matter, where §7525 does not apply. Choose the version saying it does not protect the letter.\n4. **\"Mr. Ashby may assert his Fifth Amendment...\"** The privilege is personal, and the summons is addressed to the firm, so it compels nothing from him. Choose the version saying he cannot use it to stop the firm from producing his records.\n5. **\"In addition, our state's accountant-client...\"** A state accountant-client privilege generally does not apply in a federal tax matter. Delete the text.\n6. **\"If Ms. Okafor engages our firm...\"** When an attorney engages an accountant to help her advise a client, their confidential communications may come under the attorney-client privilege, even in criminal matters. Keep the original text.\n7. **\"Ms. Whitcombe's approval by phone...\"** An oral approval is not enough. Choose the version saying that before we send her return, she must sign and date a written consent naming the lender and the information.\n8. **\"Disclosing return information without...\"** A civil penalty under §6713 and a misdemeanor under §7216 are the right consequences. Keep the original text.\n9. **\"Because fewer than 1,000 clients' records...\"** The laptop held unencrypted data on 620 clients, over the 500 threshold. Choose the version requiring FTC notice as soon as possible, within 30 days of discovery.",
+      "text": "1. **\"Section 7525 protects our March 14, 2025, memo...\"** The document request calls this a civil examination, and the memo advised Bramble on whether it could deduct a settlement. That is tax advice from a CPA in a noncriminal matter: **[Original text]**. An attorney need not be involved.\n2. **\"The same privilege protects our workpapers...\"** The workpapers were used to prepare the 2024 return, and §7525 does not reach return preparation. Choose the version that begins **\"Our workpapers for Bramble's 2024 return are not privileged, because §7525 does not cover return preparation\"**. The firm owns its workpapers, but owning them does not make them privileged.\n3. **\"Because §7525 also applies in criminal...\"** Criminal Investigation issued the summons, so this is a criminal matter. The letter is tax advice, but the privilege is not available: **\"Because §7525 applies only in noncriminal tax matters, it does not protect our September 16, 2024, advice letter\"**. Neither the letter's age nor whether charges have been filed matters.\n4. **\"Mr. Ashby may assert his Fifth Amendment...\"** The summons orders the firm, not Mr. Ashby, to produce the records. The privilege is personal, so the firm cannot use it for him either: **\"Mr. Ashby cannot use his Fifth Amendment privilege to keep us from producing\"** the records.\n5. **\"In addition, our state's accountant-client privilege...\"** A state privilege generally has no force in a federal tax matter. Both revisions still claim that it protects something, so choose **[Delete Text]**.\n6. **\"If Ms. Okafor engages our firm...\"** She is an attorney who needs help understanding the records so that she can advise her client. The attorney-client privilege may cover confidential communications for that purpose, even in a criminal matter: **[Original text]**. The version that relies on §7525 is wrong, because an attorney's involvement does not extend it to criminal matters.\n7. **\"Ms. Whitcombe's approval by phone...\"** The office log shows only an oral approval, and a mortgage application is not return preparation: **\"Before we send Ms. Whitcombe's 2026 return to Fairhaven Home Loans, she must sign and date a written consent\"** that names the lender and the information. With that consent, the firm may send it.\n8. **\"Disclosing return information without...\"** Section 6713 is the civil penalty and §7216 is the misdemeanor: **[Original text]**. The §6694 penalty is for understating tax.\n9. **\"Because fewer than 1,000 clients' records...\"** The threshold is 500, and the log shows 620 clients on a drive that was not encrypted. Choose the version that says the firm **\"must notify the Federal Trade Commission as soon as possible, and no later than 30 days after discovering the theft on June 8\"**.",
       "followups": [
-        "Why can't the firm assert the client's Fifth Amendment privilege?",
-        "What must a written consent to disclose include?",
-        "Who must follow the FTC Safeguards Rule?"
+        "What if the Bramble examination became a criminal investigation?",
+        "Can the IRS summon an auditor's tax accrual workpapers?",
+        "What if Ms. Okafor asked us to prepare his returns?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00007.tbs-exhibits.v1",
+      "id": "TBS-REG-00007.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Information Document Request (Excerpt).** This is for the Bramble passages. Note who is asking, whether the examination is civil, and what each item is: advice or return preparation material.\n\n**IRS Summons (Excerpt).** This is for the Ashby passages. Note that Criminal Investigation issued it, and what each item is.\n\n**Email from Mr. Ashby's Attorney.** Check the passages on Ms. Okafor's proposed engagement and on the Fifth Amendment against her two questions.\n\n**Office Log (Excerpt).** This supports the Whitcombe and laptop passages. Note how Ms. Whitcombe approved, who would receive her return, when the theft was discovered, whether the drive was encrypted, and how many clients' data it held.",
+      "text": "**Information Document Request (Excerpt).** This decides the two Bramble passages.\n\n- **The subject line.** It tells you what kind of matter this is, which is the first test for a tax practitioner's privilege.\n- **The two items.** Ask what each document was made for. One answered a question, and the other supported a return. Do not assume that they get the same treatment.\n- **The dates and the size of the settlement.** They only identify the documents.\n\n**IRS Summons (Excerpt).** This decides most of the Ashby passages.\n\n- **Who issued it.** Compare the issuer with the one in the first exhibit, and ask what that does to each privilege the memo claims.\n- **Who must respond.** Note to whom the summons is addressed. This matters when you test who is being compelled to do something.\n- **The two items.** One is the firm's own advice, and the other is records that came from the client.\n\n**Email from Mr. Ashby's Attorney.** It asks two questions, and the memo answers both.\n\n- **The engagement.** Note who would engage the firm, for what purpose, and which privilege would apply to that kind of relationship.\n- **The records.** Compare Mr. Ashby's idea with what the summons orders and whom it orders to do it.\n\n**Office Log (Excerpt).** This is for the last three passages.\n\n- **June 7 and 8.** Write down the number of clients, whether the drive was encrypted, and the date the theft was discovered. Compare them with the threshold and the deadline. The police report changes no answer.\n- **June 9.** Note the form in which Ms. Whitcombe gave her approval, who would receive the return, and why. Then decide whether that is enough for a disclosure of this kind. The email planned for June 11 shows only that nothing has been sent yet.",
       "followups": [
-        "When does the §7525 privilege apply?",
-        "Does a state accountant-client privilege bind the IRS?",
-        "When must a preparer report a data breach?"
+        "Can a CPA answer a summons without breaching confidentiality?",
+        "Does the AICPA Code also limit what a CPA discloses?",
+        "What must a preparer do under the Gramm-Leach-Bliley Act?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00007.tbs-concept": 2,
-    "TBS-REG-00007.tbs-steps": 2,
-    "TBS-REG-00007.tbs-exhibits": 1
+    "TBS-REG-00007.tbs-concept": 3,
+    "TBS-REG-00007.tbs-steps": 3,
+    "TBS-REG-00007.tbs-exhibits": 2
   }
 }

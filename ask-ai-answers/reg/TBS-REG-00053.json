@@ -3,45 +3,45 @@
   "hash": "9602fad98301",
   "answers": [
     {
-      "id": "TBS-REG-00053.tbs-concept.v2",
+      "id": "TBS-REG-00053.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Two tests apply: who controls a worker, and who receives a foreign payment and why.\n\n- **Employees.** Control over what is done and how makes a worker an employee, whatever the contract says.\n- **Workers classed by statute.** Certain full-time traveling salespeople are statutory employees: FICA is withheld, but not income tax. Direct sellers paid on sales under a written contract are statutory nonemployees, with no withholding.\n- **Bribes.** The FCPA bars payments to foreign officials, parties, or candidates to win or keep business, even through an agent.\n- **Exceptions and defenses.** Small payments to speed routine, nondiscretionary action are allowed. So are payments lawful under written foreign law, and reasonable, bona fide promotional expenses.\n- **Accounting provisions.** Books, records, and internal control rules apply only to issuers.\n\nKestrel is privately held, which matters for that last rule. See [Anti-Bribery Provisions](/reg/business-law/government-regulation-of-business#anti-bribery-provisions).",
+      "text": "Both parts of this task look past labels. For a worker, the question is who controls the work, not what the contract says. For a payment abroad, it is who receives the money and what it is meant to buy.\n\n- **Common law employee.** The business has the right to control what is done and how. Look at training, hours, tools, the way the worker is paid, and how long the relationship lasts. The business withholds income tax and FICA and issues a Form W-2.\n- **Independent contractor.** The business controls only the result. It withholds nothing and reports payments on Form 1099-NEC once they reach the threshold.\n- **Workers classified by statute.** Full-time traveling salespeople who take orders from retailers and similar customers can be statutory employees, for FICA but not for income tax withholding. They must do the work personally, have a continuing relationship, and have no substantial investment beyond transportation. Direct sellers can be statutory nonemployees if their pay depends on sales and a written contract says that they are not employees for tax purposes.\n- **Bribery.** The FCPA bars giving anything of value to a foreign official, directly or through someone else, to win or keep business or to gain preferential treatment. A company that a foreign government owns or controls can count as part of that government. A small payment to speed up a routine act that the official must perform anyway is allowed. There are two defenses: the payment is lawful under the country's written laws, or it is a reasonable expense directly related to promoting a product.\n- **Accounting provisions.** The rules on books, records, and internal controls apply to issuers.\n\nFor Kestrel, weigh the facts in each row and each numbered payment, then check its registration status. See [Government Regulation of Business](/reg/business-law/government-regulation-of-business#introduction).",
       "followups": [
-        "What factors show control over a worker?",
-        "Who counts as a foreign official?",
-        "What is a domestic concern under the FCPA?"
+        "Which other workers are statutory employees?",
+        "What does misclassifying an employee cost a business?",
+        "Can an employer ask the IRS to classify a worker?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00053.tbs-steps.v2",
+      "id": "TBS-REG-00053.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Marisol (first table, B2).** Kestrel sets her shift, trains her, supplies equipment, and pays by the hour with no end date. She is an employee despite the contract, with income tax and FICA withheld and a W-2.\n2. **Devin (B3).** A one-day job with his own studio and methods makes him a contractor. $1,500 is below $2,000, so no 1099-NEC.\n3. **Harper (B4).** Harper sets her own schedule, uses her own equipment, pays her own expenses, and has other clients, so she is an independent contractor. Kestrel withholds nothing. Her $18,000 is over the $2,000 threshold, so a 1099-NEC is required.\n4. **Rafael (B5).** He is a full-time traveling salesperson selling to retailers for resale, with no substantial investment beyond his car. He is a statutory employee: withhold FICA only, and issue a W-2.\n5. **Tanya (B6).** She sells in homes, is paid on sales, and has the required written contract. She is a statutory nonemployee, with no withholding and a 1099-NEC.\n6. **Customs clerk (second table, B2).** Processing qualified papers is routine, so this is a permitted facilitating payment.\n7. **Oil company director (B3).** A government-owned company's employees are foreign officials, and this payment was made to win a contract. Paying through an agent does not help, because Kestrel's manager knew the money would be passed on. It violates the anti-bribery provisions.\n8. **Retail manager (B4).** A private company's manager is not a foreign official, so it is outside these provisions.\n9. **Ministry engineers (B5).** Economy travel for a plant demonstration is a bona fide promotional expenditure defense.\n10. **Trade official (B6).** The official chooses who gets a license, so the payment buys a decision and does not just speed up routine work. Local custom is no defense, because only a written law of the country counts. It violates the anti-bribery provisions.\n11. **Books and records (third table, B2).** Answer No, because they apply only to issuers, and Kestrel is privately held.",
+      "text": "1. **Marisol (first table, B2).** Kestrel sets her shift, trained her, supplies the equipment, and pays by the hour with no end date. That is control over how she works, and the signed agreement does not change it: **Employee: withhold income tax and FICA; Form W-2**.\n2. **Devin (B3).** He used his own studio, made his own choices, and did one job for a flat fee, so he is a contractor. The $1,500 is below the $2,000 in the task: **Independent contractor: no withholding; no Form 1099-NEC required**.\n3. **Harper (B4).** Her own office, equipment, expenses, and clients, and a fixed fee for one project, also show a contractor. The $18,000 is over the threshold: **Independent contractor: no withholding; Form 1099-NEC**.\n4. **Rafael (B5).** Kestrel does not direct how he sells, so he fails the control test for an employee. But he works full time taking orders from retailers for resale, does the work personally, has only a car invested, and has been there since 2019. The statute makes him a **Statutory employee: withhold FICA but not income tax; Form W-2**.\n5. **Tanya (B6).** She sells in customers' homes, is paid only on sales, and has the written contract: **Statutory nonemployee: no withholding; Form 1099-NEC**. The $9,400 is over the threshold.\n6. **Customs clerk (second table, B2).** The papers met every requirement, so the clerk had nothing to decide. The $60 only bought speed: **Permitted: a facilitating payment for routine governmental action**.\n7. **Oil company director (B3).** The government owns and controls Petrovia, so its employees are foreign officials, and the money was to win a contract. Using an agent is no shield, because the manager knew where the money was going: **Violates the anti-bribery provisions**.\n8. **Alpenhaus manager (B4).** Alpenhaus is privately owned: **Outside the anti-bribery provisions: the recipient is not a foreign official**. The payment may still break other laws.\n9. **Ministry engineers (B5).** They are foreign officials, but economy travel to see the stoves demonstrated, with no extras, is a **Defense: reasonable and bona fide promotional expenditure**.\n10. **Trade official (B6).** This official chooses among competing applicants, so the $4,000 bought a favorable decision, not speed. Local custom is no defense, and no written law permits the payment: **Violates the anti-bribery provisions**.\n11. **Books and records (third table, B2).** The memo says that Kestrel is privately held, with no securities registered with the SEC: **No, because they apply only to issuers**. Violating the bribery rules does not make it one.",
       "followups": [
-        "What is a facilitating payment?",
-        "How do statutory employees differ from common law employees?",
-        "Can a commercial bribe break other laws?"
+        "What if Devin had been paid $2,500 for the shoot?",
+        "Who pays Rafael's and Tanya's Social Security tax?",
+        "What if Kestrel's stock were registered with the SEC?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00053.tbs-exhibits.v1",
+      "id": "TBS-REG-00053.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Worker Profiles.** Each row drives one worker in the first table. Weigh who controls the hours, methods, and tools, and whether the person serves others. For Rafael and Tanya, check the facts that could bring a statutory category, including any written contract. Compare each contractor's pay with the 1099-NEC threshold in the task.\n\n**Internal Audit Memo.** The numbered payments drive the second table. For each, identify who gets the money, what it buys, whether the official has discretion, and what written law allows. The first paragraph gives Kestrel's ownership and registration status, which decides the third table. You can skip the international sales total and percentage.",
+      "text": "**Worker Profiles.** This is for the first table. Read each row in two passes: first for status, then for what Kestrel must file.\n\n- **The \"Terms and facts\" column.** Sort the facts into three groups: who controls the methods and hours, who supplies the tools and bears the costs, and whether the relationship has an end. What a contract calls the worker is only one fact among many.\n- **Rafael and Tanya.** Before you apply the control test, check whether their kind of work is on one of the lists in the statute. Then look for each condition: the customers they sell to, how they are paid, what they have invested, and what is in writing.\n- **The \"Paid in 2026\" column.** For anyone who is not an employee, compare the amount with the threshold in the task.\n\n**Internal Audit Memo.** This is for the second and third tables.\n\n- **The first paragraph.** It tells you whether Kestrel is an issuer. Use it for the last question.\n- **Payments 1 and 5.** Both go to government employees. Compare what each one had to decide. The remark about local custom in payment 5 should be tested against the wording of the defense that comes closest to it.\n- **Payments 2 and 3.** Both go to someone who buys for a company. Compare who owns the two companies. For payment 2, also ask what Kestrel's manager knew about the agent.\n- **Payment 4.** Look at the class of travel, the purpose of the trip, and what was left out of it.\n- **International sales.** The amount and the percentage change no answer.",
       "followups": [
-        "What tests decide whether someone is an employee?",
-        "When must a business file Form 1099-NEC?",
-        "When are promotional travel expenses a defense?"
+        "Does an official's rank matter under the FCPA?",
+        "How do the FCPA's two parts differ?",
+        "How does a statutory employee deduct business expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00053.tbs-concept": 2,
-    "TBS-REG-00053.tbs-steps": 2,
-    "TBS-REG-00053.tbs-exhibits": 1
+    "TBS-REG-00053.tbs-concept": 3,
+    "TBS-REG-00053.tbs-steps": 3,
+    "TBS-REG-00053.tbs-exhibits": 2
   }
 }

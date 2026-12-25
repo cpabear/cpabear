@@ -3,45 +3,45 @@
   "hash": "11b87166d2cc",
   "answers": [
     {
-      "id": "TBS-REG-00023.tbs-concept.v2",
+      "id": "TBS-REG-00023.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Everything you receive is gross income unless a specific rule excludes it. So test each item for an exclusion, and check how far that exclusion reaches.\n\n- **Interest and gifts.** State and local bond interest and gifts received are excluded. U.S. Treasury interest is federally taxable.\n- **Recoveries.** A refund of a deducted tax is income only to the extent the deduction helped. Damages for a physical injury are excluded, but punitive damages are not.\n- **Payments with a taxable part.** Interest inside life insurance installments is taxable. So is scholarship money for room and board.\n- **Fringe benefits.** Exclusions cover the first $50,000 of group-term life, employee discounts up to the employer's gross profit percentage, small noncash gifts, and limited service awards. Gift cards are taxable.\n\nSeveral Ledesma items are only partly taxable, so split them. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
+      "text": "Gross income starts from everything. Whatever makes a taxpayer richer is included unless a specific rule leaves it out. Most of those rules have an edge, so the work is to find the exclusion and then see where it stops.\n\n- **Interest.** Interest on state and local bonds is excluded. Interest from banks and from the federal government is not.\n- **Gifts and life insurance.** The recipient of a gift has no income, whatever its size. Life insurance paid at death is excluded too, but when the insurer pays in installments, it adds interest, and that part is taxable.\n- **Money coming back.** Under the tax benefit rule, a refund of something deducted in an earlier year is income only to the extent the deduction saved tax. For itemizers, that means the excess of their deductions over the standard deduction, if it is less than the refund.\n- **Damages.** Compensation for a physical injury is excluded, even the part that replaces wages. Punitive damages punish the wrongdoer rather than make up a loss, and they are always taxable.\n- **Scholarships.** A degree candidate excludes what pays for tuition, required fees, and required books. Living costs are taxable.\n- **Benefits from an employer.** The cost of group-term life coverage is excluded up to $50,000 of coverage. A discount on merchandise is excluded up to the employer's gross profit percentage of the customer price. Small noncash gifts are excluded, as are certain awards for length of service. Cash, and anything that works like cash, is not.\n\nFor the Ledesmas, most items mix a taxable part with an excluded part, so split each one by what it pays for before you choose an amount. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
       "followups": [
-        "How does the tax benefit rule work?",
-        "Why are punitive damages always taxable?",
-        "Which fringe benefits are de minimis?"
+        "Are damages for emotional distress taxable?",
+        "When is a canceled debt left out of income?",
+        "When is a bonus taxed if I collect it later?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00023.tbs-steps.v1",
+      "id": "TBS-REG-00023.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Interest (B2).** The municipal bond interest is excluded. The certificate and Treasury interest are taxable: $1,400 + $600 = $2,000.\n2. **Gift (B3).** A gift is not income to the person who receives it, so include $0.\n3. **State refund (B4).** Itemizing beat the standard deduction by only $33,100 - $31,500 = $1,600. Only that much of the $2,400 refund gave a tax benefit, so include $1,600.\n4. **Settlement (B5).** Compensation for the broken leg, including lost wages, is excluded. The $20,000 of punitive damages is taxable.\n5. **Life insurance (B6).** Spread the $180,000 death benefit over 10 payments, which excludes $18,000 a year. The rest is interest: $21,600 - $18,000 = $3,600.\n6. **Fellowship (B7).** Tuition, fees, and required books are excluded for a degree candidate. Room and board is not, so include $5,800.\n7. **Group-term life (B8).** Only the first $50,000 of coverage is free. For the other $150,000, use the IRS premium, not Kestrel's: 150 × $0.15 × 12 = $270.\n8. **Refrigerator (B9).** The discount is $3,600 - $2,160 = $1,440. The exclusion is limited to the gross profit share, 30% × $3,600 = $1,080. Include the excess, $360.\n9. **Gifts and award (B10).** A gift card works like cash, so include $200. The ham is de minimis. The watch qualifies as a length of service award within the $400 limit, so it is excluded.",
+      "text": "1. **Interest (B2).** Leave out the $2,300 on the City of Marlow bonds. The bank and the Treasury notes are taxable: $1,400 + $600 = **$2,000**. Treasury interest escapes only state income tax.\n2. **Gift (B3).** The person who receives a gift has no income from it: **$0**. The $6,000 choice subtracts the annual gift tax exclusion, which concerns the giver, not Tomas.\n3. **State tax refund (B4).** The organizer notes show itemized deductions of $33,100 in 2025, against a standard deduction of $31,500. Itemizing gained only $33,100 - $31,500 = $1,600. State and local taxes were under the $40,000 cap, so no other adjustment is needed. Take the lesser of the $2,400 refund and the $1,600 benefit: **$1,600**.\n4. **Settlement (B5).** The $37,000 and the $8,000 both compensate for a broken leg, and lost wages are covered when a physical injury caused them. The medical costs were never deducted, so nothing is recovered there. Only the punitive damages are income: **$20,000**.\n5. **Life insurance (B6).** Spread the death benefit in the insurer's letter over the 10 payments: $180,000 ÷ 10 = $18,000 is excluded each year. The rest is interest: $21,600 - $18,000 = **$3,600**.\n6. **Fellowship (B7).** Tomas is a degree candidate and need not work for it. Tuition and fees of $15,000 and required books of $1,200 are excluded. Room and board is not: **$5,800**.\n7. **Group-term life (B8).** Coverage above the free amount is $200,000 - $50,000 = $150,000, or 150 units of $1,000. Use the IRS rate, not the $640 that Kestrel paid: 150 × $0.15 × 12 = **$270**.\n8. **Refrigerator (B9).** The discount was $3,600 - $2,160 = $1,440. The exclusion stops at the gross profit percentage of the customer price: 30% × $3,600 = $1,080. The excess is taxable: $1,440 - $1,080 = **$360**.\n9. **Holiday gifts and award (B10).** The gift card is as good as cash, so its **$200** is taxable. The ham is a small noncash gift. The watch is excluded: it is tangible, given at a dinner for length of service, and under the $400 limit that applies without a qualified plan. Her last award was in 2021, more than four years earlier.",
       "followups": [
-        "What if the Ledesmas had taken the standard deduction?",
-        "Why are lost wages excluded from the settlement?",
-        "When is a service award taxable?"
+        "What if the Ledesmas had taken the standard deduction in 2025?",
+        "What if the fellowship had required Tomas to teach?",
+        "What if Corinne had paid $100 toward her life coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00023.tbs-exhibits.v1",
+      "id": "TBS-REG-00023.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Organizer Notes.** This covers the interest, gift, refund, and settlement rows. Separate the interest by issuer. For the refund, compare last year's itemized deductions with the standard deduction and the tax cap. Split the settlement by what each amount pays for.\n\n**Letter from Bellweather Mutual Life.** Use the death benefit, the number of installments, and the installment amount to decide what part of the first payment is taxable.\n\n**Benefits Statement from Kestrel Home Goods.** For life insurance, use the coverage and IRS uniform premium; decide whether Kestrel's premium matters. For the refrigerator, use both prices and the gross profit percentage. For the gifts and award, look at the form of each, its value, and the last award's date.\n\n**Scholarship Award Letter.** For the fellowship row, check what each part pays for and whether Tomas must work for it.",
+      "text": "**Client Organizer Notes.** This covers the first four rows.\n\n- **Interest.** Sort the three amounts by who pays them: a city, a bank, or the federal government.\n- **Gift.** Ask whether the size of a gift matters to the person who receives it.\n- **State tax refund.** Compare the 2025 itemized deductions with the 2025 standard deduction, then compare that difference with the refund. The cap tells you whether all of the state tax was deducted.\n- **Lawsuit settlement.** Take the three parts one at a time and ask what each one is for. The sentence about medical costs tells you whether an earlier deduction comes into it.\n\n**Letter from Bellweather Mutual Life.** This is for the installment. Use the death benefit, the number of payments, and the amount of each payment to separate the benefit itself from what the insurer adds for paying over time. The date of death and the payment dates change no answer.\n\n**Benefits Statement from Kestrel Home Goods.** This is for the last three rows.\n\n- **Group-term life.** Find how much coverage is above the free amount. Two costs are given, the premiums Kestrel paid and the IRS rate, so decide which one the law uses.\n- **Employee purchase.** Work out the discount, then the most that can be excluded, and compare the two. Take care which price the gross profit percentage applies to.\n- **Holiday gifts and service award.** Treat the three items separately. For the gifts, ask whether each one works like money. For the watch, check what it is, how it was given, its cost, and when Corinne last received an award.\n\n**Scholarship Award Letter.** This is for the fellowship. Match each part of the $22,000 with what it pays for. Then check two conditions: whether Tomas is seeking a degree and whether the money pays for any work.",
       "followups": [
-        "How are municipal and Treasury interest taxed?",
-        "What limits a qualified employee discount?",
-        "Which scholarship uses are tax-free?"
+        "How does the cap on state taxes affect a taxable refund?",
+        "Is employer-paid coverage on a spouse's life taxable?",
+        "Which employees cannot receive a tax-free safety award?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00023.tbs-concept": 2,
-    "TBS-REG-00023.tbs-steps": 1,
-    "TBS-REG-00023.tbs-exhibits": 1
+    "TBS-REG-00023.tbs-concept": 3,
+    "TBS-REG-00023.tbs-steps": 2,
+    "TBS-REG-00023.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "2b9541af4781",
   "answers": [
     {
-      "id": "TBS-REG-00062.tbs-concept.v2",
+      "id": "TBS-REG-00062.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Each penalty has its own base, rate, and escape routes, so test each one separately.\n\n- **Late filing.** 5% of the unpaid tax per month or part month, up to 25%. It drops by the late-payment penalty for months where both apply.\n- **Late payment.** 0.5% of the unpaid tax per month or part month.\n- **Accuracy.** 20% of the underpayment from, for example, a substantial understatement. Substantial authority, disclosure with a reasonable basis, or reasonable cause can protect an item.\n- **Estimated tax.** No penalty applies if tax after withholding is under $1,000, or if a full 12-month prior year showed no tax and the taxpayer was a U.S. citizen or resident.\n\nHere, each client's facts decide which of these rules bites. See [Taxpayer Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#taxpayer-penalties).",
+      "text": "Each federal tax penalty punishes a different failure, so each has its own base, its own rate, and its own ways out. Test them one at a time, and begin with the amount that the rate applies to.\n\n- **Filing late.** The penalty is 5% of the unpaid tax for each month or part of a month, up to 25%. The base is what was still owed at the due date, not the total tax, because that is all the government went without.\n- **Paying late.** The penalty is 0.5% of the unpaid tax for each month or part of a month, with its own 25% limit. In a month when both penalties apply, the filing penalty is reduced by the payment penalty, so the two together cost 5%, not 5.5%.\n- **Reporting too little tax.** The penalty is 20% of the underpayment caused by a substantial understatement. For an individual, that is one above the greater of 10% of the correct tax or $5,000. Two kinds of item come out of the understatement first: one with substantial authority, disclosed or not, and one that was disclosed and has a reasonable basis. Reasonable cause with good faith works differently. It leaves the understatement alone but protects that part from the penalty.\n- **Paying too little during the year.** No penalty applies if less than $1,000 is owed after withholding. None applies either to a U.S. citizen or resident whose prior year was a full 12 months with no tax liability.\n\nFor Cyprian, the dates and the unpaid balance decide. For Henrike, it is what supports each item and what she disclosed. For Wilmer and Saoirse, compare withholding and the prior year with the exceptions. See [Taxpayer Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#taxpayer-penalties).",
       "followups": [
-        "What makes an understatement substantial?",
-        "What counts as substantial authority?",
-        "How do the estimated tax safe harbors work?"
+        "Does an extension to file also extend the time to pay?",
+        "When does a valuation misstatement draw a 40% penalty?",
+        "Who has to prove fraud, and by what standard?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00062.tbs-steps.v2",
+      "id": "TBS-REG-00062.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Cyprian, late filing (first table, B2).** From the Filing and Payment Record, the unpaid tax is $54,000 - $18,000 = $36,000. The return was 7 months late, counting part months. The penalty stops at 25%, so it runs for only 5 months, at 5% less the 0.5% late-payment penalty: 4.5% × 5 × $36,000 = $8,100.\n2. **Cyprian, late payment (B3).** This penalty has run for all 7 months until he paid the unpaid tax: 0.5% × 7 × $36,000 = $1,260.\n3. **Land gain (second table, B2).** The gain was not disclosed, and forgetting a sale is not reasonable cause. It is subject to the 20% accuracy-related penalty.\n4. **Home office (B3).** The position was disclosed on Form 8275 and has a reasonable basis, which is enough to take it out. Choose removed from the understatement: disclosed, reasonable basis.\n5. **Legal fees (B4).** A Tax Court decision on nearly identical facts is substantial authority, so the item comes out even without disclosure. Choose removed from the understatement: substantial authority.\n6. **Settlement (B5).** Henrike relied on a competent CPA who had all the facts, which is reasonable cause. Choose no penalty: reasonable cause and good faith.\n7. **Threshold (third table, B2).** An understatement is substantial if it exceeds the greater of $5,000 or 10% of the correct tax. Here that is 10% × $91,000 = $9,100.\n8. **Accuracy penalty (B3).** The understatement is $91,000 - $64,000 = $27,000. Taking out the legal fees ($3,000) and home office ($5,000) leaves $19,000, which is substantial. The settlement's $5,000 has reasonable cause, so the penalty applies to $14,000: 20% × $14,000 = $2,800.\n9. **Wilmer (fourth table, B2).** No penalty, because tax owed after withholding is less than $1,000: $9,800 - $8,810 = $990.\n10. **Saoirse (B3).** No penalty, because she had a full 12-month prior year with no tax liability and is a U.S. citizen.",
+      "text": "1. **Late filing (first table, B2).** The Filing and Payment Record shows $54,000 of tax and $18,000 withheld, so $36,000 was unpaid on April 15. November 9 is 6 months and part of a seventh later, which counts as 7. The filing penalty reaches its 25% limit after 5 months, and in those months it is reduced by the payment penalty: (5% - 0.5%) × 5 × $36,000 = **$8,100**. Leaving out the reduction gives $9,000.\n2. **Late payment (B3).** This penalty is nowhere near its own 25% limit, so it runs for all 7 months until Cyprian paid: 0.5% × 7 × $36,000 = **$1,260**.\n3. **Gain on land (second table, B2).** The examination summary says that nothing was disclosed, and forgetting a sale is not reasonable cause. Choose **Subject to the 20% accuracy-related penalty**. The 75% penalty needs fraud, which the agent does not assert.\n4. **Home office (B3).** It lacks substantial authority, but Form 8275 disclosed it and it has a reasonable basis. Together those are enough: **Removed from the understatement: disclosed, reasonable basis**.\n5. **Legal fees (B4).** The agent agrees that the Tax Court decision gives substantial authority, so no disclosure was needed: **Removed from the understatement: substantial authority**. The IRS's disagreement with the decision does not change that.\n6. **Settlement (B5).** Henrike gave a competent CPA all the facts and followed the written advice: **No penalty: reasonable cause and good faith**. This item is not removed from the understatement. It only escapes the 20%.\n7. **Threshold (third table, B2).** Take the greater of $5,000 or 10% of the correct tax: 10% × $91,000 = **$9,100**. The 5% test is only for someone who claims the qualified business income deduction, and Henrike did not.\n8. **Accuracy-related penalty (B3).** The understatement is $91,000 - $64,000 = $27,000. Removing (b) and (c) leaves $27,000 - $5,000 - $3,000 = $19,000, which is above $9,100 and so substantial. The settlement's $5,000 is protected, which leaves $14,000: 20% × $14,000 = **$2,800**. The rate applies to all of it, not only to the part above $9,100.\n9. **Wilmer (fourth table, B2).** The notes give $9,800 - $8,810 = $990 owed after withholding: **No penalty: the tax owed after withholding is less than $1,000**. He needs this exception, because $8,810 is just short of 90% of his 2026 tax ($8,820) and below his 2025 tax ($9,600).\n10. **Saoirse (B3).** She is a U.S. citizen, and her 2025 return covered the full year and showed no tax: **No penalty: a full 12-month prior year with no tax liability**. Owing $6,400 for 2026 does not matter.",
       "followups": [
-        "Why is the late-filing penalty reduced?",
-        "What would the penalty be without the CPA's advice?",
-        "What if Wilmer had owed $1,000 after withholding?"
+        "What if Cyprian had filed for an extension by April 15?",
+        "What if the agent had proved fraud on the land sale?",
+        "What if Henrike had not filed Form 8275?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00062.tbs-exhibits.v1",
+      "id": "TBS-REG-00062.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Filing and Payment Record.** This is for Cyprian's two penalties. Use the due date, filing date, total tax, and withholding, and see when the balance was paid. His excuse is not reasonable cause, and adjusted gross income does not affect these penalties.\n\n**Examination Report Summary.** The two tax totals and the four adjustments drive the second and third tables. For each adjustment, look at disclosure, the level of authority, and any reasonable cause facts. The notes below the table matter for the substantial understatement test. Adjusted gross income does not.\n\n**Notes on Estimated Tax.** These are for the fourth table. For Wilmer, compare total tax with withholding, and note the prior-year figures. For Saoirse, look at her citizenship, how long her 2025 tax year was, and what that return showed.",
+      "text": "**Filing and Payment Record.** This is for Cyprian's two penalties in the first table.\n\n- **Tax and payments.** Use the total tax, the withholding, and the lack of estimated payments to find what was unpaid at the due date. That is the base for both amounts.\n- **Dates.** Count the months from the original due date to the filing date, and remember how a part month counts. Then ask whether each penalty runs for all of them or stops at a limit.\n- **The note under the table.** It rules out reasonable cause and the two events that change the late-payment rate. Adjusted gross income changes no answer.\n\n**Examination Report Summary.** This is for the second and third tables.\n\n- **The two tax totals.** Their difference is the starting understatement. One of them also sets the threshold.\n- **The four adjustments.** Ask the same questions of each: was it disclosed, how strong is its support, and is there a fact that shows reasonable cause? Then decide whether the item leaves the understatement, stays but is protected, or bears the penalty.\n- **The notes under the adjustments.** The one on the qualified business income deduction tells you which percentage the threshold uses. The one on tax shelters and fraud tells you which special rules to leave aside. Adjusted gross income changes no answer.\n\n**Notes on Estimated Tax.** This is for the fourth table.\n\n- **Wilmer.** Subtract the withholding from the total tax, and compare the result with the dollar exception. The 2025 figures let you test the safe harbors as well.\n- **Saoirse.** Read what the note says about citizenship, the length of the 2025 tax year, and the tax that return showed. Then decide whether the 2026 figures matter at all.",
       "followups": [
-        "How are months counted for late filing?",
-        "Which facts support a reasonable cause claim?",
-        "What is the estimated tax safe harbor based on prior-year tax?"
+        "Which sources count when judging substantial authority?",
+        "When is Form 8275-R used instead of Form 8275?",
+        "When does the late-payment rate rise to 1% a month?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00062.tbs-concept": 2,
-    "TBS-REG-00062.tbs-steps": 2,
-    "TBS-REG-00062.tbs-exhibits": 1
+    "TBS-REG-00062.tbs-concept": 3,
+    "TBS-REG-00062.tbs-steps": 3,
+    "TBS-REG-00062.tbs-exhibits": 2
   }
 }
