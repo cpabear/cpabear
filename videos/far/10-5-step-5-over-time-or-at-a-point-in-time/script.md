@@ -83,13 +83,13 @@ In Year 2, Kodiak spends another $300,000. But the price of steel went up, [stee
 
 ```screen
 # The bills follow their own schedule
-chart h=470 x=0..3 y=0..1000000:500000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3" right=60
+chart h=470 x=0..3 y=0..1000000:500000 $ xt="0 Start, 1 Year 1, 2 Year 2, 3 Year 3" right=40
 - @gapa area gray 0,0 1,300000 1.5,450000 1,200000
 - @gapl area gray 1.5,450000 2,700000 3,1000000 2,600000
 - @rev line green 0,0 1,300000 2,600000 3,1000000 at=0.12,330000 ;; Revenue so far
 - @bill line dark 0,0 1,200000 2,700000 3,1000000 at=1.42,800000 ;; Billed so far
-- @ca vline dark 1 at=1.04,130000 ;; Contract asset, // $100,000
-- @cl vline dark 2 at=2.04,330000 ;; Contract liability, // $100,000
+- @ca vline dark 1 at=1.04,90000 ;; Contract asset, $100,000
+- @cl vline dark 2 at=2.04,300000 ;; Contract liability, $100,000
 buckets
 - @rec Billed, but not collected ;; A receivable
 - @net Two contracts ;; Never net one against the other

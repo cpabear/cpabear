@@ -77,7 +77,7 @@ shot exam-view.png w=1080
 small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 ```
 
-So what's a simulation? A multiple-choice question gives you a few facts and four answers. A simulation gives you a small job to do. This is one from the practice pages on cpabear.com. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one is an income statement. [task] And down here is the job. Somebody drafted a statement, and you fill in what each line should be. Other simulations ask for journal entries, or choices from a list. [note] Our practice screen is laid out like the exam's, so that the real one won't surprise you. But we have no connection to the people who make the exam.
+So what's a simulation? A multiple-choice question gives you a few facts and four answers. A simulation gives you a small job to do. This is one from the practice pages on cpabear.com. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one is an income statement. [task] And down here is the job. Somebody drafted a statement, and you fill in what each line should be. Other simulations ask for journal entries, or choices from a list. [note] Our practice screen is laid out like the exam's, so that the real one feels familiar. The exam moves to an updated screen in July 2027, but what it tests stays the same. And we have no connection to the people who make the exam.
 
 ## What it covers (areas)
 
@@ -126,7 +126,7 @@ table Units | What they teach
 - @u2 2 | The financial statements, one at a time
 - @u3 3 to 9 | What a company owns and owes
 - @u4 10 to 14 | Revenue, leases, taxes, corrections, and groups of companies
-- @u5 15 and 16 | Not-for-profits, governments, and public companies
+- @u5 15 and 16 | Not-for-profits, governments, public companies, and ratios
 --- @begin
 # Where should you start?
 flow
@@ -134,7 +134,7 @@ flow
 - @no (end) Video 1.3
 ```
 
-This series follows the FAR textbook on cpabear.com, except that the basics come first. [u1] Unit 1 is the foundations. [u2] Unit 2 is the financial statements, [u3] and units 3 to 9 take the accounts one at a time, from cash to equity. [u4] Units 10 to 14 are the transactions. [u5] And the last two units are not-for-profits, governments, and public companies. [begin] So where do you start? [new] If debits and credits are new to you, or it's been a few years, [y] start with video 1.1. It assumes that you've never seen any accounting. [no] If you use them every day, skip ahead to 1.3, and see how the statements connect.
+This series follows the FAR textbook on cpabear.com, except that the basics come first. [u1] Unit 1 is the foundations. [u2] Unit 2 is the financial statements, [u3] and units 3 to 9 take the accounts one at a time, from cash to equity. [u4] Units 10 to 14 are the transactions. [u5] And the last two units cover not-for-profits, governments, public companies, and financial ratios. [begin] So where do you start? [new] If debits and credits are new to you, or it's been a few years, [y] start with video 1.1. It assumes that you've never seen any accounting. [no] If you use them every day, skip ahead to 1.3, and see how the statements connect.
 
 ## How to use a lesson (use)
 

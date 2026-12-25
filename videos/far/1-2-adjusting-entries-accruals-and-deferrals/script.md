@@ -88,10 +88,10 @@ Now turn it around, so that Cub is the one that gets paid early. On November 1, 
 
 ```screen
 # Work first: record it before any cash moves
-timeline 0..8
+timeline 0..10
 - @wk 0 December 26
 - 5 December 31 ;; Year-end
-- @pay 8 January 5 ;; Payday
+- @pay 10 January 5 ;; Payday
 - @wk span green 0..5 $3,000 of work
 journal @jw December 31, Year 1
 - @dr Dr Wages expense | 3,000

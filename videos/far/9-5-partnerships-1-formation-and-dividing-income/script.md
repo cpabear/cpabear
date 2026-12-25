@@ -160,7 +160,7 @@ An agreement can add a twist or two. Here's the first. The interest might be on 
 
 ```screen
 # Two entries close out the year
-[left 50]
+[left 56]
 journal Divide the income
 - @j1 Dr Income summary | 140,000
 - @j2 Cr Grizzly, capital | 58,000

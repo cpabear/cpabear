@@ -106,10 +106,10 @@ columns h=350 $
 - (legend) green Sales, in billions
 - @ap Apple | 405 | 479
 - @cw Costco | 89 | 303
-note @both Two ways to do well ;; Earn a lot on each sale, or make a lot of sales
+note @both Two ways to do well ;; Earn more on each sale, or sell more for each dollar of assets
 ```
 
-So how does Costco do well on $3 in every hundred? Put its sales next to a number from the balance sheet: total assets. [ap] Apple has about $405 billion of assets, and it sold about 479. So each dollar of assets brought in about a dollar twenty of sales. [cw] Costco has about 89 billion of assets, and it took in 303. That's about three dollars and forty cents for each dollar. [both] Apple earns a lot on each sale. Costco earns a little, and does it again and again. They're both very profitable. They just get there in different ways.
+So how does Costco do well on $3 in every hundred? Put its sales next to a number from the balance sheet: total assets. [ap] Apple has about $405 billion of assets, and it sold about 479. So each dollar of assets brought in about a dollar twenty of sales. [cw] Costco has about 89 billion of assets, and it took in 303. That's about three dollars and forty cents for each dollar. [both] Apple earns a lot on each sale. Costco earns a little, and does it again and again. They both make billions of dollars a year. They just get there in different ways.
 
 ## Same words, different contents (trap)
 
@@ -135,7 +135,7 @@ recap
 - @r1 Read the heading | @r1 Whose, when, and in what units
 - @r2 Divide by sales | @r2 Now size doesn't matter
 - @r3 Look for the unusual line | @r3 Services, or membership fees
-- @r4 Set sales against assets | @r4 High margin, or many sales
+- @r4 Set sales against assets | @r4 How hard the assets work
 - @r5 Check what a line holds | @r5 The same words can differ
 ```
 
@@ -150,7 +150,7 @@ Now you try one from the book. It's about membership fees, and it asks for two a
 ```screen
 # Three months earned, nine still owed
 [left 52]
-table |
+table
 - @t1 Fees, 20,000 × $60 | $1,200,000
 - @t2 Months gone by | 3 of 12
 - (total) @t3 Revenue in Year 2 | $300,000

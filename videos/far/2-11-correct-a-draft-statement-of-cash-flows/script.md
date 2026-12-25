@@ -59,7 +59,7 @@ This is the simulation, in our practice exam view. It's linked below the video. 
 ```screen
 # Read all three parts before you open an exhibit
 table Part | What it asks for | Where to look
-- @p1 1 | Six amounts in the operating section | Mostly the balance sheets
+- @p1 1 | Six amounts in the operating section | Balance sheets, ledger notes
 - @p2 2 | Where five items are reported | Ledger notes
 - @p3 3 | Two totals, investing and financing | Ledger notes, balance sheets
 --- @skip
@@ -71,7 +71,7 @@ doc Notes from the general ledger ;; Prepared by the controller
 note @rule When a fact answers none of the parts ;; Let it go, and move on.
 ```
 
-Before you open an exhibit, read all three parts. [p1] Part 1 wants six amounts in the operating section. Most are changes in a balance, so look at the balance sheets. [p2] Part 2 asks where five items are reported. For that, you need to know what happened, and the controller's ledger notes tell you. [p3] Part 3 wants two totals, investing and financing, and the notes list most of those payments too. [skip] Some of what's in the ledger notes is there to distract you. [land] In note 6, Ollerton gets land worth $150,000. [app] In December, an appraiser says $165,000. [appx] What counts is the value when Ollerton got it, so skip the appraisal. [loc] In note 9, the bank approves a $500,000 line of credit. [locx] But nothing has been borrowed. [rule] When a fact doesn't answer any of the three parts, let it go.
+Before you open an exhibit, read all three parts. [p1] Part 1 wants six amounts in the operating section. Three of them are changes in a balance, so you'll need the balance sheets. [p2] Part 2 asks where five items are reported. For that, you need to know what happened, and the controller's ledger notes tell you. [p3] Part 3 wants two totals, investing and financing, and the notes list most of those payments too. [skip] Some of what's in the ledger notes is there to distract you. [land] In note 6, Ollerton gets land worth $150,000. [app] In December, an appraiser says $165,000. [appx] What counts is the value when Ollerton got it, so skip the appraisal. [loc] In note 9, the bank approves a $500,000 line of credit. [locx] But nothing has been borrowed. [rule] When a fact doesn't answer any of the three parts, let it go.
 
 ## Your turn first (try)
 
@@ -154,7 +154,7 @@ list tight
 [right]
 list tight
 - (v@c2) @c2 Wages and interest payable
-- (v@c2+0.8) Income taxes payable
+- (v@c2+0.8) Income taxes, payable and deferred
 - (x@c3+0.5) @c3 Customer deposits ;; No line in the draft
 - (!@c4+0.5) @c4 Dividends payable ;; Has a line, but should it?
 --- @two
@@ -169,7 +169,7 @@ table tight Part 1 | Draft | Corrected
 - @r2 Change in dividends payable | 10,000 | @a2! **0**
 ```
 
-A missing line is harder to catch. So go down the balance sheets, and tick off each operating account that has a line in the draft. [c1] Receivables, inventory, prepaid rent, accounts payable. [c2] Wages and interest, income taxes. [c3] Customer deposits? There's no line for it. [c4] And dividends payable has a line, but should it? [two] Take those two together. [dep] Customer deposits rose by $12,000. Contractors paid in advance for special orders. [dep2] So the cash is in the bank, but it isn't revenue yet. [r1] That's an operating liability, [a1] so add $12,000. [div] Dividends payable rose by $10,000. That's money owed to the owners. [div2] Dividends never go through net income, so there's nothing to adjust. They're a financing item. [r2] On this line, [a2] the answer is zero. But hold on to that $10,000, because part 3 needs it.
+A missing line is harder to catch. So go down the balance sheets, and tick off each operating account that has a line in the draft. [c1] Receivables, inventory, prepaid rent, accounts payable. [c2] Wages and interest, income taxes, deferred taxes. [c3] Customer deposits? There's no line for it. [c4] And dividends payable has a line, but should it? [two] Take those two together. [dep] Customer deposits rose by $12,000. Contractors paid in advance for special orders. [dep2] So the cash is in the bank, but it isn't revenue yet. [r1] That's an operating liability, [a1] so add $12,000. [div] Dividends payable rose by $10,000. That's money owed to the owners. [div2] Dividends never go through net income, so there's nothing to adjust. They're a financing item. [r2] On this line, [a2] the answer is zero. But hold on to that $10,000, because part 3 needs it.
 
 ## The total for part 1 (total)
 

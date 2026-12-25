@@ -52,7 +52,7 @@ Start with returns. [g1] Polar Co. sells 100 speakers for $200 each, and they co
 note @w1 Standard warranty, one year ;; If it breaks, Polar fixes it.
 list tight
 - @w2 All $200 is revenue today
-- @w4 **Assurance-type:** accrue the repairs
+- @w4 **Assurance-type:** accrue its cost
 [right]
 note @x1 Extended warranty, sold for $48 ;; Two years, and it covers damage too.
 list tight
@@ -118,8 +118,8 @@ Now, back to the gift cards. Polar sells $50,000 of them. [k0] On that day it ow
 # A patent is handed over. A brand needs support
 [left 58]
 chart h=540 x=0..5 y=0..50000:25000 $ xt="0 Signed, 5 Year 5" right=40
-- @l1 line dark 0,0 0,50000 5,50000 at=0.2,43000 ;; Patent: all of it at once
-- @l2 line green 0,0 5,50000 dur=2.4 at=2.6,17000 ;; Brand: $10,000 a year
+- @l1 line dark 0,0 0,50000 5,50000 at=0.45,43000 ;; Patent: all of it at once
+- @l2 line green 0,0 5,50000 dur=2.4 at=2.25,15000 ;; Brand: $10,000 a year
 [right]
 note @l1n Functional ;; A right to use it, just as it is today
 note @l2n Symbolic ;; A right to access it, while Polar keeps it up

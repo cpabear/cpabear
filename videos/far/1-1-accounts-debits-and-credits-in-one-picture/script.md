@@ -136,7 +136,7 @@ table left Kind | Accounts | At year-end
 small @re The difference, net income, moves into an equity account called retained earnings.
 ```
 
-[open] Now Grizzly opens for business, [sale] and sells $3,000 of coffee. [cup] Its cash goes up, so there's a debit. What gets the credit? Nobody lent it this money, and the owners didn't put it in. Grizzly earned it, so it belongs to the owners. Equity goes up. But Grizzly wants to see how much it earned, so this kind of equity gets an account of its own. [rev] It's called revenue. [revu] Equity goes up on the right, so revenue does too. Now the other direction. [paid] Grizzly pays $1,800 for milk, beans, and wages, [exp] which are its expenses. That leaves less for the owners. Equity goes down on the left, [expu] so an expense goes up on the left, with a debit. [cdn] And cash goes down, with a credit. This is the one that trips people up. An expense takes a debit because it makes equity smaller. [gl] Gains and losses work the same way. They're for things outside the main business, such as selling the truck. [close] There's one more difference. [perm] Assets, liabilities, and equity carry on from year to year. [temp] But revenues, expenses, gains, and losses measure one year, so at the end of it, they go back to zero. [re] Revenues and gains, less expenses and losses, are its net income, and that moves into an equity account called retained earnings.
+[open] Now Grizzly opens for business, [sale] and sells $3,000 of coffee. [cup] Its cash goes up, so there's a debit. What gets the credit? Nobody lent it this money, and the owners didn't put it in. Grizzly earned it, so it belongs to the owners. Equity goes up. But Grizzly wants to see how much it earned, so this kind of equity gets an account of its own. [rev] It's called revenue. [revu] Equity goes up on the right, so revenue does too. Now the other direction. [paid] Grizzly pays $1,800 for milk, beans, and wages, [exp] which are its expenses. That leaves less for the owners. Equity goes down on the left, [expu] so an expense goes up on the left, with a debit. [cdn] And cash goes down, with a credit. This is the one that trips people up. An expense takes a debit because it makes equity smaller. [gl] Gains and losses work the same way. They're for things outside the main business, such as selling the truck. [close] There's one more difference. [perm] Assets, liabilities, and equity carry on from year to year. [temp] But revenues, expenses, gains, and losses measure one year, so at the end of it, they go back to zero. [re] Revenues and gains, less expenses and losses, are the company's net income, and that moves into an equity account called retained earnings.
 
 ## Accounts that go the other way (contra)
 
@@ -171,7 +171,7 @@ table left Account | It goes up with a | Because
 note @dealer DEALER ;; Dividends, expenses, assets: debit. Liabilities, equity, revenues: credit.
 ```
 
-Try to say the side before I do. [q1] Wages payable. [pause 1.5] [a1] That's money owed to employees, a liability, so credit. [q2] Rent expense. [a2] Debit. [q3] A gain on the sale of the truck. [a3] Credit, like a revenue. [q4] And a dividend, which is cash paid out to the owners. [a4] It lowers equity, so debit. [dealer] There's a word that helps: {DEALER|dealer}. Dividends, expenses, and assets go up with a debit. Liabilities, equity, and revenues go up with a credit.
+Try to say the side before I do. [q1] Wages payable. [pause 1.5] [a1] That's money owed to employees, a liability, so credit. [q2] Rent expense. [pause 1] [a2] Debit. [q3] A gain on the sale of the truck. [pause 1] [a3] Credit, like a revenue. [q4] And a dividend, which is cash paid out to the owners. [pause 1] [a4] It lowers equity, so debit. [dealer] There's a word that helps: {DEALER|dealer}. Dividends, expenses, and assets go up with a debit. Liabilities, equity, and revenues go up with a credit.
 
 ## Why equity moved (change)
 
@@ -224,7 +224,7 @@ And here's the picture, all in one place. [a] Assets are on the left, and they g
 
 ## Your turn (question)
 
-Now you try one from the book. Polar Co. gives you the change in its assets and its liabilities, and three things that happened with its owners. Your job is to find its net income. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. Polar Co. gives you the change in its assets and its liabilities, and three things that happened with its owners. Your job is to find its net income. It also says that Polar has no other comprehensive income. That's a topic for a later video, and here it means there's nothing extra to take out. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 

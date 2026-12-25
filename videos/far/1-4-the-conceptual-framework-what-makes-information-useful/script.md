@@ -39,7 +39,7 @@ The FASB writes accounting rules, and it keeps them all in one place, called the
 ## Useful to whom (who)
 
 ```screen
-# The statements are written for people who fund it
+# The statements are for people who fund the company
 buckets
 - @in Written for
   - @in1 Investors
@@ -136,7 +136,7 @@ table left What happens | Quality
 - @q4 Actual losses show that last year's guess was close | @a4! **Confirmatory value**
 ```
 
-Try to name the quality before I do. [q1] A note to the statements leaves out a big lawsuit. [pause 1.5] [a1] It isn't complete, so it isn't faithful. [q2] Two outside experts each work out an estimate, and they get nearly the same number. [a2] It's verifiable. [q3] The statements come out a year late. [a3] They aren't timely. [q4] And this year's actual losses show a lender that its guess last year was close. [a4] That's confirmatory value, which is part of being relevant.
+Try to name the quality before I do. [q1] A note to the statements leaves out a big lawsuit. [pause 1.5] [a1] It isn't complete, so it isn't faithful. [q2] Two outside experts each work out an estimate, and they get nearly the same number. [pause 1] [a2] It's verifiable. [q3] The statements come out a year late. [pause 1] [a3] They aren't timely. [q4] And this year's actual losses show a lender that its guess last year was close. [pause 1] [a4] That's confirmatory value, which is part of being relevant.
 
 ## The whole thing on one screen (recap)
 
